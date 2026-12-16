@@ -1,0 +1,494 @@
+{
+ "image": "bib13506739_17920301_144030_0_0001.jpg",
+ "width": 1600,
+ "height": 2054,
+ "regions": 3,
+ "mean_conf": 0.918,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-printed-regions-1",
+  "lines": "Riksarkivet/yolo11n-printed-lines-within-regions-1",
+  "text": "Riksarkivet/swedish-lion-trocr-large-printed-token"
+ },
+ "lines": [
+  {
+   "n": 1,
+   "region": 2,
+   "x0": 1092,
+   "y0": 157,
+   "x1": 1337,
+   "y1": 240,
+   "conf": 0.999,
+   "text": "N:o 51."
+  },
+  {
+   "n": 2,
+   "region": 1,
+   "x0": 33,
+   "y0": 159,
+   "x1": 1278,
+   "y1": 242,
+   "conf": 0.999,
+   "text": "Stockholm N:o 5"
+  },
+  {
+   "n": 3,
+   "region": 1,
+   "x0": 33,
+   "y0": 224,
+   "x1": 1278,
+   "y1": 288,
+   "conf": 0.993,
+   "text": "Den 1 Martii 1792, Torsdag."
+  },
+  {
+   "n": 4,
+   "region": 1,
+   "x0": 33,
+   "y0": 290,
+   "x1": 1278,
+   "y1": 363,
+   "conf": 0.984,
+   "text": "Dageliga Tidningar,"
+  },
+  {
+   "n": 5,
+   "region": 1,
+   "x0": 33,
+   "y0": 353,
+   "x1": 1278,
+   "y1": 405,
+   "conf": 0.836,
+   "text": "Eller:"
+  },
+  {
+   "n": 6,
+   "region": 1,
+   "x0": 33,
+   "y0": 414,
+   "x1": 1278,
+   "y1": 546,
+   "conf": 0.999,
+   "text": "Dagligt Allehanda"
+  },
+  {
+   "n": 7,
+   "region": 1,
+   "x0": 33,
+   "y0": 538,
+   "x1": 1278,
+   "y1": 575,
+   "conf": 0.397,
+   "text": "detta"
+  },
+  {
+   "n": 8,
+   "region": 0,
+   "x0": 54,
+   "y0": 594,
+   "x1": 1336,
+   "y1": 638,
+   "conf": 0.906,
+   "text": "Til Herrar Anti — Th — diamer."
+  },
+  {
+   "n": 9,
+   "region": 0,
+   "x0": 54,
+   "y0": 631,
+   "x1": 1336,
+   "y1": 674,
+   "conf": 0.919,
+   "text": "Nyligen läste jag i Hamburger Correspondenten N:o 21, Doct. Marcards Segen Erklärung in Besi"
+  },
+  {
+   "n": 10,
+   "region": 0,
+   "x0": 54,
+   "y0": 665,
+   "x1": 1336,
+   "y1": 697,
+   "conf": 0.885,
+   "text": "chung auf die Erklärung des Herrn v. Koseblic, däruti Författaren säger: at man emot Riddaren"
+  },
+  {
+   "n": 11,
+   "region": 0,
+   "x0": 54,
+   "y0": 687,
+   "x1": 1336,
+   "y1": 724,
+   "conf": 0.958,
+   "text": "Zimmermann satt det förslag i werket, som Voltaire gaf emot Rousseau, så lydande: li n'y a qu'un"
+  },
+  {
+   "n": 12,
+   "region": 0,
+   "x0": 54,
+   "y0": 714,
+   "x1": 1336,
+   "y1": 751,
+   "conf": 0.909,
+   "text": "parti å prendre contre lui, c'est de le disctediter de toutes manières, de ne plus lacher prise con"
+  },
+  {
+   "n": 13,
+   "region": 0,
+   "x0": 54,
+   "y0": 745,
+   "x1": 1336,
+   "y1": 776,
+   "conf": 0.947,
+   "text": "te lui, de le reduire au point de ne plus etre criti fur rien. Je domnerai l'exemple, imitez mes"
+  },
+  {
+   "n": 14,
+   "region": 0,
+   "x0": 54,
+   "y0": 767,
+   "x1": 1336,
+   "y1": 804,
+   "conf": 0.96,
+   "text": "tons. — Förträffeligt! täntte jag, at man nu ändteligen antagit detta förslag äfwen emot Ty; det kan"
+  },
+  {
+   "n": 15,
+   "region": 0,
+   "x0": 54,
+   "y0": 796,
+   "x1": 1336,
+   "y1": 833,
+   "conf": 0.979,
+   "text": "ej misslyckas, och, om Herrarne så fortfara at göra sitt nödwändiga på Witterhetens och Financernes"
+  },
+  {
+   "n": 16,
+   "region": 0,
+   "x0": 54,
+   "y0": 821,
+   "x1": 1336,
+   "y1": 859,
+   "conf": 0.946,
+   "text": "Fält, skola De säkert ensame blifwa Mästare däraf!! Speckator."
+  },
+  {
+   "n": 17,
+   "region": 0,
+   "x0": 54,
+   "y0": 857,
+   "x1": 1336,
+   "y1": 896,
+   "conf": 0.475,
+   "text": "detta"
+  },
+  {
+   "n": 18,
+   "region": 0,
+   "x0": 54,
+   "y0": 897,
+   "x1": 1336,
+   "y1": 937,
+   "conf": 0.967,
+   "text": "Oå Swenska allmänna Trägårds-skötseln wunnit et ansenligt framsteg, och flere nyttige Böcker om den="
+  },
+  {
+   "n": 19,
+   "region": 0,
+   "x0": 54,
+   "y0": 926,
+   "x1": 1336,
+   "y1": 960,
+   "conf": 0.951,
+   "text": "na Wetenskap redan utkommit, hwaraf man med fördel sig begagna kan, har man likwäl hittils sak"
+  },
+  {
+   "n": 20,
+   "region": 0,
+   "x0": 54,
+   "y0": 956,
+   "x1": 1336,
+   "y1": 987,
+   "conf": 0.851,
+   "text": "nat en fullständig underrättelse i Orangeriers (e. g. Pommerants- Citron- och Avelsins-Träns samt s"
+  },
+  {
+   "n": 21,
+   "region": 0,
+   "x0": 54,
+   "y0": 980,
+   "x1": 1336,
+   "y1": 1018,
+   "conf": 0.937,
+   "text": "re Utändske wäxters) skötsel och ans, ehuru wi däruti äga Rickelige och förfarne Trägårdsmästare."
+  },
+  {
+   "n": 22,
+   "region": 0,
+   "x0": 54,
+   "y0": 1009,
+   "x1": 1336,
+   "y1": 1041,
+   "conf": 0.966,
+   "text": "Det wore utan grund at påstå, det Orangerie-Trån och Wäxter skulle kunna om Wintren under bar"
+  },
+  {
+   "n": 23,
+   "region": 0,
+   "x0": 54,
+   "y0": 1034,
+   "x1": 1336,
+   "y1": 1068,
+   "conf": 0.956,
+   "text": "Himmet uthärda wårt kalla Climat, och icke behöfwa at under den tiden förwaras i Drif= eller Orange"
+  },
+  {
+   "n": 24,
+   "region": 0,
+   "x0": 54,
+   "y0": 1060,
+   "x1": 1336,
+   "y1": 1098,
+   "conf": 0.963,
+   "text": "ric=hus, hwaraf ej många hafwa tilgång. Men så tror jag dock, at om hwar och en ägde kunskap at up-"
+  },
+  {
+   "n": 25,
+   "region": 0,
+   "x0": 54,
+   "y0": 1088,
+   "x1": 1336,
+   "y1": 1124,
+   "conf": 0.962,
+   "text": "rifwa och sköta Drangerie-Från och Wäxter, skulle flere både hafwa nöje och icke spara möda at dem i"
+  },
+  {
+   "n": 26,
+   "region": 0,
+   "x0": 54,
+   "y0": 1114,
+   "x1": 1336,
+   "y1": 1151,
+   "conf": 0.913,
+   "text": "ne Rum ugodla, utan at hafwa därtil särskildt inrättade Hus."
+  },
+  {
+   "n": 27,
+   "region": 0,
+   "x0": 54,
+   "y0": 1141,
+   "x1": 1336,
+   "y1": 1178,
+   "conf": 0.911,
+   "text": "Sjelf sysselsatt af Åmbets=syslor, har jag ej tid atgifwa någon Afhandling om denna artiga Wet="
+  },
+  {
+   "n": 28,
+   "region": 0,
+   "x0": 54,
+   "y0": 1194,
+   "x1": 1336,
+   "y1": 1230,
+   "conf": 0.975,
+   "text": "ag, behagade, äfwen som andre Utlänningar, rikta det Swenska Allmänna antingen med egen författad"
+  },
+  {
+   "n": 29,
+   "region": 0,
+   "x0": 54,
+   "y0": 1221,
+   "x1": 1336,
+   "y1": 1256,
+   "conf": 0.898,
+   "text": "ullständig Afhandling, eller Öfwersättning af goda Auctorer, om Dragerie=Tröns och Wärters updrif="
+  },
+  {
+   "n": 30,
+   "region": 0,
+   "x0": 54,
+   "y0": 1275,
+   "x1": 1336,
+   "y1": 1313,
+   "conf": 0.921,
+   "text": "tom heren, finge ofelbart sin möda och kostnad ersatt, såsom en billig årkänska af alle"
+  },
+  {
+   "n": 31,
+   "region": 0,
+   "x0": 54,
+   "y0": 1303,
+   "x1": 1336,
+   "y1": 1342,
+   "conf": 0.669,
+   "text": "Anglerie=Ålskare."
+  },
+  {
+   "n": 32,
+   "region": 0,
+   "x0": 54,
+   "y0": 1332,
+   "x1": 1336,
+   "y1": 1364,
+   "conf": 0.978,
+   "text": "detta"
+  },
+  {
+   "n": 33,
+   "region": 0,
+   "x0": 54,
+   "y0": 1385,
+   "x1": 1336,
+   "y1": 1423,
+   "conf": 0.758,
+   "text": "Allerhanda"
+  },
+  {
+   "n": 34,
+   "region": 0,
+   "x0": 54,
+   "y0": 1413,
+   "x1": 1336,
+   "y1": 1453,
+   "conf": 0.946,
+   "text": "På Kon. Ludric XIV i Frankrike reste igenom Rheims, höll Stadens Borgmästare til honom följande"
+  },
+  {
+   "n": 35,
+   "region": 0,
+   "x0": 54,
+   "y0": 1441,
+   "x1": 1336,
+   "y1": 1476,
+   "conf": 0.971,
+   "text": "Tal, då han efter manligheten lät frambära för Konungen en skänk af Landets Frukter: \"Sire!"
+  },
+  {
+   "n": 36,
+   "region": 0,
+   "x0": 54,
+   "y0": 1496,
+   "x1": 1336,
+   "y1": 1533,
+   "conf": 0.983,
+   "text": "nungen klappade Borgmästaren på axeln och sade: \"Sådana Tol hörer jag gärna.\""
+  },
+  {
+   "n": 37,
+   "region": 0,
+   "x0": 54,
+   "y0": 1545,
+   "x1": 1336,
+   "y1": 1584,
+   "conf": 0.879,
+   "text": "Då Dryden lät upföra sit Lustigel Clemmen eller den Spartanske Zjelten, gjorde någre Småher"
+  },
+  {
+   "n": 38,
+   "region": 0,
+   "x0": 54,
+   "y0": 1576,
+   "x1": 1336,
+   "y1": 1611,
+   "conf": 0.932,
+   "text": "ar i London åtskilliga föjeliga påminnelser därwid, at Cleomenes icke wil åtnjuta Casandras ynnest."
+  },
+  {
+   "n": 39,
+   "region": 0,
+   "x0": 54,
+   "y0": 1603,
+   "x1": 1336,
+   "y1": 1641,
+   "conf": 0.988,
+   "text": "Han swarade: Jag wet wäl, mine Herrar, at ingen af Eder wille gifwa et wackert Fruntimmer afslag;"
+  },
+  {
+   "n": 40,
+   "region": 0,
+   "x0": 54,
+   "y0": 1630,
+   "x1": 1336,
+   "y1": 1668,
+   "conf": 0.964,
+   "text": "nen jag wet ock lika så wist, at I ären icke Hjeltar"
+  },
+  {
+   "n": 41,
+   "region": 0,
+   "x0": 54,
+   "y0": 1681,
+   "x1": 1336,
+   "y1": 1717,
+   "conf": 0.995,
+   "text": "En gammal redelig Officerare plägade, sedan han ådragit sig någon skuld, at naggrant och riktigt"
+  },
+  {
+   "n": 42,
+   "region": 0,
+   "x0": 54,
+   "y0": 1709,
+   "x1": 1336,
+   "y1": 1744,
+   "conf": 0.941,
+   "text": "ptekna den på en räkning, efter hwilken han sedan författade en annan upsats, på hwilken han range"
+  },
+  {
+   "n": 43,
+   "region": 0,
+   "x0": 54,
+   "y0": 1740,
+   "x1": 1336,
+   "y1": 1772,
+   "conf": 0.991,
+   "text": "ade sine Creditorer i den ordning, enligt hwilken honom syntes billigt at de borde betalas; och därefter"
+  },
+  {
+   "n": 44,
+   "region": 0,
+   "x0": 54,
+   "y0": 1766,
+   "x1": 1336,
+   "y1": 1797,
+   "conf": 0.997,
+   "text": "etalte han sin skuld efter hand såsom han förmåtte. Men föreföll det, som ock stundom hände, at en"
+  },
+  {
+   "n": 45,
+   "region": 0,
+   "x0": 54,
+   "y0": 1790,
+   "x1": 1336,
+   "y1": 1825,
+   "conf": 0.931,
+   "text": "ller annan af dem, som enligt hans Ordningt-lista ej ännu skulle få sin betalning, blef otälig och for¬"
+  },
+  {
+   "n": 46,
+   "region": 0,
+   "x0": 54,
+   "y0": 1816,
+   "x1": 1336,
+   "y1": 1853,
+   "conf": 0.931,
+   "text": "rade för strängt, så framtog han Listan, wisade honom Numren där hans namn stod, och sade til honom:"
+  },
+  {
+   "n": 47,
+   "region": 0,
+   "x0": 54,
+   "y0": 1843,
+   "x1": 1336,
+   "y1": 1878,
+   "conf": 0.954,
+   "text": "Där ser Ni nu, at Ni innan korrt skulle hafwa fätt Edre Denningar, efter som jag fätt in; men nu,"
+  },
+  {
+   "n": 48,
+   "region": 0,
+   "x0": 54,
+   "y0": 1873,
+   "x1": 1336,
+   "y1": 1910,
+   "conf": 0.975,
+   "text": "edan Ni wisat Er så ohöflig, skall Ni aldeles hafwa förwärkat Eder förmåns=rält.\" Därpå strök han"
+  }
+ ]
+}

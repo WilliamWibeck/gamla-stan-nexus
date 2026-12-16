@@ -1,0 +1,46 @@
+---
+type: "place"
+name: "Stockholm"
+mentions: 37
+tags: ["place", "where/elsewhere", "where/gamla_stan", "where/unknown"]
+---
+# Stockholm
+
+## Mentioned in
+- [[Records/1792-03/1792-03-01 Orangerie-skötsel|Orangerie-skötsel]]
+- [[Records/1792-03/1792-03-01 Landt-Egendom till köp|Landt-Egendom till köp]]
+- [[Records/1792-03/1792-03-01 Förlorade soldater|Förlorade soldater]]
+- [[Records/1792-03/1792-03-02 Stockholms veckoväder|Stockholms veckoväder]]
+- [[Records/1792-03/1792-03-02 Riksdagsförhandlingar|Riksdagsförhandlingar]]
+- [[Records/1792-03/1792-03-02 Ankomna refande|Ankomna refande]]
+- [[Records/1792-03/1792-03-02 Taxa för Martii Månad 1792, hwarefter följande Persedlar skola försäljas i Stoc|Taxa för Martii Månad 1792, hwarefter följande Persedlar skola försäljas i Stock]]
+- [[Records/1792-03/1792-03-02 Bränvinpriser|Bränvinpriser]]
+- [[Records/1792-03/1792-03-02 En half Jungfru 6|En half Jungfru 6]]
+- [[Records/1792-03/1792-03-02 Lärling flyr|Lärling flyr]]
+- [[Records/1792-03/1792-03-02 Till salu Tobak och livsmedel|Till salu: Tobak och livsmedel]]
+- [[Records/1792-03/1792-03-02 Hyra kammare för ungkarl|Hyra kammare för ungkarl]]
+- [[Records/1792-03/1792-03-02 Hyra rum utan möbler|Hyra rum utan möbler]]
+- [[Records/1792-03/1792-03-02 Hyra kammare med möbler|Hyra kammare med möbler]]
+- [[Records/1792-03/1792-03-02 Hyra kammare med egen ingång|Hyra kammare med egen ingång]]
+- [[Records/1792-03/1792-03-02 Hyra våning med uthus|Hyra våning med uthus]]
+- [[Records/1792-03/1792-03-02 Hyra rum med möbler|Hyra rum med möbler]]
+- [[Records/1792-03/1792-03-02 Hyra sal och kammare|Hyra sal och kammare]]
+- [[Records/1792-03/1792-03-02 Hyra kammare och kök|Hyra kammare och kök]]
+- [[Records/1792-03/1792-03-02 Hyra rum för ungkarl|Hyra rum för ungkarl]]
+- [[Records/1792-03/1792-03-02 Hyra kammare med del i kök|Hyra kammare med del i kök]]
+- [[Records/1792-03/1792-03-02 Bo hos hederligt fruntimmer|Bo hos hederligt fruntimmer]]
+- [[Records/1792-03/1792-03-02 Hyra rum och kök|Hyra rum och kök]]
+- [[Records/1792-03/1792-03-02 Hyra kammare med del i kök (2)|Hyra kammare med del i kök]]
+- [[Records/1792-03/1792-03-02 Hyra rum och kök (2)|Hyra rum och kök]]
+- [[Records/1792-03/1792-03-02 Hyra rum vecka|Hyra rum vecka]]
+- [[Records/1792-03/1792-03-02 Hyra salubod|Hyra salubod]]
+- [[Records/1792-03/1792-03-02 Hyra litet rum|Hyra litet rum]]
+- [[Records/1792-03/1792-03-02 Hyra rum för liqueurkammare|Hyra rum för liqueurkammare]]
+- [[Records/1792-03/1792-03-02 Hyra våning för barnlöst folk|Hyra våning för barnlöst folk]]
+- [[Records/1792-03/1792-03-02 Hyra rum och kök (3)|Hyra rum och kök]]
+- [[Records/1792-03/1792-03-02 Hyra våning för fyra-fem rum|Hyra våning för fyra-fem rum]]
+- [[Records/1792-03/1792-03-02 Hyra rum med fri in- och utgång|Hyra rum med fri in- och utgång]]
+- [[Records/1792-03/1792-03-02 Uppittat matsked, näsduk, dörrskruv, kjortelläckar|Uppittat: matsked, näsduk, dörrskruv, kjortelläckar]]
+- [[Records/1792-03/1792-03-03 Predikningar i Stockholm|Predikningar i Stockholm]]
+- [[Records/1792-03/1792-03-03 Kunglig Cour och Spisning|Kunglig Cour och Spisning]]
+- [[Records/1792-03/1792-03-03 Hyra herrgård och jord|Hyra herrgård och jord]]

@@ -1,0 +1,654 @@
+{
+ "image": "bib13506739_17920301_144030_0_0004.jpg",
+ "width": 1600,
+ "height": 2094,
+ "regions": 2,
+ "mean_conf": 0.948,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-printed-regions-1",
+  "lines": "Riksarkivet/yolo11n-printed-lines-within-regions-1",
+  "text": "Riksarkivet/swedish-lion-trocr-large-printed-token"
+ },
+ "lines": [
+  {
+   "n": 1,
+   "region": 0,
+   "x0": 228,
+   "y0": 161,
+   "x1": 1565,
+   "y1": 200,
+   "conf": 0.929,
+   "text": "För en månad sedan berikom en stor Spansk Hund, brun och hwitalurswig; den som samma igen"
+  },
+  {
+   "n": 2,
+   "region": 0,
+   "x0": 228,
+   "y0": 197,
+   "x1": 1565,
+   "y1": 231,
+   "conf": 0.951,
+   "text": "finner eller tilwara tågit, gifwe det tilkänna uti Huset N:o 84 wid Swartmangatan, mot wedergällning."
+  },
+  {
+   "n": 3,
+   "region": 0,
+   "x0": 228,
+   "y0": 223,
+   "x1": 1565,
+   "y1": 257,
+   "conf": 0.918,
+   "text": "Tjänst-sökande:"
+  },
+  {
+   "n": 4,
+   "region": 0,
+   "x0": 228,
+   "y0": 247,
+   "x1": 1565,
+   "y1": 283,
+   "conf": 0.965,
+   "text": "En hederlig Mans Dotter, åstundar tjänst i Herskaps eller hederligt Borgarehus som Sy- eller Kam-"
+  },
+  {
+   "n": 5,
+   "region": 0,
+   "x0": 228,
+   "y0": 274,
+   "x1": 1565,
+   "y1": 310,
+   "conf": 0.963,
+   "text": "marjungfru: hon är kunnig i som, stärka, stryka och kamma hår, och undandrager sig ej hwad som före¬"
+  },
+  {
+   "n": 6,
+   "region": 0,
+   "x0": 228,
+   "y0": 304,
+   "x1": 1565,
+   "y1": 339,
+   "conf": 0.922,
+   "text": "faller inom Hus; hedrande Bewis skal ej felas; swar utbedes med aldraförsta uti Tobakshoden midten"
+  },
+  {
+   "n": 7,
+   "region": 0,
+   "x0": 228,
+   "y0": 330,
+   "x1": 1565,
+   "y1": 367,
+   "conf": 0.956,
+   "text": "Kongl. Posthuset, uti förseglad Billet til H. L. P."
+  },
+  {
+   "n": 8,
+   "region": 0,
+   "x0": 228,
+   "y0": 358,
+   "x1": 1565,
+   "y1": 392,
+   "conf": 0.811,
+   "text": "Jtjenst åstundas:"
+  },
+  {
+   "n": 9,
+   "region": 0,
+   "x0": 228,
+   "y0": 383,
+   "x1": 1565,
+   "y1": 418,
+   "conf": 0.964,
+   "text": "En ogist och i Trägårds-skötseln wäl kunnig Trägärds=dräng, som kan prästera hedrande bewis om et"
+  },
+  {
+   "n": 10,
+   "region": 0,
+   "x0": 228,
+   "y0": 413,
+   "x1": 1565,
+   "y1": 448,
+   "conf": 0.938,
+   "text": "skikeligt upförande, får adreß om god tjänst då han anmäler sig på Gö Gö Göthgatan i Tobaksboden midt emot"
+  },
+  {
+   "n": 11,
+   "region": 0,
+   "x0": 228,
+   "y0": 442,
+   "x1": 1565,
+   "y1": 475,
+   "conf": 0.938,
+   "text": "Swartensgånd."
+  },
+  {
+   "n": 12,
+   "region": 0,
+   "x0": 228,
+   "y0": 465,
+   "x1": 1565,
+   "y1": 503,
+   "conf": 0.944,
+   "text": "Åstundas 2:ne Drängar, som kunna sköta och köra Hästar, samt den ena tillika förstå Trägårds-"
+  },
+  {
+   "n": 13,
+   "region": 0,
+   "x0": 228,
+   "y0": 496,
+   "x1": 1565,
+   "y1": 531,
+   "conf": 0.917,
+   "text": "seln; adreß fås i Stol-Maginet på stora Nygatan."
+  },
+  {
+   "n": 14,
+   "region": 0,
+   "x0": 228,
+   "y0": 520,
+   "x1": 1565,
+   "y1": 559,
+   "conf": 0.956,
+   "text": "En nyckter och trogen Dräng, som kan ansa Hästar och har godt betyg om sit upförande, får tjänst"
+  },
+  {
+   "n": 15,
+   "region": 0,
+   "x0": 228,
+   "y0": 549,
+   "x1": 1565,
+   "y1": 586,
+   "conf": 0.955,
+   "text": "då han anmäler sig i Böden där desza Blad utgifwas."
+  },
+  {
+   "n": 16,
+   "region": 0,
+   "x0": 228,
+   "y0": 572,
+   "x1": 1565,
+   "y1": 614,
+   "conf": 0.952,
+   "text": "I tjänst åstundas en Kokerska, som är ganska färm i motlagning, samt har goda Bewis om et an¬"
+  },
+  {
+   "n": 17,
+   "region": 0,
+   "x0": 228,
+   "y0": 603,
+   "x1": 1565,
+   "y1": 642,
+   "conf": 0.981,
+   "text": "ständigt upförande; den som har desza egenskaper, kan anmäla sig i Bagareboden wid Slottsbacken och"
+  },
+  {
+   "n": 18,
+   "region": 0,
+   "x0": 228,
+   "y0": 632,
+   "x1": 1565,
+   "y1": 667,
+   "conf": 0.924,
+   "text": "hörnet af Kålar=brinken, då widare adreß meddelas."
+  },
+  {
+   "n": 19,
+   "region": 0,
+   "x0": 228,
+   "y0": 657,
+   "x1": 1565,
+   "y1": 695,
+   "conf": 0.982,
+   "text": "En stadig och alfwarsam Piga, som wet sig wara skikekig at sköta et litet hushåll, får tjänst då hon"
+  },
+  {
+   "n": 20,
+   "region": 0,
+   "x0": 228,
+   "y0": 688,
+   "x1": 1565,
+   "y1": 724,
+   "conf": 0.983,
+   "text": "anmäler sig på Söder i hörnet af Tjärhofs- och Stads Trägårdsgatorne, i Huset N:o 77; hon skall wara"
+  },
+  {
+   "n": 21,
+   "region": 0,
+   "x0": 228,
+   "y0": 715,
+   "x1": 1565,
+   "y1": 750,
+   "conf": 0.995,
+   "text": "försedd med hedrande bewis."
+  },
+  {
+   "n": 22,
+   "region": 0,
+   "x0": 228,
+   "y0": 737,
+   "x1": 1565,
+   "y1": 779,
+   "conf": 0.974,
+   "text": "Uti Glasboden på Fredsgatan, lämnas underrättelse om god tjänst för en Kokerska, som kan wäl"
+  },
+  {
+   "n": 23,
+   "region": 0,
+   "x0": 228,
+   "y0": 769,
+   "x1": 1565,
+   "y1": 805,
+   "conf": 0.876,
+   "text": "laga mat."
+  },
+  {
+   "n": 24,
+   "region": 0,
+   "x0": 228,
+   "y0": 792,
+   "x1": 1565,
+   "y1": 833,
+   "conf": 0.983,
+   "text": "En färm Kökspiga får underrättelse om förmonlig tjänst i Boden där desza Blad utgifwas."
+  },
+  {
+   "n": 25,
+   "region": 0,
+   "x0": 228,
+   "y0": 824,
+   "x1": 1565,
+   "y1": 858,
+   "conf": 0.846,
+   "text": "SkuldfordringsMål:"
+  },
+  {
+   "n": 26,
+   "region": 0,
+   "x0": 228,
+   "y0": 850,
+   "x1": 1565,
+   "y1": 885,
+   "conf": 0.937,
+   "text": "I anseende til snart förestående Bo-uptekning efter afledne Herr Öfwer=Commendanten, Öfwersten"
+  },
+  {
+   "n": 27,
+   "region": 0,
+   "x0": 228,
+   "y0": 877,
+   "x1": 1565,
+   "y1": 910,
+   "conf": 0.989,
+   "text": "och Riddaren von Drake, behagade de som äro skyldige eller hafwa at fordra, sig anmäla hos Postmästa"
+  },
+  {
+   "n": 28,
+   "region": 0,
+   "x0": 228,
+   "y0": 905,
+   "x1": 1565,
+   "y1": 940,
+   "conf": 0.992,
+   "text": "ren Etén i Warholm innom den 14 Martii, som andra gången kungöres."
+  },
+  {
+   "n": 29,
+   "region": 0,
+   "x0": 228,
+   "y0": 931,
+   "x1": 1565,
+   "y1": 966,
+   "conf": 0.913,
+   "text": "J anseende til snart förstående Boupteckning efter afledne Stads=Mäklaren Wilhelm Taylor,"
+  },
+  {
+   "n": 30,
+   "region": 0,
+   "x0": 228,
+   "y0": 960,
+   "x1": 1565,
+   "y1": 993,
+   "conf": 0.976,
+   "text": "das alla de, som hos honom wärkeligen äga någon fordran, at anmäla sig hos Stadsmäklaren Anders"
+  },
+  {
+   "n": 31,
+   "region": 0,
+   "x0": 228,
+   "y0": 984,
+   "x1": 1565,
+   "y1": 1020,
+   "conf": 0.963,
+   "text": "Broberg innom den 24 instundande Martii. De åter som weta sig wara skyldige, ombedes på det wänli"
+  },
+  {
+   "n": 32,
+   "region": 0,
+   "x0": 228,
+   "y0": 1011,
+   "x1": 1565,
+   "y1": 1046,
+   "conf": 0.98,
+   "text": "gaste at hos bemälte Broberg såsom Sterbhusets goda Man, sine skulder med första aförda, som första"
+  },
+  {
+   "n": 33,
+   "region": 0,
+   "x0": 228,
+   "y0": 1040,
+   "x1": 1565,
+   "y1": 1076,
+   "conf": 0.997,
+   "text": "gången kungöres."
+  },
+  {
+   "n": 34,
+   "region": 0,
+   "x0": 228,
+   "y0": 1065,
+   "x1": 1565,
+   "y1": 1101,
+   "conf": 0.942,
+   "text": "I anseende til förestående Bo-uptekning efter afl. Klädes=Fabriqueuren Joh. Wilh. Bröcker, beha-"
+  },
+  {
+   "n": 35,
+   "region": 0,
+   "x0": 228,
+   "y0": 1095,
+   "x1": 1565,
+   "y1": 1132,
+   "conf": 0.978,
+   "text": "gade den eller de, som tillro sig hos honom äga någon fordran eller äro något skyldige, sådant i Sterb="
+  },
+  {
+   "n": 36,
+   "region": 0,
+   "x0": 228,
+   "y0": 1121,
+   "x1": 1565,
+   "y1": 1158,
+   "conf": 0.988,
+   "text": "huset tilkänna gifwa innom den 16 instundande Martii, som andra gången kungöres."
+  },
+  {
+   "n": 37,
+   "region": 0,
+   "x0": 228,
+   "y0": 1148,
+   "x1": 1565,
+   "y1": 1182,
+   "conf": 0.891,
+   "text": "Som Bo-uptekning efter afledne Bisattaren wid Losl. Akare=Ämbet Lars Witting, med första kom"
+  },
+  {
+   "n": 38,
+   "region": 0,
+   "x0": 228,
+   "y0": 1176,
+   "x1": 1565,
+   "y1": 1212,
+   "conf": 0.964,
+   "text": "mer at företagas, så behagade alla de som äga bewislige fordringar, sine räkningar i Sterbhuset inläm¬"
+  },
+  {
+   "n": 39,
+   "region": 0,
+   "x0": 228,
+   "y0": 1207,
+   "x1": 1565,
+   "y1": 1242,
+   "conf": 0.978,
+   "text": "na, öfwen de som äro skuldige sine skulder clarera til medio Martii månad, som andra gången kungöres."
+  },
+  {
+   "n": 40,
+   "region": 0,
+   "x0": 228,
+   "y0": 1232,
+   "x1": 1565,
+   "y1": 1266,
+   "conf": 0.993,
+   "text": "Diverse Kungörelser:"
+  },
+  {
+   "n": 41,
+   "region": 0,
+   "x0": 228,
+   "y0": 1256,
+   "x1": 1565,
+   "y1": 1293,
+   "conf": 0.971,
+   "text": "Afledne Kälarmästaren I. C. Raths äldste Son, Carl Fr. Rath, ehuru til myndige år kommen,"
+  },
+  {
+   "n": 42,
+   "region": 0,
+   "x0": 228,
+   "y0": 1284,
+   "x1": 1565,
+   "y1": 1323,
+   "conf": 0.982,
+   "text": "står ännu under mitt förmynderskap, och således ej äger at ingå i någon slags handel eller göra någon"
+  },
+  {
+   "n": 43,
+   "region": 0,
+   "x0": 228,
+   "y0": 1312,
+   "x1": 1565,
+   "y1": 1350,
+   "conf": 0.921,
+   "text": "skuld, utom min wettskap och tilstånd, som Resp. Allmänheten tilkänna gifwes af Erik Noer."
+  },
+  {
+   "n": 44,
+   "region": 0,
+   "x0": 228,
+   "y0": 1339,
+   "x1": 1565,
+   "y1": 1374,
+   "conf": 0.871,
+   "text": "Emot intimations betalande och lösen, kunna de af Vällonteuren Brun pantsatte Klädes=persedlar, be¬"
+  },
+  {
+   "n": 45,
+   "region": 0,
+   "x0": 228,
+   "y0": 1366,
+   "x1": 1565,
+   "y1": 1403,
+   "conf": 0.948,
+   "text": "stående af en Jaka och et par Permissioner igenfås på Ladugårdslandet och Gref=gatan, uti Gården N:o"
+  },
+  {
+   "n": 46,
+   "region": 0,
+   "x0": 228,
+   "y0": 1395,
+   "x1": 1565,
+   "y1": 1431,
+   "conf": 0.935,
+   "text": "130, nära intit Tullen."
+  },
+  {
+   "n": 47,
+   "region": 0,
+   "x0": 228,
+   "y0": 1421,
+   "x1": 1565,
+   "y1": 1455,
+   "conf": 0.944,
+   "text": "Emot första Inteckning i en ograverad Frälse-Agendom, bestående af 2 1/2 Hemman med Qwarnar och"
+  },
+  {
+   "n": 48,
+   "region": 0,
+   "x0": 228,
+   "y0": 1448,
+   "x1": 1565,
+   "y1": 1485,
+   "conf": 0.917,
+   "text": "Såg, åstundas et Lån af 1666 R:daler 32/5. i Riksgälds=sedlar; adetz hwar man får anstäla sig, läm="
+  },
+  {
+   "n": 49,
+   "region": 0,
+   "x0": 228,
+   "y0": 1476,
+   "x1": 1565,
+   "y1": 1512,
+   "conf": 0.886,
+   "text": "nas i förseglad Billet til A. B. i Utters Boklåda."
+  },
+  {
+   "n": 50,
+   "region": 0,
+   "x0": 228,
+   "y0": 1506,
+   "x1": 1565,
+   "y1": 1542,
+   "conf": 0.97,
+   "text": "Söndriga Porcellainer m. m., ihopsättes på Chinesiska sättet, med Guld, Silfwer och Mäßings-zin="
+  },
+  {
+   "n": 51,
+   "region": 0,
+   "x0": 228,
+   "y0": 1533,
+   "x1": 1565,
+   "y1": 1565,
+   "conf": 0.929,
+   "text": "kor, i lilla hwita Stenhuset wid ingången af Clasonska Warfwet å Blasieholmen, en trappa up."
+  },
+  {
+   "n": 52,
+   "region": 0,
+   "x0": 228,
+   "y0": 1560,
+   "x1": 1565,
+   "y1": 1597,
+   "conf": 0.954,
+   "text": "Uppå wederörandes därom gjorde anhållan, warda nedonnämde från Konungens andra Gardie och"
+  },
+  {
+   "n": 53,
+   "region": 0,
+   "x0": 228,
+   "y0": 1585,
+   "x1": 1565,
+   "y1": 1621,
+   "conf": 0.914,
+   "text": "Herr Capitainen de Freses Compagnie olofligen afwekne Soldater härmed allmänneligen efterlycke, nem"
+  },
+  {
+   "n": 54,
+   "region": 0,
+   "x0": 228,
+   "y0": 1616,
+   "x1": 1565,
+   "y1": 1650,
+   "conf": 0.973,
+   "text": "ligen 1:o N:o 79, Jeim Ståhl, om 20 års ålder, 11 qwarter 1 tum lång, med irindlagdt ansigte,"
+  },
+  {
+   "n": 55,
+   "region": 0,
+   "x0": 228,
+   "y0": 1640,
+   "x1": 1565,
+   "y1": 1674,
+   "conf": 0.947,
+   "text": "klädd wid afwikandet uti Krono Uniforms Hatten, Skor, Danasker, hwita Bykor, blå Collett samt hwit"
+  },
+  {
+   "n": 56,
+   "region": 0,
+   "x0": 228,
+   "y0": 1672,
+   "x1": 1565,
+   "y1": 1705,
+   "conf": 0.982,
+   "text": "Jacka. 2:o N:o 105 Paul Swart, 24 år gammal, 11 qwarter 2 tum lång, med mörkt bår och klädd u¬"
+  },
+  {
+   "n": 57,
+   "region": 0,
+   "x0": 228,
+   "y0": 1694,
+   "x1": 1565,
+   "y1": 1731,
+   "conf": 0.922,
+   "text": "ti gammal Hatt, blå Collett, hwita Byxor, Skor och Danasker, och 3:tio, N:o 129 Fredor Osman,"
+  },
+  {
+   "n": 58,
+   "region": 0,
+   "x0": 228,
+   "y0": 1728,
+   "x1": 1565,
+   "y1": 1760,
+   "conf": 0.993,
+   "text": "31 år gammal, 11 qwarter lång med mörkt här, klädd uti gammal blå Collett, hwita Byror, Skor och"
+  },
+  {
+   "n": 59,
+   "region": 0,
+   "x0": 228,
+   "y0": 1748,
+   "x1": 1565,
+   "y1": 1786,
+   "conf": 0.954,
+   "text": "Damasker, samt swart Halsduk. Åliggandes det en och hwar, som om deße Rymmare, hwilka alla å-"
+  },
+  {
+   "n": 60,
+   "region": 0,
+   "x0": 228,
+   "y0": 1783,
+   "x1": 1565,
+   "y1": 1814,
+   "conf": 0.925,
+   "text": "ro af Rysk Nation, någon kunskap har eller framdeles får, sådant wid anfwar hos Öfwer. Ståthållare"
+  },
+  {
+   "n": 61,
+   "region": 0,
+   "x0": 228,
+   "y0": 1804,
+   "x1": 1565,
+   "y1": 1845,
+   "conf": 0.966,
+   "text": "Åmbetet tilkänna gifwa. Stockholm den 29 Febr. 1792."
+  },
+  {
+   "n": 62,
+   "region": 0,
+   "x0": 228,
+   "y0": 1841,
+   "x1": 1565,
+   "y1": 1879,
+   "conf": 0.952,
+   "text": "Härjämte följer utan särskilt betaln. et Bibang, som innehåller Salu, Hyres- och flere Notificationer."
+  },
+  {
+   "n": 63,
+   "region": 0,
+   "x0": 228,
+   "y0": 1886,
+   "x1": 1565,
+   "y1": 1927,
+   "conf": 0.943,
+   "text": "I morgon bittida K. 8 utgifwes nästa Blad häraf."
+  },
+  {
+   "n": 64,
+   "region": 1,
+   "x0": 672,
+   "y0": 1950,
+   "x1": 1393,
+   "y1": 1984,
+   "conf": 0.998,
+   "text": "rdens-Tryckeriet, Huset N:o 134 wid Lilla Nygatan."
+  }
+ ]
+}

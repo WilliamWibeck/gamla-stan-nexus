@@ -1,0 +1,684 @@
+{
+ "image": "bib13506739_17920301_144030_0_0008.jpg",
+ "width": 1600,
+ "height": 2092,
+ "regions": 1,
+ "mean_conf": 0.916,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-printed-regions-1",
+  "lines": "Riksarkivet/yolo11n-printed-lines-within-regions-1",
+  "text": "Riksarkivet/swedish-lion-trocr-large-printed-token"
+ },
+ "lines": [
+  {
+   "n": 1,
+   "region": 0,
+   "x0": 243,
+   "y0": 150,
+   "x1": 1567,
+   "y1": 192,
+   "conf": 0.895,
+   "text": "I tjänst hos en Ankling, åstundas en Piga med säkre Bewis; renlig och syga uti matlagning, ob som"
+  },
+  {
+   "n": 2,
+   "region": 0,
+   "x0": 243,
+   "y0": 179,
+   "x1": 1567,
+   "y1": 215,
+   "conf": 0.957,
+   "text": "will och förstår at hushålla samt spinna och wäfwa; adreß fås i Gården N:o 27 i hörnet af Rörstrands"
+  },
+  {
+   "n": 3,
+   "region": 0,
+   "x0": 243,
+   "y0": 210,
+   "x1": 1567,
+   "y1": 247,
+   "conf": 0.904,
+   "text": "och Gräbergsgatorne, en trappa up."
+  },
+  {
+   "n": 4,
+   "region": 0,
+   "x0": 243,
+   "y0": 231,
+   "x1": 1567,
+   "y1": 268,
+   "conf": 0.929,
+   "text": "Kustundas en skickelig Kokspiga, förfedd med bewis om trohet och godt upförande. Hon kommer at fö¬"
+  },
+  {
+   "n": 5,
+   "region": 0,
+   "x0": 243,
+   "y0": 259,
+   "x1": 1567,
+   "y1": 295,
+   "conf": 0.891,
+   "text": "tetä en Ungkarls Hushållning på egit anfwer och utan trälsamt arbete. Arreß lämnas i Stol-Maginet"
+  },
+  {
+   "n": 6,
+   "region": 0,
+   "x0": 243,
+   "y0": 289,
+   "x1": 1567,
+   "y1": 325,
+   "conf": 0.843,
+   "text": "i hörnet af Tyska Kyrkobriuken, i Billet til Ö. K."
+  },
+  {
+   "n": 7,
+   "region": 0,
+   "x0": 243,
+   "y0": 312,
+   "x1": 1567,
+   "y1": 351,
+   "conf": 0.902,
+   "text": "På et Wördshus åstundas twäane Plgor, en uppaßerska som är wan därwid, och är ung och smag,"
+  },
+  {
+   "n": 8,
+   "region": 0,
+   "x0": 243,
+   "y0": 343,
+   "x1": 1567,
+   "y1": 376,
+   "conf": 0.959,
+   "text": "samt en Kökspiga som kan med at laga mat; adreß om tjänsterne fås uti Huset N:o 180 på Köpmanga"
+  },
+  {
+   "n": 9,
+   "region": 0,
+   "x0": 243,
+   "y0": 372,
+   "x1": 1567,
+   "y1": 406,
+   "conf": 0.929,
+   "text": "tan, en trappa up."
+  },
+  {
+   "n": 10,
+   "region": 0,
+   "x0": 243,
+   "y0": 392,
+   "x1": 1567,
+   "y1": 432,
+   "conf": 0.925,
+   "text": "En alfwartam och beskedelig Piga kan få tjänst til nästa Wåsk, i et litet och stilla Hushåll, då hon an="
+  },
+  {
+   "n": 11,
+   "region": 0,
+   "x0": 243,
+   "y0": 420,
+   "x1": 1567,
+   "y1": 455,
+   "conf": 0.907,
+   "text": "mäler sig i Huset N:o 98 på Swartmängatan hwita Björn kalladt, tre trappor up gången midför trappan."
+  },
+  {
+   "n": 12,
+   "region": 0,
+   "x0": 243,
+   "y0": 446,
+   "x1": 1567,
+   "y1": 486,
+   "conf": 0.928,
+   "text": "I et Borgarehus, ästundas nu genast eller nästa fardag, en alfwarsan Piga med hedrande Bewis; un-"
+  },
+  {
+   "n": 13,
+   "region": 0,
+   "x0": 243,
+   "y0": 474,
+   "x1": 1567,
+   "y1": 512,
+   "conf": 0.946,
+   "text": "dertättelse lås på Tullport-gatan uti Huset P:o 61 å Södermalm."
+  },
+  {
+   "n": 14,
+   "region": 0,
+   "x0": 243,
+   "y0": 500,
+   "x1": 1567,
+   "y1": 540,
+   "conf": 0.942,
+   "text": "I et litet Hushäll åstundas en alfwarsam om stadig Piga, som har hederligt Bewis om sit upföran"
+  },
+  {
+   "n": 15,
+   "region": 0,
+   "x0": 243,
+   "y0": 527,
+   "x1": 1567,
+   "y1": 566,
+   "conf": 0.946,
+   "text": "de; adreß lämnas i andra Klädståndet på Köpmangatan från Stortorget."
+  },
+  {
+   "n": 16,
+   "region": 0,
+   "x0": 243,
+   "y0": 553,
+   "x1": 1567,
+   "y1": 594,
+   "conf": 0.956,
+   "text": "I et litet Hushåll åstundes en trogen och beskedelig Pisa, som kan något med matlagning jämte wan-"
+  },
+  {
+   "n": 17,
+   "region": 0,
+   "x0": 243,
+   "y0": 582,
+   "x1": 1567,
+   "y1": 615,
+   "conf": 0.903,
+   "text": "liga hushåls syßlor; hon kan anmäla sig uti Snusboden på Horasgatan uti Mariighus."
+  },
+  {
+   "n": 18,
+   "region": 0,
+   "x0": 243,
+   "y0": 605,
+   "x1": 1567,
+   "y1": 648,
+   "conf": 0.858,
+   "text": "En trogen och beskedelig Huspige, som kan streka og ståka, samt något sv, kan få god tjänst om hon"
+  },
+  {
+   "n": 19,
+   "region": 0,
+   "x0": 243,
+   "y0": 633,
+   "x1": 1567,
+   "y1": 670,
+   "conf": 0.902,
+   "text": "onmäter sig i Huset N:o 49 och 50 på Norrmalm och Byggaregränden, en trappa"
+  },
+  {
+   "n": 20,
+   "region": 0,
+   "x0": 243,
+   "y0": 659,
+   "x1": 1567,
+   "y1": 700,
+   "conf": 0.908,
+   "text": "Den unga och i sina syßtor oförtruna Vigan, som i Dagbladet N:o 48 åstundade tjänst, kan anmäla"
+  },
+  {
+   "n": 21,
+   "region": 0,
+   "x0": 243,
+   "y0": 687,
+   "x1": 1567,
+   "y1": 726,
+   "conf": 0.822,
+   "text": "sig i Hulet No 55 på Hornsgatan midt emot Adoloh Fredriks Torg, en trappa upp"
+  },
+  {
+   "n": 22,
+   "region": 0,
+   "x0": 243,
+   "y0": 713,
+   "x1": 1567,
+   "y1": 752,
+   "conf": 0.943,
+   "text": "Uti et litet Hushåll åstundas en Piga, som har godt Bewis om sit upförande; hon kan anmäla sig"
+  },
+  {
+   "n": 23,
+   "region": 0,
+   "x0": 243,
+   "y0": 742,
+   "x1": 1567,
+   "y1": 781,
+   "conf": 0.932,
+   "text": "uti Huset N:o 13 i hörnet af Freds- och Drottningen-torne."
+  },
+  {
+   "n": 24,
+   "region": 0,
+   "x0": 243,
+   "y0": 767,
+   "x1": 1567,
+   "y1": 804,
+   "conf": 0.903,
+   "text": "I tjänst åtundas en Hushållerska eller Kokerska, som förståe at wäl laga mat; underrättelse fös uti"
+  },
+  {
+   "n": 25,
+   "region": 0,
+   "x0": 243,
+   "y0": 794,
+   "x1": 1567,
+   "y1": 832,
+   "conf": 0.915,
+   "text": "Tobakshoden å hörnet af Fredsgatan mot röda Bodarna uti Huset N:o 27."
+  },
+  {
+   "n": 26,
+   "region": 0,
+   "x0": 243,
+   "y0": 820,
+   "x1": 1567,
+   "y1": 857,
+   "conf": 0.934,
+   "text": "Hos et Heriskap 5 mil från Staden, åjunwas en Huspiga som wäl kan stärka och stryka samt spinna;"
+  },
+  {
+   "n": 27,
+   "region": 0,
+   "x0": 243,
+   "y0": 848,
+   "x1": 1567,
+   "y1": 886,
+   "conf": 0.953,
+   "text": "adresz fås i Demanders Snubod wid Regeringsgatan."
+  },
+  {
+   "n": 28,
+   "region": 0,
+   "x0": 243,
+   "y0": 872,
+   "x1": 1567,
+   "y1": 908,
+   "conf": 0.905,
+   "text": "Åstundas en stadig och alfwarsam Piga, på et Näringsskälle straxt utom en af Tullarne; Adresz sås"
+  },
+  {
+   "n": 29,
+   "region": 0,
+   "x0": 243,
+   "y0": 904,
+   "x1": 1567,
+   "y1": 939,
+   "conf": 0.944,
+   "text": "i Boden där dessa Blad utgifwas."
+  },
+  {
+   "n": 30,
+   "region": 0,
+   "x0": 243,
+   "y0": 924,
+   "x1": 1567,
+   "y1": 964,
+   "conf": 0.943,
+   "text": "Attundas en med bedrande Bewis förfeld Kökspiga, som är wan wid matlagning; hon kan anmäla"
+  },
+  {
+   "n": 31,
+   "region": 0,
+   "x0": 243,
+   "y0": 957,
+   "x1": 1567,
+   "y1": 991,
+   "conf": 0.877,
+   "text": "sig i Läderboden wid Jardi Kyrka."
+  },
+  {
+   "n": 32,
+   "region": 0,
+   "x0": 243,
+   "y0": 978,
+   "x1": 1567,
+   "y1": 1017,
+   "conf": 0.945,
+   "text": "I tjänst ästundas twänne Pigor, hälst ifrån Landet eller några andra; adresz fås på Norr och stora"
+  },
+  {
+   "n": 33,
+   "region": 0,
+   "x0": 243,
+   "y0": 1008,
+   "x1": 1567,
+   "y1": 1042,
+   "conf": 0.927,
+   "text": "Gröbergsgatan uti Gården N:o. 56."
+  },
+  {
+   "n": 34,
+   "region": 0,
+   "x0": 243,
+   "y0": 1030,
+   "x1": 1567,
+   "y1": 1069,
+   "conf": 0.927,
+   "text": "I et litet Hushåll, ästundes en trogen och beskedelig Piga til nästa Påsk; adresz fås i Bokbindareboben"
+  },
+  {
+   "n": 35,
+   "region": 0,
+   "x0": 243,
+   "y0": 1060,
+   "x1": 1567,
+   "y1": 1096,
+   "conf": 0.927,
+   "text": "bredewid Jobi stora Kyrkodörr."
+  },
+  {
+   "n": 36,
+   "region": 0,
+   "x0": 243,
+   "y0": 1083,
+   "x1": 1567,
+   "y1": 1121,
+   "conf": 0.95,
+   "text": "I tjänst åstundas en Kokerska som wäl kan laga mat; adreß fås i Nyby Glasbod wid Kornhamn midt"
+  },
+  {
+   "n": 37,
+   "region": 0,
+   "x0": 243,
+   "y0": 1115,
+   "x1": 1567,
+   "y1": 1150,
+   "conf": 0.955,
+   "text": "emot Victualte=bodarne."
+  },
+  {
+   "n": 38,
+   "region": 0,
+   "x0": 243,
+   "y0": 1137,
+   "x1": 1567,
+   "y1": 1173,
+   "conf": 0.977,
+   "text": "En Kökspiga får underrättelse om god tjänst, då hon anmäler sig uti Läderboden N:o 38 åfwan om"
+  },
+  {
+   "n": 39,
+   "region": 0,
+   "x0": 243,
+   "y0": 1170,
+   "x1": 1567,
+   "y1": 1204,
+   "conf": 0.75,
+   "text": "föder Sius."
+  },
+  {
+   "n": 40,
+   "region": 0,
+   "x0": 243,
+   "y0": 1191,
+   "x1": 1567,
+   "y1": 1230,
+   "conf": 0.992,
+   "text": "En trogen och med goda Bewis försedd Piga, som kan förestå et litet Hushåll, för tjänst då hon an-"
+  },
+  {
+   "n": 41,
+   "region": 0,
+   "x0": 243,
+   "y0": 1222,
+   "x1": 1567,
+   "y1": 1256,
+   "conf": 0.935,
+   "text": "mäler sig i Odensgränd i Haset N:o 19 inpå Gården"
+  },
+  {
+   "n": 42,
+   "region": 0,
+   "x0": 243,
+   "y0": 1244,
+   "x1": 1567,
+   "y1": 1285,
+   "conf": 0.949,
+   "text": "En beskedelig Kökspiga eller Kokerska, kan så god tjänst, då hon anmäler sig på Hornsgatan i förska"
+  },
+  {
+   "n": 43,
+   "region": 0,
+   "x0": 243,
+   "y0": 1275,
+   "x1": 1567,
+   "y1": 1310,
+   "conf": 0.962,
+   "text": "Klädståndet til höger frå Södermalmstorg."
+  },
+  {
+   "n": 44,
+   "region": 0,
+   "x0": 243,
+   "y0": 1300,
+   "x1": 1567,
+   "y1": 1334,
+   "conf": 0.848,
+   "text": "Skuldfordrings-mäl:"
+  },
+  {
+   "n": 45,
+   "region": 0,
+   "x0": 243,
+   "y0": 1321,
+   "x1": 1567,
+   "y1": 1363,
+   "conf": 0.911,
+   "text": "Den Herrn som förleden Feltisdags-afton åkte från Södermalmstorg till 3 Kemmare, behagade inlösa"
+  },
+  {
+   "n": 46,
+   "region": 0,
+   "x0": 243,
+   "y0": 1351,
+   "x1": 1567,
+   "y1": 1390,
+   "conf": 0.905,
+   "text": "sin Bamborör i brist af penningar, i annor händelse utsättes hela deßa namn i desza Blad."
+  },
+  {
+   "n": 47,
+   "region": 0,
+   "x0": 243,
+   "y0": 1381,
+   "x1": 1567,
+   "y1": 1414,
+   "conf": 0.975,
+   "text": "Diverse Kungörelser:"
+  },
+  {
+   "n": 48,
+   "region": 0,
+   "x0": 243,
+   "y0": 1403,
+   "x1": 1567,
+   "y1": 1441,
+   "conf": 0.983,
+   "text": "Den som skrifwer en wacker och läslig stil, och wil åtaga sig at skrifwa något litet som til medio Mar-"
+  },
+  {
+   "n": 49,
+   "region": 0,
+   "x0": 243,
+   "y0": 1429,
+   "x1": 1567,
+   "y1": 1469,
+   "conf": 0.964,
+   "text": "till mänad, bör wara färdigt, kan anmäla sig ju förr des häldre i Huset N:o 178 på Södermalm, Swar-"
+  },
+  {
+   "n": 50,
+   "region": 0,
+   "x0": 243,
+   "y0": 1458,
+   "x1": 1567,
+   "y1": 1492,
+   "conf": 0.944,
+   "text": "tensgånd och Tullportsgatan, en trappa up; äfwen torde sedermera något mera skrifwande förefalla, hwar-"
+  },
+  {
+   "n": 51,
+   "region": 0,
+   "x0": 243,
+   "y0": 1488,
+   "x1": 1567,
+   "y1": 1522,
+   "conf": 0.992,
+   "text": "om widare kan accorderas."
+  },
+  {
+   "n": 52,
+   "region": 0,
+   "x0": 243,
+   "y0": 1509,
+   "x1": 1567,
+   "y1": 1544,
+   "conf": 0.938,
+   "text": "Den som i Dagligt Allehanda N:o 40 utbjudit 30 a 40 Kor til at arrenderas, 5 fjärdings-wäg itån"
+  },
+  {
+   "n": 53,
+   "region": 0,
+   "x0": 243,
+   "y0": 1539,
+   "x1": 1567,
+   "y1": 1570,
+   "conf": 0.946,
+   "text": "Stockholm, behagade lämna sin adreß uti förseglad Billet til M. C. M. som inlämnas i Järukrämare-"
+  },
+  {
+   "n": 54,
+   "region": 0,
+   "x0": 243,
+   "y0": 1565,
+   "x1": 1567,
+   "y1": 1603,
+   "conf": 0.932,
+   "text": "boden wid Normalmstorg, uti Hennes Kongl. Höghet Prinsessans Palais."
+  },
+  {
+   "n": 55,
+   "region": 0,
+   "x0": 243,
+   "y0": 1589,
+   "x1": 1567,
+   "y1": 1628,
+   "conf": 0.904,
+   "text": "Säkert Folk som har egna Rum och kan betala waran content, kan bekomma Liqteur=Nummer"
+  },
+  {
+   "n": 56,
+   "region": 0,
+   "x0": 243,
+   "y0": 1618,
+   "x1": 1567,
+   "y1": 1653,
+   "conf": 0.955,
+   "text": "genast eller näta Påsk, om de anmäla sig på Söder och Tullortsgatan i Huset N:o 1. På samma ställe"
+  },
+  {
+   "n": 57,
+   "region": 0,
+   "x0": 243,
+   "y0": 1646,
+   "x1": 1567,
+   "y1": 1683,
+   "conf": 0.891,
+   "text": "fås undertättelse om en Krog-Sedel."
+  },
+  {
+   "n": 58,
+   "region": 0,
+   "x0": 243,
+   "y0": 1667,
+   "x1": 1567,
+   "y1": 1709,
+   "conf": 0.94,
+   "text": "Et hederligt Frutimmer som i flere år stickat Danasker af Silke, åstundar dylikt göromål för någre"
+  },
+  {
+   "n": 59,
+   "region": 0,
+   "x0": 243,
+   "y0": 1697,
+   "x1": 1567,
+   "y1": 1735,
+   "conf": 0.962,
+   "text": "hederlige Herrar, emedan hon tror sig fullkomligen göra dem til nöjes; adres om henne fås i Huset N:o 2"
+  },
+  {
+   "n": 60,
+   "region": 0,
+   "x0": 243,
+   "y0": 1726,
+   "x1": 1567,
+   "y1": 1764,
+   "conf": 0.885,
+   "text": "på Wästerlånggatan, tre trappor up."
+  },
+  {
+   "n": 61,
+   "region": 0,
+   "x0": 243,
+   "y0": 1747,
+   "x1": 1567,
+   "y1": 1786,
+   "conf": 0.913,
+   "text": "Fiere års gammal hopbrunen orenlighet, är nu på winterföret at fritt borthämta, på Norr och stora"
+  },
+  {
+   "n": 62,
+   "region": 0,
+   "x0": 243,
+   "y0": 1776,
+   "x1": 1567,
+   "y1": 1817,
+   "conf": 0.918,
+   "text": "Badstugugatan uti Egendomen N:o 36, 37 ob 38; widare underrättelse fås på Liqueur=kommaren därstädes"
+  },
+  {
+   "n": 63,
+   "region": 0,
+   "x0": 243,
+   "y0": 1805,
+   "x1": 1567,
+   "y1": 1841,
+   "conf": 0.784,
+   "text": "I Töbaksboden uti Sånänberaska Huset wid Skepsbron, emottages alla sorter Handskar til twättning"
+  },
+  {
+   "n": 64,
+   "region": 0,
+   "x0": 243,
+   "y0": 1829,
+   "x1": 1567,
+   "y1": 1868,
+   "conf": 0.96,
+   "text": "så wäl Lastor som Kippings och Franska; de kunna äfwen inlämnas i Huset N:o 125 i Kämpens gränd"
+  },
+  {
+   "n": 65,
+   "region": 0,
+   "x0": 243,
+   "y0": 1861,
+   "x1": 1567,
+   "y1": 1897,
+   "conf": 0.431,
+   "text": "som går ner om Holländka Kyrkan. Se ärligen du av så fördad, Närligt att"
+  },
+  {
+   "n": 66,
+   "region": 0,
+   "x0": 243,
+   "y0": 1883,
+   "x1": 1567,
+   "y1": 1923,
+   "conf": 0.932,
+   "text": "Den uti Bihaget til Dagligt Alleh. för Lördagen den 25 Februarii, åstundade Närings=rättigheten"
+  },
+  {
+   "n": 67,
+   "region": 0,
+   "x0": 243,
+   "y0": 1911,
+   "x1": 1567,
+   "y1": 1951,
+   "conf": 0.968,
+   "text": "kan til fullt nöje erhållas, då man anmäler sig i Tobaksboden midt emot Kongl. Posthuset."
+  }
+ ]
+}

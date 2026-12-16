@@ -1,0 +1,664 @@
+{
+ "image": "bib13506739_17920301_144030_0_0005.jpg",
+ "width": 1600,
+ "height": 2057,
+ "regions": 2,
+ "mean_conf": 0.895,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-printed-regions-1",
+  "lines": "Riksarkivet/yolo11n-printed-lines-within-regions-1",
+  "text": "Riksarkivet/swedish-lion-trocr-large-printed-token"
+ },
+ "lines": [
+  {
+   "n": 1,
+   "region": 1,
+   "x0": 13,
+   "y0": 131,
+   "x1": 1388,
+   "y1": 205,
+   "conf": 0.984,
+   "text": "Bihang til Dagl. Alleh. N:o 51 Torsdag d. 1 Martii 1792."
+  },
+  {
+   "n": 2,
+   "region": 0,
+   "x0": 48,
+   "y0": 218,
+   "x1": 1352,
+   "y1": 253,
+   "conf": 0.771,
+   "text": "Till salu finnes:"
+  },
+  {
+   "n": 3,
+   "region": 0,
+   "x0": 48,
+   "y0": 244,
+   "x1": 1352,
+   "y1": 279,
+   "conf": 0.908,
+   "text": "I Arborens Boklåda: Le Nouveau Parfait Maréchal, ou la Cennoisance Generale et univer"
+  },
+  {
+   "n": 4,
+   "region": 0,
+   "x0": 48,
+   "y0": 271,
+   "x1": 1352,
+   "y1": 306,
+   "conf": 0.917,
+   "text": "selle du Cheval, divise en Sept traites, par Mr. de Garsault, avec fig. 2 R:daler. Winbiars Rit"
+  },
+  {
+   "n": 5,
+   "region": 0,
+   "x0": 48,
+   "y0": 299,
+   "x1": 1352,
+   "y1": 330,
+   "conf": 0.894,
+   "text": "ningar på 100 Wånings-hus af Sten och 50 af Träd, somt General-Planet til 15 Sätesgårdar, 3 R:d."
+  },
+  {
+   "n": 6,
+   "region": 0,
+   "x0": 48,
+   "y0": 322,
+   "x1": 1352,
+   "y1": 356,
+   "conf": 0.94,
+   "text": "24 ß. Err.abens Underrättelse uti Boskaps-Medicin, 2 Tom. 1 R:daler 16 ß. Swenske Konungars"
+  },
+  {
+   "n": 7,
+   "region": 0,
+   "x0": 48,
+   "y0": 351,
+   "x1": 1352,
+   "y1": 382,
+   "conf": 0.881,
+   "text": "lycks-Öden, 36 ß. Tunbergs Resa, 3 Del. 2 R:dater 24 ß. Boyes Landthnsbållare, 1 R:aler. Cooks"
+  },
+  {
+   "n": 8,
+   "region": 0,
+   "x0": 48,
+   "y0": 376,
+   "x1": 1352,
+   "y1": 408,
+   "conf": 0.9,
+   "text": "andra och tredje Resa, 1 R:daler 32 3/3. Magners Öden under desz fångenskap i Ryßland, ären 1759-1763,"
+  },
+  {
+   "n": 9,
+   "region": 0,
+   "x0": 48,
+   "y0": 405,
+   "x1": 1352,
+   "y1": 435,
+   "conf": 0.911,
+   "text": "20 ß. Holbergs Comedier, 2 R:daler. Swenska Ungonens Handbok, 1 R:daler 16 ß. En wacker Bil="
+  },
+  {
+   "n": 10,
+   "region": 0,
+   "x0": 48,
+   "y0": 428,
+   "x1": 1352,
+   "y1": 465,
+   "conf": 0.871,
+   "text": "der=Bibel in folio, 6 R:daler. Modes Wäck, 12 Tom. 24 R:daler. Stälhammars Justik=Wärk, 1"
+  },
+  {
+   "n": 11,
+   "region": 0,
+   "x0": 48,
+   "y0": 456,
+   "x1": 1352,
+   "y1": 490,
+   "conf": 0.898,
+   "text": "R:daler. Normans Procellis, 1 R:daler. Linds Lyska Lexicon, 5 R:daler, m. fl."
+  },
+  {
+   "n": 12,
+   "region": 0,
+   "x0": 48,
+   "y0": 481,
+   "x1": 1352,
+   "y1": 516,
+   "conf": 0.827,
+   "text": "I Holmbergs Boklaa: Paradigmata Declinationum & Conjugationum Linguæ Græcæ, 8 f."
+  },
+  {
+   "n": 13,
+   "region": 0,
+   "x0": 48,
+   "y0": 513,
+   "x1": 1352,
+   "y1": 540,
+   "conf": 0.959,
+   "text": "W. B. 12 sz. Mölers Försök til en storre Läro-Bok i Christendoms=Kunskapen, tredje Uplagan, W. B."
+  },
+  {
+   "n": 14,
+   "region": 0,
+   "x0": 48,
+   "y0": 534,
+   "x1": 1352,
+   "y1": 570,
+   "conf": 0.878,
+   "text": "8 ß. Konungens af Preuszen Fredrich 2:dräs Lefwerne, 3 delar, 1 K:daler 8 ß."
+  },
+  {
+   "n": 15,
+   "region": 0,
+   "x0": 48,
+   "y0": 561,
+   "x1": 1352,
+   "y1": 593,
+   "conf": 0.976,
+   "text": "Den wördade Allmänheten gifwes härmed tilkänna at hos mig undertecknad, boende wid Fredsgatan i"
+  },
+  {
+   "n": 16,
+   "region": 0,
+   "x0": 48,
+   "y0": 587,
+   "x1": 1352,
+   "y1": 620,
+   "conf": 0.966,
+   "text": "Huset N:o 25 twå trappor up, finnes nu som förr de wanlige Tyger af Linnegarn och Tagel, tjänlige til"
+  },
+  {
+   "n": 17,
+   "region": 0,
+   "x0": 48,
+   "y0": 615,
+   "x1": 1352,
+   "y1": 645,
+   "conf": 0.909,
+   "text": "Öwerdrag på Canaper, Stolars, Chaisars och Slädars beklädning; äfwen finare forter til Under=Kjort¬"
+  },
+  {
+   "n": 18,
+   "region": 0,
+   "x0": 48,
+   "y0": 639,
+   "x1": 1352,
+   "y1": 677,
+   "conf": 0.948,
+   "text": "har, Caskar och Hattar, m. m., likaledes af samma wäfnad i Coufleurer, tjenlige til Wästar."
+  },
+  {
+   "n": 19,
+   "region": 0,
+   "x0": 48,
+   "y0": 667,
+   "x1": 1352,
+   "y1": 700,
+   "conf": 0.573,
+   "text": "detta"
+  },
+  {
+   "n": 20,
+   "region": 0,
+   "x0": 48,
+   "y0": 692,
+   "x1": 1352,
+   "y1": 725,
+   "conf": 0.945,
+   "text": "Et Guld Fik-llr som går ganska wäl, et Thebord med Porcellains=skifwa, et grönt fyrkantigt Ahlrots¬"
+  },
+  {
+   "n": 21,
+   "region": 0,
+   "x0": 48,
+   "y0": 718,
+   "x1": 1352,
+   "y1": 752,
+   "conf": 0.903,
+   "text": "Bord, en god Hagtlössa och en Studfare; äfwen en Rese-Släde med Kur, Sele och Zimmerstänger,"
+  },
+  {
+   "n": 22,
+   "region": 0,
+   "x0": 48,
+   "y0": 746,
+   "x1": 1352,
+   "y1": 780,
+   "conf": 0.948,
+   "text": "samt en modern Kapsläde med Sele och Björnhud, är til salu i Klädöden på Drottningegatan, den för¬"
+  },
+  {
+   "n": 23,
+   "region": 0,
+   "x0": 48,
+   "y0": 771,
+   "x1": 1352,
+   "y1": 805,
+   "conf": 0.923,
+   "text": "sta til böger från Fredsgatan."
+  },
+  {
+   "n": 24,
+   "region": 0,
+   "x0": 48,
+   "y0": 795,
+   "x1": 1352,
+   "y1": 829,
+   "conf": 0.924,
+   "text": "På Drottningegaten i Husst N:o 8, där Kamakare-Kylten sitter, förfärdigas nu som tilförene finare"
+  },
+  {
+   "n": 25,
+   "region": 0,
+   "x0": 48,
+   "y0": 822,
+   "x1": 1352,
+   "y1": 858,
+   "conf": 0.812,
+   "text": "och gröfre Mäss-wäfnader, Pappers=formar, Sädesharpor, samt flere uymodige Skilje-Machiner til"
+  },
+  {
+   "n": 26,
+   "region": 0,
+   "x0": 48,
+   "y0": 848,
+   "x1": 1352,
+   "y1": 881,
+   "conf": 0.925,
+   "text": "Spannemäls skiljande, jämte allehanda arbeten af Matings= och Stältråd, m."
+  },
+  {
+   "n": 27,
+   "region": 0,
+   "x0": 48,
+   "y0": 873,
+   "x1": 1352,
+   "y1": 908,
+   "conf": 0.929,
+   "text": "Nyligen inkomne friska och påliteliga Trägårds=frön, Sok=r=Åtter och Turska Bönor, samt extra god"
+  },
+  {
+   "n": 28,
+   "region": 0,
+   "x0": 48,
+   "y0": 902,
+   "x1": 1352,
+   "y1": 933,
+   "conf": 0.782,
+   "text": "ny Halländsk Säll, sint The, Blyarts Deglar, Formater=Selꜩer-Spaa- och det veritabla Spdstidhet"
+  },
+  {
+   "n": 29,
+   "region": 0,
+   "x0": 48,
+   "y0": 924,
+   "x1": 1352,
+   "y1": 960,
+   "conf": 0.943,
+   "text": "Bitter=Watten, finnes til köps på Norra Smediegatan i Huset N:o 53."
+  },
+  {
+   "n": 30,
+   "region": 0,
+   "x0": 48,
+   "y0": 950,
+   "x1": 1352,
+   "y1": 985,
+   "conf": 0.899,
+   "text": "Uti för detta Egerströmska Egendomen på Ladnaårdslandet hos Trägårdsmälstaren Westlund, finnes"
+  },
+  {
+   "n": 31,
+   "region": 0,
+   "x0": 48,
+   "y0": 977,
+   "x1": 1352,
+   "y1": 1013,
+   "conf": 0.899,
+   "text": "til salu god Sur-Hwit=och Blåkål, jämte god Potas och Kåträtter, så i större som mindre partier;"
+  },
+  {
+   "n": 32,
+   "region": 0,
+   "x0": 48,
+   "y0": 1006,
+   "x1": 1352,
+   "y1": 1041,
+   "conf": 0.895,
+   "text": "äfwen ock et litet partie Åplen."
+  },
+  {
+   "n": 33,
+   "region": 0,
+   "x0": 48,
+   "y0": 1029,
+   "x1": 1352,
+   "y1": 1065,
+   "conf": 0.938,
+   "text": "Hos Sadelmakaren Finke wid hörnet af stora Nygatan och Tyska Brinken, ärhålles underrättelse om"
+  },
+  {
+   "n": 34,
+   "region": 0,
+   "x0": 48,
+   "y0": 1060,
+   "x1": 1352,
+   "y1": 1093,
+   "conf": 0.986,
+   "text": "en Städa med utskarit Schagg, som med tilhörande Sele är uti fullkomligt godt stånd och kan säljas för"
+  },
+  {
+   "n": 35,
+   "region": 0,
+   "x0": 48,
+   "y0": 1084,
+   "x1": 1352,
+   "y1": 1118,
+   "conf": 0.969,
+   "text": "billigt pris."
+  },
+  {
+   "n": 36,
+   "region": 0,
+   "x0": 48,
+   "y0": 1106,
+   "x1": 1352,
+   "y1": 1140,
+   "conf": 0.879,
+   "text": "En stor cirkelstund Slängkappa mörkblöd med Etlamin=foder öfweralt, är til salu för 36 R:daler och"
+  },
+  {
+   "n": 37,
+   "region": 0,
+   "x0": 48,
+   "y0": 1133,
+   "x1": 1352,
+   "y1": 1170,
+   "conf": 0.945,
+   "text": "kan bes i Huset N:o 132 wid Göthgatan inne på Gården til höger, twå trappor up."
+  },
+  {
+   "n": 38,
+   "region": 0,
+   "x0": 48,
+   "y0": 1162,
+   "x1": 1352,
+   "y1": 1193,
+   "conf": 0.895,
+   "text": "En Mangel i fullkomligt godt stånd, är til salu och kan beses i Huset N:o 14 i I cobi Bergsgränd,"
+  },
+  {
+   "n": 39,
+   "region": 0,
+   "x0": 48,
+   "y0": 1185,
+   "x1": 1352,
+   "y1": 1222,
+   "conf": 0.946,
+   "text": "samt om priset accordera med Waktmästaren Sandberg i nämde Hus til wänster i portgången."
+  },
+  {
+   "n": 40,
+   "region": 0,
+   "x0": 48,
+   "y0": 1214,
+   "x1": 1352,
+   "y1": 1246,
+   "conf": 0.915,
+   "text": "Uti Hafet N:o et på Prästgatan nära Storkyrkorinken är en ganska wacker Fruntimmers Sidensar"
+  },
+  {
+   "n": 41,
+   "region": 0,
+   "x0": 48,
+   "y0": 1238,
+   "x1": 1352,
+   "y1": 1276,
+   "conf": 0.933,
+   "text": "Lispäls för godt prks til sala; äfwen broderade Mößor, så i Guld och Silfwer som Silke, samt Dominor"
+  },
+  {
+   "n": 42,
+   "region": 0,
+   "x0": 48,
+   "y0": 1267,
+   "x1": 1352,
+   "y1": 1301,
+   "conf": 0.97,
+   "text": "förfärdigade."
+  },
+  {
+   "n": 43,
+   "region": 0,
+   "x0": 48,
+   "y0": 1289,
+   "x1": 1352,
+   "y1": 1326,
+   "conf": 0.933,
+   "text": "Fint Blindiskt The hwaraf någon del kan aflåtas til answarig godhet, är til salu, hwarom underrät¬"
+  },
+  {
+   "n": 44,
+   "region": 0,
+   "x0": 48,
+   "y0": 1315,
+   "x1": 1352,
+   "y1": 1357,
+   "conf": 0.711,
+   "text": "till meddelas uti Förigueuren Edrads Handbod wid Mynttorget, hwarest äfwen år Nipperbod."
+  },
+  {
+   "n": 45,
+   "region": 0,
+   "x0": 48,
+   "y0": 1342,
+   "x1": 1352,
+   "y1": 1378,
+   "conf": 0.905,
+   "text": "Uti Handelsm in Engels Bod wid Hötorget, fös underrättelle om 2:ne wakta muntra Norrska Stod-"
+  },
+  {
+   "n": 46,
+   "region": 0,
+   "x0": 48,
+   "y0": 1369,
+   "x1": 1352,
+   "y1": 1404,
+   "conf": 0.938,
+   "text": "kreatur i 6:te året, jänlige för Wagn, äfwen finnes et Stod til Dragare."
+  },
+  {
+   "n": 47,
+   "region": 0,
+   "x0": 48,
+   "y0": 1396,
+   "x1": 1352,
+   "y1": 1431,
+   "conf": 0.911,
+   "text": "Af bästa sort bruna hwita och gröna Etter, samt utwald Peppar=rot, är til salu och kunna beses hos"
+  },
+  {
+   "n": 48,
+   "region": 0,
+   "x0": 48,
+   "y0": 1421,
+   "x1": 1352,
+   "y1": 1457,
+   "conf": 0.869,
+   "text": "Madame Hagskrön, boende uti Bruks=Patron Levins Hus N:o 149 1/4 på Riddarebolmen"
+  },
+  {
+   "n": 49,
+   "region": 0,
+   "x0": 48,
+   "y0": 1448,
+   "x1": 1352,
+   "y1": 1480,
+   "conf": 0.933,
+   "text": "I tredje Källåndet på stora Nygatan til wänster från Ridarpustorget, fås underrättelse om god Små¬"
+  },
+  {
+   "n": 50,
+   "region": 0,
+   "x0": 48,
+   "y0": 1475,
+   "x1": 1352,
+   "y1": 1509,
+   "conf": 0.758,
+   "text": "lands-Oll, samt några Bouteller Ungerskt Wm, som är til salu"
+  },
+  {
+   "n": 51,
+   "region": 0,
+   "x0": 48,
+   "y0": 1500,
+   "x1": 1352,
+   "y1": 1531,
+   "conf": 0.909,
+   "text": "En Rysk Kursläde, så godt som no, är til salu och kan beses samt om prifet accorderas på Kongshol-"
+  },
+  {
+   "n": 52,
+   "region": 0,
+   "x0": 48,
+   "y0": 1528,
+   "x1": 1352,
+   "y1": 1562,
+   "conf": 0.837,
+   "text": "men och Garfwaregatan i Hufet N:o 504."
+  },
+  {
+   "n": 53,
+   "region": 0,
+   "x0": 48,
+   "y0": 1552,
+   "x1": 1352,
+   "y1": 1586,
+   "conf": 0.911,
+   "text": "En i godt stånd warande B. Land med därtil hörande Privilegier, försäljes med förmånliga wilkor,"
+  },
+  {
+   "n": 54,
+   "region": 0,
+   "x0": 48,
+   "y0": 1579,
+   "x1": 1352,
+   "y1": 1615,
+   "conf": 0.956,
+   "text": "hwarom kan scorderas med Hof Jaköparen Tingberg, som alla dagar träffas på Kgl. Logården."
+  },
+  {
+   "n": 55,
+   "region": 0,
+   "x0": 48,
+   "y0": 1610,
+   "x1": 1352,
+   "y1": 1640,
+   "conf": 0.828,
+   "text": "Om sådan Claksh som i B.hauget til Dagbladet d. 25 Februarii åstundades til köps, fås under¬"
+  },
+  {
+   "n": 56,
+   "region": 0,
+   "x0": 48,
+   "y0": 1632,
+   "x1": 1352,
+   "y1": 1665,
+   "conf": 0.864,
+   "text": "rättelse af Wattmälften wid Mustkaliska Lotteriet."
+  },
+  {
+   "n": 57,
+   "region": 0,
+   "x0": 48,
+   "y0": 1657,
+   "x1": 1352,
+   "y1": 1689,
+   "conf": 0.901,
+   "text": "Til salu finnes en Kälkwagn, twåststa, tjänlig at nyttja både i Staden och på Refor, hwarom un-"
+  },
+  {
+   "n": 58,
+   "region": 0,
+   "x0": 48,
+   "y0": 1682,
+   "x1": 1352,
+   "y1": 1719,
+   "conf": 0.878,
+   "text": "derrättelse fås i Tobaksboden i hörnet af Fredsgatan mot röda Bödarne, Hullet N:o 27."
+  },
+  {
+   "n": 59,
+   "region": 0,
+   "x0": 48,
+   "y0": 1712,
+   "x1": 1352,
+   "y1": 1744,
+   "conf": 0.907,
+   "text": "En no Bränwins-panna om 470 Kannors storlek, är til salu hos Kopparskagaren Dandanell uti Hu="
+  },
+  {
+   "n": 60,
+   "region": 0,
+   "x0": 48,
+   "y0": 1735,
+   "x1": 1352,
+   "y1": 1771,
+   "conf": 0.749,
+   "text": "set N:o 17 i Skottfården."
+  },
+  {
+   "n": 61,
+   "region": 0,
+   "x0": 48,
+   "y0": 1758,
+   "x1": 1352,
+   "y1": 1797,
+   "conf": 0.865,
+   "text": "Om någon åstundar köpa en Papegoppa som talar wäl, så fås adreß på Hornsgatan i Huset N:o 46,"
+  },
+  {
+   "n": 62,
+   "region": 0,
+   "x0": 48,
+   "y0": 1788,
+   "x1": 1352,
+   "y1": 1823,
+   "conf": 0.914,
+   "text": "tre trappor up, dören wid trappan"
+  },
+  {
+   "n": 63,
+   "region": 0,
+   "x0": 48,
+   "y0": 1811,
+   "x1": 1352,
+   "y1": 1849,
+   "conf": 0.845,
+   "text": "Uti Nyby Glasbod wid Koranhamn, finnes til saln ob-slagne, långa ob wacken Spanska Rörer för"
+  },
+  {
+   "n": 64,
+   "region": 0,
+   "x0": 48,
+   "y0": 1841,
+   "x1": 1352,
+   "y1": 1875,
+   "conf": 0.953,
+   "text": "billigt pris."
+  },
+  {
+   "n": 65,
+   "region": 0,
+   "x0": 48,
+   "y0": 1863,
+   "x1": 1352,
+   "y1": 1903,
+   "conf": 0.912,
+   "text": "Uti Band- och Nipperboden midtföre Kal. Myntet, finnes en wcker Eldskärm til salu för godt pris."
+  }
+ ]
+}

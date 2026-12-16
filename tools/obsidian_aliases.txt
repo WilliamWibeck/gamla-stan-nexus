@@ -1,0 +1,13 @@
+# Name merging for tools/build_obsidian_vault.py
+#
+#   variant -> canonical     merge a spelling variant into one node
+#   variant ->               drop it (OCR junk, not a person or place)
+#
+# Matching ignores upper/lower case and extra spaces. Applies to both people
+# and places. Re-run the build script after editing.
+#
+# Examples (remove the # to use them):
+# Klädståndet wid Rosenbad -> Rosenbad
+# Göthgatan -> Götgatan
+# Citron ->
+# Pommerants ->

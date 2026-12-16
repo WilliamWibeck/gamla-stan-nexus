@@ -1,0 +1,774 @@
+{
+ "image": "bib13506739_17920302_144030_0_0002.jpg",
+ "width": 1600,
+ "height": 2093,
+ "regions": 3,
+ "mean_conf": 0.946,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-printed-regions-1",
+  "lines": "Riksarkivet/yolo11n-printed-lines-within-regions-1",
+  "text": "Riksarkivet/swedish-lion-trocr-large-printed-token"
+ },
+ "lines": [
+  {
+   "n": 1,
+   "region": 1,
+   "x0": 220,
+   "y0": 126,
+   "x1": 1550,
+   "y1": 165,
+   "conf": 0.896,
+   "text": "Ho i Huset N:o 94 wid Riddaregatan i Staden. — Kongl. Lif=Drabanien Kaffe, Grefwe Riöbing och"
+  },
+  {
+   "n": 2,
+   "region": 1,
+   "x0": 220,
+   "y0": 160,
+   "x1": 1550,
+   "y1": 193,
+   "conf": 0.961,
+   "text": "Baron Knut Kurk från Gefle, bo uti Huset N:o 13 wid Drottningegatan. — Majoren Baron Ribbing"
+  },
+  {
+   "n": 3,
+   "region": 1,
+   "x0": 220,
+   "y0": 186,
+   "x1": 1550,
+   "y1": 221,
+   "conf": 0.918,
+   "text": "från Södermanland, bor uti Huset N:o 110 och 11e wid Blasiehelmen. — Capitainen P. Boffn från"
+  },
+  {
+   "n": 4,
+   "region": 1,
+   "x0": 220,
+   "y0": 214,
+   "x1": 1550,
+   "y1": 248,
+   "conf": 0.977,
+   "text": "Gefle, bor uti Huset N:o 82 wid stora Nygatan. — Majoren Rutensparre från Gesle, bor i Huset N:o"
+  },
+  {
+   "n": 5,
+   "region": 1,
+   "x0": 220,
+   "y0": 241,
+   "x1": 1550,
+   "y1": 274,
+   "conf": 0.972,
+   "text": "39 wid Wästerlånggatan. — Handelsmannen Abraham Swensson från Gefle, bor uti Huset N:o 14 wid"
+  },
+  {
+   "n": 6,
+   "region": 1,
+   "x0": 220,
+   "y0": 297,
+   "x1": 1550,
+   "y1": 329,
+   "conf": 0.927,
+   "text": "långgatan. — Majoren Joh. Eric Stälhane, Capitainen Tertin Tawardt, Kongl. Sereteraren af Ene-"
+  },
+  {
+   "n": 7,
+   "region": 1,
+   "x0": 220,
+   "y0": 323,
+   "x1": 1550,
+   "y1": 356,
+   "conf": 0.942,
+   "text": "hielm och Borgmästoren Christ. Arsenius från Erste, samt Krigs-Commißarien Israel Arppé från Finn-"
+  },
+  {
+   "n": 8,
+   "region": 1,
+   "x0": 220,
+   "y0": 378,
+   "x1": 1550,
+   "y1": 409,
+   "conf": 0.947,
+   "text": "Bergsgränd. — Stallmästaren Gust. von Gritier från Ryßland, ber i Gården N:o 146 wid Surbruns-"
+  },
+  {
+   "n": 9,
+   "region": 1,
+   "x0": 220,
+   "y0": 406,
+   "x1": 1550,
+   "y1": 436,
+   "conf": 0.959,
+   "text": "gatan. — Capitainen Nordenstolpe från Gefle, bor uti Huset N:o 3 i Änkhussgränd. — Öfwersten och"
+  },
+  {
+   "n": 10,
+   "region": 1,
+   "x0": 220,
+   "y0": 432,
+   "x1": 1550,
+   "y1": 461,
+   "conf": 0.907,
+   "text": "Riddaren Enesthöld från Geile, bor i Huset N:o 115 wid brända Tomten. — Fändricken wid Jämtlands"
+  },
+  {
+   "n": 11,
+   "region": 1,
+   "x0": 220,
+   "y0": 459,
+   "x1": 1550,
+   "y1": 492,
+   "conf": 0.956,
+   "text": "Regemente Ördom, bor i Gården N:o 1 wid Appelbergsgatan och Hötorget. — Öfwersen Krusenstierna"
+  },
+  {
+   "n": 12,
+   "region": 1,
+   "x0": 220,
+   "y0": 488,
+   "x1": 1550,
+   "y1": 518,
+   "conf": 0.956,
+   "text": "och Capitainen Smitterlow från Östergöthland, bo uti Huset N:o 120 wid stora Nygatan. — Fändricken"
+  },
+  {
+   "n": 13,
+   "region": 1,
+   "x0": 220,
+   "y0": 542,
+   "x1": 1550,
+   "y1": 572,
+   "conf": 0.959,
+   "text": "pitainen Gripenvaldt och Herr Ehrenpohl, bo uti Huset N:o 118 wid stora Nygatan. — Borgmästaren"
+  },
+  {
+   "n": 14,
+   "region": 1,
+   "x0": 220,
+   "y0": 567,
+   "x1": 1550,
+   "y1": 600,
+   "conf": 0.942,
+   "text": "M. G. Landgren och Riksdagsmannen Nehr Månßon Lundgren från Gefle, bo uti Huset N:o 164 wid"
+  },
+  {
+   "n": 15,
+   "region": 1,
+   "x0": 220,
+   "y0": 621,
+   "x1": 1550,
+   "y1": 654,
+   "conf": 0.95,
+   "text": "mannen Christ. Cheysner från Gefle, bor i Huset N:o- 125 wid Kindstugatan. — Prosten Weidman"
+  },
+  {
+   "n": 16,
+   "region": 1,
+   "x0": 220,
+   "y0": 649,
+   "x1": 1550,
+   "y1": 681,
+   "conf": 0.974,
+   "text": "från Skäne, bor uti Huset N:o 112 i Pelikansgränden. — Cancellie-Rådet Afslup från Strömstad,"
+  },
+  {
+   "n": 17,
+   "region": 1,
+   "x0": 220,
+   "y0": 676,
+   "x1": 1550,
+   "y1": 707,
+   "conf": 0.976,
+   "text": "bor i Huset N:o 66 wid Norra Smedjegatan. — Landshöfdingen Baron Raab från Gesle, bor i Huset"
+  },
+  {
+   "n": 18,
+   "region": 1,
+   "x0": 220,
+   "y0": 703,
+   "x1": 1550,
+   "y1": 735,
+   "conf": 0.982,
+   "text": "N:o 75 wid stora Nygatan. — Kammarjunkaren och Majoren Baron Wrangel och Kammar-Rådet Nor-"
+  },
+  {
+   "n": 19,
+   "region": 1,
+   "x0": 220,
+   "y0": 729,
+   "x1": 1550,
+   "y1": 762,
+   "conf": 0.904,
+   "text": "denstolpe från Gefle, be uti Huset N:o 94 wid Ridaregatan i Staden. — Secreteraren Leyonflyckt från"
+  },
+  {
+   "n": 20,
+   "region": 1,
+   "x0": 220,
+   "y0": 742,
+   "x1": 1550,
+   "y1": 776,
+   "conf": 0.373,
+   "text": "bennolpen har i Sønd, de uri Hulet N:o, wid wid åboar, han i Sladen. — Säkerkaren bepannar fram"
+  },
+  {
+   "n": 21,
+   "region": 1,
+   "x0": 220,
+   "y0": 757,
+   "x1": 1550,
+   "y1": 789,
+   "conf": 0.979,
+   "text": "Roslagen, bor i Huset N:o 54 wid Norra Smedjegatan. — Fält=Kammereraren Nykopo, Krigs-Com-"
+  },
+  {
+   "n": 22,
+   "region": 1,
+   "x0": 220,
+   "y0": 784,
+   "x1": 1550,
+   "y1": 819,
+   "conf": 0.951,
+   "text": "miszarien Lindberg, Fält-Revisorerne Öhman och Lind från Finnland, samt Capitain Kock från Gefle,"
+  },
+  {
+   "n": 23,
+   "region": 1,
+   "x0": 220,
+   "y0": 814,
+   "x1": 1550,
+   "y1": 848,
+   "conf": 0.963,
+   "text": "bo i Huset N:o 128 wid Norra Smedjegatan. — Riksdagsmännen Lars Olsson och Christen Nilßon från"
+  },
+  {
+   "n": 24,
+   "region": 1,
+   "x0": 220,
+   "y0": 838,
+   "x1": 1550,
+   "y1": 875,
+   "conf": 0.899,
+   "text": "Gefle, bo i Huset N:o 69 wid Riddarhus=Torget"
+  },
+  {
+   "n": 25,
+   "region": 1,
+   "x0": 220,
+   "y0": 888,
+   "x1": 1550,
+   "y1": 936,
+   "conf": 0.987,
+   "text": "Taxa för Martii Månad 1792, hwarefter följande Persedlar skola försäljas i Stockholm."
+  },
+  {
+   "n": 26,
+   "region": 0,
+   "x0": 243,
+   "y0": 1172,
+   "x1": 891,
+   "y1": 1207,
+   "conf": 0.984,
+   "text": "Dricka. R:d. Skill. R:st."
+  },
+  {
+   "n": 27,
+   "region": 0,
+   "x0": 243,
+   "y0": 1201,
+   "x1": 891,
+   "y1": 1235,
+   "conf": 0.936,
+   "text": "Et Fat Dubbelt-Öl 3: 24:"
+  },
+  {
+   "n": 28,
+   "region": 0,
+   "x0": 243,
+   "y0": 1227,
+   "x1": 891,
+   "y1": 1262,
+   "conf": 0.949,
+   "text": "Dito en Tunna — 2: 38: 5."
+  },
+  {
+   "n": 29,
+   "region": 0,
+   "x0": 243,
+   "y0": 1252,
+   "x1": 891,
+   "y1": 1290,
+   "conf": 0.992,
+   "text": "Et Fat dubbeltöls Swagöl eller bättre"
+  },
+  {
+   "n": 30,
+   "region": 0,
+   "x0": 243,
+   "y0": 1281,
+   "x1": 891,
+   "y1": 1316,
+   "conf": 0.941,
+   "text": "Måltids-dricka 1: 36:"
+  },
+  {
+   "n": 31,
+   "region": 0,
+   "x0": 243,
+   "y0": 1307,
+   "x1": 891,
+   "y1": 1348,
+   "conf": 0.914,
+   "text": "En Tunna dito 1: 1: 19: 2."
+  },
+  {
+   "n": 32,
+   "region": 0,
+   "x0": 243,
+   "y0": 1332,
+   "x1": 891,
+   "y1": 1367,
+   "conf": 0.908,
+   "text": "Et Fat Enkelt-Öl — 1: 36:"
+  },
+  {
+   "n": 33,
+   "region": 0,
+   "x0": 243,
+   "y0": 1359,
+   "x1": 891,
+   "y1": 1398,
+   "conf": 0.962,
+   "text": "En Tunna dito — 1: 19: 2."
+  },
+  {
+   "n": 34,
+   "region": 0,
+   "x0": 243,
+   "y0": 1385,
+   "x1": 891,
+   "y1": 1423,
+   "conf": 0.984,
+   "text": "Et Fat Enkeltöls Swagöl eller sämre"
+  },
+  {
+   "n": 35,
+   "region": 0,
+   "x0": 243,
+   "y0": 1413,
+   "x1": 891,
+   "y1": 1452,
+   "conf": 0.918,
+   "text": "Måltids-dricka 1: 8:"
+  },
+  {
+   "n": 36,
+   "region": 0,
+   "x0": 243,
+   "y0": 1437,
+   "x1": 891,
+   "y1": 1478,
+   "conf": 0.912,
+   "text": "En Tunna dito 44: 10."
+  },
+  {
+   "n": 37,
+   "region": 0,
+   "x0": 243,
+   "y0": 1463,
+   "x1": 891,
+   "y1": 1502,
+   "conf": 0.963,
+   "text": "En Tunna Spisöl"
+  },
+  {
+   "n": 38,
+   "region": 0,
+   "x0": 243,
+   "y0": 1491,
+   "x1": 891,
+   "y1": 1529,
+   "conf": 0.929,
+   "text": "En Kanna godt Dubbelt-öl — 3: 2."
+  },
+  {
+   "n": 39,
+   "region": 0,
+   "x0": 243,
+   "y0": 1518,
+   "x1": 891,
+   "y1": 1555,
+   "conf": 0.935,
+   "text": "En Kanna Enkelt-Öl 1: 9."
+  },
+  {
+   "n": 40,
+   "region": 0,
+   "x0": 243,
+   "y0": 1546,
+   "x1": 891,
+   "y1": 1582,
+   "conf": 0.989,
+   "text": "En Kanna Dubbeltöls Swagöl eller"
+  },
+  {
+   "n": 41,
+   "region": 0,
+   "x0": 243,
+   "y0": 1573,
+   "x1": 891,
+   "y1": 1613,
+   "conf": 0.951,
+   "text": "bättre Måltids-dricka — 1: 9."
+  },
+  {
+   "n": 42,
+   "region": 0,
+   "x0": 243,
+   "y0": 1599,
+   "x1": 891,
+   "y1": 1636,
+   "conf": 0.988,
+   "text": "En Kanna Enkeltöls Swagöl eller"
+  },
+  {
+   "n": 43,
+   "region": 0,
+   "x0": 243,
+   "y0": 1627,
+   "x1": 891,
+   "y1": 1662,
+   "conf": 0.95,
+   "text": "sämre Måltids-dricka 1: 3."
+  },
+  {
+   "n": 44,
+   "region": 0,
+   "x0": 243,
+   "y0": 1654,
+   "x1": 891,
+   "y1": 1689,
+   "conf": 0.893,
+   "text": "Sådes=Bränwin"
+  },
+  {
+   "n": 45,
+   "region": 0,
+   "x0": 243,
+   "y0": 1679,
+   "x1": 891,
+   "y1": 1717,
+   "conf": 0.999,
+   "text": "Som bör hålla 6gr. styrka wid 20 gr. Therm. wärma."
+  },
+  {
+   "n": 46,
+   "region": 2,
+   "x0": 901,
+   "y0": 905,
+   "x1": 1557,
+   "y1": 935,
+   "conf": 0.945,
+   "text": "följande Persedlar skola försäljas i Stockholm."
+  },
+  {
+   "n": 47,
+   "region": 2,
+   "x0": 901,
+   "y0": 929,
+   "x1": 1557,
+   "y1": 967,
+   "conf": 0.997,
+   "text": "Distillerat:"
+  },
+  {
+   "n": 48,
+   "region": 2,
+   "x0": 901,
+   "y0": 959,
+   "x1": 1557,
+   "y1": 999,
+   "conf": 0.985,
+   "text": "Då försäljningen sker hos Bryggare Halfankare-tals"
+  },
+  {
+   "n": 49,
+   "region": 2,
+   "x0": 901,
+   "y0": 988,
+   "x1": 1557,
+   "y1": 1023,
+   "conf": 0.998,
+   "text": "och därutöfwer:"
+  },
+  {
+   "n": 50,
+   "region": 2,
+   "x0": 901,
+   "y0": 1013,
+   "x1": 1557,
+   "y1": 1050,
+   "conf": 0.985,
+   "text": "Enkelt Kummin, En Halfankare 3: 16."
+  },
+  {
+   "n": 51,
+   "region": 2,
+   "x0": 901,
+   "y0": 1044,
+   "x1": 1557,
+   "y1": 1078,
+   "conf": 0.952,
+   "text": "Dubbelt Kummin, En Halfankare 3: 36."
+  },
+  {
+   "n": 52,
+   "region": 2,
+   "x0": 901,
+   "y0": 1068,
+   "x1": 1557,
+   "y1": 1103,
+   "conf": 0.921,
+   "text": "Söt Kummin, Söt Pommerants, Fäng="
+  },
+  {
+   "n": 53,
+   "region": 2,
+   "x0": 901,
+   "y0": 1095,
+   "x1": 1557,
+   "y1": 1130,
+   "conf": 0.963,
+   "text": "kol, Anis, Malört, Enebär, Myror"
+  },
+  {
+   "n": 54,
+   "region": 2,
+   "x0": 901,
+   "y0": 1124,
+   "x1": 1557,
+   "y1": 1159,
+   "conf": 0.927,
+   "text": "och andre kryddade Bränwinner med"
+  },
+  {
+   "n": 55,
+   "region": 2,
+   "x0": 901,
+   "y0": 1151,
+   "x1": 1557,
+   "y1": 1188,
+   "conf": 0.965,
+   "text": "pålagdt Socker, En Halfankare — 4: 28."
+  },
+  {
+   "n": 56,
+   "region": 2,
+   "x0": 901,
+   "y0": 1182,
+   "x1": 1557,
+   "y1": 1220,
+   "conf": 0.963,
+   "text": "Warandes de finare Liqueurer härunder icke be"
+  },
+  {
+   "n": 57,
+   "region": 2,
+   "x0": 901,
+   "y0": 1212,
+   "x1": 1557,
+   "y1": 1247,
+   "conf": 0.983,
+   "text": "gripne, hwilka efter deras mer och mindre godhet bö"
+  },
+  {
+   "n": 58,
+   "region": 2,
+   "x0": 901,
+   "y0": 1241,
+   "x1": 1557,
+   "y1": 1277,
+   "conf": 0.999,
+   "text": "ra försäljas."
+  },
+  {
+   "n": 59,
+   "region": 2,
+   "x0": 901,
+   "y0": 1282,
+   "x1": 1557,
+   "y1": 1320,
+   "conf": 0.98,
+   "text": "Hos Närings-idkare och öfrige Förfäljnings-ställen,"
+  },
+  {
+   "n": 60,
+   "region": 2,
+   "x0": 901,
+   "y0": 1311,
+   "x1": 1557,
+   "y1": 1348,
+   "conf": 0.998,
+   "text": "som endast äga at sälja i minut:"
+  },
+  {
+   "n": 61,
+   "region": 2,
+   "x0": 901,
+   "y0": 1342,
+   "x1": 1557,
+   "y1": 1380,
+   "conf": 0.971,
+   "text": "Enkelt Kummin-Bränwin, En Kanna — 26: 8."
+  },
+  {
+   "n": 62,
+   "region": 2,
+   "x0": 901,
+   "y0": 1369,
+   "x1": 1557,
+   "y1": 1404,
+   "conf": 0.925,
+   "text": "En Jungfru 10."
+  },
+  {
+   "n": 63,
+   "region": 2,
+   "x0": 901,
+   "y0": 1396,
+   "x1": 1557,
+   "y1": 1434,
+   "conf": 0.996,
+   "text": "En half Jungfru 5."
+  },
+  {
+   "n": 64,
+   "region": 2,
+   "x0": 901,
+   "y0": 1425,
+   "x1": 1557,
+   "y1": 1463,
+   "conf": 0.99,
+   "text": "Dubbelt Kum. Bränwin, En Kanna 29: 4."
+  },
+  {
+   "n": 65,
+   "region": 2,
+   "x0": 901,
+   "y0": 1450,
+   "x1": 1557,
+   "y1": 1488,
+   "conf": 0.836,
+   "text": "En Jungfru"
+  },
+  {
+   "n": 66,
+   "region": 2,
+   "x0": 901,
+   "y0": 1484,
+   "x1": 1557,
+   "y1": 1521,
+   "conf": 0.98,
+   "text": "Söt Kummin, Söt Pommerants, Fäng"
+  },
+  {
+   "n": 67,
+   "region": 2,
+   "x0": 901,
+   "y0": 1509,
+   "x1": 1557,
+   "y1": 1549,
+   "conf": 0.987,
+   "text": "kel, Anis, Malört, Enebär, Myror"
+  },
+  {
+   "n": 68,
+   "region": 2,
+   "x0": 901,
+   "y0": 1536,
+   "x1": 1557,
+   "y1": 1575,
+   "conf": 0.983,
+   "text": "och andra kryddade Bränwiner med"
+  },
+  {
+   "n": 69,
+   "region": 2,
+   "x0": 901,
+   "y0": 1566,
+   "x1": 1557,
+   "y1": 1605,
+   "conf": 0.872,
+   "text": "Socker, En Kanna — 34: 8."
+  },
+  {
+   "n": 70,
+   "region": 2,
+   "x0": 901,
+   "y0": 1591,
+   "x1": 1557,
+   "y1": 1629,
+   "conf": 0.881,
+   "text": "En Jungfru 1:"
+  },
+  {
+   "n": 71,
+   "region": 2,
+   "x0": 901,
+   "y0": 1618,
+   "x1": 1557,
+   "y1": 1657,
+   "conf": 0.988,
+   "text": "En half Jungfru 6."
+  },
+  {
+   "n": 72,
+   "region": 2,
+   "x0": 901,
+   "y0": 1655,
+   "x1": 1557,
+   "y1": 1692,
+   "conf": 0.988,
+   "text": "Färskt Rött."
+  },
+  {
+   "n": 73,
+   "region": 2,
+   "x0": 901,
+   "y0": 1682,
+   "x1": 1557,
+   "y1": 1716,
+   "conf": 0.962,
+   "text": "En Mark färskt Ore-Stut- eller Qwige-Kött 2."
+  },
+  {
+   "n": 74,
+   "region": 2,
+   "x0": 901,
+   "y0": 1713,
+   "x1": 1557,
+   "y1": 1748,
+   "conf": 0.976,
+   "text": "En Mark gödd Kalf, hel eller half — 3: 8."
+  },
+  {
+   "n": 75,
+   "region": 2,
+   "x0": 901,
+   "y0": 1738,
+   "x1": 1557,
+   "y1": 1773,
+   "conf": 0.939,
+   "text": "En Mark Framfjerding dito — 3: 4."
+  },
+  {
+   "n": 76,
+   "region": 2,
+   "x0": 901,
+   "y0": 1765,
+   "x1": 1557,
+   "y1": 1784,
+   "conf": 0.875,
+   "text": "En Mark Bakfjerding dito"
+  }
+ ]
+}

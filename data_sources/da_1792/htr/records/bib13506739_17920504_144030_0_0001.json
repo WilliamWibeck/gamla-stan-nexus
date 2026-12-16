@@ -1,0 +1,452 @@
+[
+ {
+  "id": "bib13506739_17920504_144030_0_0001:8:notis-8",
+  "label": "Notis 8",
+  "date": "1792-05-04",
+  "address": null,
+  "description": "",
+  "resident": null,
+  "lat": null,
+  "lng": null,
+  "metadata": {
+   "source_paper": "Dagligt Allehanda",
+   "issue_date": "1792-05-04",
+   "page": 1,
+   "archive_ref": "bib13506739_17920504_144030_0_0001.jpg",
+   "original_spelling": "Stockholm",
+   "category": "daily",
+   "themes": [
+    "City Life"
+   ],
+   "record_type": "Newspaper Notice",
+   "people": [],
+   "locations": [],
+   "crime": null,
+   "fire_cause": null,
+   "parish_event": null,
+   "matched_place": null,
+   "geocode_status": "district_fallback",
+   "location_approximate": true,
+   "ocr_model": "Riksarkivet/swedish-lion-trocr-large-printed-token",
+   "where": "unknown",
+   "lines": [
+    8,
+    8
+   ],
+   "bbox": [
+    543,
+    117,
+    848,
+    182
+   ],
+   "page_size": [
+    1600,
+    2071
+   ],
+   "ocr_conf": 1.0,
+   "llm_model": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+   "uncovered_lines_on_page": 15,
+   "spans_separator": 0
+  }
+ },
+ {
+  "id": "bib13506739_17920504_144030_0_0001:9:predikningar-pa-andra-stora-bonedagen",
+  "label": "Predikningar på Andra Stora Bönedagen",
+  "date": "1792-05-04",
+  "address": "Tyska Kyrkan",
+  "description": "",
+  "resident": "Mellgren",
+  "lat": 59.3245,
+  "lng": 18.0709,
+  "metadata": {
+   "source_paper": "Dagligt Allehanda",
+   "issue_date": "1792-05-04",
+   "page": 1,
+   "archive_ref": "bib13506739_17920504_144030_0_0001.jpg",
+   "original_spelling": "I morgon, Andra Stora Bönedagen, predikar:\nHos Hans Kongl. Maj:t Konungen: Kongl. Hof=Predikanten Mellgren, Sedem Hallorn Bergares\nHos Hennes Kongl. Maj:t Enke=Drottningen: Kongl. Hof=Predik. och Regem. Pastorn Berggren.\nHos Hans Lgl. Höghet Hertgen af Södermanland: Kal. H. Hof-Ored. Wigelius\nHos Hans Kal. Höghet Hertigen af Österrättland: Kgl. H. Hof=Predik. Asper.\nHos Hennes Kal. Höghet Prinsessan: Kongl. Hof-Predik. Broström.\nUti Rgl. Slotts-Kyrkan: Kgl. Hof-Predik. Brollrom Högmäßan; Kgl. Hof-Predik. Frodin Afions.\nSt. Nicolai Kyrka: Adj. Ålenius Ottes.; Doctor Flodin Högmäßan; Commin. Lindström Aftons.\nSt. Clara Kyrka: Adj. Commin. Wiklöf Ottes.; Regements-Pastora Örbom Högmässan; Commin.\nDyman Aftonsången.\nSt. Jacobi Kyrka: Commin. Nyberg Ottef.; Doctor Murrav Högmåssan; Adj. Ruders Aftons.\nDito för Kgl. Maj:ts Första Lif-Garde: Regements=Pastorn Winbom.\nTyska Kyrkan: Doctor Lüdeske Högmässan; Kyrkoherden Hächenburg Aftonsången. Samminien\nSt. Mariä Magd. Kyrka: Kyrkoherden Ehrling Ottes.; Doctor Petrejus Högmäßan; Comministern\nNordwall Aftonsängen.\nDito, för Kongl. Maj:ts Andra Lif-Garde: Ertr. Ord. Bat. Wenman.\nSt. Catharinå Kyrka: Comminstern Bonnedal Ottef.; Adj. Past. Bergegren Högmässan; Commi=\nnistern Neusträm Afonsången.\nUfricå Eleonora Kyrka: Collega Scholå Lagten Ottes.; Kongl. Hof=Predik. och Kyrkoh. Lehnberg\nHögmässan; Comministern Mehius Aftonsängen. Åt Særkaber Wallening både Finska och Emens",
+   "category": "church",
+   "themes": [
+    "Church & Parish"
+   ],
+   "record_type": "Newspaper Notice",
+   "people": [
+    {
+     "name": "Mellgren",
+     "role": "Kongl. Hof=Predikanten"
+    },
+    {
+     "name": "Sedem Hallorn Bergares",
+     "role": null
+    },
+    {
+     "name": "Berggren",
+     "role": "Kongl. Hof=Predik. och Regem. Pastorn"
+    },
+    {
+     "name": "Wigelius",
+     "role": "Kal. H. Hof-Ored."
+    },
+    {
+     "name": "Asper",
+     "role": "Kgl. H. Hof=Predik."
+    },
+    {
+     "name": "Broström",
+     "role": "Kongl. Hof-Predik."
+    },
+    {
+     "name": "Brollrom Högmäßan",
+     "role": "Kgl. Hof-Predik."
+    },
+    {
+     "name": "Frodin Afions",
+     "role": "Kgl. Hof-Predik."
+    },
+    {
+     "name": "Ålenius Ottes",
+     "role": "Adj."
+    },
+    {
+     "name": "Flodin Högmäßan",
+     "role": "Doctor"
+    },
+    {
+     "name": "Lindström Aftons",
+     "role": "Commin."
+    },
+    {
+     "name": "Wiklöf Ottes",
+     "role": "Adj. Commin."
+    },
+    {
+     "name": "Örbom Högmässan",
+     "role": "Regements-Pastora"
+    },
+    {
+     "name": "Dyman Aftonsången",
+     "role": "Commin."
+    },
+    {
+     "name": "Nyberg Ottef",
+     "role": "Commin."
+    },
+    {
+     "name": "Murrav Högmåssan",
+     "role": "Doctor"
+    },
+    {
+     "name": "Ruders Aftons",
+     "role": "Adj."
+    },
+    {
+     "name": "Winbom",
+     "role": "Regements=Pastorn"
+    },
+    {
+     "name": "Lüdeske Högmässan",
+     "role": "Doctor"
+    },
+    {
+     "name": "Hächenburg Aftonsången",
+     "role": "Kyrkoherden"
+    },
+    {
+     "name": "Ehrling Ottes",
+     "role": "Kyrkoherden"
+    },
+    {
+     "name": "Petrejus Högmäßan",
+     "role": "Doctor"
+    },
+    {
+     "name": "Nordwall Aftonsängen",
+     "role": "Comministern"
+    },
+    {
+     "name": "Wenman",
+     "role": "Ertr. Ord. Bat."
+    },
+    {
+     "name": "Bonnedal Ottef",
+     "role": "Comministern"
+    },
+    {
+     "name": "Bergegren Högmässan",
+     "role": "Adj. Past."
+    },
+    {
+     "name": "Neusträm Afonsången",
+     "role": "Comministern"
+    },
+    {
+     "name": "Scholå Lagten Ottes",
+     "role": "Collega Scholå"
+    },
+    {
+     "name": "Lehnberg",
+     "role": "Kongl. Hof=Predik. och Kyrkoh."
+    },
+    {
+     "name": "Mehius Aftonsängen",
+     "role": "Comministern"
+    },
+    {
+     "name": "Wallening",
+     "role": "Åt Särkaber"
+    },
+    {
+     "name": "Wallenius",
+     "role": "Kal. Hof=Predik. och Kyrkoherden"
+    },
+    {
+     "name": "Stählberg",
+     "role": "Comminist."
+    },
+    {
+     "name": "Norman Ottes",
+     "role": "Hus-Predikanten"
+    },
+    {
+     "name": "Jungblad Högmässan",
+     "role": "Prosten"
+    },
+    {
+     "name": "Widing Aftonsången",
+     "role": "Commin."
+    },
+    {
+     "name": "Unge Ottes",
+     "role": "Commin."
+    },
+    {
+     "name": "Orsén Högmässan",
+     "role": "Kongl. Hof=Predik. och Kyrkoh."
+    },
+    {
+     "name": "Bure Aftonlången",
+     "role": "Adj."
+    },
+    {
+     "name": "Köser Oties",
+     "role": "Comministern"
+    },
+    {
+     "name": "Kemner Högmäßan",
+     "role": "Magister"
+    },
+    {
+     "name": "Köster Aftonsången",
+     "role": "Commin."
+    },
+    {
+     "name": "Hallander Högmäßan",
+     "role": "Bat. Predik."
+    },
+    {
+     "name": "Bonnedahl Aftons",
+     "role": "Bat. Predik."
+    },
+    {
+     "name": "Lithander Högmäljan",
+     "role": "Kyrkoherden"
+    },
+    {
+     "name": "Lange Aftonsången",
+     "role": "Adj. Past."
+    },
+    {
+     "name": "Örbom",
+     "role": "Kal. H. Hof=Predik."
+    },
+    {
+     "name": "Bollsten",
+     "role": "Adj. Past."
+    },
+    {
+     "name": "Roos",
+     "role": "Kyrkoherden"
+    },
+    {
+     "name": "Coijander",
+     "role": "Predikanten och Syskomannen"
+    },
+    {
+     "name": "Odeen",
+     "role": "Fattighus-Predikanten"
+    }
+   ],
+   "locations": [
+    "Stockholm",
+    "Rgl. Slotts-Kyrkan",
+    "St. Nicolai Kyrka",
+    "St. Clara Kyrka",
+    "St. Jacobi Kyrka",
+    "Kgl. Maj:ts Första Lif-Garde",
+    "Tyska Kyrkan",
+    "St. Mariä Magd. Kyrka",
+    "Kgl. Maj:ts Andra Lif-Garde",
+    "St. Catharinå Kyrka",
+    "Ufricå Eleonora Kyrka",
+    "Finska Nationelle Kyrkan",
+    "Hedrig Eleonora Kyrka",
+    "Adolph Fredr. Kyrka",
+    "St. Johannis Kyrka",
+    "Kgl. Artillerie-Kyrkan",
+    "Skeppsholms-Kyrkan",
+    "Krono Spinbus=Kyckan",
+    "Danwiks-Kyrkan",
+    "Enkhus=Kyrkan",
+    "Sabbattsbergs=Kyrkan",
+    "Ladugårdslands Fattighus"
+   ],
+   "crime": null,
+   "fire_cause": null,
+   "parish_event": "Predikningar på Andra Stora Bönedagen",
+   "matched_place": "Tyska Kyrkan",
+   "geocode_status": "matched",
+   "location_approximate": false,
+   "ocr_model": "Riksarkivet/swedish-lion-trocr-large-printed-token",
+   "where": "gamla_stan",
+   "lines": [
+    9,
+    28
+   ],
+   "bbox": [
+    50,
+    523,
+    1356,
+    1093
+   ],
+   "page_size": [
+    1600,
+    2071
+   ],
+   "ocr_conf": 0.859,
+   "llm_model": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+   "uncovered_lines_on_page": 15,
+   "spans_separator": 0
+  }
+ },
+ {
+  "id": "bib13506739_17920504_144030_0_0001:10:predikningar-pa-fjerde-sondagen-efter-pask",
+  "label": "Predikningar på Fjerde Söndagen efter Påsk",
+  "date": "1792-05-04",
+  "address": null,
+  "description": "",
+  "resident": "Nølén",
+  "lat": null,
+  "lng": null,
+  "metadata": {
+   "source_paper": "Dagligt Allehanda",
+   "issue_date": "1792-05-04",
+   "page": 1,
+   "archive_ref": "bib13506739_17920504_144030_0_0001.jpg",
+   "original_spelling": "I öfwernorgon, Fjerde Söndagen efter Påsk, predikar:\nHos Hans Kongl. Majt Konungen: Kongl. Hof Predikanten Nølén.\nHos Hennes Kongl. Maj:t Enke=Drottningen: Kongl. Hof=Predikanten Wahlgren.\nHos Hans Kgl. Höghet Hertigen af Södermanland: Kongl. H. Hof=Predik. Elfsberg.\nHos Hans Kong. Hög,et Hertigen af Östergötland: Kal. H. Hof-Predik. Netzel.\nHos Hennes Kongl. Höghet Prinsessan: Kal. Hof-Predik. Blom.\nUti Kgl. Stts=Kyrkan: Kongl. Hof-Predikanten Hoting Högmäßan; Kongl. Hof-Pred. Broström\nAftonsånsen.\nSt. Nicolai Kyrka: Adj. Bildahl Otter, Magister Ljusberg Högmäßan; Magister Thelin Aftons.\nSt. Clarä Kyrka; Commin. Waldius Ottes.; Bot. Predik. Lithander Högmäßan; Commin. Öh=\nman Aftonsången.\nSt. Jacobi Kyrka: Hus=Predikanten Uddén Ottof.; Regements=Pastorn Linderholm Högmäßan;\nCommin. Köster Aftonsången.\nDito, för Kongl. Maj:ts Första Lif-Garde: Bat. Predik, Litzander",
+   "category": "church",
+   "themes": [
+    "Church & Parish"
+   ],
+   "record_type": "Newspaper Notice",
+   "people": [
+    {
+     "name": "Nølén",
+     "role": "Kongl. Hof Predikanten"
+    },
+    {
+     "name": "Wahlgren",
+     "role": "Kongl. Hof=Predikanten"
+    },
+    {
+     "name": "Elfsberg",
+     "role": "Kongl. H. Hof=Predik."
+    },
+    {
+     "name": "Netzel",
+     "role": "Kal. H. Hof-Predik."
+    },
+    {
+     "name": "Blom",
+     "role": "Kal. Hof-Predik."
+    },
+    {
+     "name": "Hoting Högmäßan",
+     "role": "Kongl. Hof-Predikanten"
+    },
+    {
+     "name": "Broström",
+     "role": "Kongl. Hof-Pred."
+    },
+    {
+     "name": "Bildahl Otter",
+     "role": "Adj."
+    },
+    {
+     "name": "Ljusberg Högmäßan",
+     "role": "Magister"
+    },
+    {
+     "name": "Thelin Aftons",
+     "role": "Magister"
+    },
+    {
+     "name": "Waldius Ottes",
+     "role": "Commin."
+    },
+    {
+     "name": "Lithander Högmäßan",
+     "role": "Bot. Predik."
+    },
+    {
+     "name": "Öhman Aftonsången",
+     "role": "Commin."
+    },
+    {
+     "name": "Uddén Ottof",
+     "role": "Hus=Predikanten"
+    },
+    {
+     "name": "Linderholm Högmäßan",
+     "role": "Regements=Pastorn"
+    },
+    {
+     "name": "Litzander",
+     "role": "Bat. Predik."
+    }
+   ],
+   "locations": [
+    "Stockholm",
+    "Rgl. Slotts-Kyrkan",
+    "St. Nicolai Kyrka",
+    "St. Clarä Kyrka",
+    "St. Jacobi Kyrka",
+    "Kgl. Maj:ts Första Lif-Garde"
+   ],
+   "crime": null,
+   "fire_cause": null,
+   "parish_event": "Predikningar på Fjerde Söndagen efter Påsk",
+   "matched_place": null,
+   "geocode_status": "district_fallback",
+   "location_approximate": true,
+   "ocr_model": "Riksarkivet/swedish-lion-trocr-large-printed-token",
+   "where": "unknown",
+   "lines": [
+    44,
+    57
+   ],
+   "bbox": [
+    50,
+    1497,
+    1356,
+    1899
+   ],
+   "page_size": [
+    1600,
+    2071
+   ],
+   "ocr_conf": 0.894,
+   "llm_model": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+   "uncovered_lines_on_page": 15,
+   "spans_separator": 0
+  }
+ }
+]
