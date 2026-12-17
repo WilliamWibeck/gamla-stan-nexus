@@ -127,7 +127,7 @@ servants, taxed items, rent) and the ages beside it. Volumes are listed in `mant
 | Crop | `mantal_crop.py` | Finds the printed vertical rules, picks the name column (the widest column with the two number columns before it and the count columns after it), crops it and cuts it into near-square tiles at blank rows, so the line detector does not shrink it to nothing. Skips scans without a form. |
 | Read | `htr_handwritten.py --one-page` | Same handwriting models as the court protocols, on the tiles. |
 | Cells | `mantal_cells.py` | Joins the tiles per scan and reads the number and age cells beside each line (the line detector skips these short numbers). |
-| Households | `stage2_mantal.py` | The LLM splits each page into households; block ("Qvart:") and property ("N:o") headings carry forward, and households that run over a page are joined. |
+| Households | `stage2_mantal.py` | Two LLM steps: find where each household begins (hinted by the clerk's running household number in the left column), then read each household from its own lines. Block ("Qvart:") and property ("N:o") headings carry forward, misread property numbers are set aside, and households that run over a page are joined. |
 
 ```bash
 START=15 LIMIT=10 ./run_gpu_mantal.sh 1790-staden-inre-ostra   # test: check crop/preview/*.jpg and households.json

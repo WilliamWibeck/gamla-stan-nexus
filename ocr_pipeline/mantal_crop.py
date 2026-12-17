@@ -8,8 +8,8 @@ next page at the edges. Almost everything worth reading is in a narrow band on t
 
 The rest is tax amounts. So per scan this script:
   1. finds the printed vertical rules (long thin vertical lines) with a morphological opening;
-  2. picks the name column: the widest gap between rules that has the two narrow number columns just
-     before it and the many narrow count columns just after it (a strip of a neighbouring page at the
+  2. picks the name column: the first wide gap between rules that has the two narrow number columns
+     just before it and the many narrow count columns just after it (a strip of a neighbouring page at the
      image edge fails these tests, so each household is read once, from the scan where its page is whole);
   3. crops from the house-number column to a few columns past the name column (ages);
   4. cuts that tall, narrow strip into near-square tiles at rows without ink, because the YOLO line
@@ -86,9 +86,9 @@ def pick_name_column(rules: list[int], w: int) -> tuple[int, int, float] | None:
         after = [r for r in rules if b < r <= b + COUNT_SPAN * w]
         if len(before) < 2 or len(after) < 6:
             continue
-        score = len(after) + min(len(before), 3)
-        if best is None or score > best[2]:
-            best = (a, b, score)
+        # The name column is the first such column of the form: further right, a stretch of tax
+        # columns whose rules were missed can pass the same tests.
+        return a, b, len(after)
     return best
 
 
@@ -128,7 +128,7 @@ def crop_scan(path: Path, out: Path, preview: bool) -> dict:
     rows = mask[:, x0:x1].sum(axis=1) / 255
     on = np.where(rows >= 2)[0]
     y0, y1 = (int(on[0]), int(on[-1])) if len(on) else (int(h * 0.03), int(h * 0.97))
-    y0, y1 = max(0, y0 - int(0.01 * h)), min(h, y1 + int(0.01 * h))
+    y0, y1 = max(0, y0 - int(0.03 * h)), min(h, y1 + int(0.01 * h))
 
     crop = img[y0:y1, x0:x1]
     ink = cv2.adaptiveThreshold(cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY), 255, cv2.ADAPTIVE_THRESH_MEAN_C,
