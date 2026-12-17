@@ -11,7 +11,7 @@ if ! command -v uv >/dev/null; then
 fi
 
 uv venv -q --python 3.12 .venv-ocr
-VIRTUAL_ENV=.venv-ocr uv pip install -q htrflow requests pillow
+VIRTUAL_ENV=.venv-ocr uv pip install -q htrflow requests pillow 'psycopg[binary]'
 uv venv -q --python 3.12 .venv-llm
 VIRTUAL_ENV=.venv-llm uv pip install -q vllm
 

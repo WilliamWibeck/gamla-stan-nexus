@@ -37,3 +37,9 @@ obsidian_vault_1792/
 
 # Local Python environments
 .venv*/
+.vercel
+.env*
+
+# Court volume scans (re-downloadable from the IIIF manifests in ocr_pipeline/court_volumes.json)
+data_sources/court/*/images/
+data_sources/court/vllm.log

@@ -87,3 +87,30 @@ To compare with Gemini (needs `GEMINI_API_KEY` with credits):
 .venv-ocr/bin/python -I gemini_handwritten.py --images ../data_sources/svea_1792_mord/images --out ../data_sources/svea_1792_mord/gemini
 python3 -I compare_handwritten.py --open ../data_sources/svea_1792_mord/htr/text --gemini ../data_sources/svea_1792_mord/gemini/text
 ```
+
+### Splitting a court volume into entries (`stage2_court.py`)
+
+A hearing can run over many pages, so the whole volume is one continuous run of lines, sent to the LLM in
+overlapping windows. Page headers ("Den 17. Martii.") give the session date, page numbers give citations, and
+catchwords are dropped. Output: `entries.json` (same record shape as `records.json`, with `record_type`
+"Court Protocol", `session_date`, `pages`, `scans`, `entry_kind`, people with their role in the case).
+
+On a rented GPU, both stages in one go (one volume per output folder):
+
+```bash
+./run_gpu_court.sh ../data_sources/svea_1792_mord/images ../data_sources/svea_1792_mord/htr 1792 "SE/RA/420422/01/A I d/11"
+```
+
+### Full court volumes on a rented GPU (checklist)
+
+Volumes are listed in `court_volumes.json` (key, title, archive reference, IIIF manifest). On the rented machine:
+
+1. Get the repo: `git clone https://github.com/WilliamWibeck/gamla-stan-nexus.git` (private repo: use a GitHub token or `gh auth login`).
+2. From your own machine, copy the database settings: `scp .env.local <gpu-host>:gamla-stan-nexus/`
+3. `cd gamla-stan-nexus/ocr_pipeline && ./setup_gpu.sh`
+4. Short test (10 scans per volume, then splitting and loading):
+   `LIMIT=10 ./run_gpu_court.sh svea-hovratt-AId11`
+   Check `../data_sources/court/svea-hovratt-AId11/htr/text/` and `entries.json`, and note the scans/hour in the log.
+5. Full run, in tmux so a dropped SSH connection doesn't stop it:
+   `tmux new -s court './run_gpu_court.sh svea-hovratt-AId11 svea-hovratt-AId12 2>&1 | tee ../data_sources/court/run.log'`
+6. Results go into Neon automatically. To keep the text files too, copy `data_sources/court/*/htr` back (or commit them from the machine).
