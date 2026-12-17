@@ -277,6 +277,7 @@ def segment(lines: list[dict], args, win_dir: Path) -> list[dict]:
     open_entry = None
     start = 1
     w = 0
+    t_start = time.time()
     while start <= n_last:
         # Window: `window` text lines from `start`.
         ns = [n for n in text_ns if n >= start][: args.window]
@@ -305,7 +306,9 @@ def segment(lines: list[dict], args, win_dir: Path) -> list[dict]:
         if open_entry:  # the first entry here continues the long one
             entries[0] = merge(open_entry, entries[0])
             open_entry = None
-        print(f"  window {w}: lines {start}-{end}, {len(entries)} entries", flush=True)
+        el = time.time() - t_start
+        print(f"  window {w}: lines {start}-{end} of {n_last} ({end / n_last:.0%}), {len(entries)} entries, "
+              f"~{el / max(end, 1) * (n_last - end) / 60:.0f} min left", flush=True)
         if final:
             accepted += entries
             break
