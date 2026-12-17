@@ -114,3 +114,29 @@ Volumes are listed in `court_volumes.json` (key, title, archive reference, IIIF 
 5. Full run, in tmux so a dropped SSH connection doesn't stop it:
    `tmux new -s court './run_gpu_court.sh svea-hovratt-AId11 svea-hovratt-AId12 2>&1 | tee ../data_sources/court/run.log'`
 6. Results go into Neon automatically. To keep the text files too, copy `data_sources/court/*/htr` back (or commit them from the machine).
+
+## Mantalslängder (`run_gpu_mantal.sh`)
+
+Stockholm's poll-tax registers: one printed form page per scan, about 40 ruled columns, filled in by hand.
+Only the left band is read: house and contribuent numbers, the name column (household head, family,
+servants, taxed items, rent) and the ages beside it. Volumes are listed in `mantal_volumes.json`
+(1790, the two Staden volumes, i.e. Gamla stan; 1792 does not survive in the series).
+
+| Step | Script | What |
+|---|---|---|
+| Crop | `mantal_crop.py` | Finds the printed vertical rules, picks the name column (the widest column with the two number columns before it and the count columns after it), crops it and cuts it into near-square tiles at blank rows, so the line detector does not shrink it to nothing. Skips scans without a form. |
+| Read | `htr_handwritten.py --one-page` | Same handwriting models as the court protocols, on the tiles. |
+| Cells | `mantal_cells.py` | Joins the tiles per scan and reads the number and age cells beside each line (the line detector skips these short numbers). |
+| Households | `stage2_mantal.py` | The LLM splits each page into households; block ("Qvart:") and property ("N:o") headings carry forward, and households that run over a page are joined. |
+
+```bash
+START=15 LIMIT=10 ./run_gpu_mantal.sh 1790-staden-inre-ostra   # test: check crop/preview/*.jpg and households.json
+./run_gpu_mantal.sh 1790-staden-inre-ostra 1790-staden-sodra-vastra
+```
+
+Output per volume in `data_sources/mantal/<key>/`: `households.json` (block, property, head with title,
+members with roles and counts, taxed items, rent, the verbatim text, and the Riksarkivet image link),
+plus `scans/<scan>.json` with every line and its box in scan coordinates.
+
+Limits: ages are read from small digits beside the names at microfilm quality, so many are missing or
+off by a digit. House numbers often merge the two number columns ("180 1442" for 180 / 442).

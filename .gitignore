@@ -43,3 +43,7 @@ obsidian_vault_1792/
 # Court volume scans (re-downloadable from the IIIF manifests in ocr_pipeline/court_volumes.json)
 data_sources/court/*/images/
 data_sources/court/vllm.log
+# Mantalslängd scans and tiles (re-downloadable from the IIIF manifests in ocr_pipeline/mantal_volumes.json)
+data_sources/mantal/*/images/
+data_sources/mantal/*/crop/tiles/
+data_sources/mantal/vllm.log

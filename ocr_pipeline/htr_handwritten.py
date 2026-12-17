@@ -20,6 +20,7 @@ Usage:
       --out ../data_sources/svea_1792_mord/htr
   ... --limit 1                      # quick test
   ... --text-model Riksarkivet/swedish-lion-trocr-base-handwritten-token   # faster, less accurate
+  ... --one-page                     # column strips from mantal_crop.py
 """
 from __future__ import annotations
 
@@ -53,8 +54,18 @@ def box(node) -> list[int]:
     return [int(b.xmin), int(b.ymin), int(b.xmax), int(b.ymax)]
 
 
-def page_lines(page, read: dict) -> list[dict]:
-    """Lines in reading order: left page before right page, blocks top to bottom, lines top to bottom."""
+def page_lines(page, read: dict, one_page: bool = False) -> list[dict]:
+    """Lines in reading order: left page before right page, blocks top to bottom, lines top to bottom.
+    one_page: the image is a single column strip (mantalslängd tiles); lines are ordered top to bottom
+    across blocks, so a house number and the name beside it stay together."""
+    if one_page:
+        out = []
+        for n, r in enumerate(page.children):
+            for ln in r.children:
+                text, conf = read[id(ln)]
+                out.append({"side": "left", "region": n, "bbox": box(ln), "text": text, "conf": conf})
+        out.sort(key=lambda l: ((l["bbox"][1] + l["bbox"][3]) / 2, l["bbox"][0]))
+        return out
     mid = page.width / 2
     regions = []
     for r in page.children:
@@ -79,6 +90,8 @@ def main() -> int:
     ap.add_argument("--batch", type=int, default=16, help="Text lines per TrOCR batch")
     ap.add_argument("--device", default=None, help="cuda / cpu (default: cuda if available)")
     ap.add_argument("--fp32", action="store_true", help="Read lines in fp32 instead of bf16 (GPU only)")
+    ap.add_argument("--one-page", action="store_true",
+                    help="Images are single columns (e.g. mantal_crop.py tiles): no left/right page split")
     ap.add_argument("--text-model", default=TEXT_MODEL, help=f"Line reading model (default: {TEXT_MODEL})")
     args = ap.parse_args()
 
@@ -108,7 +121,7 @@ def main() -> int:
         read = {id(ln): res for ln, res in zip(lines, reader.read([ln.image for ln in lines]))}
         for pg in col:
             p = Path(pg.path)
-            ls = page_lines(pg, read)
+            ls = page_lines(pg, read, args.one_page)
             d = {"image": p.name, "width": pg.width, "height": pg.height,
                  "models": {"regions": REGION_MODEL, "lines": LINE_MODEL, "text": args.text_model},
                  "lines": ls}
@@ -122,8 +135,9 @@ def main() -> int:
             n_pages += 1
             n_lines += len(ls)
         el = time.time() - t0
+        eta = el / n_pages * (len(todo) - n_pages) / 60
         print(f"[{min(i + args.chunk, len(todo))}/{len(todo)}] {n_pages} scans, {n_lines} lines, "
-              f"{el / 60:.1f} min, {n_pages / max(el, 1) * 3600:.0f} scans/hour", flush=True)
+              f"{el / 60:.1f} min, {n_pages / max(el, 1) * 3600:.0f} scans/hour, ~{eta:.0f} min left", flush=True)
 
     el = time.time() - t0
     stats = {"pages": n_pages, "lines": n_lines, "seconds": round(el),
