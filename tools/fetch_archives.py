@@ -79,7 +79,8 @@ def download_pages_from_manifest(
     max_pages: int,
     target_width: int,
     prefix: str,
-    delay: float
+    delay: float,
+    start: int = 1,
 ) -> int:
     """Parse manifest and download individual page images pre-scaled."""
     sequences = manifest.get("sequences", [])
@@ -99,6 +100,8 @@ def download_pages_from_manifest(
     print(f"Found {len(canvases)} total pages in document. Starting download (Limit: {max_pages} pages)...")
 
     for idx, canvas in enumerate(canvases):
+        if idx + 1 < start:
+            continue
         if download_count >= max_pages:
             print(f"Reached request limit of {max_pages} pages. Stopping.")
             break
@@ -336,6 +339,12 @@ def main() -> int:
         help="Prefix filename for manifest page downloads (default: archive_doc)",
     )
     parser.add_argument(
+        "--start",
+        type=int,
+        default=1,
+        help="First manifest page to download, counted from 1 (default: 1)",
+    )
+    parser.add_argument(
         "--delay",
         type=float,
         default=1.0,
@@ -376,7 +385,8 @@ def main() -> int:
             max_pages=args.max_results,
             target_width=args.width,
             prefix=args.prefix,
-            delay=args.delay
+            delay=args.delay,
+            start=args.start,
         )
         print(f"\nDone! Successfully saved {downloaded} page(s) to {images_dir}.")
 

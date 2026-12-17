@@ -62,3 +62,28 @@ locally, without any model:
 It keeps the untouched records as `records_raw.json`, and flags notices that span a rule with
 `metadata.spans_separator > 0` (probably two items joined; check before use). New runs mark
 line kinds in stage 1 and treat rules as notice boundaries in stage 2.
+
+## Handwritten records (`htr_handwritten.py`)
+
+For handwritten sources such as court protocols. Same idea as stage 1, but with Riksarkivet's handwriting models:
+`yolo26s-handwritten-regions-2`, `yolo26s-handwritten-lines-within-regions-2` and `swedish-lion-trocr-large-handwritten-char`
+(Swedish hands, 1600–1900). Two-page spreads are read left page first, then right.
+
+Pilot: Svea hovrätt, protocols in the case of the murder of Gustav III, SE/RA/420422/01/A I d/11 (17 Mar – 14 Apr 1792), images 6–25.
+
+```bash
+python3 tools/fetch_archives.py --manifest 'https://lbiiif.riksarkivet.se/arkis!R0002231/manifest' \
+    --output-dir data_sources/svea_1792_mord/images --prefix R0002231 --start 6 --max-results 20 --width 3000
+cd ocr_pipeline
+.venv-ocr/bin/python htr_handwritten.py --images ../data_sources/svea_1792_mord/images --out ../data_sources/svea_1792_mord/htr
+```
+
+On a 16-thread CPU this reads about 19 spreads an hour (about 55 lines each). For a faster but less accurate run, add
+`--text-model Riksarkivet/swedish-lion-trocr-base-handwritten-token`.
+
+To compare with Gemini (needs `GEMINI_API_KEY` with credits):
+
+```bash
+.venv-ocr/bin/python -I gemini_handwritten.py --images ../data_sources/svea_1792_mord/images --out ../data_sources/svea_1792_mord/gemini
+python3 -I compare_handwritten.py --open ../data_sources/svea_1792_mord/htr/text --gemini ../data_sources/svea_1792_mord/gemini/text
+```
