@@ -129,7 +129,8 @@ def session_date(text: str, year: int) -> str | None:
     day = int(m.group(1))
     if not month or not 1 <= day <= 31:
         return None
-    return f"{int(m.group(3) or year):04d}-{month:02d}-{day:02d}"
+    # A volume covers one year; a different year in a header is a misreading ("1722" for 1792).
+    return f"{year:04d}-{month:02d}-{day:02d}"
 
 
 def load_volume(pages_dir: Path, year: int) -> list[dict]:
