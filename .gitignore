@@ -47,3 +47,6 @@ data_sources/court/vllm.log
 data_sources/mantal/*/images/
 data_sources/mantal/*/crop/tiles/
 data_sources/mantal/vllm.log
+
+# People network: intermediate export (tools/build_people_network.py -> layout_people_network.mjs)
+public/network/people.raw.json

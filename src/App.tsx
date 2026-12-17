@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { ChevronLeft, Network, Newspaper } from 'lucide-react'
 
 import { NexusMindmap } from './components/NexusMindmap'
@@ -18,6 +18,11 @@ import {
   toForceGraphData,
   toMapNexusGraph,
 } from './lib/nexusPoc'
+
+/** Loaded only when opened: keeps sigma and graphology out of the dashboard's bundle. */
+const PeopleNetwork = lazy(() => import('./components/PeopleNetwork'))
+
+const isNetworkHash = () => window.location.hash.startsWith('#network')
 
 type MasterNode = {
   id: string
@@ -123,6 +128,13 @@ function App() {
   const [mindmapOpen, setMindmapOpen] = useState(true)
   const [noticesOpen, setNoticesOpen] = useState(true)
   const focusTokenRef = useRef(0)
+  const [networkOpen, setNetworkOpen] = useState(isNetworkHash)
+
+  useEffect(() => {
+    const onHash = () => setNetworkOpen(isNetworkHash())
+    window.addEventListener('hashchange', onHash)
+    return () => window.removeEventListener('hashchange', onHash)
+  }, [])
   const lastRawRef = useRef<string | null>(null)
 
   useEffect(() => {
@@ -221,6 +233,20 @@ function App() {
     return { gridTemplateColumns: cols.join(' ') }
   }, [mindmapOpen, noticesOpen])
 
+  if (networkOpen) {
+    return (
+      <Suspense
+        fallback={
+          <div className="flex h-dvh items-center justify-center bg-[#09080b] font-[family-name:var(--font-nexus-mono)] text-sm text-stone-500">
+            Loading people network…
+          </div>
+        }
+      >
+        <PeopleNetwork onClose={() => (window.location.hash = '')} />
+      </Suspense>
+    )
+  }
+
   if (loadState === 'loading') {
     return (
       <div className="flex h-dvh items-center justify-center bg-[#09080b] text-stone-400">
@@ -252,6 +278,7 @@ function App() {
           activeCategories={activeCategories}
           onToggleCategory={toggleCategory}
           onClearCategories={clearCategories}
+          onOpenNetwork={() => (window.location.hash = 'network')}
         />
 
         <div

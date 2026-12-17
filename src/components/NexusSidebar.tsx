@@ -1,4 +1,4 @@
-import { Layers } from 'lucide-react'
+import { Layers, Share2 } from 'lucide-react'
 
 import { NEXUS_CATEGORIES, type CategoryId } from '../lib/nexusCategories'
 
@@ -8,6 +8,8 @@ type NexusSidebarProps = {
   activeCategories: Set<CategoryId>
   onToggleCategory: (category: CategoryId) => void
   onClearCategories: () => void
+  /** Open the full-screen People network view. */
+  onOpenNetwork?: () => void
 }
 
 export function NexusSidebar({
@@ -15,6 +17,7 @@ export function NexusSidebar({
   activeCategories,
   onToggleCategory,
   onClearCategories,
+  onOpenNetwork,
 }: NexusSidebarProps) {
   const filtering = activeCategories.size > 0
   const visible = NEXUS_CATEGORIES.filter((c) => (categoryCounts[c.id] ?? 0) > 0)
@@ -31,6 +34,16 @@ export function NexusSidebar({
         <p className="mt-1 font-[family-name:var(--font-nexus-mono)] text-[8px] uppercase leading-tight tracking-[0.16em] text-violet-300/65">
           Gamla Stan archive
         </p>
+        {onOpenNetwork && (
+          <button
+            type="button"
+            onClick={onOpenNetwork}
+            className="mt-2.5 flex w-full items-center gap-2 rounded border border-violet-900/40 bg-violet-950/25 px-2 py-1.5 text-left font-[family-name:var(--font-nexus-mono)] text-[10px] text-violet-200/90 transition-colors hover:bg-violet-900/35"
+          >
+            <Share2 className="size-3.5 shrink-0" aria-hidden />
+            People network
+          </button>
+        )}
       </header>
 
       <div className="flex min-h-0 flex-1 flex-col gap-3 px-2.5 py-3">
