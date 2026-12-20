@@ -127,6 +127,7 @@ def split_names(name):
 GIVEN_NAMES = {spelling_key(t) for t in """carl karl johan jan jean anders andreas pehr per peter petter
     nils lars lorens olof olaf erik eric gustaf gustav jacob jakob magnus fredrik adolf axel hans
     henrik mathias mats isak abraham daniel samuel david christian kristian christopher michael
+    casten carsten karsten
     mikael jonas sven bengt göran jöran georg niclas claes klas måns ludvig wilhelm abraham
     anna maria brita brigitta christina kristina catharina katarina stina greta margareta sara
     lisa elisabeth elsa kerstin ingrid hedvig ulrika ulrica lovisa sofia sophia charlotta
@@ -176,16 +177,85 @@ INSTITUTION_ENDINGS = tuple(spelling_key(t) for t in """tryckeriet kontoret coll
 MAJESTY = {spelling_key(t) for t in "maj:t maj:ts majt majts majestät majestet".split()}
 
 
+# More titles, honorifics and occupations written before names, including English ones the
+# structuring model sometimes uses ("Count Ribbing", "Lord Hood").
+MORE_TITLES = {spelling_key(t) for t in """count countess lord lady sir king queen prince princess duke
+    captain colonel lieutenant mr mrs miss
+    högvälborne högwälborne välborne wälborne välbördig ädle hederlige hedervärde förnäme
+    mademoiselle magister mag prins prinsen furst fursten hertig hertigen höghet biskop biskopen
+    ministern ministre marskalken commendeuren kommendören commendören cornetten kornetten
+    fändricken fänriken skepparen studenten copisten kopisten cancellisten kancellisten
+    kammereraren handelsmannen handelsmännen sadelmakaren boktryckaren tracteuren fabriqueuren
+    victualiehandlaren advocat advokat advocaten bruks patron patron patronen hof grefvarne
+    grefwarne broder brodren mästaren mäster revisions landshöfdingen landshöfding höfdingen
+    öfverståthållaren öfwerståthållaren ståthållaren""".split()}
+ALL_TITLES = TITLES | MORE_TITLES
+
+# Typical endings of occupations in the definite form: Sadelmakaren, Tracteuren, Cancellisten,
+# Handelsmannen. Surnames rarely end this way, and a title is only stripped before another word.
+OCCUPATION_ENDINGS = tuple(spelling_key(t) for t in "aren euren ören isten mannen männen".split())
+
+# Church service words written after a preacher's name ("Waldius Aftonsången", "Broström Högmäßan").
+SERVICE_WORDS = {spelling_key(t) for t in """aftonsången aftonsangen högmässan högmäßan ottesången
+    middagspredikan dito ditto dites dttes""".split()}
+
+
+def edit_distance(a, b, limit=2):
+    """Levenshtein distance, stopping early once it is over the limit."""
+    if abs(len(a) - len(b)) > limit:
+        return limit + 1
+    prev = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        cur = [i]
+        for j, cb in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
+        if min(cur) > limit:
+            return limit + 1
+        prev = cur
+    return prev[-1]
+
+
+# Long titles, for catching misread ones ("Brefwen" for Grefwen, "Sapitainen" for Capitainen).
+_LONG_TITLES = sorted(t for t in ALL_TITLES if len(t) >= 6 and " " not in t)
+
+
+def is_title(word):
+    """A word that is a title, honorific or occupation (folded spelling), also when misread by a
+    letter or two, or a compound ending in one ("General-Majoren", "Öfwerste=Lieutenanten")."""
+    k = spelling_key(word)
+    if not k:
+        return False
+    # Written together: "ÖfwersteLieutenant", "LandsHöfdingen", "KammarJunkaren".
+    parts = re.split(r"(?<=[a-zåäöß])(?=[A-ZÅÄÖ])", word)
+    if len(parts) > 1 and is_title(parts[-1]):
+        return True
+    if " " in k:  # "General-Majoren" folds to "general maioren"
+        return is_title(k.split()[-1]) or all(p in ALL_TITLES for p in k.split())
+    if k in ALL_TITLES or k in MAJESTY:
+        return True
+    if k in GIVEN_NAMES:
+        return False
+    if len(k) >= 7 and k.endswith(OCCUPATION_ENDINGS):
+        return True
+    if len(k) >= 6:
+        limit = 2 if len(k) >= 8 else 1
+        return any(edit_distance(k, t, limit) <= limit for t in _LONG_TITLES if abs(len(t) - len(k)) <= limit)
+    return False
+
+
 def strip_titles(name):
     """Split leading titles off a name, keeping the original spelling: ("Herr Borgmästaren",
-    "Fagerström"). "Hans" counts as a title only before another title (it is also a first name)."""
+    "Fagerström"). "Hans" counts as a title only before another title (it is also a first name).
+    Church service words after the name are dropped too."""
     tokens = name.split()
+    while len(tokens) > 1 and spelling_key(tokens[-1]) in SERVICE_WORDS:
+        tokens = tokens[:-1]
     i = 0
     while len(tokens) - i > 1:
         k = spelling_key(tokens[i])
-        nxt = spelling_key(tokens[i + 1])
+        nxt = tokens[i + 1]
         role_word = k in ROLES and k not in {"och", "af"} and k not in GIVEN_NAMES  # "Carl Axel ..."
-        if k in TITLES or role_word or k in MAJESTY or (k == "hans" and (nxt in TITLES or nxt in ROLES or nxt in MAJESTY)):
+        if is_title(tokens[i]) or role_word or (k == "hans" and (is_title(nxt) or spelling_key(nxt) in ROLES)):
             i += 1
         else:
             break
