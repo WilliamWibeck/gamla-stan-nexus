@@ -84,6 +84,7 @@ TITLES = TITLES_F | {spelling_key(t) for t in """herr hr h:r mr m:r monsieur mon
     corporalen soldat soldaten gardes gardessoldaten adjutanten adjutant commissarien
     kommissarien inspectoren inspector politie politiemästaren pastor kyrkoherden prosten
     vice presidenten president riksdrotten tjenaren drängen sal salig s:l framl
+    capitaine kapitaine kaptain kapitain kavitginen konungamördaren konungamordaren
     herrar herrarne assessorerna assessorer hofrättsrådet hofrättsrådern chevalier""".split()}
 
 
@@ -285,6 +286,8 @@ class Registry:
         self.keyfn = keyfn
         self.labelfn = labelfn or (lambda name, k: name)
         self.people = people  # strip titles before alias lookup, map kings, queens and offices
+        # People aliases also match in folded spelling, so one line covers "Anckarström"/"Ankarström".
+        self.folded_aliases = {spelling_key(k): v for k, v in aliases.items()} if people else {}
         self.variants = defaultdict(Counter)  # key -> spellings seen (observe), most common is shown
         self.sources = defaultdict(set)       # key -> source/... tags of linked records
         self.display = {}            # key -> spelling shown
@@ -306,6 +309,8 @@ class Registry:
             if key(rest) in self.aliases:
                 return self.aliases[key(rest)] or None
             word = spelling_key(rest)
+            if word in self.folded_aliases:
+                return self.folded_aliases[word] or None
             who = royal(word, date, court) or OFFICES.get(word)
             if who:
                 return who

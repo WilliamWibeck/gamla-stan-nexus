@@ -100,3 +100,93 @@ export function sourceColor(mask: number): string {
   if (mask & (mask - 1)) return MULTI_SOURCE
   return SOURCE_COLORS[Math.log2(mask)] ?? OTHER_CLUSTER
 }
+
+/** Search index: each person's label and spellings, folded, for substring search. */
+export function buildSearchIndex(data: NetworkData): string[] {
+  return data.label.map((l, i) => [foldName(l), ...data.spellings[i].map(foldName)].join(' | '))
+}
+
+/** Up to `limit` people matching a query in any spelling, most mentioned first. */
+export function searchPeople(data: NetworkData, index: string[], query: string, limit = 12): number[] {
+  const q = foldName(query)
+  if (q.length < 2) return []
+  const hits: number[] = []
+  for (let i = 0; i < data.n; i++) if (index[i].includes(q)) hits.push(i)
+  return hits.sort((a, b) => data.mentions[b] - data.mentions[a]).slice(0, limit)
+}
+
+/** Per person: their links as neighbour → [strength × 1000, shared records]. */
+export type Links = Map<number, [number, number]>[]
+
+export function buildLinks(data: NetworkData): Links {
+  const links: Links = Array.from({ length: data.n }, () => new Map())
+  const e = data.edges
+  for (let k = 0; k < e.length; k += 4) {
+    links[e[k]].set(e[k + 1], [e[k + 2], e[k + 3]])
+    links[e[k + 1]].set(e[k], [e[k + 2], e[k + 3]])
+  }
+  return links
+}
+
+export type SharedPerson = { id: number; a: [number, number]; b: [number, number] }
+
+/** People linked to both a and b, strongest first (by the weaker of the two links, so someone
+ * tied closely to both ranks above someone tied closely to one and loosely to the other). */
+export function sharedPeople(links: Links, a: number, b: number): SharedPerson[] {
+  const out: SharedPerson[] = []
+  const [small, large] = links[a].size <= links[b].size ? [a, b] : [b, a]
+  for (const [id] of links[small]) {
+    if (id === a || id === b || !links[large].has(id)) continue
+    out.push({ id, a: links[a].get(id)!, b: links[b].get(id)! })
+  }
+  return out.sort(
+    (x, y) => Math.min(y.a[0], y.b[0]) - Math.min(x.a[0], x.b[0]) || y.a[0] + y.b[0] - (x.a[0] + x.b[0]),
+  )
+}
+
+/**
+ * The strongest shortest chains from a to b: breadth-first distances from both ends, then every
+ * shortest path (capped) scored by its weakest link. Empty if they are not connected within maxHops.
+ */
+export function shortestPaths(links: Links, a: number, b: number, count = 3, maxHops = 6): number[][] {
+  const bfs = (start: number) => {
+    const dist = new Map<number, number>([[start, 0]])
+    let frontier = [start]
+    for (let d = 1; d <= maxHops && frontier.length; d++) {
+      const next: number[] = []
+      for (const u of frontier)
+        for (const [v] of links[u])
+          if (!dist.has(v)) {
+            dist.set(v, d)
+            next.push(v)
+          }
+      frontier = next
+    }
+    return dist
+  }
+  const fromA = bfs(a)
+  const total = fromA.get(b)
+  if (total === undefined) return []
+  const fromB = bfs(b)
+  const paths: { path: number[]; score: number }[] = []
+  const walk = (path: number[], score: number) => {
+    if (paths.length >= 2000) return
+    const u = path[path.length - 1]
+    if (u === b) {
+      paths.push({ path: [...path], score })
+      return
+    }
+    const d = path.length // distance of the next node from a
+    for (const [v, [s]] of links[u])
+      if (fromA.get(v) === d && fromB.get(v) === total - d) {
+        path.push(v)
+        walk(path, Math.min(score, s))
+        path.pop()
+      }
+  }
+  walk([a], Infinity)
+  return paths
+    .sort((x, y) => y.score - x.score)
+    .slice(0, count)
+    .map((p) => p.path)
+}

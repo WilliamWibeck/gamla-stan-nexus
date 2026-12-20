@@ -2,16 +2,21 @@ import Graph from 'graphology'
 import Sigma from 'sigma'
 import type { NodeHoverDrawingFunction } from 'sigma/rendering'
 import type { EdgeDisplayData, NodeDisplayData } from 'sigma/types'
-import { ArrowLeft, ChevronDown, ChevronRight, ExternalLink, Search, X } from 'lucide-react'
+import { ArrowLeft, ChevronDown, ChevronRight, ExternalLink, GitCompareArrows, Search, X } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
+import { ConnectionPanel, PERSON_A, PERSON_B } from './ConnectionPanel'
 import {
   CLUSTER_COLORS,
   DIM_NODE,
   OTHER_CLUSTER,
-  foldName,
+  buildLinks,
+  buildSearchIndex,
   loadNetwork,
   loadRecords,
+  searchPeople,
+  sharedPeople,
+  shortestPaths,
   sourceColor,
   type Neighbour,
   type NetworkData,
@@ -27,7 +32,16 @@ import {
 
 type ColorMode = 'cluster' | 'source'
 
+/** Two people being compared: who is drawn, and which links between them. */
+type Pair = { a: number; b: number; nodes: Set<number>; pathEdges: Set<string> }
+
+/** How many of the people linked to both are drawn and labelled in the graph. */
+const PAIR_SHARED_SHOWN = 30
+
+const edgeKey = (i: number, j: number) => (i < j ? `${i}-${j}` : `${j}-${i}`)
+
 type View = {
+  pair: Pair | null
   selected: number | null
   hovered: number | null
   neighbours: Set<number>
@@ -84,6 +98,7 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
   const sigmaRef = useRef<Sigma | null>(null)
   const graphRef = useRef<Graph | null>(null)
   const viewRef = useRef<View>({
+    pair: null,
     selected: null,
     hovered: null,
     neighbours: new Set(),
@@ -96,6 +111,7 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
   const [data, setData] = useState<NetworkData | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [selected, setSelected] = useState<number | null>(null)
+  const [pairWith, setPairWith] = useState<number | null>(null)
   const [sources, setSources] = useState(0)
   const [multiOnly, setMultiOnly] = useState(false)
   const [strengthStep, setStrengthStep] = useState(0)
@@ -155,6 +171,13 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
       nodeReducer: (node, attrs) => {
         const i = Number(node)
         const res: Partial<NodeDisplayData> = { ...attrs, color: nodeColor(i) }
+        const pair = view.pair
+        if (pair) {
+          if (i === pair.a || i === pair.b)
+            return { ...res, color: i === pair.a ? PERSON_A : PERSON_B, highlighted: true, forceLabel: true, zIndex: 3 }
+          if (pair.nodes.has(i)) return { ...res, forceLabel: true, zIndex: 1 }
+          return { ...res, color: DIM_NODE, label: '', zIndex: 0 }
+        }
         if (!visible(i)) return { ...res, hidden: true }
         const focus = view.selected ?? view.hovered
         if (focus !== null) {
@@ -169,6 +192,16 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
         const [a, b] = graph.extremities(edge)
         const ia = Number(a)
         const ib = Number(b)
+        const pair = view.pair
+        if (pair) {
+          if ((ia === pair.a && ib === pair.b) || (ia === pair.b && ib === pair.a))
+            return { ...res, color: '#fafaf9', size: 4, zIndex: 2 }
+          const onPath = pair.pathEdges.has(edgeKey(ia, ib))
+          const touches = ia === pair.a || ia === pair.b || ib === pair.a || ib === pair.b
+          if (!onPath && !(touches && pair.nodes.has(ia) && pair.nodes.has(ib))) return { ...res, hidden: true }
+          const s = Math.min(1, (attrs.strength as number) / 1000)
+          return { ...res, color: focusEdgeColor(s), size: onPath ? 2.5 : 0.6 + 2 * s, zIndex: 1 }
+        }
         if ((attrs.strength as number) < view.minStrength || !visible(ia) || !visible(ib)) return { ...res, hidden: true }
         const focus = view.selected ?? view.hovered
         if (focus !== null) {
@@ -186,19 +219,33 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
       view.neighbours = id === null ? new Set() : new Set(graph.neighbors(String(id)).map(Number))
     }
     sigma.on('enterNode', ({ node }) => {
+      if (view.pair) return
       view.hovered = Number(node)
       if (view.selected === null) setFocusNeighbours(view.hovered)
       containerRef.current?.style.setProperty('cursor', 'pointer')
       sigma.refresh({ schedule: true })
     })
     sigma.on('leaveNode', () => {
+      if (view.pair) return
       view.hovered = null
       if (view.selected === null) setFocusNeighbours(null)
       containerRef.current?.style.removeProperty('cursor')
       sigma.refresh({ schedule: true })
     })
-    sigma.on('clickNode', ({ node }) => setSelected(Number(node)))
-    sigma.on('clickStage', () => setSelected(null))
+    sigma.on('clickNode', ({ node, event }) => {
+      const id = Number(node)
+      // Shift-click a second person to see how the selected one is connected to them.
+      if (event.original.shiftKey && view.selected !== null && id !== view.selected) {
+        setPairWith(id)
+        return
+      }
+      setPairWith(null)
+      setSelected(id)
+    })
+    sigma.on('clickStage', () => {
+      setPairWith(null)
+      setSelected(null)
+    })
 
     return () => {
       sigma.kill()
@@ -207,10 +254,35 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
     }
   }, [data])
 
+  const links = useMemo(() => (data ? buildLinks(data) : []), [data])
+  const pairA = pairWith !== null ? selected : null
+  const pairShared = useMemo(
+    () => (pairA !== null && pairWith !== null ? sharedPeople(links, pairA, pairWith) : []),
+    [links, pairA, pairWith],
+  )
+  const pairPaths = useMemo(
+    () => (pairA !== null && pairWith !== null && !links[pairA].has(pairWith) ? shortestPaths(links, pairA, pairWith) : []),
+    [links, pairA, pairWith],
+  )
+  const pair = useMemo<Pair | null>(() => {
+    if (pairA === null || pairWith === null) return null
+    const nodes = new Set<number>([pairA, pairWith])
+    const pathEdges = new Set<string>()
+    for (const p of pairPaths)
+      p.forEach((id, i) => {
+        nodes.add(id)
+        if (i > 0) pathEdges.add(edgeKey(p[i - 1], id))
+      })
+    for (const s of pairShared.slice(0, PAIR_SHARED_SHOWN)) nodes.add(s.id)
+    return { a: pairA, b: pairWith, nodes, pathEdges }
+  }, [pairA, pairWith, pairShared, pairPaths])
+
   // Push React state into the reducers' view and redraw.
   useEffect(() => {
     const view = viewRef.current
     const graph = graphRef.current
+    view.pair = pair
+    view.hovered = pair ? null : view.hovered
     view.selected = selected
     view.neighbours = selected === null || !graph ? new Set() : new Set(graph.neighbors(String(selected)).map(Number))
     view.sources = sources
@@ -219,12 +291,26 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
     view.colorMode = colorMode
     // Synchronous, so the camera effect below reads positions sigma has already normalised.
     sigmaRef.current?.refresh()
-  }, [selected, sources, multiOnly, strengthStep, colorMode, data])
+  }, [selected, pair, sources, multiOnly, strengthStep, colorMode, data])
+
+  // Frame both people of a connection.
+  useEffect(() => {
+    const sigma = sigmaRef.current
+    if (!sigma || pairA === null || pairWith === null) return
+    const da = sigma.getNodeDisplayData(String(pairA))
+    const db = sigma.getNodeDisplayData(String(pairWith))
+    if (!da || !db) return
+    const spread = Math.max(Math.abs(da.x - db.x), Math.abs(da.y - db.y))
+    void sigma.getCamera().animate(
+      { x: (da.x + db.x) / 2, y: (da.y + db.y) / 2, ratio: Math.min(1.2, Math.max(0.08, spread * 1.6)) },
+      { duration: 450 },
+    )
+  }, [pairA, pairWith])
 
   // Move the camera to a newly selected person.
   useEffect(() => {
     const sigma = sigmaRef.current
-    if (!sigma || selected === null) return
+    if (!sigma || selected === null || viewRef.current.pair) return
     const d = sigma.getNodeDisplayData(String(selected))
     if (!d) return
     const camera = sigma.getCamera()
@@ -233,23 +319,18 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setSelected(null)
+      if (e.key !== 'Escape') return
+      // First leave a connection, then the selection.
+      if (viewRef.current.pair) setPairWith(null)
+      else setSelected(null)
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
   }, [])
 
-  const searchIndex = useMemo(
-    () => (data ? data.label.map((l, i) => [foldName(l), ...data.spellings[i].map(foldName)].join(' | ')) : []),
-    [data],
-  )
-  const results = useMemo(() => {
-    const q = foldName(query)
-    if (!data || q.length < 2) return []
-    const hits: number[] = []
-    for (let i = 0; i < data.n; i++) if (searchIndex[i].includes(q)) hits.push(i)
-    return hits.sort((a, b) => data.mentions[b] - data.mentions[a]).slice(0, 12)
-  }, [query, data, searchIndex])
+  const searchIndex = useMemo(() => (data ? buildSearchIndex(data) : []), [data])
+  const results = useMemo(() => (data ? searchPeople(data, searchIndex, query) : []), [query, data, searchIndex])
+  const search = useCallback((q: string) => (data ? searchPeople(data, searchIndex, q, 8) : []), [data, searchIndex])
 
   // Links per person, from the flat edge list (index of each edge's first number).
   const adjacency = useMemo(() => {
@@ -271,6 +352,7 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
   }, [data, adjacency, selected])
 
   const select = useCallback((id: number) => {
+    setPairWith(null)
     setSelected(id)
     setQuery('')
   }, [])
@@ -302,7 +384,9 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
         )}
         {data && (
           <div className={`pointer-events-none absolute bottom-3 left-3 text-[10px] text-stone-500 ${mono}`}>
-            {visibleCount.toLocaleString()} people · scroll to zoom · click a person · Esc to clear
+            {pair
+              ? 'connection · Esc to go back to the person'
+              : `${visibleCount.toLocaleString()} people · scroll to zoom · click a person · shift-click a second to connect · Esc to clear`}
           </div>
         )}
       </div>
@@ -426,14 +510,39 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
         )}
 
         <div className="min-h-0 flex-1 overflow-y-auto custom-scrollbar">
-          {data && selected !== null ? (
-            <PersonPanel key={selected} data={data} id={selected} neighbours={neighbours} onSelect={select} />
+          {data && pair ? (
+            <ConnectionPanel
+              key={`${pair.a}-${pair.b}`}
+              data={data}
+              links={links}
+              a={pair.a}
+              b={pair.b}
+              shared={pairShared}
+              paths={pairPaths}
+              onSelect={select}
+              onSwap={() => {
+                setSelected(pair.b)
+                setPairWith(pair.a)
+              }}
+              onClose={() => setPairWith(null)}
+            />
+          ) : data && selected !== null ? (
+            <PersonPanel
+              key={selected}
+              data={data}
+              id={selected}
+              neighbours={neighbours}
+              onSelect={select}
+              onConnect={setPairWith}
+              search={search}
+            />
           ) : (
             data && (
               <p className={`px-3 py-4 text-xs leading-relaxed text-stone-500`}>
                 {data.n.toLocaleString()} people from {data.sources.join(' and ')}, linked when the same notice or court
                 entry names them. Clusters are groups often named together. Search or click a person to see who they
-                are linked to and the records behind it.
+                are linked to and the records behind it, then use “Connect to…” (or shift-click a second person) to
+                see how two people are connected.
               </p>
             )
           )}
@@ -448,11 +557,15 @@ function PersonPanel({
   id,
   neighbours,
   onSelect,
+  onConnect,
+  search,
 }: {
   data: NetworkData
   id: number
   neighbours: Neighbour[]
   onSelect: (id: number) => void
+  onConnect: (id: number) => void
+  search: (q: string) => number[]
 }) {
   // Remounted per person (key), so the state below starts empty for each one.
   const [records, setRecords] = useState<PersonRecord[] | null>(null)
@@ -504,6 +617,7 @@ function PersonPanel({
         {data.spellings[id].length > 0 && (
           <p className="mt-1 text-xs text-stone-500">Also written: {data.spellings[id].join(', ')}</p>
         )}
+        <ConnectTo id={id} data={data} onConnect={onConnect} search={search} />
       </section>
 
       <section>
@@ -574,6 +688,51 @@ function PersonPanel({
           records.map((r) => <RecordItem key={r.r} r={r} sources={data.sources} />)
         )}
       </section>
+    </div>
+  )
+}
+
+/** "Connect to…": pick a second person to see how this one is connected to them. */
+function ConnectTo({
+  id,
+  data,
+  onConnect,
+  search,
+}: {
+  id: number
+  data: NetworkData
+  onConnect: (id: number) => void
+  search: (q: string) => number[]
+}) {
+  const [q, setQ] = useState('')
+  const hits = useMemo(() => search(q).filter((i) => i !== id), [search, q, id])
+  return (
+    <div className="mt-3">
+      <label className="relative block">
+        <GitCompareArrows className="absolute left-2 top-1/2 size-3.5 -translate-y-1/2 text-stone-500" aria-hidden />
+        <input
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder="Connect to… (how are they linked?)"
+          className="w-full rounded border border-stone-800 bg-stone-950/70 py-1.5 pl-7 pr-2 text-sm text-stone-100 placeholder:text-stone-600 focus:border-amber-600/60 focus:outline-none"
+        />
+      </label>
+      {hits.length > 0 && (
+        <ul className="mt-1 max-h-52 overflow-y-auto rounded border border-stone-800 bg-stone-950/90 custom-scrollbar">
+          {hits.map((i) => (
+            <li key={i}>
+              <button
+                type="button"
+                onClick={() => onConnect(i)}
+                className="flex w-full items-baseline justify-between gap-2 px-2 py-1 text-left text-sm hover:bg-stone-800/60"
+              >
+                <span className="truncate">{data.label[i]}</span>
+                <span className={`${mono} shrink-0 text-[10px] text-stone-500`}>{data.mentions[i]}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   )
 }
