@@ -83,28 +83,169 @@ TITLES = TITLES_F | {spelling_key(t) for t in """herr hr h:r mr m:r monsieur mon
     kammarherre kammarherren kammarherrn hofjunkaren hofjunkare sergeant sergeanten korporal
     corporalen soldat soldaten gardes gardessoldaten adjutanten adjutant commissarien
     kommissarien inspectoren inspector politie politiemästaren pastor kyrkoherden prosten
-    vice presidenten president riksdrotten tjenaren drängen sal salig s:l framl""".split()}
+    vice presidenten president riksdrotten tjenaren drängen sal salig s:l framl
+    herrar herrarne assessorerna assessorer hofrättsrådet hofrättsrådern chevalier""".split()}
 
 
 # Roles that stand for an unnamed person ("Actor" = the prosecutor, "pigan"). A name made only of
 # these and titles is not a person node: it would link every record that mentions such a role.
 ROLES = {spelling_key(t) for t in """piga pigor pigan dräng drängen gosse gossen lärgossen gesäll
-    gesällen betjänt betjänten lakej lakejen kusk kusken läkare amma vaktmästare vaktmästaren
-    och af""".split()}
+    gesällen betjänt betjänten betienten lakej lakejen kusk kusken läkare amma vaktmästare vaktmästaren
+    och af
+    ägaren ägarinnan egaren undertecknad underteknad undertecknade åklagaren klaganden käranden
+    svaranden vittnet vittnen vittnena fången fångarne arrestanten mördaren gerningsmannen
+    gärningsmannen brottslingen tjufven tjuven kunden köparen säljaren hyresgästen värden värdinnan
+    konungen konung kungen drottningen kronprinsen prinsen prinsessan hertigen hertiginnan
+    herrn herren frun fruen hustrun mannen man qvinnan kvinnan karl karlen gubben gumman
+    sonen son dottern dotter fadren fadern modren modern brodren brodern systern barnet barnen
+    flickan pojken ynglingen enkan änkan fruentimret fruntimret personen officer officeren
+    huspiga barnpiga kammarpiga jungfrun mamsellen sal salig okänd okände ung unga gamla gamle
+    blinda blinde fattig fattiga
+    excellence excellens majestät maj""".split()}
+
+# Pronouns, articles and small words: a "name" containing one is a phrase ("min hustru",
+# "en Huspiga", "Herrn i Huset") or a misread line ("horn sig jemwäl instält").
+FUNCTION_WORDS = {spelling_key(t) for t in """min mitt mina din ditt hennes dess deras sin sitt sina
+    vår vårt hon han den det de en ett som sig i på til till med vid utan efter före om ock och
+    eller at att är var hade har ej icke ingen intet""".split()}
+
+# Name particles that look like small words ("de" = they): "Chevalier de Florian", "von Essen".
+PARTICLES = {spelling_key(t) for t in "de du la le von van af di da del della des".split()}
+
+
+def split_names(name):
+    """"Assessorerna Sebenius och Levin" -> ["Assessorerna Sebenius", "Levin"]: one string naming
+    two people. Parts that are only titles ("Herr Baron och General Majoren") drop out later."""
+    if not isinstance(name, str):
+        return [name]
+    parts = [p.strip() for p in re.split(r"\s+(?:och|&)\s+", name) if p.strip()]
+    return parts or [name]
+
+
+# Given names that also appear alone ("Carl", "Anna"); alone they would merge different people.
+GIVEN_NAMES = {spelling_key(t) for t in """carl karl johan jan jean anders andreas pehr per peter petter
+    nils lars lorens olof olaf erik eric gustaf gustav jacob jakob magnus fredrik adolf axel hans
+    henrik mathias mats isak abraham daniel samuel david christian kristian christopher michael
+    mikael jonas sven bengt göran jöran georg niclas claes klas måns ludvig wilhelm abraham
+    anna maria brita brigitta christina kristina catharina katarina stina greta margareta sara
+    lisa elisabeth elsa kerstin ingrid hedvig ulrika ulrica lovisa sofia sophia charlotta
+    johanna helena lena karin cajsa kajsa beata eva magdalena juliana gertrud märta""".split()}
+
+# "Konungen" and "Drottningen" name real people: whoever reigned on the record's date. Matched
+# after leading titles are stripped, so "Hans Maj:t Konungen" and "Vice Konungen" are covered too.
+KING_WORDS = {spelling_key(t) for t in "konungen konung kungen".split()}
+QUEEN_WORDS = {spelling_key(t) for t in "drottningen drottning".split()}
+KINGS = [("1751-03-25", "Adolf Fredrik"), ("1771-02-12", "Gustav III"),
+         ("1792-03-29", "Gustav IV Adolf"), ("1809-03-29", "Karl XIII"), ("1818-02-05", "Karl XIV Johan")]
+QUEENS = [("1751-03-25", "Lovisa Ulrika"), ("1771-02-12", "Sofia Magdalena"),
+          ("1797-10-31", "Fredrika av Baden"), ("1809-03-29", "Hedvig Elisabet Charlotta")]
+# The 1792 court volumes are the trial over Gustav III's murder: "Konungen" there is the late
+# king even after he died on 29 March.
+TRIAL_OF_GUSTAV_III = ("1792-03-16", "1792-12-31")
+
+
+def royal(word, date=None, court=False):
+    """The king or queen a bare "Konungen"/"Drottningen" refers to on that date (default 1792)."""
+    date = date or "1792-03-01"
+    if word in KING_WORDS:
+        if court and TRIAL_OF_GUSTAV_III[0] <= date <= TRIAL_OF_GUSTAV_III[1]:
+            return "Gustav III"
+        table = KINGS
+    elif word in QUEEN_WORDS:
+        table = QUEENS
+    else:
+        return None
+    current = None
+    for start, who in table:
+        if date >= start:
+            current = who
+    return current
+
+
+# Office holders named only by their office in the 1792 sources.
+OFFICES = {spelling_key("riksdrotset"): "Carl Axel Wachtmeister",
+           spelling_key("riksdrotsen"): "Carl Axel Wachtmeister"}
+
+# Institutions named where a person would be ("Kongl. Ordens-Tryckeriet", "Stads-Kontoret").
+INSTITUTION_ENDINGS = tuple(spelling_key(t) for t in """tryckeriet kontoret collegium kollegium
+    rätten magistraten banken societeten akademien academien bolaget compagniet kompaniet verket
+    kammaren kansliet cancelliet hospitalet huset församlingen""".split())
+
+
+MAJESTY = {spelling_key(t) for t in "maj:t maj:ts majt majts majestät majestet".split()}
+
+
+def strip_titles(name):
+    """Split leading titles off a name, keeping the original spelling: ("Herr Borgmästaren",
+    "Fagerström"). "Hans" counts as a title only before another title (it is also a first name)."""
+    tokens = name.split()
+    i = 0
+    while len(tokens) - i > 1:
+        k = spelling_key(tokens[i])
+        nxt = spelling_key(tokens[i + 1])
+        role_word = k in ROLES and k not in {"och", "af"} and k not in GIVEN_NAMES  # "Carl Axel ..."
+        if k in TITLES or role_word or k in MAJESTY or (k == "hans" and (nxt in TITLES or nxt in ROLES or nxt in MAJESTY)):
+            i += 1
+        else:
+            break
+    return " ".join(tokens[:i]), " ".join(tokens[i:])
 
 
 def person_key(name):
-    """Key for matching people: spelling folded, leading titles dropped ("Hans" only before
-    another title: it is also a first name). A bare surname after a woman's title is kept apart."""
-    words = spelling_key(name).split()
-    female = False
-    while len(words) > 1 and (words[0] in TITLES or (words[0] == "hans" and words[1] in TITLES)):
-        female |= words[0] in TITLES_F
-        words = words[1:]
-    if all(w in TITLES or w in ROLES for w in words):
+    """Key for matching people: spelling folded, leading titles dropped. A bare surname after a
+    woman's title is kept apart. None for what is not a person's name: titles or roles alone,
+    phrases with pronouns or articles, a lone given name, or nothing written with a capital."""
+    # List numbering before a name ("17. Elegren", "1o Cancellie Rådet Engström") is dropped;
+    # a count ("200 Qminnor", "2:ne Waldthorn", "6 Franska Officerare") is a group, not a person.
+    m = re.match(r"\s*\d+\s*(?:\.|o\b|:o\b|\))\s*(?=\S)", name)
+    if m:
+        name = name[m.end():]
+    if re.search(r"\d|\bN:o\b", name):  # counts, house numbers ("Huset N:o 12"), ordinals
+        return None
+    prefix, rest = strip_titles(name)
+    female = any(spelling_key(t) in TITLES_F for t in prefix.split())
+    # Roman numerals stay as written ("Gustav III"; spelling_key would fold "III" to "i").
+    words = [w for t in rest.split()
+             for w in ([t.lower()] if re.fullmatch(r"[IVXL]+", t) else spelling_key(t).split())]
+    if spelling_key(rest) in MAJESTY:  # "Kongl. Maj:t": the Crown, not a person
+        return None
+    if not words or all(w in TITLES or w in ROLES for w in words):
+        return None
+    toks = rest.split()
+    for i, t in enumerate(toks):
+        k = spelling_key(t)
+        if k not in FUNCTION_WORDS or k in PARTICLES or re.fullmatch(r"[A-ZÅÄÖ]\.?", t):
+            continue  # "I. P. Lundell", "de Florian"
+        if t[:1].islower() or i == 0:  # "min hustru", "Min hustru"; a capital mid-name is a name
+            return None
+    if len(words) == 1 and words[0] in GIVEN_NAMES:
+        return None
+    # A real name has a word with a capital that is not a title ("von Engeström" has "Engeström").
+    if not any(t[:1].isupper() and spelling_key(t) not in TITLES and spelling_key(t) not in ROLES
+               for t in rest.split()):
+        return None
+    if all(len(w) == 1 for w in words):  # initials only: "A. B." signing an advertisement
+        return None
+    if words[-1].endswith(INSTITUTION_ENDINGS):
         return None
     core = " ".join(words)
     return ("f:" + core) if (female and len(words) == 1) else core
+
+
+def person_label(name, key):
+    """Name shown for a person: leading titles dropped ("Borgmästaren Fagerström" -> "Fagerström"),
+    except a woman's title before a bare surname, which is what keeps "Fru Falk" apart from Falk."""
+    name = re.sub(r"^\s*\d+\s*(?:\.|o\b|:o\b|\))\s*(?=\S)", "", name)
+    if key and key.startswith("f:"):
+        return name
+    return strip_titles(name)[1] or name
+
+
+def record_context(rec):
+    """(date, is a court record) of a record, for names that depend on them ("Konungen")."""
+    meta = rec.get("metadata") or {}
+    return (meta.get("session_date") or meta.get("issue_date") or rec.get("date"),
+            meta.get("record_type") == "Court Protocol")
 
 
 def clean(name):
@@ -138,10 +279,12 @@ def load_aliases(path):
 class Registry:
     """Canonical names for one kind of entity (people or places)."""
 
-    def __init__(self, folder, aliases, keyfn=key):
+    def __init__(self, folder, aliases, keyfn=key, labelfn=None, people=False):
         self.folder = folder
         self.aliases = aliases
         self.keyfn = keyfn
+        self.labelfn = labelfn or (lambda name, k: name)
+        self.people = people  # strip titles before alias lookup, map kings, queens and offices
         self.variants = defaultdict(Counter)  # key -> spellings seen (observe), most common is shown
         self.sources = defaultdict(set)       # key -> source/... tags of linked records
         self.display = {}            # key -> spelling shown
@@ -152,22 +295,30 @@ class Registry:
         self.coords = {}
         self.where = defaultdict(set)  # key -> where/... tags of linked records
 
-    def canonical(self, raw):
+    def canonical(self, raw, date=None, court=False):
         name = clean(raw)
         if not name:
             return None
         if key(name) in self.aliases:
-            name = self.aliases[key(name)]
-        return name or None
+            return self.aliases[key(name)] or None
+        if self.people:
+            rest = strip_titles(name)[1]
+            if key(rest) in self.aliases:
+                return self.aliases[key(rest)] or None
+            word = spelling_key(rest)
+            who = royal(word, date, court) or OFFICES.get(word)
+            if who:
+                return who
+        return name
 
-    def observe(self, raw):
+    def observe(self, raw, date=None, court=False):
         """First pass: count spellings, so the note is named after the most common one."""
-        name = self.canonical(raw)
+        name = self.canonical(raw, date, court)
         if name and self.keyfn(name):
             self.variants[self.keyfn(name)][name] += 1
 
-    def resolve(self, raw):
-        name = self.canonical(raw)
+    def resolve(self, raw, date=None, court=False):
+        name = self.canonical(raw, date, court)
         if not name:
             return None
         k = self.keyfn(name)
@@ -176,6 +327,7 @@ class Registry:
         if k not in self.display:
             if self.variants[k]:
                 name = self.variants[k].most_common(1)[0][0]
+            name = self.labelfn(name, k)
             self.display[k] = name
             base = fname = safe_filename(name)
             i = 2
@@ -250,13 +402,15 @@ def main():
     for f in record_files:
         records += json.loads(f.read_text(encoding="utf-8"))
     aliases = load_aliases(args.aliases)
-    people = Registry("People", aliases, keyfn=person_key)
+    people = Registry("People", aliases, keyfn=person_key, labelfn=person_label, people=True)
     places = Registry("Places", aliases)
     issues = defaultdict(list)
     for rec in records:
+        ctx = record_context(rec)
         for p in rec.get("metadata", {}).get("people") or []:
-            people.observe(p.get("name") if isinstance(p, dict) else p)
-        people.observe(rec.get("resident"))
+            for name in split_names(p.get("name") if isinstance(p, dict) else p):
+                people.observe(name, *ctx)
+        people.observe(rec.get("resident"), *ctx)
 
     for folder in GENERATED:
         shutil.rmtree(vault / folder, ignore_errors=True)
@@ -281,14 +435,15 @@ def main():
 
         person_keys, roles = [], {}
         for p in meta.get("people") or []:
-            name, role = (p.get("name"), p.get("role")) if isinstance(p, dict) else (p, None)
-            k = people.resolve(name)
-            if k and k not in person_keys:
-                person_keys.append(k)
-                if role:
-                    roles[k] = role
-                    people.roles[k].add(role)
-        k = people.resolve(rec.get("resident"))
+            raw, role = (p.get("name"), p.get("role")) if isinstance(p, dict) else (p, None)
+            for name in split_names(raw):
+                k = people.resolve(name, *record_context(rec))
+                if k and k not in person_keys:
+                    person_keys.append(k)
+                    if role:
+                        roles[k] = role
+                        people.roles[k].add(role)
+        k = people.resolve(rec.get("resident"), *record_context(rec))
         if k and k not in person_keys:
             person_keys.append(k)
 

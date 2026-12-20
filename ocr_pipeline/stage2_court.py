@@ -49,6 +49,8 @@ MONTHS = {
     "sep": 9, "okt": 10, "oct": 10, "nov": 11, "dec": 12,
 }
 HEADER_RE = re.compile(r"^\s*(?:[Dd]en|[Dd]\.)\s*(\d{1,2})\s*\.?\s*([A-Za-zåäöÅÄÖ]+)\.?\s*(\d{4})?\.?\s*$")
+# A session opening anywhere on a page: "År 1792. den 20. Martii.", "1792 d. 19 Martii", "Den 20: Martii."
+SESSION_RE = re.compile(r"^\s*(?:År\s*)?(?:\d{4}\s*[.,]?\s*)?(?:[Dd]en|[Dd]\.)\s*(\d{1,2})\s*[.:,]?\s*([A-Za-zåäöÅÄÖ]+)\.?\s*(\d{4})?\s*[.:,]?\s*$")
 PAGE_NO_RE = re.compile(r"^\s*(\d{1,4})\s*\.?\s*$")
 
 ENTRY_KINDS = ["förhör", "vittnesmål", "konfrontation", "kungörelse", "beslut", "utslag", "skrivelse",
@@ -121,8 +123,8 @@ SCHEMA = {
 usage = {"prompt_tokens": 0, "completion_tokens": 0}
 
 
-def session_date(text: str, year: int) -> str | None:
-    m = HEADER_RE.match(text)
+def session_date(text: str, year: int, pattern: re.Pattern = HEADER_RE) -> str | None:
+    m = pattern.match(text)
     if not m:
         return None
     month = MONTHS.get(m.group(2).lower()[:3])
@@ -143,15 +145,32 @@ def load_volume(pages_dir: Path, year: int) -> list[dict]:
             if ls:
                 sides.append((page["image"], side, ls))
 
+    # Page headers: a date among the first two lines of a page. A misread header ("20. April" among
+    # the 26 April pages) is still marked as a header, but only sets the date when the page before
+    # or after has the same header date.
+    heads = []  # per side: (line index, date) or None
+    for scan, side, ls in sides:
+        heads.append(next(((i, d) for i in range(min(2, len(ls)))
+                           if (d := session_date(ls[i]["text"], year))), None))
+    dated = [h[1] if h else None for h in heads]
+
+    def nearest_header(si: int, step: int) -> str | None:
+        si += step
+        while 0 <= si < len(dated):
+            if dated[si]:
+                return dated[si]
+            si += step
+        return None
+
     out, date = [], None
     for si, (scan, side, ls) in enumerate(sides):
         kinds = ["text"] * len(ls)
-        # Header: a date among the first two lines of the page.
-        for i in range(min(2, len(ls))):
-            d = session_date(ls[i]["text"], year)
-            if d:
-                kinds[i], date = "header", d
-                break
+        if heads[si]:
+            i, d = heads[si]
+            kinds[i] = "header"
+            # Sessions run forward, so a header never moves the date back.
+            if d in (nearest_header(si, -1), nearest_header(si, 1)) and (date is None or d >= date):
+                date = d
         # Page number: a lone number among the last two lines.
         page_no = None
         for i in range(len(ls) - 1, max(-1, len(ls) - 3), -1):
@@ -168,6 +187,13 @@ def load_volume(pages_dir: Path, year: int) -> list[dict]:
                     nxt[0].split()[0].strip(".,;:¬").lower() == word.lower():
                 kinds[last] = "catchword"
         for l, k in zip(ls, kinds):
+            if k == "text":
+                # A new session opening mid-page; the line stays text so the model still sees it.
+                # Only the opening formula with the volume's year ("År 1792 den 20 Martii"); a bare
+                # "den 31 Maji" is usually a reference, and "d. 6 oct. 1860" a later archive note.
+                d = session_date(l["text"], year, SESSION_RE)
+                if d and re.search(rf"\b{year}\b", l["text"]) and (date is None or d > date):
+                    date = d
             out.append({"n": len(out) + 1, "kind": k, "text": l["text"], "conf": l.get("conf"),
                         "bbox": l.get("bbox"), "scan": scan, "side": side, "page_no": page_no,
                         "session": date})
@@ -337,6 +363,9 @@ def to_record(i: int, e: dict, lines: list[dict], args) -> dict:
     rec["id"] = f"{args.archive_ref}:{e['first_line']}:{lt.slugify(rec['label'])}"
     rec["description"] = e.get("summary", "")
     md = rec["metadata"]
+    # A court entry is dated by its session; a date the text mentions (often 16 March) stays in metadata.
+    md["date_in_text"] = rec.get("date")
+    rec["date"] = session or rec.get("date")
     lat, lng = rec.get("lat"), rec.get("lng")
     if md["geocode_status"] == "district_fallback" or lat is None:
         where = "unknown"

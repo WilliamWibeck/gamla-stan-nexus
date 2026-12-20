@@ -32,7 +32,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_obsidian_vault import Registry, load_aliases, person_key  # noqa: E402
+from build_obsidian_vault import Registry, load_aliases, person_key, person_label, record_context, split_names, strip_titles  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SHARDS = 64
@@ -62,24 +62,38 @@ def main() -> int:
     if not inputs:
         ap.error("no input files found")
 
-    people = Registry("People", load_aliases(args.aliases), keyfn=person_key)
+    people = Registry("People", load_aliases(args.aliases), keyfn=person_key, labelfn=person_label, people=True)
     sources: list[str] = []
-    records = []  # (record, source index, [(key, role)])
+    loaded = []  # (record, source index)
     for f in inputs:
         for rec in json.loads(f.read_text(encoding="utf-8")):
-            meta = rec.get("metadata") or {}
-            src = meta.get("source_paper") or f.parent.name
+            src = (rec.get("metadata") or {}).get("source_paper") or f.parent.name
             if src not in sources:
                 sources.append(src)
-            named = {}
-            for p in meta.get("people") or []:
-                name, role = (p.get("name"), p.get("role")) if isinstance(p, dict) else (p, None)
-                people.observe(name)
-                k = people.resolve(name)
-                if k and k not in named:
-                    named[k] = role
-            if named:
-                records.append((rec, sources.index(src), list(named.items())))
+            loaded.append((rec, sources.index(src)))
+
+    def named_people(rec):
+        for p in (rec.get("metadata") or {}).get("people") or []:
+            raw, role = (p.get("name"), p.get("role")) if isinstance(p, dict) else (p, None)
+            for name in split_names(raw):
+                yield name, role
+
+    # First count every spelling, so each person is labelled with their most common one.
+    for rec, _ in loaded:
+        for name, _ in named_people(rec):
+            people.observe(name, *record_context(rec))
+
+    records = []  # (record, source index, [(key, role)])
+    for rec, s in loaded:
+        named = {}
+        for name, role in named_people(rec):
+            k = people.resolve(name, *record_context(rec))
+            if k and k not in named:
+                # Titles dropped from the label ("Borgmästaren") are kept as a role.
+                title = strip_titles(name)[0] if isinstance(name, str) else ""
+                named[k] = role or (title or None)
+        if named:
+            records.append((rec, s, list(named.items())))
     print(f"{len(records)} records naming people, from {len(inputs)} files: {', '.join(sources)}")
 
     edges: dict[tuple[str, str], list[float]] = defaultdict(lambda: [0.0, 0])
