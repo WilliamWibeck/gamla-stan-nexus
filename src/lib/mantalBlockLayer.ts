@@ -7,6 +7,8 @@ import mapboxgl from 'mapbox-gl'
 export const MANTAL_SOURCE = 'nexus-mantal-blocks'
 const LAYER = 'nexus-mantal-blocks-circle'
 const LABEL = 'nexus-mantal-blocks-label'
+const LOT_SOURCE = 'nexus-mantal-lots'
+const LOT_LAYER = 'nexus-mantal-lots-circle'
 
 export type MantalHousehold = {
   id: string
@@ -18,6 +20,8 @@ export type MantalHousehold = {
   head_name: string | null
   head_title: string | null
   display: string | null
+  /** person: a readable name; role: only a title or role ("Hustru"); none: a thing or unreadable. */
+  kind?: 'person' | 'role' | 'none'
   widow: boolean
   size: number | null
   items: string[]
@@ -25,6 +29,29 @@ export type MantalHousehold = {
   property: string | null
   image: string | null
   block_uncertain: boolean
+  /** Set when a 1792 notice puts this household on a 1729 house lot (checked by hand). */
+  lot?: {
+    district: string
+    number: string
+    lat: number
+    lng: number
+    relation: 'owner' | 'home' | 'shop' | 'office' | 'family'
+    notice: string
+    quote: string
+  } | null
+}
+
+const RELATION: Record<string, string> = {
+  owner: 'owns',
+  home: 'lives in',
+  shop: 'has a shop in',
+  office: 'has an office in',
+  family: 'same family and trade in',
+}
+
+function lotNote(h: MantalHousehold): string {
+  if (!h.lot) return ''
+  return `${RELATION[h.lot.relation] ?? 'at'} Huset N:o ${h.lot.number} (${h.lot.district})`
 }
 
 let dataPromise: Promise<MantalHousehold[] | null> | null = null
@@ -62,23 +89,34 @@ function blocksData(households: MantalHousehold[]): GeoJSON.FeatureCollection {
 }
 
 function householdLine(h: MantalHousehold): string {
-  const who = h.display || [h.head_title, h.head_name].filter(Boolean).join(' ') || h.text.split('\n')[0] || '(unread)'
+  const who = h.display || '(no readable name)'
   const size = h.size && h.size > 1 ? ` <span class="text-stone-500">· ${h.size}</span>` : ''
   const scan = h.image
     ? ` <a href="${escapeHtml(h.image)}" target="_blank" rel="noreferrer" class="text-amber-300/80 hover:text-amber-200">scan</a>`
     : ''
-  return `<li class="leading-snug" title="${escapeHtml(h.text)}">${escapeHtml(who)}${size}${scan}</li>`
+  const lot = h.lot ? ` <span class="text-amber-300/90">· ${escapeHtml(lotNote(h))}</span>` : ''
+  return `<li class="leading-snug" title="${escapeHtml(h.text)}">${escapeHtml(who)}${size}${lot}${scan}</li>`
 }
 
 function popupHtml(block: string, list: MantalHousehold[]): string {
   const estimated = list[0]?.placed === 'estimated'
   const people = list.reduce((n, h) => n + (h.size ?? 1), 0)
   const unsure = list.filter((h) => h.block_uncertain).length
+  // Older data files have no kind: treat every entry as named.
+  const named = list.filter((h) => (h.kind ?? 'person') === 'person')
+  const unnamed = list.filter((h) => (h.kind ?? 'person') !== 'person')
+  const roleOnly = unnamed.filter((h) => h.kind === 'role').length
   return `<div class="px-3 py-2 pr-9 font-[family-name:var(--font-nexus-mono)] text-[10px] text-stone-200" style="background:#0c0a09;border:1px solid #292524;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.6)">
     <div class="font-[family-name:var(--font-nexus-serif)] text-[13px] text-sky-100">Kvarteret ${escapeHtml(block)}</div>
     <div class="mb-1.5 text-[9px] uppercase tracking-[0.18em] text-stone-500">${list.length} households · ${people} people · 1790</div>
-    <ul class="custom-scrollbar flex max-h-64 flex-col gap-0.5 overflow-y-auto border-t border-stone-800 pt-1.5">${list.map(householdLine).join('')}</ul>
-    <div class="mt-1.5 text-[8px] text-stone-500">Mantalslängd 1790, read by machine; abbreviations expanded (hover a line for the text as written). Check names against the scan.${
+    <div class="custom-scrollbar max-h-64 overflow-y-auto border-t border-stone-800 pt-1.5">
+      <ul class="flex flex-col gap-0.5">${named.map(householdLine).join('')}</ul>${
+        unnamed.length
+          ? `<details class="mt-1.5 text-stone-400"><summary class="cursor-pointer text-[9px] text-stone-500 hover:text-stone-300">${unnamed.length} more without a readable name (${roleOnly} title or role only)</summary><ul class="mt-1 flex flex-col gap-0.5">${unnamed.map(householdLine).join('')}</ul></details>`
+          : ''
+      }
+    </div>
+    <div class="mt-1.5 text-[8px] text-stone-500">Mantalslängd 1790, read by machine; abbreviations expanded and the roll's own numbers and notes left out (hover a line for the text as written). Check names against the scan.${
       estimated ? ' This block no longer exists; its position is estimated from its neighbours.' : ''
     }${
       unsure
@@ -126,16 +164,43 @@ export function installMantalBlockLayer(map: mapboxgl.Map): MantalLayerControlle
     paint: { 'text-color': '#bae6fd', 'text-halo-color': '#0c0a09', 'text-halo-width': 1.2, 'text-emissive-strength': 1 },
   })
 
+  map.addSource(LOT_SOURCE, { type: 'geojson', data: { type: 'FeatureCollection', features: [] } })
+  map.addLayer({
+    id: LOT_LAYER,
+    type: 'circle',
+    source: LOT_SOURCE,
+    layout: { visibility: 'none' },
+    paint: {
+      'circle-color': '#fbbf24',
+      'circle-radius': 5,
+      'circle-stroke-color': '#0c0a09',
+      'circle-stroke-width': 1.5,
+      'circle-emissive-strength': 1,
+    },
+  })
+
   void loadMantal1790().then((list) => {
     if (!list) return
     households = list
     ;(map.getSource(MANTAL_SOURCE) as mapboxgl.GeoJSONSource | undefined)?.setData(blocksData(list))
+    ;(map.getSource(LOT_SOURCE) as mapboxgl.GeoJSONSource | undefined)?.setData({
+      type: 'FeatureCollection',
+      features: list
+        .filter((h) => h.lot)
+        .map((h) => ({
+          type: 'Feature',
+          geometry: { type: 'Point', coordinates: [h.lot!.lng, h.lot!.lat] },
+          properties: { id: h.id },
+        })),
+    })
   })
 
   let popup: mapboxgl.Popup | null = null
   const onClick = (e: mapboxgl.MapMouseEvent & { features?: mapboxgl.GeoJSONFeature[] }) => {
     const block = e.features?.[0]?.properties?.block
     if (typeof block !== 'string') return
+    // A matched house sits on top of its block circle: let its own popup win
+    if (map.getLayer(LOT_LAYER) && map.queryRenderedFeatures(e.point, { layers: [LOT_LAYER] }).length) return
     popup?.remove()
     popup = new mapboxgl.Popup({ closeButton: true, closeOnClick: true, className: 'nexus-popup', maxWidth: '320px', offset: 8 })
       .setLngLat(e.lngLat)
@@ -144,14 +209,33 @@ export function installMantalBlockLayer(map: mapboxgl.Map): MantalLayerControlle
   }
   const enter = () => (map.getCanvas().style.cursor = 'pointer')
   const leave = () => (map.getCanvas().style.cursor = '')
+  const onLotClick = (e: mapboxgl.MapMouseEvent & { features?: mapboxgl.GeoJSONFeature[] }) => {
+    const h = households.find((x) => x.id === e.features?.[0]?.properties?.id)
+    if (!h?.lot) return
+    popup?.remove()
+    popup = new mapboxgl.Popup({ closeButton: true, closeOnClick: true, className: 'nexus-popup', maxWidth: '320px', offset: 8 })
+      .setLngLat([h.lot.lng, h.lot.lat])
+      .setHTML(`<div class="px-3 py-2 pr-9 font-[family-name:var(--font-nexus-mono)] text-[10px] text-stone-200" style="background:#0c0a09;border:1px solid #292524;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.6)">
+        <div class="font-[family-name:var(--font-nexus-serif)] text-[13px] text-amber-100">${escapeHtml(h.display ?? '')}</div>
+        <div class="mb-1.5 text-[9px] uppercase tracking-[0.18em] text-stone-500">Kvarteret ${escapeHtml(h.block)} · ${escapeHtml(lotNote(h))}</div>
+        <div class="border-t border-stone-800 pt-1.5 italic text-stone-300">“${escapeHtml(h.lot.quote)}”</div>
+        <div class="mt-1.5 text-[8px] text-stone-500">Mantalslängd 1790 household, matched by hand to a 1792 notice that names the same person and trade at this 1729 lot number.${
+          h.image ? ` <a href="${escapeHtml(h.image)}" target="_blank" rel="noreferrer" class="text-amber-300/80 hover:text-amber-200">Roll scan</a>` : ''
+        }</div>
+      </div>`)
+      .addTo(map)
+  }
   map.on('click', LAYER, onClick)
   map.on('mouseenter', LAYER, enter)
   map.on('mouseleave', LAYER, leave)
+  map.on('click', LOT_LAYER, onLotClick)
+  map.on('mouseenter', LOT_LAYER, enter)
+  map.on('mouseleave', LOT_LAYER, leave)
 
   return {
     setVisible: (v) => {
       visible = v
-      for (const id of [LAYER, LABEL]) {
+      for (const id of [LAYER, LABEL, LOT_LAYER]) {
         if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', visible ? 'visible' : 'none')
       }
       if (!visible) popup?.remove()
@@ -161,6 +245,9 @@ export function installMantalBlockLayer(map: mapboxgl.Map): MantalLayerControlle
       map.off('click', LAYER, onClick)
       map.off('mouseenter', LAYER, enter)
       map.off('mouseleave', LAYER, leave)
+      map.off('click', LOT_LAYER, onLotClick)
+      map.off('mouseenter', LOT_LAYER, enter)
+      map.off('mouseleave', LOT_LAYER, leave)
     },
   }
 }

@@ -43,6 +43,9 @@ VOLUMES = ["1790-staden-inre-ostra", "1790-staden-sodra-vastra"]
 CACHE = ROOT / "data_sources" / "notices_cache" / "wd_blocks.json"
 REGISTER = MANTAL / "blocks_1790.json"
 OUT = ROOT / "public" / "mantal" / "1790.json"
+# Households matched by hand to a 1729 house lot through a 1792 notice (see that file's "about").
+LOT_MATCHES = MANTAL / "lot_matches_1790.json"
+LOTS_1729 = ROOT / "data_sources" / "map1729" / "lots_1729.json"
 LONG_RUN = 35  # scans: a label carried further than this, with few house numbers of its own, has swallowed
                # blocks whose heading the OCR missed
 BOX = (59.318, 59.3295, 18.058, 18.080)  # lat min, lat max, lng min, lng max: Gamla stan and its bridges
@@ -310,6 +313,17 @@ def main() -> None:
     REGISTER.write_text(json.dumps(sorted(register.values(), key=lambda e: e["name"]), ensure_ascii=False,
                                    indent=1), encoding="utf-8")
 
+    lot_of = {}
+    if LOT_MATCHES.exists() and LOTS_1729.exists():
+        where = {(l["district"], str(l["number"])): l for l in json.loads(LOTS_1729.read_text(encoding="utf-8"))
+                 if l.get("lat") is not None}
+        for m in json.loads(LOT_MATCHES.read_text(encoding="utf-8"))["matches"]:
+            l = where.get((m["district"], m["number"]))
+            if l:
+                lot_of[m["household"]] = {"district": m["district"], "number": m["number"], "lat": l["lat"],
+                                          "lng": l["lng"], "relation": m["relation"], "notice": m["notice"],
+                                          "quote": m["quote"]}
+
     out = []
     for vol, hh in households.items():
         previous_title = None
@@ -324,11 +338,12 @@ def main() -> None:
                 "id": h["id"], "block": entry["name"], "placed": entry["placed"],
                 "lat": entry["lat"], "lng": entry["lng"], "district": h["district"],
                 "head_name": h["head_name"], "head_title": h["head_title"], "widow": h["widow"],
-                "display": norm["display"], "title_norm": norm["title"], "name_norm": norm["name"],
+                "display": norm["display"], "kind": norm["kind"], "title_norm": norm["title"], "name_norm": norm["name"],
                 "size": h["household_size"], "people": [
                     {k: p.get(k) for k in ("role", "name", "title", "count")} for p in h["people"]],
                 "items": h["items"], "text": h["text"], "property": h["property"] or h["property_raw"],
                 "image": h["image_url"], "conf": h.get("ocr_conf"), "block_uncertain": h["id"] in uncertain,
+                "lot": lot_of.get(h["id"]),
             })
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
