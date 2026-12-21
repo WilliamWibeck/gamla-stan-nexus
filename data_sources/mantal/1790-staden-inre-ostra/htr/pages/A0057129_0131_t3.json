@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0131_t3.jpg",
+ "width": 870,
+ "height": 1134,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1,
+    652,
+    68
+   ],
+   "text": "Actrice vid Opwara",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    39,
+    649,
+    138
+   ],
+   "text": "Modren Cornetts",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    93,
+    630,
+    210
+   ],
+   "text": "ank. An: C:",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    160,
+    637,
+    257
+   ],
+   "text": "Apelbom",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    194,
+    657,
+    343
+   ],
+   "text": "Jungfru Antica",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    278,
+    625,
+    370
+   ],
+   "text": "Malmberg",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    334,
+    654,
+    459
+   ],
+   "text": "tjenstfl: Soph:",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    399,
+    652,
+    506
+   ],
+   "text": "Högberg",
+   "conf": 0.987
+  }
+ ]
+}

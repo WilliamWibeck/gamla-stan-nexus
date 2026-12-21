@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  2,
+  10,
+  15,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Vacktmäst",
+    "head_name": "Nils Bergdahl",
+    "head_sex": "m",
+    "head_age": 66,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Er. Ramström",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "1: g: uhr"
+    ],
+    "rent": "829"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 14,
+   "answer": {
+    "head_title": "Lif Drabs Stall",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Pet: Lindberg",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 21,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "E: Nyström",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "And: Wretmark",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Hofvanien",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jon: Vildt",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And: Werngren",
+      "count": 1,
+      "ages": [
+       32,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And: Garrström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 26,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Wederholtz",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Do",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "6 et: Wahlström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "3 do Söderqvist",
+      "count": 1,
+      "ages": [
+       20,
+       4,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  15,
+  22
+ ]
+}

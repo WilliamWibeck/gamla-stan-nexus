@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0139_t2.jpg",
+ "width": 903,
+ "height": 890,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    9,
+    645,
+    71
+   ],
+   "text": "1: gr uhr",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    40,
+    638,
+    147
+   ],
+   "text": "årl Hyra",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    103,
+    631,
+    207
+   ],
+   "text": "Rdr 286: 5: 4.",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    165,
+    671,
+    279
+   ],
+   "text": "25: dubl: fenst.",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    243,
+    615,
+    336
+   ],
+   "text": "13 ankla do",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    310,
+    627,
+    434
+   ],
+   "text": "Gushål M. Gr.",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    379,
+    666,
+    490
+   ],
+   "text": "Åkerstedt",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    463,
+    643,
+    559
+   ],
+   "text": "2 pagor",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    495,
+    671,
+    642
+   ],
+   "text": "Kutske Hagberg",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    607,
+    660,
+    723
+   ],
+   "text": "1: par Vägelhästar",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    675,
+    652,
+    794
+   ],
+   "text": "1: rum med siden",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    740,
+    576,
+    813
+   ],
+   "text": "säng.",
+   "conf": 0.979
+  }
+ ]
+}

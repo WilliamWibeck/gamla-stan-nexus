@@ -1,0 +1,816 @@
+{
+ "image": "R0002231_0401.jpg",
+ "width": 3000,
+ "height": 2411,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    614,
+    126,
+    968,
+    207
+   ],
+   "text": "Den 14 April",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    175,
+    1331,
+    275
+   ],
+   "text": "odlade, hwarigenom han med tiden",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    255,
+    1321,
+    353
+   ],
+   "text": "kunde blifwa ganska nyttig för Ri¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    315,
+    1339,
+    409
+   ],
+   "text": "ket, och detta ämne hade utgjort",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    377,
+    756,
+    478
+   ],
+   "text": "hela samtalet.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    414,
+    1345,
+    528
+   ],
+   "text": "2do At Öfwerste Lieutenanten Liljehorn",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    517,
+    1295,
+    618
+   ],
+   "text": "uti sin skrifteliga bekännelse",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    585,
+    1334,
+    686
+   ],
+   "text": "förmält; At, då han Onsdags af¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    641,
+    1323,
+    737
+   ],
+   "text": "tonen den 14 Mars wid et besök hos",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    708,
+    1337,
+    823
+   ],
+   "text": "Herr General Majoren Baron Pechlin,",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    781,
+    1348,
+    891
+   ],
+   "text": "omtalt hwad Grefwe Ribbing och af¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    841,
+    1334,
+    961
+   ],
+   "text": "ledne Thure Stensson för detta Ba¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    927,
+    1339,
+    1025
+   ],
+   "text": "ron Bjelke sagt om det tilämna¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    988,
+    1347,
+    1090
+   ],
+   "text": "de Konunga mordet, hade Herr",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1059,
+    462,
+    1111
+   ],
+   "text": "Baron och",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1061,
+    1328,
+    1162
+   ],
+   "text": "General Majoren förmält sig re¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1124,
+    1334,
+    1231
+   ],
+   "text": "dan wara af Bjelke derom un¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1200,
+    618,
+    1287
+   ],
+   "text": "derrättad.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    1254,
+    1343,
+    1366
+   ],
+   "text": "Herr General Majoren yttrade sig:",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1321,
+    1334,
+    1418
+   ],
+   "text": "at icke ett ord wore sant, och be¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1400,
+    1320,
+    1488
+   ],
+   "text": "dyrade vid åkallan af Lefwande",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1458,
+    1327,
+    1579
+   ],
+   "text": "Gud, at sådant tal emellan ho¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1531,
+    1334,
+    1642
+   ],
+   "text": "nom och Thure Stensson aldrig före¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1604,
+    1297,
+    1716
+   ],
+   "text": "fallit, och således ej blifwit för",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1658,
+    1294,
+    1778
+   ],
+   "text": "Öfwerste Lieutenanten Lilljehorn",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1169,
+    1709,
+    1346,
+    1768
+   ],
+   "text": "Baron och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1739,
+    1317,
+    1844
+   ],
+   "text": "omnämndt; äfwen som Herr Ge¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1815,
+    1324,
+    1923
+   ],
+   "text": "neral Majoren nekade sig af Öf¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1882,
+    1333,
+    1976
+   ],
+   "text": "werste Lieutenanten Lilljehorn wara",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1948,
+    1336,
+    2052
+   ],
+   "text": "underrättad om hwad Liljehorn skall",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    2018,
+    1323,
+    2126
+   ],
+   "text": "af Ribbing och Bjelke hört om det",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    2085,
+    1352,
+    2192
+   ],
+   "text": "tillämnade mordet; Herr General¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2835,
+    79,
+    2896,
+    157
+   ],
+   "text": "39.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1963,
+    81,
+    2329,
+    176
+   ],
+   "text": "Den 14. Aprilo",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1664,
+    128,
+    2671,
+    238
+   ],
+   "text": "Majoren wore beredd aflägga Ed",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1661,
+    215,
+    2681,
+    310
+   ],
+   "text": "derpå, at Bjelke för honom ej ens",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1657,
+    274,
+    2700,
+    357
+   ],
+   "text": "nämnt Konungens namn, utan",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1657,
+    339,
+    2691,
+    424
+   ],
+   "text": "talt blott om Fransyska Revolutis¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1653,
+    406,
+    2696,
+    504
+   ],
+   "text": "nen, om Engelska Regeringssättet,",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1637,
+    471,
+    2690,
+    570
+   ],
+   "text": "om Banquens plundrande med",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2442,
+    534,
+    2626,
+    570
+   ],
+   "text": "Baron och",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1650,
+    536,
+    2508,
+    629
+   ],
+   "text": "mera; tilläggandes Herr",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2521,
+    557,
+    2697,
+    613
+   ],
+   "text": "jeneral",
+   "conf": 0.81
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    604,
+    2721,
+    695
+   ],
+   "text": "Majoren, at, såsom orden föllo, Bjel¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1646,
+    684,
+    2715,
+    770
+   ],
+   "text": "ke warit galen och sprungit som",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    743,
+    2705,
+    847
+   ],
+   "text": "en rasande människa, så at Herr",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1645,
+    802,
+    2704,
+    921
+   ],
+   "text": "General Majoren just warit rådd för",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    884,
+    1889,
+    987
+   ],
+   "text": "honom.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1727,
+    950,
+    2703,
+    1055
+   ],
+   "text": "Widare uprepade Actor utaf",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1654,
+    1023,
+    2701,
+    1122
+   ],
+   "text": "Öfwerste Lieutenanten Liljehorns be¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    1089,
+    2698,
+    1183
+   ],
+   "text": "kännelse: At Herr General Majoren",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1650,
+    1158,
+    2705,
+    1261
+   ],
+   "text": "sagt sig hafwa hört, det någon, utan",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1648,
+    1225,
+    2685,
+    1327
+   ],
+   "text": "at nämna personen uti ofwan¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1646,
+    1287,
+    2696,
+    1366
+   ],
+   "text": "nämnde mordiska afsikt redan",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    1357,
+    2692,
+    1447
+   ],
+   "text": "sonderat tracten wid Haga: At Herr",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    1426,
+    2673,
+    1532
+   ],
+   "text": "General Majoren frågat, om Gardes",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1642,
+    1509,
+    2691,
+    1617
+   ],
+   "text": "trouppen wore at lita på, och sagt,",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    1578,
+    2687,
+    1687
+   ],
+   "text": "det i händelse af behof, någre fri¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1636,
+    1644,
+    2660,
+    1755
+   ],
+   "text": "willige woro at tilgår At Herr",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1634,
+    1725,
+    2687,
+    1823
+   ],
+   "text": "General Majoren beklagat sig, det",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    1792,
+    2709,
+    1905
+   ],
+   "text": "Baron Gyllengranat wid Artilleriet",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    1859,
+    2700,
+    1969
+   ],
+   "text": "ej mer än en gång welat komma",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    1944,
+    1989,
+    2042
+   ],
+   "text": "til honom.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1903,
+    2002,
+    2076,
+    2050
+   ],
+   "text": "Baron och",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1770,
+    2012,
+    2689,
+    2115
+   ],
+   "text": "Herr General Majoren anmärk¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    2079,
+    2680,
+    2185
+   ],
+   "text": "te härwid, at alt war osant, utom",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1620,
+    2150,
+    2683,
+    2251
+   ],
+   "text": "det, at han en gång under mål¬",
+   "conf": 0.992
+  }
+ ]
+}

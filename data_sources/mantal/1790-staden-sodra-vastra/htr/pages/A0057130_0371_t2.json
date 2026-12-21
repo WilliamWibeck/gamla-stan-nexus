@@ -1,0 +1,252 @@
+{
+ "image": "A0057130_0371_t2.jpg",
+ "width": 1018,
+ "height": 1423,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    1,
+    414,
+    83
+   ],
+   "text": "säng.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    25,
+    525,
+    127
+   ],
+   "text": "1: Do Do",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    99,
+    619,
+    190
+   ],
+   "text": "18: dubl: samtl",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    160,
+    619,
+    256
+   ],
+   "text": "40: enkla do",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    220,
+    619,
+    318
+   ],
+   "text": "8: mindre do",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    270,
+    610,
+    376
+   ],
+   "text": "årlig hyren rD: 6",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    366,
+    585,
+    470
+   ],
+   "text": "Notarien Axel",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    424,
+    570,
+    493
+   ],
+   "text": "Livin",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    471,
+    549,
+    541
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    512,
+    528,
+    598
+   ],
+   "text": "i HofRätten",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    564,
+    585,
+    673
+   ],
+   "text": "drag: Ol: Svedin",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    709,
+    590,
+    818
+   ],
+   "text": "Assessoren i",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    783,
+    602,
+    902
+   ],
+   "text": "HofRätten",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    857,
+    586,
+    947
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    915,
+    556,
+    1004
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    965,
+    606,
+    1070
+   ],
+   "text": "Ext: HofRätts",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    1035,
+    590,
+    1161
+   ],
+   "text": "Posten Joh: P:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1082,
+    616,
+    1190
+   ],
+   "text": "Hagström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1144,
+    584,
+    1241
+   ],
+   "text": "1: So ähr",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1214,
+    606,
+    1313
+   ],
+   "text": "Gust.",
+   "conf": 0.924
+  }
+ ]
+}

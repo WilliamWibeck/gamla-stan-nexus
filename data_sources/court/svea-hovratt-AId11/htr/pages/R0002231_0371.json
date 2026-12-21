@@ -1,0 +1,660 @@
+{
+ "image": "R0002231_0371.jpg",
+ "width": 3000,
+ "height": 2460,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    595,
+    101,
+    974,
+    180
+   ],
+   "text": "Den 14 April",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    143,
+    1393,
+    283
+   ],
+   "text": "huru Nådig och Öm Hans Majts",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    241,
+    1339,
+    362
+   ],
+   "text": "warit om honom och deß up¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    309,
+    1315,
+    417
+   ],
+   "text": "fostran och at han blifwit",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    389,
+    1358,
+    507
+   ],
+   "text": "dess utom öfwerhopad med fle¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    467,
+    1376,
+    597
+   ],
+   "text": "re wälgerningar och hade den",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    557,
+    1368,
+    677
+   ],
+   "text": "nåden at i denna stund kun¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    639,
+    1386,
+    756
+   ],
+   "text": "na få gå in til Högst-Salig Hans",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    703,
+    1279,
+    828
+   ],
+   "text": "Majss enär och så ofta han",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    793,
+    1336,
+    905
+   ],
+   "text": "wille och fast han wore af",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    886,
+    1377,
+    989
+   ],
+   "text": "Oppositions-partut, så tillät Hans",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    962,
+    1308,
+    1074
+   ],
+   "text": "Majts honom åtta sina skjäl",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    1033,
+    613,
+    1100
+   ],
+   "text": "i hvarje sak",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    1052,
+    1347,
+    1161
+   ],
+   "text": "säga, derpå jag swarade ho¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    1128,
+    1299,
+    1241
+   ],
+   "text": "nom, om han icke någon",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    1210,
+    1326,
+    1303
+   ],
+   "text": "gång, då han hade så fritt",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    1264,
+    1343,
+    1389
+   ],
+   "text": "tilträde, beklagat sig någon",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    1356,
+    1346,
+    1469
+   ],
+   "text": "gång öfwer den onåd Ridder¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    1425,
+    1286,
+    1547
+   ],
+   "text": "skapet och Adeln så oskyl¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    1522,
+    1341,
+    1629
+   ],
+   "text": "digt fallit uti och at de med",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1596,
+    1331,
+    1699
+   ],
+   "text": "rätta borde wara uti Mo¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1684,
+    1333,
+    1799
+   ],
+   "text": "narkens ynnest, at monärkiska",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1754,
+    1326,
+    1885
+   ],
+   "text": "regeringssättet de altid hyl¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1845,
+    1323,
+    1966
+   ],
+   "text": "lat och önskat så wäl här",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    1925,
+    1356,
+    2046
+   ],
+   "text": "som i andra länder hvar¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    2010,
+    1325,
+    2131
+   ],
+   "text": "på de gifwit fulla bevis",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    2084,
+    1305,
+    2186
+   ],
+   "text": "wid 1772 års förändring",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1916,
+    108,
+    2315,
+    199
+   ],
+   "text": "Den 14. April",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    160,
+    2681,
+    274
+   ],
+   "text": "och at den afwund några o¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    235,
+    2679,
+    352
+   ],
+   "text": "frälsemän hitsa emot Ridder¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    318,
+    2713,
+    447
+   ],
+   "text": "skapet och Ädelen och deras Pri¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    400,
+    2701,
+    513
+   ],
+   "text": "vilegiir wore tilstäld af någre",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    475,
+    2680,
+    589
+   ],
+   "text": "enskilte personer ibland dem",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    555,
+    2680,
+    667
+   ],
+   "text": "wille förblinda de andre för",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    628,
+    2741,
+    754
+   ],
+   "text": "at gjöra sin egen lycka; ty hälf¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    705,
+    2700,
+    828
+   ],
+   "text": "ten af Frälset rädde ofrälse",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    786,
+    2702,
+    923
+   ],
+   "text": "om och rättigheter at besitta",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    870,
+    2684,
+    1003
+   ],
+   "text": "Säterier ägde konungen rätt",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    968,
+    2734,
+    1089
+   ],
+   "text": "at gifwa åt hwilken han wil¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1054,
+    2705,
+    1171
+   ],
+   "text": "le, som dageliga erfaren¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1135,
+    2705,
+    1260
+   ],
+   "text": "heten ock wist; Någon tid der¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    1216,
+    2721,
+    1354
+   ],
+   "text": "efter beskref han mig sin fa¬",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1304,
+    2738,
+    1436
+   ],
+   "text": "mille och bad mig hafwa full",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1380,
+    2726,
+    1527
+   ],
+   "text": "förtroende för honom, ty fast",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1476,
+    2717,
+    1622
+   ],
+   "text": "han hette Liljehorn, så abhörre",
+   "conf": 0.932
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1582,
+    2719,
+    1707
+   ],
+   "text": "rade han all den infamie, som",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1665,
+    2766,
+    1764
+   ],
+   "text": "vice Landt — marschalken gjort; Men",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1738,
+    2723,
+    1844
+   ],
+   "text": "trodde likwäl intet, at flere",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1817,
+    2707,
+    1949
+   ],
+   "text": "sådane gafs i den Famillen",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1900,
+    2702,
+    2041
+   ],
+   "text": "fast de eljest kunde tänka",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1983,
+    2698,
+    2088
+   ],
+   "text": "olika. Sedan talte han om",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    2051,
+    2691,
+    2169
+   ],
+   "text": "at han wore på minister",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    2131,
+    2694,
+    2220
+   ],
+   "text": "Klubb och at det wore en",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1891,
+    2204,
+    1927,
+    2220
+   ],
+   "text": "C",
+   "conf": 0.342
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0083_t1.jpg",
+ "width": 896,
+ "height": 993,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    364,
+    659,
+    471
+   ],
+   "text": "N:o 163 til 165 Transport",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    69,
+    436,
+    648,
+    535
+   ],
+   "text": "286. Språkmästaren",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    503,
+    675,
+    624
+   ],
+   "text": "Hans J: Gether",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    93,
+    635,
+    650,
+    775
+   ],
+   "text": "87 Sockerbruks",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    721,
+    642,
+    812
+   ],
+   "text": "arbetaren back",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    779,
+    640,
+    849
+   ],
+   "text": "Åman",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    823,
+    638,
+    893
+   ],
+   "text": "1. Sn uhr",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    863,
+    661,
+    977
+   ],
+   "text": "på Locoske Brukat",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    927,
+    557,
+    991
+   ],
+   "text": "Attest N: 166.",
+   "conf": 0.956
+  }
+ ]
+}

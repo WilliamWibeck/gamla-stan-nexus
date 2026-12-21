@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0056_t1.jpg",
+ "width": 939,
+ "height": 1348,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    374,
+    686,
+    486
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    442,
+    674,
+    572
+   ],
+   "text": "Qwarn Arrendr",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    521,
+    612,
+    625
+   ],
+   "text": "mjöhl bod.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    703,
+    709,
+    852
+   ],
+   "text": "Evart: Medusa",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    818,
+    569,
+    897
+   ],
+   "text": "N: 268 til 274.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    901,
+    639,
+    1010
+   ],
+   "text": "Vinskjänken",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    965,
+    655,
+    1070
+   ],
+   "text": "Räths hus.",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    1032,
+    668,
+    1134
+   ],
+   "text": "Carl Hyra",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    1103,
+    651,
+    1230
+   ],
+   "text": "Rdr 1219: 5: 4.",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    1177,
+    666,
+    1278
+   ],
+   "text": "44: dubl: fenstl.",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    1251,
+    614,
+    1343
+   ],
+   "text": "24: akta do",
+   "conf": 0.846
+  }
+ ]
+}

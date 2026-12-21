@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0021_t1.jpg",
+ "width": 808,
+ "height": 1017,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    114,
+    572,
+    241
+   ],
+   "text": "Transport",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    201,
+    568,
+    322
+   ],
+   "text": "Swärdsägaren",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    284,
+    562,
+    385
+   ],
+   "text": "Lorens Frändberg",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    345,
+    547,
+    440
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    412,
+    559,
+    514
+   ],
+   "text": "Häst.",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    461,
+    559,
+    585
+   ],
+   "text": "2 Sr §",
+   "conf": 0.732
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    86,
+    545,
+    570,
+    683
+   ],
+   "text": "Lärlingen Joh.",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    629,
+    566,
+    709
+   ],
+   "text": "Wettersten",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    686,
+    551,
+    778
+   ],
+   "text": "1. Silf. uhr.",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    738,
+    564,
+    867
+   ],
+   "text": "Afsk: Handtl:",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    809,
+    576,
+    935
+   ],
+   "text": "Hindr. Kreander",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    883,
+    547,
+    983
+   ],
+   "text": "2 pagor",
+   "conf": 0.898
+  }
+ ]
+}

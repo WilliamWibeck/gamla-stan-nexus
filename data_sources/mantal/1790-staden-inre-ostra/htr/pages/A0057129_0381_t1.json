@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0381_t1.jpg",
+ "width": 926,
+ "height": 1065,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    439,
+    675,
+    518
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    500,
+    689,
+    607
+   ],
+   "text": "Ext: Brefdrag:",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    580,
+    663,
+    690
+   ],
+   "text": "And: Forssberg",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    643,
+    655,
+    742
+   ],
+   "text": "Hust.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    699,
+    661,
+    795
+   ],
+   "text": "3 do 4",
+   "conf": 0.694
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    623,
+    758,
+    663,
+    832
+   ],
+   "text": "i",
+   "conf": 0.654
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    820,
+    671,
+    930
+   ],
+   "text": "Artill. Handtln",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    891,
+    697,
+    1012
+   ],
+   "text": "G: Fr: Klinckhoff.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    956,
+    675,
+    1048
+   ],
+   "text": "hust.",
+   "conf": 0.792
+  }
+ ]
+}

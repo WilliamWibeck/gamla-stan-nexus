@@ -1,0 +1,184 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  2,
+  4,
+  12,
+  18,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Anbefru",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": "1278"
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 11,
+   "answer": {
+    "head_title": "werste Lieutenant",
+    "head_name": "stan Skrangell",
+    "head_sex": null,
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Zetterman",
+      "count": 1,
+      "ages": [
+       33
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1: rum med sidan",
+     "menbur"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "Lamandreng",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hans Åberg Larsson",
+      "count": 1,
+      "ages": [
+       9,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       90,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Vacktmäst.",
+    "head_name": "Ol: Kellberg",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       67
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "tjustl"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 29,
+   "answer": {
+    "head_title": "Do Math: Holm",
+    "head_name": "Do Math: Holm",
+    "head_sex": null,
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "sr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "bjust.",
+     "2 do 5"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  12,
+  18,
+  24
+ ]
+}

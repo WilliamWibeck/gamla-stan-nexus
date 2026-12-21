@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0349_t2.jpg",
+ "width": 1029,
+ "height": 1372,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    110,
+    617,
+    243
+   ],
+   "text": "Sjömans änk",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    191,
+    595,
+    301
+   ],
+   "text": "Mr Oxelstén",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    258,
+    571,
+    350
+   ],
+   "text": "dotter",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    317,
+    610,
+    408
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    359,
+    627,
+    482
+   ],
+   "text": "håller krog",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    439,
+    516,
+    536
+   ],
+   "text": "N: 529:",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    550,
+    624,
+    681
+   ],
+   "text": "Wacktmäst.",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    646,
+    618,
+    761
+   ],
+   "text": "Änk. An: Pihl¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    717,
+    586,
+    798
+   ],
+   "text": "gren.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    771,
+    621,
+    865
+   ],
+   "text": "dottren",
+   "conf": 0.98
+  }
+ ]
+}

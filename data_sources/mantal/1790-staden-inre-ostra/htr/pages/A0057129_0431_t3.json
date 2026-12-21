@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0431_t3.jpg",
+ "width": 920,
+ "height": 959,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    11,
+    803,
+    136
+   ],
+   "text": "do Larssons Ensia",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    115,
+    779,
+    241
+   ],
+   "text": "d:o Lucas Stahre",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    233,
+    813,
+    362
+   ],
+   "text": "D.o Sven Rubert",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    349,
+    866,
+    491
+   ],
+   "text": "Enkan Anna M. P",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    478,
+    866,
+    652
+   ],
+   "text": "Slagtare Enkan M.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    625,
+    884,
+    788
+   ],
+   "text": "Slagtaren L. Söder",
+   "conf": 0.951
+  }
+ ]
+}

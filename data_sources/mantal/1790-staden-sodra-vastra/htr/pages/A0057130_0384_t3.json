@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0384_t3.jpg",
+ "width": 904,
+ "height": 736,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    53,
+    653,
+    157
+   ],
+   "text": "Majoren wid",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    115,
+    638,
+    199
+   ],
+   "text": "Flotten och Cavaitt",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    168,
+    634,
+    275
+   ],
+   "text": "hos Hertig Carl.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    217,
+    649,
+    308
+   ],
+   "text": "Palmqvist",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    270,
+    665,
+    371
+   ],
+   "text": "dreng: N: Marin",
+   "conf": 0.872
+  }
+ ]
+}

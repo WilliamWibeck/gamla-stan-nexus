@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0167_t2.jpg",
+ "width": 909,
+ "height": 886,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    29,
+    525,
+    79
+   ],
+   "text": "Sr 1138 til 442.",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    50,
+    535,
+    122
+   ],
+   "text": "12007 til 1006",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    127,
+    63,
+    616,
+    196
+   ],
+   "text": "Coopvaerdis Öke pp",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    154,
+    623,
+    284
+   ],
+   "text": "Magr Alström",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    226,
+    584,
+    324
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    293,
+    615,
+    412
+   ],
+   "text": "se slutet afförtecka",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    363,
+    393,
+    404
+   ],
+   "text": "S:",
+   "conf": 0.435
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    401,
+    631,
+    517
+   ],
+   "text": "årl: Hyra R: 643: 42: 8.",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    476,
+    603,
+    585
+   ],
+   "text": "17: Dubl: fenstl:",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    552,
+    528,
+    659
+   ],
+   "text": "24 mil do",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    626,
+    606,
+    767
+   ],
+   "text": "Hushål Ao Ma",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    686,
+    592,
+    794
+   ],
+   "text": "Ahlroth",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    765,
+    613,
+    835
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

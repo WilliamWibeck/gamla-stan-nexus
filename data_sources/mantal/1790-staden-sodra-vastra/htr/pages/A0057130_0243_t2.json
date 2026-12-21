@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0243_t2.jpg",
+ "width": 905,
+ "height": 1006,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    0,
+    639,
+    89
+   ],
+   "text": "årl hyra",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    57,
+    643,
+    150
+   ],
+   "text": "Mßr 66: 32.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    117,
+    674,
+    235
+   ],
+   "text": "19: dubl: fenstl",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    174,
+    617,
+    264
+   ],
+   "text": "6. enkta do",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    245,
+    649,
+    358
+   ],
+   "text": "3: Kr Gosar Ol:",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    308,
+    683,
+    398
+   ],
+   "text": "Bergroth",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    377,
+    688,
+    452
+   ],
+   "text": "Jan Wessman",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    430,
+    637,
+    514
+   ],
+   "text": "Er: Lebelius",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    485,
+    648,
+    600
+   ],
+   "text": "Insam: Ensord:",
+   "conf": 0.768
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    560,
+    649,
+    673
+   ],
+   "text": "HofPredikanta",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    609,
+    647,
+    702
+   ],
+   "text": "En Torsson",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    680,
+    658,
+    769
+   ],
+   "text": "1: Jonspn uhr",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    737,
+    648,
+    824
+   ],
+   "text": "dreng. Magr",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    790,
+    638,
+    884
+   ],
+   "text": "Berglund",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    861,
+    643,
+    959
+   ],
+   "text": "2 pigor,",
+   "conf": 0.917
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0051_t3.jpg",
+ "width": 997,
+ "height": 920,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    12,
+    598,
+    77
+   ],
+   "text": "141",
+   "conf": 0.738
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    40,
+    665,
+    214
+   ],
+   "text": "Afsk: Kammar:",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    153,
+    685,
+    259
+   ],
+   "text": "Pehr Fjellström",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    216,
+    646,
+    310
+   ],
+   "text": "1. 2 do uhr.",
+   "conf": 0.721
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    272,
+    693,
+    386
+   ],
+   "text": "njuter 166 kr Rß: pen¬",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    344,
+    649,
+    441
+   ],
+   "text": "sion vid Optran.",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    384,
+    680,
+    528
+   ],
+   "text": "Systren Gr. ogift.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    449,
+    687,
+    543
+   ],
+   "text": "1. Metalluse.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    516,
+    678,
+    616
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  }
+ ]
+}

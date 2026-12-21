@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  2,
+  10,
+  15,
+  20,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Ma Lisa Budde",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "fosterdoter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Er. Wahl",
+      "count": 5,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gd uhr",
+     "ström"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 14,
+   "answer": {
+    "head_title": "Ol: Silfver",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Martin",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Dan:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Thoman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": "Joh: Winge",
+    "head_name": "Joh: Winge",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gossen",
+      "name": "Ande¬ Westerling",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": "2 Lagnaijen Gust:",
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": "Falck",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 49,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "resa",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 29,
+   "answer": {
+    "head_title": "Corporalen vid Cossakerne",
+    "head_name": "Paul Edmarck",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Ste",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Löv",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: Dr uhr",
+     "warit Kjörtnärs"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  15,
+  20,
+  22
+ ]
+}

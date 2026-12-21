@@ -1,0 +1,252 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  3,
+  10,
+  12,
+  15,
+  17,
+  26,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Jouveleraren",
+    "head_name": "Bl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gt",
+      "name": null,
+      "count": 1,
+      "ages": [
+       54
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rsdr 55: 26: 8.",
+     "30: dubl: femst.",
+     "14 enkta do"
+    ],
+    "rent": "årl. Bodhyra"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "brorsdottern",
+      "name": "Ma Christ",
+      "count": 1,
+      "ages": [
+       19,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Bro",
+      "count": 1,
+      "ages": [
+       27,
+       4,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Lotta Hoffsten",
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Jon: Lund",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "berg",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 25,
+   "answer": {
+    "head_title": "Gesäl",
+    "head_name": "Er: Ytterbom",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Gosen J: G: Björck",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Lotta Falck",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Do uhr",
+     "gd usa"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Aprildsmeden",
+    "head_name": "Hans Hindr. Willborg",
+    "head_sex": "m",
+    "head_age": 42,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": "Hust."
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 37,
+   "answer": {
+    "head_title": "Cynsel:",
+    "head_name": "Jon: Moberg",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "Gosar",
+      "name": "Pet: R.",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "Malmstedt",
+      "name": "",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "Er",
+      "name": "Winblad",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "pigor",
+      "name": "",
+      "count": 2,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  12,
+  15,
+  17,
+  26,
+  32
+ ]
+}

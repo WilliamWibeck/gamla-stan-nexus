@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0313_t2.jpg",
+ "width": 676,
+ "height": 931,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    0,
+    57,
+    209,
+    174
+   ],
+   "text": "tgos",
+   "conf": 0.702
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    56,
+    215,
+    177
+   ],
+   "text": "tgos",
+   "conf": 0.713
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    0,
+    131,
+    217,
+    232
+   ],
+   "text": "eller B",
+   "conf": 0.781
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1,
+    139,
+    220,
+    231
+   ],
+   "text": "eller B",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    211,
+    224,
+    290
+   ],
+   "text": "i Fru Berg",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    0,
+    213,
+    221,
+    291
+   ],
+   "text": "i Fru Berg",
+   "conf": 0.762
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    277,
+    209,
+    356
+   ],
+   "text": "widiln",
+   "conf": 0.528
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    0,
+    276,
+    202,
+    396
+   ],
+   "text": "viniln",
+   "conf": 0.508
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    0,
+    406,
+    212,
+    527
+   ],
+   "text": "Hof Stall",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1,
+    407,
+    212,
+    528
+   ],
+   "text": "Hof Stall",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    4,
+    496,
+    226,
+    603
+   ],
+   "text": "h: Tegel",
+   "conf": 0.771
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    0,
+    495,
+    223,
+    612
+   ],
+   "text": "Joh: Tege¬",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    89,
+    561,
+    214,
+    638
+   ],
+   "text": "1. Sr",
+   "conf": 0.708
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    93,
+    561,
+    209,
+    641
+   ],
+   "text": "1: So",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1,
+    800,
+    176,
+    865
+   ],
+   "text": "håller",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1,
+    790,
+    186,
+    883
+   ],
+   "text": "håller",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    5,
+    868,
+    190,
+    905
+   ],
+   "text": "po",
+   "conf": 0.536
+  }
+ ]
+}

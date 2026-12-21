@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0183_t3.jpg",
+ "width": 903,
+ "height": 715,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    1,
+    643,
+    92
+   ],
+   "text": "2: Gesäl: Jon:",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    51,
+    666,
+    146
+   ],
+   "text": "Boström",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    107,
+    670,
+    215
+   ],
+   "text": "Pet: Nyman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    161,
+    651,
+    302
+   ],
+   "text": "3: gos an No Ro¬",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    246,
+    639,
+    335
+   ],
+   "text": "senberg",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    302,
+    656,
+    389
+   ],
+   "text": "Er: Backman",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    378,
+    443,
+    438
+   ],
+   "text": "Er.",
+   "conf": 0.85
+  }
+ ]
+}

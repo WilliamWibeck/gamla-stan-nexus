@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0018_t1.jpg",
+ "width": 947,
+ "height": 1327,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    382,
+    693,
+    498
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    127,
+    489,
+    649,
+    608
+   ],
+   "text": "Qvart: Iris.",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    585,
+    672,
+    708
+   ],
+   "text": "Storkyrkans",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    674,
+    537,
+    786
+   ],
+   "text": "Hus.",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    739,
+    683,
+    844
+   ],
+   "text": "21: Jub: fem st:",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    813,
+    586,
+    918
+   ],
+   "text": "14 mk do",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    900,
+    688,
+    996
+   ],
+   "text": "årl Hyra af",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    950,
+    713,
+    1054
+   ],
+   "text": "detta Hus Rp: 172: 108",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    1025,
+    564,
+    1119
+   ],
+   "text": "do för Bo¬",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    1088,
+    537,
+    1166
+   ],
+   "text": "darne i Kyrko",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    548,
+    1114,
+    706,
+    1180
+   ],
+   "text": "83: 16",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    1143,
+    438,
+    1212
+   ],
+   "text": "muren",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    1174,
+    706,
+    1276
+   ],
+   "text": "RDr 225: 26: 8",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    536,
+    1233,
+    615,
+    1276
+   ],
+   "text": "30",
+   "conf": 0.994
+  }
+ ]
+}

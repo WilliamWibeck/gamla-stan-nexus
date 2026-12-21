@@ -1,0 +1,828 @@
+{
+ "image": "R0002232_0265.jpg",
+ "width": 3000,
+ "height": 2421,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    526,
+    54,
+    955,
+    153
+   ],
+   "text": "Den 30. April",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    101,
+    1391,
+    231
+   ],
+   "text": "emot både Secreteraren och Häradshöfdin¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    187,
+    1007,
+    307
+   ],
+   "text": "gen i morgon afgifwa.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    218,
+    1389,
+    374
+   ],
+   "text": "I anseende härtill och då Secreteraren",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    308,
+    1391,
+    442
+   ],
+   "text": "von Engeström redan tillkännagifwit,",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    366,
+    1381,
+    499
+   ],
+   "text": "det han icke hade något widare at",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    436,
+    1380,
+    556
+   ],
+   "text": "til förklaring anföra, fann Kongl.",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    510,
+    1372,
+    649
+   ],
+   "text": "HofRätten nödigt at äfwen höra",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    574,
+    1379,
+    714
+   ],
+   "text": "Häradshöfdingen Nordell, huruwida",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    636,
+    1375,
+    784
+   ],
+   "text": "han för sin del kunde hafwa nå¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    707,
+    1394,
+    849
+   ],
+   "text": "got ytterligare i målet at andra",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    769,
+    1378,
+    922
+   ],
+   "text": "ga, eller någre wittnen och bewis",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    852,
+    1321,
+    980
+   ],
+   "text": "at åberopa, och lät derföre be¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    913,
+    1367,
+    1045
+   ],
+   "text": "mälte Häradshöfdinge förekom¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    975,
+    1342,
+    1106
+   ],
+   "text": "ma, då han, härom tilspord",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1053,
+    1370,
+    1201
+   ],
+   "text": "först förklarade sig icke kunna",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1128,
+    1376,
+    1258
+   ],
+   "text": "i denne del utlåta, innan han",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1207,
+    1373,
+    1350
+   ],
+   "text": "blefwo underrättad, om Actor hade",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1271,
+    1393,
+    1414
+   ],
+   "text": "någre flere wittnen emot Nordell",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1329,
+    1375,
+    1455
+   ],
+   "text": "men enär Actor dertill swarat",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1409,
+    1377,
+    1529
+   ],
+   "text": "Nej, yttrade sedermera Nordell",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    1480,
+    1395,
+    1606
+   ],
+   "text": "hwarken äskade någre witt¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    1502,
+    513,
+    1560
+   ],
+   "text": "han",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1514,
+    413,
+    1622
+   ],
+   "text": "at",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1129,
+    1538,
+    1292,
+    1591
+   ],
+   "text": "vidare",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1552,
+    1389,
+    1684
+   ],
+   "text": "nens hörande, eller hade något",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1610,
+    1399,
+    1725
+   ],
+   "text": "i målet at tillägga, utan afbi¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1678,
+    1385,
+    1814
+   ],
+   "text": "dade Actors sluteliga utlåtande,",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1742,
+    1398,
+    1878
+   ],
+   "text": "Och förnyade ytterligare Nordell",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1806,
+    1390,
+    1967
+   ],
+   "text": "sin förut gjorde anhållan, att",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1882,
+    1400,
+    2002
+   ],
+   "text": "medlertid få wistas i sitt hus, un¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1968,
+    861,
+    2065
+   ],
+   "text": "der bewakning.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    2002,
+    1419,
+    2124
+   ],
+   "text": "Efter det Häradshöfdingen Nordell",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    2083,
+    1408,
+    2198
+   ],
+   "text": "åter blifwit utförd och Anton Borg¬",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    2145,
+    1372,
+    2278
+   ],
+   "text": "mästaren fagerström afträdt.",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1105,
+    2202,
+    1351,
+    2278
+   ],
+   "text": "Resolverades",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1914,
+    43,
+    2350,
+    150
+   ],
+   "text": "Den 30. April",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1931,
+    105,
+    2316,
+    229
+   ],
+   "text": "Resolverades",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    201,
+    2748,
+    329
+   ],
+   "text": "At Kong. HofRätten ej finner hinder",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    281,
+    2745,
+    383
+   ],
+   "text": "med mindre Actor så fort sig gjöra",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    357,
+    2747,
+    474
+   ],
+   "text": "låter, må med sluteligt utlåtande",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    417,
+    2729,
+    549
+   ],
+   "text": "i målet angående Secreteraren",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    481,
+    2746,
+    599
+   ],
+   "text": "von Ingeström och Häradshöfdingen",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    541,
+    2752,
+    669
+   ],
+   "text": "Pordell inkomma; och will Kongl.",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    619,
+    2769,
+    738
+   ],
+   "text": "HofRätten sedermera öfwer Nordells",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    675,
+    2748,
+    818
+   ],
+   "text": "anhållan om förändring i be¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    742,
+    2738,
+    869
+   ],
+   "text": "wakningssättet sig yttra; hwil¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    808,
+    2740,
+    949
+   ],
+   "text": "ket beslut för Actor, då han åter",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    881,
+    2773,
+    1016
+   ],
+   "text": "förekommit, mundteligen afsades,",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    952,
+    2735,
+    1097
+   ],
+   "text": "och förständigades därpå Befäl¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1018,
+    2724,
+    1174
+   ],
+   "text": "hafwande Officeraren, at låta",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1102,
+    2736,
+    1239
+   ],
+   "text": "Häradshöfdingen Nordell til Ar¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1173,
+    2266,
+    1306
+   ],
+   "text": "resten återföras.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1802,
+    1255,
+    2765,
+    1393
+   ],
+   "text": "Sluteligen uplästes Herr Öfwer¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1335,
+    2699,
+    1466
+   ],
+   "text": "Ståthållarens, med mera, Baron",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1421,
+    2755,
+    1527
+   ],
+   "text": "Armfelts skrifvelse den 25te i denne",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1473,
+    2760,
+    1592
+   ],
+   "text": "månad, jämte åtföljande Förtek¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1536,
+    2761,
+    1656
+   ],
+   "text": "ning på Jacob Johan Ankarströms,",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1592,
+    2693,
+    1724
+   ],
+   "text": "til följe af Kong. HofRättens",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1660,
+    2752,
+    1777
+   ],
+   "text": "Resolution der förutestog de, med",
+   "conf": 0.734
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1740,
+    2747,
+    1849
+   ],
+   "text": "qwarstad belagde ägendom, så",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1809,
+    2762,
+    1928
+   ],
+   "text": "ock ett wid uptekning och sequestern",
+   "conf": 0.926
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1818,
+    1819,
+    1930,
+    1871
+   ],
+   "text": "det",
+   "conf": 0.808
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1863,
+    2781,
+    1991
+   ],
+   "text": "af samma ägendom hållate",
+   "conf": 0.9
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1945,
+    2734,
+    2047
+   ],
+   "text": "Protocoll; Och hade Herr Baron",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    2018,
+    2767,
+    2118
+   ],
+   "text": "och ÖfwerStåthållaren, uti ofwan¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    2080,
+    2723,
+    2200
+   ],
+   "text": "berörde skrifwelse hemstält, om",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    2144,
+    2720,
+    2268
+   ],
+   "text": "icke, til underdånigste följe af",
+   "conf": 0.986
+  }
+ ]
+}

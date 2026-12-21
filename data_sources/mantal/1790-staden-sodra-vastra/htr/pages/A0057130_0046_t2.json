@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0046_t2.jpg",
+ "width": 947,
+ "height": 1118,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    0,
+    530,
+    69
+   ],
+   "text": "N: 99.",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    56,
+    670,
+    156
+   ],
+   "text": "Bco Casseuren",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    120,
+    681,
+    222
+   ],
+   "text": "Abr: Kolmodin",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    191,
+    668,
+    273
+   ],
+   "text": "1. Sr resa.",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    308,
+    676,
+    425
+   ],
+   "text": "Ext: Ord: Kammar¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    392,
+    673,
+    494
+   ],
+   "text": "skrifn i Banquen",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    451,
+    679,
+    547
+   ],
+   "text": "C: A: Kolmodin",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    509,
+    673,
+    598
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    601,
+    672,
+    729
+   ],
+   "text": "Do Do Ns Kol¬",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    692,
+    659,
+    768
+   ],
+   "text": "modin",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    746,
+    661,
+    822
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    843,
+    668,
+    958
+   ],
+   "text": "Ext: Bco dreng.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    930,
+    681,
+    1022
+   ],
+   "text": "Olof Sundström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    989,
+    663,
+    1074
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.84
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0063_t2.jpg",
+ "width": 848,
+ "height": 817,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    3,
+    504,
+    65
+   ],
+   "text": "9. enk. i",
+   "conf": 0.741
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    33,
+    587,
+    147
+   ],
+   "text": "Anhållan Olof",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    91,
+    577,
+    192
+   ],
+   "text": "Holmberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    148,
+    605,
+    282
+   ],
+   "text": "2 Gosar N: Sand¬",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    218,
+    607,
+    297
+   ],
+   "text": "pröm.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    283,
+    613,
+    365
+   ],
+   "text": "Er: Brundin",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    343,
+    601,
+    435
+   ],
+   "text": "pigan",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    491,
+    616,
+    634
+   ],
+   "text": "Juda Betjen¬",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    573,
+    615,
+    679
+   ],
+   "text": "Abr. Barach",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    648,
+    607,
+    736
+   ],
+   "text": "1: sist. uhr",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    697,
+    628,
+    807
+   ],
+   "text": "hos Gumpert Hissch",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    770,
+    440,
+    807
+   ],
+   "text": "No 168.",
+   "conf": 0.756
+  }
+ ]
+}

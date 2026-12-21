@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0311_t2.jpg",
+ "width": 869,
+ "height": 1000,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    48,
+    587,
+    151
+   ],
+   "text": "Fröken Gusta",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    109,
+    600,
+    208
+   ],
+   "text": "Mannercrantz",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    219,
+    607,
+    357
+   ],
+   "text": "Segelmak: Stycke",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    326,
+    603,
+    425
+   ],
+   "text": "mästl: Mag. And:",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    379,
+    535,
+    467
+   ],
+   "text": "Ceder¬",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    437,
+    590,
+    548
+   ],
+   "text": "Hust.",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    524,
+    610,
+    658
+   ],
+   "text": "Besökare änk",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    612,
+    594,
+    742
+   ],
+   "text": "Br: Mr Löfblad",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    738,
+    610,
+    868
+   ],
+   "text": "Bod Jungtrun",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    829,
+    610,
+    943
+   ],
+   "text": "M: Cath: Åkerström",
+   "conf": 0.996
+  }
+ ]
+}

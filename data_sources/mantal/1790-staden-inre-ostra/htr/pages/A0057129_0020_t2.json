@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0020_t2.jpg",
+ "width": 941,
+ "height": 1240,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    11,
+    687,
+    144
+   ],
+   "text": "Kungl Præsident",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    116,
+    683,
+    211
+   ],
+   "text": "Secreter: von Asp",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    179,
+    675,
+    270
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    243,
+    683,
+    334
+   ],
+   "text": "drängen Knut",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    297,
+    684,
+    412
+   ],
+   "text": "Grönberg",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    399,
+    454,
+    487
+   ],
+   "text": "",
+   "conf": 0.418
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    465,
+    651,
+    563
+   ],
+   "text": "N: 34 & 35 — et 225.",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    567,
+    670,
+    705
+   ],
+   "text": "Guldsmeden",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    652,
+    639,
+    744
+   ],
+   "text": "Fredr. Wildt",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    719,
+    650,
+    812
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    774,
+    667,
+    871
+   ],
+   "text": "12 dubl. senstl:",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    851,
+    671,
+    952
+   ],
+   "text": "årl: Hyra",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    908,
+    663,
+    1010
+   ],
+   "text": "Rßr 55: 26: 8.",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    978,
+    661,
+    1100
+   ],
+   "text": "Gesällen And:",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    1049,
+    667,
+    1142
+   ],
+   "text": "Sundström",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    1112,
+    645,
+    1226
+   ],
+   "text": "Gosen Andr",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1173,
+    662,
+    1231
+   ],
+   "text": "Wallin",
+   "conf": 0.908
+  }
+ ]
+}

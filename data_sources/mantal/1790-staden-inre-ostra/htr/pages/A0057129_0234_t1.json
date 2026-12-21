@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0234_t1.jpg",
+ "width": 948,
+ "height": 1197,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    412,
+    687,
+    525
+   ],
+   "text": "N: 639 d 610. Transport",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    475,
+    682,
+    619
+   ],
+   "text": "Finska Kyrkans",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    560,
+    519,
+    675
+   ],
+   "text": "Hus.",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    624,
+    646,
+    734
+   ],
+   "text": "årl: Hyra",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    704,
+    639,
+    828
+   ],
+   "text": "Rsdr 45: 26: 8.",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    776,
+    684,
+    886
+   ],
+   "text": "1/4 dubl: fem el",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    850,
+    643,
+    964
+   ],
+   "text": "14: mkl: do",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    970,
+    710,
+    1101
+   ],
+   "text": "Klockare Änk",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    1065,
+    717,
+    1195
+   ],
+   "text": "Eva Mr Lenning",
+   "conf": 0.957
+  }
+ ]
+}

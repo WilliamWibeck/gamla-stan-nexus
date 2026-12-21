@@ -1,0 +1,209 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  10,
+  13,
+  14,
+  21,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Uhrmakaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Jacob",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hervéghr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "tjenstl",
+      "name": "Magd",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "594"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Skrädd: ank",
+    "head_name": "arf.s hus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 20,
+   "answer": {
+    "head_title": "Hofdahls",
+    "head_name": "Skrädd: Löderholm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "Söderholm",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "andel uthgörs",
+     "mot Ap. 675:4.",
+     "bet: sjelf där",
+     "han bor 72 Rßr",
+     "9: ank: samstl"
+    ],
+    "rent": "675:4"
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 27,
+   "answer": {
+    "head_title": "Guldenbetare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Apehul: Er: Burman",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr 1 do"
+    ],
+    "rent": "Hust."
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 31,
+   "answer": {
+    "head_title": "Chor Songaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: Soph.",
+      "count": 1,
+      "ages": [
+       24,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Wretling",
+      "count": 1,
+      "ages": [
+       24,
+       15,
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  13,
+  21,
+  28
+ ]
+}

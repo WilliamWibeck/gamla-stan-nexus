@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0168_t2.jpg",
+ "width": 898,
+ "height": 1247,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    11,
+    613,
+    107
+   ],
+   "text": "Peruque Makl",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    79,
+    598,
+    186
+   ],
+   "text": "änk. Hedvig",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    152,
+    628,
+    255
+   ],
+   "text": "S: Hultgren",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    213,
+    623,
+    332
+   ],
+   "text": "2 datr Joha Soph:",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    292,
+    607,
+    397
+   ],
+   "text": "Gedv: Nora",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    344,
+    598,
+    472
+   ],
+   "text": "Son, Gesälln",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    414,
+    605,
+    504
+   ],
+   "text": "Jan Pehr",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    476,
+    622,
+    551
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    522,
+    607,
+    643
+   ],
+   "text": "Gesäl: Joh: Abr.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    592,
+    622,
+    674
+   ],
+   "text": "Edmarck.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    649,
+    642,
+    774
+   ],
+   "text": "Goßen And: Norström",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    840,
+    640,
+    977
+   ],
+   "text": "KronoBefalln",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    956,
+    638,
+    1051
+   ],
+   "text": "Måns Änkan",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1009,
+    641,
+    1091
+   ],
+   "text": "Rosvall",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    1083,
+    603,
+    1177
+   ],
+   "text": "dotr: Ma",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    1150,
+    638,
+    1245
+   ],
+   "text": "2 pigor",
+   "conf": 0.973
+  }
+ ]
+}

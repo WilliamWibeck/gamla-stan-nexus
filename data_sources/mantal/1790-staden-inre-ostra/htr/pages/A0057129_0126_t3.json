@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0126_t3.jpg",
+ "width": 996,
+ "height": 777,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    47,
+    692,
+    154
+   ],
+   "text": "Wågdräng ank",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    132,
+    204,
+    223
+   ],
+   "text": "474",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    129,
+    693,
+    265
+   ],
+   "text": "Stina Zetterbom",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    272,
+    656,
+    411
+   ],
+   "text": "Kutskhust. Eva St:",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    365,
+    694,
+    438
+   ],
+   "text": "Lindblad",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    386,
+    680,
+    519
+   ],
+   "text": "man ses Consulan Piiron",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    467,
+    680,
+    532
+   ],
+   "text": "pigan.",
+   "conf": 0.968
+  }
+ ]
+}

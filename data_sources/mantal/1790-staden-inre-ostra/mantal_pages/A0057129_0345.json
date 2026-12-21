@@ -1,0 +1,208 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  7,
+  10,
+  12,
+  16,
+  19,
+  22,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Coopvandie Skapps",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "huftl.",
+      "name": "An: Cath:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Lindgren",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 8,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Lov: Åkersberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 11,
+   "answer": {
+    "head_title": "Uhrmak",
+    "head_name": "And: Grahn",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "Gesä",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "silf."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 15,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Uli Runberg",
+    "head_sex": "f",
+    "head_age": 26,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Kock N: 867."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 18,
+   "answer": {
+    "head_title": "Sold",
+    "head_name": "Joh: Lilja",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 20,
+   "answer": {
+    "head_title": "Smeds",
+    "head_name": "An: Br. Westerman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 30,
+   "answer": {
+    "head_title": "Sjöms",
+    "head_name": "Judith Michelsson",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "9: enk. fenstl:",
+     "2 mindre do",
+     "Conthyrde rum.",
+     "håller Krog"
+    ],
+    "rent": "Rdr 22:10:8."
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 35,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Gre Fahlborg",
+    "head_sex": "f",
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hudding",
+      "count": 1,
+      "ages": [
+       32,
+       4,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  7,
+  9,
+  12,
+  16,
+  19,
+  22,
+  32
+ ]
+}

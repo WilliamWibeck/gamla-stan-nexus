@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0075_t2.jpg",
+ "width": 1060,
+ "height": 1390,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    19,
+    649,
+    154
+   ],
+   "text": "HofLaquaijen",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    102,
+    661,
+    212
+   ],
+   "text": "Pet: Forssberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    173,
+    651,
+    290
+   ],
+   "text": "Hust.",
+   "conf": 0.732
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    245,
+    634,
+    341
+   ],
+   "text": "pigan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    365,
+    518,
+    433
+   ],
+   "text": "N: 154.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    412,
+    694,
+    561
+   ],
+   "text": "Hofslagaren",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    485,
+    693,
+    606
+   ],
+   "text": "Joh: Wahlström",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    552,
+    678,
+    641
+   ],
+   "text": "1 Sr uhr",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    608,
+    674,
+    716
+   ],
+   "text": "Hust:",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    667,
+    678,
+    764
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    674,
+    681,
+    791
+   ],
+   "text": "delag 1 gd uhr",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    697,
+    413,
+    792
+   ],
+   "text": "Förblif",
+   "conf": 0.647
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    741,
+    623,
+    857
+   ],
+   "text": "2 Skalla Do",
+   "conf": 0.617
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    799,
+    427,
+    857
+   ],
+   "text": "2. rikla",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    817,
+    649,
+    936
+   ],
+   "text": "3: Gosar Claes.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    872,
+    679,
+    950
+   ],
+   "text": "Bomeling",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    924,
+    683,
+    1008
+   ],
+   "text": "dan Er: Broskan",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    971,
+    694,
+    1070
+   ],
+   "text": "Jan Söderström",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    1030,
+    688,
+    1140
+   ],
+   "text": "2 pigor",
+   "conf": 0.884
+  }
+ ]
+}

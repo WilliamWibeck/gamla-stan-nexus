@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0064_t1.jpg",
+ "width": 999,
+ "height": 1418,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    470,
+    390,
+    704,
+    487
+   ],
+   "text": "Transport",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    465,
+    691,
+    578
+   ],
+   "text": "Boktryckare",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    547,
+    676,
+    678
+   ],
+   "text": "Gesäll: Carl",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    625,
+    684,
+    711
+   ],
+   "text": "Nordblad",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    699,
+    685,
+    806
+   ],
+   "text": "hos Holmberg N: 162.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    910,
+    691,
+    1045
+   ],
+   "text": "Inkjöparen",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    999,
+    617,
+    1079
+   ],
+   "text": "Hört",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1058,
+    671,
+    1151
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    1110,
+    679,
+    1216
+   ],
+   "text": "Hust.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    1175,
+    700,
+    1266
+   ],
+   "text": "hos Keyserlige Munister",
+   "conf": 0.782
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    484,
+    1229,
+    679,
+    1305
+   ],
+   "text": "son",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    1265,
+    693,
+    1378
+   ],
+   "text": "Slägtingen Jung",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1341,
+    703,
+    1414
+   ],
+   "text": "fru An: Hageman",
+   "conf": 0.98
+  }
+ ]
+}

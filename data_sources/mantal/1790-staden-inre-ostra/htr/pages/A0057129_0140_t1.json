@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0140_t1.jpg",
+ "width": 926,
+ "height": 1118,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    381,
+    682,
+    472
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    435,
+    564,
+    545
+   ],
+   "text": "Domt.",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    539,
+    613,
+    607
+   ],
+   "text": "No 361. till Bra¬",
+   "conf": 0.627
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    569,
+    702,
+    677
+   ],
+   "text": "drickare Ank:",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    643,
+    703,
+    724
+   ],
+   "text": "An: Ma Halment",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    711,
+    654,
+    815
+   ],
+   "text": "17: dub. fenst.",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    782,
+    578,
+    883
+   ],
+   "text": "8 enk: do",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    839,
+    665,
+    952
+   ],
+   "text": "årl: hyrer R: 156: 32.",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    907,
+    670,
+    1035
+   ],
+   "text": "Syster dotr Mo Lied",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    978,
+    591,
+    1074
+   ],
+   "text": "Foster dotr",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    1056,
+    671,
+    1116
+   ],
+   "text": "Pupillen Carl",
+   "conf": 0.994
+  }
+ ]
+}

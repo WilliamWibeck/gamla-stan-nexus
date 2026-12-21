@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0025_t2.jpg",
+ "width": 843,
+ "height": 990,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    133,
+    77,
+    602,
+    198
+   ],
+   "text": "Badaren Carl",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    162,
+    593,
+    277
+   ],
+   "text": "Gots: Lehman",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    229,
+    594,
+    329
+   ],
+   "text": "Hust.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    127,
+    283,
+    605,
+    394
+   ],
+   "text": "Lärlingen Joh",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    369,
+    602,
+    485
+   ],
+   "text": "Gust: Bildman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    434,
+    600,
+    546
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    631,
+    609,
+    768
+   ],
+   "text": "Jungfrunna",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    735,
+    406,
+    823
+   ],
+   "text": "Joh: Soph:",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    786,
+    618,
+    874
+   ],
+   "text": "Mar. Lotta Meisner",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    851,
+    366,
+    936
+   ],
+   "text": "Gr: Lisa",
+   "conf": 0.941
+  }
+ ]
+}

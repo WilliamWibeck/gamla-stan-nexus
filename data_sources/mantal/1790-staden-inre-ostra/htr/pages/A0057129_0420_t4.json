@@ -1,0 +1,48 @@
+{
+ "image": "A0057129_0420_t4.jpg",
+ "width": 862,
+ "height": 463,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    13,
+    855,
+    95
+   ],
+   "text": "Hustru Erli",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    65,
+    836,
+    156
+   ],
+   "text": "Södra Vest:",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    122,
+    851,
+    231
+   ],
+   "text": "Hustru Ekman",
+   "conf": 0.995
+  }
+ ]
+}

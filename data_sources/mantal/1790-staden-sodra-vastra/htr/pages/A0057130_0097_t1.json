@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0097_t1.jpg",
+ "width": 1071,
+ "height": 1466,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    367,
+    625,
+    466
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    431,
+    605,
+    539
+   ],
+   "text": "Notar: Joh: P:",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    507,
+    606,
+    590
+   ],
+   "text": "Sandberg",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    573,
+    601,
+    654
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    661,
+    495,
+    734
+   ],
+   "text": "N: 211 til 214.",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    711,
+    617,
+    829
+   ],
+   "text": "Sadetmakaren",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    790,
+    617,
+    897
+   ],
+   "text": "J: D: Finck¬",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    843,
+    598,
+    924
+   ],
+   "text": "1: Sr uhr.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    887,
+    615,
+    983
+   ],
+   "text": "Hust.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    956,
+    618,
+    1072
+   ],
+   "text": "3 Sr 6 Dr 5",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    1092,
+    621,
+    1245
+   ],
+   "text": "Gesäl: Carl",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1178,
+    624,
+    1283
+   ],
+   "text": "Rosenlund",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1224,
+    605,
+    1304
+   ],
+   "text": "1 do uhr",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    1264,
+    634,
+    1411
+   ],
+   "text": "2 Gosar Jon: Sund",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    1341,
+    550,
+    1405
+   ],
+   "text": "berg.",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    1377,
+    637,
+    1464
+   ],
+   "text": "Chr: Hollmén",
+   "conf": 0.992
+  }
+ ]
+}

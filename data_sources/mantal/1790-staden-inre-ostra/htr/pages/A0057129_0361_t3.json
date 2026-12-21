@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0361_t3.jpg",
+ "width": 876,
+ "height": 785,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    417,
+    1,
+    677,
+    64
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    5,
+    666,
+    68
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    32,
+    656,
+    141
+   ],
+   "text": "årl. Hyra",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    205,
+    36,
+    659,
+    140
+   ],
+   "text": "arl. Hyra",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    102,
+    667,
+    197
+   ],
+   "text": "Ridr 38: 42. 8.",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    227,
+    102,
+    674,
+    198
+   ],
+   "text": "Rßr 38. 42. 8.",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    145,
+    676,
+    257
+   ],
+   "text": "12. dubl: fenstl",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    217,
+    147,
+    672,
+    262
+   ],
+   "text": "12. dubl: fenstl",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    230,
+    224,
+    599,
+    298
+   ],
+   "text": "2: enk. do",
+   "conf": 0.75
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    237,
+    501,
+    296
+   ],
+   "text": "2. mel.",
+   "conf": 0.671
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    266,
+    609,
+    344
+   ],
+   "text": "3: mindre do",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    219,
+    269,
+    613,
+    365
+   ],
+   "text": "3: mindre do",
+   "conf": 0.972
+  }
+ ]
+}

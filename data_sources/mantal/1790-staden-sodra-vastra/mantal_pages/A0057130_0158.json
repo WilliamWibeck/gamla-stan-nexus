@@ -1,0 +1,187 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  10,
+  17,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Gros Handl:",
+    "head_name": "Joh: Medling",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh: Gummer",
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       35,
+       4
+      ]
+     },
+     {
+      "role": "v. Consul",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: gd usa",
+     "Cont: bet: 9:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 15,
+   "answer": {
+    "head_title": "Gnospelius",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Adam",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Nyman",
+      "count": 1,
+      "ages": [
+       2,
+       36,
+       4
+      ]
+     },
+     {
+      "role": "handern",
+      "name": "Hust",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 26,
+   "answer": {
+    "head_title": "ÖfwerInspect:n",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Fröken Sta",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Förgyllare",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Ol: Jac:",
+      "count": 1,
+      "ages": [
+       9,
+       15
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr.",
+     "in 396.",
+     "Ext: Stumpel bet",
+     "vid Stora Barnhus"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 33,
+   "answer": {
+    "head_title": "Fabriquen",
+    "head_name": "Olof Rostlund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piquin",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1de",
+     "uhr"
+    ],
+    "rent": "Hust."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  16,
+  27
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0157_t3.jpg",
+ "width": 873,
+ "height": 897,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    6,
+    693,
+    116
+   ],
+   "text": "Do Magr Bergström",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    49,
+    190,
+    137
+   ],
+   "text": "616",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    82,
+    656,
+    190
+   ],
+   "text": "hos Lindbergs änka N: 416.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    198,
+    666,
+    321
+   ],
+   "text": "Jon: Zelling",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    282,
+    668,
+    401
+   ],
+   "text": "hos Biverlvå N 418",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    377,
+    689,
+    520
+   ],
+   "text": "Do And. Hernblad",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    463,
+    202,
+    560
+   ],
+   "text": "618.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    490,
+    630,
+    588
+   ],
+   "text": "hos Stolpengren N. 411.",
+   "conf": 0.951
+  }
+ ]
+}

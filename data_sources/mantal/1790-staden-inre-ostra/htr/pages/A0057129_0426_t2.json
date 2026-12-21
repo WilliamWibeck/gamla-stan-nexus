@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0426_t2.jpg",
+ "width": 946,
+ "height": 1354,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    0,
+    938,
+    104
+   ],
+   "text": "Wictualie handtaren Stob",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    739,
+    40,
+    934,
+    148
+   ],
+   "text": "Bodan",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    113,
+    939,
+    271
+   ],
+   "text": "Larsson Larss Iir Bret",
+   "conf": 0.687
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    228,
+    908,
+    404
+   ],
+   "text": "Bokbindaren Rising",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    373,
+    828,
+    533
+   ],
+   "text": "Bagaren Enegren",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    469,
+    932,
+    634
+   ],
+   "text": "Bokbindaren Oct 2 M",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    591,
+    941,
+    755
+   ],
+   "text": "Hanskmakaren Berg",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    726,
+    914,
+    856
+   ],
+   "text": "Alderman Sneidler",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    826,
+    944,
+    988
+   ],
+   "text": "Larskrans: Ad. Reuts",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    943,
+    583,
+    1101
+   ],
+   "text": "do do",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    695,
+    1008,
+    943,
+    1152
+   ],
+   "text": "Syltgå",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    1101,
+    937,
+    1266
+   ],
+   "text": "Hustru Ekman",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    1224,
+    938,
+    1345
+   ],
+   "text": "Hustrurna Sundberg en",
+   "conf": 0.907
+  }
+ ]
+}

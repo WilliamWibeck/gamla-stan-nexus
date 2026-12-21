@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0071_t3.jpg",
+ "width": 876,
+ "height": 1248,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    458,
+    2,
+    620,
+    58
+   ],
+   "text": "1 dr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    30,
+    639,
+    172
+   ],
+   "text": "årl: Hyra Rp: 60.",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    132,
+    632,
+    270
+   ],
+   "text": "2 Gesälr Jon:",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    208,
+    642,
+    290
+   ],
+   "text": "Hallberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    260,
+    631,
+    339
+   ],
+   "text": "1 da uhr",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    312,
+    611,
+    396
+   ],
+   "text": "No Albeck",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    371,
+    690,
+    509
+   ],
+   "text": "Gossen Jan Ekblom",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    457,
+    660,
+    580
+   ],
+   "text": "2 pigor",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    554,
+    667,
+    652
+   ],
+   "text": "3. dela fr lufter",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    606,
+    480,
+    681
+   ],
+   "text": "6. enkla",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    700,
+    663,
+    825
+   ],
+   "text": "dhn Bokhåln",
+   "conf": 0.749
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    791,
+    624,
+    889
+   ],
+   "text": "D: Thun",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    856,
+    622,
+    954
+   ],
+   "text": "1 do åhr.",
+   "conf": 0.925
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0202_t1.jpg",
+ "width": 892,
+ "height": 1046,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    337,
+    659,
+    476
+   ],
+   "text": "Monium Transport",
+   "conf": 0.744
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    93,
+    428,
+    684,
+    574
+   ],
+   "text": "706 Kryddkräm¬",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    510,
+    687,
+    608
+   ],
+   "text": "ank. Östlander",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    592,
+    540,
+    693
+   ],
+   "text": "Hus.",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    637,
+    682,
+    749
+   ],
+   "text": "ålet Hyra",
+   "conf": 0.671
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    720,
+    623,
+    827
+   ],
+   "text": "Rßr 91.32.",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    798,
+    651,
+    903
+   ],
+   "text": "2: dubl: hanstl:",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    872,
+    604,
+    967
+   ],
+   "text": "8: mela do",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    934,
+    636,
+    1042
+   ],
+   "text": "6: mindre do",
+   "conf": 0.933
+  }
+ ]
+}

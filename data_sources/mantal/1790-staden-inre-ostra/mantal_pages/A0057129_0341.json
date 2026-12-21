@@ -1,0 +1,200 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  3,
+  12,
+  17,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "laquaijen",
+      "name": "Krononen",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "på Kron Stat",
+    "head_name": "Joh: Lundmarck",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "tjustl",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       36,
+       8
+      ]
+     },
+     {
+      "role": "g.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Hands Bekn",
+     "C: G: E: Kholm",
+     "skrift hos Maring."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 16,
+   "answer": {
+    "head_title": "Brygg",
+    "head_name": "Carl Joh Wiers",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "Hus.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rdr 233",
+     "16",
+     "enkl",
+     "fenstl"
+    ],
+    "rent": "Hyra"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Mätaren",
+    "head_name": "P:",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "håller Krog No 408"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 27,
+   "answer": {
+    "head_title": "Mätaren",
+    "head_name": "Chr. Mengel",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Swarmode",
+      "count": 1,
+      "ages": [
+       69
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Fæderham",
+      "count": 1,
+      "ages": [
+       69
+      ]
+     }
+    ],
+    "items": [
+     "håller Krög"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  12,
+  17,
+  21
+ ]
+}

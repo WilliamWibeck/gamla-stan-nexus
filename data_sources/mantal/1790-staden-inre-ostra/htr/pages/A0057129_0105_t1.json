@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0105_t1.jpg",
+ "width": 839,
+ "height": 814,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    379,
+    631,
+    497
+   ],
+   "text": "Enten Transport",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    440,
+    595,
+    564
+   ],
+   "text": "Kemiskrifn",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    55,
+    530,
+    621,
+    643
+   ],
+   "text": "386 Gust: Lindvall",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    588,
+    605,
+    694
+   ],
+   "text": "vid Landt Tullen",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    643,
+    630,
+    732
+   ],
+   "text": "1: silfl uti",
+   "conf": 0.834
+  }
+ ]
+}

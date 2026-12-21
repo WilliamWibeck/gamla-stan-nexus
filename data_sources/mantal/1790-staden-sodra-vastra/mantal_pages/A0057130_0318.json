@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "n_lines": 45,
+ "model_heads": [
+  5,
+  24,
+  37
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 4,
+   "answer": {
+    "head_title": "Afsked: Cornetten\noch KronoInspect",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 23,
+   "answer": {
+    "head_title": "April C: Liden",
+    "head_name": "April C: Liden",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "uhro",
+      "count": 1,
+      "ages": [
+       37
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "broder",
+      "name": "Carl Fr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hulting",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "betjent",
+      "name": "Lars",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "in wingström",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: gd uhr.",
+     "21: dubl: fenst.",
+     "10: enkta do",
+     "1: pr wagns och ar¬",
+     "bets Hästar för rörelsen hemma."
+    ],
+    "rent": "Rs: 144. 21 2/3"
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 35,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "And: Sundell",
+    "head_sex": "m",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Wihrström",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Krutskan Frölund",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Er: Alm",
+      "count": 3,
+      "ages": [
+       50,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "3 pigor",
+     "3 prung: Er: Alm",
+     "1: penspr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 37,
+   "first": 37,
+   "last": 45,
+   "answer": {
+    "head_title": "Lärftskräm",
+    "head_name": "Ol: Söderström",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "gd",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "L: Sv: Bergman",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "hust.",
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  5,
+  24,
+  37
+ ]
+}

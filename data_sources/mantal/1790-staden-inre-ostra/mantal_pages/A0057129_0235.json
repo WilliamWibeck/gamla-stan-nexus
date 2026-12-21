@@ -1,0 +1,155 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  12,
+  20,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Lisa Warell",
+    "head_sex": "f",
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Jouvel",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lisa Wesström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silfjuse."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 19,
+   "answer": {
+    "head_title": "Af.n Bornäst.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "InDeBetom",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "69: dub. fenstl:",
+     "32: en kl: Do"
+    ],
+    "rent": "Mar 331: 32."
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 29,
+   "answer": {
+    "head_title": "Commerce Rådin",
+    "head_name": "Eva Ulr. Hagtorn",
+    "head_sex": "f",
+    "head_age": 22,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jan Gust:",
+      "count": 1,
+      "ages": [
+       14
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "V.",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     }
+    ],
+    "items": [
+     "1. gulduhr",
+     "1: silf. är"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 34,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Märta",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "magd",
+      "name": "Teutinger",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: rum med sitan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  20,
+  30
+ ]
+}

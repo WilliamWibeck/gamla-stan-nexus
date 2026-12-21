@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0190_t3.jpg",
+ "width": 905,
+ "height": 824,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    12,
+    649,
+    140
+   ],
+   "text": "Sjöms änkan",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    64,
+    27,
+    113,
+    140
+   ],
+   "text": "M",
+   "conf": 0.665
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    79,
+    682,
+    201
+   ],
+   "text": "Ing: Lindström",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    191,
+    637,
+    347
+   ],
+   "text": "50 Madma Ulr.",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    283,
+    680,
+    391
+   ],
+   "text": "Ekengren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    359,
+    652,
+    441
+   ],
+   "text": "piquen",
+   "conf": 0.858
+  }
+ ]
+}

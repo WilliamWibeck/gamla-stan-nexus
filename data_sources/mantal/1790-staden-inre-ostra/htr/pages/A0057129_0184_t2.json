@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0184_t2.jpg",
+ "width": 879,
+ "height": 902,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    3,
+    591,
+    129
+   ],
+   "text": "Tros Kutsk",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    133,
+    102,
+    587,
+    229
+   ],
+   "text": "Hust. An: Gr.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    175,
+    570,
+    283
+   ],
+   "text": "Almberg",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    324,
+    623,
+    467
+   ],
+   "text": "Köcks Lärling",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    430,
+    531,
+    562
+   ],
+   "text": "Isr: Feiff",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    495,
+    612,
+    614
+   ],
+   "text": "hust.",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    565,
+    570,
+    669
+   ],
+   "text": "1: Sn 1. dr",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    647,
+    598,
+    791
+   ],
+   "text": "håller Spisqv:",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    726,
+    520,
+    824
+   ],
+   "text": "No 95.",
+   "conf": 0.989
+  }
+ ]
+}

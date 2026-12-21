@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0360_t1.jpg",
+ "width": 909,
+ "height": 1305,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    398,
+    657,
+    495
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    466,
+    655,
+    603
+   ],
+   "text": "Hands Bokhål",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    560,
+    642,
+    657
+   ],
+   "text": "S: P: Möllers Fru",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    621,
+    640,
+    700
+   ],
+   "text": "1: guldsisa",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    681,
+    655,
+    765
+   ],
+   "text": "man skrift i Compa",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    732,
+    551,
+    804
+   ],
+   "text": "med Hebbe.",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    782,
+    489,
+    894
+   ],
+   "text": "Jungfru",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    853,
+    615,
+    973
+   ],
+   "text": "Laquaijen A:",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    925,
+    627,
+    1013
+   ],
+   "text": "Schvera",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    982,
+    641,
+    1056
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    1041,
+    641,
+    1132
+   ],
+   "text": "2 pigor.",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    1098,
+    638,
+    1221
+   ],
+   "text": "H:rum med si¬",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    1190,
+    624,
+    1293
+   ],
+   "text": "den Meubler",
+   "conf": 0.895
+  }
+ ]
+}

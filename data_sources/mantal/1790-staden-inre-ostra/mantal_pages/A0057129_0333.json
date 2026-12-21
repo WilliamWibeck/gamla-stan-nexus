@@ -1,0 +1,255 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  3,
+  10,
+  16,
+  20,
+  23,
+  24,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Totties Artl.",
+    "head_sex": null,
+    "head_age": 34,
+    "widow": true,
+    "people": [],
+    "items": [
+     "dubl: fenstl",
+     "mkl: do",
+     "mindre do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 15,
+   "answer": {
+    "head_title": "Ands",
+    "head_name": "Tottie",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gdich",
+      "name": null,
+      "count": 1,
+      "ages": [
+       59,
+       4
+      ]
+     },
+     {
+      "role": "gr uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       33
+      ]
+     },
+     {
+      "role": "tgd uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       33,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. gdich",
+     "1. gr uhr",
+     "tgd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "handelsComp.",
+    "head_name": "J: A: Grove",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Contr betjente",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "6."
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "gduhr",
+    "head_name": "Calvande",
+    "head_sex": "m",
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "suhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "J: G:",
+    "head_name": "Calvander",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Pet. H. Sylvän",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Srist",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "P.",
+    "head_name": "P. Lindroth",
+    "head_sex": null,
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "M: U: Sundmo",
+      "count": 1,
+      "ages": [
+       46
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1g uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 36,
+   "answer": {
+    "head_title": "M: E: Wahlein",
+    "head_name": "M: E: Wahlein",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Eric",
+      "count": 1,
+      "ages": [
+       34
+      ]
+     },
+     {
+      "role": "förlägare",
+      "name": "Folman",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "hust:",
+      "count": 1,
+      "ages": [
+       2,
+       30,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "SS:",
+      "count": 1,
+      "ages": [
+       2,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  16,
+  20,
+  23,
+  26,
+  30
+ ]
+}

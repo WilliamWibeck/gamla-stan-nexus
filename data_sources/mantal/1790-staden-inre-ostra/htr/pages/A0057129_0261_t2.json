@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0261_t2.jpg",
+ "width": 965,
+ "height": 1034,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    8,
+    644,
+    126
+   ],
+   "text": "Kammar Musicus",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    101,
+    672,
+    203
+   ],
+   "text": "Joh: Chr: Schatts",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    165,
+    620,
+    288
+   ],
+   "text": "hos Hertig Carl.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    218,
+    661,
+    332
+   ],
+   "text": "Hust.",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    280,
+    644,
+    409
+   ],
+   "text": "2 Sr",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    389,
+    640,
+    494
+   ],
+   "text": "2 pigor 5",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    457,
+    638,
+    586
+   ],
+   "text": "håller Spisepr",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    534,
+    508,
+    635
+   ],
+   "text": "No 165:",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    120,
+    641,
+    180,
+    714
+   ],
+   "text": "107",
+   "conf": 0.67
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    624,
+    689,
+    760
+   ],
+   "text": "Madell Mr Lisa Mengel",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    792,
+    686,
+    929
+   ],
+   "text": "Hr Lagman Baron",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    876,
+    687,
+    986
+   ],
+   "text": "Gust: Reuterholm",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    935,
+    627,
+    1025
+   ],
+   "text": "skrift på landet.",
+   "conf": 0.977
+  }
+ ]
+}

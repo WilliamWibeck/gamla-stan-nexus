@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0213_t1.jpg",
+ "width": 899,
+ "height": 981,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    71,
+    637,
+    197
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    159,
+    614,
+    277
+   ],
+   "text": "Fastors Änkt",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    56,
+    228,
+    145,
+    336
+   ],
+   "text": "872",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    241,
+    623,
+    351
+   ],
+   "text": "C: J: Wickbergs",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    295,
+    672,
+    407
+   ],
+   "text": "årlig Husbyre rß",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    367,
+    619,
+    468
+   ],
+   "text": "3: dubl: samstl:",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    438,
+    513,
+    525
+   ],
+   "text": "11: en kl. do",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    493,
+    506,
+    584
+   ],
+   "text": "1. mindre do",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    564,
+    553,
+    636
+   ],
+   "text": "N: 584: til 586.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    605,
+    638,
+    723
+   ],
+   "text": "Murgess Änk",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    78,
+    683,
+    637,
+    805
+   ],
+   "text": "873 Nora Cath: Björck¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    744,
+    634,
+    802
+   ],
+   "text": "man",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    788,
+    615,
+    877
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    843,
+    634,
+    942
+   ],
+   "text": "2 pigor",
+   "conf": 0.942
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0394_t1.jpg",
+ "width": 875,
+ "height": 1051,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    362,
+    640,
+    450
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    8,
+    412,
+    623,
+    592
+   ],
+   "text": "No 1466 Pigan Br. Frisk",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    550,
+    475,
+    635
+   ],
+   "text": "N: 879.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    595,
+    622,
+    728
+   ],
+   "text": "Kryddkräm",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    635,
+    162,
+    750
+   ],
+   "text": "170. 140.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    686,
+    613,
+    798
+   ],
+   "text": "Claes Jac: Dahl¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    759,
+    612,
+    838
+   ],
+   "text": "gren",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    798,
+    600,
+    886
+   ],
+   "text": "1 gd uhr.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    854,
+    613,
+    948
+   ],
+   "text": "Hust.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    909,
+    608,
+    1005
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    974,
+    615,
+    1049
+   ],
+   "text": "son",
+   "conf": 0.977
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0281_t2.jpg",
+ "width": 928,
+ "height": 1209,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    17,
+    599,
+    136
+   ],
+   "text": "Do Joh: Schavens",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    112,
+    574,
+    204
+   ],
+   "text": "hos Wallen N: 729.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    198,
+    598,
+    359
+   ],
+   "text": "Kutsk Hust.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    302,
+    581,
+    398
+   ],
+   "text": "Tenstedt",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    369,
+    628,
+    476
+   ],
+   "text": "man hos Apessor Laurens",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    419,
+    555,
+    468
+   ],
+   "text": "No 104.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    470,
+    617,
+    596
+   ],
+   "text": "Vinskjänken",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    556,
+    618,
+    658
+   ],
+   "text": "Jon: Feltman",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    618,
+    604,
+    710
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    676,
+    606,
+    786
+   ],
+   "text": "Hust.",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    720,
+    583,
+    858
+   ],
+   "text": "Systerde Gra",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    799,
+    617,
+    908
+   ],
+   "text": "Hasshagen",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    848,
+    605,
+    965
+   ],
+   "text": "Källar Ajosen",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    930,
+    595,
+    1042
+   ],
+   "text": "Carl G: Berg¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    1011,
+    616,
+    1085
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    1054,
+    615,
+    1134
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    1113,
+    541,
+    1172
+   ],
+   "text": "Meubler.",
+   "conf": 0.858
+  }
+ ]
+}

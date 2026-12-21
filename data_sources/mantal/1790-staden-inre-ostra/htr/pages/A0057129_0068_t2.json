@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0068_t2.jpg",
+ "width": 995,
+ "height": 961,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    10,
+    651,
+    41
+   ],
+   "text": "177.",
+   "conf": 0.269
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    10,
+    692,
+    76
+   ],
+   "text": "1: sist. uhr",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    55,
+    696,
+    166
+   ],
+   "text": "Carl Mag: Berggren",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    116,
+    690,
+    218
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    173,
+    689,
+    305
+   ],
+   "text": "2 Hoster And: Blom¬",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    456,
+    256,
+    632,
+    321
+   ],
+   "text": "gren.",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    291,
+    670,
+    358
+   ],
+   "text": "Joh: Tunberg",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    347,
+    683,
+    467
+   ],
+   "text": "Jungfr: Br: Zetter¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    468,
+    414,
+    648,
+    476
+   ],
+   "text": "bom",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    449,
+    467,
+    672,
+    558
+   ],
+   "text": "2 pigor 2/3",
+   "conf": 0.679
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    606,
+    677,
+    722
+   ],
+   "text": "Stämpelmäst.",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    689,
+    674,
+    790
+   ],
+   "text": "Ank. B: Schaldt",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    766,
+    624,
+    884
+   ],
+   "text": "dottr: St: Ba",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    854,
+    668,
+    908
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  }
+ ]
+}

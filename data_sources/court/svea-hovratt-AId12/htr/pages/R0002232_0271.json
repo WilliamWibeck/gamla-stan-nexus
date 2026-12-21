@@ -1,0 +1,588 @@
+{
+ "image": "R0002232_0271.jpg",
+ "width": 3000,
+ "height": 2434,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    598,
+    94,
+    949,
+    182
+   ],
+   "text": "Den 1. Maji.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    155,
+    1342,
+    290
+   ],
+   "text": "dighet försummat, så kan",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    242,
+    1379,
+    380
+   ],
+   "text": "Ingeström derföre intet und¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    331,
+    785,
+    438
+   ],
+   "text": "gå answar.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    413,
+    1356,
+    532
+   ],
+   "text": "Uti det som åter angår den",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    492,
+    1322,
+    620
+   ],
+   "text": "emot Högst Salig Hans Kongl.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    570,
+    1379,
+    724
+   ],
+   "text": "Majts Syra Person gjorde mor¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    645,
+    1351,
+    782
+   ],
+   "text": "diska tilställning, har emot",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    751,
+    1351,
+    871
+   ],
+   "text": "Herr Secreteraren Engeström inlu¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    832,
+    1369,
+    973
+   ],
+   "text": "pit: at sedan Herr HäradsHöf¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    933,
+    1368,
+    1063
+   ],
+   "text": "dingen Nordell om eftermidda¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1026,
+    1364,
+    1138
+   ],
+   "text": "gen den 16 Mars berättat Secre¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    1109,
+    1363,
+    1246
+   ],
+   "text": "teraren Engeström, at Herr Gene¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    1200,
+    1356,
+    1344
+   ],
+   "text": "ral Majoren Puhlin wille tala",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    1289,
+    1301,
+    1424
+   ],
+   "text": "med honom och at ifråga",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    1367,
+    1350,
+    1506
+   ],
+   "text": "torde blifwa om Ruotution",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    1467,
+    1377,
+    1599
+   ],
+   "text": "den afton samt bemälte Herr",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1542,
+    1360,
+    1685
+   ],
+   "text": "GeneralMajor, då Engeström af den¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    1663,
+    1354,
+    1796
+   ],
+   "text": "ne anledning straxt derefter",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    1748,
+    1332,
+    1886
+   ],
+   "text": "besökt honom, på lika sätt",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    1849,
+    1352,
+    1976
+   ],
+   "text": "sig utlåtit och föreslagit at",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    1948,
+    1365,
+    2076
+   ],
+   "text": "Herr Secreteraren Engeström wille",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    2042,
+    1336,
+    2166
+   ],
+   "text": "gå kring och se efter om",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    2114,
+    1358,
+    2218
+   ],
+   "text": "något skulle hända, derefter",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1944,
+    90,
+    2321,
+    181
+   ],
+   "text": "Den 1. Maji.",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    130,
+    2754,
+    290
+   ],
+   "text": "ock Öfwerste Lieutenanten Lilljehorn",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    221,
+    2729,
+    357
+   ],
+   "text": "hwilken Herr Secreteraren besökt och",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    300,
+    2706,
+    423
+   ],
+   "text": "tilfrågat, i anledning af hwad han",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    408,
+    2729,
+    511
+   ],
+   "text": "förrut hos Herr General Majoren Puhlin",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    497,
+    2707,
+    606
+   ],
+   "text": "fått höra, yttrat sig för Herr Secretera¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    583,
+    2732,
+    689
+   ],
+   "text": "ren, at skada wore, det ingen förbätt¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    664,
+    2715,
+    773
+   ],
+   "text": "ring kunde winnas utan en stor olyc¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    753,
+    2698,
+    867
+   ],
+   "text": "ka, at Liljehern icke welat den, men",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    828,
+    2672,
+    969
+   ],
+   "text": "at Ribbing wille så hafwa det;",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    929,
+    2683,
+    1052
+   ],
+   "text": "så har Herr Lureberaren Engeström,",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1038,
+    2703,
+    1150
+   ],
+   "text": "som således ytterligare fått kund¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1120,
+    2745,
+    1241
+   ],
+   "text": "skap om farliga å färde waran¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1200,
+    2733,
+    1337
+   ],
+   "text": "de stämplingar, dem hwarken up¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    1303,
+    2687,
+    1428
+   ],
+   "text": "täckt eller afwärja sökt, utan i",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1403,
+    2731,
+    1530
+   ],
+   "text": "dess ställe i så måtto efterkommit",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1487,
+    2744,
+    1619
+   ],
+   "text": "Herr General Majoren Zechlins honom",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1589,
+    2703,
+    1706
+   ],
+   "text": "uplåtne åtgärd, at han om",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    1687,
+    2699,
+    1797
+   ],
+   "text": "natten uti sällskap med Herr",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1777,
+    2719,
+    1892
+   ],
+   "text": "HäradsHöfdingen Nordell, åt hvil¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1857,
+    2752,
+    1986
+   ],
+   "text": "ken han detta sitt ärende anför¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    1954,
+    2732,
+    2074
+   ],
+   "text": "trodt, wandrat kring gatorne",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    2050,
+    2747,
+    2164
+   ],
+   "text": "och Norrmalms Torg, hvarifrån",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1592,
+    2132,
+    2731,
+    2232
+   ],
+   "text": "sedan den grufweliga mord ger¬",
+   "conf": 0.977
+  }
+ ]
+}

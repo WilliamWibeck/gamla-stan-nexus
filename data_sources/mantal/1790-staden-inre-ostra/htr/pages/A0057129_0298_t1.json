@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0298_t1.jpg",
+ "width": 903,
+ "height": 1151,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    418,
+    654,
+    504
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    446,
+    642,
+    577
+   ],
+   "text": "Secreteraren vid",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    548,
+    635,
+    654
+   ],
+   "text": "Convoy Comissn",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    613,
+    621,
+    739
+   ],
+   "text": "Gust: Theodor",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    678,
+    646,
+    784
+   ],
+   "text": "Herdman",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    734,
+    641,
+    834
+   ],
+   "text": "1: gulduse",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    807,
+    632,
+    910
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    925,
+    627,
+    1039
+   ],
+   "text": "Linkrämn",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    1019,
+    627,
+    1121
+   ],
+   "text": "Er: Sahlin",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1074,
+    616,
+    1146
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.893
+  }
+ ]
+}

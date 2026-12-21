@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0267_t2.jpg",
+ "width": 891,
+ "height": 1007,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    123,
+    20,
+    631,
+    153
+   ],
+   "text": "Sjöms ank.",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    104,
+    620,
+    208
+   ],
+   "text": "An: Lisa Sylvester",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    169,
+    616,
+    256
+   ],
+   "text": "datr: Soph:",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    241,
+    653,
+    365
+   ],
+   "text": "tjenstf. Hedv. Ule¬",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    126,
+    384,
+    657,
+    535
+   ],
+   "text": "Appell Skomak",
+   "conf": 0.702
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    476,
+    679,
+    593
+   ],
+   "text": "Lars Jac: Lundberg",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    569,
+    672,
+    686
+   ],
+   "text": "Uhrmak: gesälr",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    639,
+    671,
+    761
+   ],
+   "text": "Hust. Plessen",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    713,
+    655,
+    802
+   ],
+   "text": "man bör annorstädes",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    773,
+    622,
+    916
+   ],
+   "text": "2 Apbur Carl Fr:",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    841,
+    629,
+    915
+   ],
+   "text": "Bergqvist",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    893,
+    755,
+    998
+   ],
+   "text": "Carl Bergström 13.",
+   "conf": 0.946
+  }
+ ]
+}

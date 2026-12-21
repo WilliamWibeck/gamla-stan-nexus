@@ -1,0 +1,107 @@
+{
+ "version": 2,
+ "n_lines": 21,
+ "model_heads": [
+  3,
+  10,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Sobsamssons",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hänstlne",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "uptagas",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "ljus."
+    ],
+    "rent": "föregde qvarter"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 19,
+   "answer": {
+    "head_title": "Kyrkowacktare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Caisa Gr: Askling",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Coll: Chr: Leng",
+      "count": 1,
+      "ages": [
+       1,
+       15
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Lars Söderberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "v: Not: i Com:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": "Skeppsgosen",
+    "head_name": "Sv: N: Woxell",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  20
+ ]
+}

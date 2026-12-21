@@ -1,0 +1,142 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  9,
+  16,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Winskjänks",
+    "head_name": "L: L: Jederblom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Sundella",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "12 Kardmakare"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 15,
+   "answer": {
+    "head_title": "Tyden",
+    "head_name": "Sara Tyden",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Olof",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Mr Mag: Tyden",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1: Sr uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 21,
+   "answer": {
+    "head_title": "Comp",
+    "head_name": "Urlander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "And: Axberg",
+      "count": 1,
+      "ages": [
+       19,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 34,
+   "answer": {
+    "head_title": "Af. Groshandl",
+    "head_name": "No Hasselgrens",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Rßr 716: 32",
+     "do för N: 65 — 100:   [age: 22]",
+     "RDr 816: 32",
+     "57. dubl: femst.",
+     "22: ankla do",
+     "både för detta",
+     "och N: 65: detta",
+     "qvarter."
+    ],
+    "rent": "716: 32"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  16,
+  23
+ ]
+}

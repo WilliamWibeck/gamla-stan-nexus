@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0108_t3.jpg",
+ "width": 1014,
+ "height": 922,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    392,
+    0,
+    638,
+    78
+   ],
+   "text": "4 pigor",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    3,
+    643,
+    80
+   ],
+   "text": "4 pigor",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    205,
+    28,
+    795,
+    156
+   ],
+   "text": "1: arbets Häst 22/22",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    43,
+    638,
+    155
+   ],
+   "text": "1: arbets Häst",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    219,
+    113,
+    732,
+    216
+   ],
+   "text": "för rörelsen i Staden",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    113,
+    731,
+    216
+   ],
+   "text": "för rörelsen i Staden",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    219,
+    175,
+    674,
+    247
+   ],
+   "text": "och på Landtgården",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    174,
+    653,
+    267
+   ],
+   "text": "och på Linndtgården",
+   "conf": 0.928
+  }
+ ]
+}

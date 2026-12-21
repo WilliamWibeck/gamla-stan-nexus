@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0101_t2.jpg",
+ "width": 1136,
+ "height": 1679,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    6,
+    664,
+    92
+   ],
+   "text": "pigan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    53,
+    668,
+    166
+   ],
+   "text": "15: dubl: framstl",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    132,
+    648,
+    221
+   ],
+   "text": "10: nekta do",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    193,
+    665,
+    295
+   ],
+   "text": "2 rum med sedan",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    269,
+    586,
+    350
+   ],
+   "text": "menbur.",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    323,
+    678,
+    431
+   ],
+   "text": "1: häst til resan",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    380,
+    665,
+    454
+   ],
+   "text": "emellan Staden",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    434,
+    644,
+    536
+   ],
+   "text": "och Landsgården",
+   "conf": 0.948
+  }
+ ]
+}

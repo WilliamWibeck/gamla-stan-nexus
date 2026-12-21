@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0090_t3.jpg",
+ "width": 904,
+ "height": 985,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    1,
+    615,
+    96
+   ],
+   "text": "5: Diciplar Carl",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    51,
+    642,
+    130
+   ],
+   "text": "P: Wadgren",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    101,
+    638,
+    182
+   ],
+   "text": "Joh: Brodin.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    153,
+    676,
+    235
+   ],
+   "text": "Carl Gust: Elffert",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    210,
+    651,
+    306
+   ],
+   "text": "Carl Fr: Löfgren",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    268,
+    659,
+    362
+   ],
+   "text": "Son Jos. Bendeler",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    327,
+    640,
+    446
+   ],
+   "text": "pigan",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    518,
+    645,
+    628
+   ],
+   "text": "Under Officer.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    598,
+    654,
+    690
+   ],
+   "text": "wid Flottan",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    646,
+    680,
+    763
+   ],
+   "text": "P: M: Lyckman",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    700,
+    644,
+    811
+   ],
+   "text": "Hust.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    478,
+    757,
+    629,
+    841
+   ],
+   "text": "1de",
+   "conf": 0.751
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    816,
+    653,
+    901
+   ],
+   "text": "pigan",
+   "conf": 0.985
+  }
+ ]
+}

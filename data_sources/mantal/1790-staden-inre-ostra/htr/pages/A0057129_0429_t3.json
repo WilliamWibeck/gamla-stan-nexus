@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0429_t3.jpg",
+ "width": 919,
+ "height": 1060,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    30,
+    914,
+    143
+   ],
+   "text": "Widare afgår hwad",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    93,
+    329,
+    249
+   ],
+   "text": "1706 Jung",
+   "conf": 0.78
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    96,
+    917,
+    257
+   ],
+   "text": "1706 Jag rester",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    258,
+    917,
+    381
+   ],
+   "text": "Widare afgår hwad hin",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    346,
+    916,
+    480
+   ],
+   "text": "bi för procenten swän",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    441,
+    917,
+    597
+   ],
+   "text": "7. Bro Inspectoren Weste",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    579,
+    849,
+    737
+   ],
+   "text": "& Brädvrätiaren Öhman",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    112,
+    700,
+    608,
+    833
+   ],
+   "text": "9 do Mudrich",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    798,
+    917,
+    957
+   ],
+   "text": "10. Kyrkoherden Jordin",
+   "conf": 0.953
+  }
+ ]
+}

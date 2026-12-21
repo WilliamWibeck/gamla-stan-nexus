@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0399_t2.jpg",
+ "width": 883,
+ "height": 987,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    0,
+    649,
+    137
+   ],
+   "text": "Asros Handlare",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    75,
+    621,
+    184
+   ],
+   "text": "Änk. Habechts",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    151,
+    558,
+    275
+   ],
+   "text": "arfs Hus.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    222,
+    606,
+    338
+   ],
+   "text": "årlig hyra",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    302,
+    606,
+    404
+   ],
+   "text": "Ridr 150",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    376,
+    464,
+    481
+   ],
+   "text": "afgår såsom",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    454,
+    450,
+    550
+   ],
+   "text": "för.t år",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    491,
+    461,
+    602
+   ],
+   "text": "för mycket",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    507,
+    636,
+    645
+   ],
+   "text": "uptagit — 16: 32",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    613,
+    643,
+    713
+   ],
+   "text": "Zester Aß 133:16.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    688,
+    643,
+    795
+   ],
+   "text": "10: dub. fenstl",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    762,
+    594,
+    885
+   ],
+   "text": "1: inkal do",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    902,
+    495,
+    980
+   ],
+   "text": "N: 979.",
+   "conf": 0.953
+  }
+ ]
+}

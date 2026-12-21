@@ -1,0 +1,240 @@
+{
+ "image": "A0057129_0335_t2.jpg",
+ "width": 941,
+ "height": 1237,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    13,
+    655,
+    111
+   ],
+   "text": "3 Rum med Sidan",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    73,
+    624,
+    186
+   ],
+   "text": "Meub.",
+   "conf": 0.75
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    152,
+    648,
+    272
+   ],
+   "text": "Inform: Smdiohus",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    215,
+    667,
+    287
+   ],
+   "text": "Edkerbom",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    541,
+    257,
+    659,
+    297
+   ],
+   "text": "gra",
+   "conf": 0.637
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    265,
+    670,
+    356
+   ],
+   "text": "... 1. Just",
+   "conf": 0.72
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    317,
+    588,
+    429
+   ],
+   "text": "3. Jungfrur",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    375,
+    668,
+    471
+   ],
+   "text": "Gr. Marcks",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    448,
+    669,
+    535
+   ],
+   "text": "Mr Lindström",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    512,
+    586,
+    589
+   ],
+   "text": "Anna",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    552,
+    670,
+    682
+   ],
+   "text": "Ketskan Lundell",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    631,
+    666,
+    725
+   ],
+   "text": "1. So uhr",
+   "conf": 0.759
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    686,
+    672,
+    819
+   ],
+   "text": "Laqvaij Er: Obom",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    450,
+    762,
+    666,
+    858
+   ],
+   "text": "1 Sr uhr",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    826,
+    656,
+    938
+   ],
+   "text": "hos och resb:s dräng",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    888,
+    672,
+    986
+   ],
+   "text": "Sanka: Erlin",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    941,
+    669,
+    1032
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    985,
+    671,
+    1129
+   ],
+   "text": "tjenstgasten And",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1094,
+    653,
+    1219
+   ],
+   "text": "3 pigor",
+   "conf": 0.947
+  }
+ ]
+}

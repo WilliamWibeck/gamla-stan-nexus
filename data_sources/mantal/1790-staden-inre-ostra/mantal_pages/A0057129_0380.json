@@ -1,0 +1,204 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  3,
+  11,
+  19,
+  25,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "wacktmäst.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Nils Eklund",
+    "head_name": "Nils Eklund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Evart: Phæbus",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. fönster luft detta"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 18,
+   "answer": {
+    "head_title": "Hof RättsRådet",
+    "head_name": "Hollstens arfs",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Hus.",
+     "Cancellie Rådet",
+     "Wildes hus andel",
+     "årl. Hyra",
+     "Rßr 13:16.",
+     "2 dubl fenstl."
+    ],
+    "rent": "Rßr 13:16."
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 24,
+   "answer": {
+    "head_title": "Fröken",
+    "head_name": "Wildes",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 4,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "13: dubl femstl",
+     "1: enk. do"
+    ],
+    "rent": "RDr 109"
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 28,
+   "answer": {
+    "head_title": "Secreteraren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Thehls",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "10: dubl fanstl"
+    ],
+    "rent": "Rs: 100"
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 36,
+   "answer": {
+    "head_title": "Gof Jouvelerare",
+    "head_name": "Cornelius Wintervqvist",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15,
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       1,
+       3,
+       2,
+       2
+      ]
+     },
+     {
+      "role": "sålla",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [
+     "Spisup"
+    ],
+    "rent": "1506"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  19,
+  25,
+  29
+ ]
+}

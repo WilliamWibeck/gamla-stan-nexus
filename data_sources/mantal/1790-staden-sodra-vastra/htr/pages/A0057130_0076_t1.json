@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0076_t1.jpg",
+ "width": 941,
+ "height": 1276,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    452,
+    682,
+    543
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    465,
+    479,
+    563
+   ],
+   "text": "N: 155 til 158.",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    540,
+    667,
+    641
+   ],
+   "text": "Coopv: Skeppar:",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    602,
+    676,
+    707
+   ],
+   "text": "Böckers Änka",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    664,
+    666,
+    762
+   ],
+   "text": "An: C: Kröger",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    725,
+    662,
+    813
+   ],
+   "text": "1: 3d uhr",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    785,
+    650,
+    889
+   ],
+   "text": "garl: Hyra",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    836,
+    616,
+    940
+   ],
+   "text": "RiDr 300.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    903,
+    673,
+    1001
+   ],
+   "text": "22. dubl: senstl",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    973,
+    586,
+    1065
+   ],
+   "text": "13: enk. do",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    1028,
+    657,
+    1111
+   ],
+   "text": "pigan",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    1076,
+    666,
+    1183
+   ],
+   "text": "1. rum med sedan",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1148,
+    562,
+    1221
+   ],
+   "text": "Säng.",
+   "conf": 0.79
+  }
+ ]
+}

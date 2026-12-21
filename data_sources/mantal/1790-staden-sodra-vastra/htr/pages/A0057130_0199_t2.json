@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0199_t2.jpg",
+ "width": 905,
+ "height": 1157,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    15,
+    57,
+    647,
+    225
+   ],
+   "text": "Ang. Caractionens Hof¬",
+   "conf": 0.734
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    170,
+    636,
+    265
+   ],
+   "text": "Kammereraren",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    223,
+    643,
+    318
+   ],
+   "text": "Hjelm",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    277,
+    641,
+    358
+   ],
+   "text": "1 do uhr",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    337,
+    636,
+    431
+   ],
+   "text": "varit brännmäst.",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    390,
+    482,
+    498
+   ],
+   "text": "i Wisby.",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    109,
+    579,
+    684,
+    720
+   ],
+   "text": "Qvart: Alemena",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    666,
+    567,
+    768
+   ],
+   "text": "N: 482 til 485.",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    105,
+    726,
+    667,
+    870
+   ],
+   "text": "96 Bagaren Sim¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    807,
+    642,
+    914
+   ],
+   "text": "Merts hus.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    875,
+    620,
+    969
+   ],
+   "text": "årl hyra",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    932,
+    626,
+    1032
+   ],
+   "text": "Msdr 116: 32",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    981,
+    655,
+    1090
+   ],
+   "text": "17: dubl: fenstl",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    1051,
+    607,
+    1153
+   ],
+   "text": "3 enkla do",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1128,
+    637,
+    1153
+   ],
+   "text": "Stockholms",
+   "conf": 0.642
+  }
+ ]
+}

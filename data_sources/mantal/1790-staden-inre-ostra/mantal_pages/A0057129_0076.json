@@ -1,0 +1,220 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  3,
+  8,
+  9,
+  12,
+  13,
+  21,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "wid",
+      "name": "Calfactorn",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "LifDrab: Corpsen",
+    "head_name": "B. N.s Stenberg",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21,
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Listet Smeds",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Gertrud",
+      "count": 1,
+      "ages": [
+       58
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Ulr",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Soph",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "5",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 20,
+   "answer": {
+    "head_title": "Kransmeden",
+    "head_name": "Joh P: Hebele",
+    "head_sex": "m",
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 4,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Nils Lindbom",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "And: Pet: Gellström",
+      "count": 2,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "And: Enström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 25,
+   "answer": {
+    "head_title": "Instrum: Mak.",
+    "head_name": "Joh: Jerner",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  12,
+  21
+ ]
+}

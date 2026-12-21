@@ -1,0 +1,250 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  2,
+  10,
+  21,
+  23,
+  25,
+  30,
+  37
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Joh: P: Wennerqvist",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Son Carl Ib:",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: gr uhr",
+     "Hust.",
+     "1: gr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 20,
+   "answer": {
+    "head_title": "Jan Gust:",
+    "head_name": "Jan Gust:",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Pet: Ulr:",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Fendrich vid Ar¬",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1: par wägnsgafwa",
+     "1. gr uhr",
+     "3: Contr betr Joh:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 22,
+   "answer": {
+    "head_title": "Chr: Widell",
+    "head_name": "Chr: Widell",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 24,
+   "answer": {
+    "head_title": "Joh: Casp: Hauff",
+    "head_name": "Joh: Casp: Hauff",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 29,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh: J. Lidbeck",
+      "count": 1,
+      "ages": [
+       84
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Cath: Beckström",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Elsa Cath: Enroth",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1 do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 36,
+   "answer": {
+    "head_title": "Laquayen",
+    "head_name": "Jac Wahlström",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Kutsten Carl",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Hagerström v",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 37,
+   "first": 37,
+   "last": 39,
+   "answer": {
+    "head_title": "Husdrängen",
+    "head_name": "Er Wennström",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  21,
+  23,
+  25,
+  30,
+  37
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  3,
+  26,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 25,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "C: M: Friis",
+    "head_sex": null,
+    "head_age": 33,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carlsson",
+      "count": 4,
+      "ages": [
+       14,
+       30
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "Lars",
+      "count": 2,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Nyström",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": "A: S:",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "Carlsson",
+      "count": 1,
+      "ages": [
+       28,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "L",
+      "count": 4,
+      "ages": [
+       26,
+       1,
+       32,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1 g. åhr",
+     "1: gd uthi.",
+     "1: Sr uhr",
+     "1: par Vagas Hästar",
+     "20: dubbl: senstl",
+     "9: enkla do",
+     "9: mindre do",
+     "3: rum med sedan",
+     "mallen."
+    ],
+    "rent": "ABr 457: 37: 2"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Groshandl: och Ledamöten i Riksgälds Directn och Directeuren vid nym Discont Cont:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 39,
+   "answer": {
+    "head_title": "J: H: Scharp",
+    "head_name": "J: H: Scharp",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Engström",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": [
+       26,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1 gulduse",
+     "4 pigort",
+     "1: rum med sidan",
+     "menblir."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  26,
+  31
+ ]
+}

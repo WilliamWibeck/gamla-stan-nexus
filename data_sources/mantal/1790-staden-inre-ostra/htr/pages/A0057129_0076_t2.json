@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0076_t2.jpg",
+ "width": 904,
+ "height": 1258,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    35,
+    632,
+    178
+   ],
+   "text": "Listet Smeds",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    140,
+    628,
+    250
+   ],
+   "text": "Änkan Gertrud",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    210,
+    632,
+    294
+   ],
+   "text": "Matzier",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    282,
+    639,
+    410
+   ],
+   "text": "2 Dr Ulr, Soph 5",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    493,
+    630,
+    647
+   ],
+   "text": "Kransmeden",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    611,
+    627,
+    724
+   ],
+   "text": "Joh P: Hebele",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    681,
+    620,
+    797
+   ],
+   "text": "1: Sr 4 Dr",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    816,
+    631,
+    969
+   ],
+   "text": "Gesäl: Nils",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    901,
+    642,
+    978
+   ],
+   "text": "Lindbom",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    964,
+    638,
+    1104
+   ],
+   "text": "2: Gosar And: Pet:",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1028,
+    637,
+    1122
+   ],
+   "text": "gellström",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    1081,
+    639,
+    1195
+   ],
+   "text": "And: Enström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    1155,
+    637,
+    1217
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  }
+ ]
+}

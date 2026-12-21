@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0118_t2.jpg",
+ "width": 898,
+ "height": 1263,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    44,
+    637,
+    201
+   ],
+   "text": "Hof Laquaijen",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    138,
+    641,
+    239
+   ],
+   "text": "Martin Wendlou",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    194,
+    627,
+    283
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    247,
+    646,
+    335
+   ],
+   "text": "lynste",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    316,
+    644,
+    437
+   ],
+   "text": "1: Persp: uhr",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    472,
+    382,
+    640,
+    468
+   ],
+   "text": "son",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    471,
+    446,
+    641,
+    523
+   ],
+   "text": "2 pigor",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    490,
+    645,
+    623
+   ],
+   "text": "håller Caftehus",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    578,
+    638,
+    682
+   ],
+   "text": "för Hust. Beogle.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    750,
+    648,
+    897
+   ],
+   "text": "Madsven Mo Lisa",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    836,
+    633,
+    926
+   ],
+   "text": "Stallin",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    991,
+    649,
+    1145
+   ],
+   "text": "95 Jungfru B: Stn",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1081,
+    622,
+    1175
+   ],
+   "text": "Lingren",
+   "conf": 0.988
+  }
+ ]
+}

@@ -1,0 +1,840 @@
+{
+ "image": "R0002231_0141.jpg",
+ "width": 3000,
+ "height": 2414,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    598,
+    82,
+    1015,
+    166
+   ],
+   "text": "Den 24 Martii",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    179,
+    1387,
+    283
+   ],
+   "text": "samwetes föreskrift och hvad vitt",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    246,
+    1370,
+    365
+   ],
+   "text": "nes eden ålade; Hwarföre Assesso¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    319,
+    1340,
+    433
+   ],
+   "text": "ren förenade sig med Assessoren",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    401,
+    1374,
+    490
+   ],
+   "text": "Lindbom och de Herrar Lidamö¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    482,
+    1374,
+    553
+   ],
+   "text": "ter, som i den delen redan va¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    547,
+    1133,
+    648
+   ],
+   "text": "rit af enahanda tanka.",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    609,
+    1358,
+    718
+   ],
+   "text": "Assessorerne Hellman och Estenberg",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    681,
+    1329,
+    780
+   ],
+   "text": "samt Herrar HofRättsRåderne",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    750,
+    1368,
+    839
+   ],
+   "text": "Rosbeck, Ehrenlieim, Hellmansson",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    814,
+    1364,
+    905
+   ],
+   "text": "Norell och Zellén instämde med",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    876,
+    1395,
+    981
+   ],
+   "text": "de Herrar Ledamöter som redan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    952,
+    1361,
+    1061
+   ],
+   "text": "ansett GofPredikanten Lehnberg",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1015,
+    1310,
+    1135
+   ],
+   "text": "böra på wittnes Ed uptäcka",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1094,
+    1340,
+    1187
+   ],
+   "text": "alt hvad Baron Henro Bjelke",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1171,
+    1398,
+    1269
+   ],
+   "text": "för honom såsom hemlig bekännel¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1241,
+    1370,
+    1346
+   ],
+   "text": "se yppat, angående så wäl Ba¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1313,
+    1377,
+    1406
+   ],
+   "text": "ronens döds sätt, som dess delak¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1384,
+    1369,
+    1471
+   ],
+   "text": "tighet uti detta allmänna så¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1459,
+    1103,
+    1544
+   ],
+   "text": "terheten rörande mål",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1524,
+    1324,
+    1612
+   ],
+   "text": "Herr HofRättsRådet Baron",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1587,
+    1378,
+    1678
+   ],
+   "text": "Cronstedt förente sig med Assesso¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1645,
+    1380,
+    1740
+   ],
+   "text": "ren Lewin i så måtto, at nu i frå",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1712,
+    1361,
+    1809
+   ],
+   "text": "ge början af undersökningen",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1778,
+    1368,
+    1871
+   ],
+   "text": "då emot Baron Bjelke i Lifst.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1844,
+    1339,
+    1944
+   ],
+   "text": "den ej den minsta omständig¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1915,
+    1340,
+    2016
+   ],
+   "text": "het til delaktighet i detta högst",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1972,
+    1349,
+    2070
+   ],
+   "text": "grufveliga brott här inlupit, u¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    2042,
+    1284,
+    2136
+   ],
+   "text": "tom hwad Herr Lagmannen",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    2105,
+    1316,
+    2201
+   ],
+   "text": "Lilljen sparre före middagen",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1118,
+    2186,
+    1304,
+    2241
+   ],
+   "text": "upre",
+   "conf": 0.934
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2852,
+    73,
+    2907,
+    153
+   ],
+   "text": "29.",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1913,
+    97,
+    2367,
+    178
+   ],
+   "text": "Den 24 Martii",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    167,
+    2698,
+    300
+   ],
+   "text": "uprepat af det Kong. HofPredi¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    253,
+    2669,
+    361
+   ],
+   "text": "kanten och Kyrkoherden Lehn,",
+   "conf": 0.934
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    337,
+    2673,
+    434
+   ],
+   "text": "berg anmält, wore så mycket",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    402,
+    2702,
+    499
+   ],
+   "text": "nära betänkeligit, at ålägga",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    481,
+    2703,
+    577
+   ],
+   "text": "honom sin utsago med Ed fästa",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    545,
+    2710,
+    645
+   ],
+   "text": "eller honom för laga witne an¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1624,
+    611,
+    2691,
+    715
+   ],
+   "text": "se, som HofPredikanten med",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    674,
+    2695,
+    782
+   ],
+   "text": "åberopande af Kyrkolagens för¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1631,
+    751,
+    2705,
+    858
+   ],
+   "text": "ordnande sjelf wålkt twifwels",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1620,
+    826,
+    2683,
+    921
+   ],
+   "text": "mål at yppa, hwad honom så¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2414,
+    887,
+    2567,
+    934
+   ],
+   "text": "Baron",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2517,
+    896,
+    2722,
+    998
+   ],
+   "text": "Bjelke",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    905,
+    2494,
+    988
+   ],
+   "text": "som tilkallad at meddela",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1625,
+    977,
+    2671,
+    1068
+   ],
+   "text": "den heliga Nattwarden blifwit",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1626,
+    1053,
+    2735,
+    1146
+   ],
+   "text": "ensam närwarande anförtrodt.",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1692,
+    1100,
+    2659,
+    1198
+   ],
+   "text": "Herr vice Presidenten Freden¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    1175,
+    2667,
+    1258
+   ],
+   "text": "stierna war af lika tanka, som",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1608,
+    1231,
+    2689,
+    1326
+   ],
+   "text": "Herr HofRätts Rådet Baron Cronstedt.",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2083,
+    1285,
+    2692,
+    1341
+   ],
+   "text": "Herr Grefven och Riksdrothet",
+   "conf": 0.93
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1663,
+    1295,
+    2176,
+    1395
+   ],
+   "text": "hans Excellence",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2182,
+    1322,
+    2693,
+    1389
+   ],
+   "text": "biföll de Herrar",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1611,
+    1364,
+    2681,
+    1462
+   ],
+   "text": "Ledamöters mening, som förkla¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1613,
+    1425,
+    2667,
+    1529
+   ],
+   "text": "rat HofPredikanten Lehnberg",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    1488,
+    2690,
+    1584
+   ],
+   "text": "böra på Ed wittna om alt hwad",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1611,
+    1553,
+    2652,
+    1655
+   ],
+   "text": "Baron Bjilke, angående dess",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    1628,
+    2662,
+    1720
+   ],
+   "text": "delaktighet i förewarande Hög¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    1698,
+    2633,
+    1774
+   ],
+   "text": "målsbrott, såsom och rörande",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    1756,
+    2710,
+    1839
+   ],
+   "text": "dess döds sätt, kunnat wid ofwan¬",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1615,
+    1810,
+    2712,
+    1912
+   ],
+   "text": "nämde tilfälle för HofPredikanten",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    1884,
+    2571,
+    1971
+   ],
+   "text": "hafwa uppenbarat och bekänt.",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    1941,
+    2699,
+    2033
+   ],
+   "text": "Efter pluralitetens maning blef",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1614,
+    1994,
+    2676,
+    2087
+   ],
+   "text": "således för HofPredikanten telin",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1611,
+    2046,
+    2369,
+    2128
+   ],
+   "text": "berg och Actor inkallade,",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2032,
+    2109,
+    2298,
+    2173
+   ],
+   "text": "Afsagdt:",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1634,
+    2113,
+    2699,
+    2233
+   ],
+   "text": "At Kongl. HofRätten, i anseende",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2492,
+    2220,
+    2612,
+    2284
+   ],
+   "text": "til",
+   "conf": 0.994
+  }
+ ]
+}

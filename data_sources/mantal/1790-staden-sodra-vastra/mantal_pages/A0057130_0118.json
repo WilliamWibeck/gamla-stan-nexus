@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  5,
+  11,
+  13,
+  21,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "Er: Ekberg",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Enderberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 10,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Nath:",
+    "head_sex": null,
+    "head_age": 67,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "do",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": "Asosen",
+    "head_name": "Carl Moberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 20,
+   "answer": {
+    "head_title": "Caftehus",
+    "head_name": "Martin Wendlou",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr",
+     "lynste",
+     "1: Persp: uhr",
+     "håller Caftehus"
+    ],
+    "rent": "för Hust. Beogle."
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 24,
+   "answer": {
+    "head_title": "Madsven",
+    "head_name": "Mo Lisa",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Stallin",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Jungfru",
+      "name": "B: Stn",
+      "count": 1,
+      "ages": [
+       1,
+       26,
+       1,
+       26
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 28,
+   "answer": {
+    "head_title": "Revisoren",
+    "head_name": "Gottst. C: Köppen",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       7
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  11,
+  13,
+  21,
+  25
+ ]
+}

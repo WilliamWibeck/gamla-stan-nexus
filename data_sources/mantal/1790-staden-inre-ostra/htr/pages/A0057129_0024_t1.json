@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0024_t1.jpg",
+ "width": 935,
+ "height": 1118,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    441,
+    384,
+    691,
+    487
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    419,
+    691,
+    560
+   ],
+   "text": "Sprullägaren",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    525,
+    693,
+    635
+   ],
+   "text": "Pet: Eklund",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    586,
+    664,
+    682
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    646,
+    686,
+    770
+   ],
+   "text": "hust.",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    799,
+    686,
+    912
+   ],
+   "text": "Schola mäste",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    845,
+    200,
+    949
+   ],
+   "text": "70",
+   "conf": 0.671
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    891,
+    676,
+    998
+   ],
+   "text": "Änkan Cath: Lisa",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    956,
+    612,
+    1058
+   ],
+   "text": "Björck",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    1032,
+    662,
+    1116
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  }
+ ]
+}

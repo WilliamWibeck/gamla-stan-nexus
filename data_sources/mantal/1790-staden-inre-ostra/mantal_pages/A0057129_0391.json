@@ -1,0 +1,187 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  14,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 13,
+   "answer": {
+    "head_title": "Guldsmeden",
+    "head_name": "Ch: E: Fredell",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Joh. J.",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "goss",
+      "name": "Joh:",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Math: Welin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Björnell",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Chr: Landström",
+      "count": 1,
+      "ages": [
+       25,
+       15,
+       18
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 24,
+   "answer": {
+    "head_title": "Skomakaren",
+    "head_name": "Lars Höök",
+    "head_sex": "m",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       39,
+       3
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jonsström",
+      "count": 1,
+      "ages": [
+       39,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hindr. Sindlius",
+      "count": 3,
+      "ages": [
+       5,
+       31,
+       44
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Gosen Anders",
+      "count": 2,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Lundberg",
+      "count": 2,
+      "ages": [
+       29,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: Sr 3 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "SkepsClarerar",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hagbom",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "12 dub. fenst.",
+     "6: enk. do",
+     "årl: Hyra",
+     "Rdr 42"
+    ],
+    "rent": "42"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  14,
+  26
+ ]
+}

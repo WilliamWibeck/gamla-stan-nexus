@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0299_t2.jpg",
+ "width": 948,
+ "height": 1087,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    25,
+    648,
+    154
+   ],
+   "text": "Handl: Juden",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    112,
+    647,
+    238
+   ],
+   "text": "Hartvig Joel Nathan",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    184,
+    631,
+    299
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    247,
+    629,
+    355
+   ],
+   "text": "Hust.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    299,
+    638,
+    406
+   ],
+   "text": "1: Sr 32 rdr",
+   "conf": 0.755
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    405,
+    637,
+    538
+   ],
+   "text": "pigan",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    541,
+    614,
+    661
+   ],
+   "text": "Skrädd: Ol:",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    616,
+    635,
+    708
+   ],
+   "text": "Hanqvist",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    670,
+    643,
+    755
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    726,
+    638,
+    821
+   ],
+   "text": "Gust.",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    777,
+    639,
+    890
+   ],
+   "text": "Lönedreng: Dav:",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    850,
+    621,
+    938
+   ],
+   "text": "Hålander",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    897,
+    644,
+    1013
+   ],
+   "text": "Gossen And:n Dal¬",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    964,
+    638,
+    1020
+   ],
+   "text": "man",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    1007,
+    640,
+    1079
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  }
+ ]
+}

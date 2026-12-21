@@ -1,0 +1,118 @@
+{
+ "version": 2,
+ "n_lines": 19,
+ "model_heads": [
+  6
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Br. Frisk",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 5,
+   "answer": {
+    "head_title": "Kryddkräm",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "170. 140."
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 19,
+   "answer": {
+    "head_title": "Claes Jac: Dahl",
+    "head_name": "Claes Jac: Dahl",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Bodgeson",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jac: Lundqvist",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jan Abr: Hammert",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan Abr: Hammert",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan Abr: Hammert",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: g. uhr",
+     "1: Sr uhr",
+     "15: dubl: fenstl"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  6
+ ]
+}

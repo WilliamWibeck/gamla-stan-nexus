@@ -1,0 +1,161 @@
+{
+ "version": 2,
+ "n_lines": 20,
+ "model_heads": [
+  2,
+  5,
+  8,
+  10,
+  13
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "StadsTienaren",
+    "head_name": "And. Sjöberg",
+    "head_sex": null,
+    "head_age": 15,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "230"
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "Stads Kämn:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       3,
+       36,
+       4
+      ]
+     },
+     {
+      "role": "gulduse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       35,
+       3,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1 gulduse"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": "Pastorskan",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": "Joha Murray",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "St: Lisa",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 19,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "An Lindström",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1: rum med sidan",
+     "lång.",
+     "C",
+     "Klädståndet"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  8,
+  10,
+  13
+ ]
+}

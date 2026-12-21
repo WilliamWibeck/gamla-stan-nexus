@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0118_t3.jpg",
+ "width": 904,
+ "height": 977,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    1,
+    627,
+    105
+   ],
+   "text": "8: dubl: fenst",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    69,
+    575,
+    177
+   ],
+   "text": "23: enk. do",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    131,
+    627,
+    264
+   ],
+   "text": "Gossen Math.r",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    207,
+    648,
+    316
+   ],
+   "text": "Sjöström",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    279,
+    645,
+    371
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  }
+ ]
+}

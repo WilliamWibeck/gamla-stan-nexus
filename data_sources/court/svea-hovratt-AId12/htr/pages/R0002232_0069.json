@@ -1,0 +1,804 @@
+{
+ "image": "R0002232_0069.jpg",
+ "width": 3000,
+ "height": 2408,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    620,
+    114,
+    1041,
+    187
+   ],
+   "text": "Den 18. April",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    169,
+    1304,
+    285
+   ],
+   "text": "wes Ed, undfingo tjenlige",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    256,
+    1353,
+    344
+   ],
+   "text": "föreställningar om Edens wigt",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    310,
+    1304,
+    416
+   ],
+   "text": "och wärde, samt hwar för sig",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    367,
+    1063,
+    466
+   ],
+   "text": "hördes och berättade",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    427,
+    1350,
+    519
+   ],
+   "text": "1mo Banco Comminsarien Wenner¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    493,
+    1293,
+    578
+   ],
+   "text": "stierna: at efter middagen",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    548,
+    1345,
+    653
+   ],
+   "text": "söndagen näst efter den obyc¬",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    624,
+    1333,
+    720
+   ],
+   "text": "keliga Masqueraden eller den",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    678,
+    1285,
+    786
+   ],
+   "text": "18 nästl Martii, hade Banco",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    741,
+    1311,
+    835
+   ],
+   "text": "Commissarien af en händelse",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    810,
+    1327,
+    907
+   ],
+   "text": "ute på gatan träffat Thure",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    875,
+    1369,
+    980
+   ],
+   "text": "Hensson för detta Baron Bjel¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    938,
+    1383,
+    1045
+   ],
+   "text": "ke, som sagt sig wilja gå til her¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    996,
+    1334,
+    1096
+   ],
+   "text": "BergsRådet von Engeström, för",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1079,
+    1258,
+    1175
+   ],
+   "text": "at gjöra honom, som There",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1148,
+    1337,
+    1229
+   ],
+   "text": "stensson wiste wara illa må¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1202,
+    1328,
+    1316
+   ],
+   "text": "ende, sjukbesök. Banco Com¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1274,
+    1339,
+    1388
+   ],
+   "text": "missarien, såsom känd med Herr",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1346,
+    1309,
+    1434
+   ],
+   "text": "BergsRådet och för at blif¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1406,
+    1321,
+    1478
+   ],
+   "text": "wa underrättad om hans",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1460,
+    1341,
+    1566
+   ],
+   "text": "tilstånd, hade derwid beslu¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1528,
+    1279,
+    1626
+   ],
+   "text": "til at gjöra Thure Stensson",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1594,
+    1266,
+    1700
+   ],
+   "text": "sällskap och äfwen fölgt",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1654,
+    1307,
+    1754
+   ],
+   "text": "med honom til Herr Bergt",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1726,
+    1303,
+    1832
+   ],
+   "text": "Rådet, där ej mindre Herr",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1801,
+    1315,
+    1891
+   ],
+   "text": "Cancellie Rådet von Engeström",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1874,
+    1311,
+    1932
+   ],
+   "text": "än Secreteraren von Engeström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1929,
+    1253,
+    2014
+   ],
+   "text": "förut warit. Ämnet til",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1992,
+    1281,
+    2083
+   ],
+   "text": "conversation hade först blif¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    2045,
+    1270,
+    2137
+   ],
+   "text": "wit om Herr BergsRådets",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    2107,
+    1286,
+    2212
+   ],
+   "text": "helse, och jämwäl om Thure Stens",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1132,
+    2176,
+    1279,
+    2249
+   ],
+   "text": "sons",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1963,
+    128,
+    2376,
+    214
+   ],
+   "text": "Den 18 April",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1713,
+    186,
+    2689,
+    308
+   ],
+   "text": "sons, som äfwen sagt sig wara",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    269,
+    2647,
+    367
+   ],
+   "text": "illa nående. Sedermera hade",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2252,
+    326,
+    2363,
+    373
+   ],
+   "text": "jande",
+   "conf": 0.768
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2280,
+    329,
+    2686,
+    422
+   ],
+   "text": "den då un¬",
+   "conf": 0.881
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1712,
+    333,
+    2268,
+    432
+   ],
+   "text": "tal förefallit angå,",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1708,
+    389,
+    2711,
+    495
+   ],
+   "text": "ligen förut timade gruf¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1701,
+    452,
+    2701,
+    564
+   ],
+   "text": "weliga händelse med högst¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1712,
+    529,
+    2708,
+    630
+   ],
+   "text": "salig Hans Kongl Majt i Lifs¬",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    603,
+    2655,
+    703
+   ],
+   "text": "tiden; hwarpå, efter en",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1709,
+    671,
+    2675,
+    760
+   ],
+   "text": "kort stunds förlopp Herr",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1711,
+    726,
+    2710,
+    828
+   ],
+   "text": "Cancellie Rådet von Engeström",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1711,
+    799,
+    2646,
+    885
+   ],
+   "text": "och äfwen Secreteraren",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1712,
+    868,
+    2664,
+    962
+   ],
+   "text": "von Engeström gått bort,",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1709,
+    931,
+    2653,
+    1032
+   ],
+   "text": "utan at wittnet wiste",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1707,
+    996,
+    2670,
+    1110
+   ],
+   "text": "hwarthän. Banco Com¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1707,
+    1075,
+    2623,
+    1180
+   ],
+   "text": "missarien hade ej märkt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1710,
+    1141,
+    2683,
+    1242
+   ],
+   "text": "at Thure Stensson och Se¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1712,
+    1210,
+    2682,
+    1306
+   ],
+   "text": "creteraren von Engeström",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1704,
+    1289,
+    2672,
+    1395
+   ],
+   "text": "deß förinnan haft sig emel¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1713,
+    1336,
+    2704,
+    1457
+   ],
+   "text": "lan enskildt samtal och kun¬",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1710,
+    1432,
+    2665,
+    1515
+   ],
+   "text": "de icke eller erindra sig",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1707,
+    1494,
+    2709,
+    1577
+   ],
+   "text": "om de warit i något ser¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1711,
+    1561,
+    2654,
+    1660
+   ],
+   "text": "skilt rum; äfwensom, på",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1709,
+    1627,
+    2688,
+    1729
+   ],
+   "text": "Actors fråga, Banco Com¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1714,
+    1693,
+    2673,
+    1789
+   ],
+   "text": "missarien sade sig hwar¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1706,
+    1758,
+    2672,
+    1853
+   ],
+   "text": "ken förut eller efteråt",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1706,
+    1843,
+    2665,
+    1931
+   ],
+   "text": "någon gång hafwa sett",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1716,
+    1906,
+    2665,
+    1990
+   ],
+   "text": "Thure Stensson och Secre¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1705,
+    1962,
+    2645,
+    2045
+   ],
+   "text": "teraren won Engeström",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1700,
+    2028,
+    2484,
+    2115
+   ],
+   "text": "wara tilsamman.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1737,
+    2097,
+    2688,
+    2234
+   ],
+   "text": "Banco Commissarien afträd¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1731,
+    2173,
+    1848,
+    2246
+   ],
+   "text": "de.",
+   "conf": 0.948
+  }
+ ]
+}

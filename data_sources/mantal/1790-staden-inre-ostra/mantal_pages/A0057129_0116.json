@@ -1,0 +1,162 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  5,
+  15
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Styrmans",
+    "head_name": "Tengmarck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": "18292."
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 14,
+   "answer": {
+    "head_title": "Snickar",
+    "head_name": "Chr. Linnings arfs",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "14: dub. fenst.",
+     "4. mk. do",
+     "för detta och N: 113. detta",
+     "arl: Hyra d: 66: 32",
+     "weckohyran upgifvas",
+     "i Al: Cancell."
+    ],
+    "rent": "66: 32"
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "Snickar",
+    "head_name": "Joh: Chr.",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 34,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "systerdr",
+      "name": "Fredrica",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Carl Lindvalls",
+      "count": 4,
+      "ages": [
+       29,
+       29,
+       29,
+       29
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "Jan Er: Noræus",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "Jon: Hedberg",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "Jac: Blanck",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "goss",
+      "name": "Jan Pet: Ringböner",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       27,
+       27
+      ]
+     }
+    ],
+    "items": [
+     "siltl uhr",
+     "medall uhr",
+     "silf. uhr",
+     "silf. uhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  15,
+  17
+ ]
+}

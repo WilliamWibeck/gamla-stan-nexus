@@ -1,0 +1,384 @@
+{
+ "image": "R0002231_0362.jpg",
+ "width": 3000,
+ "height": 2506,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    524,
+    75,
+    873,
+    165
+   ],
+   "text": "Den 13. April",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    138,
+    1312,
+    248
+   ],
+   "text": "gamord dömde Capitainen Jacob Johan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    227,
+    600,
+    330
+   ],
+   "text": "Ankarström.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    309,
+    1280,
+    402
+   ],
+   "text": "S. D. Uppå anmälan at flere an¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    382,
+    1316,
+    477
+   ],
+   "text": "sökningar inkommit om tilstånd",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    455,
+    1296,
+    556
+   ],
+   "text": "at til Trycket få låta befordra",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    533,
+    1314,
+    641
+   ],
+   "text": "Kong. HofRättens Protocoller och Ut¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    609,
+    1325,
+    717
+   ],
+   "text": "slag uti undersökningen angå¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    692,
+    1261,
+    790
+   ],
+   "text": "ende det å Högst-Salig Hans",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    772,
+    1277,
+    876
+   ],
+   "text": "Kongl. Majst föröfwade gruf¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    847,
+    1316,
+    949
+   ],
+   "text": "weliga mord; tog Kong. HofRät¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    920,
+    1331,
+    1036
+   ],
+   "text": "ten detta ämne i öfwerwägan¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    1010,
+    1325,
+    1123
+   ],
+   "text": "de; Och som de af Kong. HofRät¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    1093,
+    1303,
+    1196
+   ],
+   "text": "tens Notarier, hwilka fört proto¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    1177,
+    1321,
+    1289
+   ],
+   "text": "collet i detta mål jemte fiscalen",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    1247,
+    1317,
+    1361
+   ],
+   "text": "Steenman som författar Utsla¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    1339,
+    1310,
+    1441
+   ],
+   "text": "gen, redan wid undersökningens",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    1413,
+    1309,
+    1523
+   ],
+   "text": "början anhållit, at i händelse",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    1488,
+    1254,
+    1624
+   ],
+   "text": "tryckning deraf framdeles",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    1580,
+    1301,
+    1691
+   ],
+   "text": "skulle tillåtas, en sådan för¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    1673,
+    1316,
+    1777
+   ],
+   "text": "män då kunde dem tilläggas;",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    1750,
+    1272,
+    1857
+   ],
+   "text": "Altså fann Kongl. Hofrätten, at",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    1835,
+    1296,
+    1925
+   ],
+   "text": "enär berörde protocoller och Utslag",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    1910,
+    1335,
+    2022
+   ],
+   "text": "komma at til tryckning beford¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1998,
+    1320,
+    2098
+   ],
+   "text": "ras, Fiscalen Steenman tillika med deße",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    2078,
+    1272,
+    2157
+   ],
+   "text": "Notarier woro dertil berättigade.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    852,
+    2140,
+    1287,
+    2235
+   ],
+   "text": "Josua Sylvander",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1728,
+    107,
+    2507,
+    309
+   ],
+   "text": "ang. Konungamordet",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    252,
+    2922,
+    469
+   ],
+   "text": "Kongl HofRättens Protokoll för",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1749,
+    428,
+    2519,
+    594
+   ],
+   "text": "den 14 April 1792.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1597,
+    2371,
+    1962,
+    2454
+   ],
+   "text": "Inh 62 uppb",
+   "conf": 0.791
+  }
+ ]
+}

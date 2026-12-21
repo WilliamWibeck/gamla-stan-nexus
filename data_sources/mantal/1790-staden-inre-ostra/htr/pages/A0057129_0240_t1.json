@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0240_t1.jpg",
+ "width": 945,
+ "height": 1246,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    427,
+    699,
+    526
+   ],
+   "text": "Transport",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    493,
+    689,
+    599
+   ],
+   "text": "Skrädd: Gesäl",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    579,
+    667,
+    677
+   ],
+   "text": "Abr: Dahl",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    632,
+    675,
+    718
+   ],
+   "text": "1: silf. utan",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    700,
+    670,
+    783
+   ],
+   "text": "sos Walström N: 651.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    746,
+    682,
+    846
+   ],
+   "text": "Hust.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    875,
+    714,
+    995
+   ],
+   "text": "Pol: Gevaldigern",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    977,
+    714,
+    1065
+   ],
+   "text": "Joh: Blomberg",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    1042,
+    685,
+    1135
+   ],
+   "text": "1: silf. utan",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    1102,
+    678,
+    1190
+   ],
+   "text": "Gustl",
+   "conf": 0.719
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    1177,
+    674,
+    1244
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  }
+ ]
+}

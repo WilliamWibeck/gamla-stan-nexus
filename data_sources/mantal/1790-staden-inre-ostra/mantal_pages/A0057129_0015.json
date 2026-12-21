@@ -1,0 +1,212 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "heads": [
+  2,
+  9,
+  13,
+  19,
+  25,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "För detta Fullnären",
+    "head_name": "Ol: Wenngren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 12,
+   "answer": {
+    "head_title": "Uhrmak.",
+    "head_name": "Jonas Qvarnström",
+    "head_sex": "m",
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "sist.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": "N: 237."
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 18,
+   "answer": {
+    "head_title": "Änkan",
+    "head_name": "Eva Gr: Westerberg",
+    "head_sex": "f",
+    "head_age": 26,
+    "widow": true,
+    "people": [
+     {
+      "role": "man i Fältstånd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       60
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       60
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 5,
+      "ages": [
+       20,
+       1,
+       20
+      ]
+     }
+    ],
+    "items": [
+     "Spisqw"
+    ],
+    "rent": "No"
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 24,
+   "answer": {
+    "head_title": "Snickaren",
+    "head_name": "Carl Forsberg",
+    "head_sex": "m",
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Forsbergs Hustru",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "man vid Ponton Comp.",
+     "i sinlande"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 33,
+   "answer": {
+    "head_title": "vice Notarien i Kråg Collegio",
+    "head_name": "Envaldsson Lagman Joh: Palmgren",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "gulduhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Magn: Gorssberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 35,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Pella Blomstedt",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0045_t2.jpg",
+ "width": 854,
+ "height": 866,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    86,
+    639,
+    232
+   ],
+   "text": "Hof Wacktmätt",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    177,
+    616,
+    279
+   ],
+   "text": "Ands Råckman",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    244,
+    594,
+    339
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    315,
+    584,
+    413
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    468,
+    629,
+    604
+   ],
+   "text": "Krono Factoren",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    570,
+    643,
+    676
+   ],
+   "text": "Anders Djurberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    630,
+    581,
+    728
+   ],
+   "text": "1: gulduse",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    692,
+    628,
+    802
+   ],
+   "text": "Städensk: An: Ma",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    738,
+    626,
+    843
+   ],
+   "text": "Lundström",
+   "conf": 0.995
+  }
+ ]
+}

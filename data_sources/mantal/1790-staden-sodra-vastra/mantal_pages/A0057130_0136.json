@@ -1,0 +1,152 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  18,
+  24,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 15,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Pet: Nyström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 6,
+      "ages": [
+       22,
+       25,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "swärmodren",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "bröder",
+      "name": "Almgren",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "stockholms",
+      "name": null,
+      "count": 1,
+      "ages": [
+       44
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Directeuren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "12 dubl fem st.",
+     "10: enkla do"
+    ],
+    "rent": "RDr 200"
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 29,
+   "answer": {
+    "head_title": "Advocat Fiscalen",
+    "head_name": "Jon 49 Advocat Fisca",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 32,
+   "answer": {
+    "head_title": "Notarien",
+    "head_name": "Evasm Qviding",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 Sr uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  18,
+  24,
+  30
+ ]
+}

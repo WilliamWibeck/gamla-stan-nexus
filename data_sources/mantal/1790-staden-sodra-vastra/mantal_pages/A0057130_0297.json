@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  12,
+  17,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 11,
+   "answer": {
+    "head_title": "Copisten i Cancell",
+    "head_name": "Carl P: Fick",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Kr: Coll:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "1chn",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Fr. Lunh:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Fickn",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "1",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "uhr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "i Riksgr Cont:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Copisten i Cancell",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Coll: G: Forss¬",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 15,
+   "answer": {
+    "head_title": "Brännmast.",
+    "head_name": "Rank: Bergstedt v",
+    "head_sex": null,
+    "head_age": 66,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Bergstedt v",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 24,
+   "answer": {
+    "head_title": "Hof Uhrmäk.",
+    "head_name": "Känken Lindgren",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "R: 50.",
+     "13: dubl: fenstl",
+     "6: enkla do"
+    ],
+    "rent": "årl: hyra"
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 31,
+   "answer": {
+    "head_title": "Hof Uhrmak",
+    "head_name": "Mr Joh: Norling",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "apsul",
+      "name": "Georg Norling",
+      "count": 1,
+      "ages": [
+       8,
+       1,
+       2,
+       16
+      ]
+     },
+     {
+      "role": "apsten",
+      "name": "Carl Kumlander",
+      "count": 1,
+      "ages": [
+       3,
+       4,
+       4,
+       40
+      ]
+     }
+    ],
+    "items": [
+     "do uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  12,
+  17,
+  25
+ ]
+}

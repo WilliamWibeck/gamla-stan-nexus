@@ -1,0 +1,636 @@
+{
+ "image": "R0002231_0045.jpg",
+ "width": 3000,
+ "height": 2400,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    634,
+    94,
+    1039,
+    177
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    173,
+    1360,
+    277
+   ],
+   "text": "Norr, intagen af den allmänna",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    259,
+    1342,
+    375
+   ],
+   "text": "bestörtning, som den om natten",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    326,
+    1330,
+    425
+   ],
+   "text": "förrut kunnade och då redan",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    396,
+    1344,
+    515
+   ],
+   "text": "bekante olycka förorsakat, ha¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    476,
+    1301,
+    565
+   ],
+   "text": "de wid malm-skillnads- eller",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    565,
+    1336,
+    665
+   ],
+   "text": "norra Smed-gatan mött Ca¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    644,
+    1343,
+    752
+   ],
+   "text": "pitaine Ankarström, hwilken då",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    722,
+    1368,
+    841
+   ],
+   "text": "tyckts ämna sig åt Staden. Ma¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    802,
+    1322,
+    927
+   ],
+   "text": "joren hade wid förbigåendet",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    904,
+    1321,
+    1005
+   ],
+   "text": "i hastighet tilfrågat Ankar¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    973,
+    1345,
+    1081
+   ],
+   "text": "ström om han wiste huru wida",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1063,
+    1320,
+    1175
+   ],
+   "text": "det ryckte wore grundadt, at",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1144,
+    1316,
+    1268
+   ],
+   "text": "Konungen blifwit om natten",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1222,
+    1344,
+    1333
+   ],
+   "text": "på masqueraden skuten, hwartil",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1310,
+    1347,
+    1424
+   ],
+   "text": "Ankarström svarat ja och wida¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1393,
+    1335,
+    1509
+   ],
+   "text": "re hade dem emellan icke fö¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1478,
+    1320,
+    1595
+   ],
+   "text": "relupit, utan hade de åtskiljts",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1561,
+    1338,
+    1685
+   ],
+   "text": "och fullfölgt hvardera sin wäg;",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1665,
+    1283,
+    1770
+   ],
+   "text": "förklarandes majoren, det han",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1745,
+    1329,
+    1849
+   ],
+   "text": "med Ankarström aldrig haft nå¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1830,
+    1346,
+    1941
+   ],
+   "text": "gon wärkelig bekantskap, men",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1904,
+    1355,
+    2017
+   ],
+   "text": "känt honom til personen, sedan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1993,
+    1313,
+    2096
+   ],
+   "text": "den tiden då majoren tjent wid",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    2072,
+    1326,
+    2150
+   ],
+   "text": "Drabant-Corpsen och Ankarström",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1968,
+    118,
+    2346,
+    182
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    157,
+    2718,
+    265
+   ],
+   "text": "wid Lif Gardet; och hade majoren dess¬",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    253,
+    2689,
+    343
+   ],
+   "text": "utom ej widare uplysning at",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    326,
+    2733,
+    422
+   ],
+   "text": "härutinnan meddela. Afträdde.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    400,
+    2716,
+    495
+   ],
+   "text": "2o Pigan Elsa Catharina Tyberg inkal¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    473,
+    2718,
+    560
+   ],
+   "text": "lades och warnades, at hwad hon¬",
+   "conf": 0.933
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    536,
+    2730,
+    645
+   ],
+   "text": "ne uti detta mål wore kunnigt",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    627,
+    2720,
+    758
+   ],
+   "text": "noga och sanfärdeligen upgifva,",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    715,
+    2694,
+    831
+   ],
+   "text": "på det hon framdeles, om så",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    781,
+    2687,
+    906
+   ],
+   "text": "påfordrades, kunde sin berät¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    869,
+    2710,
+    1000
+   ],
+   "text": "telse med Ed styrka. Hwarefter",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    934,
+    2728,
+    1090
+   ],
+   "text": "Tyberg, som sade sig wara Tjugu¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1043,
+    2688,
+    1194
+   ],
+   "text": "åtta är gammal, berättade,",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1128,
+    2712,
+    1266
+   ],
+   "text": "at hon sednast för et halft år",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1228,
+    2666,
+    1362
+   ],
+   "text": "sedan begått Nattvarden och",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1310,
+    2654,
+    1451
+   ],
+   "text": "sistledne Michaëli kommit i",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1962,
+    1401,
+    2729,
+    1535
+   ],
+   "text": "kjökspiga hos Capitaine",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1815,
+    1411,
+    1964,
+    1531
+   ],
+   "text": "såsom",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1442,
+    1805,
+    1540
+   ],
+   "text": "tjenst",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1481,
+    2721,
+    1637
+   ],
+   "text": "Ankarström. Hon hade sig bekant",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1584,
+    2686,
+    1719
+   ],
+   "text": "för hwilket grufweliga brott",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1664,
+    2698,
+    1816
+   ],
+   "text": "hennes husbonde blifwit häck¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1763,
+    2668,
+    1889
+   ],
+   "text": "tad och kunde ej annat än",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1856,
+    2693,
+    1972
+   ],
+   "text": "öma wid den olycka, som der¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1935,
+    2669,
+    2078
+   ],
+   "text": "igenom äfwen skulle drabba",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    2015,
+    2647,
+    2147
+   ],
+   "text": "hans fyra sina oskyldige",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    2092,
+    2681,
+    2190
+   ],
+   "text": "barn, af hvilka trenne,",
+   "conf": 0.964
+  }
+ ]
+}

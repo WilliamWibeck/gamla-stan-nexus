@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0084_t3.jpg",
+ "width": 900,
+ "height": 1379,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    18,
+    623,
+    151
+   ],
+   "text": "Skrädd Gesäl:",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    112,
+    615,
+    198
+   ],
+   "text": "Fr: Flodin",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    175,
+    621,
+    263
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    241,
+    631,
+    333
+   ],
+   "text": "hos Wetterbrun N: 217.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    289,
+    625,
+    395
+   ],
+   "text": "Hust.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    351,
+    623,
+    434
+   ],
+   "text": "son",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    412,
+    621,
+    505
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    494,
+    630,
+    626
+   ],
+   "text": "Do Er: Wenngren",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    586,
+    619,
+    675
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    648,
+    629,
+    755
+   ],
+   "text": "hos Biwerlou N: 218.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    767,
+    623,
+    893
+   ],
+   "text": "Do C: A: Österling",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    861,
+    619,
+    977
+   ],
+   "text": "hos Fogelgren N. 219.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    977,
+    622,
+    1097
+   ],
+   "text": "Do And: Winberg",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    1071,
+    617,
+    1165
+   ],
+   "text": "hos Holmberg N: 220.",
+   "conf": 0.979
+  }
+ ]
+}

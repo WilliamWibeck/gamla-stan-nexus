@@ -1,0 +1,600 @@
+{
+ "image": "R0002232_0206.jpg",
+ "width": 3000,
+ "height": 2370,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    619,
+    85,
+    1064,
+    199
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    154,
+    1416,
+    279
+   ],
+   "text": "at tala så, som han giort, oemot¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    225,
+    1389,
+    352
+   ],
+   "text": "sägeligen wederlägges igenom hans",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    305,
+    1366,
+    434
+   ],
+   "text": "ifrån första stunden emot mig",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    392,
+    1374,
+    524
+   ],
+   "text": "giorde angifwande, enligit hvilket,",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    478,
+    1353,
+    596
+   ],
+   "text": "händelse af brottslighet å min",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    563,
+    1351,
+    685
+   ],
+   "text": "sida, jag med rättvisa har haft dö¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    635,
+    1328,
+    747
+   ],
+   "text": "den ab wänta. At jag fredags",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    707,
+    1384,
+    825
+   ],
+   "text": "morgonen i Rådhus Cancelliet skall",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    794,
+    1338,
+    928
+   ],
+   "text": "bedt Enhörning komma til mig",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    876,
+    1349,
+    1008
+   ],
+   "text": "om aftonen, är lika så ogrun¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    970,
+    1315,
+    1098
+   ],
+   "text": "dadt, som at jag skal i nedra",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1061,
+    1290,
+    1181
+   ],
+   "text": "rummet hos mig omtalat för",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1142,
+    1335,
+    1270
+   ],
+   "text": "honom någon stämpling emot",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1213,
+    1370,
+    1349
+   ],
+   "text": "Konungens person. Jag har förut",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1302,
+    1367,
+    1431
+   ],
+   "text": "sagt orsaken til detta mitt enskil¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1385,
+    1316,
+    1509
+   ],
+   "text": "ta samtal, och det war om en",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1494,
+    1325,
+    1616
+   ],
+   "text": "penninge affair, Enhörning och mig",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1585,
+    1325,
+    1703
+   ],
+   "text": "emellan. Hans upgift, at jag",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1655,
+    1305,
+    1786
+   ],
+   "text": "tagit ljuset af Pigan för at",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1749,
+    1350,
+    1883
+   ],
+   "text": "lysa ung och honom, under be¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1847,
+    1269,
+    1979
+   ],
+   "text": "rörde wårt wistande i nedra",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1938,
+    1354,
+    2051
+   ],
+   "text": "rummet, är äfwen oriktig; ty",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    2024,
+    1371,
+    2114
+   ],
+   "text": "då jag feck höra i min Kämare,",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1863,
+    98,
+    2343,
+    203
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1575,
+    159,
+    2548,
+    270
+   ],
+   "text": "at någon kom i trappan, tog",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1573,
+    235,
+    2574,
+    353
+   ],
+   "text": "jag det ena af de två ljus, som",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1573,
+    302,
+    2557,
+    420
+   ],
+   "text": "brände på mitt bord, och lyste",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1575,
+    365,
+    2596,
+    511
+   ],
+   "text": "dermed Enhörning och mig ned,",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1577,
+    461,
+    2643,
+    570
+   ],
+   "text": "men huruwida jag, då han sista gån¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1580,
+    547,
+    2652,
+    647
+   ],
+   "text": "gen kom til ung på fredags aftonen",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1575,
+    616,
+    2598,
+    727
+   ],
+   "text": "gådt vid hans Klappning neder, och",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1577,
+    694,
+    2615,
+    808
+   ],
+   "text": "efter portens öpnande af mig fölgt",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1576,
+    765,
+    2625,
+    869
+   ],
+   "text": "honom bort, at till Masqueraden häm¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1575,
+    835,
+    2531,
+    955
+   ],
+   "text": "ta Domino hos Hattstofferaren",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1584,
+    917,
+    2603,
+    1018
+   ],
+   "text": "Svanholm, kan jag med säkerhet",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1581,
+    1012,
+    2620,
+    1116
+   ],
+   "text": "icke minnas; dock tror jag, at En¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1579,
+    1082,
+    2588,
+    1199
+   ],
+   "text": "hörning har rätt däruti. Hans",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1579,
+    1165,
+    2547,
+    1279
+   ],
+   "text": "angifwelser, at jag frågat",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1580,
+    1243,
+    2545,
+    1357
+   ],
+   "text": "om något wiskande hördts af",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1579,
+    1323,
+    2582,
+    1437
+   ],
+   "text": "och om han kände, huru Bor¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1577,
+    1421,
+    2613,
+    1543
+   ],
+   "text": "gerskapet kunde tänka; samt up¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1579,
+    1512,
+    2619,
+    1620
+   ],
+   "text": "giften emot mig, at jag skall",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1579,
+    1593,
+    2632,
+    1713
+   ],
+   "text": "bedt honom höra efter, om något",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    1681,
+    2619,
+    1788
+   ],
+   "text": "tal eller mißtanka om någon",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    1762,
+    2558,
+    1885
+   ],
+   "text": "förestående stämpling skulle",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    1839,
+    2632,
+    1973
+   ],
+   "text": "fa höras i Staden om aftonen",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    1937,
+    2588,
+    2067
+   ],
+   "text": "äro lika osanfärdige, som alt",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    2019,
+    2657,
+    2137
+   ],
+   "text": "annat; Och hvad angår Enhörnings",
+   "conf": 0.993
+  }
+ ]
+}

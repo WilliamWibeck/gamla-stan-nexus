@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0058_t3.jpg",
+ "width": 948,
+ "height": 1036,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    113,
+    678,
+    207
+   ],
+   "text": "Handelsmans",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    185,
+    655,
+    301
+   ],
+   "text": "206 hust. An: St:",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    244,
+    688,
+    337
+   ],
+   "text": "Svanström",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    300,
+    667,
+    401
+   ],
+   "text": "2: gulduhr.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    360,
+    652,
+    456
+   ],
+   "text": "man bortrest.",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    417,
+    668,
+    505
+   ],
+   "text": "pigan",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    465,
+    683,
+    581
+   ],
+   "text": "1: rum med sidning",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    545,
+    588,
+    621
+   ],
+   "text": "Måler.",
+   "conf": 0.842
+  }
+ ]
+}

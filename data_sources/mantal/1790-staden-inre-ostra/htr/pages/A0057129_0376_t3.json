@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0376_t3.jpg",
+ "width": 892,
+ "height": 1335,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    6,
+    495,
+    65
+   ],
+   "text": "N: 940.",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    15,
+    688,
+    173
+   ],
+   "text": "Groshandl: änk.",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    114,
+    664,
+    218
+   ],
+   "text": "C: R: Carlsson",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    179,
+    664,
+    266
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    245,
+    641,
+    329
+   ],
+   "text": "1: rum med siden",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    303,
+    578,
+    388
+   ],
+   "text": "Måller.",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    357,
+    651,
+    459
+   ],
+   "text": "Jungfru Hedvig",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    405,
+    653,
+    501
+   ],
+   "text": "Ranisten.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    478,
+    669,
+    572
+   ],
+   "text": "årl. hyra",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    536,
+    635,
+    641
+   ],
+   "text": "Rdr 227:16",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    593,
+    681,
+    702
+   ],
+   "text": "20: dubl: fenst.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    671,
+    628,
+    776
+   ],
+   "text": "5: enk. do",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    736,
+    677,
+    817
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  }
+ ]
+}

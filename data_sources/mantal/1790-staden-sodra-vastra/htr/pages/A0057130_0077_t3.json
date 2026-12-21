@@ -1,0 +1,36 @@
+{
+ "image": "A0057130_0077_t3.jpg",
+ "width": 936,
+ "height": 750,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    62,
+    636,
+    152
+   ],
+   "text": "Wendelins. Fa¬",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    113,
+    605,
+    210
+   ],
+   "text": "briques bod.",
+   "conf": 0.957
+  }
+ ]
+}

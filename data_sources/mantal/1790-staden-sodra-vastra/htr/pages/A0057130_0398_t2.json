@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0398_t2.jpg",
+ "width": 1086,
+ "height": 1204,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    5,
+    1081,
+    138
+   ],
+   "text": "Nitton Rs 35 ß ort Medici",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    129,
+    1077,
+    275
+   ],
+   "text": "Nio RD. 27 ß 12 st. Speciö An¬",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    260,
+    1084,
+    413
+   ],
+   "text": "Bengt Gustaf Arrhenius",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    365,
+    1084,
+    511
+   ],
+   "text": "indrifva, och Å ort som",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    492,
+    1079,
+    632
+   ],
+   "text": "i alt Upbörds Regleman",
+   "conf": 0.964
+  }
+ ]
+}

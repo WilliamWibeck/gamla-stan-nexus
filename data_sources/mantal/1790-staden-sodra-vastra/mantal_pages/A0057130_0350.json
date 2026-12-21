@@ -1,0 +1,270 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  9,
+  13,
+  14,
+  20,
+  24,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "HofSecreteraren\noch Hof Songaren",
+    "head_name": "C: Stenborg",
+    "head_sex": null,
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "moder",
+      "name": "An: Kröger",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "svågerska",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 Gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 12,
+   "answer": {
+    "head_title": "Änk.",
+    "head_name": "Ulr: Stenborg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16,
+       15
+      ]
+     }
+    ],
+    "items": [
+     "Afsk: Kjöksmäst:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 19,
+   "answer": {
+    "head_title": "Gransdorff",
+    "head_name": "Gransdorff",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Artrisen Joh:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Chr: Löfblad",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Kutskan Er.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Rundström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 23,
+   "answer": {
+    "head_title": "Laquaijen",
+    "head_name": "Eric Lundblom",
+    "head_sex": "m",
+    "head_age": 39,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 29,
+   "answer": {
+    "head_title": "tjenst",
+    "head_name": "Rosen Joh:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Segergren",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6,
+       27,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "par wagns",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Hästar",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Kammardreng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "par wagns",
+     "Hästar",
+     "Kammardreng"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 35,
+   "answer": {
+    "head_title": "Jon: Brolin",
+    "head_name": "Jon: Brolin",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "actris",
+      "name": "Johanna",
+      "count": 1,
+      "ages": [
+       50,
+       54,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Christina Löfblad",
+      "count": 1,
+      "ages": [
+       65,
+       54,
+       18,
+       16
+      ]
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  13,
+  20,
+  24,
+  30
+ ]
+}

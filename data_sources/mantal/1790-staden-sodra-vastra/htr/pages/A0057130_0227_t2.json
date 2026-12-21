@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0227_t2.jpg",
+ "width": 900,
+ "height": 1252,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    20,
+    441,
+    93
+   ],
+   "text": "N: 552",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    78,
+    641,
+    197
+   ],
+   "text": "Afl: Tracteur:",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    166,
+    686,
+    289
+   ],
+   "text": "Stenbergs Barns",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    227,
+    544,
+    338
+   ],
+   "text": "Hus.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    300,
+    659,
+    417
+   ],
+   "text": "årl Hyra",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    376,
+    639,
+    477
+   ],
+   "text": "Rsdr 52: 37. 4.",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    449,
+    636,
+    540
+   ],
+   "text": "8: dublfattl",
+   "conf": 0.689
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    511,
+    598,
+    599
+   ],
+   "text": "3: mkla do",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    570,
+    597,
+    664
+   ],
+   "text": "3: mindre do",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    112,
+    702,
+    629,
+    853
+   ],
+   "text": "10 Skoflick. Er:",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    800,
+    638,
+    914
+   ],
+   "text": "Säström",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    865,
+    635,
+    974
+   ],
+   "text": "Hust.",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    930,
+    643,
+    1011
+   ],
+   "text": "2 Sr Kr",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    990,
+    641,
+    1099
+   ],
+   "text": "dotr: B: Cath",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    1065,
+    591,
+    1197
+   ],
+   "text": "Gossen Pet:",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1133,
+    597,
+    1222
+   ],
+   "text": "Carlberg",
+   "conf": 0.99
+  }
+ ]
+}

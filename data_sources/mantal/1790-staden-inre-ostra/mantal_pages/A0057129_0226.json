@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  9,
+  12,
+  15,
+  20,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Graveuren",
+    "head_name": "Hindr. Sjöberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Soph.",
+      "count": 1,
+      "ages": [
+       23,
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "waktmästare",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "assistents kontrollör",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Waktmäst.",
+     "vid Assist: Cont:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 11,
+   "answer": {
+    "head_title": "Frälse Fogde",
+    "head_name": "Joh: Stockman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: sist. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "modren",
+      "name": "Sjöm",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": "StadsMåhln",
+    "head_name": "Gust: Rahm",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Lisa Ottman",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 23,
+   "answer": {
+    "head_title": "Skrädd: Gesäl",
+    "head_name": "J: Wellander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "mjölnare",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "623."
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 26,
+   "answer": {
+    "head_title": "man",
+    "head_name": "Björling",
+    "head_sex": "m",
+    "head_age": 2,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 32,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Dalgrens",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "4: dubl: fenstl",
+     "20: mbl: do"
+    ],
+    "rent": "Rs: 186."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  12,
+  15,
+  20,
+  24,
+  28
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0176_t3.jpg",
+ "width": 794,
+ "height": 1068,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    16,
+    602,
+    142
+   ],
+   "text": "Do Isac Ahlstedt",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    84,
+    595,
+    204
+   ],
+   "text": "hos Björnstedt. 161.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    212,
+    612,
+    353
+   ],
+   "text": "Besök: ank",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    315,
+    614,
+    440
+   ],
+   "text": "Br: St: Wickström",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    439,
+    615,
+    586
+   ],
+   "text": "Fendrichs Hust:",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    558,
+    611,
+    653
+   ],
+   "text": "H: Härleman",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    610,
+    599,
+    706
+   ],
+   "text": "man vid Slottan",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    668,
+    553,
+    740
+   ],
+   "text": "och i Carlscrona.",
+   "conf": 0.951
+  }
+ ]
+}

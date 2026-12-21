@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0268_t2.jpg",
+ "width": 894,
+ "height": 974,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    22,
+    645,
+    159
+   ],
+   "text": "Ryttmäst.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    118,
+    640,
+    238
+   ],
+   "text": "Rosenschyts",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    187,
+    645,
+    300
+   ],
+   "text": "2 mrc med sidan",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    255,
+    556,
+    325
+   ],
+   "text": "Meubler.",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    308,
+    647,
+    403
+   ],
+   "text": "skrift i Götheborg",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    364,
+    657,
+    456
+   ],
+   "text": "för egen person och",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    425,
+    536,
+    517
+   ],
+   "text": "Hushåll.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    537,
+    645,
+    691
+   ],
+   "text": "2 Jungfru Ma",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    651,
+    650,
+    767
+   ],
+   "text": "An. Enggren",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    736,
+    640,
+    860
+   ],
+   "text": "håller Spisqwi¬",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    805,
+    633,
+    890
+   ],
+   "text": "No 33.",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    858,
+    681,
+    965
+   ],
+   "text": "hjelphustrun",
+   "conf": 0.845
+  }
+ ]
+}

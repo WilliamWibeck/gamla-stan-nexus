@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0307_t3.jpg",
+ "width": 885,
+ "height": 1073,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    7,
+    616,
+    91
+   ],
+   "text": "Bodbetjent: Er.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    58,
+    595,
+    144
+   ],
+   "text": "Öman",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    110,
+    618,
+    187
+   ],
+   "text": "1. silfverse",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    161,
+    619,
+    276
+   ],
+   "text": "dreng. Er. Rosen¬",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    231,
+    516,
+    322
+   ],
+   "text": "gren",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    280,
+    608,
+    392
+   ],
+   "text": "2 pigor",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    442,
+    624,
+    568
+   ],
+   "text": "Batailln Predik:",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    540,
+    593,
+    643
+   ],
+   "text": "wid Jemt. Rte",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    607,
+    619,
+    735
+   ],
+   "text": "Berger Dalslin",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    684,
+    613,
+    739
+   ],
+   "text": "Palm.",
+   "conf": 0.895
+  }
+ ]
+}

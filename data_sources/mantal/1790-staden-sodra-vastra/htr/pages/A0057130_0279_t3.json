@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0279_t3.jpg",
+ "width": 925,
+ "height": 1039,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    3,
+    610,
+    82
+   ],
+   "text": "sas Zetterberg N: 637.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    154,
+    664,
+    284
+   ],
+   "text": "Tapet Måln C: Fr.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    240,
+    664,
+    346
+   ],
+   "text": "Christophersson",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    302,
+    658,
+    399
+   ],
+   "text": "Hust:",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    359,
+    647,
+    431
+   ],
+   "text": "1 do",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    389,
+    637,
+    526
+   ],
+   "text": "Aprsul: Carl Fr:",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    463,
+    648,
+    535
+   ],
+   "text": "Helmer",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    509,
+    651,
+    621
+   ],
+   "text": "gos en Jan Pet:",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    570,
+    664,
+    660
+   ],
+   "text": "pigan",
+   "conf": 0.997
+  }
+ ]
+}

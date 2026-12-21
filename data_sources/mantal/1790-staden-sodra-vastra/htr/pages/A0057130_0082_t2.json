@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0082_t2.jpg",
+ "width": 904,
+ "height": 973,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    15,
+    663,
+    141
+   ],
+   "text": "Groshandl: C: M:",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    85,
+    648,
+    160
+   ],
+   "text": "Södeman",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    137,
+    643,
+    232
+   ],
+   "text": "1. gd uhr.",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    191,
+    612,
+    275
+   ],
+   "text": "son",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    231,
+    647,
+    325
+   ],
+   "text": "Swägerskan Gr:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    296,
+    633,
+    376
+   ],
+   "text": "Lisa Lindqvist",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    354,
+    630,
+    445
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    401,
+    655,
+    523
+   ],
+   "text": "dreng. Jon: Lund¬",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    480,
+    638,
+    554
+   ],
+   "text": "gren",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    533,
+    658,
+    623
+   ],
+   "text": "pigan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    597,
+    669,
+    700
+   ],
+   "text": "url: Hyn Rs: 172:16",
+   "conf": 0.742
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    666,
+    650,
+    759
+   ],
+   "text": "31. Mbl. fenst.",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    725,
+    601,
+    813
+   ],
+   "text": "4 ankta do",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    792,
+    559,
+    908
+   ],
+   "text": "1. Hästen",
+   "conf": 0.792
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  5,
+  8,
+  10,
+  12,
+  19,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Arsenals Kongl.",
+    "head_name": "Elias Björckegren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "Sprutlagaren",
+    "head_name": "Joh: Björndahl",
+    "head_sex": "m",
+    "head_age": 68,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hust.",
+      "count": 1,
+      "ages": [
+       57
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": "Svaranden",
+    "head_name": "Grufarbetare",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": null,
+    "head_name": "Gr: Wickström",
+    "head_sex": null,
+    "head_age": 72,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "Vacktmäst",
+    "head_name": "Arsinalen",
+    "head_sex": "f",
+    "head_age": 45,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jac: Lundqvist",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": "Rådstånd"
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 25,
+   "answer": {
+    "head_title": "Stads Upsyningsman",
+    "head_name": "Joh: Hellgren",
+    "head_sex": "m",
+    "head_age": 35,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "halfbror",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 31,
+   "answer": {
+    "head_title": "Ext: Hall Rätts",
+    "head_name": "Joh: Åström",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "resan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "18."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  8,
+  10,
+  12,
+  19,
+  27
+ ]
+}

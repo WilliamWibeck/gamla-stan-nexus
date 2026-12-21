@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0366_t1.jpg",
+ "width": 887,
+ "height": 1138,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    335,
+    647,
+    458
+   ],
+   "text": "N: 80. Transport",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    419,
+    637,
+    516
+   ],
+   "text": "Fateburs Frun",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    73,
+    450,
+    172,
+    563
+   ],
+   "text": "1280",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    488,
+    617,
+    594
+   ],
+   "text": "Madells Sigrid",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    561,
+    604,
+    666
+   ],
+   "text": "Wegner",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    614,
+    618,
+    701
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    682,
+    634,
+    789
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    76,
+    781,
+    626,
+    928
+   ],
+   "text": "2876 Jungfru Gr.",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    866,
+    627,
+    965
+   ],
+   "text": "Strömberg",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    964,
+    638,
+    1113
+   ],
+   "text": "88 Do Altia Halle¬",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    1058,
+    570,
+    1126
+   ],
+   "text": "må",
+   "conf": 0.796
+  }
+ ]
+}

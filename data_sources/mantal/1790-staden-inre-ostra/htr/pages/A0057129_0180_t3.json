@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0180_t3.jpg",
+ "width": 959,
+ "height": 1276,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    3,
+    614,
+    80
+   ],
+   "text": "No 471: til 482.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    61,
+    656,
+    193
+   ],
+   "text": "Victualie Handl",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    142,
+    643,
+    260
+   ],
+   "text": "J: Lidins Hus",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    245,
+    634,
+    355
+   ],
+   "text": "årl. hyra",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    294,
+    621,
+    416
+   ],
+   "text": "Rsdr 283.16.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    371,
+    564,
+    430
+   ],
+   "text": "300.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    393,
+    456,
+    454
+   ],
+   "text": "men varden",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    428,
+    466,
+    507
+   ],
+   "text": "betalar sjelf",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    430,
+    656,
+    566
+   ],
+   "text": "i hyra — 161. 5. 4",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    522,
+    666,
+    647
+   ],
+   "text": "Testor Rp. 138. 42 2/3",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    614,
+    661,
+    722
+   ],
+   "text": "1: dubbel fenstl.",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    685,
+    579,
+    779
+   ],
+   "text": "18: ank: do",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    742,
+    581,
+    848
+   ],
+   "text": "5: mindre do",
+   "conf": 0.934
+  }
+ ]
+}

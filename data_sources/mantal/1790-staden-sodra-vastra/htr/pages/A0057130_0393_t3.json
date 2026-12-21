@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0393_t3.jpg",
+ "width": 915,
+ "height": 1166,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    6,
+    614,
+    151
+   ],
+   "text": "Kammererare",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    105,
+    597,
+    205
+   ],
+   "text": "änkefrun Hedv:",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    169,
+    590,
+    277
+   ],
+   "text": "Solenia",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    235,
+    610,
+    360
+   ],
+   "text": "2 Sr 1 dr 8",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    338,
+    610,
+    431
+   ],
+   "text": "pigan",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    478,
+    623,
+    616
+   ],
+   "text": "Uhr Foderalmak",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    568,
+    605,
+    682
+   ],
+   "text": "styckmäst. Et",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    642,
+    610,
+    737
+   ],
+   "text": "Nordberg",
+   "conf": 0.964
+  }
+ ]
+}

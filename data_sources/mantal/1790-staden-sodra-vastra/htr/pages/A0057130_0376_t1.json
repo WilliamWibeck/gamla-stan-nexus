@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0376_t1.jpg",
+ "width": 875,
+ "height": 1239,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    345,
+    649,
+    458
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    387,
+    439,
+    470
+   ],
+   "text": "N: 830 3831.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    8,
+    445,
+    635,
+    596
+   ],
+   "text": "151. 134. RiksRådet",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    535,
+    653,
+    630
+   ],
+   "text": "m: m: Grefwe",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    583,
+    636,
+    717
+   ],
+   "text": "Hessenstens Hus.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    680,
+    648,
+    773
+   ],
+   "text": "arl: Hyra",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    741,
+    588,
+    847
+   ],
+   "text": "Rsdr 538.",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    816,
+    649,
+    923
+   ],
+   "text": "55: dubl: fenstl",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    909,
+    587,
+    985
+   ],
+   "text": "10: enkla do",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    957,
+    634,
+    1061
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    1025,
+    639,
+    1106
+   ],
+   "text": "Tapeler, Menslin",
+   "conf": 0.734
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1076,
+    636,
+    1186
+   ],
+   "text": "och äckta förgyll:",
+   "conf": 0.968
+  }
+ ]
+}

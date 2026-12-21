@@ -1,0 +1,600 @@
+{
+ "image": "R0002231_0389.jpg",
+ "width": 3000,
+ "height": 2419,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    622,
+    134,
+    1022,
+    199
+   ],
+   "text": "Den 14 April",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    189,
+    1412,
+    310
+   ],
+   "text": "Martii hemkommit til Öfwer¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    290,
+    1420,
+    392
+   ],
+   "text": "ste Lieutenanten samt frågat",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    373,
+    1401,
+    488
+   ],
+   "text": "om han ämnat sig til Herr",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    462,
+    1375,
+    579
+   ],
+   "text": "GeneralMajoren Baron Pechlin",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    561,
+    1372,
+    682
+   ],
+   "text": "at spisa middag, hade Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    647,
+    1372,
+    758
+   ],
+   "text": "Cancellii Rådet tillika yttrat",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    732,
+    1398,
+    849
+   ],
+   "text": "sig at, det torde Kanske va¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    825,
+    1359,
+    938
+   ],
+   "text": "ra nödigt at Cheferne här i",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    907,
+    1427,
+    1017
+   ],
+   "text": "Staden blefwo i tid prevenerade,",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    980,
+    1368,
+    1112
+   ],
+   "text": "i händelse någon olycka",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1082,
+    1432,
+    1210
+   ],
+   "text": "wederföres Hans Majss Konun¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1172,
+    1444,
+    1306
+   ],
+   "text": "gen, men som tilfälle då ej",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1275,
+    1428,
+    1387
+   ],
+   "text": "warit til widare samtal",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1369,
+    1441,
+    1483
+   ],
+   "text": "i detta ämne, så hade Herr",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1450,
+    1381,
+    1570
+   ],
+   "text": "Cancellie Rådet utlåtit sig,",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1551,
+    1397,
+    1680
+   ],
+   "text": "det de fingo ytterligare der¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1625,
+    1415,
+    1759
+   ],
+   "text": "om widtalas, när de om",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1723,
+    1443,
+    1864
+   ],
+   "text": "middagen träffades hos Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1828,
+    1399,
+    1959
+   ],
+   "text": "GeneralMajoren Baron Sechlin.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    1918,
+    1388,
+    2033
+   ],
+   "text": "Herr CancellieRådet Enge¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    2000,
+    1374,
+    2119
+   ],
+   "text": "ström nekade, det han sagt",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    2102,
+    1399,
+    2207
+   ],
+   "text": "sig få hos Herr GeneralMajo¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1944,
+    101,
+    2342,
+    185
+   ],
+   "text": "Den 14 April",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    168,
+    2687,
+    289
+   ],
+   "text": "ren Baron Puhlin widare tala",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    255,
+    2704,
+    362
+   ],
+   "text": "med Öfwerste Lieutenanten härom,",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    332,
+    2708,
+    459
+   ],
+   "text": "utan hade han endast på sätt",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    431,
+    2722,
+    550
+   ],
+   "text": "han förrut anmält gjort den re¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    510,
+    2694,
+    645
+   ],
+   "text": "flexion, at Cheferne borde avesteras",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    586,
+    2687,
+    718
+   ],
+   "text": "i hwilket afseende Öfwerste",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2057,
+    676,
+    2130,
+    730
+   ],
+   "text": "då",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    677,
+    2705,
+    806
+   ],
+   "text": "Lieutenanten jemwäl uprepat",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    744,
+    2725,
+    895
+   ],
+   "text": "namnen på någre här i Sta¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    851,
+    2399,
+    959
+   ],
+   "text": "den warande Chefs.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1743,
+    921,
+    2723,
+    1051
+   ],
+   "text": "Til det swar, som Öfwerste",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1021,
+    2722,
+    1130
+   ],
+   "text": "Lieutenanten enligt Protocollet",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1102,
+    2728,
+    1237
+   ],
+   "text": "den 11. i denne månad afgifwit",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1192,
+    2692,
+    1318
+   ],
+   "text": "på den honom förestälte och",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1276,
+    2716,
+    1419
+   ],
+   "text": "uti samma Protocoll intagne",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1372,
+    2709,
+    1513
+   ],
+   "text": "fråga, af hwad anledning",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1464,
+    2740,
+    1624
+   ],
+   "text": "Öfwerste Lieutenanten sagt sig",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1560,
+    2760,
+    1700
+   ],
+   "text": "wara öfwertygad det Herr",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1652,
+    2746,
+    1792
+   ],
+   "text": "GeneralMajoren Baron Puhlin al¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1744,
+    2733,
+    1902
+   ],
+   "text": "strat den första olyckeliga",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1846,
+    2775,
+    1991
+   ],
+   "text": "idéen angående Konungens",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1939,
+    2746,
+    2067
+   ],
+   "text": "undanrödjande, gjorde nu",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    2021,
+    2760,
+    2143
+   ],
+   "text": "Öfwerste Lieutenanten den til¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1745,
+    2120,
+    2745,
+    2143
+   ],
+   "text": "",
+   "conf": 0.746
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2801,
+    149,
+    2852,
+    225
+   ],
+   "text": "27",
+   "conf": 0.859
+  }
+ ]
+}

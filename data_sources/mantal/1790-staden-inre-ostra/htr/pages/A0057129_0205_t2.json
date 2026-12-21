@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0205_t2.jpg",
+ "width": 875,
+ "height": 1093,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    22,
+    638,
+    132
+   ],
+   "text": "Notarie Änka",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    101,
+    582,
+    181
+   ],
+   "text": "frun Adr:",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    162,
+    602,
+    247
+   ],
+   "text": "Ekholm",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    201,
+    637,
+    308
+   ],
+   "text": "dotter dote",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    273,
+    636,
+    383
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    392,
+    661,
+    543
+   ],
+   "text": "Kammarskrifn",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    504,
+    630,
+    610
+   ],
+   "text": "i Krigs Coll:",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    583,
+    631,
+    701
+   ],
+   "text": "Pehr Stenius.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    640,
+    649,
+    751
+   ],
+   "text": "1 silf. uhr",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    789,
+    657,
+    933
+   ],
+   "text": "Fortifications",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    878,
+    649,
+    1011
+   ],
+   "text": "Casseuren J: R:",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    953,
+    660,
+    1060
+   ],
+   "text": "Forssberg",
+   "conf": 0.977
+  }
+ ]
+}

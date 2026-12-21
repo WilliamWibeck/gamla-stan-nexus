@@ -1,0 +1,768 @@
+{
+ "image": "R0002232_0070.jpg",
+ "width": 3000,
+ "height": 2422,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    571,
+    120,
+    1077,
+    212
+   ],
+   "text": "Den 18. April",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    197,
+    1358,
+    310
+   ],
+   "text": "2o Betjenten Lindbom: at han",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    279,
+    1360,
+    393
+   ],
+   "text": "tio år warit i tjenst hos Secre¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    359,
+    1326,
+    450
+   ],
+   "text": "teraren von Engeström. Så",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    426,
+    1314,
+    527
+   ],
+   "text": "widt af wittnet, som hade sitt",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    477,
+    1297,
+    588
+   ],
+   "text": "rum i öfre wåningen och",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    549,
+    1315,
+    648
+   ],
+   "text": "ej oftare warit inne hos So¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    618,
+    1305,
+    690
+   ],
+   "text": "crecteraren, än då wittnet",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    682,
+    1274,
+    748
+   ],
+   "text": "eldade uti Secreterarens",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    745,
+    1286,
+    849
+   ],
+   "text": "rum och i öfrigt honom",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    809,
+    1337,
+    917
+   ],
+   "text": "betjente, kunnat förmär¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    877,
+    1386,
+    985
+   ],
+   "text": "kas, hade utaf de såsom brotts¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    952,
+    1320,
+    1049
+   ],
+   "text": "lige tiltalte och för wittnet",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1010,
+    1312,
+    1111
+   ],
+   "text": "nu upnämnde, af hwilka",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1086,
+    1327,
+    1189
+   ],
+   "text": "han sade sig ej känna fle¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1146,
+    1286,
+    1250
+   ],
+   "text": "re än Häradshöfdingen",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1209,
+    1316,
+    1300
+   ],
+   "text": "Nordell och Öfwerste Lieute¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1274,
+    1307,
+    1368
+   ],
+   "text": "nanten Lilljehorn, ej nå¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1341,
+    1304,
+    1450
+   ],
+   "text": "gon besökt Secreteraren",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1398,
+    1294,
+    1490
+   ],
+   "text": "utom bemälte Härads¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1484,
+    1312,
+    1580
+   ],
+   "text": "Höfdinge, som någon gång",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1551,
+    1291,
+    1659
+   ],
+   "text": "hos honom warit uppe;",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1612,
+    1291,
+    1703
+   ],
+   "text": "dock hade wittnet icke blif¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1669,
+    1249,
+    1786
+   ],
+   "text": "wit Nordell där wärst",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1764,
+    1300,
+    1860
+   ],
+   "text": "fredagen eller påföljande",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1829,
+    1295,
+    1927
+   ],
+   "text": "natten, men morgonen der¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1896,
+    1267,
+    1994
+   ],
+   "text": "på Klockan ungefärligen",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1951,
+    1253,
+    2056
+   ],
+   "text": "Sju skal Nordell kommit",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    2034,
+    1282,
+    2126
+   ],
+   "text": "til Secreteraren och uppehållit",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    2097,
+    1290,
+    2193
+   ],
+   "text": "sig där någon stund, derun¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    2164,
+    1203,
+    2261
+   ],
+   "text": "der wittnet mäst warit",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1113,
+    2222,
+    1252,
+    2285
+   ],
+   "text": "ute",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1918,
+    135,
+    2385,
+    215
+   ],
+   "text": "Den 18. April",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    187,
+    2656,
+    319
+   ],
+   "text": "ute, så at han icke hört",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    285,
+    2652,
+    395
+   ],
+   "text": "hwarom Secreteraren och",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    347,
+    2758,
+    444
+   ],
+   "text": "Häradshöfdingen med hwar¬",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    400,
+    2721,
+    499
+   ],
+   "text": "annan talt. Wittnet tillade",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    476,
+    2690,
+    577
+   ],
+   "text": "at han icke plägat följa Se¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    547,
+    2678,
+    632
+   ],
+   "text": "creteraren när han warit",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    606,
+    2696,
+    706
+   ],
+   "text": "ute i Staden, utan endast",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    668,
+    2685,
+    777
+   ],
+   "text": "någon gång på tilsägelse",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    737,
+    2710,
+    871
+   ],
+   "text": "gått efter Secreteraren, för",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    814,
+    2654,
+    921
+   ],
+   "text": "at Ledsaga honom hem",
+   "conf": 0.921
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1696,
+    879,
+    2670,
+    979
+   ],
+   "text": "med lykta. Förrbe¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    950,
+    2663,
+    1051
+   ],
+   "text": "rörde Fredag hade Se¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    1014,
+    2732,
+    1119
+   ],
+   "text": "creteraren warit ute långt",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1091,
+    2708,
+    1199
+   ],
+   "text": "inpå natten emot Lördagen,",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    1160,
+    2671,
+    1247
+   ],
+   "text": "men wittnet kände icke",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1698,
+    1241,
+    2684,
+    1339
+   ],
+   "text": "hwaräst och wiste af eller",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1702,
+    1309,
+    2642,
+    1407
+   ],
+   "text": "at upgifwa hwad tid på",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1697,
+    1370,
+    2705,
+    1470
+   ],
+   "text": "natten Secreteraren hemkom¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    1440,
+    2634,
+    1533
+   ],
+   "text": "mit, hälst wittnet, under",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    1496,
+    2683,
+    1593
+   ],
+   "text": "wäntan på Secreterarens an¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1559,
+    2648,
+    1664
+   ],
+   "text": "komst, somnat och först",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    1623,
+    2700,
+    1712
+   ],
+   "text": "waknat wid det Secretera¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1698,
+    2687,
+    1789
+   ],
+   "text": "ren Knackat på dörren; hwar¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    1766,
+    2692,
+    1867
+   ],
+   "text": "efter wittnet, utan at gjö¬",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1697,
+    1829,
+    2652,
+    1927
+   ],
+   "text": "ra sig underrättad hwad",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    1895,
+    2665,
+    1966
+   ],
+   "text": "Klockan då warit, med be¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1696,
+    1957,
+    2668,
+    2057
+   ],
+   "text": "mälte sin husbondes tilstånd",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    2021,
+    2682,
+    2121
+   ],
+   "text": "gått och lagt sig; erindrandes",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1698,
+    2081,
+    2657,
+    2187
+   ],
+   "text": "sig wittnet widare, at Se¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    2146,
+    2666,
+    2224
+   ],
+   "text": "creteraren wid sin hemkomst",
+   "conf": 0.962
+  }
+ ]
+}

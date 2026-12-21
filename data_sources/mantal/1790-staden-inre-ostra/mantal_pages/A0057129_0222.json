@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  6,
+  13,
+  21,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Slagtaredren",
+    "head_name": "Gr: Forssman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "M: Br",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 12,
+   "answer": {
+    "head_title": "Uhrmak",
+    "head_name": "No Kollman",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Rundelius",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "N: 609.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "An: St: Nordgren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 20,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Soph.",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "upbördsankan",
+      "name": "Ebba",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Soph: Hageman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Tracturs",
+     "näring"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 25,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Ma Lotta Ekerman",
+    "head_sex": "f",
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Lov: Ulr: Nyström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 31,
+   "answer": {
+    "head_title": "Expediten",
+    "head_name": "Carl Wm",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "Cron.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Consine",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Mr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Sta",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  13,
+  21,
+  27
+ ]
+}

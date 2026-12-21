@@ -1,0 +1,720 @@
+{
+ "image": "R0002232_0406.jpg",
+ "width": 3000,
+ "height": 2395,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    675,
+    114,
+    1041,
+    222
+   ],
+   "text": "Den 8 Maji",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    215,
+    1378,
+    325
+   ],
+   "text": "30de sidstl April, angående Härads",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    296,
+    1351,
+    399
+   ],
+   "text": "Höfdingen Nordell, Rådmannen",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    362,
+    1338,
+    466
+   ],
+   "text": "Alegren och Cancellisten Enhörning.",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    427,
+    1365,
+    535
+   ],
+   "text": "Derefter fortsattes läsningen",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    504,
+    1339,
+    611
+   ],
+   "text": "af Protocollerne i detta Högmål",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    566,
+    1346,
+    676
+   ],
+   "text": "til klockan 12, då Kong. HofRät¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    651,
+    1369,
+    754
+   ],
+   "text": "ten lät genom Befälhafwande",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    719,
+    1363,
+    827
+   ],
+   "text": "Officeraren ifrån Arresten uphäm¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    799,
+    1365,
+    907
+   ],
+   "text": "ta Herr General Majoren Baron",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    869,
+    1378,
+    973
+   ],
+   "text": "Pedilin, som återstälte Actors, Borg¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    950,
+    1355,
+    1053
+   ],
+   "text": "mästaren Fagerströms, emot Herr",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1020,
+    1360,
+    1134
+   ],
+   "text": "Baron och GeneralMajoren näst¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1089,
+    1369,
+    1204
+   ],
+   "text": "ledne dag afgifne slut påståen¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1169,
+    1339,
+    1282
+   ],
+   "text": "de, samt inlemnade följande",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1243,
+    670,
+    1345
+   ],
+   "text": "förklaring:",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    1283,
+    1373,
+    1413
+   ],
+   "text": "1o Min Moraliska osky diga lef¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1389,
+    1375,
+    1464
+   ],
+   "text": "nad är igenom alla witnen be¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1452,
+    1383,
+    1552
+   ],
+   "text": "styrkt, så i Gefle, som sedan min",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1511,
+    1346,
+    1628
+   ],
+   "text": "hemkomst til Stockholm, til och",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1580,
+    1363,
+    1692
+   ],
+   "text": "med det ohygliga olyckliga dyg¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1665,
+    1359,
+    1753
+   ],
+   "text": "net och ända til den den dagen",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1727,
+    1380,
+    1833
+   ],
+   "text": "jag kommit i Arrest. Sålunda",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1789,
+    1384,
+    1907
+   ],
+   "text": "är ock af dem bewist, at jag hwar¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1862,
+    1354,
+    1963
+   ],
+   "text": "ken directe eller ned wecte befat¬",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1928,
+    1374,
+    2035
+   ],
+   "text": "tat mig med de brottsligas gruf¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1999,
+    1119,
+    2108
+   ],
+   "text": "weliga mißgerningar.",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    2067,
+    1352,
+    2169
+   ],
+   "text": "2o Kong. HofRättens protocoller",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1154,
+    2136,
+    1365,
+    2210
+   ],
+   "text": "wittna",
+   "conf": 0.912
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1972,
+    83,
+    2334,
+    204
+   ],
+   "text": "Den 8 Maji",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    200,
+    2698,
+    329
+   ],
+   "text": "wittna med mig, at de brottsliga",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    286,
+    2687,
+    393
+   ],
+   "text": "wid sidsta confrontation återta¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    357,
+    2681,
+    460
+   ],
+   "text": "ejit sina första lögn berättelser,",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    432,
+    2690,
+    528
+   ],
+   "text": "Och sålunda borde wäl all miß¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    496,
+    2676,
+    613
+   ],
+   "text": "tanka grundad derpå äfwen up¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    566,
+    2694,
+    676
+   ],
+   "text": "höra och försumma; Men posito¬",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    638,
+    2674,
+    737
+   ],
+   "text": "de denducket återtagit, så lå¬",
+   "conf": 0.874
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    716,
+    2686,
+    827
+   ],
+   "text": "rer wäl Herr AdvocatFiscalen så¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    772,
+    2673,
+    887
+   ],
+   "text": "som Lagförfaren nådgifwa, at",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    834,
+    2711,
+    956
+   ],
+   "text": "det intet annat bewisar, än at",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    905,
+    2643,
+    1014
+   ],
+   "text": "de fortfara med sina lögnar,",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    995,
+    2692,
+    1100
+   ],
+   "text": "men bevisar i frågan och saken",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1046,
+    2039,
+    1144
+   ],
+   "text": "ingenting.",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1106,
+    2703,
+    1230
+   ],
+   "text": "3o Igenom Herr AdvocatFiscalens",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1173,
+    2727,
+    1288
+   ],
+   "text": "argumentation synes och tämelige",
+   "conf": 0.93
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1250,
+    2690,
+    1366
+   ],
+   "text": "nära wara updagat den ohyg¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1312,
+    2668,
+    1436
+   ],
+   "text": "liga tankan Ribbing haft med",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1389,
+    2674,
+    1496
+   ],
+   "text": "alla sina Löga dicktningar på",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1461,
+    2698,
+    1564
+   ],
+   "text": "mig, då han äfwen för de brotts¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1530,
+    2704,
+    1633
+   ],
+   "text": "liga omtalat dem, at han endast",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1594,
+    2648,
+    1692
+   ],
+   "text": "welat påskynda den grufliga",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1671,
+    2694,
+    1760
+   ],
+   "text": "wår Ställigheten den dagen af",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1730,
+    2711,
+    1841
+   ],
+   "text": "deras hiskeliga föresats; ty han",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1804,
+    2654,
+    1919
+   ],
+   "text": "lägger dertil, at eljest kunde",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1865,
+    2171,
+    1973
+   ],
+   "text": "alt blifwa röjad.",
+   "conf": 0.883
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1930,
+    2684,
+    2030
+   ],
+   "text": "4o Lilljehörn oaktadt alla sina",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    2007,
+    2663,
+    2105
+   ],
+   "text": "illa sammanhängande lösgne",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    2063,
+    2671,
+    2168
+   ],
+   "text": "historier, uplyser bäst min oskuld;",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2483,
+    2141,
+    2594,
+    2217
+   ],
+   "text": "ty",
+   "conf": 0.948
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0396_t2.jpg",
+ "width": 934,
+ "height": 1140,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    2,
+    620,
+    75
+   ],
+   "text": "2 pigor",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    55,
+    616,
+    139
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    115,
+    611,
+    194
+   ],
+   "text": "Tapeter och sidan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    167,
+    521,
+    244
+   ],
+   "text": "Meublin.",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    212,
+    604,
+    314
+   ],
+   "text": "2 rum med seda¬",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    269,
+    550,
+    355
+   ],
+   "text": "Meubler.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    318,
+    611,
+    412
+   ],
+   "text": "1: par wagns",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    381,
+    573,
+    446
+   ],
+   "text": "hästar.",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    431,
+    589,
+    519
+   ],
+   "text": "14 dubble fr lüfter",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    489,
+    563,
+    609
+   ],
+   "text": "13 daler Do",
+   "conf": 0.731
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    67,
+    557,
+    615,
+    692
+   ],
+   "text": "Qvart: Media",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    731,
+    620,
+    858
+   ],
+   "text": "Stadens Bo¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    825,
+    502,
+    903
+   ],
+   "text": "dar.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    931,
+    619,
+    1068
+   ],
+   "text": "Klädståndet",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    1047,
+    489,
+    1128
+   ],
+   "text": "No 12.",
+   "conf": 0.969
+  }
+ ]
+}

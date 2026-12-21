@@ -1,0 +1,240 @@
+{
+ "image": "A0057129_0016_t2.jpg",
+ "width": 902,
+ "height": 1160,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    457,
+    24,
+    598,
+    86
+   ],
+   "text": "N: 24.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    66,
+    40,
+    668,
+    182
+   ],
+   "text": "41. Kram Handln",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    138,
+    642,
+    231
+   ],
+   "text": "Jac: Björckman",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    201,
+    614,
+    283
+   ],
+   "text": "1: guldusa",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    252,
+    653,
+    333
+   ],
+   "text": "hust:",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    300,
+    627,
+    381
+   ],
+   "text": "1: gulduthi",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    353,
+    536,
+    442
+   ],
+   "text": "den Jon: Ol¬",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    409,
+    602,
+    483
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    461,
+    593,
+    545
+   ],
+   "text": "han Gust. Ad:",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    525,
+    620,
+    620
+   ],
+   "text": "dotr: St: Nora",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    569,
+    642,
+    664
+   ],
+   "text": "1: Sr 1 dr",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    649,
+    637,
+    752
+   ],
+   "text": "20: dub. fenstl:",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    717,
+    578,
+    812
+   ],
+   "text": "8: mk. do",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    774,
+    595,
+    871
+   ],
+   "text": "7: mindre do 20/206",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    477,
+    786,
+    604,
+    870
+   ],
+   "text": "200",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    848,
+    471,
+    962
+   ],
+   "text": "urs: Hyra Rp:",
+   "conf": 0.676
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    908,
+    639,
+    980
+   ],
+   "text": "neko hyran upgifwes",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    954,
+    667,
+    1067
+   ],
+   "text": "dreng. Sv. Jansson",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    1025,
+    651,
+    1130
+   ],
+   "text": "2 pigort",
+   "conf": 0.876
+  }
+ ]
+}

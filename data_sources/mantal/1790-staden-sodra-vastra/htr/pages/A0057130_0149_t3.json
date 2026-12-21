@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0149_t3.jpg",
+ "width": 899,
+ "height": 985,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    62,
+    644,
+    147
+   ],
+   "text": "Kammereraren",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    113,
+    642,
+    193
+   ],
+   "text": "wid Ost Ind: Cont: med",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    169,
+    618,
+    276
+   ],
+   "text": "200 R: Lön. Pehr",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    226,
+    607,
+    308
+   ],
+   "text": "Wigerth",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    275,
+    603,
+    361
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    321,
+    636,
+    384
+   ],
+   "text": "Frun",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    361,
+    631,
+    429
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    402,
+    627,
+    506
+   ],
+   "text": "3 Sr 2 dr",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    489,
+    589,
+    607
+   ],
+   "text": "3 pigor",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    576,
+    643,
+    663
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    647,
+    544,
+    724
+   ],
+   "text": "Meublen.",
+   "conf": 0.753
+  }
+ ]
+}

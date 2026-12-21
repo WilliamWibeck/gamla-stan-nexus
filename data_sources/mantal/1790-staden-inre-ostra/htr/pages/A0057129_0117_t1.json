@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0117_t1.jpg",
+ "width": 883,
+ "height": 1073,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    87,
+    570,
+    183
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    138,
+    561,
+    254
+   ],
+   "text": "För detta Lag¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    209,
+    582,
+    327
+   ],
+   "text": "mannen Hasen¬",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    267,
+    512,
+    356
+   ],
+   "text": "Kampt",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    332,
+    558,
+    429
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    373,
+    603,
+    510
+   ],
+   "text": "dräng: Fogelström",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    599,
+    601,
+    731
+   ],
+   "text": "Bakelse Bagar:",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    678,
+    602,
+    795
+   ],
+   "text": "Jac: Clopat",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    743,
+    569,
+    844
+   ],
+   "text": "1 sistl up¬",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    109,
+    806,
+    543,
+    938
+   ],
+   "text": "dreng: And:n",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    873,
+    619,
+    973
+   ],
+   "text": "Kaltenback",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    948,
+    590,
+    1043
+   ],
+   "text": "pigan",
+   "conf": 0.998
+  }
+ ]
+}

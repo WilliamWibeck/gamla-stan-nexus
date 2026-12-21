@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0274_t2.jpg",
+ "width": 900,
+ "height": 881,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    23,
+    672,
+    132
+   ],
+   "text": "Skomak: Gesäl",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    94,
+    648,
+    183
+   ],
+   "text": "And: Hagberg",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    167,
+    618,
+    256
+   ],
+   "text": "hos Dalberg N. 630.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    208,
+    641,
+    302
+   ],
+   "text": "Hust.",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    264,
+    653,
+    361
+   ],
+   "text": "Swarmodren",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    322,
+    663,
+    432
+   ],
+   "text": "Sporrmak: ank",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    393,
+    681,
+    490
+   ],
+   "text": "Cath: Frenberg",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    458,
+    658,
+    560
+   ],
+   "text": "Slägtinge Jungfri",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    527,
+    683,
+    614
+   ],
+   "text": "Lov. Brinckman",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    588,
+    657,
+    667
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    628,
+    692,
+    698
+   ],
+   "text": "Gr: Zetterberg",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    701,
+    682,
+    828
+   ],
+   "text": "Wedbär: ank",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    790,
+    686,
+    871
+   ],
+   "text": "st: Lindbom",
+   "conf": 0.945
+  }
+ ]
+}

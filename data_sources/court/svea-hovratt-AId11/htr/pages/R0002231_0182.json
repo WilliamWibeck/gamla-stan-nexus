@@ -1,0 +1,420 @@
+{
+ "image": "R0002231_0182.jpg",
+ "width": 3000,
+ "height": 2421,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1855,
+    111,
+    2373,
+    226
+   ],
+   "text": "År 1792 den 3 April.",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1904,
+    207,
+    2334,
+    294
+   ],
+   "text": "Stora Rummet.",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1687,
+    265,
+    2113,
+    351
+   ],
+   "text": "Närwarande",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1631,
+    326,
+    2662,
+    436
+   ],
+   "text": "Hans Exellence Herr Riksdrotset, Presiden¬",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1625,
+    402,
+    2626,
+    513
+   ],
+   "text": "ten, Academie Cantaleren, Riddaren och",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1621,
+    477,
+    2653,
+    578
+   ],
+   "text": "Commendeuren af Kongl: Maijts Orden",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1623,
+    544,
+    2674,
+    652
+   ],
+   "text": "Högwälborne Grefwe Carl Axel Wachtmeister.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1629,
+    598,
+    2654,
+    725
+   ],
+   "text": "Herr Vice Presidenten Adam Fredenstierna.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1686,
+    673,
+    2598,
+    785
+   ],
+   "text": "Herrar HofRättsRåd och Assessorer.",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1819,
+    742,
+    2672,
+    829
+   ],
+   "text": "Baron Fredrik Cronstedt. Riddare af",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1828,
+    809,
+    2120,
+    882
+   ],
+   "text": "Nils Zelén.",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2069,
+    812,
+    2690,
+    887
+   ],
+   "text": "Kongl. Majts Nordstjärna Orden",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1832,
+    873,
+    2299,
+    947
+   ],
+   "text": "Carl Johan Novell.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1824,
+    930,
+    2402,
+    1008
+   ],
+   "text": "Johan Isac Hellmansson.",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1822,
+    987,
+    2498,
+    1083
+   ],
+   "text": "Johan Ludvig von Ehrenhiem.",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1825,
+    1041,
+    2423,
+    1132
+   ],
+   "text": "Magnus Peter Rosbeck.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1828,
+    1102,
+    2211,
+    1190
+   ],
+   "text": "Carl Estenberg.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1818,
+    1162,
+    2343,
+    1236
+   ],
+   "text": "Johan Carl Hillman.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1821,
+    1216,
+    2213,
+    1294
+   ],
+   "text": "Carl Ziervogel.",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1820,
+    1279,
+    2397,
+    1347
+   ],
+   "text": "Johan Wilhelm Herlin.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1611,
+    1313,
+    2424,
+    1431
+   ],
+   "text": "Herr Lagman Jöran Schröderheim.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1819,
+    1384,
+    2285,
+    1461
+   ],
+   "text": "Carl Peter Sebenius.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1815,
+    1442,
+    2358,
+    1524
+   ],
+   "text": "Eric Magnus Lönnrot.",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1814,
+    1504,
+    2341,
+    1587
+   ],
+   "text": "Carl Gustaf Gråsteén.",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1804,
+    1558,
+    2347,
+    1634
+   ],
+   "text": "Johan Adam Widman.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1807,
+    1621,
+    2406,
+    1704
+   ],
+   "text": "Carl Gustaf Lindbom. och",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1808,
+    1671,
+    2102,
+    1750
+   ],
+   "text": "Eric Levin.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1616,
+    1709,
+    2642,
+    1848
+   ],
+   "text": "S: D: Gans Exellence Herr Grefwen och",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1606,
+    1800,
+    2638,
+    1922
+   ],
+   "text": "RiksDrotset jemte Kongl: HofRättens",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1609,
+    1874,
+    2664,
+    1985
+   ],
+   "text": "Herrar Ledamöter hade samman¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1607,
+    1940,
+    2640,
+    2057
+   ],
+   "text": "trädt klåckan njor till at fullföllja",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1605,
+    2000,
+    2654,
+    2128
+   ],
+   "text": "Undersökningen om den, å nu mera",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1605,
+    2074,
+    2594,
+    2199
+   ],
+   "text": "Högstsalig Hans Kongl: Maijts Höga",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1603,
+    2141,
+    2683,
+    2266
+   ],
+   "text": "Person i lifstiden föröfwade grufweliga",
+   "conf": 0.989
+  }
+ ]
+}

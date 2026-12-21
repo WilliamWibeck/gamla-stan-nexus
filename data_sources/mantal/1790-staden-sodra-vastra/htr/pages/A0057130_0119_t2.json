@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0119_t2.jpg",
+ "width": 912,
+ "height": 1240,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    0,
+    653,
+    123
+   ],
+   "text": "Skrädd: Mr Lars",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    83,
+    599,
+    188
+   ],
+   "text": "Lindgren",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    143,
+    654,
+    251
+   ],
+   "text": "Hust.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    193,
+    608,
+    267
+   ],
+   "text": "1 do",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    229,
+    656,
+    360
+   ],
+   "text": "Assson Jac: Nor¬",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    301,
+    597,
+    386
+   ],
+   "text": "berg",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    443,
+    662,
+    558
+   ],
+   "text": "Jouvelerare gesäln",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    519,
+    608,
+    603
+   ],
+   "text": "H: G: Starck",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    581,
+    626,
+    672
+   ],
+   "text": "hos Hallman N: 259.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    449,
+    621,
+    674,
+    727
+   ],
+   "text": "Hust.",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    758,
+    661,
+    882
+   ],
+   "text": "Gs Solds Änkan",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    832,
+    692,
+    950
+   ],
+   "text": "Bn Sta Lagerqvist d",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    955,
+    671,
+    1089
+   ],
+   "text": "Laquay Hust.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    1051,
+    693,
+    1146
+   ],
+   "text": "Lov: Ulr: Hegg",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    1120,
+    638,
+    1204
+   ],
+   "text": "som",
+   "conf": 0.904
+  }
+ ]
+}

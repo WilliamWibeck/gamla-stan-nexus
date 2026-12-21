@@ -1,0 +1,116 @@
+{
+ "version": 2,
+ "n_lines": 22,
+ "model_heads": [
+  2,
+  13,
+  17
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "vän",
+      "name": "nhr",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Kutskan",
+    "head_name": "Wåhlberg",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 6,
+      "ages": [
+       23,
+       25
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Jungfru Sta Angerman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. Sr uhr.",
+     "2 rum med sedan",
+     "menteler.",
+     "1: do med do och äkta förgy: å Sängen",
+     "1 par Vägershästen",
+     "1: arbets do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "SPackhus",
+    "head_name": "Karlen Kiällström",
+    "head_sex": "m",
+    "head_age": 36,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 22,
+   "answer": {
+    "head_title": "Notarien",
+    "head_name": "C: T:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "årl: hyra",
+     "Mr 333:16",
+     "24 dulel: fenstl",
+     "11: mkl: do"
+    ],
+    "rent": "333:16"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  17
+ ]
+}

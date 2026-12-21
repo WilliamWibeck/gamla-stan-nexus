@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0040_t3.jpg",
+ "width": 926,
+ "height": 998,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    38,
+    81,
+    654,
+    234
+   ],
+   "text": "Jbn Madren Lena",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    183,
+    634,
+    293
+   ],
+   "text": "Munster",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    36,
+    320,
+    651,
+    505
+   ],
+   "text": "An 46 Jungfriudisa",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    428,
+    597,
+    525
+   ],
+   "text": "Trotzig",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    492,
+    648,
+    601
+   ],
+   "text": "föreberad myndig.",
+   "conf": 0.805
+  }
+ ]
+}

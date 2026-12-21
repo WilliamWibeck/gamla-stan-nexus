@@ -1,0 +1,177 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  8,
+  11,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Gre Wiklund",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": "Jungfru Ma Nyström",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma Nyström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 10,
+   "answer": {
+    "head_title": "Sos Kramhandl:",
+    "head_name": "J: Stenberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 18,
+   "answer": {
+    "head_title": "Bryggaren",
+    "head_name": "Joh Wessman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "outsynda rum",
+     "14. dubl: fem tl",
+     "9 enk. å",
+     "3 mindre do"
+    ],
+    "rent": "Mstr 188: 42:8."
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 34,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "And:",
+    "head_sex": null,
+    "head_age": 64,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Andr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Gehul",
+      "name": "And: Holmberg",
+      "count": 1,
+      "ages": [
+       49,
+       4,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "Sr",
+      "name": "Joh: Klintberg",
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "Asson",
+      "name": "Gust:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Oklöf",
+      "name": "Oklöf",
+      "count": 1,
+      "ages": [
+       16,
+       4
+      ]
+     },
+     {
+      "role": "Hushål",
+      "name": "Gr: St:",
+      "count": 1,
+      "ages": [
+       89,
+       40,
+       40
+      ]
+     },
+     {
+      "role": "Hof Jouveler",
+      "name": "Joh: Fr: Sundberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. do uhr",
+     "1: do uhr"
+    ],
+    "rent": "31."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  8,
+  11,
+  20
+ ]
+}

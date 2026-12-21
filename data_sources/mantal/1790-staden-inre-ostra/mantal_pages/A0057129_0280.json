@@ -1,0 +1,158 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  10,
+  21,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Lars Hedlund",
+    "head_sex": "m",
+    "head_age": 42,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gustav Kyster",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Gösen Olsson",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. riss"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 20,
+   "answer": {
+    "head_title": "Loflge Skomak.n",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Inga Lundberg",
+      "count": 1,
+      "ages": [
+       43
+      ]
+     }
+    ],
+    "items": [
+     "44. dubl fenstl",
+     "39: enkl do"
+    ],
+    "rent": "1450."
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 29,
+   "answer": {
+    "head_title": "Capit: Tersmedin",
+    "head_name": "Joh: Schagerström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "fröken",
+      "name": "Cath:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Lotta Gripenstierna",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: guldsche",
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 35,
+   "answer": {
+    "head_title": "Laquaijen",
+    "head_name": "Telegenström",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "2 rum med sida"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  21,
+  30
+ ]
+}

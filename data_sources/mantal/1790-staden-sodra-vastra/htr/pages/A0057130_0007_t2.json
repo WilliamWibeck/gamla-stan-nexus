@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0007_t2.jpg",
+ "width": 913,
+ "height": 888,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    3,
+    657,
+    112
+   ],
+   "text": "Lif Kutskan",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    65,
+    697,
+    198
+   ],
+   "text": "Carl Söderström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    146,
+    610,
+    223
+   ],
+   "text": "1. Sn uhr",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    181,
+    662,
+    283
+   ],
+   "text": "Hust.",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    241,
+    661,
+    359
+   ],
+   "text": "2 Sr 1 dr S",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    350,
+    668,
+    417
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    399,
+    661,
+    507
+   ],
+   "text": "håller Spirqv:",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    456,
+    520,
+    546
+   ],
+   "text": "No 11.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    601,
+    674,
+    757
+   ],
+   "text": "Guldsmeds An¬",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    696,
+    675,
+    821
+   ],
+   "text": "säln Pet: Dyring.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    767,
+    665,
+    850
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    452,
+    817,
+    674,
+    884
+   ],
+   "text": "tjustl",
+   "conf": 0.836
+  }
+ ]
+}

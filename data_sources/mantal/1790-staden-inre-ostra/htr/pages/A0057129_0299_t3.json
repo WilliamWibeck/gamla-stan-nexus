@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0299_t3.jpg",
+ "width": 948,
+ "height": 738,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    72,
+    650,
+    162
+   ],
+   "text": "Okomak. Lars",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    120,
+    641,
+    214
+   ],
+   "text": "Söderberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    133,
+    232,
+    272
+   ],
+   "text": "22.",
+   "conf": 0.53
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    174,
+    641,
+    280
+   ],
+   "text": "thessa:",
+   "conf": 0.717
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    224,
+    638,
+    314
+   ],
+   "text": "2 dr",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    274,
+    671,
+    409
+   ],
+   "text": "Cynsul: Carl Holmgren",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    380,
+    634,
+    492
+   ],
+   "text": "Gossen Carl Gust:",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    441,
+    668,
+    522
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  }
+ ]
+}

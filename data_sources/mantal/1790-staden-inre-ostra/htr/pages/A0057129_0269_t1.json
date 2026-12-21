@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0269_t1.jpg",
+ "width": 955,
+ "height": 1232,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    345,
+    628,
+    462
+   ],
+   "text": "N. 704 tie 706. Transport",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    424,
+    611,
+    562
+   ],
+   "text": "Rjatsmak: Sv:",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    499,
+    582,
+    601
+   ],
+   "text": "Hedman",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    560,
+    604,
+    640
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    614,
+    617,
+    717
+   ],
+   "text": "Hust:",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    665,
+    582,
+    744
+   ],
+   "text": "4 do",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    711,
+    559,
+    829
+   ],
+   "text": "Stjufdne",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    807,
+    586,
+    946
+   ],
+   "text": "3: Gesäl: Pet:",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    880,
+    590,
+    957
+   ],
+   "text": "Örngren",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    924,
+    634,
+    1014
+   ],
+   "text": "Pet: Pihlström",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    996,
+    652,
+    1096
+   ],
+   "text": "Carl Gust: Björkström",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    1062,
+    630,
+    1194
+   ],
+   "text": "Gos — Sv: Sandberg",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    1147,
+    623,
+    1230
+   ],
+   "text": "2 pigor,",
+   "conf": 0.906
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0163_t2.jpg",
+ "width": 943,
+ "height": 1166,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    4,
+    676,
+    115
+   ],
+   "text": "23: dubl: fenstl",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    82,
+    675,
+    194
+   ],
+   "text": "årl: Hyra Rs: 110.",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    156,
+    661,
+    280
+   ],
+   "text": "Boklind: Joh:",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    223,
+    702,
+    327
+   ],
+   "text": "Carl Calsander",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    292,
+    657,
+    381
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    335,
+    691,
+    452
+   ],
+   "text": "förestår värkstat.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    407,
+    632,
+    552
+   ],
+   "text": "Ajnhul: Joh:",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    481,
+    701,
+    587
+   ],
+   "text": "Heggbom",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    545,
+    678,
+    643
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    612,
+    674,
+    747
+   ],
+   "text": "Gesen Joh: Pet:",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    679,
+    671,
+    775
+   ],
+   "text": "Lemon",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    741,
+    681,
+    881
+   ],
+   "text": "Jungfru An¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    817,
+    691,
+    929
+   ],
+   "text": "St: Bygden",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    753,
+    878,
+    810,
+    953
+   ],
+   "text": "24",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    897,
+    687,
+    1015
+   ],
+   "text": "2 pigor",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    743,
+    949,
+    810,
+    1015
+   ],
+   "text": "30",
+   "conf": 0.99
+  }
+ ]
+}

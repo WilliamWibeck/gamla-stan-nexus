@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0199_t1.jpg",
+ "width": 874,
+ "height": 1135,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    364,
+    623,
+    463
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    425,
+    585,
+    564
+   ],
+   "text": "Skrädd: P:",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    541,
+    585,
+    653
+   ],
+   "text": "Norberg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    607,
+    582,
+    694
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.735
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    663,
+    607,
+    735
+   ],
+   "text": "tjustl",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    727,
+    599,
+    819
+   ],
+   "text": "1. guldehr",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    777,
+    611,
+    895
+   ],
+   "text": "Lönedreng. El:s",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    861,
+    616,
+    953
+   ],
+   "text": "Jägerholm",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    921,
+    614,
+    1054
+   ],
+   "text": "Charsen Joh: Lin¬",
+   "conf": 0.769
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    997,
+    534,
+    1070
+   ],
+   "text": "dahl",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    1056,
+    614,
+    1133
+   ],
+   "text": "1:o silfvuhr",
+   "conf": 0.784
+  }
+ ]
+}

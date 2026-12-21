@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0418_t2.jpg",
+ "width": 911,
+ "height": 1129,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    479,
+    9,
+    900,
+    149
+   ],
+   "text": "Wästra Rå",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    102,
+    899,
+    256
+   ],
+   "text": "Kongl: Brännerie Direc",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    297,
+    892,
+    456
+   ],
+   "text": "Waktmästaren Schager",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    414,
+    902,
+    561
+   ],
+   "text": "Waktmästaren Lindgre",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    509,
+    908,
+    635
+   ],
+   "text": "Bagare Enkan Cath: R",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    641,
+    849,
+    776
+   ],
+   "text": "Coopo Styrman Christ:",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    660,
+    718,
+    851,
+    832
+   ],
+   "text": "Sta M",
+   "conf": 0.701
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    812,
+    824,
+    939
+   ],
+   "text": "af diverse nyttjadt",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    910,
+    896,
+    1046
+   ],
+   "text": "Kyrkusken Lars A.N.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    999,
+    709,
+    1127
+   ],
+   "text": "d:o Petter Nyman",
+   "conf": 0.98
+  }
+ ]
+}

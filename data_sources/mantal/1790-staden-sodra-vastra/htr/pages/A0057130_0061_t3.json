@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0061_t3.jpg",
+ "width": 940,
+ "height": 880,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    46,
+    687,
+    152
+   ],
+   "text": "Ext: Hall Rätts",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    70,
+    213,
+    161
+   ],
+   "text": "18.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    109,
+    676,
+    213
+   ],
+   "text": "Betjenten",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    164,
+    697,
+    302
+   ],
+   "text": "Joh: Åström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    244,
+    673,
+    330
+   ],
+   "text": "1. Sr resa.",
+   "conf": 0.774
+  }
+ ]
+}

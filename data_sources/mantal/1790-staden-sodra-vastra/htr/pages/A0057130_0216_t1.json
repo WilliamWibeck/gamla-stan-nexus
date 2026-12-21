@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0216_t1.jpg",
+ "width": 891,
+ "height": 1279,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    353,
+    655,
+    468
+   ],
+   "text": "Transport",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    431,
+    657,
+    541
+   ],
+   "text": "Bonstbind: ankl",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    509,
+    576,
+    613
+   ],
+   "text": "Götze¬",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    570,
+    643,
+    676
+   ],
+   "text": "dottren Jonael",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    649,
+    639,
+    760
+   ],
+   "text": "ges: Utterboms",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    695,
+    629,
+    812
+   ],
+   "text": "Hustru",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    759,
+    639,
+    866
+   ],
+   "text": "man skrift sol Sanden",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    838,
+    652,
+    936
+   ],
+   "text": "Son, Borßbind",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    900,
+    643,
+    1012
+   ],
+   "text": "Mr J: B: Cunctz",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    950,
+    646,
+    1040
+   ],
+   "text": "1: do uhr",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    1003,
+    644,
+    1130
+   ],
+   "text": "Gesäl: Hagebom",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    1081,
+    640,
+    1206
+   ],
+   "text": "Gosan Sven Ap¬",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    1144,
+    604,
+    1219
+   ],
+   "text": "telius.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    1195,
+    636,
+    1268
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  }
+ ]
+}

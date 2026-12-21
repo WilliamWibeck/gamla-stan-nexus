@@ -1,0 +1,840 @@
+{
+ "image": "R0002232_0250.jpg",
+ "width": 3000,
+ "height": 2445,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    500,
+    67,
+    905,
+    141
+   ],
+   "text": "den 30. April",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    96,
+    1382,
+    214
+   ],
+   "text": "det han minst ett och 1/4dels år förut fat¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    179,
+    1259,
+    279
+   ],
+   "text": "tat til mig et hemligt hat och",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    235,
+    1368,
+    338
+   ],
+   "text": "fiendskap, för någon tappad Pro¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    294,
+    1356,
+    392
+   ],
+   "text": "cess och andre misstankar; men",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    357,
+    1315,
+    465
+   ],
+   "text": "i början af sistledne December",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    403,
+    1394,
+    512
+   ],
+   "text": "månad utbröt denne owänskap,",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    473,
+    1356,
+    597
+   ],
+   "text": "då han en morgon ankom hem",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    539,
+    1354,
+    648
+   ],
+   "text": "til mig i mine rum, och i när¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    597,
+    1376,
+    695
+   ],
+   "text": "waro af sin Broder Ryttmästaren",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    653,
+    1352,
+    770
+   ],
+   "text": "Ankarström, öfwerföll mig med",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    725,
+    1391,
+    847
+   ],
+   "text": "the bittraste injurer och förebråelser,",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    789,
+    1371,
+    908
+   ],
+   "text": "i anledning af en wiß sak, som",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    859,
+    1369,
+    979
+   ],
+   "text": "såg icke bör nämna. Derefter",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    929,
+    1381,
+    1043
+   ],
+   "text": "befarade jag, at han för at häm¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    987,
+    1370,
+    1125
+   ],
+   "text": "nas, skulle ehicanera nu af med en",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    1068,
+    1351,
+    1189
+   ],
+   "text": "Stämning för Kongl: SlottsCan¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    1131,
+    1351,
+    1246
+   ],
+   "text": "celliet, och derföre skaffade jag",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    1201,
+    1358,
+    1317
+   ],
+   "text": "mig penningar til Låns annor",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    1272,
+    1350,
+    1380
+   ],
+   "text": "städes för at kunna betala",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    1334,
+    1354,
+    1450
+   ],
+   "text": "honom. Sedan jag fått pennin¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    1391,
+    1385,
+    1518
+   ],
+   "text": "garne i beredskap och förgäfwes",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    1466,
+    1371,
+    1580
+   ],
+   "text": "sökt at råka Capitainen Ankar¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    1528,
+    1359,
+    1645
+   ],
+   "text": "ström på Riddarhustorget nå¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    1594,
+    1385,
+    1727
+   ],
+   "text": "gra dagar; så gick jag omsider",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    1666,
+    1363,
+    1795
+   ],
+   "text": "och frågade up hans qwarter",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    1727,
+    1378,
+    1873
+   ],
+   "text": "på gamla Kongsholms Brogatan",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    1809,
+    1355,
+    1930
+   ],
+   "text": "men råkade honom icke hem¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    1872,
+    1350,
+    1993
+   ],
+   "text": "ma, utan tilsade enskiga at",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    1933,
+    1357,
+    2048
+   ],
+   "text": "anmoda honom komma hem",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    2002,
+    1361,
+    2111
+   ],
+   "text": "til mig. Han instäldte sig ock",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    2062,
+    1372,
+    2178
+   ],
+   "text": "en eller annan dag derefter",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    2131,
+    1369,
+    2260
+   ],
+   "text": "då jag underrättade honom witt",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    2206,
+    1364,
+    2326
+   ],
+   "text": "ärende wara at inlösa min",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1846,
+    51,
+    2289,
+    116
+   ],
+   "text": "Den 30. April",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    96,
+    2756,
+    214
+   ],
+   "text": "Caution. Han hade icke då Förskrif¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1590,
+    169,
+    2729,
+    275
+   ],
+   "text": "ningen med sig utan återkom",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    235,
+    2750,
+    325
+   ],
+   "text": "dermed den påföljande Morgonen.",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    302,
+    2745,
+    408
+   ],
+   "text": "Wår Liquidation slog då således",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1588,
+    358,
+    2763,
+    467
+   ],
+   "text": "ut, at jag som betalte i Bancomynt,",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1586,
+    418,
+    2746,
+    545
+   ],
+   "text": "innehölt af interesset 10. Rdr, emot",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1585,
+    488,
+    2731,
+    603
+   ],
+   "text": "det at Capitainen Ankarström, som",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1584,
+    546,
+    2707,
+    689
+   ],
+   "text": "någon tid förut fådt låna af",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1583,
+    600,
+    2726,
+    740
+   ],
+   "text": "mig 16. Rdr i Riksgälldssedlar blef",
+   "conf": 0.927
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1592,
+    667,
+    2735,
+    810
+   ],
+   "text": "mig skyldig denne summa. Med",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1587,
+    731,
+    2748,
+    871
+   ],
+   "text": "detta mig tillhörige öfwerskott af",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1571,
+    813,
+    2725,
+    934
+   ],
+   "text": "6. RDr: lofwade han wäl at åter¬",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1587,
+    876,
+    2722,
+    1003
+   ],
+   "text": "komma; men jag råkade ho¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    946,
+    2712,
+    1071
+   ],
+   "text": "nom icke mera, utan han",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1595,
+    1021,
+    2739,
+    1119
+   ],
+   "text": "reste til Riksdagen. 2ne eller 3ne",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    1085,
+    2725,
+    1190
+   ],
+   "text": "dagar efter hans hemkomst",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1147,
+    2700,
+    1258
+   ],
+   "text": "från Riksdagen, eller dagen",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1206,
+    2729,
+    1325
+   ],
+   "text": "efter sedan jag slutat Dande¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    1264,
+    2721,
+    1373
+   ],
+   "text": "ryda Ting den 1sta Martii, kom",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1592,
+    1338,
+    2734,
+    1463
+   ],
+   "text": "han likwäl til mig, och gjorde",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1396,
+    2761,
+    1528
+   ],
+   "text": "et hastigt besök, då han råkade",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1586,
+    1464,
+    2718,
+    1603
+   ],
+   "text": "mig uti min hustrusrum,",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    1534,
+    2718,
+    1653
+   ],
+   "text": "under det jag klädde mig, och",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1600,
+    2773,
+    1735
+   ],
+   "text": "hwaräst han, i min hustrus när¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1666,
+    2705,
+    1790
+   ],
+   "text": "waro, endast ursägtade sig",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1733,
+    2728,
+    1850
+   ],
+   "text": "för det han rest bort, och ännu",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1588,
+    1808,
+    2735,
+    1920
+   ],
+   "text": "icke betaldt the penningar, som han",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    1874,
+    2730,
+    1990
+   ],
+   "text": "war mig skyldig; men sade at",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    1932,
+    2718,
+    2072
+   ],
+   "text": "han them då äfwen förglömt",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    1999,
+    2719,
+    2135
+   ],
+   "text": "hemma, samt lofwade at der¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    2046,
+    2715,
+    2172
+   ],
+   "text": "än snart återkomma; hwar¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    2117,
+    2726,
+    2253
+   ],
+   "text": "förutan han omtalade den wid",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    2178,
+    2733,
+    2289
+   ],
+   "text": "Riksdagen afgjorde Agio frågan.",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    2241,
+    2749,
+    2363
+   ],
+   "text": "samt tillsporde mig, hwad jag thekte",
+   "conf": 0.973
+  }
+ ]
+}

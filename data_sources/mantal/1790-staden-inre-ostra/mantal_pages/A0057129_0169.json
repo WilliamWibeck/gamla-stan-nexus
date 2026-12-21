@@ -1,0 +1,208 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  11,
+  16,
+  21,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Skaflickaren",
+    "head_name": "M:r Hans Norman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Caisa Almgren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Pet: Boman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Tobaks arb:",
+     "Hust."
+    ],
+    "rent": "hos Wigström No 998"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 15,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Gese Lars Sälgren",
+    "head_sex": null,
+    "head_age": 41,
+    "widow": false,
+    "people": [
+     {
+      "role": "dr",
+      "name": null,
+      "count": 2,
+      "ages": [
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "N: 23. Aprist."
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 20,
+   "answer": {
+    "head_title": "Skrädd: Mr",
+    "head_name": "Sv: Bergström",
+    "head_sex": "m",
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 25,
+   "answer": {
+    "head_title": "Gjördelmak",
+    "head_name": "Carl Lor: Mangeot",
+    "head_sex": null,
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silfver"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 32,
+   "answer": {
+    "head_title": "Murdr.",
+    "head_name": "Lars Dalström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "sos",
+      "name": "Seren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "finge",
+      "name": null,
+      "count": 1,
+      "ages": [
+       76
+      ]
+     },
+     {
+      "role": "H:",
+      "name": "Zetterström",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "A:o",
+      "name": "Jon. Hellerstedt",
+      "count": 1,
+      "ages": [
+       96
+      ]
+     },
+     {
+      "role": "fram",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "No 1000",
+     "No 1001",
+     "No 1002"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  16,
+  21,
+  26
+ ]
+}

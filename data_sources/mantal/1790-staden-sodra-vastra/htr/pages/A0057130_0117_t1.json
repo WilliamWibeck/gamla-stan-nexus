@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0117_t1.jpg",
+ "width": 910,
+ "height": 1178,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    370,
+    670,
+    492
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    420,
+    663,
+    560
+   ],
+   "text": "Laquaij Hust: A",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    526,
+    643,
+    620
+   ],
+   "text": "Cath: Lua Eklund",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    592,
+    601,
+    684
+   ],
+   "text": "1 dr",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    127,
+    707,
+    648,
+    843
+   ],
+   "text": "Bokbindaren",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    784,
+    656,
+    904
+   ],
+   "text": "Jac: Stadtlander",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    857,
+    646,
+    945
+   ],
+   "text": "hust.",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    911,
+    623,
+    998
+   ],
+   "text": "Son Jat: Ulr",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    981,
+    639,
+    1082
+   ],
+   "text": "3de Ulr: Soph:",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1042,
+    618,
+    1130
+   ],
+   "text": "Cath: Lov:",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1110,
+    673,
+    1176
+   ],
+   "text": "An: Lisa",
+   "conf": 0.944
+  }
+ ]
+}

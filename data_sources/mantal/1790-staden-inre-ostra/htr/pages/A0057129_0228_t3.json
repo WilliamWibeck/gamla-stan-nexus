@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0228_t3.jpg",
+ "width": 927,
+ "height": 803,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    134,
+    658,
+    223
+   ],
+   "text": "Carl: Cancellisten i",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    186,
+    662,
+    278
+   ],
+   "text": "Just: Rev:, Carl",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    247,
+    653,
+    329
+   ],
+   "text": "Jac: Drangel",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    296,
+    682,
+    368
+   ],
+   "text": "1: guldusa",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    339,
+    683,
+    447
+   ],
+   "text": "dreng: Er: Åkerfeldt",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    394,
+    655,
+    488
+   ],
+   "text": "1: silftl: reso",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    465,
+    702,
+    579
+   ],
+   "text": "både skrefne i Wimerby",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    544,
+    611,
+    640
+   ],
+   "text": "enl: Attest No 1012.",
+   "conf": 0.939
+  }
+ ]
+}

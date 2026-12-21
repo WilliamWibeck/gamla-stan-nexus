@@ -1,0 +1,193 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  10,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Mormakare",
+    "head_name": "Änk. Stina",
+    "head_sex": "f",
+    "head_age": 15,
+    "widow": true,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 29,
+   "answer": {
+    "head_title": "Klensmeden",
+    "head_name": "Ol: Rundbom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "foster",
+      "name": "det",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Magr Berggren",
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Rundbom",
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Aphar Amanders",
+      "count": 5,
+      "ages": [
+       26,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Tunberg:",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And: Edman",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ol: Markström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "No Gust: Stenius",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Chr: Ulmberg",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20,
+       4,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "consistorie vackt",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: silts uhr",
+     "23: mik: fanstl:"
+    ],
+    "rent": "Rp: 83:16."
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 35,
+   "answer": {
+    "head_title": "mäst.",
+    "head_name": "Lars Winge",
+    "head_sex": "m",
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ringerskan Br. Fröberg",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       3,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: siltl uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  30
+ ]
+}

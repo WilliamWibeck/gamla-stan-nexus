@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0362_t3.jpg",
+ "width": 934,
+ "height": 841,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    94,
+    656,
+    165
+   ],
+   "text": "Prot: Secreter:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    127,
+    213,
+    217
+   ],
+   "text": "1452",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    145,
+    666,
+    259
+   ],
+   "text": "Carl Hind: Schön",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    203,
+    649,
+    285
+   ],
+   "text": "1: guldsche",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    255,
+    661,
+    329
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  }
+ ]
+}

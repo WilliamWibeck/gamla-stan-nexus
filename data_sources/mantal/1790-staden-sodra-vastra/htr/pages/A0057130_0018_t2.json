@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0018_t2.jpg",
+ "width": 951,
+ "height": 1212,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    93,
+    680,
+    204
+   ],
+   "text": "58 Notarien B: G:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    167,
+    646,
+    247
+   ],
+   "text": "Brygger",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    229,
+    661,
+    291
+   ],
+   "text": "1 dr uhr",
+   "conf": 0.721
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    275,
+    669,
+    362
+   ],
+   "text": "i utrednings Com¬",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    389,
+    682,
+    518
+   ],
+   "text": "59 Revisoren i do",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    467,
+    683,
+    579
+   ],
+   "text": "J: G: Widman",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    602,
+    684,
+    749
+   ],
+   "text": "60 Mynt Probern",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    693,
+    666,
+    803
+   ],
+   "text": "Jöran Liedberg",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    774,
+    663,
+    876
+   ],
+   "text": "1: gulde åhr",
+   "conf": 0.749
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    927,
+    665,
+    1020
+   ],
+   "text": "Auscultanten i",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    991,
+    667,
+    1072
+   ],
+   "text": "Com: Coll: No",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1053,
+    622,
+    1123
+   ],
+   "text": "Hedelius",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1100,
+    675,
+    1194
+   ],
+   "text": "1: do uhr",
+   "conf": 0.893
+  }
+ ]
+}

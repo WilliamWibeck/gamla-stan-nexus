@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0012_t3.jpg",
+ "width": 841,
+ "height": 1281,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    78,
+    608,
+    204
+   ],
+   "text": "KramHandl:",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    176,
+    610,
+    273
+   ],
+   "text": "Änkan Ma 81.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    245,
+    581,
+    332
+   ],
+   "text": "Berger",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    298,
+    605,
+    410
+   ],
+   "text": "Dotr: St: Ulr",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    366,
+    623,
+    465
+   ],
+   "text": "2 pigor",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    442,
+    625,
+    588
+   ],
+   "text": "håller Cafféhus.",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    646,
+    616,
+    797
+   ],
+   "text": "Sillpackar: Pet:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    750,
+    593,
+    834
+   ],
+   "text": "ström",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    794,
+    624,
+    884
+   ],
+   "text": "hust.",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    838,
+    622,
+    974
+   ],
+   "text": "håller Krog N: 46",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    920,
+    621,
+    1037
+   ],
+   "text": "Bonde Änkan St:",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    987,
+    626,
+    1091
+   ],
+   "text": "Andersson",
+   "conf": 0.993
+  }
+ ]
+}

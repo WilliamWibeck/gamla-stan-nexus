@@ -1,0 +1,600 @@
+{
+ "image": "R0002231_0046.jpg",
+ "width": 3000,
+ "height": 2397,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    616,
+    110,
+    1054,
+    170
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    158,
+    1348,
+    281
+   ],
+   "text": "en flicka och två goßar, wan¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    249,
+    1316,
+    356
+   ],
+   "text": "ligen warit hemma i huset",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    327,
+    1333,
+    419
+   ],
+   "text": "och den äldsta, en flicka om Sju",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    410,
+    1348,
+    517
+   ],
+   "text": "års ålder, i dag hemkommit",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    468,
+    1338,
+    593
+   ],
+   "text": "ifrån Grefve Horns gård Huf¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    571,
+    1310,
+    672
+   ],
+   "text": "vudstad, der hon eljest någon",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    630,
+    1341,
+    737
+   ],
+   "text": "tid warit wistande. Elsa bety¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    722,
+    1308,
+    855
+   ],
+   "text": "gade, att hon i öfrigt ej hade",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    789,
+    1332,
+    932
+   ],
+   "text": "minsta kundskap om Ankar¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    875,
+    1362,
+    1028
+   ],
+   "text": "ströms begågne brott, ej eller",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    978,
+    1345,
+    1107
+   ],
+   "text": "förnummit något, som kun¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1067,
+    1353,
+    1188
+   ],
+   "text": "nat gifwa henne derom den",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1150,
+    1325,
+    1258
+   ],
+   "text": "ringaste mißtanka. Ankar¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1246,
+    1331,
+    1352
+   ],
+   "text": "ströms hustru, som för någon",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1316,
+    1350,
+    1446
+   ],
+   "text": "tid sedan bortrest, skulle, efter",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1417,
+    1359,
+    1532
+   ],
+   "text": "hwad Else hört sägas, vara",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1489,
+    1371,
+    1611
+   ],
+   "text": "wistande hos någon Slägtinge",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1591,
+    1356,
+    1699
+   ],
+   "text": "på Landet; och Capitaine hade",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1671,
+    1347,
+    1793
+   ],
+   "text": "sällan oftare inkommit i de",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1760,
+    1335,
+    1876
+   ],
+   "text": "af frun bebodde rum, än då",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1852,
+    1345,
+    1962
+   ],
+   "text": "han skulle spisa i sällskap med",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1922,
+    1327,
+    2045
+   ],
+   "text": "sine barn. Han hade äfwen",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    2013,
+    1323,
+    2129
+   ],
+   "text": "som oftast warit borta och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    2073,
+    1371,
+    2179
+   ],
+   "text": "ätit. Och berättade Elsa, uppå",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2020,
+    102,
+    2426,
+    171
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    159,
+    2761,
+    280
+   ],
+   "text": "åtskillige henne förestäldte frågor,",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    252,
+    2706,
+    362
+   ],
+   "text": "at hon aldrig märkt något",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    338,
+    2706,
+    442
+   ],
+   "text": "krät eller bly uti Capitains",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    390,
+    2747,
+    527
+   ],
+   "text": "förvar, ej eller sedt honom med",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    479,
+    2721,
+    611
+   ],
+   "text": "kulors stöpande wara sysko¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    578,
+    2706,
+    716
+   ],
+   "text": "satt: Han hade sin egen sär¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    671,
+    2753,
+    779
+   ],
+   "text": "skildte kammare uti en annan",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    746,
+    2735,
+    888
+   ],
+   "text": "å gården warande flygel, der",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    839,
+    2720,
+    954
+   ],
+   "text": "witnet sållan wid andra",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    921,
+    2689,
+    1034
+   ],
+   "text": "tilfällen warit, än då hon",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1028,
+    2719,
+    1139
+   ],
+   "text": "til hushållet behöft pennin¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1078,
+    2723,
+    1229
+   ],
+   "text": "gar; af sådan orsak kunde",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1169,
+    2676,
+    1317
+   ],
+   "text": "och Elsa ej hafwa sig bekant,",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1244,
+    2753,
+    1406
+   ],
+   "text": "hwad Ankarström i samma Kam¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1341,
+    2687,
+    1476
+   ],
+   "text": "mare haft för händer; hon",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1425,
+    2704,
+    1567
+   ],
+   "text": "hade aldrig sedt någon besöka",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1525,
+    2690,
+    1651
+   ],
+   "text": "Ankarström, det hon förmente",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1615,
+    2679,
+    1737
+   ],
+   "text": "äfwen härört deraf, att han",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1698,
+    2697,
+    1831
+   ],
+   "text": "haft obegränna boningsrum,",
+   "conf": 0.906
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1783,
+    2728,
+    1913
+   ],
+   "text": "ej eller wiste Elsa med hwilka",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1879,
+    2707,
+    2007
+   ],
+   "text": "personer Ankarström wanligen",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1955,
+    2690,
+    2104
+   ],
+   "text": "plägade umgås. Widare be¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    2034,
+    2674,
+    2159
+   ],
+   "text": "rättade hon, at när Ankar¬",
+   "conf": 0.987
+  }
+ ]
+}

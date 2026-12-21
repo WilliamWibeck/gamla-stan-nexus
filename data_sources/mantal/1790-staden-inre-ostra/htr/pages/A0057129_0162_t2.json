@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0162_t2.jpg",
+ "width": 842,
+ "height": 1001,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    30,
+    620,
+    157
+   ],
+   "text": "WacktKarlen",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    132,
+    613,
+    239
+   ],
+   "text": "wid Gäldstufwan",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    112,
+    212,
+    580,
+    316
+   ],
+   "text": "Joh: Almgren",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    266,
+    567,
+    373
+   ],
+   "text": "Hust",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    340,
+    599,
+    481
+   ],
+   "text": "2 Sr 1 dr",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    501,
+    600,
+    656
+   ],
+   "text": "Skeppare Änk:",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    606,
+    646,
+    724
+   ],
+   "text": "A.a Ma Holmström",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    693,
+    607,
+    783
+   ],
+   "text": "man skrift i Gamla",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    744,
+    473,
+    841
+   ],
+   "text": "Carleby",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    790,
+    617,
+    867
+   ],
+   "text": "pigan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    829,
+    598,
+    959
+   ],
+   "text": "hållet Springe:",
+   "conf": 0.749
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    903,
+    457,
+    986
+   ],
+   "text": "No 58.",
+   "conf": 0.768
+  }
+ ]
+}

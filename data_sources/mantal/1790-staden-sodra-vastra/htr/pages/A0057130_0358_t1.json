@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0358_t1.jpg",
+ "width": 806,
+ "height": 806,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    365,
+    644,
+    456
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    384,
+    479,
+    469
+   ],
+   "text": "N. 788 til 798.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    433,
+    625,
+    556
+   ],
+   "text": "1260 haf Jungkare",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    500,
+    637,
+    604
+   ],
+   "text": "Ankefrunkra Ma",
+   "conf": 0.754
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    569,
+    618,
+    658
+   ],
+   "text": "von Schantz",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    625,
+    613,
+    703
+   ],
+   "text": "1: gs uhn.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    673,
+    633,
+    762
+   ],
+   "text": "idkar bruksverelse.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    734,
+    633,
+    804
+   ],
+   "text": "äger 1500: Skllb smide",
+   "conf": 0.942
+  }
+ ]
+}

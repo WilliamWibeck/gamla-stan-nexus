@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0207_t1.jpg",
+ "width": 879,
+ "height": 1035,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    118,
+    622,
+    230
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    191,
+    634,
+    307
+   ],
+   "text": "Commissionairen",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    279,
+    555,
+    379
+   ],
+   "text": "Dom Effer¬",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    333,
+    600,
+    444
+   ],
+   "text": "1. sistl uhr¬",
+   "conf": 0.752
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    399,
+    609,
+    512
+   ],
+   "text": "hust.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    534,
+    656,
+    673
+   ],
+   "text": "Skrädd Gesäln",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    640,
+    662,
+    746
+   ],
+   "text": "Pet: Sundström",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    726,
+    599,
+    841
+   ],
+   "text": "ses Edholm N: 566.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    835,
+    660,
+    969
+   ],
+   "text": "Do Chr. Hallén",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    921,
+    158,
+    1031
+   ],
+   "text": "347.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    934,
+    629,
+    1033
+   ],
+   "text": "hos Sandman N: 569.",
+   "conf": 0.912
+  }
+ ]
+}

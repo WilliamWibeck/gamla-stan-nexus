@@ -1,0 +1,166 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  2,
+  9,
+  11,
+  20,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Swärdsäijaren",
+    "head_name": "Joh: Scherling",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Cynsurl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Pet: Wålberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: siltl uhr.",
+     "1: gulduhr.",
+     "2: Cynsurl: Pet: Wålberg"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 10,
+   "answer": {
+    "head_title": "Ajosen",
+    "head_name": "Isac Törngren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 19,
+   "answer": {
+    "head_title": "secreteraren",
+    "head_name": "Andrast Andress Kongl. Præcidents Expedition Junt: J: A: Ehrenström",
+    "head_sex": null,
+    "head_age": 35,
+    "widow": false,
+    "people": [
+     {
+      "role": "tjenstgoden",
+      "name": "Peter",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "Städersk:",
+      "name": "Corporals",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "Hust. Ulr: Alm",
+    "head_name": "Ulr: Alm",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "i Finland",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 29,
+   "answer": {
+    "head_title": "Slagtare",
+    "head_name": "Lena Kumblin",
+    "head_sex": "f",
+    "head_age": 62,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 10,
+      "ages": [
+       23,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "10: dubl: fenstl:",
+     "7: neka do"
+    ],
+    "rent": "R: 233: 16"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  11,
+  20,
+  24
+ ]
+}

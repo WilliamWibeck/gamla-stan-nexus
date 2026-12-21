@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0022_t2.jpg",
+ "width": 956,
+ "height": 1023,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    4,
+    659,
+    86
+   ],
+   "text": "pigan",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    123,
+    638,
+    251
+   ],
+   "text": "Afsked: Wackt",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    217,
+    623,
+    314
+   ],
+   "text": "nästl: Ands",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    283,
+    609,
+    371
+   ],
+   "text": "Spargren",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    339,
+    607,
+    444
+   ],
+   "text": "Hust.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    435,
+    663,
+    575
+   ],
+   "text": "Wingerskan del¬",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    534,
+    655,
+    644
+   ],
+   "text": "dat änkan Cath:",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    605,
+    668,
+    698
+   ],
+   "text": "Malmgren",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    689,
+    669,
+    863
+   ],
+   "text": "Pigan Mr Lena",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    803,
+    619,
+    924
+   ],
+   "text": "Lundberg",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    927,
+    596,
+    1019
+   ],
+   "text": "No 48. til 53.",
+   "conf": 0.845
+  }
+ ]
+}

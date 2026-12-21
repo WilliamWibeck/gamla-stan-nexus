@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0135_t1.jpg",
+ "width": 890,
+ "height": 1254,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    343,
+    630,
+    445
+   ],
+   "text": "Transport",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    418,
+    474,
+    488
+   ],
+   "text": "N: 348 til 362.",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    431,
+    615,
+    537
+   ],
+   "text": "Rectoren Joach:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    511,
+    641,
+    619
+   ],
+   "text": "H: Plageman",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    563,
+    564,
+    627
+   ],
+   "text": "Saakl:",
+   "conf": 0.659
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    608,
+    613,
+    681
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    645,
+    579,
+    733
+   ],
+   "text": "3 Cr",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    707,
+    595,
+    808
+   ],
+   "text": "200 rdrs lön.",
+   "conf": 0.77
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    774,
+    609,
+    889
+   ],
+   "text": "Madren An: Sta",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    834,
+    652,
+    937
+   ],
+   "text": "Rumstedt",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    904,
+    621,
+    1010
+   ],
+   "text": "2 pigor,",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    987,
+    619,
+    1083
+   ],
+   "text": "Pensionairer, Er.",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    1048,
+    628,
+    1125
+   ],
+   "text": "Mn Westerberg",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1082,
+    621,
+    1175
+   ],
+   "text": "1: silf uhr",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1137,
+    614,
+    1243
+   ],
+   "text": "Aug: Pjeiffer",
+   "conf": 0.916
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  3,
+  9,
+  14,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "soldat",
+      "name": "Hust",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "St: Rundqvist",
+    "head_name": "St: Rundqvist",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Joha Holm",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 12,
+   "answer": {
+    "head_title": "Skrädd: Gesäl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jon Österberg",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hultgren",
+      "count": 1,
+      "ages": [
+       877
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 22,
+   "answer": {
+    "head_title": "Groshandl.",
+    "head_name": "Carl Hyra",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hedv: Öman",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lisa",
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Hallberg",
+      "count": 1,
+      "ages": [
+       83
+      ]
+     }
+    ],
+    "items": [
+     "1. gulduhr",
+     "Rsdr 244: 21: 4.",
+     "41: dubl: fenstl",
+     "2: en kl: do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Lov. Fr. Zetterberg",
+    "head_sex": "f",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  14,
+  23
+ ]
+}

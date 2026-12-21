@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0090_t1.jpg",
+ "width": 953,
+ "height": 1306,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    368,
+    648,
+    501
+   ],
+   "text": "Trensport",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    435,
+    646,
+    565
+   ],
+   "text": "Rotts Kocken",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    523,
+    601,
+    612
+   ],
+   "text": "Hairtin",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    592,
+    627,
+    671
+   ],
+   "text": "1: gulduse:",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    642,
+    638,
+    746
+   ],
+   "text": "ute med Hertigen",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    722,
+    630,
+    801
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    846,
+    639,
+    973
+   ],
+   "text": "Hof Laquaijen",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    937,
+    637,
+    1038
+   ],
+   "text": "Gottste Grottner.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    993,
+    626,
+    1076
+   ],
+   "text": "1: sistl uhr",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    1048,
+    552,
+    1144
+   ],
+   "text": "2 dotr Aa Lov",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    1113,
+    516,
+    1185
+   ],
+   "text": "Joh: Nora",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    1171,
+    467,
+    1278
+   ],
+   "text": "tjenstl:",
+   "conf": 0.931
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  3,
+  5,
+  10,
+  14,
+  19,
+  23,
+  26,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Kryddkräm"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": "Lars Otter",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 9,
+   "answer": {
+    "head_title": "Bodbetjenten",
+    "head_name": "Hans Schirck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Bodges Hr Gust.",
+      "count": 1,
+      "ages": [
+       2,
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "För detta Ajjur",
+    "head_name": "Joh: P:",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "Öman",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       5,
+       5,
+       3
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 18,
+   "answer": {
+    "head_title": "Kramhandl:",
+    "head_name": "Pet: Joh: Forstadius",
+    "head_sex": null,
+    "head_age": 31,
+    "widow": false,
+    "people": [
+     {
+      "role": "sistl",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Bodbed: Sv: H:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 22,
+   "answer": {
+    "head_title": "Fabriqs änkt",
+    "head_name": "An: Gr: Laurin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "guldsch",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Ulr. Nyström",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Ullkammaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Pet: Sjöberg",
+      "count": 1,
+      "ages": [
+       3,
+       34,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gust.",
+      "count": 1,
+      "ages": [
+       26,
+       2,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       2,
+       4,
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr",
+     "hos Obbarina N: 631."
+    ],
+    "rent": "631."
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 36,
+   "answer": {
+    "head_title": "B: ur Skrädd: Gesälle",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Peruquemak.",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Ank:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "An: Cath: Geutz",
+      "count": 1,
+      "ages": [
+       2,
+       8
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       8
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  5,
+  10,
+  14,
+  19,
+  23,
+  26,
+  32
+ ]
+}

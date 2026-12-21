@@ -1,0 +1,175 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  6,
+  12,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "karlen",
+      "name": "Sv:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Forssman",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Consistorium",
+      "name": "Skepp",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 9,
+   "answer": {
+    "head_title": "Ank.",
+    "head_name": "Ahlberg",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "pollet"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 18,
+   "answer": {
+    "head_title": "Bläckslagaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "S: D: Langes",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "årl: hyra",
+     "Mstr 361: 5: 4.",
+     "20: dub. femst.",
+     "11: enkter do",
+     "1"
+    ],
+    "rent": "361: 5: 4."
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 31,
+   "answer": {
+    "head_title": "Hof Uhrmak:",
+    "head_name": "Carl Er: Örbin",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Er: Örbin",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Lr Wederberg",
+      "count": 1,
+      "ages": [
+       20,
+       1,
+       2,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Ad: Endell",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Dan: Östberg",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Ingelmark",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jöns",
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "249",
+     "Hust.",
+     "1. gr uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  6,
+  12,
+  19
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  10,
+  17,
+  24,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": "Ivar Aprenæus",
+    "head_name": "Ivar Aprenæus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 9,
+   "answer": {
+    "head_title": "SS: 85 Franska Resorn",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "RDr 172:32",
+     "9: dubl. fenstl",
+     "6: nkta do"
+    ],
+    "rent": "RDr 172:32"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 16,
+   "answer": {
+    "head_title": "Pastoren",
+    "head_name": "J: P: Catteau",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Pet:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Jundin",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: Sr uhr"
+    ],
+    "rent": "rest på en tid til Franck Riket"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "Wacktmäst.",
+    "head_name": "Sv: Liljegrens",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": "i Tull Direct: hust."
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 25,
+   "answer": {
+    "head_title": "Kyrkowacktn",
+    "head_name": "Dan: Igenen",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Kongl: Secreter:",
+    "head_name": "J: Jennings",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "städerskan",
+      "name": "Packhuskarls änkt",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Cath: Dahlin",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  10,
+  17,
+  24,
+  26
+ ]
+}

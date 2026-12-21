@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0375_t1.jpg",
+ "width": 955,
+ "height": 1031,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    363,
+    624,
+    470
+   ],
+   "text": "N. 897. Transport",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    428,
+    610,
+    554
+   ],
+   "text": "Vacktmäst Nils",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    505,
+    537,
+    630
+   ],
+   "text": "Bergdahl",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    569,
+    557,
+    692
+   ],
+   "text": "Hustru",
+   "conf": 0.68
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    658,
+    454,
+    737
+   ],
+   "text": "829",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    683,
+    617,
+    831
+   ],
+   "text": "33 Lif Drab: G: von",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    765,
+    616,
+    860
+   ],
+   "text": "Sticht",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    832,
+    590,
+    918
+   ],
+   "text": "1: g: uhr",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    885,
+    637,
+    1012
+   ],
+   "text": "dreng. Er. Ramström",
+   "conf": 0.935
+  }
+ ]
+}

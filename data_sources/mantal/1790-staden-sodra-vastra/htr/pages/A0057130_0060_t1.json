@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0060_t1.jpg",
+ "width": 930,
+ "height": 1126,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    372,
+    685,
+    493
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    436,
+    695,
+    565
+   ],
+   "text": "Sjörans hust.",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    522,
+    704,
+    613
+   ],
+   "text": "Menström",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    571,
+    624,
+    638
+   ],
+   "text": "1 do",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    626,
+    667,
+    698
+   ],
+   "text": "man utrikes Attest",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    672,
+    513,
+    739
+   ],
+   "text": "No 134.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    118,
+    732,
+    690,
+    862
+   ],
+   "text": "209 Skrädd: Gesäl:",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    813,
+    705,
+    930
+   ],
+   "text": "Joh: Halling.",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    895,
+    674,
+    997
+   ],
+   "text": "bonde hos Resander N. 135",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    118,
+    979,
+    673,
+    1115
+   ],
+   "text": "10 Do Joh: Arnell",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    1041,
+    654,
+    1120
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.892
+  }
+ ]
+}

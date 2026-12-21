@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0035_t1.jpg",
+ "width": 904,
+ "height": 1095,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    387,
+    649,
+    469
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    35,
+    426,
+    625,
+    584
+   ],
+   "text": "No 128 Jungfru Gre",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    512,
+    619,
+    607
+   ],
+   "text": "Wiklund",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    567,
+    639,
+    683
+   ],
+   "text": "pos Langenberg Innier",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    641,
+    466,
+    732
+   ],
+   "text": "N: 87.",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    86,
+    724,
+    636,
+    877
+   ],
+   "text": "29 Jungfru Ma",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    802,
+    645,
+    911
+   ],
+   "text": "Nyström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    867,
+    648,
+    990
+   ],
+   "text": "sos Kramhandl:",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    941,
+    636,
+    1057
+   ],
+   "text": "J: Stenberg N: 88.",
+   "conf": 0.944
+  }
+ ]
+}

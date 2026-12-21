@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0031_t2.jpg",
+ "width": 973,
+ "height": 1350,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    35,
+    662,
+    130
+   ],
+   "text": "Mannfarter",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    104,
+    667,
+    188
+   ],
+   "text": "arbetarne",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    147,
+    668,
+    258
+   ],
+   "text": "hos Marza A: Sella¬",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    212,
+    660,
+    282
+   ],
+   "text": "1: do uhr",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    264,
+    637,
+    363
+   ],
+   "text": "B: Sella",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    500,
+    686,
+    620
+   ],
+   "text": "Com: Rådet",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    596,
+    687,
+    699
+   ],
+   "text": "Brandenburgs",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    660,
+    539,
+    777
+   ],
+   "text": "hus",
+   "conf": 0.771
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    719,
+    689,
+    827
+   ],
+   "text": "årlig hyra",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    799,
+    628,
+    898
+   ],
+   "text": "Rdr 400.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    850,
+    707,
+    1007
+   ],
+   "text": "29: dubl: fem",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    929,
+    674,
+    1064
+   ],
+   "text": "8 mkl. do",
+   "conf": 0.682
+  }
+ ]
+}

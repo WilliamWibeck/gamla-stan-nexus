@@ -1,0 +1,684 @@
+{
+ "image": "R0002231_0227.jpg",
+ "width": 3000,
+ "height": 2435,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    561,
+    50,
+    1000,
+    140
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    132,
+    1326,
+    251
+   ],
+   "text": "Fall ner för din Konung; bedho¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    229,
+    1346,
+    320
+   ],
+   "text": "nom unna mina barn Sin väl",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    304,
+    1323,
+    416
+   ],
+   "text": "signelse, förr än han bortgår,",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    393,
+    1340,
+    502
+   ],
+   "text": "på det jag ej må straffas, sedan",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    481,
+    1025,
+    580
+   ],
+   "text": "jag ej är mera till.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    552,
+    1346,
+    654
+   ],
+   "text": "Stockholm uti min arrest på Skid¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    643,
+    1320,
+    726
+   ],
+   "text": "dar Holmen, den 22 och 23 Martii",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    723,
+    456,
+    814
+   ],
+   "text": "1792.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    733,
+    732,
+    1269,
+    830
+   ],
+   "text": "Claës Fredrik Horn.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    831,
+    1354,
+    964
+   ],
+   "text": "Till swar uppå de frågor hvilka",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    928,
+    1341,
+    1044
+   ],
+   "text": "Herr Lagman med mera beha¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1015,
+    1337,
+    1116
+   ],
+   "text": "gat mig framställa, får jag ed¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1091,
+    1341,
+    1196
+   ],
+   "text": "mjukeligen nämna; At jag vid",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1169,
+    1347,
+    1276
+   ],
+   "text": "inresan till Staden den olycke",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1236,
+    1309,
+    1353
+   ],
+   "text": "liga Fredagen, war försedd",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1325,
+    1321,
+    1424
+   ],
+   "text": "med twenne mindre Pisto¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1401,
+    1331,
+    1507
+   ],
+   "text": "ler eller Pauffertar, af hvilka",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1484,
+    1350,
+    1582
+   ],
+   "text": "den ena redan länge hade le¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1557,
+    1331,
+    1665
+   ],
+   "text": "gat laddad med hagel. Jag",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1634,
+    1326,
+    1754
+   ],
+   "text": "dölgde ej deße skjutgewär för",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1712,
+    1299,
+    1820
+   ],
+   "text": "mitt tjenstefolk, så mycket",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1792,
+    1376,
+    1902
+   ],
+   "text": "mindre, som de alt ifrån för¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1869,
+    1316,
+    1971
+   ],
+   "text": "leden winter et år sedan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1955,
+    1353,
+    2056
+   ],
+   "text": "warit wane at se mig me¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    2026,
+    1344,
+    2156
+   ],
+   "text": "rendels bewärad, antingen",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    2113,
+    1325,
+    2225
+   ],
+   "text": "med skjut- eller hugggevär",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    2205,
+    1339,
+    2306
+   ],
+   "text": "då jag rest emellan Staden",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1918,
+    42,
+    2376,
+    138
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    144,
+    2662,
+    254
+   ],
+   "text": "och min Landtgård, i anseende",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    233,
+    2716,
+    342
+   ],
+   "text": "till de flere gångor timade hän¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    315,
+    2708,
+    434
+   ],
+   "text": "delser, som träffat mig på vägen",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    396,
+    2690,
+    507
+   ],
+   "text": "af Lösdrifwande, drukne och illa¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    477,
+    2728,
+    590
+   ],
+   "text": "sinnade menniskjor, hwaribland",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    544,
+    2720,
+    656
+   ],
+   "text": "jag, såsom et märkeligt exempel",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    628,
+    2652,
+    748
+   ],
+   "text": "får anföra, hwad min Kusk¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    706,
+    2682,
+    824
+   ],
+   "text": "Olof Engzell, med Ed lärer kun¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    796,
+    2684,
+    909
+   ],
+   "text": "na intyga, nemligen, at",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    876,
+    2704,
+    1000
+   ],
+   "text": "twenne karlar på Solnaskog",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    962,
+    2620,
+    1083
+   ],
+   "text": "med rep sökte hindra min",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1048,
+    2738,
+    1165
+   ],
+   "text": "framfart, hafwandes händerne",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1127,
+    2665,
+    1251
+   ],
+   "text": "i högsta hugg åt mitt hufvud,",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1215,
+    2693,
+    1332
+   ],
+   "text": "hwilket frälstes af min Kusks",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1292,
+    2663,
+    1400
+   ],
+   "text": "arne, utom flere tillfällen,",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1374,
+    2707,
+    1495
+   ],
+   "text": "då sådane ströfware Lupit ef¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1465,
+    2710,
+    1583
+   ],
+   "text": "ter min släda, ja, äfwen min",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1547,
+    2688,
+    1655
+   ],
+   "text": "wage, och nu sednast den be¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1636,
+    2718,
+    1751
+   ],
+   "text": "dröfweliga weckan, då jag, som",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1717,
+    2707,
+    1837
+   ],
+   "text": "endast war åtfölgd af min be¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1806,
+    2699,
+    1917
+   ],
+   "text": "tjent Norberg, med wärsta o¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1885,
+    2694,
+    2002
+   ],
+   "text": "wett och skällsord öfwerföls af",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1954,
+    2715,
+    2080
+   ],
+   "text": "en hel skock bönder. Jag be¬",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    2046,
+    2676,
+    2160
+   ],
+   "text": "dyrar derföre wid Gud och så",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    2134,
+    2691,
+    2247
+   ],
+   "text": "sant jag önskar mig dess Nåd",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    2210,
+    2705,
+    2331
+   ],
+   "text": "för mine öfrige stunder och för",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2822,
+    93,
+    2895,
+    171
+   ],
+   "text": "48",
+   "conf": 0.796
+  }
+ ]
+}

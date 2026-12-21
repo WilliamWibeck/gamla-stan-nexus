@@ -1,0 +1,60 @@
+{
+ "image": "A0057129_0124_t3.jpg",
+ "width": 911,
+ "height": 915,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    74,
+    150,
+    621,
+    232
+   ],
+   "text": "Registratorn i",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    77,
+    200,
+    611,
+    296
+   ],
+   "text": "465 Cancell: Call:",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    257,
+    626,
+    373
+   ],
+   "text": "Gustaf Starck",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    316,
+    632,
+    406
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.921
+  }
+ ]
+}

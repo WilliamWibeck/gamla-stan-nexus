@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0356_t2.jpg",
+ "width": 1023,
+ "height": 1216,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    13,
+    666,
+    126
+   ],
+   "text": "För detta Kamar¬",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    87,
+    608,
+    209
+   ],
+   "text": "skrifw: Carl",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    719,
+    128,
+    777,
+    233
+   ],
+   "text": "36",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    155,
+    693,
+    244
+   ],
+   "text": "Cardon",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    209,
+    679,
+    314
+   ],
+   "text": "1. guld uhr",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    280,
+    693,
+    424
+   ],
+   "text": "Jungfru Mr Lotta",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    365,
+    649,
+    475
+   ],
+   "text": "Anagria",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    443,
+    601,
+    568
+   ],
+   "text": "Kutsken Nils",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    495,
+    780,
+    615
+   ],
+   "text": "Åström — 5",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    576,
+    634,
+    682
+   ],
+   "text": "1. Sr uhr.",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    643,
+    491,
+    775
+   ],
+   "text": "Laqvaijen",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    701,
+    692,
+    805
+   ],
+   "text": "Carlström",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    768,
+    663,
+    870
+   ],
+   "text": "1 Sr uhr",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    796,
+    399,
+    896
+   ],
+   "text": "häs at",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    853,
+    657,
+    968
+   ],
+   "text": "2 / arb:t drängar",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    909,
+    784,
+    1001
+   ],
+   "text": "Chr: Kellman 1/4",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    983,
+    780,
+    1100
+   ],
+   "text": "Kossfeldt i 30.",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1077,
+    648,
+    1190
+   ],
+   "text": "3 pigor",
+   "conf": 0.975
+  }
+ ]
+}

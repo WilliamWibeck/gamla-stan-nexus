@@ -1,0 +1,115 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  7,
+  16,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "30: dubl: fenstl",
+     "6: nekta do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 15,
+   "answer": {
+    "head_title": "Kyrkoherden",
+    "head_name": "Anders Borgh",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Brorson, Stuidosus Lars Aron",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: do uhr"
+    ],
+    "rent": "1: gl. åhr."
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 26,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Cath: Löfberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jan Er.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Zetterström",
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "numme sidan",
+     "Matl: och äkta förgyllning å sängen.",
+     "rum med sita menal:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 33,
+   "answer": {
+    "head_title": "Adjuncten S:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Wallqvist",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  7,
+  16,
+  27
+ ]
+}

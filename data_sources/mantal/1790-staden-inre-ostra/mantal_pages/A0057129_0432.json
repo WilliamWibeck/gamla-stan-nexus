@@ -1,0 +1,235 @@
+{
+ "version": 2,
+ "n_lines": 22,
+ "model_heads": [
+  5,
+  9,
+  10,
+  11,
+  12,
+  13,
+  15,
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Anders Lyckeman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lucas Björklund",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "Ålderman",
+    "head_name": "Jacob Norg",
+    "head_sex": "m",
+    "head_age": 48,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Plagt i VI: Nyt",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "änka",
+      "name": "Björklunds Enka",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": "Slagtaren",
+    "head_name": "Petter Borg",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "d:o Berggrens Enka",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "d:o",
+    "head_name": "Carl Ländahl",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "Hans Lundin",
+      "name": "Hans Lundin",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "Ålderman",
+    "head_name": "Norsti Eric Torssmark",
+    "head_sex": null,
+    "head_age": 46,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Tiskarehus 13"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 17,
+   "answer": {
+    "head_title": "Ålderman",
+    "head_name": "Noyström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Sjömans Enkan",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": "Waktmäst:",
+    "head_name": "Dahlbom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Bagare",
+      "name": "Jacob Wess",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": "Sainskmakaren",
+    "head_name": "Enka",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": true,
+    "people": [
+     {
+      "role": "Mepparen",
+      "name": "Mats En",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 22,
+   "answer": {
+    "head_title": "Sainskmakaren",
+    "head_name": "Bu",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  5,
+  8,
+  10,
+  12,
+  15,
+  18,
+  20,
+  22
+ ]
+}

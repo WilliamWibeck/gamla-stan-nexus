@@ -1,0 +1,261 @@
+{
+ "version": 2,
+ "n_lines": 42,
+ "model_heads": [
+  2,
+  9,
+  11,
+  15,
+  20,
+  27,
+  30,
+  36
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Järnkrämn",
+    "head_name": "Fr. Widbom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Bodgebar",
+      "name": "Jac:",
+      "count": 2,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 10,
+   "answer": {
+    "head_title": "Ulr. Granden",
+    "head_name": "Ulr. Granden",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "visa",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 14,
+   "answer": {
+    "head_title": "Förwänden",
+    "head_name": "Olof Holm",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "38 Kammarskrifn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 18,
+   "answer": {
+    "head_title": "Joh: Leder",
+    "head_name": "Karström",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 26,
+   "answer": {
+    "head_title": "Intaren",
+    "head_name": "Ands Wetterqvist",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: Sn uhr",
+     "weckohyran upgift",
+     "i Kgl: Ol: Cancell:",
+     "1: Inbert fenstl:",
+     "8: akta do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 29,
+   "answer": {
+    "head_title": "Cynsäl:",
+    "head_name": "Eric",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 8,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 35,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Sta Carlberg",
+    "head_sex": "f",
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "gossen",
+      "name": "Carl M: Lindberg",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "N. 424 til ven"
+   }
+  },
+  {
+   "head": 36,
+   "first": 36,
+   "last": 42,
+   "answer": {
+    "head_title": "Kammarberne",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Buren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "schöld",
+      "name": "Gus.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rdr 66: 32.",
+     "4: dubl: fenst",
+     "3 mindre do"
+    ],
+    "rent": "66: 32."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  11,
+  15,
+  20,
+  27,
+  30,
+  36
+ ]
+}

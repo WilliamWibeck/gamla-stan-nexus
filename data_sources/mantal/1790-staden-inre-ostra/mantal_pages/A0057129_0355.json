@@ -1,0 +1,282 @@
+{
+ "version": 2,
+ "n_lines": 41,
+ "model_heads": [
+  3,
+  10,
+  18,
+  25,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "J: B: Hasselgren",
+    "head_name": "J: B: Hasselgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "i CarlsCrona",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Malna Ma Lisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Korner",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 17,
+   "answer": {
+    "head_title": "Skrädd: Mn",
+    "head_name": "Ol: Långman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "lönedr",
+      "name": "Lars",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gossen",
+      "name": "And. Lundgren",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1. Utcup.",
+     "1. silf. uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "J: F: Julia Hns",
+    "head_sex": null,
+    "head_age": 6,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Julia Hns",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 20,
+      "ages": [
+       1,
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "mensbot sielf",
+     "18 dubl. fenst.",
+     "12 mkl do"
+    ],
+    "rent": "306."
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 30,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Dan: Asplund",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "arbetshäst",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gulduse",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1. arbetshäst.",
+     "Cont:n bet: Joh: Werdier"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 41,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "An. Cath: Berg",
+    "head_sex": "f",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jon: Jansson",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Fr: Bergman",
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Bodgaren Carl",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Fr Wargenten",
+      "count": 1,
+      "ages": [
+       5,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       53
+      ]
+     }
+    ],
+    "items": [
+     "430",
+     "1: silfver"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  18,
+  24,
+  31
+ ]
+}

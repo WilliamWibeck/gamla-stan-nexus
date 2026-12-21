@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0011_t2.jpg",
+ "width": 866,
+ "height": 918,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    15,
+    616,
+    137
+   ],
+   "text": "Hattskofferar:",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    77,
+    26,
+    158,
+    148
+   ],
+   "text": "20",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    80,
+    622,
+    178
+   ],
+   "text": "Carl Ad: Parment",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    139,
+    620,
+    233
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    205,
+    617,
+    297
+   ],
+   "text": "Bodgesson Joh.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    250,
+    596,
+    332
+   ],
+   "text": "Lundell",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    310,
+    631,
+    436
+   ],
+   "text": "Jungfru Edla",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    387,
+    594,
+    470
+   ],
+   "text": "Restemä¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    542,
+    657,
+    691
+   ],
+   "text": "Hof Stalldräng",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    80,
+    604,
+    170,
+    718
+   ],
+   "text": "21.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    629,
+    650,
+    730
+   ],
+   "text": "Joh: Holm",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    472,
+    697,
+    648,
+    812
+   ],
+   "text": "Häst.",
+   "conf": 0.742
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    718,
+    388,
+    810
+   ],
+   "text": "kron Hat¬",
+   "conf": 0.757
+  }
+ ]
+}

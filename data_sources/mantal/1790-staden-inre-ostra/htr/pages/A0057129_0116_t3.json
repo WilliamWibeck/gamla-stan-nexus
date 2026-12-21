@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0116_t3.jpg",
+ "width": 889,
+ "height": 1067,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    5,
+    627,
+    137
+   ],
+   "text": "Systerdr Fredrica",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    94,
+    663,
+    232
+   ],
+   "text": "4: Gesell: Carl Lindvalls",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    164,
+    622,
+    249
+   ],
+   "text": "1: medall uhr",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    226,
+    618,
+    318
+   ],
+   "text": "Isac Löfgren",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    283,
+    611,
+    374
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    328,
+    610,
+    444
+   ],
+   "text": "den Åkerlund",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    409,
+    607,
+    506
+   ],
+   "text": "Tob: Wilhelm",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    473,
+    606,
+    552
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    541,
+    596,
+    669
+   ],
+   "text": "4 goss är Jan Er:",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    603,
+    573,
+    679
+   ],
+   "text": "Noræus",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    648,
+    624,
+    736
+   ],
+   "text": "Jon: Hedberg",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    707,
+    658,
+    810
+   ],
+   "text": "Jac: Blanck",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    766,
+    663,
+    888
+   ],
+   "text": "Jan Pet: Ringböner",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    850,
+    625,
+    962
+   ],
+   "text": "2 pigor",
+   "conf": 0.895
+  }
+ ]
+}

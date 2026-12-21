@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0224_t2.jpg",
+ "width": 825,
+ "height": 1033,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    30,
+    659,
+    133
+   ],
+   "text": "Execut: bet: Nr",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    97,
+    659,
+    209
+   ],
+   "text": "Jägerlund",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    158,
+    633,
+    237
+   ],
+   "text": "1: So åhr",
+   "conf": 0.771
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    199,
+    652,
+    288
+   ],
+   "text": "Hust:",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    262,
+    654,
+    352
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    338,
+    603,
+    426
+   ],
+   "text": "N. 537 a 538.",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    386,
+    686,
+    501
+   ],
+   "text": "Peruquemak.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    467,
+    702,
+    551
+   ],
+   "text": "And: Granberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    522,
+    630,
+    602
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    569,
+    657,
+    655
+   ],
+   "text": "Hust:",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    620,
+    679,
+    758
+   ],
+   "text": "2 Gosar And: Rising",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    689,
+    690,
+    789
+   ],
+   "text": "Pet: Beckman",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    756,
+    666,
+    840
+   ],
+   "text": "pigan",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    803,
+    666,
+    898
+   ],
+   "text": "årl. hyra",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    868,
+    659,
+    968
+   ],
+   "text": "Rßr 58: 16",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    930,
+    693,
+    1023
+   ],
+   "text": "S: enkta fenstl",
+   "conf": 0.734
+  }
+ ]
+}

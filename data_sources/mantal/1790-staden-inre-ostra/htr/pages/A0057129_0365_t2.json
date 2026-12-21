@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0365_t2.jpg",
+ "width": 910,
+ "height": 918,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    17,
+    632,
+    143
+   ],
+   "text": "Jungfru Mo",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    70,
+    628,
+    165
+   ],
+   "text": "Julqvist",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    143,
+    627,
+    229
+   ],
+   "text": "sas Tobi Fabriquarn",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    176,
+    631,
+    269
+   ],
+   "text": "Strömberg N: 923.",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    264,
+    637,
+    402
+   ],
+   "text": "Kyrkoherde",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    340,
+    639,
+    462
+   ],
+   "text": "Enkan Eva Fre",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    406,
+    646,
+    487
+   ],
+   "text": "Hallman",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    460,
+    628,
+    563
+   ],
+   "text": "dottr: An: Ule¬",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    556,
+    642,
+    686
+   ],
+   "text": "Afskjedade Hof¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    630,
+    641,
+    750
+   ],
+   "text": "junkaren J: A:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    692,
+    652,
+    795
+   ],
+   "text": "Rosenmullen",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    840,
+    567,
+    916
+   ],
+   "text": "N: 924 til 927.",
+   "conf": 0.968
+  }
+ ]
+}

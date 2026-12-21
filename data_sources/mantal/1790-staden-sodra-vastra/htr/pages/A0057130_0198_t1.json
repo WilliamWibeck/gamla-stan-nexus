@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0198_t1.jpg",
+ "width": 888,
+ "height": 1238,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    358,
+    645,
+    462
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    435,
+    638,
+    565
+   ],
+   "text": "Tornwacktn",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    515,
+    660,
+    626
+   ],
+   "text": "Jan: Wetterqvist",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    579,
+    611,
+    672
+   ],
+   "text": "1: do uhr",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    642,
+    622,
+    749
+   ],
+   "text": "tjust",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    695,
+    603,
+    779
+   ],
+   "text": "1 dr",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    834,
+    641,
+    973
+   ],
+   "text": "Sockenbr: arb:",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    920,
+    658,
+    1039
+   ],
+   "text": "Hust. St: Brandström",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    986,
+    594,
+    1058
+   ],
+   "text": "1 do",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    1037,
+    646,
+    1119
+   ],
+   "text": "man skrift på Bro",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    1086,
+    646,
+    1175
+   ],
+   "text": "ket å lilla Nygatans",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    1147,
+    509,
+    1230
+   ],
+   "text": "Attest N: 479.",
+   "conf": 0.932
+  }
+ ]
+}

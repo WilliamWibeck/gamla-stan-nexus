@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0346_t1.jpg",
+ "width": 968,
+ "height": 1077,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    358,
+    634,
+    456
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    449,
+    617,
+    559
+   ],
+   "text": "Stads Upsynings",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    61,
+    520,
+    622,
+    636
+   ],
+   "text": "138 man And: Malme¬",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    575,
+    572,
+    641
+   ],
+   "text": "lin",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    622,
+    627,
+    718
+   ],
+   "text": "hust.",
+   "conf": 0.774
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    685,
+    623,
+    757
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    720,
+    655,
+    848
+   ],
+   "text": "tjenstf. Bn Ström",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    57,
+    881,
+    665,
+    1037
+   ],
+   "text": "No 1368 Do And: Malmbergs",
+   "conf": 0.907
+  }
+ ]
+}

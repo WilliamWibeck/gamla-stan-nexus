@@ -1,0 +1,239 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  8,
+  12,
+  17,
+  27,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "bokbindare",
+      "name": "Dan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Drake",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Er: Chr:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Berger",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "Execut: bet: Nr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 16,
+   "answer": {
+    "head_title": "Jägerlund",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "537 a 538"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 25,
+   "answer": {
+    "head_title": "Peruquemak.",
+    "head_name": "And: Granberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25,
+       25,
+       3,
+       16
+      ]
+     },
+     {
+      "role": "gosar",
+      "name": "And: Rising",
+      "count": 2,
+      "ages": [
+       25,
+       25
+      ]
+     },
+     {
+      "role": "pet",
+      "name": "Beckman",
+      "count": 1,
+      "ages": [
+       28,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": "Rßr 58: 16"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "S: enkta fenstl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Hofprovidur",
+      "name": "Moses",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Nathan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "S: enkta fenstl"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "Notarien i Sjö¬",
+    "head_name": "Notarien i Sjö¬",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": "Östergren",
+      "count": 1,
+      "ages": [
+       3,
+       16
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  12,
+  17,
+  26,
+  30
+ ]
+}

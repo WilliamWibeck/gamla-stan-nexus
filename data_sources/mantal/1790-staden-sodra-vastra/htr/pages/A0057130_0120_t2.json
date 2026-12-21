@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0120_t2.jpg",
+ "width": 899,
+ "height": 1287,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    3,
+    593,
+    62
+   ],
+   "text": "1: go uhr",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    23,
+    617,
+    137
+   ],
+   "text": "Hedv: Soph",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    79,
+    639,
+    174
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    140,
+    648,
+    256
+   ],
+   "text": "Jungfru Fr: Joh:",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    198,
+    678,
+    294
+   ],
+   "text": "Krugstedt.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    260,
+    649,
+    386
+   ],
+   "text": "2: Gosar Carl",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    318,
+    680,
+    419
+   ],
+   "text": "Gust: Plumqvist",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    378,
+    681,
+    476
+   ],
+   "text": "An: Ekholm",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    452,
+    668,
+    548
+   ],
+   "text": "Krong. Joh: Månsson",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    501,
+    681,
+    591
+   ],
+   "text": "Kindqvist",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    548,
+    636,
+    687
+   ],
+   "text": "Kutsk. Pet: Zel¬",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    621,
+    682,
+    715
+   ],
+   "text": "terström",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    684,
+    647,
+    782
+   ],
+   "text": "3 pigor",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    746,
+    660,
+    856
+   ],
+   "text": "26: dubl: fenstl:",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    829,
+    628,
+    914
+   ],
+   "text": "1: par wagns",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    887,
+    561,
+    1001
+   ],
+   "text": "hästan.",
+   "conf": 0.898
+  }
+ ]
+}

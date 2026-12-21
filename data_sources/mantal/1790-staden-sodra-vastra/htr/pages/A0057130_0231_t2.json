@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0231_t2.jpg",
+ "width": 907,
+ "height": 1296,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    0,
+    532,
+    88
+   ],
+   "text": "fivig N: 559.",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    71,
+    654,
+    192
+   ],
+   "text": "Do Sv: Schedin",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    163,
+    614,
+    297
+   ],
+   "text": "hos Hedland N: 561.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    262,
+    650,
+    392
+   ],
+   "text": "Do Ol: Lundqvist",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    355,
+    640,
+    478
+   ],
+   "text": "hos Hultgern N. 560.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    483,
+    652,
+    633
+   ],
+   "text": "Hof Stalltreng",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    575,
+    616,
+    676
+   ],
+   "text": "Joh: Forseberg",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    632,
+    573,
+    736
+   ],
+   "text": "på Kron Stat.",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    669,
+    660,
+    769
+   ],
+   "text": "Hust.",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    752,
+    651,
+    837
+   ],
+   "text": "pigan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    859,
+    648,
+    976
+   ],
+   "text": "Myntarbetre",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    920,
+    670,
+    1040
+   ],
+   "text": "ank. Mn Lundvall",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    986,
+    647,
+    1105
+   ],
+   "text": "datu St: Lisa",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    1095,
+    665,
+    1235
+   ],
+   "text": "Sjumans änk",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    1190,
+    635,
+    1283
+   ],
+   "text": "Br. Nyberg",
+   "conf": 0.966
+  }
+ ]
+}

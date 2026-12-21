@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0159_t2.jpg",
+ "width": 966,
+ "height": 937,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    145,
+    696,
+    269
+   ],
+   "text": "Christhand:",
+   "conf": 0.725
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    200,
+    743,
+    338
+   ],
+   "text": "Joh: Frede Rön¬",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    274,
+    726,
+    396
+   ],
+   "text": "i Comp. med brodren",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    330,
+    705,
+    425
+   ],
+   "text": "1: gulduse",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    387,
+    709,
+    511
+   ],
+   "text": "hushål H: Mo",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    455,
+    684,
+    549
+   ],
+   "text": "Stenborg",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    528,
+    713,
+    626
+   ],
+   "text": "dreng: Magr",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    588,
+    711,
+    674
+   ],
+   "text": "Örngren",
+   "conf": 0.991
+  }
+ ]
+}

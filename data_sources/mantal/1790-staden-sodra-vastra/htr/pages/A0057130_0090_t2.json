@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0090_t2.jpg",
+ "width": 904,
+ "height": 915,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    38,
+    530,
+    125
+   ],
+   "text": "N: 187: til 195.",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    115,
+    635,
+    243
+   ],
+   "text": "Stads Fäldtschär:",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    182,
+    625,
+    260
+   ],
+   "text": "Fr: Kreij",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    241,
+    605,
+    313
+   ],
+   "text": "1: Sn uhr.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    284,
+    641,
+    371
+   ],
+   "text": "Hust.",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    331,
+    595,
+    437
+   ],
+   "text": "Den Fr. Georg",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    400,
+    634,
+    504
+   ],
+   "text": "dotr: Fre Beata",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    463,
+    638,
+    561
+   ],
+   "text": "årse hyra",
+   "conf": 0.727
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    535,
+    589,
+    635
+   ],
+   "text": "Rßr 333:16",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    587,
+    660,
+    689
+   ],
+   "text": "33. tubl: fenstl",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    655,
+    596,
+    745
+   ],
+   "text": "11. ankta do",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    716,
+    652,
+    809
+   ],
+   "text": "Swärmodren",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    776,
+    643,
+    895
+   ],
+   "text": "Guldsmed ankl",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    842,
+    607,
+    913
+   ],
+   "text": "W: Ålenning.",
+   "conf": 0.955
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0383_t2.jpg",
+ "width": 857,
+ "height": 994,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    8,
+    625,
+    129
+   ],
+   "text": "Afstad: Under",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    59,
+    612,
+    177
+   ],
+   "text": "Afficers Hust.",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    135,
+    595,
+    242
+   ],
+   "text": "St: Cath: Spetz",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    209,
+    618,
+    291
+   ],
+   "text": "pigan",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    258,
+    617,
+    393
+   ],
+   "text": "håller Krog",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    332,
+    496,
+    423
+   ],
+   "text": "N: 527.",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    452,
+    636,
+    593
+   ],
+   "text": "20 Goss Stalldrängen",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    518,
+    619,
+    621
+   ],
+   "text": "Abr: Sundberg",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    574,
+    620,
+    682
+   ],
+   "text": "tjustl",
+   "conf": 0.756
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    449,
+    637,
+    609,
+    722
+   ],
+   "text": "son",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    665,
+    458,
+    784
+   ],
+   "text": "på Kron Stok¬",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    793,
+    663,
+    936
+   ],
+   "text": "Bund Fabriqun",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    872,
+    672,
+    988
+   ],
+   "text": "Lestrades Bod.",
+   "conf": 0.931
+  }
+ ]
+}

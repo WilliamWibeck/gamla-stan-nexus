@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0439_t2.jpg",
+ "width": 926,
+ "height": 1048,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    100,
+    675,
+    281
+   ],
+   "text": "Pörteckning å",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    247,
+    709,
+    390
+   ],
+   "text": "hus, som Stade",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    99,
+    359,
+    696,
+    502
+   ],
+   "text": "1713 225 dubbla 110",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    685,
+    692,
+    835
+   ],
+   "text": "Sålunda",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    817,
+    661,
+    932
+   ],
+   "text": "komne",
+   "conf": 0.978
+  }
+ ]
+}

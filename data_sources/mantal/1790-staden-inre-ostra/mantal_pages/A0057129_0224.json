@@ -1,0 +1,200 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  2,
+  8,
+  12,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Tullnärs änk",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lisa Cath: Fro¬",
+      "count": 1,
+      "ages": [
+       73
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "St: Nora",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "Anders Lindqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 20,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Carl G: Warling",
+    "head_sex": "m",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Peter",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Alstedt",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1 do",
+     "1: siltl uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 39,
+   "answer": {
+    "head_title": "Assessoren med Expectance Fullm",
+    "head_name": "Gabr: Olin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Lisa",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carolina",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Gustava",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "fru",
+      "name": "Gr: Lisa",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "Ting",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Hidmer.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25,
+       25,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       29,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduse",
+     "1: rum med siden",
+     "menbler.",
+     "6 publ. femstl.",
+     "1/2 all: do",
+     "mindre"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  12,
+  22
+ ]
+}

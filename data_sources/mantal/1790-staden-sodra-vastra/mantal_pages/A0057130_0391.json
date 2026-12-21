@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "n_lines": 41,
+ "model_heads": [
+  4,
+  17,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Siden Fabriqueurs"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 16,
+   "answer": {
+    "head_title": "Änkan",
+    "head_name": "Reb: Holmbom",
+    "head_sex": "f",
+    "head_age": 66,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Rebecka Zinck",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "brorsdotter",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: Sr uhr.",
+     "Rßr 44: 21: 4.",
+     "8: dulll: fenst",
+     "6: enkla do",
+     "40",
+     "1: mindre d"
+    ],
+    "rent": "44: 21: 4."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 26,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Lotta Petron: Bergström",
+    "head_sex": "f",
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Contoirsskrift",
+     "i Banquen Magr",
+     "Degelund",
+     "HandelsBokhål",
+     "And: Degenäer"
+    ],
+    "rent": "1: Sr uti."
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 41,
+   "answer": {
+    "head_title": "Sockerbagar",
+    "head_name": "Carl Åkersten",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       1,
+       3,
+       1,
+       9
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "No Kléen",
+      "count": 1,
+      "ages": [
+       25,
+       25,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Zach: Borns",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "gushåll",
+      "name": "Lena",
+      "count": 1,
+      "ages": [
+       26,
+       4
+      ]
+     },
+     {
+      "role": "lärare",
+      "name": "Lindvall",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "elev",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25,
+       25,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: 2d uhr",
+     "2 drs 11: do uhr",
+     "1: do uhr",
+     "8: dubl: fenst.",
+     "6. anklade"
+    ],
+    "rent": "R: 72:10:8"
+   }
+  }
+ ],
+ "heads": [
+  4,
+  17,
+  28
+ ]
+}

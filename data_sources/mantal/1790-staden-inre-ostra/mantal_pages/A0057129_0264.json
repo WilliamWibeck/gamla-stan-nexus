@@ -1,0 +1,280 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  5,
+  12,
+  14,
+  20,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Tragsport",
+     "Strump Fabriqn",
+     "och Silkes Underm",
+     "och Collectoren"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 11,
+   "answer": {
+    "head_title": "Idkaren",
+    "head_name": "Joh: C. Laurin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Bodhustrun",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "Hust:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 13,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Frenberg",
+    "head_sex": "m",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 19,
+   "answer": {
+    "head_title": "Skinnberedare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Johan Loc:",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Zethelia",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Samt Skumlin",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 30,
+   "answer": {
+    "head_title": "För boden",
+    "head_name": "Holm",
+    "head_sex": null,
+    "head_age": 59,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lisa Hultman",
+      "count": 1,
+      "ages": [
+       2,
+       30
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Cath: Lefstedt",
+      "count": 1,
+      "ages": [
+       3,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Beata Ulström",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Maden Alberta",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Zetterberg",
+      "count": 1,
+      "ages": [
+       12,
+       2
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "hållne Schola",
+      "count": 3,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       74
+      ]
+     }
+    ],
+    "items": [
+     "20",
+     "4: dragerskor"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 39,
+   "answer": {
+    "head_title": "Rusthålr",
+    "head_name": "Hust.",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Madle M: J:",
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Laurier",
+      "count": 1,
+      "ages": [
+       48
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "An: Cath: Damm",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Systren J: Lotta",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Westerberg",
+      "count": 1,
+      "ages": [
+       17
+      ]
+     }
+    ],
+    "items": [
+     "1: do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  5,
+  12,
+  14,
+  20,
+  31
+ ]
+}

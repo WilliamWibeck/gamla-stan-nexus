@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0346_t2.jpg",
+ "width": 884,
+ "height": 1074,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    29,
+    639,
+    157
+   ],
+   "text": "Directeuren med",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    114,
+    635,
+    215
+   ],
+   "text": "Kongl: Fullmagt",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    172,
+    640,
+    267
+   ],
+   "text": "och Bokhandl",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    242,
+    646,
+    343
+   ],
+   "text": "H: Gust: Runeman",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    286,
+    630,
+    369
+   ],
+   "text": "1: gd uti",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    341,
+    633,
+    422
+   ],
+   "text": "frun.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    389,
+    632,
+    473
+   ],
+   "text": "1: gd uti",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    435,
+    621,
+    535
+   ],
+   "text": "faster datr — Gr",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    514,
+    633,
+    606
+   ],
+   "text": "Bodgosen Abr:",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    573,
+    634,
+    671
+   ],
+   "text": "Stenström",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    639,
+    639,
+    753
+   ],
+   "text": "2 pigor 9",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    783,
+    663,
+    917
+   ],
+   "text": "HandelsBokhål",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    884,
+    637,
+    985
+   ],
+   "text": "Joh: Samt Ek¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    953,
+    611,
+    1042
+   ],
+   "text": "Månsson.",
+   "conf": 0.865
+  }
+ ]
+}

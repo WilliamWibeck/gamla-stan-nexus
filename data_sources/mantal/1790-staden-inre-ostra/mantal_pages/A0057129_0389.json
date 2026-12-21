@@ -1,0 +1,232 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  5,
+  8,
+  15,
+  21,
+  24,
+  28,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "För detta Assistenten vid gl:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 68,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "And. Becker",
+    "head_name": "And. Becker",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 14,
+   "answer": {
+    "head_title": "Ext:",
+    "head_name": "Parmut",
+    "head_sex": null,
+    "head_age": 85,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ol: Svenberg",
+      "count": 1,
+      "ages": [
+       25,
+       27
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": "1536"
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": "Bagare",
+    "head_name": "Anhål",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh: Bergström",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "153"
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 23,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Pet: Petersson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Hans",
+      "name": "Zimmers",
+      "count": 1,
+      "ages": [
+       37
+      ]
+     },
+     {
+      "role": "Carl",
+      "name": "Nybecks",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Carl",
+      "name": "Lindskog",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1539 do",
+     "1520 do",
+     "1541 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 27,
+   "answer": {
+    "head_title": "No",
+    "head_name": "Jac: Lundgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Aff",
+      "name": "Osac Asping",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "An",
+      "name": "Joh: Wastenius",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 29,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Pet: Westerling",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 30,
+   "answer": {
+    "head_title": "P. S",
+    "head_name": "54 Do No Rosenlund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  8,
+  15,
+  20,
+  24,
+  28,
+  30
+ ]
+}

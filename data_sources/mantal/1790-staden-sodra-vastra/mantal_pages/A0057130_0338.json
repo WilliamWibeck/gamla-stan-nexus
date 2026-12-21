@@ -1,0 +1,126 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  18
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 17,
+   "answer": {
+    "head_title": "Directeuren med Kongl. Fullmagt och Bokhandl",
+    "head_name": "A: A: Fyrberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Pet: Gröning",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "g. uhr",
+     "Metall uhr",
+     "2 rum",
+     "dubl: fenstl",
+     "12: enklade"
+    ],
+    "rent": "Rsdr 295: 16:"
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 31,
+   "answer": {
+    "head_title": "Groshandl",
+    "head_name": "Joh: Herpell",
+    "head_sex": "m",
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cont: bet: No",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Jan",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lövengren",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lundberg",
+      "count": 1,
+      "ages": [
+       5,
+       28,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Stockholms",
+      "count": 1,
+      "ages": [
+       1,
+       27,
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "2 rum med sedan",
+     "mintel",
+     "1: par Hästar"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  18
+ ]
+}

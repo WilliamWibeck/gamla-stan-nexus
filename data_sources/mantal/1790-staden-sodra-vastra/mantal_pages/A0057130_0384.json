@@ -1,0 +1,124 @@
+{
+ "version": 2,
+ "n_lines": 17,
+ "model_heads": [
+  4,
+  13,
+  16
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ivart",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Neptunus",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 12,
+   "answer": {
+    "head_title": "Spentstofferar",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 64,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       88
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Studisson",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: g. uhr",
+     "1: oss uhr.",
+     "1: do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "Majoren",
+    "head_name": "Flotten och Cavaitt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 17,
+   "answer": {
+    "head_title": "Palmqvist",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "N: Marin",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  13,
+  16
+ ]
+}

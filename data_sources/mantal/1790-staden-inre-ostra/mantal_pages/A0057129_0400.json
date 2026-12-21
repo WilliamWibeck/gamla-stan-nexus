@@ -1,0 +1,288 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  3,
+  4,
+  5,
+  10,
+  15,
+  22,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Kong. Slottet",
+    "head_name": "ÖfwerHofMästerinnan",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 9,
+   "answer": {
+    "head_title": "Grefv:",
+    "head_name": "C: J. Jerssen",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Kamar Jungfru",
+      "name": "A. M. En",
+      "count": 1,
+      "ages": [
+       28,
+       8
+      ]
+     },
+     {
+      "role": "Kammar Pigan",
+      "name": "Björkland",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "Laqueijen",
+      "name": "C: Nordström",
+      "count": 1,
+      "ages": [
+       38
+      ]
+     },
+     {
+      "role": "Dr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 14,
+   "answer": {
+    "head_title": "Kammartjenaren",
+    "head_name": "L Edberg",
+    "head_sex": "m",
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "gäst",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Christina",
+      "count": 1,
+      "ages": [
+       33
+      ]
+     }
+    ],
+    "items": [
+     "1 gld Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 21,
+   "answer": {
+    "head_title": "Mats",
+    "head_name": "Fruu Grefwin nan Löffvenhjelm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "kammarpigan",
+      "name": "C: Öhrngren",
+      "count": 1,
+      "ages": [
+       3,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "ehrin",
+      "name": "Maja",
+      "count": 1,
+      "ages": [
+       22,
+       32,
+       4
+      ]
+     },
+     {
+      "role": "st:",
+      "name": "LaqueijenLöfgren",
+      "count": 1,
+      "ages": [
+       94
+      ]
+     }
+    ],
+    "items": [
+     "1 gde Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 32,
+   "answer": {
+    "head_title": "Stats Frun Grefwinnan",
+    "head_name": "U. C: Höpken",
+    "head_sex": "f",
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "Mademoiselle",
+      "name": "Hasselqvist",
+      "count": 1,
+      "ages": [
+       2,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "KammarJungfrun",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Chr: Fortmeijer",
+      "name": "Fortmeijer",
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "Pigan",
+      "name": "Johanna",
+      "count": 1,
+      "ages": [
+       30,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "Twätterskan",
+      "name": "Greta",
+      "count": 1,
+      "ages": [
+       24,
+       30,
+       4
+      ]
+     },
+     {
+      "role": "Hell:",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "Helle",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "1 Rum med Swen Mebl:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 35,
+   "answer": {
+    "head_title": "Hingstridar",
+    "head_name": "Cath: Åkerström",
+    "head_sex": "f",
+    "head_age": 47,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Laqueij M. Fågelberg",
+      "count": 1,
+      "ages": [
+       31
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  10,
+  15,
+  22,
+  33
+ ]
+}

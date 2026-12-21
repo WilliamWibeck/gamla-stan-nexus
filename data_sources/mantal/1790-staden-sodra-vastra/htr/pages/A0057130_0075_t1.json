@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0075_t1.jpg",
+ "width": 1060,
+ "height": 1143,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    343,
+    636,
+    446
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    81,
+    432,
+    585,
+    555
+   ],
+   "text": "268 Skrädd: d:",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    506,
+    596,
+    603
+   ],
+   "text": "Hagsten",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    552,
+    621,
+    635
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    611,
+    629,
+    710
+   ],
+   "text": "Gäste",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    666,
+    632,
+    770
+   ],
+   "text": "2 Sr 5 g.",
+   "conf": 0.717
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    738,
+    636,
+    859
+   ],
+   "text": "3 dr Bo Cath",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    794,
+    665,
+    874
+   ],
+   "text": "An: Ma",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    840,
+    667,
+    915
+   ],
+   "text": "Ulr. No",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    891,
+    662,
+    1015
+   ],
+   "text": "2 Gobar And",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    945,
+    646,
+    1044
+   ],
+   "text": "Sven, döf och dumb",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    1020,
+    644,
+    1098
+   ],
+   "text": "pigan",
+   "conf": 0.968
+  }
+ ]
+}

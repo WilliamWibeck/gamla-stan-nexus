@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0328_t1.jpg",
+ "width": 896,
+ "height": 1231,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    355,
+    657,
+    474
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    423,
+    651,
+    582
+   ],
+   "text": "1164 Guldsmeden",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    513,
+    675,
+    628
+   ],
+   "text": "And: Staffell",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    574,
+    646,
+    708
+   ],
+   "text": "Hust.",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    674,
+    648,
+    813
+   ],
+   "text": "65. Commissarien",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    769,
+    640,
+    863
+   ],
+   "text": "Pet: Sten",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    840,
+    636,
+    928
+   ],
+   "text": "fören.",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    896,
+    681,
+    1000
+   ],
+   "text": "Son Gust",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    948,
+    679,
+    1056
+   ],
+   "text": "dotr: Magd",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    1020,
+    651,
+    1145
+   ],
+   "text": "tjenstf. St: Cath.",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1079,
+    680,
+    1188
+   ],
+   "text": "Sverkström",
+   "conf": 0.989
+  }
+ ]
+}

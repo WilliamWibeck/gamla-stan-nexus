@@ -1,0 +1,203 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  2,
+  7,
+  13,
+  18,
+  22,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Skärdd:",
+    "head_name": "Lars Schagerstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Widlund",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "gös",
+      "name": "Widlund",
+      "count": 5,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 12,
+   "answer": {
+    "head_title": "Wagnmäst: och Sadel Knekten",
+    "head_name": "Hertig Carl Eric Molin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       5
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 8,
+      "ages": [
+       3,
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Herm i Myrstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "sos Söderberg",
+      "count": 1,
+      "ages": [
+       40
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "N: 402."
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Guldsmeds gus",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ol: Ekenberg",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Enroth",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "203"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "I: Norling",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sundman",
+      "count": 1,
+      "ages": [
+       504
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 28,
+   "answer": {
+    "head_title": "Myntarb:",
+    "head_name": "H. Jungqvist",
+    "head_sex": "m",
+    "head_age": 38,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  13,
+  18,
+  22,
+  26
+ ]
+}

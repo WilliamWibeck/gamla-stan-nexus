@@ -1,0 +1,672 @@
+{
+ "image": "R0002231_0161.jpg",
+ "width": 3000,
+ "height": 2419,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    541,
+    98,
+    987,
+    220
+   ],
+   "text": "Den 26. Martii.",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    210,
+    1351,
+    310
+   ],
+   "text": "och lösa egendom måtte med se¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    285,
+    1320,
+    388
+   ],
+   "text": "qvester warda belagd, intil dess",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    347,
+    1364,
+    455
+   ],
+   "text": "Kong. HofRätten om hans del¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    423,
+    1363,
+    529
+   ],
+   "text": "aktighet i det mot Konungen be¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    490,
+    1359,
+    613
+   ],
+   "text": "gångne högmålsbrott, sig slute¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    585,
+    763,
+    694
+   ],
+   "text": "ligen utlåtit.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    646,
+    1371,
+    766
+   ],
+   "text": "Borgmästaren Fagerström afträdde,",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    726,
+    1373,
+    841
+   ],
+   "text": "och som Kong. HofRättens Herrar",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    813,
+    1383,
+    928
+   ],
+   "text": "Ledamöter, wid pröfningen",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    901,
+    1382,
+    1023
+   ],
+   "text": "af Actors förrberörde påstående,",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    971,
+    1375,
+    1103
+   ],
+   "text": "funnos wara af någon skiljagtig¬",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    985,
+    849,
+    1097
+   ],
+   "text": "funnos wara af",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1052,
+    1385,
+    1167
+   ],
+   "text": "tighet angående sättet huru med",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1123,
+    1341,
+    1236
+   ],
+   "text": "Baron Bjelkes döda kropp borde",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1205,
+    1365,
+    1345
+   ],
+   "text": "förfaras, så skreds til omröstning",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1304,
+    1348,
+    1422
+   ],
+   "text": "då sig yttrade.",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1383,
+    1358,
+    1513
+   ],
+   "text": "Assessoren Levin: at i det skick målet",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1455,
+    1381,
+    1576
+   ],
+   "text": "ännu wore, funno Assessoren, at 2. Cap:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1536,
+    1328,
+    1663
+   ],
+   "text": "Straff Balken ej kunde tjena",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1613,
+    1380,
+    1737
+   ],
+   "text": "til grund för utlåtande, huru",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1677,
+    1299,
+    1783
+   ],
+   "text": "med Baron Thure Stensson",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1757,
+    1358,
+    1882
+   ],
+   "text": "Bjelkes döda kropp borde för¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1828,
+    1380,
+    1982
+   ],
+   "text": "faras. Men som både af Läka¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1924,
+    1387,
+    2046
+   ],
+   "text": "res och Apothekares intygande samt",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1999,
+    1340,
+    2125
+   ],
+   "text": "andre personers berättelser",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    2076,
+    1361,
+    2219
+   ],
+   "text": "det wore styrkt, at Bjelke med",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1173,
+    2209,
+    1373,
+    2273
+   ],
+   "text": "wilja",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2801,
+    60,
+    2862,
+    131
+   ],
+   "text": "11.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1886,
+    60,
+    2369,
+    158
+   ],
+   "text": "Den 26. Martii.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1606,
+    177,
+    2613,
+    305
+   ],
+   "text": "wilja genom intagit gift sig",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1607,
+    264,
+    2631,
+    402
+   ],
+   "text": "förgjort, medelst hwilket brott",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1607,
+    346,
+    2616,
+    465
+   ],
+   "text": "Assessoren ansågo Bjelke hafva",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1613,
+    422,
+    2590,
+    537
+   ],
+   "text": "Adeligt namn och rättighet",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1621,
+    521,
+    2636,
+    636
+   ],
+   "text": "förwärkat; Altså och i förmågo",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1609,
+    580,
+    2642,
+    707
+   ],
+   "text": "af 13. Cap: 1. SS: Missg. Balken, bor¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1607,
+    658,
+    2627,
+    780
+   ],
+   "text": "de han, Thure Stensson, såsom sjelf¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    743,
+    2599,
+    867
+   ],
+   "text": "spilling af Skarprättaren til",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1632,
+    814,
+    2595,
+    941
+   ],
+   "text": "Skogsföras och i jord gräfwas.",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    886,
+    2652,
+    1023
+   ],
+   "text": "Och hwad angick Actors påståen¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1612,
+    981,
+    2644,
+    1075
+   ],
+   "text": "de om Seqvester å Thure Stenssons",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1614,
+    1032,
+    2647,
+    1171
+   ],
+   "text": "lösa och fasta egendom; Så wille",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1620,
+    1124,
+    2626,
+    1253
+   ],
+   "text": "Assessoren däröfwer framdeles sig",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    1234,
+    1878,
+    1310
+   ],
+   "text": "utlåta.",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1639,
+    1260,
+    2651,
+    1413
+   ],
+   "text": "Assessoren Lindbom: Genom Läka¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1634,
+    1349,
+    2624,
+    1476
+   ],
+   "text": "res intyganden är det uplyst;",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1430,
+    2654,
+    1548
+   ],
+   "text": "at Baron Thure Stensson Bjelke",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1635,
+    1506,
+    2654,
+    1637
+   ],
+   "text": "nästledne Thorsdag den 22. i den¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1636,
+    1581,
+    2657,
+    1696
+   ],
+   "text": "ne månad intagit förgift at",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1637,
+    1679,
+    2650,
+    1794
+   ],
+   "text": "afhända sig sjelf lifwet och",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1637,
+    1753,
+    2626,
+    1886
+   ],
+   "text": "at han då och sedermera",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    1832,
+    2660,
+    1961
+   ],
+   "text": "warit wid full sansning och",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1651,
+    1909,
+    2680,
+    2055
+   ],
+   "text": "redigt förstånd samt at han",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1649,
+    2011,
+    2656,
+    2167
+   ],
+   "text": "eftermiddagen samma dag",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1657,
+    2087,
+    2697,
+    2246
+   ],
+   "text": "af det intagne förgiftet genom",
+   "conf": 0.988
+  }
+ ]
+}

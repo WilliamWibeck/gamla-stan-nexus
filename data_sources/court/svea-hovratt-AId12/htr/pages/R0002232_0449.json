@@ -1,0 +1,660 @@
+{
+ "image": "R0002232_0449.jpg",
+ "width": 3000,
+ "height": 2471,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    599,
+    154,
+    1059,
+    291
+   ],
+   "text": "Den 7. Junii",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    477,
+    267,
+    1360,
+    393
+   ],
+   "text": "Hwilket Protocolls Utdrag",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    348,
+    1374,
+    479
+   ],
+   "text": "följande form skulle expedie¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    472,
+    478,
+    518
+   ],
+   "text": "ras.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    499,
+    1365,
+    602
+   ],
+   "text": "S: D: Sedan under ransaknin¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    577,
+    1343,
+    698
+   ],
+   "text": "gen, angående det å Högst sa¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    649,
+    1362,
+    774
+   ],
+   "text": "lig Hans Mayst, Glorwördigst",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    724,
+    1379,
+    831
+   ],
+   "text": "i åminnelse, Konung Gustaf den",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    824,
+    1350,
+    926
+   ],
+   "text": "111dje föröfwade grufweliga",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    895,
+    1354,
+    993
+   ],
+   "text": "Mord, Kongl: Hofrätten, den",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    965,
+    1368,
+    1064
+   ],
+   "text": "4de nästledne April, förordnat,",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1041,
+    1335,
+    1138
+   ],
+   "text": "det skulle någre tiltaldtes",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1120,
+    1348,
+    1242
+   ],
+   "text": "lösa och fasta ägendom sättas",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1192,
+    1359,
+    1311
+   ],
+   "text": "under förbud emot sking¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1265,
+    1369,
+    1388
+   ],
+   "text": "ring och theribland äfwen",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1343,
+    1351,
+    1441
+   ],
+   "text": "tå warande Herr Cancellie",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1419,
+    1359,
+    1515
+   ],
+   "text": "Rådets och Riddarens af Kongl:",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1476,
+    1370,
+    1578
+   ],
+   "text": "Maijts Nordstjerne ordensta¬",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1564,
+    1355,
+    1667
+   ],
+   "text": "cob von Engeströms samt Majo¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1623,
+    1383,
+    1749
+   ],
+   "text": "rens och riddarens af Kongl Maijts",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1706,
+    1378,
+    1819
+   ],
+   "text": "Sverds orden Christopher von Hart¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1791,
+    1376,
+    1899
+   ],
+   "text": "månsdorffs, så och qwarlåten¬",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1874,
+    1351,
+    1995
+   ],
+   "text": "skapen efter redan aflid",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1948,
+    1375,
+    2060
+   ],
+   "text": "ne Thure Stensson, förr detta",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    2020,
+    1338,
+    2123
+   ],
+   "text": "Baron Bjelke, under lika",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    2087,
+    1355,
+    2173
+   ],
+   "text": "förbud ställas; Men genom",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    111,
+    339,
+    294,
+    397
+   ],
+   "text": "NB",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    96,
+    378,
+    293,
+    463
+   ],
+   "text": "tryckes icke",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1922,
+    167,
+    2368,
+    262
+   ],
+   "text": "Den 7. Junii",
+   "conf": 0.923
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1653,
+    227,
+    2642,
+    333
+   ],
+   "text": "Kong. HofRättens uti må",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1644,
+    304,
+    2677,
+    402
+   ],
+   "text": "let den 24 sidstledne Maji fäldte",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    390,
+    2659,
+    496
+   ],
+   "text": "ytterligare ändteliga Utslag,",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    464,
+    2629,
+    574
+   ],
+   "text": "Kong. HofRätten icke från",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    535,
+    2678,
+    647
+   ],
+   "text": "känt Jacob Engeström Christopher",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1644,
+    614,
+    2629,
+    707
+   ],
+   "text": "von Hartmansdorff och Thure",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    684,
+    2634,
+    785
+   ],
+   "text": "Stenssons Sterbhus något af",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1641,
+    780,
+    2228,
+    878
+   ],
+   "text": "theras gods; så",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1971,
+    860,
+    2341,
+    956
+   ],
+   "text": "Resolverades",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1691,
+    911,
+    2671,
+    1026
+   ],
+   "text": "Thet kommer ofwanberör¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1636,
+    1008,
+    2636,
+    1122
+   ],
+   "text": "de förbud til all widare",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1646,
+    1070,
+    2692,
+    1179
+   ],
+   "text": "wärkan at förfalla; hwil¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1649,
+    1149,
+    2655,
+    1247
+   ],
+   "text": "ket Kongl: Maijts Wederbo¬",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1639,
+    1216,
+    2682,
+    1322
+   ],
+   "text": "rande Befallningshafwan¬",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1643,
+    1294,
+    2657,
+    1397
+   ],
+   "text": "de skall, genom Utdrag af",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    1357,
+    2664,
+    1468
+   ],
+   "text": "detta Protocoll och skrifwelser,",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1649,
+    1436,
+    2671,
+    1532
+   ],
+   "text": "tilkänna gifwas, samt såle¬",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1641,
+    1493,
+    2704,
+    1613
+   ],
+   "text": "des Herr ÖfwerStåthållaren",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1641,
+    1575,
+    2678,
+    1689
+   ],
+   "text": "i Stockholm anmodas at loßa",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1645,
+    1667,
+    2644,
+    1791
+   ],
+   "text": "förbuden å den ägendom,",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    1746,
+    2670,
+    1867
+   ],
+   "text": "som hos Engeström och von Hartmans",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1648,
+    1816,
+    2657,
+    1940
+   ],
+   "text": "dorff samt efter Thure Stensson",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1650,
+    1891,
+    2651,
+    2022
+   ],
+   "text": "här i Staden warit til fin¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1651,
+    1965,
+    2689,
+    2076
+   ],
+   "text": "nandes; jemwäl och Herr",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    2037,
+    2684,
+    2151
+   ],
+   "text": "LandsHöfdingen i Upsala Län,",
+   "conf": 0.964
+  }
+ ]
+}

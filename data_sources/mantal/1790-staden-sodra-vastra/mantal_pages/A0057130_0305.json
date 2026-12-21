@@ -1,0 +1,184 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  13,
+  22,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 11,
+   "answer": {
+    "head_title": "man",
+    "head_name": "Peter Lidberg",
+    "head_sex": "m",
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Maggar",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Lena Sophie",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Håller Krog",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 21,
+   "answer": {
+    "head_title": "HofInkjöpare",
+    "head_name": "Sivert Öberg",
+    "head_sex": null,
+    "head_age": 15,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": "Madrne Matisa",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": "12."
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Borgman",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 63,
+    "widow": false,
+    "people": [
+     {
+      "role": "gossen",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "fosterdatr",
+      "name": "Lev:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 35,
+   "answer": {
+    "head_title": "tjenstl.",
+    "head_name": "Joh å håller Caffe",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       40
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Ands",
+      "count": 1,
+      "ages": [
+       26,
+       15
+      ]
+     }
+    ],
+    "items": [
+     "Hjelphust. Bann",
+     "Gahm",
+     "skjänks näring"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  22,
+  26
+ ]
+}

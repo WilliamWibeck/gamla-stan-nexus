@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0155_t2.jpg",
+ "width": 882,
+ "height": 1155,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    13,
+    643,
+    118
+   ],
+   "text": "Kocks Appå",
+   "conf": 0.751
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    105,
+    631,
+    194
+   ],
+   "text": "wid Hofwet",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    162,
+    663,
+    262
+   ],
+   "text": "And. Burman",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    217,
+    642,
+    332
+   ],
+   "text": "Hust.",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    276,
+    604,
+    383
+   ],
+   "text": "2 Sr",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    357,
+    659,
+    480
+   ],
+   "text": "Swärmodren",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    437,
+    650,
+    544
+   ],
+   "text": "Wacktmäst:",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    491,
+    659,
+    610
+   ],
+   "text": "Ank: H: Loman",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    562,
+    654,
+    633
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    714,
+    659,
+    871
+   ],
+   "text": "Hof Cancellie",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    810,
+    660,
+    915
+   ],
+   "text": "Wacktmäst.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    879,
+    665,
+    997
+   ],
+   "text": "P: E: Danerytz",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    944,
+    662,
+    1047
+   ],
+   "text": "1 sistl uhr",
+   "conf": 0.789
+  }
+ ]
+}

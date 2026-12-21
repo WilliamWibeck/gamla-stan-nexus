@@ -1,0 +1,145 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  2,
+  6,
+  9,
+  14,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "KammarHerren",
+    "head_name": "Grefwe N.s Bonde",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 8,
+   "answer": {
+    "head_title": "Ryttmäst: Baron",
+    "head_name": "Löven",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 13,
+   "answer": {
+    "head_title": "för detta Super",
+    "head_name": "Abr. Alnor",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "tjust.",
+     "ge uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 20,
+   "answer": {
+    "head_title": "Frang. And:",
+    "head_name": "Lundqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       29,
+       2
+      ]
+     },
+     {
+      "role": "rum",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       21,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "lång",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 28,
+   "answer": {
+    "head_title": "Af General Lieutenn och Lundshöfding:",
+    "head_name": "Carl Rappe",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Sta Holmström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  9,
+  14,
+  21
+ ]
+}

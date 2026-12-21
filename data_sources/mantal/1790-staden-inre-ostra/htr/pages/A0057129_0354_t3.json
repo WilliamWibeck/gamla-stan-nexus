@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0354_t3.jpg",
+ "width": 941,
+ "height": 947,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    38,
+    663,
+    135
+   ],
+   "text": "Lammarskrifn",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    96,
+    649,
+    195
+   ],
+   "text": "Isac Nordvall",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    169,
+    555,
+    263
+   ],
+   "text": "i Kam: Coll.",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    183,
+    688,
+    284
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    253,
+    674,
+    364
+   ],
+   "text": "Modr: Br. Nord¬",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    450,
+    315,
+    640,
+    387
+   ],
+   "text": "vall",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    353,
+    662,
+    440
+   ],
+   "text": "Schola Majts änka",
+   "conf": 0.75
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    407,
+    672,
+    515
+   ],
+   "text": "Systren Snickare",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    477,
+    650,
+    572
+   ],
+   "text": "änk: Br: Cath:",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    528,
+    664,
+    638
+   ],
+   "text": "Löfstedt",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    469,
+    592,
+    645,
+    671
+   ],
+   "text": "1 do",
+   "conf": 0.913
+  }
+ ]
+}

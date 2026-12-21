@@ -1,0 +1,948 @@
+{
+ "image": "R0002232_0133.jpg",
+ "width": 3000,
+ "height": 2433,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    556,
+    52,
+    919,
+    122
+   ],
+   "text": "Den 20. April",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    65,
+    1288,
+    180
+   ],
+   "text": "sådant, hälst då han märkt, at",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    131,
+    1370,
+    226
+   ],
+   "text": "Luckorne til Boden warit tillslag",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1163,
+    132,
+    1257,
+    169
+   ],
+   "text": "pigan",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    196,
+    1383,
+    295
+   ],
+   "text": "ne, han ansett onödigt at gå til",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    248,
+    1390,
+    339
+   ],
+   "text": "boden: at enär efter hwad Rådman",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    301,
+    1370,
+    394
+   ],
+   "text": "nen hos ÖfwerStåthållare Ämbetet",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    367,
+    1365,
+    457
+   ],
+   "text": "berättat, han måndagen näst",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    416,
+    1363,
+    531
+   ],
+   "text": "efter det olyckan med högstsälig",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    477,
+    1416,
+    597
+   ],
+   "text": "hans timade, träffat Thure¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    544,
+    1404,
+    666
+   ],
+   "text": "Stensson ute på gatan, sådant skjett",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    604,
+    1391,
+    735
+   ],
+   "text": "som hastigast, emedan Thure Stens¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    677,
+    1387,
+    803
+   ],
+   "text": "son skyndat at Norr, och Rådman¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    728,
+    1395,
+    849
+   ],
+   "text": "nen öfwer Brunkeberg til Staden:",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    797,
+    1406,
+    911
+   ],
+   "text": "at Enhörnings föregifwande hos Öfwer¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    854,
+    1377,
+    991
+   ],
+   "text": "Ståthållare Ämbetet, som skulle",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    926,
+    1358,
+    1033
+   ],
+   "text": "Rådmannen, sedan han mer",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    988,
+    1358,
+    1093
+   ],
+   "text": "berörde fredags afton warit",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1052,
+    1384,
+    1183
+   ],
+   "text": "upp till Thure Stensson och derifrån",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1117,
+    1372,
+    1226
+   ],
+   "text": "nedkommit, hafwa wid porten",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1179,
+    1315,
+    1300
+   ],
+   "text": "til det hus där Thure Hensson",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1242,
+    1348,
+    1361
+   ],
+   "text": "bott wäntat Enhörning någon",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1298,
+    1377,
+    1431
+   ],
+   "text": "stund, woro ogrundadt: och änteli",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    1360,
+    1377,
+    1506
+   ],
+   "text": "gen, at enär Rådmannen inför",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1427,
+    1374,
+    1547
+   ],
+   "text": "ÖfwerStåthållare Ämbetet an¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1487,
+    1383,
+    1618
+   ],
+   "text": "fört, det han nogsamt funno",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1556,
+    1367,
+    1683
+   ],
+   "text": "at, i anseende til Enhörnings an¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1623,
+    1384,
+    1750
+   ],
+   "text": "gifwelse, Rådmannens förehats",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1682,
+    1396,
+    1806
+   ],
+   "text": "at den olyckeliga natten gå på",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    1751,
+    1398,
+    1865
+   ],
+   "text": "Masqueraden samt hans bekant",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1826,
+    1360,
+    1950
+   ],
+   "text": "skap och umgänge samma",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1884,
+    1393,
+    2014
+   ],
+   "text": "afton med Thure Stensson, som",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1954,
+    1410,
+    2070
+   ],
+   "text": "woro ibland hufwudmännerne",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    2010,
+    1378,
+    2146
+   ],
+   "text": "för den mördiska anstalten",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    2070,
+    1405,
+    2195
+   ],
+   "text": "utgjorde anledning til mißtan",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    2139,
+    1360,
+    2251
+   ],
+   "text": "kar emot Rådmannen hade",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    2205,
+    1403,
+    2324
+   ],
+   "text": "Rådmannen grundat denne",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    606,
+    2220,
+    690,
+    2265
+   ],
+   "text": "han",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    39,
+    2741,
+    156
+   ],
+   "text": "sin utlåtelse om Thure Stensson at",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1975,
+    39,
+    2363,
+    106
+   ],
+   "text": "Den 20. April.",
+   "conf": 0.923
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    122,
+    2751,
+    230
+   ],
+   "text": "han woro ibland hufwudmannen",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    185,
+    2747,
+    291
+   ],
+   "text": "på den kundskap Rådmannen",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    227,
+    2768,
+    345
+   ],
+   "text": "sedermera under ransakningen",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    298,
+    2749,
+    382
+   ],
+   "text": "om Thure Stenssons brottelighet är",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    355,
+    2759,
+    467
+   ],
+   "text": "hållit, men aldeles icke förut",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    404,
+    2790,
+    515
+   ],
+   "text": "wetat eller ens ägt anledning",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    471,
+    2777,
+    578
+   ],
+   "text": "mißtänka, at Thure Hensson wa¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    543,
+    2502,
+    646
+   ],
+   "text": "rit uti brottet delacktig.",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    607,
+    2758,
+    696
+   ],
+   "text": "Actor Borgmästaren Fagerström",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    667,
+    2738,
+    760
+   ],
+   "text": "anhöll, at Wacktmästaren i denne",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    723,
+    2744,
+    823
+   ],
+   "text": "Stads PolitieCollegio Peter Riddersporre",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    781,
+    2732,
+    892
+   ],
+   "text": "pigan Brita Stina Ersdotter, Wackt¬",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    835,
+    2728,
+    949
+   ],
+   "text": "mästaren Johan Ödman och Thure",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2354,
+    888,
+    2502,
+    936
+   ],
+   "text": "I dräng",
+   "conf": 0.708
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    892,
+    2712,
+    1010
+   ],
+   "text": "stenssons i lifstiden Betjent Johan",
+   "conf": 0.906
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    947,
+    2745,
+    1076
+   ],
+   "text": "Lundquist, de där alla, til win¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1005,
+    2761,
+    1118
+   ],
+   "text": "mande af uplysning, angående",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1066,
+    2762,
+    1184
+   ],
+   "text": "Rådmannen Alegrens umgän¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1126,
+    2743,
+    1269
+   ],
+   "text": "ge med Thure Hensson, och hwad",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1195,
+    2747,
+    1310
+   ],
+   "text": "tid Rådmannen natten emel¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1255,
+    2761,
+    1369
+   ],
+   "text": "lan den 16. och 17. hästledne Martii",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1302,
+    2765,
+    1428
+   ],
+   "text": "hemkommit, hos Öfwerståthål¬",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1363,
+    2738,
+    1491
+   ],
+   "text": "lare Ämbetet afgifwit sine be¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1433,
+    2756,
+    1547
+   ],
+   "text": "rättelser, kunde warda hörde",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1488,
+    2787,
+    1613
+   ],
+   "text": "de twänne förstnämde på afläg¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1557,
+    2752,
+    1681
+   ],
+   "text": "gande wittnesEd, och de twänne",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1622,
+    2765,
+    1761
+   ],
+   "text": "sednare, hwilka förut i målet",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1678,
+    2811,
+    1820
+   ],
+   "text": "wittnat, på den Ed de redan gått.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1728,
+    1761,
+    2796,
+    1894
+   ],
+   "text": "På tilfrågan: om Rådmannen",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1836,
+    2757,
+    1948
+   ],
+   "text": "Alegren emot någonthera af",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1900,
+    2771,
+    2028
+   ],
+   "text": "deße til wittnen åberopade per¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1964,
+    2783,
+    2080
+   ],
+   "text": "soner hade jäf at anmäla",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    2026,
+    2778,
+    2150
+   ],
+   "text": "swarade Rådmannen: Neij, med",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    2088,
+    2785,
+    2224
+   ],
+   "text": "yttrande, som orden föllo: det han",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    2153,
+    2797,
+    2264
+   ],
+   "text": "wore nögd, om hela werlden emot",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    2220,
+    2778,
+    2334
+   ],
+   "text": "honom wittnade: han kände sin",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2776,
+    610,
+    2941,
+    684
+   ],
+   "text": "wittnen",
+   "conf": 0.928
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2775,
+    667,
+    2967,
+    734
+   ],
+   "text": "angde Alegren",
+   "conf": 0.977
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0220_t2.jpg",
+ "width": 886,
+ "height": 1251,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    15,
+    637,
+    129
+   ],
+   "text": "v: Cantorn Gust:",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    93,
+    622,
+    196
+   ],
+   "text": "Schultz",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    153,
+    614,
+    228
+   ],
+   "text": "1: do uhr",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    207,
+    625,
+    321
+   ],
+   "text": "Hust.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    268,
+    627,
+    366
+   ],
+   "text": "3 dr kr",
+   "conf": 0.703
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    331,
+    634,
+    438
+   ],
+   "text": "Son, Elevin wid",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    415,
+    640,
+    492
+   ],
+   "text": "Musical Scholan",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    475,
+    626,
+    569
+   ],
+   "text": "Lars Fr. Norstedt",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    536,
+    620,
+    648
+   ],
+   "text": "pigan",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    675,
+    640,
+    804
+   ],
+   "text": "Boktryckare",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    757,
+    624,
+    893
+   ],
+   "text": "Apsål: Lars",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    824,
+    666,
+    954
+   ],
+   "text": "Rosenholm",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    883,
+    627,
+    974
+   ],
+   "text": "1: do usa",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    945,
+    638,
+    1051
+   ],
+   "text": "Hust:",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1027,
+    635,
+    1140
+   ],
+   "text": "hos Pfeiffer N: 530.",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1087,
+    627,
+    1208
+   ],
+   "text": "2 Sr 1 dr",
+   "conf": 0.912
+  }
+ ]
+}

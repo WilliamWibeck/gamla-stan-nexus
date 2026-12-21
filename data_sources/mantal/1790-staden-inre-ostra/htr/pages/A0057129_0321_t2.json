@@ -1,0 +1,240 @@
+{
+ "image": "A0057129_0321_t2.jpg",
+ "width": 893,
+ "height": 1268,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    8,
+    436,
+    68
+   ],
+   "text": "13 mel:",
+   "conf": 0.736
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    17,
+    573,
+    118
+   ],
+   "text": "1: mindre do",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    70,
+    623,
+    227
+   ],
+   "text": "Gesäl: And: Lund¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    163,
+    611,
+    233
+   ],
+   "text": "blad",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    214,
+    617,
+    309
+   ],
+   "text": "1. silfsuhr",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    275,
+    621,
+    410
+   ],
+   "text": "Hosen, Hans",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    360,
+    627,
+    438
+   ],
+   "text": "Lundqvist",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    412,
+    619,
+    496
+   ],
+   "text": "1. silf. uhr",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    481,
+    613,
+    572
+   ],
+   "text": "pigan",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    582,
+    617,
+    723
+   ],
+   "text": "Uhr Fabriq.n",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    668,
+    632,
+    758
+   ],
+   "text": "Carl A: von Schmei¬",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    733,
+    609,
+    794
+   ],
+   "text": "dan¬",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    778,
+    619,
+    876
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    875,
+    632,
+    1009
+   ],
+   "text": "Vinskjänken",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    979,
+    629,
+    1061
+   ],
+   "text": "P. Jæderqvist",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1034,
+    627,
+    1121
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    1085,
+    620,
+    1174
+   ],
+   "text": "Hust.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    1146,
+    537,
+    1232
+   ],
+   "text": "utan rörelse.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    1184,
+    622,
+    1266
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  }
+ ]
+}

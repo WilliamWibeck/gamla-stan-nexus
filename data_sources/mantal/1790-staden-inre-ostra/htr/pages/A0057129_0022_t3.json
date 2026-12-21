@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0022_t3.jpg",
+ "width": 894,
+ "height": 1082,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    3,
+    484,
+    71
+   ],
+   "text": "No 998.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    40,
+    607,
+    170
+   ],
+   "text": "Kjörsnären",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    133,
+    622,
+    251
+   ],
+   "text": "Joh: Chr. Kempis",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    196,
+    619,
+    296
+   ],
+   "text": "Hust:",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    253,
+    624,
+    366
+   ],
+   "text": "3. Söner",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    321,
+    624,
+    429
+   ],
+   "text": "Swågerskan",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    394,
+    624,
+    475
+   ],
+   "text": "Beata Falck",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    455,
+    618,
+    576
+   ],
+   "text": "Gesäl: Peter",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    535,
+    621,
+    609
+   ],
+   "text": "Norström",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    586,
+    619,
+    698
+   ],
+   "text": "Chrson Joh: Gust:",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    645,
+    621,
+    742
+   ],
+   "text": "Hallström",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    706,
+    640,
+    805
+   ],
+   "text": "pigans",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    857,
+    609,
+    993
+   ],
+   "text": "HofKammerer",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    960,
+    612,
+    1034
+   ],
+   "text": "och Kongl: Kamn",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    1011,
+    620,
+    1080
+   ],
+   "text": "tjen: Brinckman",
+   "conf": 0.957
+  }
+ ]
+}

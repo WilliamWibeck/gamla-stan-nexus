@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0432_t2.jpg",
+ "width": 1023,
+ "height": 1114,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    38,
+    1018,
+    161
+   ],
+   "text": "Stygtaren Plagt i VI: Nyt",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    114,
+    1018,
+    243
+   ],
+   "text": "do Björklunds Enka",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    223,
+    952,
+    399
+   ],
+   "text": "d:o Berggrens Enka",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    345,
+    1018,
+    548
+   ],
+   "text": "Slagtaren Petter Borg",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    490,
+    849,
+    658
+   ],
+   "text": "d:o Carl Ländahl",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    633,
+    884,
+    781
+   ],
+   "text": "d.o Hans Lundin",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    784,
+    1000,
+    928
+   ],
+   "text": "d:o Eric Torssmark",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    927,
+    1021,
+    1089
+   ],
+   "text": "Ålderman Norsti",
+   "conf": 0.9
+  }
+ ]
+}

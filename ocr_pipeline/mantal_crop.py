@@ -37,11 +37,15 @@ import numpy as np
 
 # Fractions of the scan width (scans are about 4:3, one form page plus edges).
 NAME_MIN, NAME_MAX = 0.055, 0.17   # name column width
+NAME_LEFT_MAX = 0.25               # the name column starts left of this
+RELAXED_LEFT_MIN = 0.08            # ... and, when its rules are faint, right of this
 NUM_COLS_SPAN = 0.06               # the two number columns before the name column fit in this
 NUM_LEFT_MIN, NUM_LEFT_MAX = 0.020, 0.040  # left edge of the house-number column, left of the name column
 COUNT_SPAN = 0.16                  # look for count columns this far right of the name column
 AGE_SPAN = 0.05                    # keep this much right of the name column (ages)
 PAD = 0.004
+SNAP = 0.012                       # snap a column edge guessed from neighbouring pages to a rule this close
+NEIGHBOURS = 3                     # same-side pages each way to take a guessed column from
 
 
 def find_rules(gray: np.ndarray) -> tuple[list[int], np.ndarray]:
@@ -77,19 +81,28 @@ def find_rules(gray: np.ndarray) -> tuple[list[int], np.ndarray]:
 
 
 def pick_name_column(rules: list[int], w: int) -> tuple[int, int, float] | None:
-    best = None
+    # The name column is the first column of the form that passes these tests: further right, a
+    # stretch of tax columns or the sums column with missed rules can pass them too. It always starts
+    # in the left quarter of the scan (0.07-0.19 of the width in the 1790 volumes), so nothing further
+    # right is considered.
+    cands = []
     for a, b in zip(rules, rules[1:]):
-        gap = (b - a) / w
-        if not NAME_MIN <= gap <= NAME_MAX:
+        if a > NAME_LEFT_MAX * w:
+            break
+        if not NAME_MIN <= (b - a) / w <= NAME_MAX:
             continue
-        before = [r for r in rules if a - NUM_COLS_SPAN * w <= r < a]
-        after = [r for r in rules if b < r <= b + COUNT_SPAN * w]
-        if len(before) < 2 or len(after) < 6:
-            continue
-        # The name column is the first such column of the form: further right, a stretch of tax
-        # columns whose rules were missed can pass the same tests.
-        return a, b, len(after)
-    return best
+        before = sum(1 for r in rules if a - NUM_COLS_SPAN * w <= r < a)
+        after = sum(1 for r in rules if b < r <= b + COUNT_SPAN * w)
+        cands.append((a, b, before, after))
+    for a, b, before, after in cands:
+        if before >= 2 and after >= 6:
+            return a, b, after
+    # Faint rules: one of the number columns' rules or some count columns' rules were missed. The
+    # book's edge at the far left has rules of its own, so this needs the column further in.
+    for a, b, before, after in cands:
+        if before >= 1 and after >= 4 and a >= RELAXED_LEFT_MIN * w:
+            return a, b, after
+    return None
 
 
 def tile_rows(ink_rows: np.ndarray, height: int, tile_h: int) -> list[tuple[int, int]]:
@@ -104,7 +117,14 @@ def tile_rows(ink_rows: np.ndarray, height: int, tile_h: int) -> list[tuple[int,
     return list(zip(cuts, cuts[1:]))
 
 
-def crop_scan(path: Path, out: Path, preview: bool) -> dict:
+def snap(x: int, rules: list[int], w: int) -> int:
+    near = [r for r in rules if abs(r - x) <= SNAP * w]
+    return min(near, key=lambda r: abs(r - x)) if near else x
+
+
+def crop_scan(path: Path, out: Path, preview: bool, guess: tuple[float, float] | None = None) -> dict:
+    """guess: the name column's (left, right) as fractions of the width, taken from neighbouring
+    pages, used when this page's own rules do not show the column."""
     img = cv2.imread(str(path))
     if img is None:
         return {"image": path.name, "skipped": "unreadable"}
@@ -114,9 +134,12 @@ def crop_scan(path: Path, out: Path, preview: bool) -> dict:
     if len(rules) < 15:
         return {"image": path.name, "width": w, "height": h, "skipped": f"no form ({len(rules)} rules)"}
     pick = pick_name_column(rules, w)
-    if not pick:
+    if pick:
+        a, b, _ = pick
+    elif guess:
+        a, b = snap(int(guess[0] * w), rules, w), snap(int(guess[1] * w), rules, w)
+    else:
         return {"image": path.name, "width": w, "height": h, "rules": rules, "skipped": "name column not found"}
-    a, b, _ = pick
     # The two number columns (house, contribuent) are together about 3% of the scan width. Snap to the
     # house-number column's left rule if found; handwriting strokes can add a false rule in between.
     before = [r for r in rules if a - NUM_LEFT_MAX * w <= r <= a - NUM_LEFT_MIN * w]
@@ -127,7 +150,9 @@ def crop_scan(path: Path, out: Path, preview: bool) -> dict:
     # Vertical extent: where the rules of the crop run (the form's ruled area, header included).
     rows = mask[:, x0:x1].sum(axis=1) / 255
     on = np.where(rows >= 2)[0]
-    y0, y1 = (int(on[0]), int(on[-1])) if len(on) else (int(h * 0.03), int(h * 0.97))
+    y0, y1 = (int(on[0]), int(on[-1])) if len(on) else (0, 0)
+    if y1 - y0 < 0.6 * h:  # faint rules: the column's rules were only found in part of the page
+        y0, y1 = int(h * 0.06), int(h * 0.96)
     y0, y1 = max(0, y0 - int(0.03 * h)), min(h, y1 + int(0.01 * h))
 
     crop = img[y0:y1, x0:x1]
@@ -144,6 +169,8 @@ def crop_scan(path: Path, out: Path, preview: bool) -> dict:
            # column edges in scan coordinates: number columns | name column | ages
            "columns": {"numbers": [x0, a], "name": [a, b], "ages": [b, x1]},
            "tiles": tiles}
+    if not pick:
+        rec["from_neighbours"] = True
     if preview:
         s = 1000 / w
         pv = cv2.resize(img, (1000, int(h * s)))
@@ -163,6 +190,9 @@ def main() -> int:
     ap.add_argument("--out", required=True, help="Output folder")
     ap.add_argument("--limit", type=int, default=0, help="Only this many new scans (0 = all)")
     ap.add_argument("--preview", action="store_true", help="Write preview images with the crop drawn")
+    ap.add_argument("--invalidate", nargs="*", default=[], metavar="DIR",
+                    help="Folders of later steps' per-scan output (htr pages, assembled scans): a scan "
+                         "cropped again has its files there deleted so those steps redo it")
     args = ap.parse_args()
 
     out = Path(args.out)
@@ -172,7 +202,17 @@ def main() -> int:
     index_path = out / "crops.json"
     index = json.loads(index_path.read_text()) if index_path.exists() else {}
     scans = sorted(p for ext in ("*.jpg", "*.jpeg", "*.png") for p in Path(args.images).glob(ext))
-    todo = [p for p in scans if p.name not in index]
+    # Also redo scans cropped by an earlier version that took a column too far right for the name column.
+    todo = [p for p in scans if p.name not in index or "columns" in index[p.name]
+            and index[p.name]["columns"]["name"][0] > NAME_LEFT_MAX * index[p.name]["width"]]
+    def forget(stem: str) -> None:
+        for old in (out / "tiles").glob(f"{stem}_t*.jpg"):
+            old.unlink()
+        for d in args.invalidate:
+            for old in [*Path(d).glob(f"{stem}_t*.json"), *Path(d).glob(f"{stem}.json")]:
+                old.unlink()
+    for p in todo:
+        forget(p.stem)
     if args.limit:
         todo = todo[: args.limit]
     for i, p in enumerate(todo, 1):
@@ -182,6 +222,25 @@ def main() -> int:
         print(f"[{i}/{len(todo)}] {p.name}: {status}", flush=True)
         if i % 20 == 0:
             index_path.write_text(json.dumps(index, indent=1))
+    # Second pass: pages whose name column was not found get the column of the nearest cropped pages
+    # on the same side of the book (scans alternate between left- and right-hand pages).
+    names = sorted(index)
+    for i, name in enumerate(names):
+        if index[name].get("skipped") != "name column not found":
+            continue
+        near = [index[names[j]] for j in range(i - 2 * NEIGHBOURS, i + 2 * NEIGHBOURS + 1, 2)
+                if 0 <= j < len(names) and j != i and "columns" in index[names[j]]
+                and not index[names[j]].get("from_neighbours")]
+        if len(near) < 2:
+            continue
+        guess = (float(np.median([r["columns"]["name"][0] / r["width"] for r in near])),
+                 float(np.median([r["columns"]["name"][1] / r["width"] for r in near])))
+        forget(Path(name).stem)
+        rec = crop_scan(Path(args.images) / name, out, args.preview, guess)
+        index[name] = rec
+        how = "from neighbouring pages" if rec.get("from_neighbours") else "found on a second look"
+        status = rec.get("skipped") or f"name column {how}, {len(rec['tiles'])} tiles"
+        print(f"{name}: {status}", flush=True)
     index_path.write_text(json.dumps(dict(sorted(index.items())), indent=1))
     n_skip = sum(1 for r in index.values() if r.get("skipped"))
     print(f"{len(index)} scans: {len(index) - n_skip} cropped, {n_skip} skipped")

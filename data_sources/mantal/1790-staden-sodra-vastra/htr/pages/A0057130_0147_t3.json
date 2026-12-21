@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0147_t3.jpg",
+ "width": 901,
+ "height": 1240,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    0,
+    615,
+    88
+   ],
+   "text": "dräng: Ol:",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    40,
+    610,
+    145
+   ],
+   "text": "Olofsson",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    105,
+    641,
+    188
+   ],
+   "text": "2 pigor",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    157,
+    622,
+    270
+   ],
+   "text": "Hjelphust: 9s",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    224,
+    638,
+    322
+   ],
+   "text": "Solds Hustrun",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    291,
+    647,
+    379
+   ],
+   "text": "St: Lisa Nyman",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    335,
+    631,
+    421
+   ],
+   "text": "man i finland.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    387,
+    631,
+    507
+   ],
+   "text": "1: Cqvipags häst.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    460,
+    648,
+    557
+   ],
+   "text": "26: dubel: fem st.",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    524,
+    592,
+    620
+   ],
+   "text": "11: ankla do",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    590,
+    652,
+    682
+   ],
+   "text": "årl: hyra",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    648,
+    635,
+    752
+   ],
+   "text": "Rdr: 208: 16",
+   "conf": 0.822
+  }
+ ]
+}

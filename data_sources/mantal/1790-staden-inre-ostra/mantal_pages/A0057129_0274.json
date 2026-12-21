@@ -1,0 +1,176 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  21,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Skarestensfäijar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 17,
+   "answer": {
+    "head_title": "III Poh: Ant: Seydell",
+    "head_name": "Ant: Seydell",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gobar Carl Gust: Hellgren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Isac Unér",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jan Hellgren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jac: Beck",
+      "count": 1,
+      "ages": [
+       27,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "kammarskrifn",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And: Joh: Häggren",
+      "count": 1,
+      "ages": [
+       26,
+       4,
+       4,
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "i Kam: Coll:",
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "lijust",
+     "Klädståndet"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 34,
+   "answer": {
+    "head_title": "Lärftskräm",
+    "head_name": "Ulr: P: Stockholms Welander",
+    "head_sex": null,
+    "head_age": 39,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Lena Rygren",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Madsm C: Sopha",
+      "count": 1,
+      "ages": [
+       26,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Klingström",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "gulduse",
+     "vuthyrde rum.",
+     "Rßr 218: 16",
+     "33. delen för lufta"
+    ],
+    "rent": "218: 16"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  21
+ ]
+}

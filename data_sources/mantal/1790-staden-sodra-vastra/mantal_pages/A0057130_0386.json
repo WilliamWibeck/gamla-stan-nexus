@@ -1,0 +1,168 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  10,
+  13,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Rjof",
+    "head_name": "Jungkaren",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Er: Qvarnberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "And: Kyhlberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. gt uhr."
+    ],
+    "rent": "39"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 12,
+   "answer": {
+    "head_title": "Kramhandl",
+    "head_name": "Carl Wiberg",
+    "head_sex": null,
+    "head_age": 39,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 19,
+   "answer": {
+    "head_title": "Abr. B: Elfving",
+    "head_name": "Abr. B: Elfving",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": "Joh: Abr.",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "Bodgasin",
+      "name": "Sv:",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Luthman",
+      "name": "Luthman",
+      "count": 1,
+      "ages": [
+       10
+      ]
+     }
+    ],
+    "items": [
+     "Theel",
+     "1: do ähr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 30,
+   "answer": {
+    "head_title": "Handelsman",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hindrica",
+      "count": 1,
+      "ages": [
+       58
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Bök.",
+      "count": 1,
+      "ages": [
+       58
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Hedv: L:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Bergner",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rhr 66: 32.",
+     "8 dulel: fenst.",
+     "4 enkla do",
+     "1: mund med sidan",
+     "menblom."
+    ],
+    "rent": "arl. Hyra"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  13,
+  20
+ ]
+}

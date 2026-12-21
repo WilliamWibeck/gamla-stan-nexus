@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0428_t3.jpg",
+ "width": 913,
+ "height": 1068,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    20,
+    854,
+    156
+   ],
+   "text": "Prägårdsmästaren",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    139,
+    882,
+    280
+   ],
+   "text": "Hökaren Lidin för",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    595,
+    268,
+    895,
+    404
+   ],
+   "text": "Summa",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    369,
+    905,
+    515
+   ],
+   "text": "härpå afgår hwad",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    464,
+    906,
+    603
+   ],
+   "text": "sjelf i hyra betal",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    567,
+    909,
+    695
+   ],
+   "text": "till wägaren Ry",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    655,
+    907,
+    803
+   ],
+   "text": "Till Kronans Inhol",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    794,
+    901,
+    956
+   ],
+   "text": "Skarprättaren är",
+   "conf": 0.859
+  }
+ ]
+}

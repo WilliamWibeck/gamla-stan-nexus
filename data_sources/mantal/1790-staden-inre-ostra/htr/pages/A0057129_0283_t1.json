@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0283_t1.jpg",
+ "width": 946,
+ "height": 1121,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    373,
+    627,
+    453
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    414,
+    604,
+    529
+   ],
+   "text": "Wed Fogden",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    476,
+    621,
+    588
+   ],
+   "text": "Jon: Wahlström",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    538,
+    602,
+    635
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    609,
+    611,
+    723
+   ],
+   "text": "Bokhål P: N:",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    676,
+    606,
+    780
+   ],
+   "text": "Stiernerentz",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    741,
+    609,
+    843
+   ],
+   "text": "1. silf. uhr.",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    821,
+    616,
+    918
+   ],
+   "text": "3 pigor",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    879,
+    604,
+    1021
+   ],
+   "text": "tjenstfl. Gust:",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    975,
+    603,
+    1090
+   ],
+   "text": "Storgberg",
+   "conf": 0.86
+  }
+ ]
+}

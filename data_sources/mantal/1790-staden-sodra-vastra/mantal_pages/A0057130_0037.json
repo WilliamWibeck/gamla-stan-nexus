@@ -1,0 +1,169 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  4,
+  6,
+  13,
+  15,
+  17,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 5,
+   "answer": {
+    "head_title": "Staden",
+    "head_name": "Kinström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Sn uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 12,
+   "answer": {
+    "head_title": "Laquaijen",
+    "head_name": "Carl Qvarnström",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "lärare",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "SS: 34."
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 14,
+   "answer": {
+    "head_title": "Swärmodren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "capelldreng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": null,
+    "head_name": "Ma Hasselgren",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "RevisionsSecreten",
+    "head_name": "Nils Wm Marks von Wurtenberg",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Ludv: Dytz",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 26,
+   "answer": {
+    "head_title": "Cancellisten",
+    "head_name": "i Sjötulla Höök",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  6,
+  13,
+  15,
+  17,
+  24
+ ]
+}

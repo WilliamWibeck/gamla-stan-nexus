@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  7,
+  8,
+  18,
+  24,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Ajusu",
+    "head_sex": null,
+    "head_age": 33,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Östergren",
+      "count": 1,
+      "ages": [
+       33
+      ]
+     },
+     {
+      "role": "son",
+      "name": "hos Asklund N:",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hust.",
+      "count": 1,
+      "ages": [
+       39,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "son.",
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "196."
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 17,
+   "answer": {
+    "head_title": "BruksInspector",
+    "head_name": "Änkan Br: Na Säfström",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Eva Ha",
+      "count": 2,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Ulr: Nora",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1. gulduhr"
+    ],
+    "rent": "40: Rs: Län vid qwan¬"
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Gust. Hoffman",
+    "head_name": "Gust. Hoffman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Wendla Sta",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 28,
+   "answer": {
+    "head_title": "Kammar Förwanden",
+    "head_name": "Carl Zandt",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 33,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "Jon: Renström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25,
+       15,
+       15,
+       40
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       5,
+       3,
+       6
+      ]
+     }
+    ],
+    "items": [
+     "wid opera värkstad"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  18,
+  24,
+  29
+ ]
+}

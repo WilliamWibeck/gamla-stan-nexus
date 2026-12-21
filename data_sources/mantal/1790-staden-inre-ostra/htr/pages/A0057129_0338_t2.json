@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0338_t2.jpg",
+ "width": 885,
+ "height": 1251,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    33,
+    615,
+    152
+   ],
+   "text": "Grosgård.",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    99,
+    612,
+    207
+   ],
+   "text": "Dalmans hus.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    177,
+    615,
+    274
+   ],
+   "text": "15. dubl: senstl",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    241,
+    546,
+    340
+   ],
+   "text": "3: will. do",
+   "conf": 0.716
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    295,
+    596,
+    397
+   ],
+   "text": "årl. Hyra",
+   "conf": 0.808
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    352,
+    560,
+    459
+   ],
+   "text": "Rsr 116: 32",
+   "conf": 0.748
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    449,
+    495,
+    516
+   ],
+   "text": "No 842 et 843.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    477,
+    619,
+    584
+   ],
+   "text": "Kammartjenare",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    557,
+    621,
+    658
+   ],
+   "text": "Ank. P: Martii",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    621,
+    611,
+    717
+   ],
+   "text": "dotr: Caisa Lotta",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    677,
+    594,
+    756
+   ],
+   "text": "1. guldup.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    728,
+    612,
+    819
+   ],
+   "text": "2 pigor",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    799,
+    606,
+    916
+   ],
+   "text": "håller Spisgiern",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    868,
+    499,
+    964
+   ],
+   "text": "No 142.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    985,
+    617,
+    1103
+   ],
+   "text": "Corporalen wid",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1064,
+    620,
+    1154
+   ],
+   "text": "Stor Anne: Rogm",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    1131,
+    620,
+    1214
+   ],
+   "text": "Fr: Rathman",
+   "conf": 0.963
+  }
+ ]
+}

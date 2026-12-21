@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0142_t2.jpg",
+ "width": 935,
+ "height": 1200,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    49,
+    677,
+    189
+   ],
+   "text": "Swärf.ne Änk.",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    148,
+    674,
+    249
+   ],
+   "text": "Inga Hyberth",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    225,
+    488,
+    323
+   ],
+   "text": "2 Sr Chr",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    459,
+    227,
+    653,
+    359
+   ],
+   "text": "Apphus:",
+   "conf": 0.606
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    228,
+    655,
+    382
+   ],
+   "text": "Jan / Apsäl:",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    290,
+    428,
+    387
+   ],
+   "text": "Jan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    336,
+    671,
+    465
+   ],
+   "text": "Goßen Pet: Olsson",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    424,
+    625,
+    541
+   ],
+   "text": "2 pigor",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    622,
+    669,
+    753
+   ],
+   "text": "Timardreng",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    724,
+    620,
+    808
+   ],
+   "text": "Jac: Blom¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    785,
+    664,
+    873
+   ],
+   "text": "hos Sonlag et Blom",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    841,
+    504,
+    909
+   ],
+   "text": "N:o 375.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    851,
+    666,
+    973
+   ],
+   "text": "hust.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    938,
+    656,
+    1018
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    961,
+    668,
+    1083
+   ],
+   "text": "håller Korg N: 198.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1046,
+    677,
+    1149
+   ],
+   "text": "Innerdräng ank",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    1117,
+    677,
+    1198
+   ],
+   "text": "Beneda Skånberg",
+   "conf": 0.957
+  }
+ ]
+}

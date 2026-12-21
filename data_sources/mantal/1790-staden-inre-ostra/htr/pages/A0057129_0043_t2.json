@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0043_t2.jpg",
+ "width": 886,
+ "height": 1022,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    3,
+    612,
+    99
+   ],
+   "text": "Regements Stall¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    57,
+    590,
+    149
+   ],
+   "text": "mäst. Girollas",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    119,
+    465,
+    213
+   ],
+   "text": "Hus",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    171,
+    597,
+    265
+   ],
+   "text": "16: dubl. fenstl:",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    227,
+    547,
+    334
+   ],
+   "text": "7: mkl: do",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    301,
+    606,
+    425
+   ],
+   "text": "och Hyra RDr 281:10:8.",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    382,
+    583,
+    481
+   ],
+   "text": "1: wåning inthyrd.",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    502,
+    539,
+    597
+   ],
+   "text": "N: 224 a 663.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    584,
+    622,
+    706
+   ],
+   "text": "HofKammarerar",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    661,
+    619,
+    766
+   ],
+   "text": "Gust: Ad: Törn.",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    723,
+    583,
+    795
+   ],
+   "text": "+ 1: gulduhr",
+   "conf": 0.717
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    752,
+    619,
+    842
+   ],
+   "text": "upder lön som Krono",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    802,
+    611,
+    904
+   ],
+   "text": "tjen: hos hirtig Fredr.",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    849,
+    621,
+    937
+   ],
+   "text": "Frun¬",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    902,
+    606,
+    990
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    958,
+    585,
+    1013
+   ],
+   "text": "1 do",
+   "conf": 0.855
+  }
+ ]
+}

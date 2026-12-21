@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0196_t2.jpg",
+ "width": 890,
+ "height": 987,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    18,
+    647,
+    144
+   ],
+   "text": "Skrädd: gesäl:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    108,
+    664,
+    207
+   ],
+   "text": "Jon: Moreen",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    167,
+    632,
+    269
+   ],
+   "text": "hos Warlund No 906",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    236,
+    641,
+    389
+   ],
+   "text": "82 afsk: LifDrab:",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    310,
+    642,
+    442
+   ],
+   "text": "Pet: Leijell",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    700,
+    492,
+    789
+   ],
+   "text": "N: 474 8 475.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    112,
+    786,
+    649,
+    949
+   ],
+   "text": "83 Guldsmeden",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    889,
+    670,
+    985
+   ],
+   "text": "Ivac Sauers arfs",
+   "conf": 0.911
+  }
+ ]
+}

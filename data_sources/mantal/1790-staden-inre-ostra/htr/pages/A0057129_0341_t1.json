@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0341_t1.jpg",
+ "width": 977,
+ "height": 1143,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    357,
+    654,
+    456
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    404,
+    640,
+    557
+   ],
+   "text": "Krononen Laquaijen",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    511,
+    630,
+    627
+   ],
+   "text": "på Kron Stat, Joh:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    571,
+    647,
+    674
+   ],
+   "text": "Lundmarck",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    618,
+    638,
+    704
+   ],
+   "text": "tjustl",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    673,
+    622,
+    761
+   ],
+   "text": "1 g. uthi stå",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    737,
+    643,
+    864
+   ],
+   "text": "2 pigor",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    876,
+    638,
+    1031
+   ],
+   "text": "Hands Bekn",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    968,
+    622,
+    1072
+   ],
+   "text": "C: G: E: Kholm",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    1050,
+    625,
+    1141
+   ],
+   "text": "skrift hos Maring.",
+   "conf": 0.831
+  }
+ ]
+}

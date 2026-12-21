@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0097_t2.jpg",
+ "width": 843,
+ "height": 831,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    3,
+    586,
+    78
+   ],
+   "text": "N: 247 til 254.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    42,
+    628,
+    162
+   ],
+   "text": "Tractenhust:",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    128,
+    630,
+    221
+   ],
+   "text": "Mr Gr. Salenia",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    192,
+    611,
+    284
+   ],
+   "text": "född Laveur",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    255,
+    635,
+    346
+   ],
+   "text": "skiljd vid mån¬",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    315,
+    633,
+    415
+   ],
+   "text": "10: dubl fenstl",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    385,
+    542,
+    475
+   ],
+   "text": "10: mk. do",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    437,
+    575,
+    541
+   ],
+   "text": "15: swårre do",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    498,
+    611,
+    605
+   ],
+   "text": "arf hyra",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    573,
+    637,
+    706
+   ],
+   "text": "Rßr 303: 37. 4.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    654,
+    621,
+    720
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  }
+ ]
+}

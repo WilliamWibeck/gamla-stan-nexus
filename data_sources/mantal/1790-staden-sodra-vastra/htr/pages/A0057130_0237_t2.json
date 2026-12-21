@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0237_t2.jpg",
+ "width": 908,
+ "height": 1168,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    123,
+    71,
+    627,
+    227
+   ],
+   "text": "58 Pastoren J: P:",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    176,
+    609,
+    277
+   ],
+   "text": "Catteau",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    232,
+    638,
+    322
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    288,
+    639,
+    390
+   ],
+   "text": "dreng. Pet:",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    358,
+    616,
+    449
+   ],
+   "text": "Jundin.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    403,
+    646,
+    476
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    451,
+    722,
+    550
+   ],
+   "text": "rest på en tid til Franck Riket",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    524,
+    681,
+    676
+   ],
+   "text": "59 Wacktmäst.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    587,
+    184,
+    678
+   ],
+   "text": "59",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    627,
+    694,
+    753
+   ],
+   "text": "Sv: Liljegrens",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    694,
+    638,
+    775
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    747,
+    594,
+    822
+   ],
+   "text": "i Tull Direct:",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    803,
+    644,
+    916
+   ],
+   "text": "hust.",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    860,
+    638,
+    946
+   ],
+   "text": "son.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    105,
+    937,
+    666,
+    1114
+   ],
+   "text": "60 Kyrkowacktn",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    1046,
+    686,
+    1161
+   ],
+   "text": "Dan: Igenen",
+   "conf": 0.929
+  }
+ ]
+}

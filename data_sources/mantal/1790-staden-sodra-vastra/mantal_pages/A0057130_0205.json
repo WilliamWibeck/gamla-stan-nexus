@@ -1,0 +1,169 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  4,
+  16,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Galathea",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 15,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Carl Magr Nyström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "31. dubl. fenst.",
+     "10: ankla do",
+     "5: mindre do",
+     "1: remn med sedan",
+     "Meubler."
+    ],
+    "rent": "66: 32"
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 22,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Lov: Körners",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Rdr 180: 42: 8.",
+     "19 dubl: fenstl",
+     "10: ankla do"
+    ],
+    "rent": "180: 42: 8."
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 31,
+   "answer": {
+    "head_title": "Laquaij Hust",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lisa Wadström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Månses Riks Rs",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Liljencrantz",
+      "count": 1,
+      "ages": [
+       6,
+       3,
+       8,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 5,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Maija Arckström",
+      "count": 1,
+      "ages": [
+       30,
+       4,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "2 do 8",
+     "Man hos derofften"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  16,
+  23
+ ]
+}

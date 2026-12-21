@@ -1,0 +1,24 @@
+{
+ "image": "A0057129_0199_t3.jpg",
+ "width": 874,
+ "height": 815,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    372,
+    622,
+    848,
+    767
+   ],
+   "text": "Tåmpt.",
+   "conf": 0.612
+  }
+ ]
+}

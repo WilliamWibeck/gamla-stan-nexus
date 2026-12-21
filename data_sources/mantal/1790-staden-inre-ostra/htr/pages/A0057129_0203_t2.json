@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0203_t2.jpg",
+ "width": 872,
+ "height": 981,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    21,
+    655,
+    133
+   ],
+   "text": "Tunbindare änkt",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    65,
+    111,
+    659,
+    225
+   ],
+   "text": "826 Br. Cath: Asplund v",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    169,
+    591,
+    238
+   ],
+   "text": "son",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    214,
+    659,
+    284
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    263,
+    621,
+    358
+   ],
+   "text": "1 Dr 2 do kr",
+   "conf": 0.723
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    325,
+    613,
+    409
+   ],
+   "text": "bebor sin andel.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    381,
+    624,
+    473
+   ],
+   "text": "2 dubl senstl",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    446,
+    519,
+    528
+   ],
+   "text": "7: enk: do",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    503,
+    533,
+    567
+   ],
+   "text": "wäl",
+   "conf": 0.556
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    549,
+    648,
+    656
+   ],
+   "text": "årl. hyra Rs: 33:16",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    628,
+    384,
+    709
+   ],
+   "text": "C.",
+   "conf": 0.448
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    636,
+    650,
+    750
+   ],
+   "text": "Timbindaren",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    715,
+    611,
+    814
+   ],
+   "text": "Er: Hollén.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    769,
+    649,
+    862
+   ],
+   "text": "1: silf utan",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    834,
+    668,
+    968
+   ],
+   "text": "Apesäl: Joh: Hollén",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    903,
+    652,
+    974
+   ],
+   "text": "1: sistl uhr",
+   "conf": 0.903
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0037_t2.jpg",
+ "width": 880,
+ "height": 1005,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    54,
+    35,
+    607,
+    184
+   ],
+   "text": "Pigan Gre",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    114,
+    552,
+    248
+   ],
+   "text": "Johansdr",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    227,
+    437,
+    305
+   ],
+   "text": "",
+   "conf": 0.332
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    294,
+    630,
+    422
+   ],
+   "text": "HofCasseuren",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    370,
+    643,
+    472
+   ],
+   "text": "Pehr Den. Pihler",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    62,
+    639,
+    669,
+    802
+   ],
+   "text": "Qvart: Ajax.",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    777,
+    647,
+    931
+   ],
+   "text": "Kramhandl",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    54,
+    892,
+    179,
+    1003
+   ],
+   "text": "23. 118.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    896,
+    647,
+    1003
+   ],
+   "text": "Stutens hus",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    975,
+    637,
+    1003
+   ],
+   "text": "29",
+   "conf": 0.211
+  }
+ ]
+}

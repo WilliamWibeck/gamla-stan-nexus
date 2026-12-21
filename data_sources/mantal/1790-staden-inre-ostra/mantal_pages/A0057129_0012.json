@@ -1,0 +1,211 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  8,
+  13,
+  14,
+  23,
+  24,
+  29,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Raissell",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Borgesen Wm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Wennerdahl",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": "971"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 12,
+   "answer": {
+    "head_title": "Prasidenten Fre¬\ndenstiernas arf.t\n tjus.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Fuble fenstl:",
+     "34. enklas"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 22,
+   "answer": {
+    "head_title": "Kryddkrämn",
+    "head_name": "Ad: A: Arfvidsson",
+    "head_sex": "m",
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "systren",
+      "name": "Hora",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "bodgossar",
+      "name": "Joh: Beve¬Ol. Gerdes",
+      "count": 2,
+      "ages": [
+       15,
+       16
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": "Joh: Beve¬Ol. Gerdes",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: siltl uhr."
+    ],
+    "rent": "R: 606."
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 28,
+   "answer": {
+    "head_title": "KramHandl:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma",
+      "count": 1,
+      "ages": [
+       52
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Berger",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "St: Ulr",
+      "count": 1,
+      "ages": [
+       21,
+       24,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "håller Cafféhus."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 32,
+   "answer": {
+    "head_title": "Sillpackar",
+    "head_name": "Pet:",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 34,
+   "answer": {
+    "head_title": "Bonde",
+    "head_name": "Andersson",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  8,
+  13,
+  23,
+  29,
+  33
+ ]
+}

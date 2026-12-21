@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  9,
+  16,
+  20,
+  22,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Rdr 77",
+     "Hyra 37",
+     "4.",
+     "8: dubl: fenstl",
+     "8: enlt do"
+    ],
+    "rent": "37"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 15,
+   "answer": {
+    "head_title": "Smeds Gesäln",
+    "head_name": "Sv: Westerholm",
+    "head_sex": null,
+    "head_age": 39,
+    "widow": false,
+    "people": [
+     {
+      "role": "lärer",
+      "name": "vara skrif",
+      "count": 1,
+      "ages": [
+       85
+      ]
+     },
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       85,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "669."
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Joh: Granberg",
+    "head_sex": null,
+    "head_age": 55,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "fing N: 655.",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Mn Holmström",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "Kam: Musicus",
+    "head_name": "August H: Davidsson",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       48
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 36,
+   "answer": {
+    "head_title": "Trompetare",
+    "head_name": "Soph: Strobant",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: Mo",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "man",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "man vid bosakerne",
+     "i Linland.",
+     "son",
+     "1de",
+     "Sr man vid do i finl."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  9,
+  16,
+  20,
+  22,
+  28
+ ]
+}

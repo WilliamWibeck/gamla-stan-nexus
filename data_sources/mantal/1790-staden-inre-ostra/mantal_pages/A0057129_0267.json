@@ -1,0 +1,195 @@
+{
+ "version": 2,
+ "n_lines": 41,
+ "model_heads": [
+  3,
+  20,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 19,
+   "answer": {
+    "head_title": "Stadsmäktaren",
+    "head_name": "Jab: Schenmarck",
+    "head_sex": null,
+    "head_age": 58,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Fr. Schenmark",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "Conf: bet:",
+      "name": "Carl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Walmö",
+      "name": "Walmö",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       30,
+       30,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: gulduga",
+     "1: gulduse",
+     "1: gulduse",
+     "2 dubbl: fenstl.",
+     "18: mtl: do",
+     "Fadren för detta trätte Inspector."
+    ],
+    "rent": "R: 47:10:8"
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 30,
+   "answer": {
+    "head_title": "Hof Skattaren",
+    "head_name": "Jan: Brodén",
+    "head_sex": null,
+    "head_age": 60,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Er. Lamt",
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "kamn skrifne",
+      "name": "And: Call",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jacob",
+      "count": 2,
+      "ages": [
+       14,
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "Hust.",
+     "1. silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 41,
+   "answer": {
+    "head_title": "Notarius Publs",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Osengii",
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "son",
+      "name": "RDr",
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "son",
+      "name": "afgår",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "sjelf",
+      "count": 1,
+      "ages": [
+       10
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Petter",
+      "count": 1,
+      "ages": [
+       10,
+       8
+      ]
+     }
+    ],
+    "items": [
+     "11: dubl: fenstl:",
+     "12 mkl: do"
+    ],
+    "rent": "66: 32"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  20,
+  32
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0035_t3.jpg",
+ "width": 896,
+ "height": 954,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    1,
+    606,
+    105
+   ],
+   "text": "RDr 96: 10: 8.",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    204,
+    0,
+    611,
+    106
+   ],
+   "text": "Rdr 96: 10: 8.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    51,
+    645,
+    164
+   ],
+   "text": "17: dubl femtl",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    196,
+    54,
+    642,
+    166
+   ],
+   "text": "17: dub. femtl",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    137,
+    621,
+    236
+   ],
+   "text": "5: enk. do",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    197,
+    139,
+    619,
+    259
+   ],
+   "text": "5: mkl. do",
+   "conf": 0.831
+  }
+ ]
+}

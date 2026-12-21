@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0267_t2.jpg",
+ "width": 880,
+ "height": 874,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    9,
+    608,
+    80
+   ],
+   "text": "Walmö",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    55,
+    637,
+    179
+   ],
+   "text": "2 pigor",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    233,
+    647,
+    385
+   ],
+   "text": "Hof Skattaren",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    321,
+    646,
+    421
+   ],
+   "text": "Jan: Brodén",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    379,
+    635,
+    457
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    418,
+    646,
+    497
+   ],
+   "text": "Hust.",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    454,
+    645,
+    567
+   ],
+   "text": "Son, Er. Lamt, Ext:",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    513,
+    648,
+    601
+   ],
+   "text": "Kamn skrifne",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    563,
+    588,
+    643
+   ],
+   "text": "i And: Call¬",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    616,
+    625,
+    707
+   ],
+   "text": "1. silf. uhr",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    657,
+    643,
+    767
+   ],
+   "text": "2 Söner Jacob",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    727,
+    496,
+    802
+   ],
+   "text": "Carl",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    779,
+    649,
+    838
+   ],
+   "text": "pigan",
+   "conf": 0.979
+  }
+ ]
+}

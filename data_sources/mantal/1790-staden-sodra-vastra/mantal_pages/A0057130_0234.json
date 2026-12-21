@@ -1,0 +1,260 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  12,
+  20,
+  28,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Kann",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Käm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Käm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Pet",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Sandberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "me",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Sara",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "M",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Sjöberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "hust.",
+     "bets",
+     "mek."
+    ],
+    "rent": "46"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 19,
+   "answer": {
+    "head_title": "Boktryckare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 46,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Er: Hessler",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Esseiffa N:",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "dote",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "tegelbruksdreng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "568"
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 27,
+   "answer": {
+    "head_title": "Skrädd. gesäl.",
+    "head_name": "Er: Lind",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Regina Lundberg",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Regina Lundberg",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Regina Lundberg",
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Regina Lundberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Er: Lind",
+      "count": 1,
+      "ages": [
+       29,
+       29,
+       2,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Er: Lind",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "fing N: 569"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 29,
+   "answer": {
+    "head_title": "Wingaren",
+    "head_name": "Mr Sjöberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 35,
+   "answer": {
+    "head_title": "Johans änkt",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Lena Åkerberg",
+      "count": 1,
+      "ages": [
+       18,
+       15
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Silfwertwätterskan Sta Norberg",
+      "count": 1,
+      "ages": [
+       23,
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  12,
+  20,
+  28,
+  30
+ ]
+}

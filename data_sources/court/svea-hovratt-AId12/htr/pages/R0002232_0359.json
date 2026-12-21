@@ -1,0 +1,660 @@
+{
+ "image": "R0002232_0359.jpg",
+ "width": 3000,
+ "height": 2429,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    580,
+    184,
+    916,
+    299
+   ],
+   "text": "Den 4 Maji.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    305,
+    1373,
+    411
+   ],
+   "text": "ey skulle begära annan be¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    362,
+    1398,
+    465
+   ],
+   "text": "fattning af Öfwerste Lieutenan¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    441,
+    1380,
+    540
+   ],
+   "text": "ten, än som med hans öfwere",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    512,
+    1386,
+    612
+   ],
+   "text": "tygelse, böjelse och rena med",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    584,
+    1362,
+    691
+   ],
+   "text": "borgeliga pligt instämde,",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    655,
+    1341,
+    759
+   ],
+   "text": "hwaraf äfwen wore at",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    721,
+    1340,
+    825
+   ],
+   "text": "sluta, det Öfwerste Lieuten",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    789,
+    1372,
+    888
+   ],
+   "text": "nanten eij ingått uti nå¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    861,
+    1369,
+    976
+   ],
+   "text": "gon brottslig öfwerlägg¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    962,
+    610,
+    1039
+   ],
+   "text": "ning.",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    465,
+    968,
+    1355,
+    1084
+   ],
+   "text": "Actors anförande, at",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1060,
+    1364,
+    1145
+   ],
+   "text": "den af Öfverste Lieutenanten i, uti",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1124,
+    1323,
+    1218
+   ],
+   "text": "Ancoryma brefwet til Högst salig",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1195,
+    1358,
+    1289
+   ],
+   "text": "hans Mayst, nyttjade utlåtelse, det",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1279,
+    1360,
+    1362
+   ],
+   "text": "Öfwerste Lieutenanten warit sinnad",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1331,
+    1366,
+    1451
+   ],
+   "text": "med eftertryck strida emot Ko¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1405,
+    1383,
+    1502
+   ],
+   "text": "nungens trupper, i fall wåldskulle",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1485,
+    1380,
+    1576
+   ],
+   "text": "brukas, röyde öfwerste Lieutenantens",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1545,
+    1337,
+    1653
+   ],
+   "text": "brotsliga upsåt och tänke sätt,",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1621,
+    1343,
+    1741
+   ],
+   "text": "förmente Öfwerste Lieutenanten",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1680,
+    1374,
+    1816
+   ],
+   "text": "innefatta orätt omdöme, om Öf¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1807,
+    1347,
+    1894
+   ],
+   "text": "werste Lieutenantens mening och",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1874,
+    1367,
+    1974
+   ],
+   "text": "ändamål: med berörde utlåtelse;",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1955,
+    1363,
+    2053
+   ],
+   "text": "Ordalydelsen uti Brefwet, hwilke",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    2026,
+    1366,
+    2122
+   ],
+   "text": "Öfwerste Lieutenanten anhöll måtte",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    2102,
+    1356,
+    2179
+   ],
+   "text": "å nyo upläsas, skulle wisa, at",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2827,
+    103,
+    2888,
+    187
+   ],
+   "text": "17.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1956,
+    198,
+    2292,
+    316
+   ],
+   "text": "Den 4 Maji.",
+   "conf": 0.911
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    265,
+    2631,
+    388
+   ],
+   "text": "han satt sig i den ställning",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    359,
+    2634,
+    460
+   ],
+   "text": "som hade öfwerste Lieutenanten",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1635,
+    445,
+    2654,
+    536
+   ],
+   "text": "bivistat Riksdagen i Gefle, men",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    504,
+    2679,
+    616
+   ],
+   "text": "det wore kändt, at han där icke",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1632,
+    575,
+    2641,
+    686
+   ],
+   "text": "warit, och däraf skulle följa, at",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    674,
+    2667,
+    760
+   ],
+   "text": "alt hwad Brefwet innehålla",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    735,
+    2651,
+    829
+   ],
+   "text": "wore endikt, nyttjad förat",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    815,
+    2660,
+    930
+   ],
+   "text": "wackadesto större upmärksam¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1620,
+    895,
+    2670,
+    999
+   ],
+   "text": "het och derigenom lyckas uti sitt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1621,
+    970,
+    2639,
+    1058
+   ],
+   "text": "åsyftade goda ändamål, och",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1039,
+    2642,
+    1152
+   ],
+   "text": "Hade Öfwerste Lieutenanten i",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1621,
+    1113,
+    2669,
+    1222
+   ],
+   "text": "öfrigt dermed welat ut¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    1180,
+    2667,
+    1285
+   ],
+   "text": "märka de tänke sätt, som til",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1631,
+    1251,
+    2663,
+    1345
+   ],
+   "text": "äfwentyrs hos någre wid",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1631,
+    1334,
+    2667,
+    1421
+   ],
+   "text": "Riksdagen kunnat wara rå¬",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1608,
+    1402,
+    1852,
+    1483
+   ],
+   "text": "dande.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1757,
+    1441,
+    2703,
+    1564
+   ],
+   "text": "Sedan berörde bref blifwit",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    1533,
+    2645,
+    1624
+   ],
+   "text": "upläst, utlät sig Öfwerste",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1608,
+    1619,
+    2646,
+    1715
+   ],
+   "text": "Lieutenanten, at hwad anginge",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1637,
+    1675,
+    2668,
+    1801
+   ],
+   "text": "Actors anmärkning wid Öfwer¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1761,
+    2682,
+    1875
+   ],
+   "text": "ste Lieutenantens uturaktlåten",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    1838,
+    2663,
+    1939
+   ],
+   "text": "het at yppa det förtroende han",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1625,
+    1905,
+    2676,
+    2001
+   ],
+   "text": "ägt om anslaget emot Konun¬",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1626,
+    1978,
+    2667,
+    2071
+   ],
+   "text": "gens dyra Lif, och at derigenom",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1615,
+    2053,
+    2671,
+    2136
+   ],
+   "text": "söka förekomma olyckan, hade",
+   "conf": 0.99
+  }
+ ]
+}

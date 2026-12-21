@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0081_t1.jpg",
+ "width": 901,
+ "height": 1062,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    355,
+    664,
+    457
+   ],
+   "text": "Transport",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    400,
+    632,
+    533
+   ],
+   "text": "27 Kong. Kamar",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    491,
+    650,
+    604
+   ],
+   "text": "tjänaren Blon¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    559,
+    548,
+    645
+   ],
+   "text": "dell",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    613,
+    646,
+    711
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    672,
+    640,
+    779
+   ],
+   "text": "Hust.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    742,
+    618,
+    843
+   ],
+   "text": "1. gd uhr",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    793,
+    613,
+    871
+   ],
+   "text": "1de",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    856,
+    622,
+    942
+   ],
+   "text": "pigan",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    904,
+    649,
+    997
+   ],
+   "text": "1: rum med siten",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    979,
+    603,
+    1057
+   ],
+   "text": "Menber.",
+   "conf": 0.757
+  }
+ ]
+}

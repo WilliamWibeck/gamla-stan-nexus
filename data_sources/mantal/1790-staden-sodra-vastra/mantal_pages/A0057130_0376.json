@@ -1,0 +1,135 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  3,
+  14,
+  19,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 13,
+   "answer": {
+    "head_title": "RiksRådet",
+    "head_name": "Grefwe Hessenstens",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Kamnardreng",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Tapeler",
+     "Menslin",
+     "och äckta förgyll"
+    ],
+    "rent": "Rsdr 538."
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 18,
+   "answer": {
+    "head_title": "Er: Broman",
+    "head_name": "Er: Broman",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "snuse",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "kammardreng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "samttillander",
+      "name": null,
+      "count": 1,
+      "ages": [
+       39,
+       4
+      ]
+     },
+     {
+      "role": "hust",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 24,
+   "answer": {
+    "head_title": "Portmäktare",
+    "head_name": "Sänk: Ge: Landgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       9,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "ij skrifven i tidhl.",
+     "till protocollionium propropria"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 27,
+   "answer": {
+    "head_title": "Fru HofMästarinnan",
+    "head_name": "Grefw: Fersen",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  14,
+  19,
+  25
+ ]
+}

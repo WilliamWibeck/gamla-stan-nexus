@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0185_t1.jpg",
+ "width": 934,
+ "height": 1028,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    0,
+    507,
+    41
+   ],
+   "text": "Antons",
+   "conf": 0.431
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    8,
+    517,
+    111
+   ],
+   "text": "sirig No 498.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    122,
+    641,
+    231
+   ],
+   "text": "Do Ns Rengren",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    212,
+    567,
+    307
+   ],
+   "text": "fivig No 499.",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    331,
+    610,
+    439
+   ],
+   "text": "Do Joh: Östling",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    405,
+    531,
+    535
+   ],
+   "text": "finig No 661.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    538,
+    663,
+    679
+   ],
+   "text": "Do Mag: Kiellman",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    613,
+    635,
+    710
+   ],
+   "text": "Hust:",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    469,
+    661,
+    632,
+    736
+   ],
+   "text": "son",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    706,
+    626,
+    812
+   ],
+   "text": "hos Landberg N: 501.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    820,
+    663,
+    939
+   ],
+   "text": "Do Jör: Höök",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    911,
+    642,
+    1018
+   ],
+   "text": "hos Biverlou N: 502.",
+   "conf": 0.973
+  }
+ ]
+}

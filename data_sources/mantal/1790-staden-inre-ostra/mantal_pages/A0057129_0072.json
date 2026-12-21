@@ -1,0 +1,193 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  2,
+  5,
+  11,
+  13,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Gros Handl.",
+    "head_name": "Hans Arfvidsson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 10,
+   "answer": {
+    "head_title": "Fabriqueurs",
+    "head_name": "A. Ma Toutin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "Rdr 286",
+     "5:4",
+     "35: duhel: fenstln"
+    ],
+    "rent": "årl Hyra"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 26,
+   "answer": {
+    "head_title": "Mästaren",
+    "head_name": "Ol: Hal ling",
+    "head_sex": null,
+    "head_age": 6,
+    "widow": false,
+    "people": [
+     {
+      "role": "gossen",
+      "name": "Holsten Petersson",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Joh: Lun din",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "and.",
+      "name": "Smidt",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "danske",
+      "name": "Renström",
+      "count": 1,
+      "ages": [
+       58,
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "role": "vederskan",
+      "name": "Be Lundin",
+      "count": 1,
+      "ages": [
+       68
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Carl Blom",
+      "count": 1,
+      "ages": [
+       56
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: silf uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 39,
+   "answer": {
+    "head_title": "Intendenten vid Alle\n25 manna Brandför\nsäkringen och Stads\nv: Archstecten Er:",
+    "head_name": "Palmstedt",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       34
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       32,
+       32,
+       18
+      ]
+     }
+    ],
+    "items": [
+     "1 gulduhr",
+     "3: rum med sedan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  11,
+  13,
+  27
+ ]
+}

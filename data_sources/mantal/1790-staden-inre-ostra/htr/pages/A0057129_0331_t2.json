@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0331_t2.jpg",
+ "width": 933,
+ "height": 1320,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    52,
+    661,
+    182
+   ],
+   "text": "Victualie Spund",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    155,
+    657,
+    268
+   ],
+   "text": "J: P: Åkerblad",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    221,
+    660,
+    319
+   ],
+   "text": "1: guldusa",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    276,
+    657,
+    378
+   ],
+   "text": "Apistl:",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    334,
+    643,
+    427
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    411,
+    663,
+    549
+   ],
+   "text": "2 stjufdotr Rebecka",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    468,
+    655,
+    554
+   ],
+   "text": "/: guldeusse",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    526,
+    570,
+    612
+   ],
+   "text": "Beata",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    504,
+    568,
+    655,
+    654
+   ],
+   "text": "1 dr",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    622,
+    653,
+    750
+   ],
+   "text": "Bodbe J: Joh: Fr.",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    703,
+    645,
+    796
+   ],
+   "text": "Norin",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    761,
+    665,
+    845
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    829,
+    671,
+    937
+   ],
+   "text": "2: Bodgosar Math:",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    882,
+    678,
+    963
+   ],
+   "text": "Örnström",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    944,
+    685,
+    1043
+   ],
+   "text": "Carl Ad: Kumhia",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    1009,
+    689,
+    1155
+   ],
+   "text": "2 drengar No Bergdahl",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1085,
+    649,
+    1201
+   ],
+   "text": "Ol. Jägare",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    1150,
+    675,
+    1243
+   ],
+   "text": "3 pigor",
+   "conf": 0.981
+  }
+ ]
+}

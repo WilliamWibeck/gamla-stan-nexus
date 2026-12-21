@@ -7,7 +7,19 @@ import { NexusMap, type FocusRequest } from './components/NexusMap'
 import { NexusTimeBar } from './components/NexusTimeBar'
 import { NexusEventLedger } from './components/NexusEventLedger'
 import { categorizeNode, type CategoryId } from './lib/nexusCategories'
-import { monthFromIso, parseRecordDate, YEAR_CEIL, YEAR_FLOOR } from './lib/nexusDates'
+import { monthFromIso, monthLabel, parseRecordDate, YEAR_CEIL, YEAR_FLOOR } from './lib/nexusDates'
+import {
+  filterNotices,
+  loadNoticeIndex,
+  loadNoticeYear,
+  noticeMonthCounts,
+  noticeToPocNode,
+  tallyByPlace,
+  type Notice,
+  type NoticeIndex,
+} from './lib/notices'
+import { loadNoticePlaces, noticePlacesData } from './lib/noticeStreetLayer'
+import type { NoticeLayerProps } from './components/NexusMap'
 import {
   EMPTY_DATASET,
   filterPocDataset,
@@ -137,6 +149,37 @@ function App() {
   }, [])
   const lastRawRef = useRef<string | null>(null)
 
+  // Newspaper notices (public/notices/): loaded per year, kept out of the mindmap.
+  const [noticeIndex, setNoticeIndex] = useState<NoticeIndex>({ years: [] })
+  const [noticePlaces, setNoticePlaces] = useState<Awaited<ReturnType<typeof loadNoticePlaces>>>(null)
+  const [yearNotices, setYearNotices] = useState<{ year: number; notices: Notice[] } | null>(null)
+  const landedOnNoticesRef = useRef(false)
+
+  useEffect(() => {
+    void loadNoticeIndex().then(setNoticeIndex)
+    void loadNoticePlaces().then(setNoticePlaces)
+  }, [])
+
+  useEffect(() => {
+    if (!noticeIndex.years.some((y) => y.year === year)) return
+    let cancelled = false
+    void loadNoticeYear(year).then((notices) => {
+      if (!cancelled) setYearNotices({ year, notices })
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [year, noticeIndex])
+
+  // Open on the year with the most notices: it is by far the richest in the archive.
+  useEffect(() => {
+    if (landedOnNoticesRef.current || loadState !== 'ready' || noticeIndex.years.length === 0) return
+    landedOnNoticesRef.current = true
+    const best = [...noticeIndex.years].sort((a, b) => b.count - a.count)[0]
+    setYear(best.year)
+    setMonth(null)
+  }, [loadState, noticeIndex])
+
   useEffect(() => {
     let cancelled = false
 
@@ -181,6 +224,42 @@ function App() {
     [poc, year, month, activeCategories],
   )
   const mapGraph = useMemo(() => toMapNexusGraph(filtered), [filtered])
+
+  const noticesNow = useMemo(
+    () =>
+      yearNotices && yearNotices.year === year ? filterNotices(yearNotices.notices, month, activeCategories) : [],
+    [yearNotices, year, month, activeCategories],
+  )
+  const noticeLayer = useMemo<NoticeLayerProps | null>(() => {
+    if (noticesNow.length === 0) return null
+    const tallies = tallyByPlace(noticesNow)
+    let placed = 0
+    for (const t of tallies.values()) placed += t.total
+    return {
+      data: noticePlacesData(noticePlaces, tallies),
+      periodLabel: month == null ? String(year) : `${monthLabel(month)} ${year}`,
+      total: noticesNow.length,
+      placed,
+    }
+  }, [noticesNow, noticePlaces, month, year])
+  // The ledger pages through long lists itself, so the whole year's notices can go in.
+  const ledgerNodes = useMemo(
+    () => (noticesNow.length === 0 ? filtered.nodes : [...filtered.nodes, ...noticesNow.map(noticeToPocNode)]),
+    [filtered.nodes, noticesNow],
+  )
+  // Timeline bars count notices too.
+  const timeMeta = useMemo(() => {
+    const yearCounts = { ...meta.yearCounts }
+    for (const y of noticeIndex.years) yearCounts[y.year] = (yearCounts[y.year] ?? 0) + y.count
+    const monthCountsByYear = { ...meta.monthCountsByYear }
+    if (yearNotices) {
+      const extra = noticeMonthCounts(yearNotices.notices)
+      const merged = { ...(monthCountsByYear[yearNotices.year] ?? {}) }
+      for (const [m, c] of Object.entries(extra)) merged[Number(m)] = (merged[Number(m)] ?? 0) + c
+      monthCountsByYear[yearNotices.year] = merged
+    }
+    return { yearCounts, monthCountsByYear }
+  }, [meta.yearCounts, meta.monthCountsByYear, noticeIndex, yearNotices])
   const mindGraph = useMemo(() => toForceGraphData(filtered), [filtered])
   const highlightMapTargetId = mapHighlightTargetId(highlightId, filtered)
 
@@ -291,6 +370,7 @@ function App() {
               highlightTargetId={highlightMapTargetId}
               focusRequest={focusRequest}
               onMarkerHover={onMarkerHover}
+              noticeLayer={noticeLayer}
             />
           </div>
 
@@ -334,7 +414,7 @@ function App() {
           {noticesOpen ? (
             <div className="relative min-h-0 min-w-0 border-stone-800/55 max-md:block">
               <NexusEventLedger
-                nodes={filtered.nodes}
+                nodes={ledgerNodes}
                 highlightId={highlightId}
                 onHighlightChange={setHighlightId}
                 onCollapse={() => setNoticesOpen(false)}
@@ -344,7 +424,7 @@ function App() {
             <>
               <div className="relative min-h-0 min-w-0 border-stone-800/55 max-md:block md:hidden">
                 <NexusEventLedger
-                  nodes={filtered.nodes}
+                  nodes={ledgerNodes}
                   highlightId={highlightId}
                   onHighlightChange={setHighlightId}
                 />
@@ -373,8 +453,8 @@ function App() {
         month={month}
         yearMin={meta.yearMin}
         yearMax={meta.yearMax}
-        yearCounts={meta.yearCounts}
-        monthCountsByYear={meta.monthCountsByYear}
+        yearCounts={timeMeta.yearCounts}
+        monthCountsByYear={timeMeta.monthCountsByYear}
         onYearChange={onYearChange}
         onMonthChange={setMonth}
       />

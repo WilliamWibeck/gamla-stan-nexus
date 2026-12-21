@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0154_t2.jpg",
+ "width": 946,
+ "height": 966,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    28,
+    644,
+    133
+   ],
+   "text": "Tracteuren J. An¬",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    104,
+    563,
+    181
+   ],
+   "text": "Lochner",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    156,
+    586,
+    235
+   ],
+   "text": "utan rörelse.",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    184,
+    645,
+    296
+   ],
+   "text": "står i Fyrbergs Boklåda",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    249,
+    638,
+    327
+   ],
+   "text": "Hustrun",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    304,
+    623,
+    401
+   ],
+   "text": "är Barnmerska",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    351,
+    630,
+    459
+   ],
+   "text": "1: Sn 1 drs",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    428,
+    594,
+    560
+   ],
+   "text": "tjenstfl: Sta",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    567,
+    538,
+    637
+   ],
+   "text": "N: 299.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    616,
+    629,
+    731
+   ],
+   "text": "Skrädd: Änk:",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    698,
+    670,
+    794
+   ],
+   "text": "Ulr: Lotta Fernmärck",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    771,
+    624,
+    868
+   ],
+   "text": "16: dubl: fenstl:",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    833,
+    566,
+    924
+   ],
+   "text": "8 en k. Do",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    863,
+    659,
+    964
+   ],
+   "text": "årlig hyre rß 14",
+   "conf": 0.81
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0103_t1.jpg",
+ "width": 906,
+ "height": 888,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    377,
+    661,
+    472
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    429,
+    478,
+    498
+   ],
+   "text": "No 225.",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    469,
+    650,
+    612
+   ],
+   "text": "25 Chros Handlr",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    552,
+    646,
+    646
+   ],
+   "text": "J: de Ron",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    616,
+    617,
+    689
+   ],
+   "text": "1. gd uhr",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    654,
+    658,
+    750
+   ],
+   "text": "i Comp. med Brodran",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    714,
+    647,
+    795
+   ],
+   "text": "frun",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    768,
+    640,
+    839
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    815,
+    641,
+    886
+   ],
+   "text": "2 dr",
+   "conf": 0.884
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  7,
+  13,
+  22,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Regemnets Ma\nsicants hust.",
+    "head_name": "An: Gr. Marcug",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "i finland",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 11,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "An Mr Lund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Hos",
+      "name": "Lieutenant D:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Svinhufvud",
+      "name": "Ann. nya",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 20,
+   "answer": {
+    "head_title": "Pobs Handl:",
+    "head_name": "Ank:",
+    "head_sex": null,
+    "head_age": 60,
+    "widow": false,
+    "people": [
+     {
+      "role": "upsagt",
+      "name": "Burskap",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rhdr 41: 32",
+     "11: JuleC: fenst.",
+     "8: enk. do",
+     "håller Krog"
+    ],
+    "rent": "årl: Hyra"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 23,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       7,
+       1,
+       2,
+       16
+      ]
+     }
+    ],
+    "items": [
+     "Krono Ombude"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 32,
+   "answer": {
+    "head_title": "Richter",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "gulduhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       5,
+       4,
+       1
+      ]
+     },
+     {
+      "role": "den",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       12
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduser",
+     "1: gulduhr",
+     "1: den"
+    ],
+    "rent": "166 1/5 r.d. lön i Spann"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  13,
+  22,
+  24
+ ]
+}

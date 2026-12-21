@@ -1,0 +1,660 @@
+{
+ "image": "R0002231_0225.jpg",
+ "width": 3000,
+ "height": 2399,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    610,
+    69,
+    1045,
+    165
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    154,
+    1371,
+    264
+   ],
+   "text": "Detta nämde Grefwe Ribbing just",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    223,
+    1375,
+    353
+   ],
+   "text": "Fredags eftermiddagen den olyd¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    324,
+    1343,
+    425
+   ],
+   "text": "keliga dagen, då han sade sig",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    410,
+    1359,
+    510
+   ],
+   "text": "äfwen hafwa dinerat hos Pah¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    479,
+    1377,
+    586
+   ],
+   "text": "lin i sällskap med ÖfwersteLieute¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    577,
+    1374,
+    672
+   ],
+   "text": "nanten Lilljehorn: Och war detta",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    649,
+    1374,
+    762
+   ],
+   "text": "den första gång jag hörde Pah¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    733,
+    1367,
+    817
+   ],
+   "text": "lins namn nämnas i denna",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    806,
+    1294,
+    915
+   ],
+   "text": "saken. Dagen förut hade",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    888,
+    1365,
+    999
+   ],
+   "text": "Grefwe Ribbing nämt, at man",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    981,
+    1367,
+    1092
+   ],
+   "text": "kunde räkna på Lilljehorn för",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    1064,
+    1355,
+    1177
+   ],
+   "text": "at styra Gula Gardiet wid behof",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    1145,
+    1334,
+    1251
+   ],
+   "text": "samt at likaledes Artilleriet",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    1218,
+    1363,
+    1318
+   ],
+   "text": "wore disponeradt en faveur af",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    1295,
+    1381,
+    1406
+   ],
+   "text": "en Revolution.- Denna skulle",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    1381,
+    1404,
+    1490
+   ],
+   "text": "hafwa till föremål, at under",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    1459,
+    1362,
+    1579
+   ],
+   "text": "Drottningens och några Riks¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    1552,
+    1373,
+    1662
+   ],
+   "text": "Råders förmynderskap läm¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    1628,
+    1404,
+    1738
+   ],
+   "text": "me Spiran åt Hans Kongl: Hög¬",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    1706,
+    1372,
+    1822
+   ],
+   "text": "het Kron Printsen; Hwarföre",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    1790,
+    1378,
+    1913
+   ],
+   "text": "äfwen Hertigen af Söderman",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    1878,
+    1390,
+    1988
+   ],
+   "text": "land och någre Herrar som",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    1955,
+    1388,
+    2071
+   ],
+   "text": "särdeles haft Konungens för¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    2041,
+    1373,
+    2151
+   ],
+   "text": "troende, borde blifwa i för¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    2122,
+    1357,
+    2225
+   ],
+   "text": "war tagne, tills alt wore",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1905,
+    57,
+    2406,
+    143
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    142,
+    2642,
+    253
+   ],
+   "text": "i ordning. — Sålunda upgaf i",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    230,
+    2686,
+    339
+   ],
+   "text": "kortthet Grefwe Ribbing de huf¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    309,
+    2688,
+    416
+   ],
+   "text": "wudsaker, som wore at gjöra",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    383,
+    2670,
+    491
+   ],
+   "text": "sedan Konungen ej mera exi¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    470,
+    2661,
+    592
+   ],
+   "text": "sterade; Men jag bedyrar wid",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    558,
+    2672,
+    658
+   ],
+   "text": "Gud alls mägtig så sant han",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    636,
+    2666,
+    746
+   ],
+   "text": "mig hjelpe till kropp och själ,",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    712,
+    2657,
+    823
+   ],
+   "text": "at jag ej känner uphofwet",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    786,
+    2712,
+    898
+   ],
+   "text": "eller någon enda medbrott¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    874,
+    2652,
+    988
+   ],
+   "text": "slig af denna plan, utom oß,",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    957,
+    2694,
+    1082
+   ],
+   "text": "som här ofwan warit nämn¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1056,
+    2379,
+    1140
+   ],
+   "text": "de i dessa rader.",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1741,
+    1117,
+    2686,
+    1226
+   ],
+   "text": "Huruledes jag för öfrigt sjelf",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    1191,
+    2690,
+    1298
+   ],
+   "text": "warit delagtig i det weder¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    1274,
+    2702,
+    1379
+   ],
+   "text": "styggeliga af saken, är genom",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    1350,
+    2710,
+    1455
+   ],
+   "text": "undersökningar och min min",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    1432,
+    2708,
+    1533
+   ],
+   "text": "teliga bekännelse nogsamt be¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    1513,
+    2731,
+    1603
+   ],
+   "text": "kant; men med lika sanning",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1578,
+    2678,
+    1692
+   ],
+   "text": "som jag detta tillstår, med",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1668,
+    2693,
+    1779
+   ],
+   "text": "lika sanning är jag skylldig",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    1744,
+    2703,
+    1867
+   ],
+   "text": "/: åt den Ewige, rättfärdige So¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    1826,
+    2704,
+    1931
+   ],
+   "text": "maren som lämnar ingen",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    1907,
+    2718,
+    2029
+   ],
+   "text": "ting oförsökt på et uselt men",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    1983,
+    2718,
+    2107
+   ],
+   "text": "inskjo hjerta :/ den bekännelse;",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    2075,
+    2704,
+    2197
+   ],
+   "text": "at mitt samwetes klappning",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    2150,
+    2716,
+    2274
+   ],
+   "text": "ej tillät mig följa Mordaren",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2800,
+    98,
+    2859,
+    161
+   ],
+   "text": "46.",
+   "conf": 0.805
+  }
+ ]
+}

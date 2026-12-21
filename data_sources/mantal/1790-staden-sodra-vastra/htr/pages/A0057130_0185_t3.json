@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0185_t3.jpg",
+ "width": 900,
+ "height": 1256,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    52,
+    665,
+    191
+   ],
+   "text": "Järnbär: ank",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    133,
+    684,
+    239
+   ],
+   "text": "Svanstedt",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    272,
+    668,
+    404
+   ],
+   "text": "Ext: Upsynings",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    373,
+    520,
+    463
+   ],
+   "text": "man Lars",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    411,
+    691,
+    507
+   ],
+   "text": "Malmqvist",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    477,
+    660,
+    558
+   ],
+   "text": "1. do uhr",
+   "conf": 0.864
+  }
+ ]
+}

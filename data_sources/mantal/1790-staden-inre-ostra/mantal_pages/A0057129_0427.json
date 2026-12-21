@@ -1,0 +1,285 @@
+{
+ "version": 2,
+ "n_lines": 21,
+ "model_heads": [
+  3,
+  6,
+  7,
+  8,
+  9,
+  11,
+  12,
+  13,
+  14,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Pehmer",
+      "count": 1,
+      "ages": [
+       2,
+       18,
+       18,
+       48
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 5,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "Wahlberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 7,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "Wickström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Skräddaren",
+      "name": "Skeppström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 10,
+   "answer": {
+    "head_title": "Notfiskare",
+    "head_name": "Ansbetet",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "LotsInspectoren",
+      "name": "Björk",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Aprol",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hudding",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Brita Fischer",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Steglund",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Dahlman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Söder i Stagta",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 17,
+   "answer": {
+    "head_title": "Ålderman",
+    "head_name": "Djurberg",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "Bisittaren",
+      "name": "Lars Kinnning",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": "Slagtaren",
+    "head_name": "Rappin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Petter Kallin",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "d:o",
+      "name": "Hedendahl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "d:o",
+      "name": "Nyman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  6,
+  8,
+  11,
+  13,
+  16,
+  18,
+  20
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0245_t3.jpg",
+ "width": 905,
+ "height": 1147,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    34,
+    619,
+    158
+   ],
+   "text": "Jungfru Br.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    118,
+    629,
+    201
+   ],
+   "text": "Lindberg",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    177,
+    573,
+    262
+   ],
+   "text": "Fr son",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    235,
+    638,
+    316
+   ],
+   "text": "Fe dotter",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    276,
+    637,
+    381
+   ],
+   "text": "pigan",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    348,
+    633,
+    450
+   ],
+   "text": "håller Spidopo:",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    410,
+    511,
+    500
+   ],
+   "text": "N: 143.",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    537,
+    646,
+    669
+   ],
+   "text": "Vågskrif änkt",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    643,
+    640,
+    758
+   ],
+   "text": "Ma Lisa Falck",
+   "conf": 0.958
+  }
+ ]
+}

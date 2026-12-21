@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0315_t1.jpg",
+ "width": 881,
+ "height": 1153,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    376,
+    628,
+    472
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    432,
+    602,
+    560
+   ],
+   "text": "Afsked: Öfwer",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    511,
+    588,
+    634
+   ],
+   "text": "Skepparen Fr:",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    574,
+    511,
+    669
+   ],
+   "text": "Sede¬",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    663,
+    603,
+    827
+   ],
+   "text": "Pigan Beata",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    766,
+    613,
+    876
+   ],
+   "text": "Gåsare",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    875,
+    605,
+    1023
+   ],
+   "text": "Laquay Hust:",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    983,
+    611,
+    1097
+   ],
+   "text": "An: Cath: Sjöberg",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    1057,
+    615,
+    1151
+   ],
+   "text": "man för Direct: Wickman",
+   "conf": 0.892
+  }
+ ]
+}

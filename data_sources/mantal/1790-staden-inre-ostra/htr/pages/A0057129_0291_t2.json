@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0291_t2.jpg",
+ "width": 919,
+ "height": 927,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    29,
+    692,
+    137
+   ],
+   "text": "Victualii Handln",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    87,
+    677,
+    201
+   ],
+   "text": "And: Wallins",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    153,
+    666,
+    247
+   ],
+   "text": "1: siltl uti",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    217,
+    658,
+    344
+   ],
+   "text": "2: Bodgester Ol:",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    288,
+    670,
+    398
+   ],
+   "text": "Gjötman",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    337,
+    673,
+    434
+   ],
+   "text": "1: siltjuse",
+   "conf": 0.748
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    390,
+    672,
+    467
+   ],
+   "text": "Ol: Lindborg",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    439,
+    688,
+    556
+   ],
+   "text": "3 dreng: Jon: Scha¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    511,
+    678,
+    614
+   ],
+   "text": "gerström",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    559,
+    683,
+    672
+   ],
+   "text": "Jan Sjöström",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    627,
+    686,
+    731
+   ],
+   "text": "Pet: Ahlgren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    677,
+    688,
+    781
+   ],
+   "text": "1: silfverson",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    458,
+    741,
+    688,
+    821
+   ],
+   "text": "pigan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    791,
+    694,
+    907
+   ],
+   "text": "2: arbets hästar",
+   "conf": 0.969
+  }
+ ]
+}

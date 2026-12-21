@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0100_t1.jpg",
+ "width": 957,
+ "height": 1268,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    392,
+    563,
+    522
+   ],
+   "text": "N: 259 Is262",
+   "conf": 0.748
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    479,
+    699,
+    585
+   ],
+   "text": "ÖfwerCommissa¬",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    547,
+    708,
+    650
+   ],
+   "text": "36 rien Carl Olsson",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    614,
+    663,
+    722
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    677,
+    684,
+    758
+   ],
+   "text": "Frun",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    733,
+    674,
+    809
+   ],
+   "text": "1: guldelähr",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    791,
+    689,
+    901
+   ],
+   "text": "Hushål: Mr",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    851,
+    687,
+    959
+   ],
+   "text": "Forssman",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    915,
+    713,
+    1035
+   ],
+   "text": "dreng: Jon: Lund:",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    997,
+    623,
+    1074
+   ],
+   "text": "gren.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    1053,
+    682,
+    1173
+   ],
+   "text": "2 pigor",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1148,
+    686,
+    1242
+   ],
+   "text": "2 rum med sedan",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1213,
+    627,
+    1266
+   ],
+   "text": "Meubler.",
+   "conf": 0.885
+  }
+ ]
+}

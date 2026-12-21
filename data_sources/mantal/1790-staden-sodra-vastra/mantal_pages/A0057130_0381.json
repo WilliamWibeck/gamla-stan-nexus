@@ -1,0 +1,172 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  16,
+  18,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 13,
+   "answer": {
+    "head_title": "Assessoren och mynt",
+    "head_name": "Karström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "goss",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "An: Cath:",
+      "count": 1,
+      "ages": [
+       3,
+       2,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gd use",
+     "gd ähr.",
+     "do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 17,
+   "answer": {
+    "head_title": "Kungl: Maijts och\nKronans Hus",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 31,
+   "answer": {
+    "head_title": "BergsRådet",
+    "head_name": "G: von Engström",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "murare bärtinge",
+      "count": 1,
+      "ages": [
+       35,
+       15,
+       1,
+       3
+      ]
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 3,
+      "ages": [
+       25,
+       19,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Gr: Beata",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Er: Plamgren",
+      "count": 1,
+      "ages": [
+       6,
+       20,
+       30,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": [
+       24,
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "774",
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 34,
+   "answer": {
+    "head_title": "Måler",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: rum med sida"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  16,
+  18,
+  32
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0067_t3.jpg",
+ "width": 899,
+ "height": 1224,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    23,
+    639,
+    205
+   ],
+   "text": "Tyska Kyrkans",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    136,
+    514,
+    248
+   ],
+   "text": "Hus.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    180,
+    634,
+    304
+   ],
+   "text": "ärlig hyra",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    284,
+    625,
+    408
+   ],
+   "text": "RDr 191: 32",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    366,
+    636,
+    465
+   ],
+   "text": "22: rub. fem st:",
+   "conf": 0.745
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    440,
+    604,
+    557
+   ],
+   "text": "2: mk. do",
+   "conf": 0.821
+  }
+ ]
+}

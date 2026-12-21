@@ -1,0 +1,744 @@
+{
+ "image": "R0002231_0246.jpg",
+ "width": 3000,
+ "height": 2400,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    605,
+    85,
+    952,
+    182
+   ],
+   "text": "den 4. April.",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    130,
+    1317,
+    270
+   ],
+   "text": "högaktade, för det samma, i fall han",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    234,
+    1309,
+    337
+   ],
+   "text": "satte sig sjelf i mit ställe. Honom",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    306,
+    1315,
+    411
+   ],
+   "text": "sjelf borde jag icke misstänka. Hans",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    364,
+    1319,
+    486
+   ],
+   "text": "sägesmän trodde jag icke om något",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    445,
+    1294,
+    555
+   ],
+   "text": "ondt den tiden. Jag kände inga¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    516,
+    1318,
+    607
+   ],
+   "text": "particulariteter, jag hade icke minsta",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    590,
+    1303,
+    681
+   ],
+   "text": "begrepp om den eller dem, som",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    655,
+    1330,
+    759
+   ],
+   "text": "woro i denna Complot. Jag hop¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    721,
+    1320,
+    838
+   ],
+   "text": "pades altid at berättelsen kunde",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    800,
+    1319,
+    899
+   ],
+   "text": "wara ogrundad, och räknade",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    868,
+    1333,
+    979
+   ],
+   "text": "mycket däruppå at Herr Lillje¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    941,
+    1345,
+    1050
+   ],
+   "text": "horn, som hade bästa tilfälle, ja",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1024,
+    1322,
+    1121
+   ],
+   "text": "mycket bättre än jag, skulle",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1100,
+    1278,
+    1203
+   ],
+   "text": "söka utwäg at förekomma",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1165,
+    1263,
+    1271
+   ],
+   "text": "den olycka, som befarades.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1225,
+    1287,
+    1325
+   ],
+   "text": "Med alt detta är jag likwäl",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1294,
+    1293,
+    1414
+   ],
+   "text": "saker at hafwa förtegat",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1374,
+    1323,
+    1476
+   ],
+   "text": "hwad jag kände, ehuru ofull¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1448,
+    1307,
+    1556
+   ],
+   "text": "komligt det war. Jag är in¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1528,
+    1300,
+    1638
+   ],
+   "text": "nerligen rörd däröfwer. Jag",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1604,
+    1294,
+    1708
+   ],
+   "text": "suckar til den högsta Guden",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1673,
+    1278,
+    1793
+   ],
+   "text": "om dess nådiga förlåtelse för",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    971,
+    1735,
+    1187,
+    1804
+   ],
+   "text": "begångne",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1761,
+    1071,
+    1860
+   ],
+   "text": "denna med många flere",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1079,
+    1765,
+    1303,
+    1869
+   ],
+   "text": "synder:",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1829,
+    1268,
+    1939
+   ],
+   "text": "Därnäst flyr jag til Hans",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1896,
+    1301,
+    2003
+   ],
+   "text": "Kongl. Höghet Regentens nåd,",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1978,
+    1249,
+    2078
+   ],
+   "text": "at han wärdes lindra, det",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    2061,
+    1285,
+    2169
+   ],
+   "text": "straff, som werldslig låg mig",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    2133,
+    1314,
+    2253
+   ],
+   "text": "ålägga månde. För mig kun¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1142,
+    2221,
+    1290,
+    2308
+   ],
+   "text": "de",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1910,
+    112,
+    2314,
+    207
+   ],
+   "text": "Den 4. April.",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    181,
+    2604,
+    313
+   ],
+   "text": "de något tala den upriktighet,",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    261,
+    2651,
+    373
+   ],
+   "text": "hwarmed jag genast erkänt mitt",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    346,
+    2602,
+    458
+   ],
+   "text": "brott, som annars mig icke",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    431,
+    2650,
+    526
+   ],
+   "text": "kunnat lagligen öfwerbewisas.",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    499,
+    2669,
+    605
+   ],
+   "text": "men jag älskar sanning. Måtte",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    580,
+    2665,
+    675
+   ],
+   "text": "Hans Kongl. Höghet, som altid täckts",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    663,
+    2605,
+    749
+   ],
+   "text": "omfatta mig med nåd, icke",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    730,
+    2644,
+    815
+   ],
+   "text": "wägra min underdåniga bön¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    797,
+    2674,
+    903
+   ],
+   "text": "fallan. Jag är upfyld med af",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    851,
+    2604,
+    977
+   ],
+   "text": "undergifnaste tänckesätt för",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    940,
+    2631,
+    1048
+   ],
+   "text": "Hans Kongl. Höghets Person",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1005,
+    2666,
+    1116
+   ],
+   "text": "och desse tänkesätt skola aldrig",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1091,
+    2613,
+    1183
+   ],
+   "text": "hos mig uphöra. Men jag",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1153,
+    2636,
+    1259
+   ],
+   "text": "lämnar mig sjelf under håg¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1221,
+    2633,
+    1331
+   ],
+   "text": "komsten af en kär och oskyl¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1301,
+    2641,
+    1414
+   ],
+   "text": "dig maka och barn; Måtte",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1385,
+    2589,
+    1498
+   ],
+   "text": "deras tårar få blanda sig",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1474,
+    2616,
+    1552
+   ],
+   "text": "med mina egne; Och om de",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1536,
+    2623,
+    1655
+   ],
+   "text": "icke något för mig uträtta",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1623,
+    2627,
+    1715
+   ],
+   "text": "kunna, måtte de åtminstone",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1697,
+    2607,
+    1801
+   ],
+   "text": "kunna beveka Hans Kongl.",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1792,
+    2625,
+    1893
+   ],
+   "text": "Höghets ömma sinnelag at",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1872,
+    2621,
+    1973
+   ],
+   "text": "nådigst behjerta deras oskuld¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1951,
+    2620,
+    2052
+   ],
+   "text": "Måtte de i fall de skulle sak¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    2024,
+    2594,
+    2139
+   ],
+   "text": "na mig, icke brista det nöd¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    2113,
+    2614,
+    2212
+   ],
+   "text": "wändigaste til deras bergning.",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1706,
+    2189,
+    2524,
+    2212
+   ],
+   "text": "Stockholms",
+   "conf": 0.628
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2802,
+    219,
+    2852,
+    302
+   ],
+   "text": "67",
+   "conf": 0.788
+  }
+ ]
+}

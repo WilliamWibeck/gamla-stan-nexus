@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0109_t3.jpg",
+ "width": 891,
+ "height": 1041,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    1,
+    666,
+    136
+   ],
+   "text": "Gesäl: Er: Holm¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    54,
+    692,
+    152
+   ],
+   "text": "ström",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    112,
+    656,
+    250
+   ],
+   "text": "Gossen Joh: Kihl¬",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    179,
+    658,
+    275
+   ],
+   "text": "ström",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    251,
+    662,
+    335
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    483,
+    320,
+    571,
+    404
+   ],
+   "text": "N",
+   "conf": 0.295
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    418,
+    668,
+    550
+   ],
+   "text": "Peruque Mak.",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    512,
+    679,
+    623
+   ],
+   "text": "Gesäl: Fr: Alen¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    568,
+    653,
+    657
+   ],
+   "text": "qvist",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    623,
+    658,
+    703
+   ],
+   "text": "wid Operan se Götz",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    675,
+    636,
+    753
+   ],
+   "text": "bevis N. 282.",
+   "conf": 0.935
+  }
+ ]
+}

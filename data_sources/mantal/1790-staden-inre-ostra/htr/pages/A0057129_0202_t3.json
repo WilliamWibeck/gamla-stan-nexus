@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0202_t3.jpg",
+ "width": 886,
+ "height": 1112,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    60,
+    621,
+    182
+   ],
+   "text": "Skomak: Mr",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    152,
+    619,
+    268
+   ],
+   "text": "Nils Watzelius",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    220,
+    614,
+    329
+   ],
+   "text": "tjustl",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    286,
+    572,
+    401
+   ],
+   "text": "2 Sr",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    358,
+    619,
+    497
+   ],
+   "text": "Assesson Pet: Öberg",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    443,
+    589,
+    582
+   ],
+   "text": "Apessäl: Joh:",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    525,
+    600,
+    630
+   ],
+   "text": "Zetterberg",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    606,
+    619,
+    681
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

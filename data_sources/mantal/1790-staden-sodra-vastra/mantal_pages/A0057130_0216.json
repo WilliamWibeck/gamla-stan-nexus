@@ -1,0 +1,211 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  3,
+  15,
+  17,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "ankl",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 14,
+   "answer": {
+    "head_title": "Götze",
+    "head_name": "Götze",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Jonael",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Utterbom",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Borßbind",
+      "count": 1,
+      "ages": [
+       23,
+       25
+      ]
+     },
+     {
+      "role": "Mr",
+      "name": "J: B: Cunctz",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Hagebom",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gosan",
+      "name": "Sven Ap",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "Hofmästare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Susanna",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 19,
+   "answer": {
+    "head_title": "Svenske Ministern",
+    "head_name": "Norström",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 28,
+   "answer": {
+    "head_title": "Befallningsmans",
+    "head_name": "Madren Elfving",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Hedvig",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6,
+       10,
+       4
+      ]
+     },
+     {
+      "role": "amman",
+      "name": "för Krono",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Hertmans",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  15,
+  17,
+  20
+ ]
+}

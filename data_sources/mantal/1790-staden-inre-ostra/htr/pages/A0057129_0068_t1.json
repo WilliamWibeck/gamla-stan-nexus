@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0068_t1.jpg",
+ "width": 995,
+ "height": 1204,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    437,
+    708,
+    538
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    508,
+    558,
+    580
+   ],
+   "text": "N: 137.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    553,
+    698,
+    670
+   ],
+   "text": "TapetMålare",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    632,
+    690,
+    720
+   ],
+   "text": "Joh: Norman",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    700,
+    693,
+    785
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    763,
+    689,
+    856
+   ],
+   "text": "Hust:",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    815,
+    692,
+    913
+   ],
+   "text": "Swarande: Herr",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    881,
+    690,
+    981
+   ],
+   "text": "skaps Trägårds",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    942,
+    679,
+    1037
+   ],
+   "text": "Mäst. Ank. Br.",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1006,
+    677,
+    1084
+   ],
+   "text": "Sandberg",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    1064,
+    661,
+    1199
+   ],
+   "text": "2: Cynsul: Lars",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1143,
+    702,
+    1202
+   ],
+   "text": "Hedermarck",
+   "conf": 0.862
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+ "image": "R0002231_0293.jpg",
+ "width": 3000,
+ "height": 2391,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    580,
+    58,
+    966,
+    145
+   ],
+   "text": "Den 5 April",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    121,
+    1337,
+    242
+   ],
+   "text": "och af hjertat önskade, at tidningen",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    206,
+    1326,
+    307
+   ],
+   "text": "måtte wara ogrundad, som at en så",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    270,
+    1304,
+    380
+   ],
+   "text": "stor olycka måtte kunna afwärjas",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    334,
+    1352,
+    437
+   ],
+   "text": "Detta förtroende emellan fyra ögon o¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    399,
+    1339,
+    495
+   ],
+   "text": "roade mig, och jag bar det innom mig",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    456,
+    1341,
+    548
+   ],
+   "text": "med största bekymmer, altid förmo¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    520,
+    1327,
+    596
+   ],
+   "text": "dande tillika at tidningen kunde",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    591,
+    1338,
+    676
+   ],
+   "text": "wara ogrundad, hälst den icke war",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    650,
+    1346,
+    742
+   ],
+   "text": "beledsagad med minsta particulari¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    711,
+    1326,
+    823
+   ],
+   "text": "tet, utan just så änkel, som jag",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    779,
+    635,
+    859
+   ],
+   "text": "den anfört",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    832,
+    1348,
+    947
+   ],
+   "text": "Torsdagen, under det jag besörgde",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    899,
+    1343,
+    992
+   ],
+   "text": "om mina affairer, som blifwit efter¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    957,
+    1341,
+    1049
+   ],
+   "text": "satte under min frånwaro, kom",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    1018,
+    1348,
+    1120
+   ],
+   "text": "jag med fasa i håg tidningen, som",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    1074,
+    1328,
+    1179
+   ],
+   "text": "jag fådt dagen förut och mer än",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1147,
+    1339,
+    1258
+   ],
+   "text": "en gång hwad wore till gjöra för at",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    1221,
+    1335,
+    1321
+   ],
+   "text": "afwärja det onda, som befarades.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1289,
+    1346,
+    1390
+   ],
+   "text": "Att angifwa saken, derifrån afhöl¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    1352,
+    1333,
+    1463
+   ],
+   "text": "lo mig fölljande considerationer:",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1412,
+    1336,
+    1525
+   ],
+   "text": "1o Frugtade jag answar, när jag",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1488,
+    1342,
+    1589
+   ],
+   "text": "icke kunde bewisa hwad mig emel¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    1555,
+    1349,
+    1660
+   ],
+   "text": "lan fyra ögon wår förtrodt. 2o Be¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    1619,
+    1330,
+    1725
+   ],
+   "text": "farade jag, at ställa Herr Öfwerste",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    1677,
+    1335,
+    1790
+   ],
+   "text": "Lieutenanten Lilljehorn i samma",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    1751,
+    1303,
+    1862
+   ],
+   "text": "förlägenhet i fall han satte sig",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    1813,
+    1331,
+    1904
+   ],
+   "text": "i mitt ställe. 3o Honom kunde",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    1884,
+    1315,
+    1983
+   ],
+   "text": "jag icke misstänka; med dess",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    1951,
+    1305,
+    2061
+   ],
+   "text": "sägesmän wiste jag intet ondt.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    2018,
+    1246,
+    2135
+   ],
+   "text": "4o Kande ingen particularitet",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    2072,
+    1326,
+    2207
+   ],
+   "text": "hwarken när eller huru olyckan",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2019,
+    67,
+    2417,
+    168
+   ],
+   "text": "Den 5 April",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    130,
+    2719,
+    247
+   ],
+   "text": "kunde hända; Ingen anledning att",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    214,
+    2726,
+    309
+   ],
+   "text": "mißtänka någon. 5o Hoppades jag, at",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    278,
+    2729,
+    369
+   ],
+   "text": "tidningen måtte wara ogrund ad och",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    342,
+    2730,
+    424
+   ],
+   "text": "6o Räknade så mycket på Herr Öfwer¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    389,
+    2694,
+    478
+   ],
+   "text": "ste Lieutenanten Lilljehorn, at han,",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    456,
+    2723,
+    550
+   ],
+   "text": "som hade bästa tillfällen at af¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    505,
+    2728,
+    610
+   ],
+   "text": "wärja det befarade onda, säker¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    573,
+    2306,
+    675
+   ],
+   "text": "ligen nyttjade dem.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    614,
+    2739,
+    726
+   ],
+   "text": "Jag hade om aftonen slutat min post¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    679,
+    2740,
+    784
+   ],
+   "text": "då Herr Öfwerste Lieutenanten Lilljehorn",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    735,
+    2710,
+    831
+   ],
+   "text": "emellan Kl: 7 och 8 kom till mig. Wi",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    800,
+    2728,
+    895
+   ],
+   "text": "hade någon stund talt om indifferan¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    857,
+    2729,
+    958
+   ],
+   "text": "te saker, då wi kommo på det olycke",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    912,
+    2704,
+    1016
+   ],
+   "text": "liga ämne, som han förut sagt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    970,
+    2722,
+    1086
+   ],
+   "text": "mig. Han sade sig icke något widare",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1032,
+    2730,
+    1140
+   ],
+   "text": "hafwa hördt deraf; Wi smickrade",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1099,
+    2730,
+    1200
+   ],
+   "text": "oß emellan åt med hopp, at tidnin¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1171,
+    2720,
+    1276
+   ],
+   "text": "gen kunde wara ogrundad. Wi ön¬",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1231,
+    2722,
+    1324
+   ],
+   "text": "skade bägge innerligen, at den be¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1291,
+    2673,
+    1393
+   ],
+   "text": "farade stora olyckan icke måtte",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1354,
+    2713,
+    1451
+   ],
+   "text": "hända, och utwäg blifwa at den",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1408,
+    2732,
+    1520
+   ],
+   "text": "förekomma, hwilket styrkte mitt",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1476,
+    2731,
+    1592
+   ],
+   "text": "hopp, at han, som gifwit mig under¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1543,
+    2713,
+    1651
+   ],
+   "text": "rättelsen och hade bästa tillfället,",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1614,
+    2636,
+    1723
+   ],
+   "text": "wille deruppå wara betänckt.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1691,
+    2733,
+    1790
+   ],
+   "text": "Fredags förmiddag betalte jag visi¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1747,
+    2729,
+    1847
+   ],
+   "text": "ten hos Herr ÖfwersteLieutenanten",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1821,
+    2700,
+    1920
+   ],
+   "text": "Lilljehorn. Han sade sig ingen",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1884,
+    2723,
+    1985
+   ],
+   "text": "ting om det olyckelige ämnet",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1954,
+    2723,
+    2044
+   ],
+   "text": "hafwa sedan försport; äfwen som",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    2003,
+    2725,
+    2114
+   ],
+   "text": "jag aldrig något hördt än af honom;",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    2080,
+    2724,
+    2190
+   ],
+   "text": "Hoppades ännu at det kunde förekom¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2822,
+    111,
+    2898,
+    194
+   ],
+   "text": "114.",
+   "conf": 0.877
+  }
+ ]
+}

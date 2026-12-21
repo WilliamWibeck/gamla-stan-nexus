@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0274_t3.jpg",
+ "width": 957,
+ "height": 997,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    2,
+    647,
+    83
+   ],
+   "text": "Welander",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    49,
+    674,
+    151
+   ],
+   "text": "1: gulduse",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    112,
+    680,
+    190
+   ],
+   "text": "dotren",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    174,
+    662,
+    266
+   ],
+   "text": "arl Hyra",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    242,
+    653,
+    334
+   ],
+   "text": "Rßr 218: 16",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    314,
+    664,
+    408
+   ],
+   "text": "vuthyrde rum.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    359,
+    677,
+    463
+   ],
+   "text": "Madsm C: Sopha",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    434,
+    695,
+    535
+   ],
+   "text": "Klingström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    481,
+    659,
+    613
+   ],
+   "text": "Hjelphust. Br:",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    561,
+    714,
+    654
+   ],
+   "text": "Lena Rygren",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    620,
+    742,
+    747
+   ],
+   "text": "33. delen för lufta",
+   "conf": 0.79
+  }
+ ]
+}

@@ -1,0 +1,780 @@
+{
+ "image": "R0002231_0280.jpg",
+ "width": 3000,
+ "height": 2389,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    579,
+    80,
+    945,
+    177
+   ],
+   "text": "Den 5 April",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    134,
+    1366,
+    239
+   ],
+   "text": "kännelse, efteråt med egen hand kunnat",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    206,
+    527,
+    261
+   ],
+   "text": "sådane",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    206,
+    1370,
+    312
+   ],
+   "text": "drag, som likna en hos honom ännu",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    211,
+    405,
+    298
+   ],
+   "text": "tekna",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    276,
+    1372,
+    370
+   ],
+   "text": "warande förhärdelse. Ankarström har uti",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    322,
+    1377,
+    424
+   ],
+   "text": "sin den 3dje i denna månad til Öfwerståt¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    392,
+    1379,
+    513
+   ],
+   "text": "hållare Embetet aflemnade skrifteliga",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    456,
+    1371,
+    569
+   ],
+   "text": "berättelse anfört, at sedan Grefwe Claes",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    518,
+    1378,
+    636
+   ],
+   "text": "Horns delaktighet i Konunga mordet",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    586,
+    1369,
+    696
+   ],
+   "text": "genom flere omständigheter blifwit",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    646,
+    1368,
+    763
+   ],
+   "text": "rögd och at han trodt, det Horn re¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    711,
+    1373,
+    823
+   ],
+   "text": "dan yppat sammanhanget, hade An¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    771,
+    1367,
+    885
+   ],
+   "text": "Karström af sådan orsak ansedt sitt",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    841,
+    1382,
+    946
+   ],
+   "text": "nekande ej kunna tjena til något;",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    914,
+    1375,
+    1024
+   ],
+   "text": "äfwen som han ytrat sig, at den ovär¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    971,
+    1375,
+    1103
+   ],
+   "text": "dige författaren til en några tim¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1047,
+    1375,
+    1177
+   ],
+   "text": "mar förän mordet föröfwades, Ko¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1123,
+    1378,
+    1228
+   ],
+   "text": "ningen tilsänd anongme billette lika",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1183,
+    1323,
+    1308
+   ],
+   "text": "fult hade yppat sammanhanget.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1255,
+    1362,
+    1382
+   ],
+   "text": "Det förra röjer ingen uprigtig än¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1332,
+    1368,
+    1451
+   ],
+   "text": "ger och den sednare utlåtelsen kan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1400,
+    1353,
+    1516
+   ],
+   "text": "härledas af förtrytelse deröfwer,",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1468,
+    1376,
+    1575
+   ],
+   "text": "at författaren, Öfwerste Lieutenan¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1532,
+    1372,
+    1639
+   ],
+   "text": "ten Lilljehorn, uti denna billette för",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1609,
+    1334,
+    1728
+   ],
+   "text": "Hans Kongl: Maijt yppat den fara",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1676,
+    1374,
+    1799
+   ],
+   "text": "hwaruti dess höga Person war för¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1761,
+    1375,
+    1868
+   ],
+   "text": "satt och at mördare Complotten",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1828,
+    1344,
+    1928
+   ],
+   "text": "af Lilljehorn skulle blifwa röjd.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1889,
+    1371,
+    2008
+   ],
+   "text": "Detta är icke nog: Ankarström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1971,
+    1374,
+    2089
+   ],
+   "text": "har deßutom wist sig ännu wara",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    2054,
+    1351,
+    2154
+   ],
+   "text": "nog hårdad, at kunna uprepa de",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1989,
+    69,
+    2430,
+    172
+   ],
+   "text": "Den 5 April",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    139,
+    2742,
+    251
+   ],
+   "text": "dårskaper, den djerfhet och det raseri",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    219,
+    2770,
+    314
+   ],
+   "text": "hwarmed han förut sökt sig anledning at",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    268,
+    2728,
+    375
+   ],
+   "text": "klandra regeringen och de Lagar som",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    339,
+    2752,
+    432
+   ],
+   "text": "Konungen med Swenska folkets fäg¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    389,
+    2759,
+    467
+   ],
+   "text": "nad och bifall antagit: han har haft",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    459,
+    2748,
+    548
+   ],
+   "text": "nog styrka, at til sin egen blygd förkla¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    514,
+    2752,
+    615
+   ],
+   "text": "ra med hwilka mißnöjen han um¬",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    576,
+    2767,
+    688
+   ],
+   "text": "gåts. Och kan aldrig befaras, at nå¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    627,
+    2770,
+    748
+   ],
+   "text": "gon häraf skulle taga efterdömen",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    703,
+    2723,
+    810
+   ],
+   "text": "det är icke eller nödigt eller mig",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    767,
+    2725,
+    855
+   ],
+   "text": "wårdigt, at urskulda Swenska",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    831,
+    2732,
+    933
+   ],
+   "text": "Folket och en stor och mild samt",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    900,
+    2732,
+    1022
+   ],
+   "text": "i Swenska hjertan wördad Konung,",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    971,
+    2747,
+    1069
+   ],
+   "text": "emot en nidinge och konunga mör¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1046,
+    2732,
+    1161
+   ],
+   "text": "dare. Jag nämner detta endast",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1104,
+    2739,
+    1237
+   ],
+   "text": "för at nu få anmana Ankarström,",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1179,
+    2739,
+    1284
+   ],
+   "text": "at inskränka sin korta tid til en",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1249,
+    2727,
+    1360
+   ],
+   "text": "uprigtig och angerfull bekännel¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1313,
+    2731,
+    1433
+   ],
+   "text": "se af sitt brott, och at til förekom¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1380,
+    2698,
+    1496
+   ],
+   "text": "mande af sina Medborgares,",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1454,
+    2732,
+    1565
+   ],
+   "text": "sitt Stånds och Millioner manm¬",
+   "conf": 0.93
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1521,
+    2724,
+    1623
+   ],
+   "text": "skjors olycka, upgifwa sina med¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1585,
+    2729,
+    1703
+   ],
+   "text": "brottslige, genom hwilkas anläg¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1657,
+    2708,
+    1781
+   ],
+   "text": "ningar Riket eljest står i wi¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    1737,
+    1997,
+    1844
+   ],
+   "text": "dare fara.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1701,
+    1788,
+    2713,
+    1908
+   ],
+   "text": "Hwarefter Actor, med uprepande",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1872,
+    2709,
+    1974
+   ],
+   "text": "styckewis af hwad Ankarström dels",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1927,
+    2714,
+    2031
+   ],
+   "text": "munteligen, dels skrifteligen bekänt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    2003,
+    2721,
+    2113
+   ],
+   "text": "och berättat, framstälte til beswaran¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    2072,
+    2714,
+    2183
+   ],
+   "text": "de af Ankarström följande frågor:",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2835,
+    124,
+    2892,
+    198
+   ],
+   "text": "101.",
+   "conf": 0.889
+  }
+ ]
+}

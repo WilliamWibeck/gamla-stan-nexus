@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0334_t1.jpg",
+ "width": 877,
+ "height": 1057,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    369,
+    627,
+    456
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    428,
+    613,
+    546
+   ],
+   "text": "Com: Rådet, Direct:",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    509,
+    638,
+    596
+   ],
+   "text": "vid West Judiske Comp.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    565,
+    634,
+    653
+   ],
+   "text": "och BruksPatron",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    624,
+    622,
+    731
+   ],
+   "text": "Carl C: Arfvidson",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    679,
+    622,
+    791
+   ],
+   "text": "öfver 1500 Sklb Smide",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    739,
+    615,
+    813
+   ],
+   "text": "i Compa. med A. Tottie",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    793,
+    614,
+    876
+   ],
+   "text": "Frun",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    801,
+    362,
+    879
+   ],
+   "text": "och Sonen",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    839,
+    618,
+    944
+   ],
+   "text": "1: guldusen",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    907,
+    612,
+    1014
+   ],
+   "text": "4. Söner L 1/1 gd 2 fr",
+   "conf": 0.766
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    988,
+    462,
+    1055
+   ],
+   "text": "1. dotter",
+   "conf": 0.981
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "image": "R0002231_0324.jpg",
+ "width": 3000,
+ "height": 2382,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1776,
+    94,
+    2529,
+    216
+   ],
+   "text": "År 1792 Den 12te April",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1666,
+    197,
+    2674,
+    301
+   ],
+   "text": "Närwarande: Hans Excellence Herr",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1658,
+    267,
+    2678,
+    354
+   ],
+   "text": "RiksDrotset, Presidenten, Academia",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1659,
+    342,
+    2679,
+    441
+   ],
+   "text": "Cancelleren, Riddaren och Commandens",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1698,
+    400,
+    2087,
+    453
+   ],
+   "text": "af Kongl. Majts orden",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1682,
+    422,
+    2656,
+    513
+   ],
+   "text": "ren Högwälborne Grefwe Carl Axel",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1650,
+    428,
+    1766,
+    491
+   ],
+   "text": "ren",
+   "conf": 0.864
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1653,
+    484,
+    2031,
+    568
+   ],
+   "text": "Wachtmeister",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1649,
+    526,
+    2678,
+    637
+   ],
+   "text": "Herr vice Presidenten Adam Fredenstierna",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1653,
+    603,
+    2623,
+    701
+   ],
+   "text": "Herrar HofRättsRåder och Assessorer:",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1885,
+    667,
+    2635,
+    756
+   ],
+   "text": "Baron Fredric Cronstedt Ru¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1983,
+    735,
+    2808,
+    815
+   ],
+   "text": "dare af Kongl. Majts Nordstjärna Orden",
+   "conf": 0.933
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1889,
+    775,
+    2220,
+    861
+   ],
+   "text": "Nils Zellén",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1896,
+    846,
+    2398,
+    924
+   ],
+   "text": "Carl Johan Norell",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1888,
+    909,
+    2514,
+    1001
+   ],
+   "text": "Hans Joh: Hellmansson",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1893,
+    970,
+    2584,
+    1066
+   ],
+   "text": "Joh: Ludo. von Ehrenheim",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1893,
+    1033,
+    2476,
+    1131
+   ],
+   "text": "Magn: Pet: Rosbeck",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1894,
+    1096,
+    2333,
+    1191
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1900,
+    1167,
+    2456,
+    1247
+   ],
+   "text": "Joh: Carl Stillman",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1898,
+    1224,
+    2296,
+    1318
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1885,
+    1285,
+    2416,
+    1378
+   ],
+   "text": "Joh: Wilh: Herlin",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1667,
+    1344,
+    2495,
+    1453
+   ],
+   "text": "Herr Lagman För Schröderheim",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1912,
+    1419,
+    2424,
+    1496
+   ],
+   "text": "Carl Pet: Sebenius",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1913,
+    1487,
+    2467,
+    1561
+   ],
+   "text": "Eric Magn: Lönnrot",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1910,
+    1549,
+    2493,
+    1630
+   ],
+   "text": "Carl Gust: Graskén",
+   "conf": 0.902
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1910,
+    1596,
+    2502,
+    1696
+   ],
+   "text": "Joh: Adam Widman",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1903,
+    1659,
+    2549,
+    1741
+   ],
+   "text": "Carl Gust: Lindbom och",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1902,
+    1719,
+    2254,
+    1809
+   ],
+   "text": "Erik Lewin.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1665,
+    1772,
+    2622,
+    1894
+   ],
+   "text": "S: D: Lät Kongl HofRätten sig",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1638,
+    1859,
+    2638,
+    1956
+   ],
+   "text": "föreläsas de hos Öfwer Ståthållare",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1635,
+    1933,
+    2655,
+    2028
+   ],
+   "text": "Embetet hållne och nu på morgra",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1641,
+    1986,
+    2592,
+    2098
+   ],
+   "text": "stunden Kong. HofRätten til¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1634,
+    2052,
+    2649,
+    2167
+   ],
+   "text": "handa komna protocoller för den",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2440,
+    2156,
+    2527,
+    2220
+   ],
+   "text": "22.",
+   "conf": 0.703
+  }
+ ]
+}

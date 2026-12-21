@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0138_t1.jpg",
+ "width": 890,
+ "height": 885,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    375,
+    643,
+    467
+   ],
+   "text": "Transport",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    398,
+    487,
+    473
+   ],
+   "text": "N: 33 til 328",
+   "conf": 0.747
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    448,
+    605,
+    568
+   ],
+   "text": "Majoren D: E:",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    521,
+    624,
+    630
+   ],
+   "text": "Frölichs Hus.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    598,
+    627,
+    700
+   ],
+   "text": "arl: hyra",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    669,
+    634,
+    758
+   ],
+   "text": "RD.r 319: 21: 4.",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    729,
+    620,
+    840
+   ],
+   "text": "18: dubl: fenst",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    797,
+    561,
+    875
+   ],
+   "text": "11: nekta do",
+   "conf": 0.88
+  }
+ ]
+}

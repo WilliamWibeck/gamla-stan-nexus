@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0173_t2.jpg",
+ "width": 904,
+ "height": 1280,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    46,
+    666,
+    168
+   ],
+   "text": "Tunnbindaren",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    137,
+    667,
+    246
+   ],
+   "text": "Ol: Löfgren",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    192,
+    645,
+    272
+   ],
+   "text": "Hust:",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    260,
+    654,
+    366
+   ],
+   "text": "2 dr 1 dr",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    329,
+    638,
+    470
+   ],
+   "text": "2 Gustelr Jac:",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    403,
+    631,
+    479
+   ],
+   "text": "Enberg",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    456,
+    645,
+    549
+   ],
+   "text": "And: Söderstedt.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    519,
+    653,
+    656
+   ],
+   "text": "Gossen Jon: Enberg",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    588,
+    655,
+    681
+   ],
+   "text": "pigan",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    750,
+    646,
+    888
+   ],
+   "text": "Skräddaren",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    856,
+    661,
+    964
+   ],
+   "text": "Sv: Wetterbrun",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    920,
+    622,
+    1003
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    967,
+    647,
+    1056
+   ],
+   "text": "Hust.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    472,
+    1018,
+    651,
+    1111
+   ],
+   "text": "son",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    1059,
+    645,
+    1190
+   ],
+   "text": "Gos in Peter",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1119,
+    652,
+    1221
+   ],
+   "text": "Lindström",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    1189,
+    645,
+    1267
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  }
+ ]
+}

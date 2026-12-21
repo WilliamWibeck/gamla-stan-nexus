@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0036_t3.jpg",
+ "width": 950,
+ "height": 948,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    3,
+    660,
+    99
+   ],
+   "text": "Bodbet: C: F:",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    55,
+    671,
+    141
+   ],
+   "text": "Gylling",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    102,
+    657,
+    180
+   ],
+   "text": "1: Sn uhr",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    155,
+    665,
+    252
+   ],
+   "text": "Bodgeson C: D:",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    209,
+    705,
+    298
+   ],
+   "text": "Hagsten",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    274,
+    662,
+    371
+   ],
+   "text": "2 pigor 5",
+   "conf": 0.903
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0289_t3.jpg",
+ "width": 836,
+ "height": 1096,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    0,
+    620,
+    104
+   ],
+   "text": "AdvocatFiscal",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    66,
+    617,
+    168
+   ],
+   "text": "Pehr Bergström",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    128,
+    606,
+    216
+   ],
+   "text": "1: Guldusa",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    172,
+    608,
+    238
+   ],
+   "text": "Frun",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    217,
+    595,
+    283
+   ],
+   "text": "1: guldusa",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    254,
+    617,
+    360
+   ],
+   "text": "2 Dr 2 Dr",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    344,
+    621,
+    443
+   ],
+   "text": "2 pigor",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    401,
+    624,
+    499
+   ],
+   "text": "34 dubel fembl.",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    469,
+    563,
+    552
+   ],
+   "text": "12 mindre do",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    509,
+    613,
+    600
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    565,
+    549,
+    625
+   ],
+   "text": "mintelen.",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    602,
+    640,
+    691
+   ],
+   "text": "årl: Hus Hyra",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    647,
+    638,
+    716
+   ],
+   "text": "RBr 244: 21. 4.",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    701,
+    629,
+    793
+   ],
+   "text": "Sr: Kålr hyra 66: 32",
+   "conf": 0.77
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    736,
+    632,
+    823
+   ],
+   "text": "Skpr 311: 5: 4.",
+   "conf": 0.765
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    489,
+    787,
+    599,
+    814
+   ],
+   "text": "66. rd",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    804,
+    624,
+    886
+   ],
+   "text": "St rD.r 377. 57. 4.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    873,
+    691,
+    996
+   ],
+   "text": "tjenst goste No Kihlböm",
+   "conf": 0.854
+  }
+ ]
+}

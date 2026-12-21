@@ -1,0 +1,552 @@
+{
+ "image": "R0002231_0114.jpg",
+ "width": 3000,
+ "height": 2408,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    674,
+    113,
+    1081,
+    179
+   ],
+   "text": "Den 23 Martii.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    133,
+    1354,
+    285
+   ],
+   "text": "enade Politie Mästaren, Juris Adjuncten vid",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    230,
+    1332,
+    363
+   ],
+   "text": "Kongl: Upsala Academie, Wälborne Pehr",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    335,
+    1347,
+    456
+   ],
+   "text": "Henric Liljensparre på anhållan lämna¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    431,
+    1338,
+    568
+   ],
+   "text": "des företräde och anmälte, at sedan",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    545,
+    1371,
+    677
+   ],
+   "text": "under loppet af ransakningen hos Öfwer¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    622,
+    1372,
+    776
+   ],
+   "text": "Ståt HållareEmbetet, anledning förekom¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    743,
+    1322,
+    868
+   ],
+   "text": "mit emot Baronen Thure Bjelke, det",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    835,
+    1327,
+    953
+   ],
+   "text": "han warit medwetande uti den å",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    933,
+    1355,
+    1085
+   ],
+   "text": "Hans Kong. Mayt, Konungen föröfva",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1050,
+    1347,
+    1175
+   ],
+   "text": "de grufweliga mißgärning, och anstalt",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1149,
+    1345,
+    1283
+   ],
+   "text": "jämwäl blifwit fogad om Baron Hjel¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1245,
+    1335,
+    1366
+   ],
+   "text": "kes hörande inför ÖfwerStåthållare¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1358,
+    1337,
+    1472
+   ],
+   "text": "Embetet, som därtill utsatt förleden",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1460,
+    1324,
+    1583
+   ],
+   "text": "gårdags förmiddag; Så hade samma",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1534,
+    688,
+    1606
+   ],
+   "text": "emellan Kl: 11 och 12",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    1558,
+    1324,
+    1672
+   ],
+   "text": "till ÖfwerStåthållare Embetets",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1577,
+    382,
+    1657
+   ],
+   "text": "dag",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1656,
+    1324,
+    1784
+   ],
+   "text": "kundskap kommit, at Baron Bjelko för",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1748,
+    1325,
+    1890
+   ],
+   "text": "tillkallad Präst bekänt, det han intagit",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1868,
+    1338,
+    1997
+   ],
+   "text": "förgift, hwarföre Herr Lagman Liljen¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1956,
+    1331,
+    2100
+   ],
+   "text": "sparre genast besökt Baron Bjelke samt",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    2053,
+    1317,
+    2187
+   ],
+   "text": "anskaffat Läkare, hwilkas bemödande",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    2151,
+    1345,
+    2259
+   ],
+   "text": "warit förgäfwes, at förekomma giftets",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1999,
+    122,
+    2399,
+    210
+   ],
+   "text": "Den 23 Martii.",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    171,
+    2676,
+    305
+   ],
+   "text": "wärkan, hwaraf han Klockan emellan",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    281,
+    2671,
+    433
+   ],
+   "text": "3 och 4 efter middagen aflidit; Och hade",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    362,
+    2717,
+    519
+   ],
+   "text": "Herr Lagman Liljensparre fogat anstalt,",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    474,
+    2698,
+    619
+   ],
+   "text": "at Baronens döda Kropp blefwo af Lå¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    558,
+    2129,
+    706
+   ],
+   "text": "kare besicktigad.",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    685,
+    2690,
+    822
+   ],
+   "text": "I anseende till denna anmälan för¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    777,
+    2713,
+    933
+   ],
+   "text": "ständigades Politie Mästaren därom beför¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    887,
+    2685,
+    1017
+   ],
+   "text": "ja, icke allenast at den Läkare attest,",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    987,
+    2704,
+    1126
+   ],
+   "text": "som öfwer besicktningen å Baronensds¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1093,
+    2695,
+    1256
+   ],
+   "text": "da Kropp utgåfwos, fordersammeligen",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1208,
+    2691,
+    1363
+   ],
+   "text": "blefwo till Kong. HofRätten ingifwen,",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1320,
+    2714,
+    1461
+   ],
+   "text": "utan ock, at Kroppen ej affördes, innan",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1416,
+    2669,
+    1564
+   ],
+   "text": "Kongl: HofRätten om sättet därtill",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1537,
+    2225,
+    1658
+   ],
+   "text": "sig utlåtit. Afträdde.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1654,
+    2683,
+    1780
+   ],
+   "text": "Med justering af protocollet fortsattes och",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1730,
+    2649,
+    1887
+   ],
+   "text": "fogades anstalt, at till i morgon kl: 9",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1843,
+    2705,
+    1996
+   ],
+   "text": "upkallas: Öfwerste Lieutenanten Gyllencreuts,",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1928,
+    2683,
+    2088
+   ],
+   "text": "Major Ribben, Stabs Adjutanten, Capitaine",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    2040,
+    2693,
+    2196
+   ],
+   "text": "Pollet, Ryttmästaren Ankarström, Capitai¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    2148,
+    2689,
+    2278
+   ],
+   "text": "nen Gyllencreutz, Stabs Adjutanten, Capitai¬",
+   "conf": 0.997
+  }
+ ]
+}

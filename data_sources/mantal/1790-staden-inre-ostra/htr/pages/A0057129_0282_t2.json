@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0282_t2.jpg",
+ "width": 913,
+ "height": 1177,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    73,
+    660,
+    188
+   ],
+   "text": "Skomakaren",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    164,
+    654,
+    270
+   ],
+   "text": "Arfvid Wennerlund",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    459,
+    226,
+    655,
+    349
+   ],
+   "text": "Hust.",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    369,
+    649,
+    509
+   ],
+   "text": "Öfwer Styr¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    458,
+    654,
+    555
+   ],
+   "text": "man vid Slotten",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    524,
+    623,
+    630
+   ],
+   "text": "på Extra Stat:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    589,
+    650,
+    684
+   ],
+   "text": "Lars Ljungbom",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    639,
+    649,
+    734
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    697,
+    642,
+    809
+   ],
+   "text": "Hust.",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    757,
+    632,
+    872
+   ],
+   "text": "Lösterdr Lisa",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    826,
+    630,
+    946
+   ],
+   "text": "Carlström",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    902,
+    649,
+    988
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    944,
+    640,
+    1079
+   ],
+   "text": "håller Spisgr",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    1026,
+    503,
+    1108
+   ],
+   "text": "No 45.",
+   "conf": 0.989
+  }
+ ]
+}

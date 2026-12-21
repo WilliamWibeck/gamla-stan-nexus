@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0092_t1.jpg",
+ "width": 905,
+ "height": 1300,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    363,
+    649,
+    462
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    420,
+    614,
+    547
+   ],
+   "text": "Skomak: Ajusu",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    518,
+    626,
+    618
+   ],
+   "text": "Joh: Östergren",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    594,
+    602,
+    686
+   ],
+   "text": "hos Asklund N: 196.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    640,
+    627,
+    735
+   ],
+   "text": "Hust.",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    465,
+    703,
+    624,
+    795
+   ],
+   "text": "son.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    796,
+    657,
+    926
+   ],
+   "text": "BruksInspector",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    889,
+    642,
+    983
+   ],
+   "text": "Änkan Br: Na",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    943,
+    646,
+    1041
+   ],
+   "text": "Säfström",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    1017,
+    540,
+    1101
+   ],
+   "text": "2 Dr Eva Ha",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    1072,
+    630,
+    1161
+   ],
+   "text": "40: Rs: Län vid qwan¬",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    1115,
+    625,
+    1176
+   ],
+   "text": "1. gulduhr",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    1156,
+    567,
+    1249
+   ],
+   "text": "Ulr: Nora",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    1197,
+    635,
+    1266
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    1254,
+    636,
+    1298
+   ],
+   "text": "pigan",
+   "conf": 0.969
+  }
+ ]
+}

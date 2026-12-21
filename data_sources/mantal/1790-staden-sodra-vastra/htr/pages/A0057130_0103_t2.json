@@ -1,0 +1,264 @@
+{
+ "image": "A0057130_0103_t2.jpg",
+ "width": 906,
+ "height": 1258,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    3,
+    651,
+    95
+   ],
+   "text": "Bokhål And¬",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    59,
+    680,
+    136
+   ],
+   "text": "Lindström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    108,
+    643,
+    180
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    158,
+    643,
+    254
+   ],
+   "text": "4: Cont: betr",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    215,
+    647,
+    305
+   ],
+   "text": "L. H: Wretman",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    265,
+    647,
+    342
+   ],
+   "text": "1: guldust",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    310,
+    648,
+    394
+   ],
+   "text": "Fr: Winberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    363,
+    637,
+    438
+   ],
+   "text": "1: do åhr",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    420,
+    647,
+    497
+   ],
+   "text": "J. L: Wendt¬",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    468,
+    630,
+    537
+   ],
+   "text": "1. do uhr",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    499,
+    647,
+    597
+   ],
+   "text": "M: Grahn",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    566,
+    645,
+    644
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    606,
+    638,
+    719
+   ],
+   "text": "Fransyskan",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    678,
+    652,
+    775
+   ],
+   "text": "Assistents änkan",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    739,
+    635,
+    831
+   ],
+   "text": "H: C: Forssberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    788,
+    643,
+    879
+   ],
+   "text": "1. gd uhr.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    852,
+    670,
+    956
+   ],
+   "text": "dreng: Boström",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    935,
+    650,
+    1038
+   ],
+   "text": "3 pigor",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    1011,
+    633,
+    1130
+   ],
+   "text": "2 rum med sedan",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    1093,
+    568,
+    1172
+   ],
+   "text": "menbler.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    1145,
+    559,
+    1238
+   ],
+   "text": "1: Häst.",
+   "conf": 0.89
+  }
+ ]
+}

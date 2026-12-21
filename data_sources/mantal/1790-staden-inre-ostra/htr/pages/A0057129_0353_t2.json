@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0353_t2.jpg",
+ "width": 825,
+ "height": 993,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    33,
+    616,
+    111
+   ],
+   "text": "Peruque Mak",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    85,
+    617,
+    195
+   ],
+   "text": "änk: Baillet",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    141,
+    565,
+    284
+   ],
+   "text": "Gesäl: Joh: P:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    211,
+    593,
+    298
+   ],
+   "text": "Nyberg",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    264,
+    599,
+    369
+   ],
+   "text": "1 sistl uhr",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    315,
+    610,
+    404
+   ],
+   "text": "hust.",
+   "conf": 0.752
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    378,
+    618,
+    472
+   ],
+   "text": "Do Carl Fr. Söderberg",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    427,
+    610,
+    522
+   ],
+   "text": "1. silf. uhr.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    496,
+    616,
+    620
+   ],
+   "text": "Gossen Carl Joh:",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    553,
+    623,
+    626
+   ],
+   "text": "Öman",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    610,
+    623,
+    700
+   ],
+   "text": "pigan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    715,
+    624,
+    864
+   ],
+   "text": "Kammarskrifn",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    831,
+    624,
+    943
+   ],
+   "text": "Isac Collin",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    891,
+    593,
+    988
+   ],
+   "text": "wid L. Hulln.",
+   "conf": 0.875
+  }
+ ]
+}

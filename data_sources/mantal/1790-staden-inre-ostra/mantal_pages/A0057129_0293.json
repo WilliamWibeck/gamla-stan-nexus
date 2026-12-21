@@ -1,0 +1,177 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  7,
+  22,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "C: Hyne",
+     "Rs: 50."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 21,
+   "answer": {
+    "head_title": "Styrmans änkt",
+    "head_name": "Cath: Gyldan",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Cath: Lisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Wågskrifn G: D:",
+      "count": 1,
+      "ages": [
+       28,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Hassvehr",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jouvel: Cynsäln",
+      "count": 1,
+      "ages": [
+       48,
+       4,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Chr: Stuhre",
+      "count": 1,
+      "ages": [
+       48,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Rßr 141: 32.",
+     "17.",
+     "12: dalel: fenst",
+     "4 mk. do",
+     "1: silf. uhr.",
+     "hos Wilhelmson N: 754."
+    ],
+    "rent": "årl: Hyra"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 28,
+   "answer": {
+    "head_title": "Skredd:",
+    "head_name": "Carl",
+    "head_sex": null,
+    "head_age": 34,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ahrsten, Lars",
+      "count": 1,
+      "ages": [
+       10,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Österberg",
+      "count": 1,
+      "ages": [
+       10
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: medal uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 32,
+   "answer": {
+    "head_title": "Cancellisten i HofRätten Fr.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Gropman",
+      "name": null,
+      "count": 1,
+      "ages": [
+       42
+      ]
+     }
+    ],
+    "items": [
+     "1: silf: uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  7,
+  22,
+  29
+ ]
+}

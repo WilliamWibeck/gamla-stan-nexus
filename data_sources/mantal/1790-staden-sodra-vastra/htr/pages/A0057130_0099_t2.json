@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0099_t2.jpg",
+ "width": 899,
+ "height": 1002,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    49,
+    648,
+    194
+   ],
+   "text": "58 Arsenals drengs",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    136,
+    681,
+    246
+   ],
+   "text": "Änkan Fromen",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    275,
+    665,
+    411
+   ],
+   "text": "53 Wärderingsman",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    372,
+    679,
+    496
+   ],
+   "text": "Gun: Svartbeck",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    431,
+    642,
+    520
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    485,
+    649,
+    579
+   ],
+   "text": "Hust:",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    549,
+    649,
+    657
+   ],
+   "text": "Swarmodren",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    621,
+    672,
+    729
+   ],
+   "text": "Cath: Sockman",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    693,
+    630,
+    776
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    727,
+    659,
+    864
+   ],
+   "text": "håller Klädstånd",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    806,
+    523,
+    891
+   ],
+   "text": "No 46.",
+   "conf": 0.996
+  }
+ ]
+}

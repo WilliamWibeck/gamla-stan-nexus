@@ -1,0 +1,167 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  6,
+  15,
+  16,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Guldsmeden",
+    "head_name": "Fr: Sjöberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 14,
+   "answer": {
+    "head_title": "Br. St: Sandberg",
+    "head_name": "Sandberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "gosar",
+      "name": "Pet: And:",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Sjöberg",
+      "count": 1,
+      "ages": [
+       23,
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Blom",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "kock",
+      "name": "Gesäll",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "magd",
+      "name": "Änk. Magd:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Talenia",
+      "count": 1,
+      "ages": [
+       31,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Do Br. Falck"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 23,
+   "answer": {
+    "head_title": "Thennjutaren",
+    "head_name": "J: G: Ryman",
+    "head_sex": null,
+    "head_age": 63,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gulduhr",
+     "den förr wänlige",
+     "veckohynen upgifvas i K. Ol.",
+     "Cancelliet.",
+     "8: mkl. fenstl:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 30,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Hedda",
+    "head_sex": "f",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Bröske",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "en Dans Beck",
+      "count": 1,
+      "ages": [
+       29,
+       19,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "man",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: siltl uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  16,
+  24
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  10,
+  13,
+  17,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "källaredreng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Pet. Uhrberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Krog",
+     "Laquaijen"
+    ],
+    "rent": "435:"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Steph: Lange¬tjustl:",
+    "head_name": "Steph: Lange¬tjustl:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Apologisten",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 33,
+    "widow": false,
+    "people": [],
+    "items": [
+     "30 tr Sps lön",
+     "1. gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Urmakare",
+    "head_name": "Gehöl.n And. Svedberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "583."
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 28,
+   "answer": {
+    "head_title": "Rector",
+    "head_name": "Joh: Murberg",
+    "head_sex": null,
+    "head_age": 58,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "scholagosse",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: siltl uhr",
+     "120: Tr Sps lön"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  13,
+  17,
+  21
+ ]
+}

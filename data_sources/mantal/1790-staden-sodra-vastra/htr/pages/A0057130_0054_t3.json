@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0054_t3.jpg",
+ "width": 952,
+ "height": 946,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    194,
+    7,
+    691,
+    139
+   ],
+   "text": "Spilqvarteret",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    51,
+    32,
+    688,
+    141
+   ],
+   "text": "Sn Spilqvarteret",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    88,
+    514,
+    196
+   ],
+   "text": "N. 51.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    267,
+    89,
+    517,
+    196
+   ],
+   "text": "No 51.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    93,
+    180,
+    680,
+    354
+   ],
+   "text": "29 krogen N: 36.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    53,
+    180,
+    678,
+    359
+   ],
+   "text": "Anno 29 Krogen N: 36.",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    54,
+    359,
+    645,
+    490
+   ],
+   "text": "Sr 90 Do No 85.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    93,
+    363,
+    647,
+    521
+   ],
+   "text": "2/90 Do No 85.",
+   "conf": 0.826
+  }
+ ]
+}

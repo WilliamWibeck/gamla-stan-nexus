@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0016_t2.jpg",
+ "width": 903,
+ "height": 949,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    16,
+    632,
+    131
+   ],
+   "text": "Wacktmäst.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    89,
+    629,
+    200
+   ],
+   "text": "Pet: Edlander",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    160,
+    625,
+    268
+   ],
+   "text": "Hust.",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    216,
+    630,
+    293
+   ],
+   "text": "1 do",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    288,
+    646,
+    374
+   ],
+   "text": "pigan",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    324,
+    643,
+    463
+   ],
+   "text": "håller Kiärstånd",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    411,
+    512,
+    500
+   ],
+   "text": "No 52.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    93,
+    501,
+    639,
+    674
+   ],
+   "text": "50 Kammermannen",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    611,
+    638,
+    711
+   ],
+   "text": "vid Num: Lott:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    679,
+    643,
+    799
+   ],
+   "text": "Joh: Wickmansson",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    734,
+    640,
+    820
+   ],
+   "text": "1. silf. uhr",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    796,
+    633,
+    874
+   ],
+   "text": "frun",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    848,
+    627,
+    940
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0397_t2.jpg",
+ "width": 860,
+ "height": 1174,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    18,
+    853,
+    196
+   ],
+   "text": "1 do p:o 38. Kgr Kusker",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    114,
+    259,
+    811,
+    418
+   ],
+   "text": "2 do No 59. Hustr.",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    440,
+    839,
+    579
+   ],
+   "text": "3 do No 72. Betzent",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    101,
+    668,
+    855,
+    818
+   ],
+   "text": "4 do No 92. Coopo. Sk: 69",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    926,
+    822,
+    1075
+   ],
+   "text": "445 Spisquarteret No 116.",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    536,
+    1022,
+    852,
+    1147
+   ],
+   "text": "Hellma",
+   "conf": 0.887
+  }
+ ]
+}

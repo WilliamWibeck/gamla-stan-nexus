@@ -1,0 +1,142 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  13,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Ol: Jäderqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Jon:",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "C: G: Bergströms 15"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 29,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "Er. Nymanssons",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "enkel",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "myntarbetare",
+      "name": "Pet: Wiberg",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "dubl: fenstl.",
+     "enk: do"
+    ],
+    "rent": "63: 42: 8."
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Carl Blaven",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "sn",
+      "name": "Gustl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  30
+ ]
+}

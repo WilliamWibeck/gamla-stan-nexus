@@ -1,0 +1,135 @@
+{
+ "version": 2,
+ "n_lines": 24,
+ "model_heads": [
+  3,
+  12,
+  17
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 11,
+   "answer": {
+    "head_title": "Boktryckaren",
+    "head_name": "Joh: J: Lange",
+    "head_sex": null,
+    "head_age": 68,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gustl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Mo Susan",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Hedv: Soph",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: go uhr",
+     "1: gd uhr"
+    ],
+    "rent": "400"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 16,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Fr: Joh: Krugstedt",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gosar",
+      "name": "Carl Gust: Plumqvist",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "An: Ekholm",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 24,
+   "answer": {
+    "head_title": "Krong.",
+    "head_name": "Joh: Månsson",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "Kindqvist",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "Kutsk.",
+      "name": "Pet: Zel",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "terström",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "26: dubl: fenstl:",
+     "1: par wagns",
+     "hästan."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  12,
+  17
+ ]
+}

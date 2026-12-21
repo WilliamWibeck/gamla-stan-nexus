@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0407_t3.jpg",
+ "width": 886,
+ "height": 1046,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    50,
+    35,
+    623,
+    161
+   ],
+   "text": "n 1623 Camellie Påsten",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    117,
+    615,
+    263
+   ],
+   "text": "O: Almgren",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    542,
+    244,
+    630,
+    328
+   ],
+   "text": "1 d:",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    537,
+    242,
+    739,
+    331
+   ],
+   "text": "1 d: 11",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    540,
+    310,
+    631,
+    398
+   ],
+   "text": "10:",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    536,
+    311,
+    748,
+    414
+   ],
+   "text": "10: 10",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    367,
+    753,
+    498
+   ],
+   "text": "Pigan 21",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    122,
+    465,
+    744,
+    616
+   ],
+   "text": "Wocktmästar Enkan",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    552,
+    767,
+    678
+   ],
+   "text": "Japio — 53",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    620,
+    673,
+    729
+   ],
+   "text": "Soster dotter",
+   "conf": 0.941
+  }
+ ]
+}

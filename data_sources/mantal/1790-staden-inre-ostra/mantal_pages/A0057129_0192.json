@@ -1,0 +1,233 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  3,
+  7,
+  15,
+  18,
+  19,
+  22,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Afsted: HofLaquayen",
+    "head_name": "Gabr: Molander",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "siltl",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "åhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 13,
+   "answer": {
+    "head_title": "Mägtingen",
+    "head_name": "Jan Irenl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "håller",
+      "name": "Krog",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Hyro",
+     "Rp: 60",
+     "17: dubl: fenstl",
+     "3 enk. do"
+    ],
+    "rent": "60"
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 17,
+   "answer": {
+    "head_title": "Hof Stalldreng",
+    "head_name": "Carl Ludv: Folcken V",
+    "head_sex": "m",
+    "head_age": 27,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Stadshandtl:",
+    "head_name": "Änk. Greta Wetterlund",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 25,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Carl Fr: Söderdahl",
+    "head_sex": null,
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": [
+       53
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       64
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "662."
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 28,
+   "answer": {
+    "head_title": "Bisökare",
+    "head_name": "St: Bergqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     }
+    ],
+    "items": [
+     "do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  15,
+  18,
+  22,
+  26
+ ]
+}

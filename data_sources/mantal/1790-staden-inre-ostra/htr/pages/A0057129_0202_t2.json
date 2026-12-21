@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0202_t2.jpg",
+ "width": 886,
+ "height": 976,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    40,
+    618,
+    183
+   ],
+   "text": "Packhuskarln",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    147,
+    633,
+    247
+   ],
+   "text": "Carl Granqvist",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    198,
+    610,
+    321
+   ],
+   "text": "Hust.",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    267,
+    589,
+    380
+   ],
+   "text": "son",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    391,
+    643,
+    533
+   ],
+   "text": "Löfwerfwaren",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    489,
+    648,
+    621
+   ],
+   "text": "Philip Tillman",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    513,
+    162,
+    622
+   ],
+   "text": "23",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    565,
+    616,
+    687
+   ],
+   "text": "förestår Lindsbod",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    640,
+    534,
+    723
+   ],
+   "text": "attest N: 560.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    684,
+    602,
+    800
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    753,
+    603,
+    856
+   ],
+   "text": "2 pigor",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    815,
+    596,
+    934
+   ],
+   "text": "håller Spisqv:",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    887,
+    485,
+    966
+   ],
+   "text": "N.o 108.",
+   "conf": 0.903
+  }
+ ]
+}

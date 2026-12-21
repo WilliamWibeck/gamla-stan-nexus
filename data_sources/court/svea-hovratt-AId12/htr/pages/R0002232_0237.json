@@ -1,0 +1,612 @@
+{
+ "image": "R0002232_0237.jpg",
+ "width": 3000,
+ "height": 2416,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    577,
+    89,
+    1025,
+    184
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    150,
+    1322,
+    270
+   ],
+   "text": "hållas, och war således, jämte",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    243,
+    1338,
+    358
+   ],
+   "text": "Assessoren Stillman af enahanda",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    309,
+    1238,
+    431
+   ],
+   "text": "tänka med Assessoren Levin.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    390,
+    1395,
+    514
+   ],
+   "text": "Assessoren Estenberg instämde med",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    474,
+    914,
+    594
+   ],
+   "text": "Assessoren Lindbom.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    535,
+    1355,
+    668
+   ],
+   "text": "Herrar HofRätts Råderne Ros¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    622,
+    1381,
+    734
+   ],
+   "text": "bak, von Ehrenheim, Hellmansson",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    699,
+    1295,
+    803
+   ],
+   "text": "och Norell med Assessoren Levin.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    770,
+    1385,
+    892
+   ],
+   "text": "Herr Hof Rätts Rådet Zellén ut¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    843,
+    1390,
+    971
+   ],
+   "text": "lät sig i lot emedan Cancellisten En¬",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    919,
+    1341,
+    1045
+   ],
+   "text": "hörning under sakens lopp ut¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    997,
+    1394,
+    1132
+   ],
+   "text": "tryckeligen angifvit, det Rådman¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1099,
+    1408,
+    1217
+   ],
+   "text": "nen Alegren den 16. sistledne Martii",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1188,
+    1385,
+    1317
+   ],
+   "text": "tidigt på aftonen förtrott En¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1275,
+    1365,
+    1391
+   ],
+   "text": "hörning, det stämpling emot Ko¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    1351,
+    1320,
+    1468
+   ],
+   "text": "nungen wore å färde, men",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1416,
+    1384,
+    1551
+   ],
+   "text": "Enhörning, som tillika förmält",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1521,
+    1400,
+    1640
+   ],
+   "text": "sig ej gitta samma angifwande",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1613,
+    1388,
+    1727
+   ],
+   "text": "bewisa, hvarken i fall af an¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1693,
+    1363,
+    1828
+   ],
+   "text": "gifwelsens sannfärdighet, hvad ho¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1796,
+    1407,
+    1926
+   ],
+   "text": "nom skall förtrodt warit, ge¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1884,
+    1398,
+    2014
+   ],
+   "text": "nast til farans förekommande",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1976,
+    1400,
+    2103
+   ],
+   "text": "och stämplingens utletande reda¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    2062,
+    1349,
+    2162
+   ],
+   "text": "liga och warsamneliga, utan",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1903,
+    105,
+    2327,
+    206
+   ],
+   "text": "Den 26. April",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    163,
+    2622,
+    283
+   ],
+   "text": "personens nämnande uppenbarat,",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    247,
+    2681,
+    370
+   ],
+   "text": "eller, fastän han efteråt angif¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    317,
+    2685,
+    424
+   ],
+   "text": "wit och namnt Rådmannen Ale¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    405,
+    2689,
+    536
+   ],
+   "text": "gren, åtager sig, at om medve¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    496,
+    2685,
+    624
+   ],
+   "text": "tenhet af stämplingen honom öf¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    583,
+    2657,
+    728
+   ],
+   "text": "wertyga; ty och då Enhörnings¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    679,
+    2687,
+    789
+   ],
+   "text": "ej klagat öfwer swårt fängelse",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    759,
+    2698,
+    878
+   ],
+   "text": "eller anmält och wist någon an¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    842,
+    2674,
+    972
+   ],
+   "text": "nan orsak, som skulle leda til",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    918,
+    2686,
+    1058
+   ],
+   "text": "ändring i bewakningssättet, an¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1012,
+    2681,
+    1142
+   ],
+   "text": "sågo Herr HofRättsRådet sig ej",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1119,
+    2711,
+    1222
+   ],
+   "text": "kunna den derom af Actor giorde",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1198,
+    2686,
+    1339
+   ],
+   "text": "hemställan, i målets nu warande",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1292,
+    2128,
+    1425
+   ],
+   "text": "stånd bifalla.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1731,
+    1363,
+    2681,
+    1501
+   ],
+   "text": "Herr HofRättsRådet Baron",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1457,
+    2723,
+    1592
+   ],
+   "text": "Cronstedt ansåg de emot Cancellisten",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1543,
+    2688,
+    1663
+   ],
+   "text": "Inhörning inlupne omständigheter",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1626,
+    2739,
+    1746
+   ],
+   "text": "af den beskaffenhet, at förändring",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1714,
+    2695,
+    1827
+   ],
+   "text": "i Arresten nu ej äger rum, hälst",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1801,
+    2728,
+    1923
+   ],
+   "text": "han icke föreburit, mindre styrkt",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1885,
+    2216,
+    2032
+   ],
+   "text": "sigh wara siuk.",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1733,
+    1947,
+    2739,
+    2073
+   ],
+   "text": "Herr Vice Présidenten Freden¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    2054,
+    2710,
+    2162
+   ],
+   "text": "stierna förenade sigh med Herr",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    2119,
+    2383,
+    2228
+   ],
+   "text": "HofRättsRådet Zellén.",
+   "conf": 0.965
+  }
+ ]
+}

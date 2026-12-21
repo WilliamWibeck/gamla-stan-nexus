@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0100_t2.jpg",
+ "width": 895,
+ "height": 971,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    247,
+    0,
+    539,
+    56
+   ],
+   "text": "Meubler.",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1,
+    536,
+    60
+   ],
+   "text": "Meubler.",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    178,
+    8,
+    652,
+    143
+   ],
+   "text": "1: Capipage Häst",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    11,
+    654,
+    148
+   ],
+   "text": "Capipage Häst¬",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    108,
+    638,
+    229
+   ],
+   "text": "Jungfru Lisa",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    177,
+    109,
+    642,
+    240
+   ],
+   "text": "Jungfru Lisa",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    185,
+    602,
+    275
+   ],
+   "text": "Lundberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    253,
+    186,
+    602,
+    276
+   ],
+   "text": "Lundberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    243,
+    607,
+    334
+   ],
+   "text": "drängen Er:",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    183,
+    245,
+    606,
+    351
+   ],
+   "text": "drängen Er:",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    296,
+    639,
+    401
+   ],
+   "text": "Fredlund.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    321,
+    297,
+    642,
+    400
+   ],
+   "text": "Fredlund",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    357,
+    632,
+    447
+   ],
+   "text": "1. do uhr",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    373,
+    358,
+    633,
+    448
+   ],
+   "text": "1. do uhr",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    416,
+    645,
+    508
+   ],
+   "text": "2 pigor",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    396,
+    415,
+    648,
+    512
+   ],
+   "text": "2 pigor",
+   "conf": 0.977
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0051_t1.jpg",
+ "width": 997,
+ "height": 986,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    52,
+    631,
+    156
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    142,
+    635,
+    282
+   ],
+   "text": "Mer Gesällen",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    248,
+    621,
+    342
+   ],
+   "text": "Lars Dahlgren",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    312,
+    623,
+    425
+   ],
+   "text": "hos Kolmodin N: 109.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    365,
+    629,
+    479
+   ],
+   "text": "Hust.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    446,
+    620,
+    536
+   ],
+   "text": "pigan",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    563,
+    603,
+    702
+   ],
+   "text": "Afsked: Rust¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    649,
+    627,
+    755
+   ],
+   "text": "mästare Änk:",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    717,
+    629,
+    810
+   ],
+   "text": "Cath: Romell",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    773,
+    637,
+    897
+   ],
+   "text": "håller Krog",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    834,
+    573,
+    925
+   ],
+   "text": "No 321.",
+   "conf": 0.983
+  }
+ ]
+}

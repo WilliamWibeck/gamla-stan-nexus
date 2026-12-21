@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0360_t3.jpg",
+ "width": 810,
+ "height": 1042,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    0,
+    653,
+    102
+   ],
+   "text": "3 pigor",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    72,
+    656,
+    196
+   ],
+   "text": "1: Häst til resor",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    145,
+    659,
+    238
+   ],
+   "text": "neml. Staden",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    200,
+    662,
+    310
+   ],
+   "text": "och Landtgärde",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    338,
+    663,
+    505
+   ],
+   "text": "Kyrkowacktn",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    466,
+    660,
+    603
+   ],
+   "text": "And: Heggroth",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    603,
+    677,
+    721
+   ],
+   "text": "Gref Wacktmäst",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    697,
+    641,
+    796
+   ],
+   "text": "Bs Duchæus",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    457,
+    760,
+    654,
+    869
+   ],
+   "text": "Hust¬",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    762,
+    657,
+    898
+   ],
+   "text": "vid Paßers. Huß",
+   "conf": 0.766
+  }
+ ]
+}

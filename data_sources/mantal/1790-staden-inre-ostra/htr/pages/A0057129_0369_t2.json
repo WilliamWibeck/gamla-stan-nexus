@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0369_t2.jpg",
+ "width": 925,
+ "height": 1102,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    8,
+    640,
+    55
+   ],
+   "text": "S: D:",
+   "conf": 0.756
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    9,
+    663,
+    140
+   ],
+   "text": "Jungfru Ma",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    78,
+    644,
+    159
+   ],
+   "text": "Wellberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    132,
+    654,
+    270
+   ],
+   "text": "håller Krog",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    217,
+    491,
+    300
+   ],
+   "text": "N: 507.",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    269,
+    678,
+    377
+   ],
+   "text": "1: dubl. senstl",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    345,
+    615,
+    440
+   ],
+   "text": "3 en kl. do",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    399,
+    632,
+    532
+   ],
+   "text": "4 mindre do",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    546,
+    699,
+    683
+   ],
+   "text": "Ext: Wacktmäst.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    656,
+    693,
+    756
+   ],
+   "text": "Joh. Berggren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    718,
+    667,
+    806
+   ],
+   "text": "1. silf. uhr",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    795,
+    616,
+    891
+   ],
+   "text": "i Berg Rätten.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    905,
+    691,
+    1058
+   ],
+   "text": "Qvart: Calista:",
+   "conf": 0.923
+  }
+ ]
+}

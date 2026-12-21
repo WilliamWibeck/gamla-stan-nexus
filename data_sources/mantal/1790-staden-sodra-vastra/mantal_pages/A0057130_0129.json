@@ -1,0 +1,243 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  7,
+  14,
+  17,
+  22,
+  25,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Maga Stolpe",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Stolpe",
+      "count": 1,
+      "ages": [
+       6,
+       76
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 13,
+   "answer": {
+    "head_title": "Auditeuren samt\nSecreteraren hos\nHertig Carl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": "Batram",
+      "count": 1,
+      "ages": [
+       1,
+       26
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "tjenstgösen",
+      "name": "Jan",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Rulsberg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 16,
+   "answer": {
+    "head_title": "Kongl: Secretern",
+    "head_name": "Ö: G: König",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 21,
+   "answer": {
+    "head_title": "Notarie",
+    "head_name": "C: W: Vick¬madr",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Madne S: D:",
+      "count": 1,
+      "ages": [
+       24,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Viereck",
+      "count": 1,
+      "ages": [
+       27,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 24,
+   "answer": {
+    "head_title": "Klädmäklare",
+    "head_name": "Joh: Eklund",
+    "head_sex": null,
+    "head_age": 49,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 28,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "An¬",
+    "head_sex": "f",
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "Br.",
+      "name": "Wessell",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "Halle i Klädstånd"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 32,
+   "answer": {
+    "head_title": "Aflr",
+    "head_name": "Lars Carlbom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 gd uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  14,
+  17,
+  22,
+  25,
+  30
+ ]
+}

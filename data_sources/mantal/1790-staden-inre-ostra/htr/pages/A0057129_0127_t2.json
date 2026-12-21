@@ -1,0 +1,240 @@
+{
+ "image": "A0057129_0127_t2.jpg",
+ "width": 1066,
+ "height": 1511,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    57,
+    629,
+    191
+   ],
+   "text": "Skomak. Hans",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    147,
+    670,
+    262
+   ],
+   "text": "Jac: Moberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    210,
+    666,
+    305
+   ],
+   "text": "1. siltl åhr",
+   "conf": 0.751
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    273,
+    646,
+    387
+   ],
+   "text": "Hust.",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    328,
+    632,
+    420
+   ],
+   "text": "1 do",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    392,
+    644,
+    538
+   ],
+   "text": "5 Gesäl: Jan Ir¬",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    476,
+    645,
+    584
+   ],
+   "text": "Lundberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    526,
+    660,
+    611
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    583,
+    661,
+    685
+   ],
+   "text": "Sven Stenbeck",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    645,
+    612,
+    729
+   ],
+   "text": "Ol: Öster",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    698,
+    666,
+    795
+   ],
+   "text": "And: Öman",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    765,
+    674,
+    864
+   ],
+   "text": "Math: Rensman",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    830,
+    657,
+    985
+   ],
+   "text": "Gossen Jan Pet:",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    919,
+    657,
+    1029
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    1072,
+    682,
+    1226
+   ],
+   "text": "Mynterbete",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1157,
+    683,
+    1273
+   ],
+   "text": "Joh: Wahlström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1229,
+    684,
+    1325
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    1288,
+    685,
+    1412
+   ],
+   "text": "Hust.",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    1374,
+    685,
+    1453
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  }
+ ]
+}

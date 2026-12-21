@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0124_t2.jpg",
+ "width": 911,
+ "height": 1047,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    59,
+    666,
+    187
+   ],
+   "text": "Kramhandl.",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    103,
+    158,
+    666,
+    259
+   ],
+   "text": "468 Sv: H: Arrhenius",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    219,
+    630,
+    293
+   ],
+   "text": "1. soltl uhr",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    267,
+    644,
+    351
+   ],
+   "text": "häst",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    323,
+    660,
+    400
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    372,
+    640,
+    473
+   ],
+   "text": "2 dr 2/3",
+   "conf": 0.728
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    465,
+    642,
+    561
+   ],
+   "text": "2 pagar",
+   "conf": 0.697
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    518,
+    637,
+    626
+   ],
+   "text": "Bodgesson And:",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    592,
+    628,
+    694
+   ],
+   "text": "Fr. Wessberg",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    650,
+    638,
+    747
+   ],
+   "text": "/: rum med sidan",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    725,
+    559,
+    793
+   ],
+   "text": "Matler.",
+   "conf": 0.701
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    851,
+    667,
+    957
+   ],
+   "text": "Mots Publs Casp",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    915,
+    588,
+    1012
+   ],
+   "text": "Liffers",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    969,
+    636,
+    1045
+   ],
+   "text": "1. silf. uti",
+   "conf": 0.927
+  }
+ ]
+}

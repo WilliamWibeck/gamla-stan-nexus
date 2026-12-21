@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0141_t1.jpg",
+ "width": 886,
+ "height": 1049,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    365,
+    631,
+    451
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    430,
+    632,
+    523
+   ],
+   "text": "Sterbhus Kammaren",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    495,
+    613,
+    574
+   ],
+   "text": "Jac: Hamarin",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    556,
+    599,
+    634
+   ],
+   "text": "B: varit på Wegelins",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    607,
+    428,
+    662
+   ],
+   "text": "Contoir.",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    612,
+    612,
+    703
+   ],
+   "text": "1: sistl uti",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    655,
+    623,
+    761
+   ],
+   "text": "Maden Br: Lena, och",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    732,
+    608,
+    833
+   ],
+   "text": "An: Gr: Svartbock",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    785,
+    599,
+    883
+   ],
+   "text": "deras Systerbde",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    859,
+    615,
+    949
+   ],
+   "text": "Cont:n betjenten",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    914,
+    618,
+    1011
+   ],
+   "text": "Adolph Forssberg",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    973,
+    618,
+    1043
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0057_t1.jpg",
+ "width": 885,
+ "height": 1269,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    47,
+    569,
+    140
+   ],
+   "text": "Transport",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    112,
+    565,
+    219
+   ],
+   "text": "Skrädd: Gesäll:",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    181,
+    573,
+    282
+   ],
+   "text": "Joh: Sundström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    244,
+    557,
+    329
+   ],
+   "text": "1: siltl uhr.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    96,
+    305,
+    564,
+    399
+   ],
+   "text": "hos Wärlund N: 125.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    357,
+    572,
+    457
+   ],
+   "text": "Modren, Sjömans",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    95,
+    412,
+    578,
+    528
+   ],
+   "text": "Hust: Cath: Hall¬",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    475,
+    490,
+    538
+   ],
+   "text": "bom",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    520,
+    568,
+    615
+   ],
+   "text": "lefver ej med man.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    676,
+    595,
+    830
+   ],
+   "text": "Pigan Susanna",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    764,
+    516,
+    843
+   ],
+   "text": "Tavan",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    112,
+    808,
+    576,
+    930
+   ],
+   "text": "hos Lottscher, gjör",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    873,
+    585,
+    983
+   ],
+   "text": "räkning för mångeln",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    123,
+    1016,
+    591,
+    1134
+   ],
+   "text": "Tobakshandl",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    1077,
+    562,
+    1184
+   ],
+   "text": "Änkan Gr:",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    1154,
+    574,
+    1255
+   ],
+   "text": "Wigelia",
+   "conf": 0.963
+  }
+ ]
+}

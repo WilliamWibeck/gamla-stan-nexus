@@ -1,0 +1,696 @@
+{
+ "image": "R0002231_0189.jpg",
+ "width": 3000,
+ "height": 2405,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    585,
+    59,
+    997,
+    142
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    693,
+    124,
+    809,
+    183
+   ],
+   "text": "stora",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    126,
+    715,
+    235
+   ],
+   "text": "hela qwäln.",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    722,
+    140,
+    1389,
+    248
+   ],
+   "text": "Lögen. Geck hem rätt",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    220,
+    1371,
+    325
+   ],
+   "text": "trött, ty kostade på — Mins ej hvar",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    291,
+    1372,
+    398
+   ],
+   "text": "grefwen tog wägen — Han tyktes",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    372,
+    1386,
+    474
+   ],
+   "text": "mig rätt glader öfwer at det in¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    452,
+    1399,
+    565
+   ],
+   "text": "tet blef utaf. Jag mins ej hwar",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    521,
+    1400,
+    631
+   ],
+   "text": "eller när wi räktes sedan, men",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    600,
+    1398,
+    729
+   ],
+   "text": "jag sade, at där duger intet, jag",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    667,
+    1413,
+    784
+   ],
+   "text": "skall gå på Dramatiska Parterin, sade",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    752,
+    1389,
+    876
+   ],
+   "text": "jag åt Gr: Ribbing, och försöka om",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    840,
+    1327,
+    945
+   ],
+   "text": "där är möyeligt, war allena",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    919,
+    1352,
+    1033
+   ],
+   "text": "men dugde intet, hwilket jag",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    992,
+    1364,
+    1100
+   ],
+   "text": "sade dan efter på gatan åt Gr:",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1059,
+    1348,
+    1175
+   ],
+   "text": "Ribbing, masquerade blir det bästa",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1129,
+    1369,
+    1252
+   ],
+   "text": "sade jag. Emot all förmodan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1229,
+    1418,
+    1354
+   ],
+   "text": "blef anslag till Masquerad, Forsdag",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1306,
+    1417,
+    1427
+   ],
+   "text": "för Riksdans början, då jag sök¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1379,
+    1391,
+    1496
+   ],
+   "text": "te Gr: Ribbing genast, sade honom",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1462,
+    1393,
+    1569
+   ],
+   "text": "at det blir masquerade, vet andra",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1544,
+    1390,
+    1649
+   ],
+   "text": "skall skje i qväll. Får si om det",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1625,
+    1405,
+    1743
+   ],
+   "text": "skjer i qvitt sade Grefwen, hafalt",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1695,
+    1398,
+    1810
+   ],
+   "text": "i ordning, men jag will ej wetat",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1781,
+    1399,
+    1897
+   ],
+   "text": "så at i fall jag blir fast, jag in¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1844,
+    1407,
+    1973
+   ],
+   "text": "tet känner något. Grefven går",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1927,
+    1337,
+    2043
+   ],
+   "text": "wäl dit? Det gjör jag swartes.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    2009,
+    1442,
+    2135
+   ],
+   "text": "dag gjeck allena, men fant ej Gref¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    2088,
+    1382,
+    2210
+   ],
+   "text": "wen ej eller fant jag tillfälle,",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1866,
+    55,
+    2305,
+    153
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    134,
+    2657,
+    261
+   ],
+   "text": "ty war ej mycket folk. Jag gjeck",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    214,
+    2710,
+    331
+   ],
+   "text": "mißnögd derifrån, dels för at in¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    299,
+    2712,
+    411
+   ],
+   "text": "gen wille hjelpa till, dels öfwer",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    376,
+    2698,
+    475
+   ],
+   "text": "at den olyckeliga gjärningen ej",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    461,
+    2667,
+    565
+   ],
+   "text": "skjedde, efter jag låfwat wist at",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    520,
+    2702,
+    636
+   ],
+   "text": "skje skulle. Dagarne för denna",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    609,
+    2701,
+    714
+   ],
+   "text": "masquerade bad jag Gr: Horn kom¬",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    675,
+    2702,
+    795
+   ],
+   "text": "ma till Gefle men war omöy¬",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    757,
+    2715,
+    871
+   ],
+   "text": "ligit förmåen dertill, det svar¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    833,
+    2710,
+    936
+   ],
+   "text": "tes är intet wärdt, ty emore ut¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    919,
+    2722,
+    1016
+   ],
+   "text": "rättas alldrig något, men Masque¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    983,
+    2724,
+    1101
+   ],
+   "text": "radsdan war han ej i Stan, och sen",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1060,
+    2707,
+    1175
+   ],
+   "text": "råktes intet förr än efter Riks¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1128,
+    2689,
+    1250
+   ],
+   "text": "dan. För till Gefle, ej i annan afsigt",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1218,
+    2676,
+    1310
+   ],
+   "text": "än at wara med och si huru där",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1292,
+    2683,
+    1401
+   ],
+   "text": "skulle gå till, ty togs sådane hårda",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1366,
+    2683,
+    1468
+   ],
+   "text": "steg dertill, så at jag tänkte, skall",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1461,
+    2704,
+    1550
+   ],
+   "text": "wålld skje, skall jag gjöra hwad jag",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1537,
+    2701,
+    1643
+   ],
+   "text": "kan at förswara oss; Råkte Gr:",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1604,
+    2706,
+    1712
+   ],
+   "text": "Ribbing där, men tänkte ej på nå¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1694,
+    2692,
+    1807
+   ],
+   "text": "got i början. Den fann jag et till¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1771,
+    2715,
+    1876
+   ],
+   "text": "fälle, at passa på, då han midags¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1854,
+    2713,
+    1957
+   ],
+   "text": "stund war ute och gjeck, hwilket",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1930,
+    2716,
+    2047
+   ],
+   "text": "jag berättade Gr: Ribbing.- Swarte,",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    2012,
+    2709,
+    2141
+   ],
+   "text": "det är wäl bra, war barna försig¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    2101,
+    2687,
+    2215
+   ],
+   "text": "tig, eller huru det föll sig, kan ej",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2757,
+    128,
+    2823,
+    202
+   ],
+   "text": "10",
+   "conf": 0.859
+  }
+ ]
+}

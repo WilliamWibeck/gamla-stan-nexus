@@ -1,0 +1,150 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  12,
+  22,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Skrädd: Hust:",
+    "head_name": "Cath: Redin.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21,
+       1,
+       2,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "Spisgr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 10,
+   "answer": {
+    "head_title": "Stämpelmäst.",
+    "head_name": "And: Holmerus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 21,
+   "answer": {
+    "head_title": "Stånd Drabanten",
+    "head_name": "Er: Lundgren",
+    "head_sex": null,
+    "head_age": 45,
+    "widow": false,
+    "people": [
+     {
+      "role": "faster",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: Dubbelsenstl:",
+     "8: mk. do",
+     "2 mindre do"
+    ],
+    "rent": "Rsdr 111: 5: 4."
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 29,
+   "answer": {
+    "head_title": "Skrädd: Mr",
+    "head_name": "Jon Lindberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "2"
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 31,
+   "answer": {
+    "head_title": "Språkmäst.",
+    "head_name": "Silvester Parpationi",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  12,
+  22,
+  30
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  9,
+  19,
+  24,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "Tracteurs",
+    "head_name": "Dahling",
+    "head_sex": null,
+    "head_age": 43,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": [
+       1,
+       3,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Rdr 105: 26: 8.",
+     "12: dubl: fenstl.",
+     "g: en kl do"
+    ],
+    "rent": "105: 26: 8."
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 18,
+   "answer": {
+    "head_title": "Victualis handl:",
+    "head_name": "Hust. N. O: Bolin",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "SS",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Joh: Fr: Hylphers",
+      "count": 1,
+      "ages": [
+       9,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Band Fabriqn",
+     "2. pinspakense"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 23,
+   "answer": {
+    "head_title": "Hof Laquagen",
+    "head_name": "Fr: Söderman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 27,
+   "answer": {
+    "head_title": "SjömansHust.",
+    "head_name": "Lisa Öfverlund",
+    "head_sex": null,
+    "head_age": 49,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 33,
+   "answer": {
+    "head_title": "Kammardreng",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh. Sander",
+      "count": 1,
+      "ages": [
+       20,
+       1,
+       26
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "de",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "i Kron. Goll:",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "53"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  19,
+  24,
+  28
+ ]
+}

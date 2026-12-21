@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0112_t2.jpg",
+ "width": 903,
+ "height": 1298,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    0,
+    622,
+    18
+   ],
+   "text": "",
+   "conf": 0.169
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    1,
+    636,
+    123
+   ],
+   "text": "3 pigor",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    86,
+    649,
+    188
+   ],
+   "text": "17. dubl fenst.",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    157,
+    597,
+    281
+   ],
+   "text": "2 enkla do",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    358,
+    631,
+    497
+   ],
+   "text": "Coupvaerdie",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    461,
+    638,
+    569
+   ],
+   "text": "Skepp: Ands",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    522,
+    604,
+    634
+   ],
+   "text": "Fächs",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    594,
+    646,
+    703
+   ],
+   "text": "1. Sr uhr.",
+   "conf": 0.909
+  }
+ ]
+}

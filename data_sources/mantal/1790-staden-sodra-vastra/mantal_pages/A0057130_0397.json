@@ -1,0 +1,119 @@
+{
+ "version": 2,
+ "n_lines": 11,
+ "model_heads": [
+  2,
+  4,
+  7,
+  9,
+  10
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Kladståndet",
+    "head_name": "No 20 Un¬stran Dahlsson",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Un¬stran Dahlsson",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 6,
+   "answer": {
+    "head_title": "Rotmäst:",
+    "head_name": "Hug",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "p:",
+      "name": "Lusti",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "p:o",
+      "name": "38. Kgr Kusker",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 8,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "betzent",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 11,
+   "answer": {
+    "head_title": "Coopo.",
+    "head_name": "Hellma",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Spisquarteret No 116."
+    ],
+    "rent": "445"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  7,
+  9
+ ]
+}

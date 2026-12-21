@@ -1,0 +1,159 @@
+{
+ "version": 2,
+ "n_lines": 24,
+ "model_heads": [
+  3,
+  9,
+  19,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Öfwer Landt Rabbi",
+    "head_name": "Levin Hirsch Levi",
+    "head_sex": null,
+    "head_age": 52,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hust.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "den Jacob",
+      "count": 1,
+      "ages": [
+       26,
+       26,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 do 1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 18,
+   "answer": {
+    "head_title": "Skrädd: Mr",
+    "head_name": "Lars Lindgren",
+    "head_sex": "m",
+    "head_age": 60,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Jac: Norberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "H: G: Starck",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": "259."
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 21,
+   "answer": {
+    "head_title": "Gs Solds",
+    "head_name": "Änkan",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Hust.",
+      "name": "Bn Sta Lagerqvist",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 24,
+   "answer": {
+    "head_title": "Lov: Ulr: Hegg",
+    "head_name": "Löv Ulrik Hegg",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "som",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Ribkens",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Wehning",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Bod",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  19,
+  22
+ ]
+}

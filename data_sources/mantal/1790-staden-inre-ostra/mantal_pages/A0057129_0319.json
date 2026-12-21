@@ -1,0 +1,197 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  17,
+  22,
+  25,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 16,
+   "answer": {
+    "head_title": "Organisten",
+    "head_name": "Abr. Medelberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Er: Pit: Extra",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Cont.n skrifn i Anne",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Coll:",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "16 2/3 Rhs lön",
+     "1: silf. uhr",
+     "12: dubl: fembl.",
+     "16: mill do",
+     "årl Hyra",
+     "Rsdr 233: 16.",
+     "weckoherne upgifwes",
+     "i Ol: Cancell"
+    ],
+    "rent": "233: 16."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 21,
+   "answer": {
+    "head_title": "Tull Wacktmäst",
+    "head_name": "Carl Hultberg",
+    "head_sex": null,
+    "head_age": 67,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       56
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "An: Lille",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 24,
+   "answer": {
+    "head_title": "Kramhandl:",
+    "head_name": "Mag: Thelin.",
+    "head_sex": null,
+    "head_age": 8,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [
+     "silf."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 26,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Cath:a Björckman",
+    "head_sex": "f",
+    "head_age": 31,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 34,
+   "answer": {
+    "head_title": "Anno 1 Hall Skomak: v",
+    "head_name": "Carl Fr: Westerberg",
+    "head_sex": null,
+    "head_age": 42,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18
+      ]
+     }
+    ],
+    "items": [
+     "E: Häradshöfd:",
+     "Stuukl: An: Ma",
+     "Trägård"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  17,
+  22,
+  25,
+  27
+ ]
+}

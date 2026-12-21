@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0352_t3.jpg",
+ "width": 925,
+ "height": 1114,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    1,
+    659,
+    114
+   ],
+   "text": "Skrädd. Ansäls",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    11,
+    202,
+    169
+   ],
+   "text": "1413.",
+   "conf": 0.729
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    83,
+    649,
+    189
+   ],
+   "text": "änk: Cathr",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    147,
+    627,
+    239
+   ],
+   "text": "Nyberg",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    195,
+    663,
+    301
+   ],
+   "text": "1: Sn 1. do",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    93,
+    320,
+    661,
+    455
+   ],
+   "text": "Anno 1414 Stads Besökare",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    407,
+    664,
+    515
+   ],
+   "text": "Bernh: Bergström",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    465,
+    656,
+    564
+   ],
+   "text": "Hust.",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    528,
+    657,
+    633
+   ],
+   "text": "3 Söner",
+   "conf": 0.854
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0201_t1.jpg",
+ "width": 900,
+ "height": 1209,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    347,
+    623,
+    454
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    397,
+    606,
+    540
+   ],
+   "text": "Språkmäst.",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    487,
+    605,
+    617
+   ],
+   "text": "ank. Mr Ge¬",
+   "conf": 0.666
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    563,
+    598,
+    648
+   ],
+   "text": "Stenmetz",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    620,
+    594,
+    723
+   ],
+   "text": "1: Sn 1dr:",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    707,
+    577,
+    799
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    758,
+    546,
+    877
+   ],
+   "text": "Actuarien",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    845,
+    609,
+    929
+   ],
+   "text": "Registratoren",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    893,
+    618,
+    1016
+   ],
+   "text": "i HofRätten",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    954,
+    628,
+    1075
+   ],
+   "text": "Carl Ad: Lönbohm",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1026,
+    608,
+    1115
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    1082,
+    620,
+    1207
+   ],
+   "text": "med Cancellist två 100 Rs",
+   "conf": 0.841
+  }
+ ]
+}

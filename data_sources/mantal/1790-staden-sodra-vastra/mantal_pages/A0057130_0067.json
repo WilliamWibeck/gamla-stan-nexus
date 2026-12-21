@@ -1,0 +1,105 @@
+{
+ "version": 2,
+ "n_lines": 20,
+ "model_heads": [
+  8,
+  9,
+  10,
+  13,
+  17
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "enkel fenstl",
+     "3 mindre do",
+     "årlig hyra rD: 100"
+    ],
+    "rent": "100"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": "Victualie handl",
+    "head_name": "Änk. Sara",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Jerners Bod.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "Rs: 50"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Ljusberg bod.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "årl Hyra",
+     "Rdr 33: 16.",
+     "Viitualie hand"
+    ],
+    "rent": "33: 16."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Math: Hallström",
+    "head_name": "Math: Hallström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Rdr 66: 32"
+    ],
+    "rent": "66: 32"
+   }
+  }
+ ],
+ "heads": [
+  8,
+  10,
+  13,
+  17
+ ]
+}

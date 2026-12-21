@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0057_t2.jpg",
+ "width": 885,
+ "height": 1239,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    17,
+    613,
+    138
+   ],
+   "text": "Skrädd: Aphul",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    108,
+    588,
+    209
+   ],
+   "text": "Pot: Flygare",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    173,
+    598,
+    296
+   ],
+   "text": "hos Langman N: 126.",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    322,
+    612,
+    464
+   ],
+   "text": "Pigan Anna",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    394,
+    615,
+    496
+   ],
+   "text": "Björckström",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    466,
+    587,
+    564
+   ],
+   "text": "lär skrifwas på",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    499,
+    603,
+    609
+   ],
+   "text": "Rättet hos, Fru",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    584,
+    468,
+    657
+   ],
+   "text": "Norström.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    693,
+    622,
+    822
+   ],
+   "text": "Skrädd: Gesäl",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    783,
+    611,
+    898
+   ],
+   "text": "Joh: Widgren.",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    850,
+    627,
+    958
+   ],
+   "text": "hos Runqvist N: 127.",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    979,
+    618,
+    1096
+   ],
+   "text": "Do hos Hagsten",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1055,
+    452,
+    1129
+   ],
+   "text": "N: 128.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    1095,
+    633,
+    1213
+   ],
+   "text": "Mags Tidström",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1161,
+    613,
+    1237
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.906
+  }
+ ]
+}

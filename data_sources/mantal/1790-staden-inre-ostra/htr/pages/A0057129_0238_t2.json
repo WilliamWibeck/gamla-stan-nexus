@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0238_t2.jpg",
+ "width": 948,
+ "height": 1187,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    32,
+    691,
+    137
+   ],
+   "text": "Betjenten",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    109,
+    686,
+    211
+   ],
+   "text": "Abrah: Undgren",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    189,
+    683,
+    273
+   ],
+   "text": "hos Bonedisten N: 649.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    240,
+    687,
+    333
+   ],
+   "text": "för 10 2/3 ske dagspeng:",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    362,
+    686,
+    480
+   ],
+   "text": "Mundskjänks",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    435,
+    656,
+    549
+   ],
+   "text": "betjent: Pet:",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    508,
+    668,
+    604
+   ],
+   "text": "Alqvist",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    564,
+    682,
+    663
+   ],
+   "text": "Hust.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    620,
+    671,
+    749
+   ],
+   "text": "tjenstfl: Carolina",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    786,
+    688,
+    919
+   ],
+   "text": "Skomakare",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    880,
+    669,
+    1009
+   ],
+   "text": "Gesäl: Joh:",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    941,
+    682,
+    1038
+   ],
+   "text": "Fählström",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    1009,
+    669,
+    1106
+   ],
+   "text": "hos Romberg N: 664.",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    452,
+    1059,
+    677,
+    1137
+   ],
+   "text": "Hust.",
+   "conf": 0.825
+  }
+ ]
+}

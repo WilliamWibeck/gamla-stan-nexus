@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0175_t2.jpg",
+ "width": 1117,
+ "height": 1446,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    15,
+    589,
+    86
+   ],
+   "text": "21: mindre do",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    48,
+    605,
+    214
+   ],
+   "text": "2 Gesäl: Er:",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    121,
+    632,
+    206
+   ],
+   "text": "Ekholm",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    185,
+    620,
+    296
+   ],
+   "text": "B: Berggren",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    241,
+    628,
+    369
+   ],
+   "text": "7: dreng: Lars",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    326,
+    629,
+    427
+   ],
+   "text": "Söderberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    398,
+    599,
+    494
+   ],
+   "text": "Jon: Ögren",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    445,
+    656,
+    543
+   ],
+   "text": "And: Söderström",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    519,
+    652,
+    594
+   ],
+   "text": "L: Hamarin",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    576,
+    662,
+    673
+   ],
+   "text": "Pet: Brandström",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    651,
+    650,
+    745
+   ],
+   "text": "Jon: Söderberg",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    716,
+    654,
+    826
+   ],
+   "text": "Carl Löfgren",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    913,
+    652,
+    1066
+   ],
+   "text": "Sockerbruks",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    1024,
+    634,
+    1139
+   ],
+   "text": "Mäst. Hans",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    1086,
+    652,
+    1194
+   ],
+   "text": "Flodecrantz",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    1162,
+    635,
+    1235
+   ],
+   "text": "1. Sr 11 st",
+   "conf": 0.559
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1210,
+    625,
+    1309
+   ],
+   "text": "Fosterdt",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    1258,
+    646,
+    1390
+   ],
+   "text": "Jungfru Gra",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1329,
+    621,
+    1422
+   ],
+   "text": "Öberg",
+   "conf": 0.996
+  }
+ ]
+}

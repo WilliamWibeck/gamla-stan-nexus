@@ -1,0 +1,171 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  4,
+  14
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Kopparskurerskan",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Slottet Ma",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 12,
+   "answer": {
+    "head_title": "Gr. Fellbom",
+    "head_name": "Gr. Fellbom",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Joh: Sundman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Häst.",
+     "son."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 34,
+   "answer": {
+    "head_title": "Hofslag",
+    "head_name": "Anko",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ulr: Ruselack",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: C: Ruslack",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Carl Sjöberg",
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Albr. Flodin",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "H Gabrin Jan Lund",
+      "count": 1,
+      "ages": [
+       9,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "ström",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Lars Jönsson",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Gust: Kydenius",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1: Sr uhr",
+     "1: Sr uhr",
+     "1: Sr uhr",
+     "16: dubl. fenstl.",
+     "8: enkla do"
+    ],
+    "rent": "125"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  14
+ ]
+}

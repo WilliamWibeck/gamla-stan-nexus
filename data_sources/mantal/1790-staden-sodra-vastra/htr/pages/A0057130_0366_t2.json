@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0366_t2.jpg",
+ "width": 887,
+ "height": 1080,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    5,
+    629,
+    144
+   ],
+   "text": "Pigan An: St:",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    91,
+    666,
+    183
+   ],
+   "text": "Wahlman",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    109,
+    203,
+    632,
+    338
+   ],
+   "text": "90 Do Sta Ma",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    292,
+    663,
+    377
+   ],
+   "text": "Stenman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    112,
+    394,
+    649,
+    545
+   ],
+   "text": "91 Do Hedv. Lotta",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    473,
+    582,
+    587
+   ],
+   "text": "Skog",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    123,
+    620,
+    648,
+    770
+   ],
+   "text": "92 Madm. Lotta",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    726,
+    629,
+    805
+   ],
+   "text": "Näsman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    777,
+    633,
+    870
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    840,
+    637,
+    962
+   ],
+   "text": "Jungfru Ule¬",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    903,
+    626,
+    1001
+   ],
+   "text": "Möller",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    981,
+    644,
+    1058
+   ],
+   "text": "2: pegort",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    1034,
+    640,
+    1058
+   ],
+   "text": "Protocoll",
+   "conf": 0.565
+  }
+ ]
+}

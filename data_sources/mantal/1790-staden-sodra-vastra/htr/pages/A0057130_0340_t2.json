@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0340_t2.jpg",
+ "width": 890,
+ "height": 854,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    4,
+    634,
+    62
+   ],
+   "text": "naden mitt emot",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    31,
+    636,
+    100
+   ],
+   "text": "uti qvart: Tvitona.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    79,
+    637,
+    185
+   ],
+   "text": "56: dubl: fenst.",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    157,
+    589,
+    268
+   ],
+   "text": "24: enk. do",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    312,
+    629,
+    465
+   ],
+   "text": "Kutsk Hust.",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    433,
+    594,
+    542
+   ],
+   "text": "Kullberg",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    595,
+    610,
+    710
+   ],
+   "text": "Drengen Ad:",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    682,
+    640,
+    752
+   ],
+   "text": "Ryman",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    725,
+    637,
+    814
+   ],
+   "text": "hust:",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    541,
+    779,
+    628,
+    827
+   ],
+   "text": "de",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    793,
+    633,
+    827
+   ],
+   "text": "15",
+   "conf": 0.334
+  }
+ ]
+}

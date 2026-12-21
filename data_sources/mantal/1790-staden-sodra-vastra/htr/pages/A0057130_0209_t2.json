@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0209_t2.jpg",
+ "width": 904,
+ "height": 1237,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    12,
+    583,
+    112
+   ],
+   "text": "Språkmäst:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    71,
+    641,
+    161
+   ],
+   "text": "Cierre Paulij",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    138,
+    641,
+    269
+   ],
+   "text": "Hust.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    213,
+    653,
+    340
+   ],
+   "text": "2 dr 1 drs",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    318,
+    641,
+    417
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    435,
+    650,
+    557
+   ],
+   "text": "42 v: Corp: och Ryttmäst",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    519,
+    649,
+    628
+   ],
+   "text": "vid Corpsa. N. Hindr.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    582,
+    642,
+    682
+   ],
+   "text": "Åketseldt",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    649,
+    640,
+    743
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    724,
+    630,
+    797
+   ],
+   "text": "frun",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    766,
+    644,
+    849
+   ],
+   "text": "1: gd resa",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    803,
+    645,
+    914
+   ],
+   "text": "Modren Fabriq",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    878,
+    641,
+    976
+   ],
+   "text": "änk. Åkerfeldt",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    952,
+    630,
+    1050
+   ],
+   "text": "1. gd uhr",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    1005,
+    648,
+    1145
+   ],
+   "text": "Maden Reuter¬",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    1092,
+    628,
+    1167
+   ],
+   "text": "husen",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    1158,
+    643,
+    1227
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  }
+ ]
+}

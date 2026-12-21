@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0386_t3.jpg",
+ "width": 867,
+ "height": 1251,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    4,
+    610,
+    136
+   ],
+   "text": "Handelsmans",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    84,
+    618,
+    191
+   ],
+   "text": "änkt Hindrica",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    138,
+    588,
+    241
+   ],
+   "text": "Joh: Bök.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    213,
+    593,
+    356
+   ],
+   "text": "Systren Hedv: L:",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    291,
+    595,
+    377
+   ],
+   "text": "Bergner",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    343,
+    610,
+    458
+   ],
+   "text": "arl. Hyra",
+   "conf": 0.665
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    432,
+    583,
+    537
+   ],
+   "text": "Rhr 66: 32.",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    502,
+    621,
+    607
+   ],
+   "text": "8 dulel: fenst.",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    578,
+    576,
+    668
+   ],
+   "text": "4 enkla do",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    632,
+    610,
+    735
+   ],
+   "text": "1: mund med sidan",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    697,
+    544,
+    777
+   ],
+   "text": "menblom.",
+   "conf": 0.81
+  }
+ ]
+}

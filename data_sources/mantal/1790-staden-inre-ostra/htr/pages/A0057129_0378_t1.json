@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0378_t1.jpg",
+ "width": 840,
+ "height": 1147,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    356,
+    583,
+    454
+   ],
+   "text": "Transport",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    376,
+    353,
+    487
+   ],
+   "text": "N. 941.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    425,
+    571,
+    555
+   ],
+   "text": "Grob Handl",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    524,
+    551,
+    633
+   ],
+   "text": "P: P: Alm",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    583,
+    561,
+    687
+   ],
+   "text": "1. gulduhr",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    648,
+    570,
+    755
+   ],
+   "text": "Hust:",
+   "conf": 0.774
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    711,
+    584,
+    831
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    776,
+    527,
+    861
+   ],
+   "text": "son",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    820,
+    573,
+    892
+   ],
+   "text": "dete",
+   "conf": 0.614
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    112,
+    865,
+    599,
+    999
+   ],
+   "text": "Swägerskan Lotta",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    953,
+    565,
+    1052
+   ],
+   "text": "Söderberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    123,
+    1015,
+    576,
+    1130
+   ],
+   "text": "Dreng: Pet Wi¬",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    1086,
+    543,
+    1145
+   ],
+   "text": "berg",
+   "conf": 0.979
+  }
+ ]
+}

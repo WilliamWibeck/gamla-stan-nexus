@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0208_t3.jpg",
+ "width": 886,
+ "height": 1322,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    12,
+    388,
+    92
+   ],
+   "text": "dreng:",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    11,
+    593,
+    94
+   ],
+   "text": "dreng: Sr",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    39,
+    677,
+    138
+   ],
+   "text": "Holmqvist",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    113,
+    653,
+    208
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    235,
+    640,
+    360
+   ],
+   "text": "dreng: And:",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    326,
+    675,
+    427
+   ],
+   "text": "Sjöholm",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    402,
+    641,
+    501
+   ],
+   "text": "ps Ryttmäst: Silfver¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    456,
+    538,
+    536
+   ],
+   "text": "schöld.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    572,
+    670,
+    675
+   ],
+   "text": "För detta Annicat",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    652,
+    612,
+    745
+   ],
+   "text": "Capitaine C: G:",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    714,
+    637,
+    813
+   ],
+   "text": "Hjulhammar¬",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    764,
+    633,
+    859
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    828,
+    650,
+    905
+   ],
+   "text": "frun",
+   "conf": 0.91
+  }
+ ]
+}

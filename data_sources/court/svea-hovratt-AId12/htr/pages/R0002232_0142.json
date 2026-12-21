@@ -1,0 +1,636 @@
+{
+ "image": "R0002232_0142.jpg",
+ "width": 3000,
+ "height": 2387,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    713,
+    91,
+    1052,
+    196
+   ],
+   "text": "Den 21 April",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    147,
+    1394,
+    263
+   ],
+   "text": "widare yttrande och anmärkning giöra.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    222,
+    1355,
+    351
+   ],
+   "text": "Herr Baron och GeneralMajoren swarade,",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    307,
+    1362,
+    443
+   ],
+   "text": "at han kunde bewisa alt hwad han",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    395,
+    1392,
+    539
+   ],
+   "text": "sagt, och efter som Herr. Baron och General¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    471,
+    1373,
+    610
+   ],
+   "text": "Majoren wore misttänkt för medwe¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    566,
+    1389,
+    697
+   ],
+   "text": "tenhet uti Konungamordet och därmed",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    653,
+    1365,
+    780
+   ],
+   "text": "åsyftade Regementsförändring; Så hade",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    735,
+    484,
+    802
+   ],
+   "text": "welat",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    736,
+    1344,
+    882
+   ],
+   "text": "han fullkomligen welat ådagalägga",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    794,
+    412,
+    875
+   ],
+   "text": "han",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    838,
+    1352,
+    957
+   ],
+   "text": "sin oskuld och huru ogrundade de emot",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    917,
+    1255,
+    1041
+   ],
+   "text": "honom fattade mißtankar woro.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1003,
+    1338,
+    1140
+   ],
+   "text": "Kong. HofRätten giorde Herr Baron",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1092,
+    1374,
+    1220
+   ],
+   "text": "och General Majoren nu som förut flere",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1169,
+    1380,
+    1305
+   ],
+   "text": "alfwarsamma föreställningar at up¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1262,
+    1316,
+    1383
+   ],
+   "text": "ricktigt och utan omswep bekänna",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1346,
+    1374,
+    1476
+   ],
+   "text": "hwad han i hänseende till förewarande",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1424,
+    1373,
+    1546
+   ],
+   "text": "mål kunde hafwa sig kunnigt; Men",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1500,
+    1359,
+    1650
+   ],
+   "text": "Herr Baron och General Majoren förblef",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1593,
+    1332,
+    1719
+   ],
+   "text": "därwid, at han sagt sanning och wiste",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1666,
+    1344,
+    1790
+   ],
+   "text": "icke mer at berätta; Hwarwid Herr",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    1754,
+    1370,
+    1875
+   ],
+   "text": "Baron och General Majoren likwäl erin¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1837,
+    1351,
+    1958
+   ],
+   "text": "rade, at Öfwerste Lieutenanten Liljehorn",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1915,
+    1325,
+    2049
+   ],
+   "text": "uti sin afgifne bekännelse yttrat,",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1992,
+    1354,
+    2123
+   ],
+   "text": "det Herr Baron och GeneralMajoren, vid",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    2071,
+    1364,
+    2219
+   ],
+   "text": "afresan till Riksdagen i Gefle, recom¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    2159,
+    1345,
+    2271
+   ],
+   "text": "menderat hos honom, at bibehålla",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2017,
+    120,
+    2362,
+    176
+   ],
+   "text": "Den 21 April.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1555,
+    129,
+    2689,
+    275
+   ],
+   "text": "lugnet i Staden, hwilket nogsamt skulle",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1581,
+    216,
+    2666,
+    355
+   ],
+   "text": "bewisa Herr Baron och General Majorens",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1590,
+    296,
+    2673,
+    437
+   ],
+   "text": "fredliga tänkesätt at han icke wore",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1588,
+    396,
+    2718,
+    530
+   ],
+   "text": "uprorsstiftare; I anseende hwartill Herr",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1585,
+    478,
+    2688,
+    610
+   ],
+   "text": "Baron och GeneralMajoren anhöll, det Öf¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    568,
+    2705,
+    709
+   ],
+   "text": "werste Lieutenanten Lilljehorn måtte här¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1586,
+    659,
+    2711,
+    794
+   ],
+   "text": "öfwer höras, eller ock hans bekännelse",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    754,
+    2681,
+    894
+   ],
+   "text": "noga examineras, på det däraf måtte",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    852,
+    2675,
+    965
+   ],
+   "text": "inhämtas, at Herr Baron och General¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    935,
+    2707,
+    1058
+   ],
+   "text": "Majoren ej tänkt på någon Revolution.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1018,
+    2698,
+    1156
+   ],
+   "text": "Men då Kong. HofRätten i anledning",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    1106,
+    2675,
+    1245
+   ],
+   "text": "häraf tillsporde Herr Baron och Gene¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1600,
+    1190,
+    2716,
+    1353
+   ],
+   "text": "ral Majoren, om han erkände sig haf¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    1297,
+    2695,
+    1435
+   ],
+   "text": "wa wid afresan till Riksdagen re¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1592,
+    1387,
+    2709,
+    1517
+   ],
+   "text": "commenderat Öfwerste Lieutenanten Lill¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    1471,
+    2690,
+    1622
+   ],
+   "text": "jehorn lugnets bibehållande här i Sta¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    1578,
+    2690,
+    1720
+   ],
+   "text": "den, förklarade Herr Baron och General¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    1666,
+    2669,
+    1796
+   ],
+   "text": "Majoren, efter något besinnande, det",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    1772,
+    2671,
+    1903
+   ],
+   "text": "han till Öfwerste Lieutenanten Lilljo¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    1859,
+    2716,
+    1987
+   ],
+   "text": "horn ej haft en sådan utlåtelse, utan",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1590,
+    1952,
+    2670,
+    2091
+   ],
+   "text": "wore den aldeles osann. Herr Baron",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    2032,
+    2675,
+    2170
+   ],
+   "text": "och General Majoren erinrades, huru han",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    2128,
+    2663,
+    2231
+   ],
+   "text": "ej rimeligen kunde åberopa till sit",
+   "conf": 0.969
+  }
+ ]
+}

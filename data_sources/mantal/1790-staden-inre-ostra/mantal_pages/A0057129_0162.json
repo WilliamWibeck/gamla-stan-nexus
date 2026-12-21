@@ -1,0 +1,225 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  3,
+  9,
+  12,
+  15,
+  23,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "ungjutnan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Jac: Lemon",
+    "head_name": "Jac: Lemon",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Ol: Sand",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "borg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Soldat",
+    "head_name": "Ar Ma Grubb",
+    "head_sex": "m",
+    "head_age": 65,
+    "widow": true,
+    "people": [
+     {
+      "role": "änka",
+      "name": "WacktKarlen",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": null,
+    "head_name": "Joh: Almgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25,
+       25,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 22,
+   "answer": {
+    "head_title": "Skeppare",
+    "head_name": "A.a Ma Holmström",
+    "head_sex": null,
+    "head_age": 33,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Hållet Springe:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "man skrift i Gamla Carleby",
+     "Sprutlagare"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Änk.",
+    "head_name": "Anna Kihlström",
+    "head_sex": "f",
+    "head_age": 59,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "St: Gr",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "St: Gr",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "håller Spisqwarten"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 29,
+   "answer": {
+    "head_title": "Rättare",
+    "head_name": "Cath: Hamarin",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  12,
+  15,
+  23,
+  28
+ ]
+}

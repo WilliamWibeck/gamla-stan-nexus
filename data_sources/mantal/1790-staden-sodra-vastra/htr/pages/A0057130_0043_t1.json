@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0043_t1.jpg",
+ "width": 889,
+ "height": 1217,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    343,
+    636,
+    458
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    38,
+    421,
+    639,
+    570
+   ],
+   "text": "154 Groshandl.n",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    111,
+    506,
+    657,
+    627
+   ],
+   "text": "Joh: Wm Bölckow",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    574,
+    601,
+    657
+   ],
+   "text": "1: Sr uhr.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    628,
+    622,
+    725
+   ],
+   "text": "Gust.",
+   "conf": 0.728
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    679,
+    611,
+    774
+   ],
+   "text": "1de",
+   "conf": 0.71
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    730,
+    381,
+    822
+   ],
+   "text": "8",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    778,
+    656,
+    881
+   ],
+   "text": "Compagnonen Carl",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    847,
+    563,
+    930
+   ],
+   "text": "M: Höök¬",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    893,
+    619,
+    982
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    948,
+    653,
+    1042
+   ],
+   "text": "Cont: betjenten",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    1012,
+    630,
+    1135
+   ],
+   "text": "Joh: Gott: Dettlof",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1070,
+    626,
+    1163
+   ],
+   "text": "Lexean",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1125,
+    635,
+    1214
+   ],
+   "text": "2 pigor",
+   "conf": 0.912
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0344_t1.jpg",
+ "width": 871,
+ "height": 1095,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    347,
+    643,
+    439
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    411,
+    627,
+    536
+   ],
+   "text": "217 Boktryckare",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    494,
+    631,
+    606
+   ],
+   "text": "Gesäl: Johan",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    553,
+    582,
+    654
+   ],
+   "text": "Brodin",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    613,
+    615,
+    698
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    661,
+    629,
+    767
+   ],
+   "text": "Hust.",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    733,
+    621,
+    812
+   ],
+   "text": "som",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    785,
+    630,
+    873
+   ],
+   "text": "dotter",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    840,
+    528,
+    916
+   ],
+   "text": "do",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    902,
+    619,
+    988
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    943,
+    592,
+    1071
+   ],
+   "text": "för Pfeiftu N: 775.",
+   "conf": 0.837
+  }
+ ]
+}

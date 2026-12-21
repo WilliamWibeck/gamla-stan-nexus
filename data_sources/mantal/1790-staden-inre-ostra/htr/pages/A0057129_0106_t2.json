@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0106_t2.jpg",
+ "width": 950,
+ "height": 1239,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    39,
+    612,
+    188
+   ],
+   "text": "Kjörsnärs",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    147,
+    612,
+    266
+   ],
+   "text": "Ank. Gert: C:",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    234,
+    619,
+    326
+   ],
+   "text": "Cederman",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    297,
+    608,
+    398
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    410,
+    518,
+    484
+   ],
+   "text": "N: 268: 829.",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    458,
+    634,
+    572
+   ],
+   "text": "Masingsslag",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    543,
+    627,
+    623
+   ],
+   "text": "Elias Sandberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    598,
+    618,
+    690
+   ],
+   "text": "1: silf. åhr",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    658,
+    622,
+    759
+   ],
+   "text": "Hust.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    693,
+    615,
+    819
+   ],
+   "text": "1: Son 3 dels",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    799,
+    622,
+    951
+   ],
+   "text": "unl: hyra Rp: 80",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    887,
+    608,
+    1029
+   ],
+   "text": "8: dubC: fenstl",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    983,
+    559,
+    1077
+   ],
+   "text": "5: mk. do",
+   "conf": 0.738
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    1039,
+    625,
+    1188
+   ],
+   "text": "Appä. Joh. Gal¬",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1123,
+    547,
+    1207
+   ],
+   "text": "lander",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1177,
+    624,
+    1237
+   ],
+   "text": "1: Metall utan",
+   "conf": 0.813
+  }
+ ]
+}

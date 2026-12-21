@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0018_t3.jpg",
+ "width": 947,
+ "height": 972,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    7,
+    673,
+    115
+   ],
+   "text": "Continistern Lars",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    88,
+    681,
+    159
+   ],
+   "text": "Lindström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    144,
+    679,
+    211
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    194,
+    683,
+    278
+   ],
+   "text": "Frun",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    243,
+    685,
+    320
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    501,
+    285,
+    675,
+    356
+   ],
+   "text": "1 dr",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    304,
+    703,
+    425
+   ],
+   "text": "Lön af Kyrkan Rp 38: 128",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    395,
+    484,
+    492
+   ],
+   "text": "70 Dr Spt",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    446,
+    691,
+    572
+   ],
+   "text": "poskpg.r 111: 5: 4",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    484,
+    527,
+    681,
+    628
+   ],
+   "text": "2 piga",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    598,
+    650,
+    714
+   ],
+   "text": "Andjuncten Joh:",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    685,
+    675,
+    765
+   ],
+   "text": "Melius",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    711,
+    628,
+    819
+   ],
+   "text": "5 dubbla fönster",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    794,
+    468,
+    895
+   ],
+   "text": "4 Enkla",
+   "conf": 0.91
+  }
+ ]
+}

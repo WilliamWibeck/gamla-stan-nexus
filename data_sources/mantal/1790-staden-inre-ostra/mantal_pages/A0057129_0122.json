@@ -1,0 +1,248 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  4,
+  8,
+  12,
+  18,
+  23,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Notarien",
+    "head_name": "wid Controll wärk",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 7,
+   "answer": {
+    "head_title": "J: Leyonmark",
+    "head_name": "J: Leyonmark",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "do",
+      "name": null,
+      "count": 7,
+      "ages": [
+       25,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "silf."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "änkanst",
+    "head_name": "Bergman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       22,
+       4
+      ]
+     },
+     {
+      "role": "kammarskrifn",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 16,
+   "answer": {
+    "head_title": "Bailler",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "guldehr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: guldehr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 22,
+   "answer": {
+    "head_title": "Hof. Trompet:",
+    "head_name": "Joh: Diedr Ophoff",
+    "head_sex": null,
+    "head_age": 57,
+    "widow": false,
+    "people": [
+     {
+      "role": "petl.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       57
+      ]
+     },
+     {
+      "role": "tjustl",
+      "name": null,
+      "count": 1,
+      "ages": [
+       57
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       31
+      ]
+     },
+     {
+      "role": "Oecon: Intendentz",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "Joh: Fischerström",
+    "head_name": "Joh: Fischerström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 32,
+   "answer": {
+    "head_title": "handelsmans",
+    "head_name": "Hemans Anders",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lisa Greiff",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "borgare",
+      "name": "Apsals",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "man hos alderne",
+      "name": "Röhl",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  8,
+  12,
+  17,
+  23,
+  26
+ ]
+}

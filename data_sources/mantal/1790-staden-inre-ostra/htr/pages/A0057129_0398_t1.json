@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0398_t1.jpg",
+ "width": 931,
+ "height": 1205,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    363,
+    685,
+    471
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    424,
+    503,
+    498
+   ],
+   "text": "No 890.",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    442,
+    666,
+    563
+   ],
+   "text": "Peruque Mak.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    530,
+    695,
+    642
+   ],
+   "text": "Joh: Goth: Hal¬",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    613,
+    550,
+    725
+   ],
+   "text": "les Hus.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    662,
+    708,
+    798
+   ],
+   "text": "11. dublan för lufter",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    744,
+    642,
+    813
+   ],
+   "text": "2. enkla. Do",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    793,
+    593,
+    887
+   ],
+   "text": "Årlig hyra",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    825,
+    625,
+    933
+   ],
+   "text": "RD: 125.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    952,
+    683,
+    1076
+   ],
+   "text": "Coopv: Skeppn C: A",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1028,
+    579,
+    1099
+   ],
+   "text": "Fogel",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    1069,
+    633,
+    1143
+   ],
+   "text": "1 Sr uhr",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    470,
+    1102,
+    677,
+    1200
+   ],
+   "text": "hustru",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    584,
+    1154,
+    694,
+    1203
+   ],
+   "text": "1do",
+   "conf": 0.744
+  }
+ ]
+}

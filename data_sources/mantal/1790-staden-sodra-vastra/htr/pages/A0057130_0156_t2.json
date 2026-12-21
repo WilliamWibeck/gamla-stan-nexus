@@ -1,0 +1,288 @@
+{
+ "image": "A0057130_0156_t2.jpg",
+ "width": 1083,
+ "height": 1502,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    13,
+    664,
+    113
+   ],
+   "text": "Ext: Kammarskrif:",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    85,
+    665,
+    178
+   ],
+   "text": "J: A: Willberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    136,
+    646,
+    214
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    191,
+    657,
+    286
+   ],
+   "text": "Jungfru Soph:",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    236,
+    662,
+    320
+   ],
+   "text": "Norström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    295,
+    630,
+    399
+   ],
+   "text": "Laquayen Sv:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    353,
+    656,
+    430
+   ],
+   "text": "Tunnerdahl",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    405,
+    645,
+    472
+   ],
+   "text": "1: do uhr",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    437,
+    660,
+    569
+   ],
+   "text": "Kutsken Berg¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    525,
+    654,
+    584
+   ],
+   "text": "lund",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    567,
+    644,
+    647
+   ],
+   "text": "1: Sa uhr.",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    641,
+    637,
+    737
+   ],
+   "text": "Hagor",
+   "conf": 0.722
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    690,
+    638,
+    811
+   ],
+   "text": "2 rum med sedan",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    783,
+    559,
+    855
+   ],
+   "text": "menblen.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    809,
+    658,
+    922
+   ],
+   "text": "1: par wagns hä¬",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    891,
+    498,
+    991
+   ],
+   "text": "står.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    1030,
+    643,
+    1148
+   ],
+   "text": "Bokhållaren",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1120,
+    636,
+    1226
+   ],
+   "text": "Joh: Christiernin",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    1172,
+    642,
+    1261
+   ],
+   "text": "Haraldsson",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    1227,
+    636,
+    1308
+   ],
+   "text": "1: gd usa",
+   "conf": 0.7
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    1284,
+    646,
+    1372
+   ],
+   "text": "hust.",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1333,
+    649,
+    1421
+   ],
+   "text": "1: gd up.",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    1395,
+    651,
+    1485
+   ],
+   "text": "2 pigor",
+   "conf": 0.94
+  }
+ ]
+}

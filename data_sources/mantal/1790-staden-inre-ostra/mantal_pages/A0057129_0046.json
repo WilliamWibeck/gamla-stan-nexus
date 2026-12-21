@@ -1,0 +1,159 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  3,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 28,
+   "answer": {
+    "head_title": "Apothecaren",
+    "head_name": "P: Gillberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Candidater Joh: Edberg",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sjöström",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Pet: Er. Wålstrand",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Dav: Åberg",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Pet: Boman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       28,
+       1,
+       6
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "1: gulduhr.",
+     "1: do   [age: 1/2]",
+     "20: dub. fenst.",
+     "13: enk. do",
+     "1: arbets Häst¬",
+     "2: Candidater Joh:",
+     "Edberg",
+     "1: sist. uhr   [age: 24]",
+     "Sjöström   [age: 24]",
+     "1: silf. uhr.",
+     "3 Diciplar Hindr.",
+     "Molander",
+     "Pet: Er. Wålstrand   [age: 24]",
+     "Joh: Dav: Åberg   [age: 21]",
+     "dreng. Pet: Boman",
+     "3 pigor   [age: 28/1/6]"
+    ],
+    "rent": "100"
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 38,
+   "answer": {
+    "head_title": "HandelsBokhåll",
+    "head_name": "Fredr: Malmberg",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "Anditeuren",
+      "name": "Ehråt Joh: Sain:",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "Acteuren vid Sman",
+      "name": "Ahlgren",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "Städerskan",
+      "name": "Nora",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Cath: Penberg",
+      "name": "Cath: Penberg",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduse"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  29
+ ]
+}

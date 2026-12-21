@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0163_t3.jpg",
+ "width": 907,
+ "height": 1005,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    47,
+    675,
+    207
+   ],
+   "text": "52 Handels Commission",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    120,
+    647,
+    231
+   ],
+   "text": "Er: Humbla",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    183,
+    657,
+    300
+   ],
+   "text": "Städersk. Änke",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    248,
+    644,
+    354
+   ],
+   "text": "An: Jalck",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    379,
+    605,
+    535
+   ],
+   "text": "53 PastContoirs",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    485,
+    620,
+    620
+   ],
+   "text": "skrif: Ands",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    544,
+    614,
+    661
+   ],
+   "text": "Scherdin",
+   "conf": 0.97
+  }
+ ]
+}

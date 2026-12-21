@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0293_t1.jpg",
+ "width": 870,
+ "height": 1111,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    350,
+    632,
+    454
+   ],
+   "text": "Transport",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    120,
+    427,
+    611,
+    553
+   ],
+   "text": "Advocat: Fiscal:",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    496,
+    601,
+    627
+   ],
+   "text": "Bergström Hus",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    567,
+    629,
+    699
+   ],
+   "text": "C: Hyne Rs: 50.",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    626,
+    289,
+    732
+   ],
+   "text": "M.",
+   "conf": 0.571
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    671,
+    552,
+    748
+   ],
+   "text": "N: 750 til 753.",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    713,
+    618,
+    859
+   ],
+   "text": "Styrmans änkt",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    808,
+    656,
+    914
+   ],
+   "text": "Cath: Gyldan",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    869,
+    616,
+    980
+   ],
+   "text": "dotv: Cath: Lisa",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    938,
+    615,
+    1066
+   ],
+   "text": "årl: Hyra",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1019,
+    613,
+    1109
+   ],
+   "text": "Rßr 141: 32.",
+   "conf": 0.91
+  }
+ ]
+}

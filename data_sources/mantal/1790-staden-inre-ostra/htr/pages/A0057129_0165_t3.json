@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0165_t3.jpg",
+ "width": 881,
+ "height": 965,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    0,
+    645,
+    91
+   ],
+   "text": "Bodgesar",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    49,
+    670,
+    154
+   ],
+   "text": "And: Grundberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    104,
+    665,
+    213
+   ],
+   "text": "Jan P: Louseth",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    168,
+    643,
+    275
+   ],
+   "text": "Jan H: Heide",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    232,
+    684,
+    309
+   ],
+   "text": "Ol: Beckström",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    287,
+    674,
+    392
+   ],
+   "text": "Slägtingen Jungfru",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    350,
+    657,
+    442
+   ],
+   "text": "Sara Winberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    409,
+    673,
+    526
+   ],
+   "text": "4 pigort",
+   "conf": 0.891
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "image": "A0057129_0007_t2.jpg",
+ "width": 938,
+ "height": 1023,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    5,
+    500,
+    86
+   ],
+   "text": "3 dr St: Cath:",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    40,
+    558,
+    112
+   ],
+   "text": "An: Maria",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    90,
+    519,
+    168
+   ],
+   "text": "Br: Lisa",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    136,
+    637,
+    241
+   ],
+   "text": "arf: hyra Rs: 258: 16",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    197,
+    491,
+    285
+   ],
+   "text": "1/2 årsdo försörl:",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    223,
+    624,
+    293
+   ],
+   "text": "är i 33: 16.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    279,
+    623,
+    356
+   ],
+   "text": "Rdr 291: 32",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    329,
+    620,
+    429
+   ],
+   "text": "21: dub. samtl. hust:",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    399,
+    518,
+    475
+   ],
+   "text": "10: nek: do",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    445,
+    626,
+    529
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    505,
+    549,
+    569
+   ],
+   "text": "Meubler.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    554,
+    626,
+    648
+   ],
+   "text": "2: Bodbetjenter",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    604,
+    626,
+    698
+   ],
+   "text": "Joh: A: Littmark",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    662,
+    615,
+    741
+   ],
+   "text": "1: silt uhr",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    706,
+    615,
+    796
+   ],
+   "text": "dar: Lampa¬",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    762,
+    619,
+    845
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    796,
+    619,
+    908
+   ],
+   "text": "Kammarpigan",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    886,
+    627,
+    972
+   ],
+   "text": "Lun Mellberg",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    951,
+    631,
+    1012
+   ],
+   "text": "2 pigor",
+   "conf": 0.975
+  }
+ ]
+}

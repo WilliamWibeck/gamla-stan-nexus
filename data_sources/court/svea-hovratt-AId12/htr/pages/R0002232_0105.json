@@ -1,0 +1,852 @@
+{
+ "image": "R0002232_0105.jpg",
+ "width": 3000,
+ "height": 2405,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    610,
+    42,
+    1062,
+    165
+   ],
+   "text": "Den 20 April",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    157,
+    1293,
+    278
+   ],
+   "text": "gen derpå, eller den 16., och der för¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    224,
+    1276,
+    331
+   ],
+   "text": "blifwa öfwer Påsk Helgen, dock",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    295,
+    1284,
+    382
+   ],
+   "text": "utan at nämna ärendet eller",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    366,
+    1264,
+    448
+   ],
+   "text": "orsaken til denne resa; Men",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    422,
+    1313,
+    503
+   ],
+   "text": "då witnet Onsdagen efter olycks¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    482,
+    1299,
+    573
+   ],
+   "text": "händelsen, eller den 21. Martii, be¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    542,
+    1296,
+    644
+   ],
+   "text": "sökt Thure Stensson, för at erfa¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    608,
+    1290,
+    682
+   ],
+   "text": "ra, om han ännu rest, eller icke",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    680,
+    1277,
+    760
+   ],
+   "text": "hade han sagt sig blifwit hin¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    734,
+    1254,
+    836
+   ],
+   "text": "drad uti Riksgälds Contoiret",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    801,
+    1280,
+    899
+   ],
+   "text": "och dess utan icke fått skjuts;",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    868,
+    1269,
+    974
+   ],
+   "text": "Han hade då warit ängslig och",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    943,
+    1280,
+    1042
+   ],
+   "text": "nedh lagen, samt förmått sig",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1011,
+    1278,
+    1115
+   ],
+   "text": "wara sjuk, wäntat bud ifrån",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1092,
+    1281,
+    1194
+   ],
+   "text": "Landet och förundrat sig, at",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1157,
+    1289,
+    1266
+   ],
+   "text": "det ej redan ankommit; talt",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1228,
+    1291,
+    1317
+   ],
+   "text": "om et bref, som han wäntade",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1289,
+    1295,
+    1383
+   ],
+   "text": "med samma bud, dock utan at",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1105,
+    1348,
+    1199,
+    1398
+   ],
+   "text": "yttrat",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1367,
+    1134,
+    1457
+   ],
+   "text": "nämna ifrån hwem, samt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1152,
+    1374,
+    1284,
+    1444
+   ],
+   "text": "Fruk¬",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1443,
+    1284,
+    1531
+   ],
+   "text": "tan, det man ej skulle skrifwa nog",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1499,
+    1278,
+    1604
+   ],
+   "text": "warsamt i dessa farlige tider",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1558,
+    1288,
+    1663
+   ],
+   "text": "Och då witnet derwid erin¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1641,
+    1278,
+    1751
+   ],
+   "text": "rat at det wore ingenting",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1699,
+    1276,
+    1818
+   ],
+   "text": "endast det ej angingo denna",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1790,
+    1288,
+    1895
+   ],
+   "text": "ohyggeliga sak, som orden",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1860,
+    1283,
+    1966
+   ],
+   "text": "fallit, hade Thure Stensson der¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1938,
+    1273,
+    2047
+   ],
+   "text": "til swarat: Nej. Wid paß",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    2021,
+    1287,
+    2125
+   ],
+   "text": "klockan Nis, om aftonen af",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    2101,
+    1284,
+    2209
+   ],
+   "text": "sidstnämnde dag, hade Thure",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    183,
+    2651,
+    281
+   ],
+   "text": "Stenssons dräng kommit til witnet",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    260,
+    2608,
+    345
+   ],
+   "text": "med ett bref, deruti vitnet af",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    315,
+    2633,
+    404
+   ],
+   "text": "Thure Stensson anmodades, at af¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    378,
+    2650,
+    456
+   ],
+   "text": "lemna et inneslutit oförseg ladt",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    437,
+    2605,
+    526
+   ],
+   "text": "bref til Großhandlaren Herbst",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    493,
+    2622,
+    592
+   ],
+   "text": "hwilket witnet först skulle för¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    559,
+    2621,
+    648
+   ],
+   "text": "segla; men som drängen til¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    627,
+    2617,
+    717
+   ],
+   "text": "lika begärt swar, hwilket före¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    695,
+    2608,
+    796
+   ],
+   "text": "fallit Wallerius besynnerligt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    755,
+    2612,
+    859
+   ],
+   "text": "hade han i flere personers när¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    830,
+    2624,
+    906
+   ],
+   "text": "waro genomläst och hos sig behål¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2516,
+    888,
+    2883,
+    981
+   ],
+   "text": "nu af Wallerins upvistes",
+   "conf": 0.869
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2464,
+    890,
+    2562,
+    920
+   ],
+   "text": "hållet",
+   "conf": 0.89
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2042,
+    891,
+    2571,
+    948
+   ],
+   "text": "til Großhandlaren Herbst, som",
+   "conf": 0.882
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1760,
+    893,
+    1950,
+    950
+   ],
+   "text": "brefwet",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    903,
+    2032,
+    1002
+   ],
+   "text": "lit berörde bref",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    906,
+    2631,
+    999
+   ],
+   "text": "lit berörde bref samt följande mor¬",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2063,
+    939,
+    2622,
+    998
+   ],
+   "text": "samt följande mor¬",
+   "conf": 0.932
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    970,
+    2623,
+    1085
+   ],
+   "text": "gonen sändt bud til Thure Stens¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1032,
+    2591,
+    1143
+   ],
+   "text": "son och jemwäl sedermera",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1106,
+    2606,
+    1215
+   ],
+   "text": "ärnat gå dit; men blifwit",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1179,
+    2610,
+    1288
+   ],
+   "text": "derifrån hindrad genom den",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1250,
+    2617,
+    1353
+   ],
+   "text": "imedlertid erhållne underrät¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1326,
+    2610,
+    1427
+   ],
+   "text": "telse, at Thure Stensson inta¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1393,
+    2325,
+    1504
+   ],
+   "text": "git förgift. Aftde",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1450,
+    2614,
+    1564
+   ],
+   "text": "Häradshöfdingen Stén: at han,",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1816,
+    1525,
+    2598,
+    1627
+   ],
+   "text": "Thure Stenssons anmodan",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1555,
+    1818,
+    1632
+   ],
+   "text": "uppå",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1596,
+    2580,
+    1694
+   ],
+   "text": "tingat rum at honom här i",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2033,
+    1652,
+    2101,
+    1710
+   ],
+   "text": "deß",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2055,
+    1660,
+    2596,
+    1768
+   ],
+   "text": "han ifrån Riksda¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1667,
+    2049,
+    1761
+   ],
+   "text": "Staden, tils",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1743,
+    2573,
+    1851
+   ],
+   "text": "gen i Gefle skulle åter kom¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1816,
+    2583,
+    1921
+   ],
+   "text": "ma, och jemwäl sedermera",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1881,
+    2577,
+    2003
+   ],
+   "text": "flere gånger warit hos ho¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1960,
+    2599,
+    2070
+   ],
+   "text": "nom, äfwen dagen före hans",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    2035,
+    2596,
+    2121
+   ],
+   "text": "död eller Onsdagen den 21 Mar¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    2109,
+    2597,
+    2222
+   ],
+   "text": "tii Klockan half til Tio före Mid¬",
+   "conf": 0.962
+  }
+ ]
+}

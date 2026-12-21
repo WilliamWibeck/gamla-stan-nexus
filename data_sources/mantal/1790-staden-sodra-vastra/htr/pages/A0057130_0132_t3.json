@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0132_t3.jpg",
+ "width": 901,
+ "height": 1008,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    27,
+    662,
+    143
+   ],
+   "text": "GeneralDirecteuren",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    99,
+    644,
+    210
+   ],
+   "text": "och Professoren Ol: af",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    155,
+    570,
+    225
+   ],
+   "text": "Acrell",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    193,
+    631,
+    262
+   ],
+   "text": "1: gd use.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    214,
+    647,
+    308
+   ],
+   "text": "Laquaijen Lars Morén",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    285,
+    659,
+    372
+   ],
+   "text": "Rutsten Lars Ekström",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    346,
+    657,
+    442
+   ],
+   "text": "Hushål Ma Ingman",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    405,
+    652,
+    524
+   ],
+   "text": "2 pigor",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    453,
+    671,
+    570
+   ],
+   "text": "1: ännu med siden",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    543,
+    567,
+    615
+   ],
+   "text": "Meubler.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    589,
+    426,
+    635
+   ],
+   "text": "wagne",
+   "conf": 0.708
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    593,
+    652,
+    672
+   ],
+   "text": "1: par hästar.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    611,
+    377,
+    672
+   ],
+   "text": "1: par",
+   "conf": 0.846
+  }
+ ]
+}

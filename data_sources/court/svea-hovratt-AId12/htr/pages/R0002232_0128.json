@@ -1,0 +1,972 @@
+{
+ "image": "R0002232_0128.jpg",
+ "width": 3000,
+ "height": 2430,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    495,
+    46,
+    894,
+    115
+   ],
+   "text": "Den 20. April",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    52,
+    1345,
+    174
+   ],
+   "text": "derpå Enhörning, för at först skaffa",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    129,
+    1411,
+    226
+   ],
+   "text": "sig någon förfriskning och sedermera",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    191,
+    1383,
+    289
+   ],
+   "text": "begifwa sig uti någon Loge åt at",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    194,
+    504,
+    241
+   ],
+   "text": "införna",
+   "conf": 0.745
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    253,
+    1380,
+    365
+   ],
+   "text": "åskåda Masqueraden, gått in på Opera",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    306,
+    1414,
+    409
+   ],
+   "text": "källaren; men sedan han allenast",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    361,
+    1395,
+    486
+   ],
+   "text": "en kort stund där setat, hade han",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    428,
+    1390,
+    534
+   ],
+   "text": "fådt underrättelse, at Högtsalige",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    488,
+    1401,
+    591
+   ],
+   "text": "Hans Kongl. Majt blifwit skjuten;",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    547,
+    1369,
+    665
+   ],
+   "text": "då Enhörning genast begifwit sig ut",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    614,
+    1394,
+    733
+   ],
+   "text": "och gått upp till Thure Hensson samt",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    676,
+    1308,
+    788
+   ],
+   "text": "för honom och Alegren, hwilken",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    748,
+    1305,
+    856
+   ],
+   "text": "Enhörning där träffat, omtalt",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    798,
+    1365,
+    908
+   ],
+   "text": "olyckshändelsen, med yttrande, som",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    865,
+    1375,
+    970
+   ],
+   "text": "orden fallit: Om wi wetat detta",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    928,
+    1370,
+    1050
+   ],
+   "text": "och kunnat det uptäcka, hade an¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    987,
+    1362,
+    1101
+   ],
+   "text": "warit lycklige människor, dere¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1051,
+    1396,
+    1161
+   ],
+   "text": "mot wi nu äro olycklige; och hade",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1115,
+    1381,
+    1244
+   ],
+   "text": "Enhörning straxt derpå gått hem och",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1178,
+    1363,
+    1296
+   ],
+   "text": "wille äfwen minnas, at han",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    1248,
+    1362,
+    1365
+   ],
+   "text": "märkt Alegren komma efter",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    1320,
+    1372,
+    1439
+   ],
+   "text": "i traggorne ifrån Thure Henssons",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    1364,
+    1333,
+    1489
+   ],
+   "text": "rum; tilläggandes Enhörning,",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    1451,
+    1282,
+    1552
+   ],
+   "text": "at han sedermera nogare",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    1510,
+    1352,
+    1608
+   ],
+   "text": "eftersinnat Alegrens förrberör¬",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    1566,
+    1350,
+    1687
+   ],
+   "text": "de yttrande om farhåga för",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    1630,
+    1384,
+    1757
+   ],
+   "text": "stämplingar och blifwit alt mer",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    1688,
+    1387,
+    1815
+   ],
+   "text": "och mer orolig, och derföre til sitt",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    1752,
+    1384,
+    1870
+   ],
+   "text": "samwetes lugn beslutit, at, hwad",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    1820,
+    1372,
+    1940
+   ],
+   "text": "han i så måtto utaf Alegren hört,",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    1879,
+    1365,
+    1980
+   ],
+   "text": "uptäcka, det han ock onsdagen",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    1953,
+    1349,
+    2042
+   ],
+   "text": "derefter eller den 21 nästledne",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    2008,
+    1361,
+    2099
+   ],
+   "text": "Martii för Herr Expeditions Secre¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    590,
+    2058,
+    835,
+    2113
+   ],
+   "text": "Hocheschild",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    2066,
+    1350,
+    2162
+   ],
+   "text": "teraren Hoffenciel gjort, och hwarpå",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    2127,
+    1313,
+    2211
+   ],
+   "text": "Enhörning samma dag blifwit",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    2180,
+    1158,
+    2299
+   ],
+   "text": "gripen och i häckte insatt.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    2242,
+    1352,
+    2332
+   ],
+   "text": "de hos ÖfwerStåthållare Ämbetet",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    2313,
+    1351,
+    2339
+   ],
+   "text": "",
+   "conf": 0.242
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1907,
+    50,
+    2314,
+    123
+   ],
+   "text": "Den 20. April",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1579,
+    75,
+    2711,
+    170
+   ],
+   "text": "hållne föreberörde Protocoller blefvo här¬",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1572,
+    132,
+    2685,
+    248
+   ],
+   "text": "efter för Enhörning upläste, hwilka, så",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1576,
+    203,
+    2684,
+    309
+   ],
+   "text": "widt de med ofwanintagne hans be¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1567,
+    268,
+    2719,
+    370
+   ],
+   "text": "rättelse instämde, han erkände, men",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1571,
+    337,
+    2751,
+    447
+   ],
+   "text": "gjorde i öfrigt derwid följande anmärk¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1573,
+    393,
+    2714,
+    497
+   ],
+   "text": "ningar: at Rådmannen Alegren",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2200,
+    455,
+    2700,
+    553
+   ],
+   "text": "trid Enhörning på",
+   "conf": 0.775
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1579,
+    456,
+    2696,
+    570
+   ],
+   "text": "wid det han skilgts Eric Enhörning på",
+   "conf": 0.914
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2186,
+    456,
+    2364,
+    507
+   ],
+   "text": "från",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1577,
+    471,
+    2199,
+    571
+   ],
+   "text": "wid det han skilgts (",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1579,
+    526,
+    2716,
+    624
+   ],
+   "text": "Norrmalmstorg, icke sagt sig skola",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1580,
+    591,
+    2699,
+    714
+   ],
+   "text": "hos Thure Stensson afbida Enhörnings",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1584,
+    652,
+    2708,
+    762
+   ],
+   "text": "ankomst, dit eller där wänta på",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1587,
+    709,
+    2704,
+    812
+   ],
+   "text": "Enhörning: at Ålegren icke nämt för",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1584,
+    773,
+    2707,
+    880
+   ],
+   "text": "Enhörning, at någon ting kunde hän¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1582,
+    831,
+    2667,
+    936
+   ],
+   "text": "da på Masqueraden, eller ens yttrat",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1586,
+    883,
+    2697,
+    993
+   ],
+   "text": "mißtankar derom, utan hade en¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1585,
+    948,
+    2658,
+    1074
+   ],
+   "text": "dast, på sätt Enhörnings berättelse",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1586,
+    998,
+    2734,
+    1120
+   ],
+   "text": "innehålla, wid Enhörnings första besök",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1585,
+    1066,
+    2726,
+    1202
+   ],
+   "text": "hos Ålegren fredags aftonen Alegren",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1590,
+    1138,
+    2675,
+    1267
+   ],
+   "text": "frågat, om något hördes utaf och",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1588,
+    1201,
+    2706,
+    1319
+   ],
+   "text": "någon owanlig rörelse förspordes:",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    1271,
+    2702,
+    1384
+   ],
+   "text": "Och at Enhörning, som upgaf, at bl.n",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    1330,
+    2729,
+    1450
+   ],
+   "text": "warit ungefärligen 11. och 15. minuter",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    1391,
+    2705,
+    1526
+   ],
+   "text": "på aftonen, då han infunnit sig",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1587,
+    1454,
+    2713,
+    1595
+   ],
+   "text": "på opera källaren, icke gått dit¬",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1584,
+    1514,
+    2704,
+    1633
+   ],
+   "text": "ändamål, at afbida något som",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1590,
+    1576,
+    2735,
+    1699
+   ],
+   "text": "skulle på Masqueraden sig tilldraga",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    1642,
+    2699,
+    1764
+   ],
+   "text": "utan allenast för at, som berördt",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1595,
+    1709,
+    2684,
+    1809
+   ],
+   "text": "är där til någon förskrifning",
+   "conf": 0.923
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    1774,
+    2712,
+    1891
+   ],
+   "text": "och sedermera för nöje skull gå uti",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1595,
+    1837,
+    2687,
+    1930
+   ],
+   "text": "någon Loge at se på Masquerne.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    1889,
+    2729,
+    1989
+   ],
+   "text": "Enhörning hade änten på Källaren",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1590,
+    1947,
+    2680,
+    2043
+   ],
+   "text": "förtärt en smörgås, en sup och en",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    2000,
+    2675,
+    2092
+   ],
+   "text": "Bouteille dricka, men ej hunnit",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    2060,
+    2738,
+    2177
+   ],
+   "text": "fullfölja sin föresats at gå i någon",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    2122,
+    2718,
+    2217
+   ],
+   "text": "Loge wid Masqueraden, hälst olyckan",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1582,
+    2182,
+    2729,
+    2278
+   ],
+   "text": "emedlertid timat. Förklarandes",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1579,
+    2250,
+    2737,
+    2342
+   ],
+   "text": "Enhörning widare, på tillfrågan, at",
+   "conf": 0.995
+  }
+ ]
+}

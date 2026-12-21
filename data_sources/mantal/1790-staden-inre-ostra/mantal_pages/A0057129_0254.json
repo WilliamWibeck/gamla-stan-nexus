@@ -1,0 +1,174 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  11,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "phäton",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "phäton"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 10,
+   "answer": {
+    "head_title": "Kramhandl:",
+    "head_name": "J: Grevesmuhls",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "RDr 456",
+     "5:4",
+     "18. dubl. fenst.",
+     "4: enkl. do"
+    ],
+    "rent": "RDr 456"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 25,
+   "answer": {
+    "head_title": "KramHandl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Er: Hising",
+      "count": 1,
+      "ages": [
+       5,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Do Ol: Innelius",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Do Gottl: Görtler",
+      "count": 1,
+      "ages": [
+       18,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Madric Gr: Sten",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "bodbet",
+      "name": "Hans",
+      "count": 1,
+      "ages": [
+       54,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Bodbet: Hans",
+      "count": 1,
+      "ages": [
+       54,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Hising",
+      "count": 1,
+      "ages": [
+       54,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       50
+      ]
+     }
+    ],
+    "items": [
+     "1: guldehr.",
+     "2 dr",
+     "2 dr — 5",
+     "1: gulduhr",
+     "1: silf. uhr",
+     "1: silf. uhr",
+     "1. silf. uhr",
+     "3 pigor"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Dnickare",
+    "head_name": "Ambtsförsälgningsbod",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Strump Gabris",
+     "Toutins för",
+     "sälgningsbod"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  11,
+  26
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  5,
+  9,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Gust: Jagerström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "silfCusa",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "silfCusa"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "Slägtingen",
+    "head_name": "Band",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "wäf.",
+      "name": "Ants An¬Holm",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 32,
+   "answer": {
+    "head_title": "Victualii handt",
+    "head_name": "Lundshus.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "J: P: Åkerblad",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "Rebecka",
+      "count": 2,
+      "ages": [
+       13,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Beata",
+      "count": 1,
+      "ages": [
+       13,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Bodbe J: Joh: Fr.",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Norin",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Bodgosar Math:",
+      "count": 2,
+      "ages": [
+       19,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Örnström",
+      "count": 1,
+      "ages": [
+       21,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "No Bergdahl",
+      "count": 2,
+      "ages": [
+       25,
+       3,
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Ol. Jägare",
+      "count": 1,
+      "ages": [
+       25,
+       3,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       6,
+       15
+      ]
+     }
+    ],
+    "items": [
+     "guldusa",
+     "gulduhr",
+     "guldeusse",
+     "silf. uhr"
+    ],
+    "rent": "SS Sr 494: 21. 4."
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 34,
+   "answer": {
+    "head_title": "HofPredik:",
+    "head_name": "Carl",
+    "head_sex": "m",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Fanth",
+      "count": 1,
+      "ages": [
+       1,
+       29,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  9,
+  33
+ ]
+}

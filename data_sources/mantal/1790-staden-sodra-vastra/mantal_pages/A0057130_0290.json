@@ -1,0 +1,161 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  3,
+  17,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Lundberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Appen Er. Söderström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "tjenstl. Mr Caisa",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 16,
+   "answer": {
+    "head_title": "Wacktmäst",
+    "head_name": "Sj",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Åkerbladshus",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "10: dub. fenst.",
+     "2 mindre do"
+    ],
+    "rent": "Mr 86: 32."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 26,
+   "answer": {
+    "head_title": "Kam: Musicus",
+    "head_name": "Av: Steinmuller",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Swärmodr: händt",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "änka",
+      "name": "långare änkan",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "elev",
+      "name": "Engstedt",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "elev",
+      "name": "Academn Joh: Gust:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "elev",
+      "name": "Grönros",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 30,
+   "answer": {
+    "head_title": "Stalldr",
+    "head_name": "Joh: Faxell",
+    "head_sex": "m",
+    "head_age": 27,
+    "widow": true,
+    "people": [
+     {
+      "role": "änka",
+      "name": "A: Fernström",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jac:",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "255"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  17,
+  27
+ ]
+}

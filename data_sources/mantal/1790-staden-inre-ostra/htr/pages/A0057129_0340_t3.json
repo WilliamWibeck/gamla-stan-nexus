@@ -1,0 +1,60 @@
+{
+ "image": "A0057129_0340_t3.jpg",
+ "width": 914,
+ "height": 885,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1,
+    649,
+    87
+   ],
+   "text": "1. pinsa: uhr.",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    450,
+    45,
+    673,
+    129
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    98,
+    652,
+    193
+   ],
+   "text": "3 rum med si¬",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    163,
+    598,
+    237
+   ],
+   "text": "den Meub.",
+   "conf": 0.76
+  }
+ ]
+}

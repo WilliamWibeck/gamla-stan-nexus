@@ -1,0 +1,756 @@
+{
+ "image": "R0002232_0334.jpg",
+ "width": 3000,
+ "height": 2437,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    559,
+    63,
+    875,
+    144
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    559,
+    98,
+    874,
+    161
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    319,
+    156,
+    1309,
+    274
+   ],
+   "text": "dan, at jag med några af mi¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    321,
+    252,
+    1282,
+    330
+   ],
+   "text": "na wänner uppehållit mig",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    324,
+    307,
+    1301,
+    405
+   ],
+   "text": "på en Källare til midnatten.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    439,
+    368,
+    1255,
+    475
+   ],
+   "text": "Denne slutsats är likwäl",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    324,
+    437,
+    1295,
+    554
+   ],
+   "text": "stridande både emot min e¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    323,
+    507,
+    1250,
+    619
+   ],
+   "text": "gen bekännelse och hwad de",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    318,
+    574,
+    1291,
+    681
+   ],
+   "text": "derom hörde twänne witt¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    318,
+    649,
+    1303,
+    743
+   ],
+   "text": "nen, Copisten Netzel och Stads¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    323,
+    719,
+    1315,
+    834
+   ],
+   "text": "Fiscalen Nystedt intygat. Utom",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    322,
+    794,
+    1289,
+    892
+   ],
+   "text": "det at Herr Baron Pechlin",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    310,
+    869,
+    1308,
+    959
+   ],
+   "text": "icke omtalte någon Källare",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    309,
+    938,
+    1312,
+    1046
+   ],
+   "text": "så är genom deße wittnes¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    310,
+    1019,
+    1242,
+    1135
+   ],
+   "text": "mål utredt, at sedan Hof¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    317,
+    1094,
+    1291,
+    1206
+   ],
+   "text": "Rätts Notarien Aspling, som",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    316,
+    1164,
+    1285,
+    1266
+   ],
+   "text": "bodde hos mig och war min",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    314,
+    1246,
+    1299,
+    1341
+   ],
+   "text": "Tings Notarius, om Fredags¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    316,
+    1320,
+    1206,
+    1427
+   ],
+   "text": "morgonen, den 16. Martii",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    315,
+    1396,
+    1318,
+    1512
+   ],
+   "text": "bortflyttadt, efter mig der¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    311,
+    1468,
+    1264,
+    1566
+   ],
+   "text": "om trenne weckor förut",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    308,
+    1543,
+    1295,
+    1652
+   ],
+   "text": "gjord tilsägelse, och jag således",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    312,
+    1614,
+    1292,
+    1724
+   ],
+   "text": "behöfde, efter nyligen slutad",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    322,
+    1692,
+    1244,
+    1803
+   ],
+   "text": "Tings tour, annan hjelp, så",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    311,
+    1757,
+    1295,
+    1869
+   ],
+   "text": "hade jag famma förmid¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    309,
+    1838,
+    1289,
+    1932
+   ],
+   "text": "dag råkat Copisten Netzel",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    306,
+    1906,
+    1293,
+    2009
+   ],
+   "text": "och med honom, innan jag då",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    306,
+    1975,
+    1267,
+    2075
+   ],
+   "text": "på Nio eller tio dagars tid",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    305,
+    2047,
+    1270,
+    2133
+   ],
+   "text": "talat wid Herr Baron Pe¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    304,
+    2122,
+    1277,
+    2220
+   ],
+   "text": "chlin, stämt möte på Maija",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1111,
+    2178,
+    1273,
+    2286
+   ],
+   "text": "Lisas",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1528,
+    47,
+    1586,
+    108
+   ],
+   "text": "10.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1910,
+    58,
+    2261,
+    137
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1699,
+    141,
+    2680,
+    255
+   ],
+   "text": "Lisas Caffehus Klockan fyra efter¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1699,
+    238,
+    2681,
+    332
+   ],
+   "text": "middagen, hwarifrån Nekel lof¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1697,
+    307,
+    2629,
+    411
+   ],
+   "text": "wat at följa mig hem för at",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1700,
+    385,
+    2678,
+    490
+   ],
+   "text": "bland annat hjelpa mig collatio¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1698,
+    465,
+    2701,
+    567
+   ],
+   "text": "nera någre widlöftige Protocol¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1701,
+    532,
+    2643,
+    639
+   ],
+   "text": "ler, som den påföljande dagen",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1711,
+    605,
+    2664,
+    708
+   ],
+   "text": "skulle inlemnas til Landshöf¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1706,
+    676,
+    2668,
+    776
+   ],
+   "text": "dingen. Jag sökte Netzel men",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1705,
+    756,
+    2689,
+    854
+   ],
+   "text": "råkade honom icke, åtan Stads¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1706,
+    844,
+    2707,
+    942
+   ],
+   "text": "Fiscalen Nystedt, hwilken jag jäm¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1708,
+    901,
+    2671,
+    1016
+   ],
+   "text": "wäl flere gånger förut an¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1709,
+    984,
+    2649,
+    1090
+   ],
+   "text": "modat at biträda mig med",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1713,
+    1053,
+    2657,
+    1160
+   ],
+   "text": "Protocoller, det han äfwen Lof¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1710,
+    1126,
+    2660,
+    1238
+   ],
+   "text": "wat. Han fölgde mig hem",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1713,
+    1188,
+    2651,
+    1318
+   ],
+   "text": "och efter flitad collationering",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1727,
+    1253,
+    2688,
+    1371
+   ],
+   "text": "tilkom Copisten Netzel, då al¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1718,
+    1343,
+    2670,
+    1447
+   ],
+   "text": "deles oförwäntad, klockan",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1714,
+    1415,
+    2689,
+    1524
+   ],
+   "text": "åtta om aftonen emot måt¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1726,
+    1495,
+    2696,
+    1607
+   ],
+   "text": "tidstiman. Jag borde wisa",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1725,
+    1575,
+    2690,
+    1674
+   ],
+   "text": "dem någon höflighet, dels för",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1726,
+    1654,
+    2692,
+    1750
+   ],
+   "text": "det beswär de redan gjordt",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1730,
+    1722,
+    2712,
+    1830
+   ],
+   "text": "sig, dels ock för at obligera dem",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1733,
+    1792,
+    2653,
+    1898
+   ],
+   "text": "til widare biträde de på¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1738,
+    1877,
+    2715,
+    1974
+   ],
+   "text": "följande dagar. I anseende",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1731,
+    1932,
+    2670,
+    2036
+   ],
+   "text": "til den klädtwätt, hwar¬",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1724,
+    2007,
+    2694,
+    2105
+   ],
+   "text": "med min Hustrus enda Pi¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1725,
+    2081,
+    2705,
+    2190
+   ],
+   "text": "ga warit hela dagen syßlo¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    1736,
+    2145,
+    2726,
+    2248
+   ],
+   "text": "satt, kunde jag icke gifwa dem",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 4,
+   "bbox": [
+    2534,
+    2219,
+    2703,
+    2288
+   ],
+   "text": "mat",
+   "conf": 0.954
+  }
+ ]
+}

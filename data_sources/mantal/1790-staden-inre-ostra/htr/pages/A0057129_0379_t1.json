@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0379_t1.jpg",
+ "width": 918,
+ "height": 955,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    464,
+    657,
+    545
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    526,
+    640,
+    646
+   ],
+   "text": "ÖfwerInspector.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    598,
+    630,
+    709
+   ],
+   "text": "Carl Ludv: Fine",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    669,
+    578,
+    740
+   ],
+   "text": "man",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    720,
+    636,
+    798
+   ],
+   "text": "1: siltl: uti",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    770,
+    617,
+    854
+   ],
+   "text": "Frun",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    827,
+    608,
+    925
+   ],
+   "text": "4 Sr 1 dr",
+   "conf": 0.959
+  }
+ ]
+}

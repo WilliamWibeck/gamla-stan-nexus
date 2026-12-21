@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  2,
+  7,
+  17
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Gros Handl.",
+    "head_name": "A. 947",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "dulel: fenstl."
+    ],
+    "rent": "163. N. 1. 50."
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 16,
+   "answer": {
+    "head_title": "Guldsmeden",
+    "head_name": "J: A: Hallardt",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": [
+       2,
+       15
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       15
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Frisk",
+      "count": 2,
+      "ages": [
+       23,
+       1,
+       4,
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1 gr uhr",
+     "5 Dr 2 dr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 25,
+   "answer": {
+    "head_title": "Notarie",
+    "head_name": "Änke frun Cath: Elis: Gadelius.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       4
+      ]
+     },
+     {
+      "role": "styrmann",
+      "name": "unkl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Lisa",
+      "name": "Söderupp",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "håller",
+      "name": "Uppen",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  17
+ ]
+}

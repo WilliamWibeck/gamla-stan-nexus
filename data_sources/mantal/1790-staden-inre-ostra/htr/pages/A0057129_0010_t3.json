@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0010_t3.jpg",
+ "width": 984,
+ "height": 929,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    41,
+    678,
+    144
+   ],
+   "text": "Kranhandl:",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    110,
+    683,
+    199
+   ],
+   "text": "Pehr Lönbohm",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    176,
+    642,
+    263
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    226,
+    692,
+    315
+   ],
+   "text": "1: rum med siden",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    292,
+    477,
+    363
+   ],
+   "text": "dång.",
+   "conf": 0.759
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    323,
+    666,
+    426
+   ],
+   "text": "2 bodgörar Joh:",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    387,
+    601,
+    450
+   ],
+   "text": "Tolerus",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    422,
+    634,
+    501
+   ],
+   "text": "Dans Belitz",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    469,
+    706,
+    582
+   ],
+   "text": "Städerskan Gs Soldats",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    546,
+    686,
+    653
+   ],
+   "text": "Hust: An: Wennerlöf",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    597,
+    629,
+    687
+   ],
+   "text": "brukar tiden",
+   "conf": 0.922
+  }
+ ]
+}

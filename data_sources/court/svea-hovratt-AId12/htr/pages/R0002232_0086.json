@@ -1,0 +1,672 @@
+{
+ "image": "R0002232_0086.jpg",
+ "width": 3000,
+ "height": 2429,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    539,
+    177,
+    1003,
+    253
+   ],
+   "text": "Den 18. April",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    212,
+    1334,
+    334
+   ],
+   "text": "Cancellie Rådet hade af nöden,",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    293,
+    1334,
+    423
+   ],
+   "text": "hwarefter Herr Cancellie",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    358,
+    1289,
+    493
+   ],
+   "text": "Rådet i Arresten återfördes",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    428,
+    1318,
+    553
+   ],
+   "text": "och blef Herr Öfwersten och",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    510,
+    1304,
+    623
+   ],
+   "text": "Riddaren af Kongl Swärds",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    571,
+    1329,
+    681
+   ],
+   "text": "Ordens Stora Korß Armfelt",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    632,
+    1322,
+    753
+   ],
+   "text": "förekallad och underrät¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    700,
+    1345,
+    820
+   ],
+   "text": "tad om Herr Cancellie Rå¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    763,
+    1350,
+    884
+   ],
+   "text": "det von Engeströms förr¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    834,
+    1320,
+    968
+   ],
+   "text": "berörde anhållan, med",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    912,
+    1317,
+    1025
+   ],
+   "text": "underrättelse at i händelse",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    928,
+    627,
+    996
+   ],
+   "text": "erindran",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    978,
+    1329,
+    1116
+   ],
+   "text": "Herr Öfwerstens Ordres ej",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1063,
+    1357,
+    1170
+   ],
+   "text": "lämnade Herr Öfwersten",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1132,
+    1267,
+    1264
+   ],
+   "text": "frihet at låta Herr",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1173,
+    1346,
+    1308
+   ],
+   "text": "Cancellie Rådet von Engeström",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1259,
+    1360,
+    1404
+   ],
+   "text": "få hem ifrån til sig hämta hwad",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1334,
+    1347,
+    1473
+   ],
+   "text": "han uti Arresten behöfde, Herr",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1395,
+    1352,
+    1530
+   ],
+   "text": "Öfwersten då ägde, at Herr",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1472,
+    1300,
+    1584
+   ],
+   "text": "Cancellie Rådets begäran",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1545,
+    1333,
+    1658
+   ],
+   "text": "hos wederbörande anmä¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1630,
+    437,
+    1728
+   ],
+   "text": "la.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    818,
+    1635,
+    1277,
+    1766
+   ],
+   "text": "Carl Joh: Örbom",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1366,
+    260,
+    1624,
+    359
+   ],
+   "text": "han",
+   "conf": 0.789
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1781,
+    171,
+    2521,
+    273
+   ],
+   "text": "År 1792 den 18. April",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1943,
+    258,
+    2520,
+    362
+   ],
+   "text": "Eftermiddagen",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1659,
+    340,
+    2741,
+    455
+   ],
+   "text": "Närwarande Hans Excellence",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1655,
+    407,
+    2698,
+    540
+   ],
+   "text": "Herr Riksdrottsat m: m: Hög¬",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1658,
+    471,
+    2719,
+    590
+   ],
+   "text": "wälborne Grefwe Carl Axel",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1667,
+    560,
+    2209,
+    659
+   ],
+   "text": "Wachtmeister",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1663,
+    589,
+    2762,
+    731
+   ],
+   "text": "Herr Vice Prosidenten Adam Fredenstram",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1664,
+    675,
+    2696,
+    793
+   ],
+   "text": "stierna, som S den Kongl. Hof¬",
+   "conf": 0.841
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1677,
+    742,
+    2691,
+    860
+   ],
+   "text": "Rättens samtelige Herrar",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1696,
+    814,
+    2700,
+    912
+   ],
+   "text": "Ledamöter. såsom föremiddrigen",
+   "conf": 0.917
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1696,
+    878,
+    2694,
+    994
+   ],
+   "text": "S: D: Lät Kong. HofRät¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1688,
+    952,
+    2676,
+    1070
+   ],
+   "text": "ten sig förelästes de hos",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1684,
+    1018,
+    2702,
+    1121
+   ],
+   "text": "Öfwer Ståthållare Embe¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1695,
+    1078,
+    2730,
+    1208
+   ],
+   "text": "tet uti nu förewarande",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1689,
+    1144,
+    2689,
+    1287
+   ],
+   "text": "högmål hållne Proto¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1698,
+    1215,
+    2723,
+    1335
+   ],
+   "text": "coller för den 21. och 28de",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1701,
+    1294,
+    2695,
+    1416
+   ],
+   "text": "sistl Martii rörande",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1694,
+    1357,
+    2754,
+    1488
+   ],
+   "text": "förhören med Lieutenan¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1699,
+    1424,
+    2684,
+    1525
+   ],
+   "text": "ten Baron Finnk och",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1708,
+    1491,
+    2724,
+    1594
+   ],
+   "text": "Stallmästaren Bruce.",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1777,
+    1553,
+    2721,
+    1692
+   ],
+   "text": "Derefter och i anled¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1693,
+    1637,
+    2686,
+    1751
+   ],
+   "text": "ning af drängen Jo¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1705,
+    1701,
+    2705,
+    1810
+   ],
+   "text": "han Lundquists skrif¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1706,
+    1758,
+    2732,
+    1892
+   ],
+   "text": "teligen gjorde anhållan",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1702,
+    1814,
+    2755,
+    1949
+   ],
+   "text": "at af Thure Stenssons för",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1692,
+    1892,
+    2661,
+    2005
+   ],
+   "text": "detta Baron Bjölkes",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1702,
+    1949,
+    2717,
+    2079
+   ],
+   "text": "Sterbhus sequestrerade",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1702,
+    2027,
+    2735,
+    2131
+   ],
+   "text": "medel, undfå inneståen¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1700,
+    2099,
+    2705,
+    2201
+   ],
+   "text": "de kostpenningar, samt",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1705,
+    2168,
+    2706,
+    2270
+   ],
+   "text": "skjuts och tractamente, at",
+   "conf": 0.983
+  }
+ ]
+}

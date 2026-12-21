@@ -1,0 +1,187 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  3,
+  11,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Banquen",
+    "head_name": "Pehr Berglind",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldige",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Collega",
+      "name": "Joh:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "sistl:",
+      "name": "Carl Borell",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": "33 1/3 Rs"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 21,
+   "answer": {
+    "head_title": "Joh: Fr: Christiernin",
+    "head_name": "Joh: Fr: Christiernin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": [
+       43
+      ]
+     },
+     {
+      "role": "guldusi",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "do",
+      "name": null,
+      "count": 3,
+      "ages": [
+       19,
+       17
+      ]
+     },
+     {
+      "role": "sr",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 70,
+      "ages": [
+       3,
+       15
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "ext",
+      "name": "Scholæ",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "wacktmäst.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. silf. uhr",
+     "1: guldusi",
+     "3 do",
+     "70 Dr Spl och",
+     "16 2/32 Rs: peng: löse."
+    ],
+    "rent": "16 2/32 Rs: peng: löse."
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 26,
+   "answer": {
+    "head_title": "Joh: Wahlgren",
+    "head_name": "Joh: Wahlgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       4,
+       88
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4,
+       88
+      ]
+     }
+    ],
+    "items": [
+     "1. siltl uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  22
+ ]
+}

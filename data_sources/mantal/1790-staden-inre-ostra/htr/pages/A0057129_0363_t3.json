@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0363_t3.jpg",
+ "width": 816,
+ "height": 1267,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    87,
+    591,
+    229
+   ],
+   "text": "Greshandl. Magr",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    160,
+    587,
+    255
+   ],
+   "text": "Lindgren",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    219,
+    590,
+    303
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    264,
+    564,
+    358
+   ],
+   "text": "Hust.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    319,
+    593,
+    401
+   ],
+   "text": "1: guldehr",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    364,
+    593,
+    478
+   ],
+   "text": "dreng. Er: Söder¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    426,
+    584,
+    514
+   ],
+   "text": "stedt",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    495,
+    592,
+    587
+   ],
+   "text": "2 pigor",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    569,
+    591,
+    671
+   ],
+   "text": "1: rum med sedan",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    632,
+    540,
+    701
+   ],
+   "text": "Måler.",
+   "conf": 0.754
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    676,
+    598,
+    770
+   ],
+   "text": "13: dubl: fenst.",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    739,
+    558,
+    828
+   ],
+   "text": "2: nekl: do",
+   "conf": 0.824
+  }
+ ]
+}

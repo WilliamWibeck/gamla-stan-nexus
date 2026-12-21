@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0024_t2.jpg",
+ "width": 935,
+ "height": 1262,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    43,
+    669,
+    200
+   ],
+   "text": "Jungfru Ma",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    141,
+    667,
+    236
+   ],
+   "text": "Lisa Scherbeck",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    215,
+    666,
+    317
+   ],
+   "text": "här Öfver Ståth",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    268,
+    653,
+    386
+   ],
+   "text": "Ämb: förswar.",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    441,
+    664,
+    580
+   ],
+   "text": "Pigan Mr",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    535,
+    653,
+    609
+   ],
+   "text": "Wänänen",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    602,
+    642,
+    694
+   ],
+   "text": "utan tjenst",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    771,
+    669,
+    894
+   ],
+   "text": "Bildhuggar.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    859,
+    659,
+    961
+   ],
+   "text": "i Örebro Stad",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    939,
+    663,
+    1038
+   ],
+   "text": "Jan Pet: Hyckert",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1006,
+    650,
+    1097
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    1073,
+    648,
+    1173
+   ],
+   "text": "Hust.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1139,
+    643,
+    1236
+   ],
+   "text": "lierer bli skrefwen.",
+   "conf": 0.907
+  }
+ ]
+}

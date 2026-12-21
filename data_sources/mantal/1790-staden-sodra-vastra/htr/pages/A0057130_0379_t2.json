@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0379_t2.jpg",
+ "width": 828,
+ "height": 1021,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    10,
+    495,
+    107
+   ],
+   "text": "N. 836 & 837.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    78,
+    602,
+    200
+   ],
+   "text": "Lähdtwäbels",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    162,
+    619,
+    294
+   ],
+   "text": "Hust: Mineur",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    223,
+    589,
+    339
+   ],
+   "text": "2 Sr 2 dr",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    376,
+    614,
+    502
+   ],
+   "text": "Winskjänken",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    460,
+    624,
+    561
+   ],
+   "text": "Er: Lindroth",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    523,
+    599,
+    597
+   ],
+   "text": "1: Sn uhr.",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    573,
+    628,
+    713
+   ],
+   "text": "2 Gossar Carl Pet:",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    634,
+    584,
+    709
+   ],
+   "text": "Lidberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    695,
+    640,
+    785
+   ],
+   "text": "Jan Ol: Wetterbrun",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    773,
+    642,
+    862
+   ],
+   "text": "3 pigor",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    841,
+    640,
+    967
+   ],
+   "text": "dreng: Lars Wester¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    910,
+    586,
+    976
+   ],
+   "text": "lund",
+   "conf": 0.904
+  }
+ ]
+}

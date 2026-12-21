@@ -1,0 +1,239 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  3,
+  13,
+  14,
+  18,
+  24,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "Gros Handln",
+    "head_name": "G: A: Luhr",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "enkla",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gelduhr",
+     "i Consipagl. med Nehrert.",
+     "20: dubl: fenstl",
+     "11. enk. do"
+    ],
+    "rent": "RGSr 133:16."
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": "Cont:sbetzr",
+    "head_name": "Wetterdahl",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh:",
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Joh:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Grandin",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "LifMedicus",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 27,
+   "answer": {
+    "head_title": "A: F:",
+    "head_name": "Wedenberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "gulduse."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 37,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Lena Joh.",
+      "count": 1,
+      "ages": [
+       20,
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "ekström",
+      "name": "Ekström",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Pet: Nor¬Marck",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "unne",
+      "name": "med sidan",
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "meublin",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "arbets och tjenst häst",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: silf: uhr",
+     "3: unne med sidan",
+     "Meublin.",
+     "1: arbets och tjenst Häst."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  18,
+  24,
+  28
+ ]
+}

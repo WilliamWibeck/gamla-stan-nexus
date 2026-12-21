@@ -1,0 +1,192 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  12,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Capit: Baron",
+    "head_name": "Carl Fri¬sendorff",
+    "head_sex": null,
+    "head_age": 60,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Gustava",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "tråßdreng",
+      "name": "Karnarström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "man",
+      "name": "i fäldt",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "utan tjenst."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 23,
+   "answer": {
+    "head_title": "Skomakaren",
+    "head_name": "Pehr Almqvist",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lijnstl",
+      "count": 1,
+      "ages": [
+       6,
+       28,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Starbeck",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jon: Hedberg",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sv: Wetterlöf",
+      "count": 1,
+      "ages": [
+       28,
+       4,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Gossen Joh:",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Danielsson",
+      "count": 1,
+      "ages": [
+       19,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1. silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 32,
+   "answer": {
+    "head_title": "Sockerbagare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Malm",
+      "count": 1,
+      "ages": [
+       58
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Burskap",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hyra",
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Rßr",
+      "count": 138,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "son",
+      "name": "dulel",
+      "count": 5,
+      "ages": []
+     }
+    ],
+    "items": [
+     "4. nkl: do"
+    ],
+    "rent": "138: 42:8."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  25
+ ]
+}

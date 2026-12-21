@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0042_t2.jpg",
+ "width": 945,
+ "height": 1010,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    53,
+    587,
+    117
+   ],
+   "text": "N: 88.",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    89,
+    679,
+    224
+   ],
+   "text": "Husttmakar:",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    163,
+    682,
+    297
+   ],
+   "text": "Carl Mag: Stadig",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    255,
+    678,
+    383
+   ],
+   "text": "Apså: Ol: Hæger¬",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    333,
+    681,
+    422
+   ],
+   "text": "strand",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    397,
+    658,
+    530
+   ],
+   "text": "2: Gosar Chr:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    468,
+    636,
+    541
+   ],
+   "text": "Stadig",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    509,
+    682,
+    602
+   ],
+   "text": "Fr: Norman",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    681,
+    681,
+    787
+   ],
+   "text": "FoderHerren",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    754,
+    681,
+    841
+   ],
+   "text": "vid Artill: Carl",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    816,
+    696,
+    925
+   ],
+   "text": "Fr. Widegrens hust.",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    884,
+    623,
+    971
+   ],
+   "text": "man i finland.",
+   "conf": 0.941
+  }
+ ]
+}

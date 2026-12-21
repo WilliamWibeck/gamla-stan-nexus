@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0112_t2.jpg",
+ "width": 889,
+ "height": 1068,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    7,
+    599,
+    78
+   ],
+   "text": "Fröken S: M:",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    50,
+    622,
+    137
+   ],
+   "text": "von Schneidan¬",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    125,
+    625,
+    235
+   ],
+   "text": "16 2/3 Rßr pension.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    197,
+    624,
+    331
+   ],
+   "text": "Jungfru Stn",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    277,
+    603,
+    372
+   ],
+   "text": "Wickberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    354,
+    612,
+    435
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    495,
+    615,
+    591
+   ],
+   "text": "Eleven vid Mål",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    558,
+    588,
+    652
+   ],
+   "text": "Academien P:",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    618,
+    622,
+    718
+   ],
+   "text": "Hillerström",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    684,
+    582,
+    800
+   ],
+   "text": "33 1/3 Rß: lön.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    792,
+    629,
+    941
+   ],
+   "text": "Gravurs Gesäl:",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    894,
+    649,
+    998
+   ],
+   "text": "Ol: Åkerman",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    972,
+    634,
+    1066
+   ],
+   "text": "hos Wilhelmsson N: 280",
+   "conf": 0.932
+  }
+ ]
+}

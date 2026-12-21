@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0169_t1.jpg",
+ "width": 959,
+ "height": 1312,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    359,
+    630,
+    463
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    414,
+    624,
+    540
+   ],
+   "text": "Skaflickaren",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    504,
+    627,
+    639
+   ],
+   "text": "M:r Hans Norman",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    640,
+    618,
+    783
+   ],
+   "text": "Sjömans Hust.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    731,
+    594,
+    835
+   ],
+   "text": "Caisa Almgren",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    794,
+    551,
+    892
+   ],
+   "text": "1 dr",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    947,
+    606,
+    1081
+   ],
+   "text": "Tobaks arb:",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1042,
+    610,
+    1147
+   ],
+   "text": "Pet: Boman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1106,
+    608,
+    1222
+   ],
+   "text": "Hust.",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    1195,
+    610,
+    1299
+   ],
+   "text": "hos Wigström No 998",
+   "conf": 0.932
+  }
+ ]
+}

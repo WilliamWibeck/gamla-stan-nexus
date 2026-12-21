@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0389_t1.jpg",
+ "width": 937,
+ "height": 976,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    462,
+    690,
+    553
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    541,
+    669,
+    658
+   ],
+   "text": "För detta Assi¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    621,
+    677,
+    715
+   ],
+   "text": "stenten vid gl:",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    680,
+    687,
+    795
+   ],
+   "text": "Ost: Ind: Comp.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    735,
+    683,
+    838
+   ],
+   "text": "And. Becker",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    800,
+    692,
+    906
+   ],
+   "text": "Hust.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    466,
+    862,
+    648,
+    939
+   ],
+   "text": "son.",
+   "conf": 0.971
+  }
+ ]
+}

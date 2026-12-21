@@ -1,0 +1,134 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  26,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 25,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Lars Söderberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Er: Ekholm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "B: Berggren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jon Ögren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "And: Söderström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "L: Hamarin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Pet: Brandström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jon Söderberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Carl Löfgren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "21: mindre do",
+     "7: dub. fenst.",
+     "g. ankla do"
+    ],
+    "rent": "138: 42: 8"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Sockerbruks Mäst.",
+    "head_name": "Hans Flodecrantz",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 11,
+      "ages": []
+     },
+     {
+      "role": "fosterd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 32,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Gra Öberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  26,
+  31
+ ]
+}

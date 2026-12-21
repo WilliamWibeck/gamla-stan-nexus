@@ -1,0 +1,236 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  4,
+  7,
+  9,
+  11,
+  13,
+  15,
+  17,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Friseuren hos",
+    "head_name": "682 Hertigennans",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 6,
+   "answer": {
+    "head_title": "Pager",
+    "head_name": "Antetz",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27,
+       6
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 8,
+   "answer": {
+    "head_title": "Språkmäst.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "Bariller",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 10,
+   "answer": {
+    "head_title": "ÖfwerDirectn",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": "N.s",
+    "head_name": "Marelius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Hushål",
+      "name": "Bn Norsten",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 14,
+   "answer": {
+    "head_title": "Wacktmästar",
+    "head_name": "And.s Edberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "Commiss",
+    "head_name": "Ingel Commiss",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Sillpackaren",
+    "head_name": "Pet: Fornberg",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "Timande",
+      "name": "Andr",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "Vindragn Ma",
+    "head_name": "Löngren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  7,
+  9,
+  11,
+  13,
+  15,
+  17,
+  22,
+  26
+ ]
+}

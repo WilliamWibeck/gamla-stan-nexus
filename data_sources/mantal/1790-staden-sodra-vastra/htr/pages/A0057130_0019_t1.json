@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0019_t1.jpg",
+ "width": 1155,
+ "height": 1279,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    559,
+    645,
+    652
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    596,
+    634,
+    725
+   ],
+   "text": "Consulen Jacob",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    697,
+    620,
+    797
+   ],
+   "text": "von Langenberg",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    765,
+    629,
+    867
+   ],
+   "text": "Städerskan Ser¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    826,
+    634,
+    938
+   ],
+   "text": "gensts änk. An¬",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    883,
+    639,
+    1027
+   ],
+   "text": "Lina Hellström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    1133,
+    676,
+    1277
+   ],
+   "text": "vårt: Latona",
+   "conf": 0.911
+  }
+ ]
+}

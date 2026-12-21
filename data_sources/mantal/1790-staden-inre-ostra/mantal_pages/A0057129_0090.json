@@ -1,0 +1,235 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  8,
+  14,
+  21,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Trensport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Rotts Kocken",
+    "head_name": "Hairtin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 12,
+   "answer": {
+    "head_title": "Hof Laquaijen",
+    "head_name": "Gottste Grottner",
+    "head_sex": null,
+    "head_age": 65,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Aa Lov",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Joh: Nora",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "tjenstl:",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: sistl uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 20,
+   "answer": {
+    "head_title": "Madrne",
+    "head_name": "Fr. Holmberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       52
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "drifver band Fabrique",
+     "årl Hyra",
+     "Rsi 408: 42:8.",
+     "39: dubl: fenstl:",
+     "13: mkl: do"
+    ],
+    "rent": "408: 42:8."
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 24,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lotta Månsson",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Mats Odin",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Lisa Norberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 31,
+   "answer": {
+    "head_title": "Wärkgess",
+    "head_name": "Änk",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "P: Battman",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Gesäl",
+      "name": "Joh: H:",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "Freund",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "Dragerskan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "An",
+      "name": "Lindström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Aprilsson",
+      "name": null,
+      "count": 3,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  14,
+  21,
+  25
+ ]
+}

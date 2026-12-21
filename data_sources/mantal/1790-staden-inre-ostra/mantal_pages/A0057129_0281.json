@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  11,
+  15,
+  20,
+  22,
+  26,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Strumpväfne"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Guss",
+    "head_name": "Edman",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Nils Segervist",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Johan Schaven",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Johan Wallen",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Strumpväfne"
+    ],
+    "rent": "728."
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 13,
+   "answer": {
+    "head_title": "Kutsk Hust.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "hos Apessor Laurens",
+      "count": 1,
+      "ages": [
+       25,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": "Vinskjänken",
+    "head_name": "Jon: Feltman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "syster",
+      "name": "Gra",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": "Hasshagen",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "Källar",
+      "name": "Ajosen",
+      "count": 1,
+      "ages": [
+       20,
+       25,
+       26
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl G: Bergmuhl",
+    "head_sex": "m",
+    "head_age": 16,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1: rum med sidan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 28,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "Joh Dahlman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       30,
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 31,
+   "answer": {
+    "head_title": "Hof Wacktmäst",
+    "head_name": "Pet: Forssberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf: uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  15,
+  20,
+  22,
+  26,
+  29
+ ]
+}

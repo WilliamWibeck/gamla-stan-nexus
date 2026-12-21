@@ -1,0 +1,60 @@
+{
+ "image": "A0057129_0127_t3.jpg",
+ "width": 1066,
+ "height": 762,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    23,
+    692,
+    120
+   ],
+   "text": "Skrädd: Mr",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    72,
+    726,
+    213
+   ],
+   "text": "And: Mag: Apelqvist",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    481,
+    142,
+    694,
+    229
+   ],
+   "text": "Hust.",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    199,
+    699,
+    308
+   ],
+   "text": "1: Sr 5 Dr",
+   "conf": 0.852
+  }
+ ]
+}

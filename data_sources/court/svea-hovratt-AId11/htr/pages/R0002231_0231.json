@@ -1,0 +1,672 @@
+{
+ "image": "R0002231_0231.jpg",
+ "width": 3000,
+ "height": 2400,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    558,
+    58,
+    1044,
+    140
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    147,
+    1350,
+    251
+   ],
+   "text": "sistledne Martii och den 2dra i den",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    219,
+    1340,
+    326
+   ],
+   "text": "ne månad aflämnade skrifteli¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    289,
+    1331,
+    390
+   ],
+   "text": "ga bekännelser, lydande ord",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    367,
+    1343,
+    475
+   ],
+   "text": "ifrån ord, som följer. Handen",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    448,
+    1355,
+    557
+   ],
+   "text": "darrar, icke för sig sjelf, men",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    523,
+    1341,
+    632
+   ],
+   "text": "för wänner och anhörige som",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    606,
+    1369,
+    719
+   ],
+   "text": "taga del i mitt öde, nu då desse",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    674,
+    1331,
+    788
+   ],
+   "text": "rader blifwa grunden till min",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    758,
+    1364,
+    866
+   ],
+   "text": "dödsdom. Men jag har låfwat",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    835,
+    1347,
+    937
+   ],
+   "text": "at icke dölja min brottslighet,",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    914,
+    1311,
+    1029
+   ],
+   "text": "jag anklagar mig derföre",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1003,
+    1341,
+    1106
+   ],
+   "text": "sjelf, och går med Allmagtens",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1070,
+    1320,
+    1186
+   ],
+   "text": "bistånd döden till mötes med",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1159,
+    1354,
+    1271
+   ],
+   "text": "den frimodighet, som min ung¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1242,
+    1319,
+    1350
+   ],
+   "text": "dom och mitt stånd kräfver",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1315,
+    1339,
+    1424
+   ],
+   "text": "och som jag hoppas, Allmagten",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1388,
+    1320,
+    1501
+   ],
+   "text": "icke nekar skänka mig. Ja,",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1476,
+    1302,
+    1581
+   ],
+   "text": "mitt lif blir mig en börda",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1543,
+    1353,
+    1661
+   ],
+   "text": "ifrån detta ögnablik; och om",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1620,
+    1354,
+    1735
+   ],
+   "text": "dess upofrande kan till någon",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1696,
+    1339,
+    1810
+   ],
+   "text": "män, bibringa lägn åt et",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1771,
+    1355,
+    1890
+   ],
+   "text": "ällskat Fosterland, plömmer",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1874,
+    1345,
+    1982
+   ],
+   "text": "jag mig sjelf och gjör gjärna",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1954,
+    1356,
+    2072
+   ],
+   "text": "min Rosterherd denna upoff¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    2040,
+    528,
+    2097
+   ],
+   "text": "ring.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    2090,
+    1375,
+    2212
+   ],
+   "text": "Min egen böyelse för friheten",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    2169,
+    1370,
+    2287
+   ],
+   "text": "min tillgifwenhet för Öfwer¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1944,
+    66,
+    2450,
+    149
+   ],
+   "text": "Den 3 April 1722.",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    136,
+    2697,
+    245
+   ],
+   "text": "stehieutenant Lilljehorn och min",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    222,
+    2697,
+    320
+   ],
+   "text": "bekantskap med General Pelhlin",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    295,
+    2707,
+    408
+   ],
+   "text": "har fört mig till det steg, hwar¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    381,
+    2659,
+    490
+   ],
+   "text": "före jag nu är anklagad.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    455,
+    2686,
+    585
+   ],
+   "text": "Om ÖfwersteLieutenanten Lillje¬",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    543,
+    2669,
+    650
+   ],
+   "text": "horn häruti icke deltagit,",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    626,
+    2701,
+    739
+   ],
+   "text": "hade ingen kunnat förmå¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    710,
+    2736,
+    823
+   ],
+   "text": "mig härtill — Hans tänkesätt",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    777,
+    2719,
+    899
+   ],
+   "text": "at hindra ytterligheter, kände",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    867,
+    2678,
+    985
+   ],
+   "text": "jag lika som hans stränga",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    948,
+    2688,
+    1073
+   ],
+   "text": "lag för heder inhära. Beg¬",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1032,
+    2725,
+    1153
+   ],
+   "text": "ge ryste wi, wid åtankan af",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1108,
+    2698,
+    1241
+   ],
+   "text": "medlet, men uti wår fana",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1200,
+    2656,
+    1314
+   ],
+   "text": "tiska yra, ansågo wi det",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1278,
+    2650,
+    1392
+   ],
+   "text": "för et undwikeligit ondt,",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1356,
+    2687,
+    1488
+   ],
+   "text": "som skulle allstra godt. Och",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1449,
+    2676,
+    1556
+   ],
+   "text": "hvad fanatiquen förer till wil¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1519,
+    2702,
+    1644
+   ],
+   "text": "lor! Jag kunde icke armen",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1616,
+    2669,
+    1709
+   ],
+   "text": "som skulle wärkställa det",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1699,
+    2665,
+    1800
+   ],
+   "text": "onda, nog af, jag kände det,",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1779,
+    2695,
+    1891
+   ],
+   "text": "och jag hade låfwat, at föra",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1855,
+    2707,
+    1965
+   ],
+   "text": "tidningen derom, till nämnde",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1927,
+    2671,
+    2054
+   ],
+   "text": "Öfwerstelieutenant såsom den,",
+   "conf": 0.927
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    2022,
+    2692,
+    2153
+   ],
+   "text": "hwilken sedan skulle gifwa mig",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    2108,
+    2719,
+    2241
+   ],
+   "text": "Ordres, om det, som i momenten",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2837,
+    100,
+    2918,
+    175
+   ],
+   "text": "52",
+   "conf": 0.995
+  }
+ ]
+}

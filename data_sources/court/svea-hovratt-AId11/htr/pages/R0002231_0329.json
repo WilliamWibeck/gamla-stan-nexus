@@ -1,0 +1,780 @@
+{
+ "image": "R0002231_0329.jpg",
+ "width": 3000,
+ "height": 2376,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    665,
+    61,
+    1023,
+    168
+   ],
+   "text": "Den 12 April",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    162,
+    1330,
+    259
+   ],
+   "text": "något ord om den saken. Mera",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    238,
+    1323,
+    346
+   ],
+   "text": "wet jag icke mig hafwa talat",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    312,
+    1385,
+    405
+   ],
+   "text": "med Baron Bjelke i sådana ämnan¬",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    378,
+    1357,
+    482
+   ],
+   "text": "Jag nekar icke, at ju jag hört",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    448,
+    1373,
+    556
+   ],
+   "text": "omtalas, det Adelen skulle göra",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    514,
+    1382,
+    625
+   ],
+   "text": "motstånd, ifall Hans Kongl. Majt",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    584,
+    1379,
+    692
+   ],
+   "text": "wid Riksdagen i Gefle skulle nyttja",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    647,
+    1344,
+    755
+   ],
+   "text": "wåld emot dem. Wid en sådan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    721,
+    1338,
+    818
+   ],
+   "text": "händelse har jag äfven hört, at",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    781,
+    1358,
+    890
+   ],
+   "text": "Herr Öfwerste Lieutenanten Lillie",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    851,
+    1344,
+    946
+   ],
+   "text": "horn skulle här i Staden under",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    917,
+    1279,
+    1016
+   ],
+   "text": "stödja Adelens sak; men jag",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    988,
+    1327,
+    1073
+   ],
+   "text": "minnes icke med säkerhet, om",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1058,
+    1348,
+    1148
+   ],
+   "text": "jag hört det af honom sjelf el¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1116,
+    1357,
+    1208
+   ],
+   "text": "ter Herr Genevalen Baron Puhlin",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1189,
+    994,
+    1269
+   ],
+   "text": "eller någon annan",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    1237,
+    1339,
+    1336
+   ],
+   "text": "Någon Plan till ny Regerings",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1294,
+    1341,
+    1392
+   ],
+   "text": "form wet jag icke wara förfat¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1355,
+    1308,
+    1449
+   ],
+   "text": "tad; Lösa tankar i serskildta",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1420,
+    1287,
+    1517
+   ],
+   "text": "delar deraf har jag sedt och",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1483,
+    1325,
+    1577
+   ],
+   "text": "jag har bränt up dem, man",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1552,
+    1356,
+    1635
+   ],
+   "text": "lemnat mig. Om någon gång",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1609,
+    1331,
+    1708
+   ],
+   "text": "fråga kunde blifwa om en ny",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1680,
+    1313,
+    1774
+   ],
+   "text": "Regerings form, så wida alt",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1751,
+    1331,
+    1842
+   ],
+   "text": "menskeligit är föranderligit,",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1810,
+    1311,
+    1898
+   ],
+   "text": "har jag warit af den tankan,",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1880,
+    1332,
+    1966
+   ],
+   "text": "at Lagstiftande magten måtte",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1946,
+    1345,
+    2038
+   ],
+   "text": "med betänkande öfverlägga der¬",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    2010,
+    1231,
+    2120
+   ],
+   "text": "om och dess beslut icke förhastas.",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2785,
+    71,
+    2826,
+    126
+   ],
+   "text": "C",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1911,
+    82,
+    2278,
+    194
+   ],
+   "text": "Den 12 April",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1684,
+    170,
+    2616,
+    296
+   ],
+   "text": "I fall en Revolution skulle bli,",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1612,
+    260,
+    2618,
+    357
+   ],
+   "text": "har jag wäl hört omtalas, at de",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1612,
+    316,
+    2609,
+    419
+   ],
+   "text": "Embetsman, som derwid kunde",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    384,
+    2601,
+    481
+   ],
+   "text": "vara hinderlige, kanske äfwen",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    449,
+    2592,
+    549
+   ],
+   "text": "Hans Kong. Höghet Hertigen af",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1606,
+    516,
+    2611,
+    617
+   ],
+   "text": "Södermanland, skulle arresteras,",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    593,
+    2601,
+    695
+   ],
+   "text": "til dess revolutionen wore gjord;",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    646,
+    2633,
+    762
+   ],
+   "text": "men at ock derefter ungen skul¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1611,
+    718,
+    2631,
+    819
+   ],
+   "text": "le deraf något lida. Men alt",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    790,
+    2618,
+    889
+   ],
+   "text": "sådant har jag så mycket min¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    861,
+    2609,
+    963
+   ],
+   "text": "dre lagt på minnet, som jag",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1614,
+    927,
+    2632,
+    1038
+   ],
+   "text": "ansett det alt för et tankespel,",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1615,
+    999,
+    2646,
+    1098
+   ],
+   "text": "därwid man erinrat sig gången",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1615,
+    1066,
+    2617,
+    1156
+   ],
+   "text": "af 1772 års Revolution, utan at",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1608,
+    1133,
+    2633,
+    1226
+   ],
+   "text": "besinna lättheten för en konung",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    1196,
+    2603,
+    1310
+   ],
+   "text": "at sådant företaga, hälst då",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1613,
+    1286,
+    2653,
+    1382
+   ],
+   "text": "han hade at nyttja sin Höga Herr",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    1334,
+    2608,
+    1438
+   ],
+   "text": "Broders biträde och ägde Tollar",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1613,
+    1404,
+    2520,
+    1511
+   ],
+   "text": "och Spreng portar til werktyg.",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1713,
+    1470,
+    2648,
+    1577
+   ],
+   "text": "Jag kan icke minnas namn",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    1544,
+    2623,
+    1628
+   ],
+   "text": "på alle, som omtalat slika arre¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1611,
+    1598,
+    2642,
+    1700
+   ],
+   "text": "steringar, men många ha de wa¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    1656,
+    2620,
+    1735
+   ],
+   "text": "rit. Om jag nu utmärkte nå¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    1729,
+    2647,
+    1780
+   ],
+   "text": "så bödo jag derigenom til at störta i jolycka personer",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1613,
+    1759,
+    2224,
+    1826
+   ],
+   "text": "gre wissa personer,",
+   "conf": 0.927
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2251,
+    1760,
+    2653,
+    1824
+   ],
+   "text": "kanske aldeles",
+   "conf": 0.913
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    1797,
+    2612,
+    1902
+   ],
+   "text": "oskyldige men i annat fall åt¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1607,
+    1859,
+    2608,
+    1976
+   ],
+   "text": "minstone sådane, som trodt sig",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1615,
+    1934,
+    2606,
+    2019
+   ],
+   "text": "kunna hafva förtroende til mig",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    1996,
+    2638,
+    2083
+   ],
+   "text": "och min wanara woro deriga kom",
+   "conf": 0.929
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1603,
+    2052,
+    2591,
+    2155
+   ],
+   "text": "gjord för alla tider. Icke undrar",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2418,
+    2123,
+    2543,
+    2194
+   ],
+   "text": "jag",
+   "conf": 0.971
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0289_t2.jpg",
+ "width": 916,
+ "height": 1076,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    29,
+    674,
+    137
+   ],
+   "text": "Arbs Karlen",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    116,
+    676,
+    220
+   ],
+   "text": "Pet: Lundberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    174,
+    663,
+    293
+   ],
+   "text": "Hust:",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    225,
+    446,
+    328
+   ],
+   "text": "hos Widman.",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    429,
+    654,
+    551
+   ],
+   "text": "Laquay M: G:",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    501,
+    658,
+    609
+   ],
+   "text": "Krosonski",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    575,
+    674,
+    668
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.782
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    640,
+    660,
+    762
+   ],
+   "text": "hos Kongl. Secreterare",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    707,
+    654,
+    799
+   ],
+   "text": "Friedrichsson",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    455,
+    755,
+    617,
+    843
+   ],
+   "text": "son",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    470,
+    813,
+    663,
+    906
+   ],
+   "text": "Hust:",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    885,
+    673,
+    977
+   ],
+   "text": "2 paga",
+   "conf": 0.876
+  }
+ ]
+}

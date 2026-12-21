@@ -1,0 +1,720 @@
+{
+ "image": "R0002231_0397.jpg",
+ "width": 3000,
+ "height": 2449,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    618,
+    98,
+    985,
+    192
+   ],
+   "text": "Den 14. April",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    190,
+    1351,
+    295
+   ],
+   "text": "gång gjort sig färdige at gå och",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    274,
+    1311,
+    383
+   ],
+   "text": "sedermera fölgts åt fram till",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    326,
+    896,
+    451
+   ],
+   "text": "Norr Malmö Torg.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    407,
+    1381,
+    528
+   ],
+   "text": "Herr Cancellie Rådet von Ingeström",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    496,
+    1346,
+    597
+   ],
+   "text": "återfördes uti arresten; Hwarefter",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    568,
+    1342,
+    683
+   ],
+   "text": "uppå anhållan af Borgmästa¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    637,
+    1329,
+    771
+   ],
+   "text": "ren Fagerström, anstalt fogades",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    743,
+    1345,
+    857
+   ],
+   "text": "om följande personers upkal¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    831,
+    1352,
+    938
+   ],
+   "text": "lande til Klockan half sex efter¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    910,
+    1321,
+    1023
+   ],
+   "text": "middagen, at såsom witnen",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    989,
+    1338,
+    1109
+   ],
+   "text": "höras, nemligen: Betjenten",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1078,
+    1357,
+    1199
+   ],
+   "text": "Krantz, Gardes-Soldaterne Daniel",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1166,
+    1354,
+    1308
+   ],
+   "text": "Smitt; Sven Löf och Eric Lindström.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    943,
+    1256,
+    1242,
+    1389
+   ],
+   "text": "J. Sepeterson",
+   "conf": 0.858
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1954,
+    99,
+    2631,
+    217
+   ],
+   "text": "År 1792 den 14de April.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2037,
+    187,
+    2491,
+    291
+   ],
+   "text": "Eftermiddagen.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    235,
+    2697,
+    338
+   ],
+   "text": "Närwarande: Hans Excellence Herr Riks¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    328,
+    2711,
+    406
+   ],
+   "text": "Drotset, m: m: Grefwe Carl Axel Wachtmeister.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    376,
+    2634,
+    447
+   ],
+   "text": "Herr Vice Présidenten Fredenstierna",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    430,
+    1985,
+    482
+   ],
+   "text": "ka eg. HofRättens",
+   "conf": 0.883
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1703,
+    435,
+    2708,
+    507
+   ],
+   "text": "jämtelige Herrar Ledamöterne, utom",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    437,
+    1698,
+    502
+   ],
+   "text": "Och",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    491,
+    2128,
+    577
+   ],
+   "text": "Assessoren Estenberg",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    511,
+    2729,
+    618
+   ],
+   "text": "Herr Revisions Secreteraren General Auditeuren",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    588,
+    2694,
+    657
+   ],
+   "text": "Lagmannen Ledamoten i Konungens",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    639,
+    2734,
+    739
+   ],
+   "text": "Högsta Domstol och Riddaren af Låstbom war",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    701,
+    1980,
+    778
+   ],
+   "text": "och tilstädes",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    714,
+    2726,
+    836
+   ],
+   "text": "S: D: Uppå Actors Borgmästaren Fagerströms",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    804,
+    2726,
+    889
+   ],
+   "text": "anmälan, at, i anseende til flere emot Herr",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    864,
+    2737,
+    941
+   ],
+   "text": "General Majoren och Riddaren af Kongl: Maijts Swärds¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    915,
+    2723,
+    997
+   ],
+   "text": "orden Högwälborne Friherre Carl Fredric",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    968,
+    2710,
+    1056
+   ],
+   "text": "Pechtin förekomne anledningar, at haf¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1018,
+    2714,
+    1100
+   ],
+   "text": "wa warit med wetande och delaktig uti den",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1073,
+    2668,
+    1149
+   ],
+   "text": "emot Högstsalige Hans Kongl: Maijt",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1115,
+    2703,
+    1203
+   ],
+   "text": "förehafde förrådiske och mordiske anläggning",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1175,
+    2698,
+    1262
+   ],
+   "text": "så ock sökt befordra en derigenom åstyftad",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1226,
+    2716,
+    1312
+   ],
+   "text": "Revolution, Actor funno sig befogad att",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1278,
+    2710,
+    1350
+   ],
+   "text": "föra Embetes talan emot Herr General¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1329,
+    2717,
+    1403
+   ],
+   "text": "Majoren Baron Pechlin, samt affordra hans",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    1377,
+    2725,
+    1465
+   ],
+   "text": "förklaring och utlåtande öfwer det, som emot",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1427,
+    2720,
+    1516
+   ],
+   "text": "honom inlupit, blef bemälte Herr Gene¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    1489,
+    2698,
+    1575
+   ],
+   "text": "ral Major, genom Befälhafwande Offi¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1537,
+    2678,
+    1628
+   ],
+   "text": "ceraren ifrån Arresten uphämtad och",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1597,
+    2685,
+    1686
+   ],
+   "text": "för Kongl: HofRätten instäld då för",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1654,
+    2710,
+    1742
+   ],
+   "text": "Herr General Majoren upwistes de af ho¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1705,
+    2717,
+    1792
+   ],
+   "text": "nom till ÖfwerStåthållare Embetet af",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1762,
+    2721,
+    1851
+   ],
+   "text": "lemnade och uti Förmiddags Protocollet",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1816,
+    2702,
+    1906
+   ],
+   "text": "denne dag intagne Trenne särskilte",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1877,
+    2716,
+    1967
+   ],
+   "text": "skrifteliga anföranden, hwilka, jämte",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1938,
+    2702,
+    2014
+   ],
+   "text": "et sedermera hit ingifwit memorial",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2079,
+    1987,
+    2775,
+    2051
+   ],
+   "text": "Herr General Majoren erkände sig hafwa",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1995,
+    2727,
+    2062
+   ],
+   "text": "som nu uplästes, och wår bedifvan ord så",
+   "conf": 0.835
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    2050,
+    2912,
+    2106
+   ],
+   "text": "sjelf författadt och underskrifvit. — Sistnämnde Memorial war ord",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    2076,
+    2091,
+    2140
+   ],
+   "text": "ifrån ord så lydandes.",
+   "conf": 0.927
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    2100,
+    2707,
+    2191
+   ],
+   "text": "\"Aldra ödmjukaste Memorial. Höglofl:",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    2149,
+    2723,
+    2244
+   ],
+   "text": "Kongl: Hof Rätten täcktes mild och ej ogun¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    2205,
+    2725,
+    2301
+   ],
+   "text": "stig uptaga, at jag desse ord skrifteligen",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1506,
+    2228,
+    1585,
+    2351
+   ],
+   "text": "öll",
+   "conf": 0.936
+  }
+ ]
+}

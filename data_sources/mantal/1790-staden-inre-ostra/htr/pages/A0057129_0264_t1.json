@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0264_t1.jpg",
+ "width": 970,
+ "height": 1303,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    360,
+    649,
+    466
+   ],
+   "text": "Tragsport",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    414,
+    641,
+    536
+   ],
+   "text": "Strump Fabriqn",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    499,
+    642,
+    612
+   ],
+   "text": "och Silkes Underm",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    556,
+    595,
+    597
+   ],
+   "text": "och Collectoren",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    452,
+    571,
+    642,
+    645
+   ],
+   "text": "Joh: C.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    580,
+    455,
+    678
+   ],
+   "text": "Idkaren",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    630,
+    653,
+    709
+   ],
+   "text": "Laurin",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    686,
+    635,
+    776
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    734,
+    643,
+    824
+   ],
+   "text": "Hust:",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    804,
+    635,
+    922
+   ],
+   "text": "1. Sn 3 dr §.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    881,
+    642,
+    1024
+   ],
+   "text": "2: Bodhustrun",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    972,
+    670,
+    1079
+   ],
+   "text": "Skrädd gefs Hust.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    1049,
+    658,
+    1130
+   ],
+   "text": "Mr Frenberg",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    1099,
+    657,
+    1215
+   ],
+   "text": "Skinnberedare",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    1168,
+    644,
+    1284
+   ],
+   "text": "antl: Johan Loc:",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1231,
+    637,
+    1301
+   ],
+   "text": "Zethelia",
+   "conf": 0.992
+  }
+ ]
+}

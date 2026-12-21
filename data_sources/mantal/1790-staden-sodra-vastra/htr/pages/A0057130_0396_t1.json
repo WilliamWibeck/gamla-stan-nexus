@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0396_t1.jpg",
+ "width": 1044,
+ "height": 1314,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    340,
+    647,
+    458
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    444,
+    1041,
+    589
+   ],
+   "text": "23 Skräddaren Olof Lundt",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    560,
+    1039,
+    746
+   ],
+   "text": "4 do Carl Blomstedt fol.",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    111,
+    704,
+    993,
+    863
+   ],
+   "text": "5 d:o Joh: Stolpengren Joh:",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    76,
+    841,
+    1008,
+    1041
+   ],
+   "text": "6 Do Eric Holling (vC: 162",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    987,
+    1033,
+    1145
+   ],
+   "text": "7 d:o Simon Söderholm",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    127,
+    1127,
+    1010,
+    1290
+   ],
+   "text": "8 Körsnären Wilhelm Rogh",
+   "conf": 0.95
+  }
+ ]
+}

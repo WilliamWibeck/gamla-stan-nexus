@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0113_t2.jpg",
+ "width": 967,
+ "height": 1130,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    56,
+    683,
+    156
+   ],
+   "text": "Wacktmäst.",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    137,
+    679,
+    220
+   ],
+   "text": "Änkan Anna",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    195,
+    665,
+    297
+   ],
+   "text": "Westerberg",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    251,
+    656,
+    355
+   ],
+   "text": "2 Sr 1 Dr",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    310,
+    689,
+    450
+   ],
+   "text": "Systren Rotbåds",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    400,
+    683,
+    504
+   ],
+   "text": "mans Änkan",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    478,
+    686,
+    595
+   ],
+   "text": "Gr: Grossman.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    537,
+    685,
+    625
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    585,
+    697,
+    723
+   ],
+   "text": "håller Krog",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    656,
+    596,
+    771
+   ],
+   "text": "No 614.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    796,
+    688,
+    925
+   ],
+   "text": "Skom: Gesäl",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    887,
+    673,
+    987
+   ],
+   "text": "Joh: Stenudd",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    956,
+    690,
+    1072
+   ],
+   "text": "hos Holmstedt N: 288.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    469,
+    1001,
+    692,
+    1108
+   ],
+   "text": "Hust.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    502,
+    1058,
+    692,
+    1127
+   ],
+   "text": "1 do",
+   "conf": 0.842
+  }
+ ]
+}

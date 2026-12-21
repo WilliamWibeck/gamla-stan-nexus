@@ -1,0 +1,209 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  11,
+  18,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "handelsbokhål",
+      "name": null,
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "C. L. Jöranssons",
+    "head_name": "C. L. Jöranssons",
+    "head_sex": null,
+    "head_age": 5,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       4,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       6,
+       29,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: do uhr",
+     "1. gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 17,
+   "answer": {
+    "head_title": "Skomakare",
+    "head_name": "Gesäl:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "hos Zander No 402",
+      "count": 1,
+      "ages": [
+       38,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Österberg",
+      "count": 1,
+      "ages": [
+       36,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "lynstl",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       5,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": "C: G:",
+    "head_name": "Bergström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 35,
+   "answer": {
+    "head_title": "Boktryckaren",
+    "head_name": "And: Zetterberg",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gustl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       72
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Gebar J: P: Marg",
+      "count": 2,
+      "ages": [
+       20,
+       20
+      ]
+     },
+     {
+      "role": "värd",
+      "name": "Joh: Sälström",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "22 dubl: fenstl",
+     "12 mkl: do",
+     "1: arbetshäst för",
+     "Distiels rörelsen"
+    ],
+    "rent": "Rsdr 301: 32"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  18,
+  21
+ ]
+}

@@ -1,0 +1,792 @@
+{
+ "image": "R0002231_0341.jpg",
+ "width": 3000,
+ "height": 2362,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    707,
+    56,
+    1063,
+    154
+   ],
+   "text": "Den 12 April",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    149,
+    1353,
+    264
+   ],
+   "text": "anstalterne dertill: om Secrete¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    219,
+    1326,
+    330
+   ],
+   "text": "raren gjort HäradsHöfdingen",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    285,
+    1297,
+    405
+   ],
+   "text": "Nordett förtroende deraf, och",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    366,
+    1344,
+    464
+   ],
+   "text": "huru vida samtalet med Herr",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    435,
+    1347,
+    536
+   ],
+   "text": "General Majoren Baron Pechlin",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    500,
+    1362,
+    605
+   ],
+   "text": "skjedt förr eller afbar det Secrete¬",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    565,
+    1359,
+    671
+   ],
+   "text": "raren besökte Öfwerste Lieutenan¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    646,
+    1349,
+    731
+   ],
+   "text": "ten Liljehorn; Hwartil von Enge¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    711,
+    1389,
+    801
+   ],
+   "text": "ström swarade, at i det samma",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    771,
+    1333,
+    867
+   ],
+   "text": "Herr General Major en månnit",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    838,
+    1366,
+    932
+   ],
+   "text": "angående revolutionen, och bädt",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    905,
+    1334,
+    994
+   ],
+   "text": "Secreteraren emedlertid gå om¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    969,
+    1363,
+    1064
+   ],
+   "text": "kring at efterse om något hän¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    1037,
+    1342,
+    1133
+   ],
+   "text": "de, hade någon fråninnande",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    1095,
+    1330,
+    1196
+   ],
+   "text": "kommit til Herr Baron och Ge¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    1181,
+    1349,
+    1263
+   ],
+   "text": "neral Majoren, i anseende hwar",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1230,
+    1330,
+    1324
+   ],
+   "text": "til Secreteraren, som med Herr",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    1302,
+    1325,
+    1391
+   ],
+   "text": "Baron och General Majoren haft",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1356,
+    1312,
+    1447
+   ],
+   "text": "samtalet uti yttre rummet,",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1426,
+    1329,
+    1519
+   ],
+   "text": "genast gått bort, utan at Se¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1478,
+    1291,
+    1581
+   ],
+   "text": "creteraren begärt eller fått",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1547,
+    1378,
+    1656
+   ],
+   "text": "något närmare beskjed om",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1638,
+    1326,
+    1728
+   ],
+   "text": "någon revolution wärkeligen",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1691,
+    1319,
+    1788
+   ],
+   "text": "warit påtänkt, eller huru och",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1754,
+    1320,
+    1859
+   ],
+   "text": "på hwad sätt den skulle wärk¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1822,
+    1369,
+    1920
+   ],
+   "text": "ställas: at Herr General Majorens",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1885,
+    1343,
+    1977
+   ],
+   "text": "Baron Pedelins ofwan omförmäl¬",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1948,
+    1338,
+    2047
+   ],
+   "text": "te yttrande warit det polibiska,",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    2016,
+    1336,
+    2118
+   ],
+   "text": "som Secreteraren för Öfwersta Lieu¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1150,
+    2086,
+    1350,
+    2154
+   ],
+   "text": "tenan¬",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1963,
+    82,
+    2336,
+    201
+   ],
+   "text": "Den 12 April",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    176,
+    2645,
+    298
+   ],
+   "text": "tenanten Liljehorn sagt sig hafva",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    252,
+    2617,
+    358
+   ],
+   "text": "hört och ej fått begrep om: at",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    322,
+    2640,
+    425
+   ],
+   "text": "sedan HäradsHöfdingen Nordell",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    383,
+    2677,
+    485
+   ],
+   "text": "förut Klockan 6 om aftonen yppat",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    453,
+    2636,
+    547
+   ],
+   "text": "för Secreteraren, at samma afton",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    513,
+    2623,
+    600
+   ],
+   "text": "kunde blifwa fråga om någon",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1927,
+    562,
+    2042,
+    609
+   ],
+   "text": "hade",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1967,
+    583,
+    2676,
+    678
+   ],
+   "text": "Secreteraren gjort Nordell",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    584,
+    1956,
+    663
+   ],
+   "text": "redolution",
+   "conf": 0.916
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    637,
+    2586,
+    739
+   ],
+   "text": "förtroende igen af hvad Herr",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    702,
+    2630,
+    804
+   ],
+   "text": "General Majoren Baron Puhlin",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    767,
+    2597,
+    861
+   ],
+   "text": "derom för Secreteraren nämnt:",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    836,
+    2643,
+    912
+   ],
+   "text": "och änteligen at detta samtal",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    902,
+    2649,
+    1000
+   ],
+   "text": "med Herr Baron och General Ma¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    969,
+    2676,
+    1087
+   ],
+   "text": "joren följakteligen skjedt förr än",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1050,
+    2666,
+    1165
+   ],
+   "text": "Secreteraren gått up til Öfversta",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1110,
+    2630,
+    1222
+   ],
+   "text": "Luntenanten Lilljehorn; Föröf¬",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1181,
+    2691,
+    1294
+   ],
+   "text": "rigt nekade Secreteraren, at han",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1255,
+    2671,
+    1363
+   ],
+   "text": "warit af Herr Baron och General",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1318,
+    2697,
+    1421
+   ],
+   "text": "Majoren anmodad, at i ånnat",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1388,
+    2646,
+    1504
+   ],
+   "text": "rörande revolutionen besöka Öf¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1453,
+    2278,
+    1545
+   ],
+   "text": "wersta Lieutenanten.",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1720,
+    1520,
+    2662,
+    1618
+   ],
+   "text": "Widare och i anledning af",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1575,
+    2650,
+    1675
+   ],
+   "text": "Secreterarens ärkännande, det",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1655,
+    2672,
+    1741
+   ],
+   "text": "Herr General Majoren Baron Pechlin",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1707,
+    2616,
+    1800
+   ],
+   "text": "anmodat honom gå omkring",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1786,
+    2654,
+    1866
+   ],
+   "text": "för at se om någon revolutioid",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1833,
+    2639,
+    1936
+   ],
+   "text": "kommo at för sig gå, fram¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1892,
+    2592,
+    1997
+   ],
+   "text": "stälte Actor, Borgmästaren",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1969,
+    2659,
+    2066
+   ],
+   "text": "Fagerström, til Secreterarens beswä¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    2030,
+    2650,
+    2129
+   ],
+   "text": "rande den fråga, om icke detta",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2411,
+    2117,
+    2622,
+    2191
+   ],
+   "text": "gifwit",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2756,
+    100,
+    2824,
+    169
+   ],
+   "text": "18",
+   "conf": 0.848
+  }
+ ]
+}

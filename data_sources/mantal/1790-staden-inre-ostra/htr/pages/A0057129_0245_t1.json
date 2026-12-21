@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0245_t1.jpg",
+ "width": 945,
+ "height": 1056,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    351,
+    627,
+    475
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    425,
+    611,
+    535
+   ],
+   "text": "Skomar K: anh:",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    513,
+    559,
+    618
+   ],
+   "text": "An: Gr: Kinn¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    586,
+    609,
+    703
+   ],
+   "text": "Son, Gesäl: Joh",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    662,
+    588,
+    777
+   ],
+   "text": "Welbert",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    746,
+    622,
+    869
+   ],
+   "text": "Skrädd. Gehål",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    847,
+    621,
+    946
+   ],
+   "text": "And: Zettergren",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    914,
+    599,
+    1010
+   ],
+   "text": "hos Sjöholm N: 668.",
+   "conf": 0.977
+  }
+ ]
+}

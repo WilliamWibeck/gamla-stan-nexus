@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0377_t2.jpg",
+ "width": 875,
+ "height": 1081,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    0,
+    501,
+    58
+   ],
+   "text": "N: 832.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    31,
+    629,
+    155
+   ],
+   "text": "Riddare Hus",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    112,
+    648,
+    225
+   ],
+   "text": "Secreteraren Carl",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    196,
+    668,
+    313
+   ],
+   "text": "Gust: Bungmanna",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    257,
+    626,
+    353
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    313,
+    586,
+    416
+   ],
+   "text": "dreng: Pet:",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    369,
+    658,
+    481
+   ],
+   "text": "Björckholm",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    431,
+    609,
+    511
+   ],
+   "text": "1: do 1sa",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    485,
+    649,
+    579
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    542,
+    637,
+    648
+   ],
+   "text": "1: rum med siden",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    611,
+    593,
+    686
+   ],
+   "text": "Malln",
+   "conf": 0.654
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    665,
+    637,
+    760
+   ],
+   "text": "11. dela fr Lüffter",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    728,
+    490,
+    803
+   ],
+   "text": "N: 833.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    779,
+    647,
+    886
+   ],
+   "text": "Vacktmäst.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    856,
+    686,
+    953
+   ],
+   "text": "And: Hedman",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    920,
+    615,
+    1000
+   ],
+   "text": "1: Sr nhr",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    962,
+    654,
+    1063
+   ],
+   "text": "lynst",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    460,
+    1023,
+    639,
+    1076
+   ],
+   "text": "son",
+   "conf": 0.97
+  }
+ ]
+}

@@ -1,0 +1,864 @@
+{
+ "image": "R0002232_0251.jpg",
+ "width": 3000,
+ "height": 2435,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    514,
+    71,
+    939,
+    146
+   ],
+   "text": "den 30. April",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    101,
+    1325,
+    199
+   ],
+   "text": "at han skulle taga för utwäg, i",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    178,
+    1373,
+    270
+   ],
+   "text": "anseende till the inteknade Banco¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    238,
+    1382,
+    349
+   ],
+   "text": "Capitaler, hwarföre han låtit lag¬",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    293,
+    1371,
+    403
+   ],
+   "text": "söka Majoren Rutbeck; och hwartil",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    356,
+    1367,
+    471
+   ],
+   "text": "jag swarade, at han kunde åter¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    415,
+    1354,
+    525
+   ],
+   "text": "kalla sin ansökning om en så¬",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    476,
+    1384,
+    580
+   ],
+   "text": "dan Förordning utkom. deruppå",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    542,
+    1370,
+    667
+   ],
+   "text": "gick Capitainen Ankarström sin wäg¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    607,
+    1357,
+    728
+   ],
+   "text": "och wåre jag fördömd! om jag se¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    667,
+    1378,
+    787
+   ],
+   "text": "dermera sett honom eller talat",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    731,
+    1353,
+    845
+   ],
+   "text": "wid honom. Det följer således",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    801,
+    1359,
+    918
+   ],
+   "text": "af sig sjelft, at Capitainen Ankan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    858,
+    1366,
+    989
+   ],
+   "text": "ström, som då omkring 1 1/2 års",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    925,
+    1352,
+    1032
+   ],
+   "text": "tid warit min hemlige fiende,",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    988,
+    1349,
+    1106
+   ],
+   "text": "och widare, sedan sistl: December",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    1054,
+    1358,
+    1173
+   ],
+   "text": "månad, min uppenbare owän,",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    1125,
+    1292,
+    1231
+   ],
+   "text": "icke kunnat anförtro mig",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    1198,
+    1316,
+    1294
+   ],
+   "text": "någon hemlighet, om någon",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    1249,
+    1369,
+    1371
+   ],
+   "text": "mordisk anläggning emot Högste",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    1331,
+    1377,
+    1448
+   ],
+   "text": "salig Kongl. Majt. Och at denne",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    1388,
+    1371,
+    1497
+   ],
+   "text": "min berättelse är sannfärdig,",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    1461,
+    1349,
+    1563
+   ],
+   "text": "det måtte förmodeligen Capitai¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1525,
+    1359,
+    1631
+   ],
+   "text": "nen Ankarström sjelf förut haf¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    1592,
+    1347,
+    1702
+   ],
+   "text": "wa tillstådt under sin gjorde",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    1662,
+    1373,
+    1765
+   ],
+   "text": "bekännelse; Äfwen som instor",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    1712,
+    1364,
+    1839
+   ],
+   "text": "del häraf kan med wittnen",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    1785,
+    1352,
+    1904
+   ],
+   "text": "bewisas, om så nödigt woro.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    1864,
+    995,
+    1974
+   ],
+   "text": "Stockholm d. 23. April 1792.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    939,
+    1884,
+    1344,
+    1989
+   ],
+   "text": "And: Nordell.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    705,
+    1940,
+    909,
+    2023
+   ],
+   "text": "häreftter",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1963,
+    1367,
+    2084
+   ],
+   "text": "Förmälandes härpå Nordell, at han",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    2053,
+    1364,
+    2159
+   ],
+   "text": "welat anföra detta par avance, dels",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    2126,
+    1359,
+    2214
+   ],
+   "text": "för at, som skjedt, upgifwa anlednin¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    2177,
+    1367,
+    2287
+   ],
+   "text": "gen til hans bekantskap och umgän¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    2239,
+    1379,
+    2339
+   ],
+   "text": "ge med Ankarström, dels ock at uplysa",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1435,
+    183,
+    1561,
+    268
+   ],
+   "text": "",
+   "conf": 0.551
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1934,
+    65,
+    2325,
+    144
+   ],
+   "text": "Den 30. April.",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1614,
+    97,
+    2721,
+    215
+   ],
+   "text": "det gigan Hedenstedts qvittnesmål ej wore",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1599,
+    176,
+    2744,
+    273
+   ],
+   "text": "til alla delar med sanning enligt; Och",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1604,
+    242,
+    2720,
+    328
+   ],
+   "text": "anhöll Nordell i öfrigt, at åtskillige",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    298,
+    2725,
+    409
+   ],
+   "text": "frågor, dem han skrifteligen för¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    353,
+    2727,
+    459
+   ],
+   "text": "fattat och nu uprepade kunde pigan",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1597,
+    415,
+    2728,
+    526
+   ],
+   "text": "Hedenstedt til beswärande föreställas.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    481,
+    2756,
+    589
+   ],
+   "text": "Borgmästaren Fagerström erinrade",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1608,
+    537,
+    2705,
+    657
+   ],
+   "text": "at de af Nordell upgifne frågor",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1603,
+    599,
+    2742,
+    732
+   ],
+   "text": "dels förut woro af wittnet uti hen¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1601,
+    677,
+    2721,
+    798
+   ],
+   "text": "nes berättelse beswärade, dels ock",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    738,
+    2748,
+    865
+   ],
+   "text": "icke hade med förewarande mål",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    810,
+    2707,
+    935
+   ],
+   "text": "gemenskap, och bestred derföre så",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1608,
+    869,
+    2724,
+    995
+   ],
+   "text": "mycket mera slike frågors före¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1624,
+    928,
+    2741,
+    1038
+   ],
+   "text": "ställande, som Borgmästaren",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1602,
+    1004,
+    2723,
+    1108
+   ],
+   "text": "icke kunde anse något annat",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    1065,
+    2704,
+    1185
+   ],
+   "text": "ändamål wara af Nordell",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    1115,
+    2733,
+    1233
+   ],
+   "text": "dermed åsyftadt, än at söka för¬",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1600,
+    1186,
+    2728,
+    1299
+   ],
+   "text": "willa wittnet uti sine utsagor",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1603,
+    1260,
+    2722,
+    1402
+   ],
+   "text": "hwilket ock lätteligen kunde in¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1603,
+    1336,
+    2711,
+    1470
+   ],
+   "text": "träffa: det wittnesmål pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1601,
+    1390,
+    2731,
+    1521
+   ],
+   "text": "Hedenstedt aflagt skulle wäl icke",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1602,
+    1466,
+    2708,
+    1580
+   ],
+   "text": "innebära något bindande skäl",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1607,
+    1515,
+    2728,
+    1654
+   ],
+   "text": "i sjelfwa saken, men i alla fall",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1601,
+    1592,
+    2738,
+    1728
+   ],
+   "text": "kunde Borgmästaren för at icke",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1604,
+    1659,
+    2736,
+    1795
+   ],
+   "text": "afwika ifrån den skyldighet Äm¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1606,
+    1729,
+    2754,
+    1852
+   ],
+   "text": "betet honom ålade, icke medgifwa,",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1603,
+    1797,
+    2716,
+    1922
+   ],
+   "text": "at Nordell, genom hwarjehanda",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    1863,
+    2690,
+    1998
+   ],
+   "text": "tillställningar, må få tillfälle",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1607,
+    1938,
+    2651,
+    2067
+   ],
+   "text": "at, efter önskan bortblanda",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1604,
+    2005,
+    2698,
+    2120
+   ],
+   "text": "wittnens berättelser; och påstod",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    2053,
+    2740,
+    2194
+   ],
+   "text": "sluteligen Borgmästaren Fagerström",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1600,
+    2135,
+    2727,
+    2272
+   ],
+   "text": "at i händelse Kong. HofRätten ej deß",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1600,
+    2191,
+    2731,
+    2318
+   ],
+   "text": "mindre skulle til Nordells anhållan",
+   "conf": 0.991
+  }
+ ]
+}

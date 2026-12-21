@@ -1,0 +1,142 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  15,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 14,
+   "answer": {
+    "head_title": "ÖfwerCommissa¬rien",
+    "head_name": "Carl Olsson",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Jon Lund",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "guldelähr",
+     "2 rum med sedan",
+     "Meubler.",
+     "Wacktmäst"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 29,
+   "answer": {
+    "head_title": "Kammererar",
+    "head_name": "Carl Bergström",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Gust.",
+      "count": 1,
+      "ages": [
+       80
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. silf. uhr",
+     "1: guldus",
+     "1: gulduhr",
+     "2: rum med sidan",
+     "Meubler"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 35,
+   "answer": {
+    "head_title": "Kammarskr:",
+    "head_name": "Otto Wallengren",
+    "head_sex": "m",
+    "head_age": 18,
+    "widow": false,
+    "people": [
+     {
+      "role": "städerskan",
+      "name": "An Caisa Cornelia Sandberg",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. åhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  15,
+  30
+ ]
+}

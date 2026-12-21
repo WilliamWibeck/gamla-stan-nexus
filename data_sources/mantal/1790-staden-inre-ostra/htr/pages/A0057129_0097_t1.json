@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0097_t1.jpg",
+ "width": 843,
+ "height": 1134,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    374,
+    631,
+    457
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    388,
+    620,
+    529
+   ],
+   "text": "Krigs Commissa¬",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    491,
+    623,
+    600
+   ],
+   "text": "rien And: Lundeberg",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    558,
+    595,
+    659
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    613,
+    594,
+    737
+   ],
+   "text": "drengen Magr",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    690,
+    618,
+    779
+   ],
+   "text": "Laurin.",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    749,
+    594,
+    835
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    816,
+    610,
+    908
+   ],
+   "text": "1: rum med siden",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    883,
+    518,
+    958
+   ],
+   "text": "Meubler.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    932,
+    572,
+    1037
+   ],
+   "text": "1: do med gl:",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    1000,
+    604,
+    1100
+   ],
+   "text": "siden Stolar.",
+   "conf": 0.991
+  }
+ ]
+}

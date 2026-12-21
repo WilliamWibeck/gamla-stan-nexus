@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0225_t3.jpg",
+ "width": 884,
+ "height": 901,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    68,
+    681,
+    182
+   ],
+   "text": "Silfwer Kneckten",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    142,
+    671,
+    272
+   ],
+   "text": "Joh: Goltberg",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    205,
+    681,
+    327
+   ],
+   "text": "1. siltl usen",
+   "conf": 0.766
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    583,
+    300,
+    650,
+    372
+   ],
+   "text": "6",
+   "conf": 0.403
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    357,
+    671,
+    518
+   ],
+   "text": "921 Madner Ester Lena",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    452,
+    675,
+    547
+   ],
+   "text": "Ramberg",
+   "conf": 0.948
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0130_t3.jpg",
+ "width": 898,
+ "height": 1153,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1,
+    569,
+    77
+   ],
+   "text": "No 327 til 330.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    28,
+    657,
+    155
+   ],
+   "text": "Badare Änkl",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    117,
+    600,
+    226
+   ],
+   "text": "Ma Lisa Geisler",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    188,
+    645,
+    316
+   ],
+   "text": "årl: Hyne Rs: 135: 26: 8.",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    267,
+    617,
+    368
+   ],
+   "text": "1/2 års do 8: 16",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    324,
+    641,
+    408
+   ],
+   "text": "143: 42. 8",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    369,
+    616,
+    497
+   ],
+   "text": "13 dubl: fenstl",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    452,
+    571,
+    543
+   ],
+   "text": "5: rsk. do",
+   "conf": 0.782
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    505,
+    561,
+    602
+   ],
+   "text": "1: mindre do",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    562,
+    619,
+    659
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0131_t1.jpg",
+ "width": 904,
+ "height": 1165,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    351,
+    665,
+    461
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    437,
+    648,
+    581
+   ],
+   "text": "Groshandl:",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    528,
+    657,
+    647
+   ],
+   "text": "Joh: P: Wennerqvist",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    602,
+    635,
+    690
+   ],
+   "text": "1: gr uhr",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    659,
+    629,
+    762
+   ],
+   "text": "Hust.",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    723,
+    648,
+    810
+   ],
+   "text": "1: gr uhr",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    474,
+    778,
+    618,
+    864
+   ],
+   "text": "son",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    813,
+    651,
+    929
+   ],
+   "text": "Son Carl Ib:, Lärer",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    884,
+    643,
+    975
+   ],
+   "text": "bli skrifn i Norrköp:",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    939,
+    534,
+    1027
+   ],
+   "text": "den Jan Gust:",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    988,
+    632,
+    1068
+   ],
+   "text": "1: gd visa",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    1040,
+    655,
+    1129
+   ],
+   "text": "2 rum med sida",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1099,
+    534,
+    1163
+   ],
+   "text": "Mellbler.",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1122,
+    648,
+    1163
+   ],
+   "text": "",
+   "conf": 0.38
+  }
+ ]
+}

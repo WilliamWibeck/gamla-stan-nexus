@@ -1,0 +1,792 @@
+{
+ "image": "R0002232_0337.jpg",
+ "width": 3000,
+ "height": 2421,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    558,
+    92,
+    861,
+    157
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    149,
+    1251,
+    267
+   ],
+   "text": "om förrädista stämplingar.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    245,
+    1297,
+    337
+   ],
+   "text": "5:o Lägger ock Herr Actor mig",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    312,
+    1331,
+    404
+   ],
+   "text": "til last, at jag med Herr Secretera¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    377,
+    1320,
+    477
+   ],
+   "text": "ren von Engeström skall hållit för¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    457,
+    1229,
+    556
+   ],
+   "text": "troliga och hemliga samtal;",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    525,
+    1308,
+    610
+   ],
+   "text": "Men åtminstone efter Riksda¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    598,
+    1305,
+    700
+   ],
+   "text": "gens flut har jag ingen gång rå¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    669,
+    1342,
+    765
+   ],
+   "text": "kat eller talat wid bemälte Herr",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    728,
+    1306,
+    834
+   ],
+   "text": "Secreterare, förr än den olyckliga",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    801,
+    1294,
+    896
+   ],
+   "text": "Fredagen, då jag hälsade honom",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    870,
+    1305,
+    977
+   ],
+   "text": "från Herr Baron Pechlin och bad",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    946,
+    1300,
+    1039
+   ],
+   "text": "honom återkomma til Söder¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1008,
+    1243,
+    1110
+   ],
+   "text": "malm, för at berätta mig",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1088,
+    1319,
+    1204
+   ],
+   "text": "hwad Herr Baron Pechlin sagt.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1155,
+    1285,
+    1266
+   ],
+   "text": "6o At Herr Actor skulle åbe¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1240,
+    1301,
+    1342
+   ],
+   "text": "ropa såsom mißtanke emot mig,",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1318,
+    1305,
+    1416
+   ],
+   "text": "hwad wittnet Pigan Hedenstedt",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1388,
+    1262,
+    1502
+   ],
+   "text": "berättadt, angående min Hu¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1483,
+    1293,
+    1597
+   ],
+   "text": "strus yttrande, det jag skulle haf¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1555,
+    1311,
+    1678
+   ],
+   "text": "wa anmat mig på masqueraden;",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1633,
+    1274,
+    1747
+   ],
+   "text": "det hade jag icke förmodat, och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1701,
+    1254,
+    1798
+   ],
+   "text": "det tyckes äfwen utmärka, at",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    1762,
+    546,
+    1820
+   ],
+   "text": "Actor",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    519,
+    1769,
+    1296,
+    1890
+   ],
+   "text": "taknat tilgång på alla",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1780,
+    503,
+    1878
+   ],
+   "text": "Herr",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1839,
+    1237,
+    1973
+   ],
+   "text": "gällande skjäl; Ty 1:o måge",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1914,
+    1290,
+    2023
+   ],
+   "text": "wittnen icke berätta hwad de",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1991,
+    1302,
+    2092
+   ],
+   "text": "af andras sägen weta 2:o är",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    2055,
+    1264,
+    2174
+   ],
+   "text": "min Hustru häröfwer icke",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    2133,
+    1278,
+    2234
+   ],
+   "text": "hörd och lärer icke kunna hö¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1110,
+    2214,
+    1261,
+    2270
+   ],
+   "text": "was",
+   "conf": 0.831
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1919,
+    75,
+    2256,
+    148
+   ],
+   "text": "den 3 Maji",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1694,
+    160,
+    2648,
+    272
+   ],
+   "text": "ras, 3:o Har jag såsom min Hu¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1694,
+    242,
+    2689,
+    347
+   ],
+   "text": "strus målsman förklarat den¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1693,
+    313,
+    2652,
+    414
+   ],
+   "text": "ne wittnes berättelse wara o¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1691,
+    397,
+    2674,
+    504
+   ],
+   "text": "sannfärdig och 4:o år det slu¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1957,
+    466,
+    2023,
+    510
+   ],
+   "text": "en",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1697,
+    471,
+    1964,
+    573
+   ],
+   "text": "teligen",
+   "conf": 0.907
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1971,
+    479,
+    2650,
+    566
+   ],
+   "text": "genom andre witt¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1694,
+    539,
+    2634,
+    650
+   ],
+   "text": "nen updagad sanning, at jag",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1697,
+    616,
+    2653,
+    713
+   ],
+   "text": "hwarken warit eller ärnat",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1691,
+    700,
+    2392,
+    789
+   ],
+   "text": "mig på masqueraden.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1759,
+    761,
+    2675,
+    860
+   ],
+   "text": "7o Anförer Herr Actor, det",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1797,
+    835,
+    1908,
+    888
+   ],
+   "text": "Skal",
+   "conf": 0.778
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1838,
+    840,
+    2694,
+    926
+   ],
+   "text": "med Herr Secreteraren von",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1694,
+    851,
+    1813,
+    932
+   ],
+   "text": "jag",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1697,
+    915,
+    2675,
+    1020
+   ],
+   "text": "Engeström den 17 Martii aftalt,",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1702,
+    985,
+    2651,
+    1085
+   ],
+   "text": "det wi skulle inrätta wara",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1705,
+    1059,
+    2684,
+    1182
+   ],
+   "text": "förklaringar emot Canningen;",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1796,
+    1135,
+    2786,
+    1248
+   ],
+   "text": "Men denne mig gjorde förom i föreri",
+   "conf": 0.819
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1711,
+    1208,
+    2689,
+    1317
+   ],
+   "text": "telse grundar åter Herr Actor",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1716,
+    1279,
+    2687,
+    1385
+   ],
+   "text": "blott på Engeströms ensidiga be¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1709,
+    1353,
+    2697,
+    1472
+   ],
+   "text": "rättelse, den jag icke annorlunda",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1708,
+    1429,
+    2660,
+    1535
+   ],
+   "text": "erkjändt, än åt Sju eller åtta",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1704,
+    1497,
+    2702,
+    1602
+   ],
+   "text": "dagar efter det olyckan händt och",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1701,
+    1573,
+    2625,
+    1693
+   ],
+   "text": "sedan flere personer redan",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1708,
+    1651,
+    2669,
+    1768
+   ],
+   "text": "blifwit arresterade, samt ryckte",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1710,
+    1727,
+    2671,
+    1840
+   ],
+   "text": "gick at omkring 136 personer",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1699,
+    1803,
+    2682,
+    1919
+   ],
+   "text": "widare skulle arresteras, så ha¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1712,
+    1875,
+    2709,
+    1996
+   ],
+   "text": "de Herr Secreteraren projecteradt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1713,
+    1954,
+    2707,
+    2052
+   ],
+   "text": "och oß emellan warit samtal, at",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    2042,
+    2698,
+    2144
+   ],
+   "text": "förtiga mitt ärende, då jag bad",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1711,
+    2100,
+    2670,
+    2209
+   ],
+   "text": "Engeström gå til Herr Baron",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2537,
+    2171,
+    2652,
+    2245
+   ],
+   "text": "Pe¬",
+   "conf": 0.992
+  }
+ ]
+}

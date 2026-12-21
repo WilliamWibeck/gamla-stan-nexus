@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0248_t2.jpg",
+ "width": 940,
+ "height": 1049,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    6,
+    513,
+    81
+   ],
+   "text": "dotren",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    51,
+    672,
+    198
+   ],
+   "text": "Jungfru H: E:",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    127,
+    686,
+    239
+   ],
+   "text": "Granbeck",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    205,
+    666,
+    349
+   ],
+   "text": "Gesällen Lars",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    289,
+    671,
+    406
+   ],
+   "text": "Tenström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    349,
+    661,
+    463
+   ],
+   "text": "1. Suhr.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    415,
+    647,
+    549
+   ],
+   "text": "Gosten And",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    488,
+    641,
+    600
+   ],
+   "text": "Hedforss.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    576,
+    629,
+    710
+   ],
+   "text": "2. pigor",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    790,
+    656,
+    927
+   ],
+   "text": "Kammarskrifw:",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    896,
+    626,
+    971
+   ],
+   "text": "i S: Tullen C: J:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    954,
+    659,
+    1047
+   ],
+   "text": "Stadtlander.",
+   "conf": 0.976
+  }
+ ]
+}

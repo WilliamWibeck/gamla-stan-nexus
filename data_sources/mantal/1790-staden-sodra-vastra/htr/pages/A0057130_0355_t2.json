@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0355_t2.jpg",
+ "width": 1026,
+ "height": 1356,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    64,
+    613,
+    190
+   ],
+   "text": "Husdräng ankl",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    138,
+    619,
+    246
+   ],
+   "text": "Ma Lisa Sjöström",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    229,
+    604,
+    314
+   ],
+   "text": "pigan",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    290,
+    609,
+    398
+   ],
+   "text": "håller Spisqu:",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    347,
+    417,
+    429
+   ],
+   "text": "No",
+   "conf": 0.896
+  }
+ ]
+}

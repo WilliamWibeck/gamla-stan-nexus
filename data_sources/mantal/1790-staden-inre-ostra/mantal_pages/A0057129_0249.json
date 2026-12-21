@@ -1,0 +1,193 @@
+{
+ "version": 2,
+ "n_lines": 21,
+ "model_heads": [
+  3,
+  9,
+  15,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "Enkan",
+    "head_name": "An: Cath: Lönnberg",
+    "head_sex": null,
+    "head_age": 19,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Samt Fr:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "kämnerskrifer",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "wid Riksgälds och",
+     "Landt tills Contoir"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 14,
+   "answer": {
+    "head_title": "Suhr",
+    "head_name": "Suhr",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25,
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Pet.",
+      "count": 1,
+      "ages": [
+       21,
+       52,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "Ljungström",
+      "name": "Ljungström",
+      "count": 1,
+      "ages": [
+       52,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Kronan Gusaren",
+      "name": "Kronan Gusaren",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": "Carl Modin",
+    "head_name": "Carl Modin",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       35
+      ]
+     },
+     {
+      "role": "hos",
+      "name": "Hertig Fr:",
+      "count": 1,
+      "ages": [
+       88,
+       4
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Kopparslagn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": "Mr",
+    "head_name": "Joh: Gassell",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       35
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  15,
+  20
+ ]
+}

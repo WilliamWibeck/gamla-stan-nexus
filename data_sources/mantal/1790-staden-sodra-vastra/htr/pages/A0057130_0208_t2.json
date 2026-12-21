@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0208_t2.jpg",
+ "width": 886,
+ "height": 949,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    13,
+    528,
+    76
+   ],
+   "text": "N: 505.",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    41,
+    644,
+    181
+   ],
+   "text": "Krydknäm¬",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    140,
+    675,
+    239
+   ],
+   "text": "Zach: Bosell",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    208,
+    632,
+    300
+   ],
+   "text": "1: Sr uti",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    265,
+    640,
+    358
+   ],
+   "text": "tjenstl",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    329,
+    630,
+    395
+   ],
+   "text": "som",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    359,
+    606,
+    452
+   ],
+   "text": "Bodbet: Er:",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    414,
+    674,
+    505
+   ],
+   "text": "Jerngren",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    466,
+    635,
+    542
+   ],
+   "text": "1: Sr åhr",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    527,
+    627,
+    635
+   ],
+   "text": "bodgasin Hans",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    583,
+    627,
+    673
+   ],
+   "text": "Winter",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    643,
+    632,
+    711
+   ],
+   "text": "1: do utje",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    696,
+    652,
+    781
+   ],
+   "text": "weckohgren upgift",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    757,
+    620,
+    842
+   ],
+   "text": "i Kgl: St: Cancell:",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    802,
+    630,
+    901
+   ],
+   "text": "8: dubl: fenstl",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    875,
+    572,
+    947
+   ],
+   "text": "7: mkl: do",
+   "conf": 0.925
+  }
+ ]
+}

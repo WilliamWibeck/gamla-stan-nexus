@@ -1,0 +1,141 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  8,
+  25,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "årl: Bodhyra",
+     "RDr 83: 16.",
+     "24 dubel: fanst",
+     "13 ankläde"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 24,
+   "answer": {
+    "head_title": "Pastor",
+    "head_name": "Prim: Döctor J: G: Flodin",
+    "head_sex": "m",
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Kudskin Joh: Thelin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Laquagen Er: Schylander",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: gd uhr",
+     "1: rum undsedan",
+     "Meublen.",
+     "1: par wagas",
+     "Hästar",
+     "1: Sn uhr.",
+     "1: Sr åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 27,
+   "answer": {
+    "head_title": "Hus Jungfrun",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       26,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 34,
+   "answer": {
+    "head_title": "Adjuncten Magist:",
+    "head_name": "Möller",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Tunason Manufaktur Bod.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "g: uhr",
+     "24 dubbis fönster",
+     "13 kala"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  8,
+  25,
+  28
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0295_t3.jpg",
+ "width": 871,
+ "height": 1093,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    12,
+    624,
+    125
+   ],
+   "text": "LifMedicus",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    87,
+    633,
+    188
+   ],
+   "text": "hos Hertig Fr: Ad:",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    141,
+    641,
+    252
+   ],
+   "text": "och Med: Doctoren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    202,
+    643,
+    285
+   ],
+   "text": "A: F: Wedenberg",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    248,
+    639,
+    344
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    305,
+    629,
+    382
+   ],
+   "text": "Frun",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    357,
+    637,
+    443
+   ],
+   "text": "1: gulduse.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    408,
+    647,
+    518
+   ],
+   "text": "Jungfru Lena Joh.",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    472,
+    609,
+    570
+   ],
+   "text": "Ekström.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    520,
+    642,
+    659
+   ],
+   "text": "drung. Pet: Nor¬",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    601,
+    654,
+    673
+   ],
+   "text": "Marck",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    652,
+    654,
+    735
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    719,
+    652,
+    795
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    748,
+    671,
+    848
+   ],
+   "text": "3: unne med sidan",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    828,
+    568,
+    902
+   ],
+   "text": "Meublin.",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    880,
+    661,
+    964
+   ],
+   "text": "1: arbets och",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    932,
+    617,
+    1030
+   ],
+   "text": "tjenst Häst.",
+   "conf": 0.931
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  2,
+  13,
+  18,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Uhr Fabriqueuren",
+    "head_name": "P: Ramstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Mjöhl",
+      "count": 1,
+      "ages": [
+       6,
+       7,
+       2
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Gust: Albin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "uhr",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd use",
+     "1 do 1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": "Gros Handl.",
+    "head_name": "Jan Bergman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Dumki",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Nils Grundin",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Do uhr",
+     "3 Gosar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 24,
+   "answer": {
+    "head_title": "Läkersk: Gr: Kåhrer",
+    "head_name": "Jan Gust: Palm",
+    "head_sex": "m",
+    "head_age": 21,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 6,
+      "ages": [
+       25,
+       2,
+       32,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Tractn ank. Bickman",
+     "No 42 Band Fabriqu:",
+     "Kruses bod."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 38,
+   "answer": {
+    "head_title": "Victualii handl:",
+    "head_name": "And: Broberg",
+    "head_sex": null,
+    "head_age": 69,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Catha",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "compagnon",
+      "name": "Ol: Engström",
+      "count": 1,
+      "ages": [
+       32,
+       4
+      ]
+     },
+     {
+      "role": "bodgoss",
+      "name": "Ad: Fr. Ekström",
+      "count": 2,
+      "ages": [
+       22,
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "And: Persson",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1: do uhr",
+     "10. dubl: fenstl.",
+     "6: enklade"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  18,
+  26
+ ]
+}

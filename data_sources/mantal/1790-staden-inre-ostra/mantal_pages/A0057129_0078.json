@@ -1,0 +1,132 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  10,
+  18,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Winstjänks ank",
+    "head_name": "C: Grevepigan",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Poster Elias Strömsten",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 16,
+   "answer": {
+    "head_title": "HofMundskänken",
+    "head_name": "Sv: Fristedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: guldiga"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 22,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Joh: Åvall",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. uhr",
+     "ljust.",
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Läder Handl:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: Holm Lund",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Er. Åkerlöf",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Pet: Londin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  18,
+  23
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0026_t3.jpg",
+ "width": 891,
+ "height": 1217,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    55,
+    620,
+    148
+   ],
+   "text": "N: 45 til 50.",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    100,
+    112,
+    635,
+    239
+   ],
+   "text": "83. Thenn Jutaren",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    198,
+    617,
+    278
+   ],
+   "text": "Jac: Sauer",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    257,
+    603,
+    346
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    306,
+    630,
+    404
+   ],
+   "text": "Hust.",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    360,
+    618,
+    448
+   ],
+   "text": "son",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    420,
+    627,
+    524
+   ],
+   "text": "2 dotte",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    489,
+    627,
+    596
+   ],
+   "text": "årl: Hyra Rp: 160.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    563,
+    630,
+    659
+   ],
+   "text": "14 dubl: fenstl.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    621,
+    524,
+    696
+   ],
+   "text": "2 mil do",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    679,
+    600,
+    778
+   ],
+   "text": "Gesäl: Gabr.",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    733,
+    615,
+    797
+   ],
+   "text": "malm",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    781,
+    618,
+    848
+   ],
+   "text": "1: metall uhr",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    820,
+    630,
+    937
+   ],
+   "text": "Apren Ph: Jac. Wolff",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    904,
+    616,
+    971
+   ],
+   "text": "piquen",
+   "conf": 0.799
+  }
+ ]
+}

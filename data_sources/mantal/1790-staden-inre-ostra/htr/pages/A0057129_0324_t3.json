@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0324_t3.jpg",
+ "width": 907,
+ "height": 1066,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    45,
+    681,
+    128
+   ],
+   "text": "Coopvaerdie Skepp",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    104,
+    678,
+    223
+   ],
+   "text": "1304 och Borg: i Stockhm",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    169,
+    691,
+    258
+   ],
+   "text": "Jöns Högman",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    227,
+    682,
+    318
+   ],
+   "text": "Gustl:",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    287,
+    687,
+    381
+   ],
+   "text": "1 do 1 do",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    368,
+    682,
+    457
+   ],
+   "text": "2 pigor",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    414,
+    692,
+    552
+   ],
+   "text": "håller Krog",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    492,
+    632,
+    592
+   ],
+   "text": "No 247.",
+   "conf": 0.974
+  }
+ ]
+}

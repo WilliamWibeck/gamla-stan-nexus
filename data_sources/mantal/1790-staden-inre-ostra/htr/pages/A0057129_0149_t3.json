@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0149_t3.jpg",
+ "width": 871,
+ "height": 1284,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    18,
+    652,
+    176
+   ],
+   "text": "C: Lindtwättersk",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    133,
+    639,
+    244
+   ],
+   "text": "Änkan Lena",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    203,
+    646,
+    305
+   ],
+   "text": "Westerberg",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    365,
+    656,
+    507
+   ],
+   "text": "Carl: Karm: dreng",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    472,
+    649,
+    579
+   ],
+   "text": "vid Landtmät.",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    530,
+    660,
+    642
+   ],
+   "text": "Cont: Lars Svan¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    594,
+    654,
+    677
+   ],
+   "text": "berg 1/2",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    650,
+    615,
+    733
+   ],
+   "text": "son",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    689,
+    655,
+    800
+   ],
+   "text": "Dotv: An: Magd",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    763,
+    659,
+    884
+   ],
+   "text": "äger krogfrihet",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    845,
+    561,
+    933
+   ],
+   "text": "No 410.",
+   "conf": 0.988
+  }
+ ]
+}

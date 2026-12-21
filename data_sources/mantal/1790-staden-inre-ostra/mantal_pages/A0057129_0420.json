@@ -1,0 +1,125 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  2,
+  10,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Bryggaren",
+    "head_name": "Larffs Winska",
+    "head_sex": null,
+    "head_age": 15,
+    "widow": false,
+    "people": [
+     {
+      "role": "Mussman",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Spanmå",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Wictual",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Larsson",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Bokbin",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 22,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "Hansk Alders Larskro Kustra",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Tref",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Semt",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Sen",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Erli",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 23,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ekman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  23
+ ]
+}

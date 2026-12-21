@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0036_t2.jpg",
+ "width": 949,
+ "height": 916,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    107,
+    685,
+    133
+   ],
+   "text": "Contunium Per Larsson",
+   "conf": 0.427
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    108,
+    668,
+    194
+   ],
+   "text": "Wacktmäst. i",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    169,
+    682,
+    260
+   ],
+   "text": "Just: Revis:, Jon",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    167,
+    213,
+    270
+   ],
+   "text": "121.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    238,
+    674,
+    326
+   ],
+   "text": "Sandström",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    304,
+    680,
+    392
+   ],
+   "text": "pigan",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    444,
+    690,
+    555
+   ],
+   "text": "Änke fru Major",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    520,
+    650,
+    628
+   ],
+   "text": "skan M: H:",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    533,
+    217,
+    625
+   ],
+   "text": "122.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    579,
+    647,
+    675
+   ],
+   "text": "Wrangell",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    639,
+    632,
+    728
+   ],
+   "text": "2 dotr",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    471,
+    725,
+    677,
+    804
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    795,
+    540,
+    876
+   ],
+   "text": "frittig",
+   "conf": 0.932
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0288_t1.jpg",
+ "width": 897,
+ "height": 1254,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    366,
+    651,
+    468
+   ],
+   "text": "N. 900 901. Transport",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    448,
+    639,
+    579
+   ],
+   "text": "Groshandlaren",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    525,
+    637,
+    638
+   ],
+   "text": "G: C: Koschell",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    588,
+    628,
+    680
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    642,
+    620,
+    720
+   ],
+   "text": "Frun",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    696,
+    628,
+    768
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    736,
+    632,
+    840
+   ],
+   "text": "2 Sr 2 dr Sr",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    809,
+    665,
+    949
+   ],
+   "text": "årl. Hyra RDr 570. 1/2",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    880,
+    619,
+    993
+   ],
+   "text": "Men betesjelf 300",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    959,
+    490,
+    1027
+   ],
+   "text": "i Källare och",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    965,
+    657,
+    1064
+   ],
+   "text": "Magr hyra 600 247",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    1036,
+    539,
+    1104
+   ],
+   "text": "Can. Lapitletation",
+   "conf": 0.471
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1063,
+    478,
+    1131
+   ],
+   "text": "Benct",
+   "conf": 0.388
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1084,
+    629,
+    1201
+   ],
+   "text": "Casseuren Hans",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1147,
+    598,
+    1231
+   ],
+   "text": "Risberg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1195,
+    632,
+    1252
+   ],
+   "text": "/: gulduhr",
+   "conf": 0.902
+  }
+ ]
+}

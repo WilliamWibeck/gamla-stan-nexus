@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0322_t2.jpg",
+ "width": 852,
+ "height": 1157,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    5,
+    588,
+    69
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    118,
+    28,
+    591,
+    158
+   ],
+   "text": "Styckjunk: änk.",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    88,
+    600,
+    181
+   ],
+   "text": "Joh: Holmberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    153,
+    573,
+    289
+   ],
+   "text": "håller Spisyn:",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    228,
+    517,
+    322
+   ],
+   "text": "No 57.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    295,
+    573,
+    387
+   ],
+   "text": "N. 812: et 813.",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    378,
+    587,
+    534
+   ],
+   "text": "HofKällare",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    457,
+    604,
+    574
+   ],
+   "text": "Cont: Pet: Törnqvist",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    524,
+    598,
+    611
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    583,
+    598,
+    671
+   ],
+   "text": "Swärmodren",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    617,
+    617,
+    730
+   ],
+   "text": "Vict: Handl. ank.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    700,
+    612,
+    790
+   ],
+   "text": "Sara Jerner",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    759,
+    631,
+    894
+   ],
+   "text": "årl: Hyra R: 33: 16",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    837,
+    627,
+    958
+   ],
+   "text": "15: dubl: fenst",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    902,
+    552,
+    1004
+   ],
+   "text": "1: enkel do",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    964,
+    555,
+    1067
+   ],
+   "text": "2 mindre do",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1035,
+    558,
+    1113
+   ],
+   "text": "pigan",
+   "conf": 0.964
+  }
+ ]
+}

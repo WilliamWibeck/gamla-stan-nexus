@@ -1,0 +1,792 @@
+{
+ "image": "R0002232_0064.jpg",
+ "width": 3000,
+ "height": 2410,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    534,
+    139,
+    915,
+    203
+   ],
+   "text": "Den 18. April",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    188,
+    1320,
+    272
+   ],
+   "text": "Kongl: Majt timade, utan på lan¬",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    259,
+    1300,
+    355
+   ],
+   "text": "det ifrån den 12. til och med den",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    330,
+    1178,
+    420
+   ],
+   "text": "18. nästl Martii. Afträdde.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    436,
+    392,
+    1343,
+    492
+   ],
+   "text": "Baron Ehrensvärd anförde,",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    467,
+    1319,
+    555
+   ],
+   "text": "det han icke ens wiste sig nå¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    520,
+    1353,
+    633
+   ],
+   "text": "gon gång hafwa sitt Ankarström",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    605,
+    1325,
+    701
+   ],
+   "text": "som för Baronen wore alde¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    665,
+    1318,
+    759
+   ],
+   "text": "les okänd; äfwensom Baro¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    730,
+    1320,
+    838
+   ],
+   "text": "nen icke haft någon bekant",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    792,
+    1313,
+    908
+   ],
+   "text": "skap med Grefwe Horn eller",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    858,
+    1333,
+    975
+   ],
+   "text": "talt med honom förr än den¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    924,
+    1324,
+    1039
+   ],
+   "text": "ne undersökning warit bör¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1005,
+    1324,
+    1100
+   ],
+   "text": "jad, dock innan Grefwe Horn",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1063,
+    1317,
+    1157
+   ],
+   "text": "och Baron Ehrenfvård derun¬",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1127,
+    1320,
+    1225
+   ],
+   "text": "der blifwit i häkte tagne.",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1182,
+    1312,
+    1268
+   ],
+   "text": "Baron Ehrensvärd återfördes",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1254,
+    1317,
+    1345
+   ],
+   "text": "til Arresten, och instältes Ma¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1314,
+    1316,
+    1415
+   ],
+   "text": "joren von Hartmansdorff,",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1381,
+    1307,
+    1471
+   ],
+   "text": "då Actor begärte at til up¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1449,
+    1306,
+    1540
+   ],
+   "text": "lysning härwida Majoren von",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1512,
+    1316,
+    1614
+   ],
+   "text": "Hartmansdorff warit hemma",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1574,
+    1298,
+    1675
+   ],
+   "text": "om natten, enär Högstsalig",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1631,
+    1308,
+    1736
+   ],
+   "text": "hans Kongl: Majt blefsku¬",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1699,
+    1307,
+    1782
+   ],
+   "text": "ten, och om Majoren med",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1770,
+    1297,
+    1871
+   ],
+   "text": "någon af the medbrottslige",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1826,
+    1315,
+    1938
+   ],
+   "text": "nyligen förut umgåts, Ma¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1893,
+    1298,
+    1983
+   ],
+   "text": "jorens Betjent Peter Jansson",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1951,
+    1269,
+    2057
+   ],
+   "text": "hwilken i sådant ändamål",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    2008,
+    1324,
+    2108
+   ],
+   "text": "på Kallelse woro upkommen",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    2069,
+    1297,
+    2168
+   ],
+   "text": "kunde warda edeligen hörd.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    2137,
+    1314,
+    2232
+   ],
+   "text": "Och som Majoren von Hart¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1082,
+    2203,
+    1337,
+    2264
+   ],
+   "text": "mansdorff",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1888,
+    122,
+    2314,
+    200
+   ],
+   "text": "Den 18. April",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    147,
+    2671,
+    298
+   ],
+   "text": "mans dorff på tilfrågan förkla¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    265,
+    2596,
+    367
+   ],
+   "text": "rade sig icke hafwa emot",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    326,
+    2626,
+    428
+   ],
+   "text": "Peter Janssons hörande af",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    384,
+    2686,
+    498
+   ],
+   "text": "påminna eller något jäf emot",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    447,
+    2629,
+    578
+   ],
+   "text": "honom at anföra; så belef",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    519,
+    2630,
+    644
+   ],
+   "text": "Peter Jansson förekallad.",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    590,
+    2619,
+    706
+   ],
+   "text": "och, efter det han upgifwit sig",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    649,
+    2646,
+    766
+   ],
+   "text": "wara 42. år gammal, född i",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    726,
+    2663,
+    839
+   ],
+   "text": "Revel, upfestrad i Luthersta",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    792,
+    2652,
+    905
+   ],
+   "text": "läran och sist i Finland be¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    853,
+    2603,
+    972
+   ],
+   "text": "gått Herrans heliga Matt¬",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    926,
+    2615,
+    1032
+   ],
+   "text": "wård, aflade han wittnes¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    987,
+    2652,
+    1098
+   ],
+   "text": "Eden, warnades at för mened",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1059,
+    2642,
+    1155
+   ],
+   "text": "sig noga til wåra taga, och",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1123,
+    2668,
+    1232
+   ],
+   "text": "derefter på frågor berätta.",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1193,
+    2593,
+    1288
+   ],
+   "text": "de: At han i Tår warit i",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1242,
+    2647,
+    1359
+   ],
+   "text": "tjenst hos Majoren von Hart¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1321,
+    2678,
+    1421
+   ],
+   "text": "mansdorff: at Majoren un¬",
+   "conf": 0.933
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1379,
+    2656,
+    1496
+   ],
+   "text": "gefärligen Klockan 2. på da¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1449,
+    2649,
+    1553
+   ],
+   "text": "gen fredagen den 16. nästl.",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1521,
+    2658,
+    1609
+   ],
+   "text": "Martii kommit hem, och utom",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1574,
+    2621,
+    1684
+   ],
+   "text": "det han på en kort stund",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1645,
+    2641,
+    1736
+   ],
+   "text": "warit til Artillerie gården",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1711,
+    2660,
+    1812
+   ],
+   "text": "wistats inne hela eftermid¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1777,
+    2637,
+    1882
+   ],
+   "text": "dagen i sällskap med några",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1853,
+    2648,
+    1953
+   ],
+   "text": "Herrar, de där jemte Majo¬",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1908,
+    2623,
+    2019
+   ],
+   "text": "ren roat sig med kortspul",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1965,
+    2635,
+    2078
+   ],
+   "text": "ibland hwilka wittnet upgaf",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    2045,
+    2642,
+    2154
+   ],
+   "text": "Majorens Broder och Majo¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    2106,
+    2594,
+    2205
+   ],
+   "text": "ren Wennerstierna. Sedan",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2414,
+    2190,
+    2581,
+    2205
+   ],
+   "text": "",
+   "conf": 0.138
+  }
+ ]
+}

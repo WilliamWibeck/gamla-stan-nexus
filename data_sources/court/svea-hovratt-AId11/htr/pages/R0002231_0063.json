@@ -1,0 +1,612 @@
+{
+ "image": "R0002231_0063.jpg",
+ "width": 3000,
+ "height": 2402,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    681,
+    86,
+    1112,
+    149
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    132,
+    1366,
+    263
+   ],
+   "text": "Karströms härom fälte utlåtelser.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    246,
+    1365,
+    344
+   ],
+   "text": "Sistledne fredag eftermidda¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    335,
+    1353,
+    441
+   ],
+   "text": "gen hade Ankarström hemkom¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    413,
+    1342,
+    529
+   ],
+   "text": "mit til Capitainen, der han",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    505,
+    1378,
+    614
+   ],
+   "text": "sutit och talt med Fruntimren",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    613,
+    1360,
+    712
+   ],
+   "text": "til Klockan åtta om aftonen;",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    715,
+    1349,
+    831
+   ],
+   "text": "och widare, at då Capitainen",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    814,
+    1345,
+    930
+   ],
+   "text": "i går morgonen, klockan unga¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    902,
+    1361,
+    1026
+   ],
+   "text": "färligen Sex, skickat sin dräng",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1000,
+    1352,
+    1133
+   ],
+   "text": "til Capitainen Ankarström för at",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1103,
+    1358,
+    1228
+   ],
+   "text": "hämta släda med sela, den An¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1215,
+    1349,
+    1334
+   ],
+   "text": "Karström lofwat låna honom til",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1307,
+    1352,
+    1438
+   ],
+   "text": "en förestående Landtresa, ha¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1410,
+    1307,
+    1542
+   ],
+   "text": "de Ankarström, wid drängens",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1507,
+    1375,
+    1646
+   ],
+   "text": "klappande på Kammardörren",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1603,
+    1362,
+    1721
+   ],
+   "text": "utkommit til honom samt up¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1713,
+    1344,
+    1835
+   ],
+   "text": "gått twänne troppor in i",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1796,
+    1376,
+    1932
+   ],
+   "text": "huset, der han skrifwit en",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1912,
+    1362,
+    2026
+   ],
+   "text": "billette, som han sedermera",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1996,
+    1362,
+    2087
+   ],
+   "text": "Lämnat drängen med an¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    2076,
+    1369,
+    2180
+   ],
+   "text": "wisning å hwad ställe han",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1997,
+    82,
+    2427,
+    149
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    133,
+    2719,
+    258
+   ],
+   "text": "skulle få gå at hämta slädan¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    244,
+    2716,
+    347
+   ],
+   "text": "Drängen, som då redan hörd om¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    296,
+    2697,
+    426
+   ],
+   "text": "talas den natten förrät ti¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    371,
+    2694,
+    530
+   ],
+   "text": "mäde olyckeliga händelsen",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    460,
+    2702,
+    615
+   ],
+   "text": "hade berättat den för An¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    563,
+    2718,
+    716
+   ],
+   "text": "Karström, hwilken derpå ingen",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    667,
+    2325,
+    816
+   ],
+   "text": "ting skall swarat.",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    748,
+    2701,
+    903
+   ],
+   "text": "På tilfrågan, om Capitainen",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2472,
+    856,
+    2608,
+    904
+   ],
+   "text": "varit",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    867,
+    2711,
+    1016
+   ],
+   "text": "deße sistförflutne dagar hem¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    955,
+    2653,
+    1084
+   ],
+   "text": "ma hos Ankarström? swarade",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1053,
+    2664,
+    1187
+   ],
+   "text": "Capitainen, det han förleden",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1148,
+    2670,
+    1286
+   ],
+   "text": "Thorsdagsmorgon infunnit",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1254,
+    2661,
+    1386
+   ],
+   "text": "sig hos honom i afseende",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1335,
+    2677,
+    1478
+   ],
+   "text": "på et åstundadt lån å hans",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2215,
+    1394,
+    2693,
+    1476
+   ],
+   "text": "kant för en bemedlad",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2181,
+    1416,
+    2273,
+    1447
+   ],
+   "text": "tamma",
+   "conf": 0.714
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1430,
+    2213,
+    1504
+   ],
+   "text": "derom Ankarström, som Capi¬",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2028,
+    1453,
+    2676,
+    1568
+   ],
+   "text": "han hade wid det",
+   "conf": 0.905
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1748,
+    1465,
+    2444,
+    1520
+   ],
+   "text": "man, förrut gjort honom anbud.",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1498,
+    1998,
+    1579
+   ],
+   "text": "ägendom",
+   "conf": 0.923
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1557,
+    2669,
+    1669
+   ],
+   "text": "tilfället uti Ankarströms Kam¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1655,
+    2688,
+    1765
+   ],
+   "text": "mare sedt twänne par stör¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1750,
+    2712,
+    1875
+   ],
+   "text": "re pistoler, liggande i en vrå,",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1834,
+    2684,
+    1968
+   ],
+   "text": "samt en stor tälgknif uppå",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1945,
+    2698,
+    2071
+   ],
+   "text": "Kakelugnen, hwilket dock icke",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    2048,
+    2702,
+    2155
+   ],
+   "text": "kunnat förefalla honom miss¬",
+   "conf": 0.987
+  }
+ ]
+}

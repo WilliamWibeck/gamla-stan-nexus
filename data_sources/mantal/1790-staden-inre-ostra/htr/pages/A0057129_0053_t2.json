@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0053_t2.jpg",
+ "width": 884,
+ "height": 896,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    50,
+    628,
+    173
+   ],
+   "text": "Silkes Under",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    138,
+    625,
+    255
+   ],
+   "text": "Idkaren Andr",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    199,
+    626,
+    305
+   ],
+   "text": "Torstenius",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    253,
+    634,
+    342
+   ],
+   "text": "1: sistl: uhr",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    317,
+    638,
+    409
+   ],
+   "text": "Hust:",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    378,
+    657,
+    460
+   ],
+   "text": "1: guldust:",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    422,
+    641,
+    553
+   ],
+   "text": "Slägtinge Br. SS:",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    503,
+    592,
+    596
+   ],
+   "text": "Moberg",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    569,
+    651,
+    663
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    611,
+    639,
+    742
+   ],
+   "text": "håller här des",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    674,
+    636,
+    777
+   ],
+   "text": "Silkes Bod.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    836,
+    588,
+    894
+   ],
+   "text": "N: 112 til 124.",
+   "conf": 0.943
+  }
+ ]
+}

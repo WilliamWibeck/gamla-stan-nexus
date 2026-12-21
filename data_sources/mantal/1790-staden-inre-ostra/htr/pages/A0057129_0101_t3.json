@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0101_t3.jpg",
+ "width": 842,
+ "height": 1138,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1,
+    604,
+    71
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    39,
+    617,
+    134
+   ],
+   "text": "håller Krog",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    106,
+    496,
+    196
+   ],
+   "text": "No 172.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    173,
+    576,
+    270
+   ],
+   "text": "2: pigor",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    235,
+    404,
+    344
+   ],
+   "text": "",
+   "conf": 0.182
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    330,
+    616,
+    457
+   ],
+   "text": "Afsked: Art:",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    412,
+    620,
+    520
+   ],
+   "text": "Constapeln No",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    486,
+    630,
+    597
+   ],
+   "text": "Westerström",
+   "conf": 0.997
+  }
+ ]
+}

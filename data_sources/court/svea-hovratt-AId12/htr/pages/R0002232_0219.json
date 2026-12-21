@@ -1,0 +1,612 @@
+{
+ "image": "R0002232_0219.jpg",
+ "width": 3000,
+ "height": 2387,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    580,
+    135,
+    1026,
+    216
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    170,
+    1323,
+    298
+   ],
+   "text": "bordt finna sig skyldig med alla",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    258,
+    1287,
+    377
+   ],
+   "text": "möjeliga Krafter och utan at",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    332,
+    1393,
+    478
+   ],
+   "text": "dölja sin föresats möta och afvärsa",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    423,
+    1321,
+    556
+   ],
+   "text": "de förrådeliga stämplingar, som",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    503,
+    1334,
+    620
+   ],
+   "text": "emot Konungens derå Person",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    585,
+    1404,
+    695
+   ],
+   "text": "och Riket å färde warit, så ägnar",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    668,
+    1399,
+    799
+   ],
+   "text": "mig itemt, at hafva något afseende",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    744,
+    1385,
+    886
+   ],
+   "text": "på den ursäkt, Herr Öfwerste Lieute¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    836,
+    1408,
+    951
+   ],
+   "text": "nanten af sin til Konungen afsände",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    919,
+    861,
+    1032
+   ],
+   "text": "billet sökt hämta.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    456,
+    979,
+    1334,
+    1119
+   ],
+   "text": "Och emedan Herr Öfwerste",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1079,
+    1396,
+    1175
+   ],
+   "text": "Lieutenanten, enligt hvad anfördt är,",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1142,
+    1354,
+    1274
+   ],
+   "text": "genom egen friwillig bekännelse.",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1227,
+    1291,
+    1347
+   ],
+   "text": "som genom witnen, de andre",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1314,
+    1342,
+    1428
+   ],
+   "text": "brottsligas berättelser och flere",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1406,
+    1369,
+    1526
+   ],
+   "text": "omständigheter blifwit styrkt, är",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1487,
+    1365,
+    1615
+   ],
+   "text": "derom öfwertygad, at redan före",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1579,
+    1381,
+    1708
+   ],
+   "text": "Riksdagen hafwa ingått i stämp¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1668,
+    1312,
+    1802
+   ],
+   "text": "ling emot sin Konung, utan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1760,
+    1372,
+    1877
+   ],
+   "text": "ock sedermera med råd och vilja",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1864,
+    1392,
+    1991
+   ],
+   "text": "befrämjat de förrädeliga stämpt",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1940,
+    1309,
+    2085
+   ],
+   "text": "lingar, som emot Konungens",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    2039,
+    1405,
+    2144
+   ],
+   "text": "dyra Person å färde varit, utan",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    728,
+    2136,
+    1375,
+    2144
+   ],
+   "text": "",
+   "conf": 0.887
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1947,
+    96,
+    2357,
+    186
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    155,
+    2592,
+    267
+   ],
+   "text": "at dem afwärja, så mycket han",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    241,
+    2624,
+    349
+   ],
+   "text": "kunnat och förmått, eller i tid",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    312,
+    2632,
+    450
+   ],
+   "text": "uptäckt; ty påstår jag, at Öf¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    396,
+    2660,
+    545
+   ],
+   "text": "werste Lieutenanten Lilljehorn, som",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    494,
+    2660,
+    609
+   ],
+   "text": "derigenom förwärkat ledeligt stånd",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    574,
+    2651,
+    685
+   ],
+   "text": "och alt medborgerligt anseende, för",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    660,
+    2671,
+    786
+   ],
+   "text": "detta förhållande giort sig skyl¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    738,
+    2662,
+    875
+   ],
+   "text": "dig til det dödsstraff, som Lagen",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    825,
+    2657,
+    954
+   ],
+   "text": "i 2. och 3. §. §. 4. Cap: hustgätnings",
+   "conf": 0.924
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    916,
+    2697,
+    1045
+   ],
+   "text": "Bln utsätter; Och at dess egendom",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    999,
+    2672,
+    1130
+   ],
+   "text": "i löst och fast måtte under Kro¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1105,
+    2057,
+    1228
+   ],
+   "text": "nan indragas.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1843,
+    1189,
+    2627,
+    1275
+   ],
+   "text": "Under denna ransakning",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    1251,
+    2660,
+    1366
+   ],
+   "text": "har Herr Cancellie Rådet och Ridda¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1328,
+    2604,
+    1456
+   ],
+   "text": "ren af Kongl: Nordstjerne Orden",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    1415,
+    2683,
+    1539
+   ],
+   "text": "Jacob von Ingeström ej allenast blif¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1497,
+    2638,
+    1612
+   ],
+   "text": "wit indragen såsom med wetande",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1584,
+    2629,
+    1679
+   ],
+   "text": "om Konunga mordet, utan ock",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    1668,
+    2725,
+    1766
+   ],
+   "text": "därmed beträdd, at Herr Cancellie",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    1749,
+    2691,
+    1872
+   ],
+   "text": "Rådet warit omtänkt, at befräm¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1838,
+    2656,
+    1975
+   ],
+   "text": "ja en genom Konungens död på¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1928,
+    2573,
+    2068
+   ],
+   "text": "syftad regements förändring.",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1799,
+    2010,
+    2668,
+    2113
+   ],
+   "text": "honom de redant andra med¬",
+   "conf": 0.916
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    2103,
+    2690,
+    2186
+   ],
+   "text": "brottsligas berättelser, har det emot",
+   "conf": 0.994
+  }
+ ]
+}

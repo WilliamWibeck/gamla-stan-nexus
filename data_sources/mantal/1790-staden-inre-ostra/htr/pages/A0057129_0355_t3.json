@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0355_t3.jpg",
+ "width": 886,
+ "height": 1084,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    10,
+    682,
+    128
+   ],
+   "text": "Groshandl:",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    63,
+    682,
+    164
+   ],
+   "text": "Dan: Asplund",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    115,
+    660,
+    205
+   ],
+   "text": "enkl: 1: gulduhr",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    170,
+    653,
+    261
+   ],
+   "text": "1. arbetshäst.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    232,
+    646,
+    337
+   ],
+   "text": "Cont:n bet: Joh:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    295,
+    618,
+    379
+   ],
+   "text": "Werdier",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    328,
+    647,
+    406
+   ],
+   "text": "1: gulduse.",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    381,
+    660,
+    508
+   ],
+   "text": "Jungfru An. Cath:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    438,
+    668,
+    515
+   ],
+   "text": "Berg",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    492,
+    677,
+    606
+   ],
+   "text": "Krong. Jon: Jansson",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    462,
+    577,
+    669,
+    680
+   ],
+   "text": "2 pigor",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    713,
+    681,
+    841
+   ],
+   "text": "Kryddkänning",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    812,
+    670,
+    892
+   ],
+   "text": "Fr: Bergman",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    812,
+    209,
+    930
+   ],
+   "text": "430",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    860,
+    672,
+    933
+   ],
+   "text": "1: silfver",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    906,
+    672,
+    1007
+   ],
+   "text": "Bodgaren Carl",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    958,
+    678,
+    1046
+   ],
+   "text": "Fr Wargenten",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    458,
+    1014,
+    675,
+    1070
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  }
+ ]
+}

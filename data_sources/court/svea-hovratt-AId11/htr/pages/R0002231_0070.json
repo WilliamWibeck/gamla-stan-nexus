@@ -1,0 +1,564 @@
+{
+ "image": "R0002231_0070.jpg",
+ "width": 3000,
+ "height": 2408,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    583,
+    104,
+    1014,
+    167
+   ],
+   "text": "Den 18 Martii.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    162,
+    1369,
+    276
+   ],
+   "text": "Widare förmälte Herr Baron",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    252,
+    1395,
+    356
+   ],
+   "text": "och HofStallmästaren, at Konun¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    326,
+    1379,
+    446
+   ],
+   "text": "gen en stund förrut wid Mas¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    418,
+    1335,
+    525
+   ],
+   "text": "queradens början warit inne",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    504,
+    1374,
+    599
+   ],
+   "text": "i sin Lilla Loge, omasquerad och",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    589,
+    1364,
+    693
+   ],
+   "text": "uti de kläder han den dagen",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    685,
+    1404,
+    789
+   ],
+   "text": "burit. Herr Baron och HofRall¬",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    759,
+    1375,
+    874
+   ],
+   "text": "mästaren hade då äfwen we¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    852,
+    1328,
+    973
+   ],
+   "text": "rit Konungen följaktig, och",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    942,
+    1313,
+    1055
+   ],
+   "text": "sedan Konungen någon stund",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1031,
+    1321,
+    1152
+   ],
+   "text": "åsedt de på Theatren gående",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1126,
+    1366,
+    1247
+   ],
+   "text": "personer, ibland hwilka han",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1216,
+    1395,
+    1334
+   ],
+   "text": "äfwen funnit Grefwe Lövenhielm",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1325,
+    1321,
+    1433
+   ],
+   "text": "och med honom talat, hade",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1398,
+    1328,
+    1533
+   ],
+   "text": "Konungen med Herr Baron¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1517,
+    1358,
+    1642
+   ],
+   "text": "och Hofstallmästaren begifvit",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1616,
+    1368,
+    1733
+   ],
+   "text": "sig up i konungens rum, der¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1718,
+    1288,
+    1820
+   ],
+   "text": "ifrån de sedermera, på sätt",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1806,
+    1327,
+    1940
+   ],
+   "text": "förmält är, åter nedkommit",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1897,
+    1358,
+    2006
+   ],
+   "text": "i Domins klädde; dock konun¬",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1992,
+    1376,
+    2118
+   ],
+   "text": "gen efter wanligheten ej an¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    2080,
+    1324,
+    2161
+   ],
+   "text": "norlunda masquerad, än at",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1977,
+    98,
+    2425,
+    176
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    166,
+    2676,
+    289
+   ],
+   "text": "han lätteligen kunnat igen¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    268,
+    1885,
+    346
+   ],
+   "text": "kännas.",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1700,
+    327,
+    2715,
+    442
+   ],
+   "text": "Herr Baron och Hofftallmästa¬",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    406,
+    2699,
+    499
+   ],
+   "text": "ren berättade widare: at vid",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    492,
+    2691,
+    595
+   ],
+   "text": "slutet af Soupéen hade Herr",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    569,
+    2716,
+    677
+   ],
+   "text": "Baron och Hofstallmästaren, som",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    658,
+    2729,
+    783
+   ],
+   "text": "setat näst til Konungen blif¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    762,
+    2732,
+    860
+   ],
+   "text": "wit warse, at en Drage öfver¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    845,
+    2725,
+    957
+   ],
+   "text": "lämnat Hans Majst et bref,",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    927,
+    2736,
+    1052
+   ],
+   "text": "som Konungen genast öpnat",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1026,
+    2736,
+    1143
+   ],
+   "text": "och efter hwad Herr Baron och",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1125,
+    2747,
+    1244
+   ],
+   "text": "HofStallmästaren sig erinrade",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1206,
+    2687,
+    1345
+   ],
+   "text": "twänne gånger genomläst;",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1306,
+    2708,
+    1443
+   ],
+   "text": "wid efterfrågan hade Piagen",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1406,
+    2719,
+    1527
+   ],
+   "text": "berättat sig hafwa emot¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1491,
+    2730,
+    1629
+   ],
+   "text": "tagit detta bref af en Kam¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1587,
+    2767,
+    1699
+   ],
+   "text": "mar-Laquaij, som åter tilkän¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1697,
+    2738,
+    1809
+   ],
+   "text": "na gifwit, at en okänd karl",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1781,
+    2723,
+    1906
+   ],
+   "text": "det samma til honom upbu¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1890,
+    2709,
+    1997
+   ],
+   "text": "rit; och hade Konungen deref¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1971,
+    2727,
+    2088
+   ],
+   "text": "ter befalt at noga skulle un¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    2059,
+    2705,
+    2159
+   ],
+   "text": "dersökas, hvarifrån brefwet",
+   "conf": 0.988
+  }
+ ]
+}

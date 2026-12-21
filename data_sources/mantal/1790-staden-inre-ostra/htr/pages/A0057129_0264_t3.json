@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0264_t3.jpg",
+ "width": 970,
+ "height": 811,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    12,
+    693,
+    124
+   ],
+   "text": "Rusthålr Hust.",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    89,
+    683,
+    192
+   ],
+   "text": "An: Cath: Damm",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    450,
+    147,
+    639,
+    213
+   ],
+   "text": "1: do",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    184,
+    665,
+    270
+   ],
+   "text": "lefva ej med man",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    231,
+    651,
+    357
+   ],
+   "text": "Systren J: Lotta",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    302,
+    637,
+    397
+   ],
+   "text": "Westerberg",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    358,
+    668,
+    453
+   ],
+   "text": "pigan",
+   "conf": 0.972
+  }
+ ]
+}

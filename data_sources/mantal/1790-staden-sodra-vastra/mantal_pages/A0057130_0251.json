@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  4,
+  13,
+  19,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Gr: St: Forssman",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 12,
+   "answer": {
+    "head_title": "Marqueuren",
+    "head_name": "Carl Brunström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "De Broen",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Billand",
+      "count": 1,
+      "ages": [
+       13,
+       4
+      ]
+     },
+     {
+      "role": "spisqvartare",
+      "name": "Spisqvartares",
+      "count": 1,
+      "ages": [
+       13,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "privil: hållas hä"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 18,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "P: H: Schön.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Sr",
+      "name": "Engström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "Cont: bet: H: P:",
+     "1: Sr ehr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 26,
+   "answer": {
+    "head_title": "Laquaijen",
+    "head_name": "Dav. Sandberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Pet:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "men",
+      "name": "med sidan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "menli:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 34,
+   "answer": {
+    "head_title": "Kamerer",
+    "head_name": "Anke Ahlgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "L: F: Ahlgren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Gr: Lisa Ahlgren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "jungfru",
+      "name": "Anticu Grönberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dreng",
+      "name": "Lars Sundell",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  13,
+  19,
+  27
+ ]
+}

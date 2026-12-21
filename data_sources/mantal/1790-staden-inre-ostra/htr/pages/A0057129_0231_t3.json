@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0231_t3.jpg",
+ "width": 879,
+ "height": 1127,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    31,
+    427,
+    97
+   ],
+   "text": "2",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    35,
+    640,
+    169
+   ],
+   "text": "Skrädd: Mr",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    141,
+    663,
+    248
+   ],
+   "text": "Jon. Lindberg",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    201,
+    656,
+    318
+   ],
+   "text": "Hust.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    278,
+    611,
+    363
+   ],
+   "text": "hon",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    330,
+    609,
+    431
+   ],
+   "text": "2de",
+   "conf": 0.702
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    428,
+    639,
+    522
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    526,
+    662,
+    683
+   ],
+   "text": "Språkmäst.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    641,
+    666,
+    737
+   ],
+   "text": "Silvester Parpationi",
+   "conf": 0.97
+  }
+ ]
+}

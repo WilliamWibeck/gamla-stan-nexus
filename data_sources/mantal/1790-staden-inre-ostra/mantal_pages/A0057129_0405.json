@@ -1,0 +1,201 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  3,
+  10,
+  13,
+  20,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "betjenten",
+      "name": "Joh:",
+      "count": 1,
+      "ages": [
+       19,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Extra Skafferie"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "P: Uhr",
+    "head_name": "Jacob Maijsner",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Rät Yxellbom",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Chr: Brolamb.",
+      "count": 6,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "",
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1600 Hjelpkärlen i Skaffen",
+     "1601 Tenntwätterskan"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "Kopparskererskan",
+    "head_name": "Cath: Kämpa",
+    "head_sex": "f",
+    "head_age": 61,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 19,
+   "answer": {
+    "head_title": "Munskänks Bri¬",
+    "head_name": "P: Ahlqvist",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "flickan",
+      "name": "Carolina",
+      "count": 1,
+      "ages": [
+       23,
+       48
+      ]
+     },
+     {
+      "role": "Hjelpkarlen",
+      "name": "i Silfwer",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Kammaren",
+      "name": "Goltberg",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1 Sk Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": "Ibm",
+    "head_name": "Carl Moberg",
+    "head_sex": "m",
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "10r Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 23,
+   "answer": {
+    "head_title": "Ibm",
+    "head_name": "And: Ekholm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Caffe",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19,
+       4,
+       4,
+       28
+      ]
+     }
+    ],
+    "items": [
+     "160"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  12,
+  20,
+  22
+ ]
+}

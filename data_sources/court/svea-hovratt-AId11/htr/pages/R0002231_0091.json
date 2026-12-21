@@ -1,0 +1,732 @@
+{
+ "image": "R0002231_0091.jpg",
+ "width": 3000,
+ "height": 2456,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    603,
+    50,
+    1072,
+    183
+   ],
+   "text": "Den 20. Martii.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    130,
+    1414,
+    275
+   ],
+   "text": "Kamar-tjenare och Hof-Mästare hos",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    232,
+    1375,
+    352
+   ],
+   "text": "framledne Herr RiksRådet Grefwe",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    303,
+    1432,
+    405
+   ],
+   "text": "Ad: Horn samt therefter hos Kamar¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    368,
+    1411,
+    485
+   ],
+   "text": "Herren de Geér på Hinspang; men vore",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    440,
+    1428,
+    539
+   ],
+   "text": "nu boende på LadugårdsLandet wid stora",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    515,
+    1420,
+    636
+   ],
+   "text": "Hummelgårdsgatan I anledning af",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    579,
+    1418,
+    684
+   ],
+   "text": "Kongl. Reger ägen i nästledne dag ut¬",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    654,
+    1353,
+    757
+   ],
+   "text": "färdade och genom drumslag",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    717,
+    1363,
+    807
+   ],
+   "text": "publiceraden kundige delse infunno",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    789,
+    1391,
+    890
+   ],
+   "text": "han sig för at uplåta mån som",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    856,
+    1360,
+    957
+   ],
+   "text": "han förmente hon gem upber",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    865,
+    825,
+    958
+   ],
+   "text": "han förmente",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    919,
+    1370,
+    1036
+   ],
+   "text": "med thet swåra bort åte hon",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    998,
+    1058,
+    1102
+   ],
+   "text": "til undersökning här",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1079,
+    1104,
+    1188
+   ],
+   "text": "hades; Men som Hans",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1152,
+    1186,
+    1269
+   ],
+   "text": "Herr Grefwen och Riksdrotse",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1231,
+    1393,
+    1347
+   ],
+   "text": "uti Regeringen, så förstånden des",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1311,
+    1389,
+    1429
+   ],
+   "text": "Dahl, det han hade at hos Han",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1382,
+    1362,
+    1512
+   ],
+   "text": "Excellence sig genast inställa",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1486,
+    1382,
+    1579
+   ],
+   "text": "och anmäla hwad honom i berörd",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1553,
+    1370,
+    1664
+   ],
+   "text": "mål wore kunnigt. Afträdde.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    1628,
+    1419,
+    1737
+   ],
+   "text": "I hwilket afseende underteck¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1698,
+    1411,
+    1803
+   ],
+   "text": "nad Notarie äfwen antyddes at här¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1773,
+    1370,
+    1878
+   ],
+   "text": "om hans Excellence underrättelse",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1843,
+    678,
+    1929
+   ],
+   "text": "meddela.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    851,
+    1869,
+    1399,
+    2005
+   ],
+   "text": "E; L; Laurin.",
+   "conf": 0.821
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2632,
+    41,
+    2888,
+    115
+   ],
+   "text": "Genomsedt",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1889,
+    111,
+    2522,
+    219
+   ],
+   "text": "1792 den 21 Martii",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1833,
+    205,
+    2359,
+    320
+   ],
+   "text": "Stora Rummet.",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1581,
+    287,
+    2598,
+    407
+   ],
+   "text": "Närwarande: Hans Excellence",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1577,
+    366,
+    2663,
+    459
+   ],
+   "text": "Herr RiksDrotset, Presidenten Aca¬",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1572,
+    428,
+    2655,
+    520
+   ],
+   "text": "demiæ Cancelleren samt Riddaren",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1580,
+    484,
+    2667,
+    588
+   ],
+   "text": "och Commendeuren af Kongl: Maijts",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1573,
+    535,
+    2657,
+    640
+   ],
+   "text": "orden, Högwälborne Grefwe Carl",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1567,
+    580,
+    2287,
+    666
+   ],
+   "text": "Axel Wachtmeister.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1569,
+    637,
+    2697,
+    743
+   ],
+   "text": "Herr vice Présidenten Adam Fredenstierna",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1575,
+    708,
+    2674,
+    806
+   ],
+   "text": "Herrar HofRättsRåd och Assessorer:",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1852,
+    781,
+    2601,
+    916
+   ],
+   "text": "Baron Fredric Cronstedt.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1876,
+    878,
+    2353,
+    967
+   ],
+   "text": "Nils Zellen.",
+   "conf": 0.926
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1846,
+    933,
+    2456,
+    1009
+   ],
+   "text": "Carl Johan Norell.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1843,
+    985,
+    2546,
+    1082
+   ],
+   "text": "Johan Isacc Hellmansson.",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1831,
+    1054,
+    2626,
+    1141
+   ],
+   "text": "Johan Ludvig von Ehrenheim.",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1822,
+    1124,
+    2541,
+    1219
+   ],
+   "text": "Magnus Petter Rosbeck.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1861,
+    1187,
+    2462,
+    1296
+   ],
+   "text": "Carl Estenberg.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1822,
+    1257,
+    2545,
+    1374
+   ],
+   "text": "Johan Carl Stillman",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1816,
+    1331,
+    2394,
+    1423
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1834,
+    1388,
+    2566,
+    1488
+   ],
+   "text": "Johan Wilhelm Herlin.",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1588,
+    1428,
+    2637,
+    1569
+   ],
+   "text": "Herr Lagman Jöran Schröderheim.",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1847,
+    1519,
+    2543,
+    1597
+   ],
+   "text": "Carl Petter Sebenius.",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1836,
+    1580,
+    2542,
+    1661
+   ],
+   "text": "Eric Magnus Lönnrot.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1837,
+    1643,
+    2565,
+    1733
+   ],
+   "text": "Carl Gustaf Gråsteén.",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1824,
+    1705,
+    2576,
+    1795
+   ],
+   "text": "Johan Adam Widman.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1821,
+    1776,
+    2570,
+    1887
+   ],
+   "text": "Carl Gustaf Lindbom och",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1843,
+    1843,
+    2370,
+    1950
+   ],
+   "text": "Eric Lewin",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1588,
+    1905,
+    2627,
+    2037
+   ],
+   "text": "S: D: Hans Excellence Herr",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1558,
+    2000,
+    2641,
+    2107
+   ],
+   "text": "Grefwen och Riks Drotset til¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1559,
+    2070,
+    2624,
+    2181
+   ],
+   "text": "kännagaf, att uppå Hans",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1558,
+    2145,
+    2628,
+    2252
+   ],
+   "text": "Excellences föranstaltande en",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2817,
+    118,
+    2887,
+    197
+   ],
+   "text": "5",
+   "conf": 0.733
+  }
+ ]
+}

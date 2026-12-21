@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0112_t1.jpg",
+ "width": 903,
+ "height": 1191,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    358,
+    665,
+    464
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    431,
+    472,
+    495
+   ],
+   "text": "N: 234",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    100,
+    479,
+    642,
+    590
+   ],
+   "text": "Winskjänken",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    543,
+    635,
+    648
+   ],
+   "text": "Hindr. Husser",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    606,
+    622,
+    702
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    650,
+    653,
+    745
+   ],
+   "text": "lijnstl",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    715,
+    567,
+    813
+   ],
+   "text": "dotren",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    756,
+    655,
+    901
+   ],
+   "text": "Kyparen Henning",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    839,
+    646,
+    931
+   ],
+   "text": "Mohrman",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    899,
+    600,
+    983
+   ],
+   "text": "1 da uhr.",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    950,
+    624,
+    1070
+   ],
+   "text": "Aholm Claes Er.",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1008,
+    652,
+    1088
+   ],
+   "text": "Hultman",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    1061,
+    601,
+    1168
+   ],
+   "text": "dreng. Er.",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1117,
+    668,
+    1189
+   ],
+   "text": "Malmström",
+   "conf": 0.982
+  }
+ ]
+}

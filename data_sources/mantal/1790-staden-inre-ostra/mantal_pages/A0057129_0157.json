@@ -1,0 +1,308 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  5,
+  7,
+  10,
+  12,
+  14,
+  16,
+  18,
+  21,
+  23,
+  25,
+  26,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Skrädd: Gehuln",
+    "head_name": "Er: Holmdahl",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       28,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "408"
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 6,
+   "answer": {
+    "head_title": "D:o",
+    "head_name": "Gust: Backman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "419."
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 9,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Ol: Lindberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. resa.",
+     "hos Hamar N: 412."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Sv: Hultberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 13,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Pet: Åberg",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "414"
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 15,
+   "answer": {
+    "head_title": "Do And: Schärdin",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 17,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Hans Dalström",
+    "head_sex": "m",
+    "head_age": 22,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 20,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Ands Östberg",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: metall uhr"
+    ],
+    "rent": "109."
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 22,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Zachar Graf",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "417"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 24,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Magr Bergström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       4,
+       4
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       40
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "616"
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 27,
+   "answer": {
+    "head_title": "hos Lindbergs änka",
+    "head_name": "N:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jon: Zelling",
+      "count": 1,
+      "ages": [
+       25,
+       4,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "416"
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 30,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "And. Hernblad",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       4,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "618."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  7,
+  10,
+  12,
+  14,
+  16,
+  18,
+  21,
+  23,
+  25,
+  28
+ ]
+}

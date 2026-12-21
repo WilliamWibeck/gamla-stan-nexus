@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0420_t2.jpg",
+ "width": 862,
+ "height": 862,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    44,
+    626,
+    128
+   ],
+   "text": "Spanmå",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    115,
+    625,
+    221
+   ],
+   "text": "Wictual",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    263,
+    625,
+    385
+   ],
+   "text": "Larsson",
+   "conf": 0.716
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    372,
+    627,
+    476
+   ],
+   "text": "Bokbin",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    500,
+    631,
+    638
+   ],
+   "text": "Bagaren",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    625,
+    630,
+    739
+   ],
+   "text": "Bokbro",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    736,
+    631,
+    830
+   ],
+   "text": "Hansk",
+   "conf": 0.944
+  }
+ ]
+}

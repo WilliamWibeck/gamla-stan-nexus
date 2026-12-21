@@ -1,0 +1,624 @@
+{
+ "image": "R0002232_0447.jpg",
+ "width": 3000,
+ "height": 2445,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    587,
+    170,
+    1046,
+    322
+   ],
+   "text": "Den 7. Junii",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    623,
+    276,
+    1289,
+    395
+   ],
+   "text": "Carl Gust Lindbom",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    623,
+    369,
+    1112,
+    470
+   ],
+   "text": "Eric Lewin.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    407,
+    1366,
+    554
+   ],
+   "text": "S: D: Sedan under ransaknin¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    536,
+    1347,
+    651
+   ],
+   "text": "gen, angående det å Högstsa¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    607,
+    1374,
+    721
+   ],
+   "text": "lig Hans Maijsts Glorwördigst",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    679,
+    1349,
+    786
+   ],
+   "text": "i annanelse Konung Gustaf",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    754,
+    1363,
+    862
+   ],
+   "text": "den 111dje föröfwade grufwe¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    836,
+    1353,
+    935
+   ],
+   "text": "liga mord, Kong. HofRätten",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    903,
+    1345,
+    1009
+   ],
+   "text": "den 4 nästledne April för¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    986,
+    1344,
+    1093
+   ],
+   "text": "ordnat, det skulle någre",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    1075,
+    1359,
+    1185
+   ],
+   "text": "tiltaltes lösa och fasta ägen¬",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1155,
+    1346,
+    1246
+   ],
+   "text": "doman sättas under förbud",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    1233,
+    1329,
+    1319
+   ],
+   "text": "emot skingring och theribland äf¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1295,
+    1328,
+    1399
+   ],
+   "text": "wen tå warande Herr Concellin¬",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1358,
+    1364,
+    1456
+   ],
+   "text": "Rådets och Riddarens af af Kongl: Majts",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1431,
+    1353,
+    1537
+   ],
+   "text": "Nordstjerne Orden Jacob von Enge¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1507,
+    1332,
+    1598
+   ],
+   "text": "ströms, samt Majorens och Riddarens",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1583,
+    1374,
+    1663
+   ],
+   "text": "af Kongl: Maijsts Swärds Orden Christopher",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1661,
+    1334,
+    1758
+   ],
+   "text": "von Hartmansdorffs, så och qwarlåten",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1744,
+    1330,
+    1845
+   ],
+   "text": "skapen efter redan aflidne Thure",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1818,
+    1320,
+    1929
+   ],
+   "text": "Stenson, förr detta Baron Bjelke,",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1901,
+    1329,
+    1988
+   ],
+   "text": "under lika förbud ställas; så ha¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1975,
+    1299,
+    2086
+   ],
+   "text": "de uti ingifwen skrift som up¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    2054,
+    1312,
+    2158
+   ],
+   "text": "lästes von Hartmansdorff anhållit,",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1946,
+    179,
+    2282,
+    297
+   ],
+   "text": "Den 7. Junii",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    245,
+    2638,
+    374
+   ],
+   "text": "det Kong. HofRätten wille up¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    339,
+    2659,
+    451
+   ],
+   "text": "häfwa den hans Ägendom agång¬",
+   "conf": 0.927
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    419,
+    2636,
+    538
+   ],
+   "text": "ne Seqvester och dispositionen deraf",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    496,
+    2585,
+    589
+   ],
+   "text": "numera honom återlemnas.",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    578,
+    2644,
+    681
+   ],
+   "text": "Äfwen som Banco Casseuren Hög¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    636,
+    2629,
+    754
+   ],
+   "text": "aktad Nils Wallerius skrifteligen",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    719,
+    2622,
+    837
+   ],
+   "text": "andragit, at sedan han til följe",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    789,
+    2646,
+    904
+   ],
+   "text": "af Kongl: HofRättens förordnande",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    883,
+    2670,
+    983
+   ],
+   "text": "under sin wård tagit den Lösa egen¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    951,
+    2629,
+    1060
+   ],
+   "text": "dom, som Thure Stensson wid sin död",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1028,
+    2619,
+    1140
+   ],
+   "text": "här i Staden efter sig lem¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1117,
+    2618,
+    1209
+   ],
+   "text": "nat, och hwilken med Seqve¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1184,
+    2613,
+    1279
+   ],
+   "text": "ster blifwit belagd, så hade",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1251,
+    2590,
+    1344
+   ],
+   "text": "nu mera efter det Kongl:",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1323,
+    2601,
+    1422
+   ],
+   "text": "HofRätten uti deß den 24 sistlne",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    1393,
+    2584,
+    1490
+   ],
+   "text": "Maji gifne Utslag befriat",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1474,
+    2641,
+    1566
+   ],
+   "text": "Thuro Stenssons ägendom ifrån",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1536,
+    2584,
+    1642
+   ],
+   "text": "den påstådde indragningen",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    1602,
+    2635,
+    1713
+   ],
+   "text": "til Kongl: Maijst och Kronan, hans",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1699,
+    2629,
+    1798
+   ],
+   "text": "Arfwingar affordrat Banco¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    1770,
+    2631,
+    1868
+   ],
+   "text": "Casseuren berörde qwarlåten¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    1843,
+    2618,
+    1956
+   ],
+   "text": "skap, för at kunna uti Boup¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1913,
+    2618,
+    2027
+   ],
+   "text": "tekningen den samma upta¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    1997,
+    2591,
+    2115
+   ],
+   "text": "ga. I anseende hwartil och",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    2078,
+    2585,
+    2165
+   ],
+   "text": "då Banco Casseuren åstundade",
+   "conf": 0.983
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0412_t1.jpg",
+ "width": 930,
+ "height": 1039,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    320,
+    452,
+    448
+   ],
+   "text": "Betjenten",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    373,
+    679,
+    483
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    474,
+    650,
+    598
+   ],
+   "text": "Bitjenten Carl",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    574,
+    631,
+    737
+   ],
+   "text": "Pett: Sjöberg",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    554,
+    687,
+    668,
+    811
+   ],
+   "text": "Bn",
+   "conf": 0.668
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    562,
+    792,
+    670,
+    894
+   ],
+   "text": "2 do",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    856,
+    650,
+    1014
+   ],
+   "text": "Pigan Sophia",
+   "conf": 0.999
+  }
+ ]
+}

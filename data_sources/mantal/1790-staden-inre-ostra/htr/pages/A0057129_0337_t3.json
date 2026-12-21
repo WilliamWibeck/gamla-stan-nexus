@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0337_t3.jpg",
+ "width": 873,
+ "height": 954,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    70,
+    653,
+    176
+   ],
+   "text": "Pobakshandl.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    131,
+    649,
+    247
+   ],
+   "text": "Georg Ekorn",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    189,
+    629,
+    265
+   ],
+   "text": "1: silfl uhr",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    236,
+    635,
+    328
+   ],
+   "text": "tjustl",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    280,
+    649,
+    377
+   ],
+   "text": "2 Sr 2 dr",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    353,
+    633,
+    478
+   ],
+   "text": "Bodgarne Gust:",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    419,
+    597,
+    508
+   ],
+   "text": "Ståhle",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    477,
+    631,
+    555
+   ],
+   "text": "pigan",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    558,
+    647,
+    693
+   ],
+   "text": "Kammar Vacktmäst",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    664,
+    631,
+    771
+   ],
+   "text": "Er: Gillström",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    707,
+    630,
+    794
+   ],
+   "text": "1. silfl uhr",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    745,
+    633,
+    833
+   ],
+   "text": "Gust.",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    791,
+    603,
+    874
+   ],
+   "text": "4 Sr",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    855,
+    629,
+    949
+   ],
+   "text": "2 dr",
+   "conf": 0.805
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0078_t2.jpg",
+ "width": 1027,
+ "height": 1175,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    8,
+    670,
+    154
+   ],
+   "text": "HofMundskänken",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    83,
+    641,
+    178
+   ],
+   "text": "Sv: Fristedt",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    141,
+    648,
+    248
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    206,
+    642,
+    308
+   ],
+   "text": "Hust.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    278,
+    649,
+    369
+   ],
+   "text": "1: guldiga",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    329,
+    646,
+    440
+   ],
+   "text": "2 dr Lr",
+   "conf": 0.734
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    438,
+    654,
+    569
+   ],
+   "text": "2 pigor,",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    595,
+    542,
+    663
+   ],
+   "text": "N: 215.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    632,
+    641,
+    776
+   ],
+   "text": "Skrädd: Joh:",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    739,
+    597,
+    825
+   ],
+   "text": "Åvall",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    806,
+    618,
+    891
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    861,
+    637,
+    967
+   ],
+   "text": "ljust.",
+   "conf": 0.77
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    924,
+    604,
+    999
+   ],
+   "text": "1 do",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    957,
+    647,
+    1078
+   ],
+   "text": "Läder Handl:",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    1049,
+    664,
+    1167
+   ],
+   "text": "Hustr: An: Holm¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    1118,
+    609,
+    1167
+   ],
+   "text": "lund",
+   "conf": 0.866
+  }
+ ]
+}

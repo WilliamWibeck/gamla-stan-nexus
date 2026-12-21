@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0216_t2.jpg",
+ "width": 891,
+ "height": 1064,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    121,
+    55,
+    675,
+    229
+   ],
+   "text": "176 Hofmästare",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    164,
+    676,
+    293
+   ],
+   "text": "hästl: Susanna",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    218,
+    680,
+    332
+   ],
+   "text": "M: Norström",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    296,
+    663,
+    390
+   ],
+   "text": "man i Lisabom hos",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    358,
+    646,
+    450
+   ],
+   "text": "Svenske Ministern",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    415,
+    648,
+    531
+   ],
+   "text": "1: Sr 2 dr L",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    498,
+    683,
+    583
+   ],
+   "text": "2 dr Hedv:",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    565,
+    680,
+    671
+   ],
+   "text": "Joha",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    629,
+    665,
+    713
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    666,
+    676,
+    798
+   ],
+   "text": "Madren Elfving",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    757,
+    652,
+    857
+   ],
+   "text": "amman för Krono",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    832,
+    645,
+    921
+   ],
+   "text": "Befallningsmans",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    877,
+    648,
+    989
+   ],
+   "text": "Hertmans dotter",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    940,
+    598,
+    1007
+   ],
+   "text": "Ma",
+   "conf": 0.719
+  }
+ ]
+}

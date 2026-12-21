@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0395_t1.jpg",
+ "width": 873,
+ "height": 980,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    369,
+    628,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    20,
+    407,
+    608,
+    597
+   ],
+   "text": "Kong. Discont",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    522,
+    554,
+    631
+   ],
+   "text": "Contoiret.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    632,
+    621,
+    762
+   ],
+   "text": "Wacktmäst.",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    39,
+    733,
+    602,
+    864
+   ],
+   "text": "1559 vid Disc: Cont:",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    799,
+    608,
+    907
+   ],
+   "text": "Er: Åkerholm",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    859,
+    611,
+    962
+   ],
+   "text": "1. silf. uhr",
+   "conf": 0.899
+  }
+ ]
+}

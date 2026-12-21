@@ -1,0 +1,158 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  9,
+  13,
+  22,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "KramHandlare",
+    "head_name": "Än SS: Br. Carré",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "An: Bro",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: gulduhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 11,
+   "answer": {
+    "head_title": "Fabriqueuren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Aprarii Magaz¬",
+     "Bod."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 21,
+   "answer": {
+    "head_title": "Kramhandtlen",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 8,
+      "ages": [
+       16
+      ]
+     }
+    ],
+    "items": [
+     "10: dubl: fenstl:",
+     "5: mk: do"
+    ],
+    "rent": "Rsdr 66: 32"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 28,
+   "answer": {
+    "head_title": "Kramhandl",
+    "head_name": "J: H: Stuten",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "tjuste",
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 34,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Sundmans",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hus",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [
+     "12 dubl: fenstl:",
+     "9: en kl: do"
+    ],
+    "rent": "R: 116: 32"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  13,
+  22,
+  30
+ ]
+}

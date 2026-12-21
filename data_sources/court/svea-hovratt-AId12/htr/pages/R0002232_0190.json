@@ -1,0 +1,804 @@
+{
+ "image": "R0002232_0190.jpg",
+ "width": 3000,
+ "height": 2464,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    488,
+    129,
+    1079,
+    236
+   ],
+   "text": "År 1792 den 25. April.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    187,
+    1322,
+    284
+   ],
+   "text": "S: D: Anmälte underteknad Notarie, at hä¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    271,
+    1318,
+    355
+   ],
+   "text": "radshöfdingen Ädle och Lagfarne Joachim",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    318,
+    1327,
+    399
+   ],
+   "text": "Stén, enär för honom blifwit upläst hans",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    367,
+    1322,
+    440
+   ],
+   "text": "den 20de i denna månad aflagde wittnes",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    412,
+    1307,
+    483
+   ],
+   "text": "mål, gjort följande tilläggning: At",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    466,
+    1301,
+    534
+   ],
+   "text": "afledne Thure Stensson, för detta Baron",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    513,
+    1312,
+    595
+   ],
+   "text": "Bjelke, då han återkommit ifrån sist¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    562,
+    1295,
+    643
+   ],
+   "text": "öfwerståndne Wiksdag i Gefle, omtalt",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    616,
+    1309,
+    684
+   ],
+   "text": "och warit orolig deröfwer, at hans",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    680,
+    1322,
+    754
+   ],
+   "text": "Hustru wore sjuk och at han då ej ägde",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    726,
+    1321,
+    807
+   ],
+   "text": "tilfälle at resa hem, emedan han, såsom",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    769,
+    1309,
+    843
+   ],
+   "text": "ordförande uti Riksens Ständers Riks¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    825,
+    1314,
+    904
+   ],
+   "text": "gälds Contoir eij kunde raisonablement",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    880,
+    1315,
+    962
+   ],
+   "text": "resa härifrån, innan Fullmägtige",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    929,
+    1328,
+    1001
+   ],
+   "text": "derstädes börjat sina sammanträden.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    984,
+    1328,
+    1068
+   ],
+   "text": "Torsdagen den 15. Martii, hade han, efter",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1037,
+    1334,
+    1117
+   ],
+   "text": "egen berättelse, fått permission, at resa",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1088,
+    1311,
+    1163
+   ],
+   "text": "hem öfwer Påsk Helgen, och då Sten,",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1138,
+    1319,
+    1212
+   ],
+   "text": "Måndagen den 19de besökt honom för",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1195,
+    1302,
+    1263
+   ],
+   "text": "at taga afsked, hade han wist sig",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1251,
+    1327,
+    1323
+   ],
+   "text": "redan hafwa uttagit Rese-pass och be¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1307,
+    1336,
+    1364
+   ],
+   "text": "rättat sig wara sinnad at resa samma",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1350,
+    1341,
+    1426
+   ],
+   "text": "dag; men wid paß Kl: 4 efter middagen",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1400,
+    1340,
+    1476
+   ],
+   "text": "kommit til Steen och sagt: tänk at jag",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1453,
+    1343,
+    1523
+   ],
+   "text": "ey kan få hästar, samt tillika yttrat",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1499,
+    1315,
+    1581
+   ],
+   "text": "mycken oro öfwer sin Hustru, och",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1555,
+    1340,
+    1631
+   ],
+   "text": "förestält sig hwad hon skulle tänka,",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1606,
+    1339,
+    1683
+   ],
+   "text": "då Thure Stensson icke efter löfte kom¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1658,
+    596,
+    1744
+   ],
+   "text": "mo hem.",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    804,
+    1748,
+    1339,
+    1836
+   ],
+   "text": "Laurin",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    25,
+    202,
+    276,
+    300
+   ],
+   "text": "Bi Protocoll",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1632,
+    44,
+    1961,
+    177
+   ],
+   "text": "Genomsedt",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1972,
+    66,
+    2392,
+    218
+   ],
+   "text": "den 25. April.",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1698,
+    126,
+    1894,
+    235
+   ],
+   "text": "J. Att:",
+   "conf": 0.818
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1976,
+    199,
+    2418,
+    292
+   ],
+   "text": "Efter middagen.",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    257,
+    2677,
+    410
+   ],
+   "text": "Närwarande: såsom föremiddagen",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1978,
+    266,
+    2119,
+    339
+   ],
+   "text": "NB.",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1641,
+    377,
+    2645,
+    475
+   ],
+   "text": "Herr Revisions Secreteraren, General¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1651,
+    452,
+    2662,
+    529
+   ],
+   "text": "LagMannen, Ledamöter i Konungens högsta domstol och Riddaren",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1944,
+    492,
+    2653,
+    598
+   ],
+   "text": "man af Låstbom war",
+   "conf": 0.856
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1625,
+    502,
+    1926,
+    590
+   ],
+   "text": "Auditeuren",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1625,
+    566,
+    2030,
+    648
+   ],
+   "text": "ock tilstädes.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1649,
+    621,
+    2659,
+    767
+   ],
+   "text": "S: D: Justerades protocollerne för",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    720,
+    2649,
+    828
+   ],
+   "text": "den 21 och 23 i denne månad,",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    787,
+    2697,
+    910
+   ],
+   "text": "rärande det hos Kong. HofRät¬",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1698,
+    880,
+    1916,
+    948
+   ],
+   "text": "angående",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1759,
+    887,
+    2636,
+    995
+   ],
+   "text": "förewarande högmål;",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1624,
+    917,
+    1741,
+    997
+   ],
+   "text": "ten",
+   "conf": 0.822
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    959,
+    2668,
+    1065
+   ],
+   "text": "brott; Och anmältes derefter",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    1044,
+    2675,
+    1171
+   ],
+   "text": "at til följe af skedd, kallelse",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2060,
+    1097,
+    2431,
+    1162
+   ],
+   "text": "Ädle och Höglärde",
+   "conf": 0.933
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2275,
+    1113,
+    2674,
+    1227
+   ],
+   "text": "Doctor Carl H:",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1114,
+    2675,
+    1242
+   ],
+   "text": "Provincial Medicus Doctor Carl H:",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1637,
+    1131,
+    2189,
+    1247
+   ],
+   "text": "provincial Medicus",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1639,
+    1202,
+    2672,
+    1317
+   ],
+   "text": "Wertmüller wore tilstädes kom¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1631,
+    1279,
+    2674,
+    1410
+   ],
+   "text": "men; hwarföre Kong. Hof¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1634,
+    1376,
+    2684,
+    1484
+   ],
+   "text": "Rätten lät inställa Öfwerste",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1641,
+    1454,
+    2665,
+    1572
+   ],
+   "text": "Lieutenanten Lilljehorn, då,",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    1548,
+    2663,
+    1679
+   ],
+   "text": "uti Actors Borgmästaren",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1639,
+    1635,
+    2696,
+    1756
+   ],
+   "text": "Fagerströms närwaro, Provinrial",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    1710,
+    2675,
+    1845
+   ],
+   "text": "Medicus Doctor Wertmüller före¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    1804,
+    2689,
+    1907
+   ],
+   "text": "kallades och underrättades",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1637,
+    1889,
+    2645,
+    2022
+   ],
+   "text": "huru som et af de emot",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    1971,
+    2665,
+    2109
+   ],
+   "text": "Öfwerste Lieutenanten afhörde",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    2056,
+    2703,
+    2168
+   ],
+   "text": "vitnen Soldaten Löf, hvil¬",
+   "conf": 0.962
+  }
+ ]
+}

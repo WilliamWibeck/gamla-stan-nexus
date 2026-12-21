@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0181_t3.jpg",
+ "width": 902,
+ "height": 1105,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    23,
+    654,
+    148
+   ],
+   "text": "Boktrycker",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    104,
+    618,
+    252
+   ],
+   "text": "Apsul: C: M:",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    185,
+    611,
+    284
+   ],
+   "text": "Ekegren",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    244,
+    647,
+    350
+   ],
+   "text": "1: Metallnäsa",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    323,
+    634,
+    439
+   ],
+   "text": "Hust:",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    393,
+    598,
+    511
+   ],
+   "text": "2 dr",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    499,
+    618,
+    623
+   ],
+   "text": "hos Holmberg N: 442.",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    569,
+    634,
+    663
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  }
+ ]
+}

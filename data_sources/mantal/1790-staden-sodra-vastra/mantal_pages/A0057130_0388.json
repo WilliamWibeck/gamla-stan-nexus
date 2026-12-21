@@ -1,0 +1,158 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  2,
+  8,
+  12,
+  17,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Olof Chirurgus",
+    "head_name": "Olof Chirurgus",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Copisten i Kr:",
+    "head_name": "C: Acker",
+    "head_sex": "m",
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 15,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Eva Widgren",
+      "count": 1,
+      "ages": [
+       6,
+       25,
+       32,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       5,
+       2,
+       9,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "håller Caffe"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 22,
+   "answer": {
+    "head_title": "Kramhand:",
+    "head_name": "Ad: Collin",
+    "head_sex": null,
+    "head_age": 42,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gd uhr"
+    ],
+    "rent": "Bodbet: And."
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "Städerskan",
+    "head_name": "A: Hoffman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Eqvipage",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  12,
+  16,
+  23
+ ]
+}

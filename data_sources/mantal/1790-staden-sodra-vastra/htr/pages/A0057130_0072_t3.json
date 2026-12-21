@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0072_t3.jpg",
+ "width": 911,
+ "height": 962,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    68,
+    643,
+    227
+   ],
+   "text": "För detta Kran",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    175,
+    126,
+    637,
+    226
+   ],
+   "text": "För detta Kram",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    178,
+    188,
+    623,
+    300
+   ],
+   "text": "Handlaren",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    188,
+    627,
+    310
+   ],
+   "text": "Handlaren",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    209,
+    246,
+    634,
+    345
+   ],
+   "text": "Pehr Norlin.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    249,
+    625,
+    353
+   ],
+   "text": "Pehr Norlin",
+   "conf": 0.986
+  }
+ ]
+}

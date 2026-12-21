@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  2,
+  7,
+  12,
+  15,
+  17,
+  20,
+  26,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Laqueij hust.",
+    "head_name": "M: st: Säckens",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "skrefs",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "jummor",
+      "name": "hos Wahrendorff",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 11,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Apstäls",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "St: Ma",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Bjurström",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Peter",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Protocoller",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "Öfwerskjärare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Gust. Anst: Collis",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "Slägtingen",
+    "head_name": "M: Hr",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 18,
+   "answer": {
+    "head_title": "Ext:",
+    "head_name": "Carl Mag: Ringberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "S: Do Besök."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "Joh: Röhls",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "17. dubl fenstl",
+     "2. en kl. do"
+    ],
+    "rent": "Rsdr 153: 16"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Lammarskrifn",
+    "head_name": "Isac Nordvall",
+    "head_sex": "m",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "moder",
+      "name": "Br. Nordvall",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 36,
+   "answer": {
+    "head_title": "Schola Majts änka",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": 38,
+    "widow": true,
+    "people": [
+     {
+      "role": "syster",
+      "name": "Br: Cath:",
+      "count": 1,
+      "ages": [
+       38
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Löfstedt",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  12,
+  15,
+  17,
+  20,
+  26,
+  32
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0373_t2.jpg",
+ "width": 881,
+ "height": 1226,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    8,
+    611,
+    133
+   ],
+   "text": "2 Gosar Carl Nor¬",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    51,
+    600,
+    139
+   ],
+   "text": "ström",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    106,
+    599,
+    196
+   ],
+   "text": "Ol: Duhan",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    182,
+    593,
+    260
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    287,
+    614,
+    429
+   ],
+   "text": "Jude Betjent:",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    380,
+    618,
+    470
+   ],
+   "text": "Jacob Benjamn",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    447,
+    515,
+    533
+   ],
+   "text": "hos Jacob Isac.",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    465,
+    614,
+    546
+   ],
+   "text": "hust.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    534,
+    615,
+    644
+   ],
+   "text": "1. Sn 1 drs",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    617,
+    588,
+    716
+   ],
+   "text": "pigan",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    804,
+    618,
+    950
+   ],
+   "text": "Groshandlare",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    883,
+    597,
+    989
+   ],
+   "text": "Antz: Hebbes",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    959,
+    566,
+    1079
+   ],
+   "text": "arfs Hus.",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    1036,
+    598,
+    1155
+   ],
+   "text": "nyttjas til egit",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1096,
+    478,
+    1172
+   ],
+   "text": "behof.",
+   "conf": 0.98
+  }
+ ]
+}

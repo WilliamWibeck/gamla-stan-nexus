@@ -1,0 +1,117 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  12,
+  13,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Modelleuren",
+    "head_name": "Ol: Nyrén",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "Cont:n skrifn",
+      "name": "J: Ahlström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 23,
+   "answer": {
+    "head_title": "Järnkrämn",
+    "head_name": "Carl And: Rosenberg",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "budbert",
+      "name": "Hans Gust: Mossberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Af. Tracteuren",
+      "name": "Nils Falcks arfs",
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": "R: 166: 32"
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 33,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "Kempis",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gus",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "10: dubl: Jenst.",
+     "5: mkl. do"
+    ],
+    "rent": "750:"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  24
+ ]
+}

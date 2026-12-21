@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0288_t3.jpg",
+ "width": 906,
+ "height": 1095,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    46,
+    661,
+    176
+   ],
+   "text": "Hof Gulddrag.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    111,
+    651,
+    230
+   ],
+   "text": "Widmans hus.",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    192,
+    640,
+    300
+   ],
+   "text": "årl: Hyra",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    264,
+    642,
+    366
+   ],
+   "text": "12 Dr 69: 21: 4.",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    333,
+    644,
+    472
+   ],
+   "text": "5: dub. fenst.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    431,
+    608,
+    528
+   ],
+   "text": "20: mkl: do",
+   "conf": 0.823
+  }
+ ]
+}

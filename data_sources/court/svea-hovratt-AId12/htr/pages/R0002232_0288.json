@@ -1,0 +1,816 @@
+{
+ "image": "R0002232_0288.jpg",
+ "width": 3000,
+ "height": 2421,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    526,
+    70,
+    924,
+    170
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    146,
+    1249,
+    262
+   ],
+   "text": "wilja och gjärning hade deltagit;",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    224,
+    1222,
+    316
+   ],
+   "text": "Uti hwilket att Grefwe Horns och",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    290,
+    1214,
+    392
+   ],
+   "text": "Ankarströms bekännelser samman¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    357,
+    1240,
+    444
+   ],
+   "text": "stämde. Derigenom ansåg Actor",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    423,
+    1244,
+    527
+   ],
+   "text": "Grefwens grufweliga brott wa¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    489,
+    1212,
+    592
+   ],
+   "text": "wa både styrkt och uplyst, samt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    555,
+    1260,
+    673
+   ],
+   "text": "Konunga Huset och Swensta Folkets",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    618,
+    1259,
+    740
+   ],
+   "text": "dermed förenade ära och anseende",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    701,
+    1280,
+    802
+   ],
+   "text": "på det nedrigaste sätt förolämpadt.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    775,
+    1243,
+    856
+   ],
+   "text": "Sådant Sådant kunde aldrig lemnas",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    840,
+    1254,
+    947
+   ],
+   "text": "ostraffade och om det skulle beifwas",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    908,
+    1225,
+    1015
+   ],
+   "text": "såsom det i sig sjelf förtjente och",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    978,
+    1207,
+    1080
+   ],
+   "text": "hos andra Folkslag wid så",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1044,
+    1218,
+    1146
+   ],
+   "text": "sällsamma händelser, warit",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1112,
+    1220,
+    1210
+   ],
+   "text": "wanligt wore de i Swensta",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1177,
+    1227,
+    1270
+   ],
+   "text": "Lagen utsatte dödsstraff intet",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1243,
+    1227,
+    1330
+   ],
+   "text": "deremot swarande och den",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1298,
+    1241,
+    1415
+   ],
+   "text": "medfart Grefwen wederfa¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1355,
+    1209,
+    1484
+   ],
+   "text": "rits altför lindrig; Men då",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1427,
+    1211,
+    1544
+   ],
+   "text": "Grefwen wid denna ransak¬",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1502,
+    1222,
+    1604
+   ],
+   "text": "ning endast är ansedd efter",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1571,
+    1249,
+    1675
+   ],
+   "text": "Lag och fått nyttja lika Rätte¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1629,
+    1252,
+    1742
+   ],
+   "text": "gångs förmåner med Swenska",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1703,
+    1218,
+    1804
+   ],
+   "text": "undersåtare, bland hwilkas,",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1778,
+    1246,
+    1880
+   ],
+   "text": "antat han ej mera skulle kun¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1842,
+    1261,
+    1942
+   ],
+   "text": "na räknas; hade sådant aldra¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1909,
+    1227,
+    2017
+   ],
+   "text": "minst bordt gifwa anledning",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1973,
+    1246,
+    2083
+   ],
+   "text": "til mißbruk deraf, hwilket lät¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    2042,
+    1242,
+    2154
+   ],
+   "text": "teligen kunde leda Grefwen til",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    2111,
+    1219,
+    2216
+   ],
+   "text": "en förhärdelse, hwarigenom",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    2192,
+    1221,
+    2286
+   ],
+   "text": "han ställe ådraga sig et swa¬",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1090,
+    2267,
+    1205,
+    2327
+   ],
+   "text": "ra¬",
+   "conf": 0.859
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1962,
+    52,
+    2458,
+    169
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1737,
+    131,
+    2709,
+    247
+   ],
+   "text": "ware och nesligare straff. Den repa¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1733,
+    228,
+    2706,
+    320
+   ],
+   "text": "ration Grefwen wore skyldig at gif¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1732,
+    298,
+    2716,
+    418
+   ],
+   "text": "wa Konunga Huset och sina oskyldi¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1733,
+    380,
+    2733,
+    484
+   ],
+   "text": "ga Länsman och den enda tilfredt",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1735,
+    445,
+    2677,
+    539
+   ],
+   "text": "ställelse Grefwen kunde finna i",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1728,
+    516,
+    2706,
+    606
+   ],
+   "text": "sitt sårande samwete, wore at",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1726,
+    579,
+    2709,
+    691
+   ],
+   "text": "med en uprigtig ånger erkänna",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1730,
+    655,
+    2682,
+    769
+   ],
+   "text": "sitt brott och för det samma",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1738,
+    723,
+    2690,
+    845
+   ],
+   "text": "betyga en afsty, såsom Gref¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1739,
+    803,
+    2695,
+    902
+   ],
+   "text": "wen förut gjordt, samt at e¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1729,
+    867,
+    2699,
+    979
+   ],
+   "text": "mottaga döden såsom et wäl¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1738,
+    954,
+    2694,
+    1071
+   ],
+   "text": "förtjänt straff med undergif¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1740,
+    1032,
+    2493,
+    1116
+   ],
+   "text": "wenhet och tålamod.",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2048,
+    1082,
+    2190,
+    1139
+   ],
+   "text": "Ribbing",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1880,
+    1100,
+    2171,
+    1204
+   ],
+   "text": "Grefwen",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2173,
+    1106,
+    2679,
+    1204
+   ],
+   "text": "hemstäldte hwad",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1738,
+    1184,
+    2673,
+    1267
+   ],
+   "text": "andra Nationers exempel och A¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1979,
+    1237,
+    2155,
+    1284
+   ],
+   "text": "Rätten",
+   "conf": 0.839
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1745,
+    1255,
+    2709,
+    1360
+   ],
+   "text": "ctors Rheterie här kunde wär¬",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1736,
+    1325,
+    2677,
+    1421
+   ],
+   "text": "ka, samt förklarade, at han",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1741,
+    1399,
+    2658,
+    1517
+   ],
+   "text": "endast tryggade sig wid",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1748,
+    1487,
+    2333,
+    1583
+   ],
+   "text": "Swenska Lagen.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1831,
+    1548,
+    2687,
+    1656
+   ],
+   "text": "Grefwen utfördes i för¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1749,
+    1623,
+    2691,
+    1732
+   ],
+   "text": "maket, och inkallades Öfwer¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1757,
+    1689,
+    2687,
+    1812
+   ],
+   "text": "ste Lieutenanten Lilljehorn, som",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1742,
+    1763,
+    2674,
+    1875
+   ],
+   "text": "upläste följande skrifteliga",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1751,
+    1830,
+    2600,
+    1943
+   ],
+   "text": "förklaring: Ad Protocollum:",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1849,
+    1901,
+    2676,
+    2003
+   ],
+   "text": "Den beklaganswärda med",
+   "conf": 0.918
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1741,
+    1957,
+    2673,
+    2074
+   ],
+   "text": "wetenhet jag ägt om det emot",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1743,
+    2030,
+    2692,
+    2143
+   ],
+   "text": "Högst Salig Konungens Ogra Person",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1748,
+    2102,
+    2705,
+    2209
+   ],
+   "text": "wärkstäldte grymma anslag och",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1748,
+    2173,
+    2683,
+    2271
+   ],
+   "text": "den Fatala Commission man we¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2524,
+    2242,
+    2658,
+    2299
+   ],
+   "text": "lat",
+   "conf": 0.92
+  }
+ ]
+}

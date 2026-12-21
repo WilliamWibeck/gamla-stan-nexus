@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0401_t3.jpg",
+ "width": 937,
+ "height": 777,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    2,
+    646,
+    98
+   ],
+   "text": "Österberg",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    45,
+    685,
+    133
+   ],
+   "text": "Haglund och Polisäng",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    114,
+    659,
+    193
+   ],
+   "text": "de 3 sista hwar sitt.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    166,
+    605,
+    230
+   ],
+   "text": "Silfwer Uhr.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    199,
+    680,
+    317
+   ],
+   "text": "Kammar Jungh: Åkerlöf.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    280,
+    643,
+    357
+   ],
+   "text": "1 gd Uhr",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    298,
+    635,
+    429
+   ],
+   "text": "Do Cath: Åkerlöf",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    397,
+    705,
+    495
+   ],
+   "text": "Pigor. Sara, Susanna",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    480,
+    716,
+    582
+   ],
+   "text": "Maja Cajsa och Mattenall",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    551,
+    665,
+    669
+   ],
+   "text": "goßen Fogelberg",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    635,
+    685,
+    730
+   ],
+   "text": "Pigan Brita",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    690,
+    760,
+    775
+   ],
+   "text": "3 Runvmed Oden Manbele",
+   "conf": 0.701
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    747,
+    640,
+    775
+   ],
+   "text": "hafwer",
+   "conf": 0.475
+  }
+ ]
+}

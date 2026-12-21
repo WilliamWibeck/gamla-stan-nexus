@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0105_t2.jpg",
+ "width": 839,
+ "height": 1136,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    0,
+    494,
+    74
+   ],
+   "text": "N: 267.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    11,
+    643,
+    178
+   ],
+   "text": "Assistenten Anders",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    124,
+    630,
+    236
+   ],
+   "text": "Pet: Sundbergen",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    197,
+    469,
+    293
+   ],
+   "text": "Hus.",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    275,
+    633,
+    404
+   ],
+   "text": "hyran uptagas",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    346,
+    629,
+    442
+   ],
+   "text": "N: 175: detta qvarten",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    394,
+    622,
+    521
+   ],
+   "text": "9: dub. fenst.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    461,
+    557,
+    564
+   ],
+   "text": "10: mkl do",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    529,
+    554,
+    634
+   ],
+   "text": "1. liten do",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    672,
+    642,
+    808
+   ],
+   "text": "Foderal Mak.",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    771,
+    642,
+    889
+   ],
+   "text": "Claes Gust: Mor¬",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    832,
+    540,
+    910
+   ],
+   "text": "lin",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    885,
+    631,
+    972
+   ],
+   "text": "Hust.",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    950,
+    622,
+    1070
+   ],
+   "text": "tjenstf. Br. st:",
+   "conf": 0.845
+  }
+ ]
+}

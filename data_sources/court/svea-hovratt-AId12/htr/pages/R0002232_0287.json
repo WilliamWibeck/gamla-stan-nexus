@@ -1,0 +1,732 @@
+{
+ "image": "R0002232_0287.jpg",
+ "width": 3000,
+ "height": 2431,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    568,
+    58,
+    952,
+    146
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    287,
+    145,
+    1180,
+    279
+   ],
+   "text": "Grefwarne Horns och Ribbings",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    288,
+    236,
+    1254,
+    347
+   ],
+   "text": "fortfarande at neka, gifwit an¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    290,
+    304,
+    1238,
+    411
+   ],
+   "text": "ledning tit de förhör, under hwilka",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    283,
+    378,
+    1252,
+    473
+   ],
+   "text": "än en och än en annan omständig¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    285,
+    453,
+    1245,
+    564
+   ],
+   "text": "het, som af andre förhörde perso¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    280,
+    525,
+    1226,
+    637
+   ],
+   "text": "ner styrktes och kunde i bewis",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    280,
+    608,
+    1231,
+    713
+   ],
+   "text": "ledas, af Grefwarne måst wid¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    283,
+    676,
+    1205,
+    768
+   ],
+   "text": "kännas, tils änteligen trenne",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    286,
+    750,
+    1226,
+    852
+   ],
+   "text": "dagar derefter Grefwe Horn",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    286,
+    828,
+    1234,
+    933
+   ],
+   "text": "hade widgått hwad Ankarström",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    284,
+    901,
+    1225,
+    1007
+   ],
+   "text": "om honom widgått bekänt och",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    286,
+    984,
+    1229,
+    1090
+   ],
+   "text": "derom aflemnat skriftelig be¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    284,
+    1068,
+    1246,
+    1174
+   ],
+   "text": "rättelse af den 22. Martii. Sedan",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    293,
+    1141,
+    1226,
+    1256
+   ],
+   "text": "att detta föregått ansåg Actor",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    298,
+    1228,
+    1227,
+    1349
+   ],
+   "text": "Grefwe Ribbing redan hafwa",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    292,
+    1308,
+    1242,
+    1414
+   ],
+   "text": "warit i den belägenhet, at han",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    292,
+    1390,
+    1208,
+    1497
+   ],
+   "text": "aldrig af någon människa",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    284,
+    1474,
+    1220,
+    1572
+   ],
+   "text": "kunde anses oskyldig, eller af",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    297,
+    1541,
+    1231,
+    1658
+   ],
+   "text": "Lagarne frikallas, och at deß",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    299,
+    1626,
+    1233,
+    1727
+   ],
+   "text": "nekande, som icke fortfor längre",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    292,
+    1714,
+    1188,
+    1817
+   ],
+   "text": "än til den 25. i sidstnämnde",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    295,
+    1796,
+    1230,
+    1902
+   ],
+   "text": "månad, då Grefwens skrifteli¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    292,
+    1857,
+    1222,
+    1978
+   ],
+   "text": "ga bekännelse afgafs, warit",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    291,
+    1937,
+    1122,
+    2053
+   ],
+   "text": "i allas ögon en förhärdelse.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    339,
+    2007,
+    1235,
+    2111
+   ],
+   "text": "Det hade alt derföre, efter A¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    297,
+    2080,
+    1237,
+    2180
+   ],
+   "text": "ctors tanka, intet warit Gref¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    299,
+    2149,
+    1235,
+    2253
+   ],
+   "text": "wen tjenligt, hwarken at uti",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1134,
+    2228,
+    1235,
+    2310
+   ],
+   "text": "La¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1107,
+    2298,
+    1222,
+    2365
+   ],
+   "text": "C",
+   "conf": 0.744
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1927,
+    77,
+    2307,
+    182
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1746,
+    149,
+    2660,
+    261
+   ],
+   "text": "Lagens mißbörk söka undanflyckt",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1734,
+    233,
+    2705,
+    343
+   ],
+   "text": "eller at göra en falsk och origtig af¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1735,
+    301,
+    2664,
+    425
+   ],
+   "text": "målning på sitt förut erkända",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1743,
+    378,
+    2702,
+    473
+   ],
+   "text": "brott, Af Grefwens egen friwilliga",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1735,
+    444,
+    2670,
+    550
+   ],
+   "text": "bekännelse funnos, at Grefwen i",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1736,
+    519,
+    2708,
+    628
+   ],
+   "text": "sidstledne Januarii månad hos Gref¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1736,
+    572,
+    2661,
+    688
+   ],
+   "text": "we Horn på Hufvudstad, hwarest",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1739,
+    648,
+    2704,
+    769
+   ],
+   "text": "Ankarström äfwen warit, styrkt",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1735,
+    713,
+    2694,
+    849
+   ],
+   "text": "den sidstnämnde och Grefwe Horn",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1737,
+    800,
+    2641,
+    917
+   ],
+   "text": "i deras upsåt, at mörda Ko¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1734,
+    871,
+    2693,
+    1000
+   ],
+   "text": "nungen: at Grefwen anmodat",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1745,
+    955,
+    2672,
+    1083
+   ],
+   "text": "ÖfwersteLieutenanten Lilljehorn i",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1742,
+    1029,
+    2688,
+    1152
+   ],
+   "text": "den händelsen wara med Går¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1743,
+    1104,
+    2672,
+    1211
+   ],
+   "text": "des Regementet til biträde",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1744,
+    1187,
+    2635,
+    1297
+   ],
+   "text": "och hos Herr General Majoren",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1741,
+    1257,
+    2662,
+    1361
+   ],
+   "text": "Baron Pechlin begärt, at han",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1747,
+    1337,
+    2690,
+    1430
+   ],
+   "text": "wille skaffa folk til den olyck¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1736,
+    1407,
+    2657,
+    1521
+   ],
+   "text": "liga Masqueraden, på det den",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1743,
+    1482,
+    2670,
+    1594
+   ],
+   "text": "mordiska tilställningen deri¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1745,
+    1561,
+    2664,
+    1681
+   ],
+   "text": "genom skulle befordras, och",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1743,
+    1642,
+    2679,
+    1768
+   ],
+   "text": "samma dag några timar",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1750,
+    1717,
+    2688,
+    1826
+   ],
+   "text": "förrun Konunga mordet wärk¬",
+   "conf": 0.918
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1751,
+    1794,
+    2617,
+    1897
+   ],
+   "text": "stäldtes yrkat det samma",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1743,
+    1860,
+    2668,
+    1964
+   ],
+   "text": "medelst förebärande, at de",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1740,
+    1927,
+    2641,
+    2044
+   ],
+   "text": "eljest torde blifwa rögde:",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1739,
+    2003,
+    2669,
+    2122
+   ],
+   "text": "Hwarutom Grefwen och nä¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1746,
+    2078,
+    2696,
+    2196
+   ],
+   "text": "stan wid alla tilfällen med",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1727,
+    2149,
+    2682,
+    2274
+   ],
+   "text": "KonungaMordaren i samma",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2465,
+    2238,
+    2653,
+    2317
+   ],
+   "text": "wilja",
+   "conf": 0.982
+  }
+ ]
+}

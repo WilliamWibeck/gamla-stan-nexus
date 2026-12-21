@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0119_t3.jpg",
+ "width": 876,
+ "height": 1354,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    157,
+    657,
+    265
+   ],
+   "text": "Käm: Mudicus",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    220,
+    659,
+    360
+   ],
+   "text": "Joh: Jo. Hoffman",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    281,
+    655,
+    389
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    350,
+    649,
+    454
+   ],
+   "text": "Hust:",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    424,
+    655,
+    535
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    487,
+    658,
+    583
+   ],
+   "text": "pigan",
+   "conf": 0.977
+  }
+ ]
+}

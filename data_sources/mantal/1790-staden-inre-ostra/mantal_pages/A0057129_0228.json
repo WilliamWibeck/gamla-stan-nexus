@@ -1,0 +1,223 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  2,
+  13,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Aphul And: Blomgren",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Johan",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lithbom",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Pigan",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     }
+    ],
+    "items": [
+     "Peruque Mak",
+     "vart: Pegasus"
+    ],
+    "rent": "632."
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 25,
+   "answer": {
+    "head_title": "Assessoren",
+    "head_name": "Mårta Brusevits",
+    "head_sex": "f",
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldige",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gulduhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       9,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       1,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       1,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Ol: Wiberg",
+      "count": 1,
+      "ages": [
+       30,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "10: dubl: senstl",
+     "14: en kl: do",
+     "3 mindre do",
+     "1: silf. uhr",
+     "urs: hyra R. 30 — 6",
+     "Chris do 14."
+    ],
+    "rent": "R. 30 — 6"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Lotta Dalgren",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Dalgren",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: rum med siden"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 38,
+   "answer": {
+    "head_title": "Carl: Cancellisten i Just: Rev:",
+    "head_name": "Carl Cancellisten i Just: Rev: Carl",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldusa",
+      "name": "Jac: Drangel",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Er: Åkerfeldt",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "skrefne",
+      "name": "Wimerby",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: guldusa",
+     "1: silftl: reso",
+     "både skrefne i Wimerby"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  26,
+  30
+ ]
+}

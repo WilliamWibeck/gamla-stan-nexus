@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0185_t2.jpg",
+ "width": 934,
+ "height": 1209,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    7,
+    660,
+    127
+   ],
+   "text": "Do Pantus Holm",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    97,
+    617,
+    205
+   ],
+   "text": "hos Säterberg N: 103.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    230,
+    662,
+    362
+   ],
+   "text": "Do Carl Löfström",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    329,
+    190,
+    405
+   ],
+   "text": "16",
+   "conf": 0.626
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    333,
+    646,
+    429
+   ],
+   "text": "hos Avall N: 504.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    427,
+    703,
+    555
+   ],
+   "text": "Do Joh: Högmark",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    516,
+    601,
+    611
+   ],
+   "text": "ses Avall No 505.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    528,
+    196,
+    616
+   ],
+   "text": "47",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    632,
+    698,
+    733
+   ],
+   "text": "Do Er: Westerberg",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    712,
+    207,
+    794
+   ],
+   "text": "48",
+   "conf": 0.728
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    701,
+    663,
+    812
+   ],
+   "text": "ses Skagerlöst N. 506.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    822,
+    709,
+    962
+   ],
+   "text": "Pigan Gr: Hedqvin",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    890,
+    213,
+    1005
+   ],
+   "text": "49",
+   "conf": 0.478
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    963,
+    677,
+    1106
+   ],
+   "text": "Lagnaij Änkt",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    1073,
+    710,
+    1193
+   ],
+   "text": "Mr Gr Berggren",
+   "conf": 0.957
+  }
+ ]
+}

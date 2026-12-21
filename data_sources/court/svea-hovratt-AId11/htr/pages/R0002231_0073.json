@@ -1,0 +1,576 @@
+{
+ "image": "R0002231_0073.jpg",
+ "width": 3000,
+ "height": 2405,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    576,
+    87,
+    985,
+    160
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    152,
+    1341,
+    279
+   ],
+   "text": "len, då Ankarström uptagit en",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    242,
+    1356,
+    370
+   ],
+   "text": "Specis Riksdaler den han bedt",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    327,
+    1359,
+    453
+   ],
+   "text": "Örnberg hålla til godo; och som",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    417,
+    1362,
+    536
+   ],
+   "text": "Örnberg dertil nekat med för¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    504,
+    1323,
+    623
+   ],
+   "text": "mälan, at han icke förtjent",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    606,
+    1335,
+    722
+   ],
+   "text": "densamma, ej eller hade",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    682,
+    1290,
+    821
+   ],
+   "text": "något af honom at fordra,",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    750,
+    1338,
+    903
+   ],
+   "text": "hade Ankarström giort försök",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    876,
+    1342,
+    1008
+   ],
+   "text": "at stoppa Riksdalern emel¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    951,
+    1338,
+    1068
+   ],
+   "text": "lan kläderne på Örnbergs",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1065,
+    1318,
+    1190
+   ],
+   "text": "bröst, samt flere gånger",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1160,
+    1385,
+    1303
+   ],
+   "text": "förnyat samma försök, lika¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1249,
+    1364,
+    1399
+   ],
+   "text": "som ärsättning för hwad Örn¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1370,
+    1385,
+    1501
+   ],
+   "text": "berg för ponnschen utgifvit.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1457,
+    1366,
+    1583
+   ],
+   "text": "Enär Örnberg likwäl icke lå¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1554,
+    1374,
+    1670
+   ],
+   "text": "tit öfwertala sig härtil, hade",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1645,
+    1367,
+    1777
+   ],
+   "text": "Ankarström sluteligen begärt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1734,
+    1373,
+    1869
+   ],
+   "text": "få tala med honom emellan",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1851,
+    1381,
+    1977
+   ],
+   "text": "fyra ögon, med yttrande, det",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1953,
+    1352,
+    2077
+   ],
+   "text": "han ansågo honom wara",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    2033,
+    1387,
+    2160
+   ],
+   "text": "en braf Karl, och då Örnberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1151,
+    2152,
+    1372,
+    2160
+   ],
+   "text": "Stockholms Cammarens Cammaren Per Anders Erichson",
+   "conf": 0.507
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1942,
+    75,
+    2370,
+    150
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    157,
+    2680,
+    263
+   ],
+   "text": "sig utlåtit, at om han hade nå¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    248,
+    2695,
+    345
+   ],
+   "text": "got at säga honom; kunde det",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    319,
+    2696,
+    426
+   ],
+   "text": "ske å det ställe, der de då vo¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    414,
+    2659,
+    523
+   ],
+   "text": "ro, hade Ankarström frågat",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    504,
+    2720,
+    627
+   ],
+   "text": "honom, om han wiste, huruvida",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    602,
+    2691,
+    723
+   ],
+   "text": "Konungen blifwit illa blesse¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    685,
+    2712,
+    801
+   ],
+   "text": "rad? hwartil Örnberg swarat",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    763,
+    2729,
+    891
+   ],
+   "text": "Ankarström hade widare frå¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    861,
+    2668,
+    998
+   ],
+   "text": "gat, huru han kunde weta",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    961,
+    2733,
+    1082
+   ],
+   "text": "sådant, hwarpå Örnberg berät¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1059,
+    2709,
+    1174
+   ],
+   "text": "tat, at han hört det omtalas",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1159,
+    2688,
+    1272
+   ],
+   "text": "af en Konungens Kammar¬",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1244,
+    2733,
+    1352
+   ],
+   "text": "Laquaij, och sluteligen hade An¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1349,
+    2749,
+    1480
+   ],
+   "text": "Karström. frågat, om han märkt",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1447,
+    2703,
+    1555
+   ],
+   "text": "hwad utseende den personen",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1529,
+    2727,
+    1649
+   ],
+   "text": "haft, som skjutit på Konungen",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1609,
+    2707,
+    1731
+   ],
+   "text": "dertil Örnberg swarat: det han",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1709,
+    2700,
+    1830
+   ],
+   "text": "war af samma wäxt som",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1803,
+    2701,
+    1914
+   ],
+   "text": "Ankarström, och aldeles på lika",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1895,
+    2678,
+    2016
+   ],
+   "text": "sätt klädd. Ankarström hade",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1971,
+    2721,
+    2104
+   ],
+   "text": "sedermera skilgt sig wid Örn¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    2070,
+    2700,
+    2167
+   ],
+   "text": "berg och derefter med honom",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2794,
+    82,
+    2853,
+    160
+   ],
+   "text": "44",
+   "conf": 0.945
+  }
+ ]
+}

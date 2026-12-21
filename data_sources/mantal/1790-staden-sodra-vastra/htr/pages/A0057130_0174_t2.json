@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0174_t2.jpg",
+ "width": 910,
+ "height": 1200,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    23,
+    658,
+    176
+   ],
+   "text": "Tracteur umk.",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    136,
+    649,
+    247
+   ],
+   "text": "Måra Carlstedt",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    185,
+    654,
+    280
+   ],
+   "text": "1: Melall uhr",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    241,
+    652,
+    372
+   ],
+   "text": "2 foster dr Joha Ir¬",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    312,
+    660,
+    402
+   ],
+   "text": "Ma Nordgren",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    380,
+    625,
+    490
+   ],
+   "text": "dräng: Lars",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    440,
+    643,
+    542
+   ],
+   "text": "Lundberg",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    510,
+    657,
+    635
+   ],
+   "text": "4 pigor",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    686,
+    655,
+    794
+   ],
+   "text": "Cancellisten",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    771,
+    657,
+    890
+   ],
+   "text": "Zachr Hallman",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    856,
+    524,
+    954
+   ],
+   "text": "i StatsCont.",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    863,
+    678,
+    968
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.957
+  }
+ ]
+}

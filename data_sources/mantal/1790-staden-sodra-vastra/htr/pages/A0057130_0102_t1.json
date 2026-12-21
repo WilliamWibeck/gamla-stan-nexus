@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0102_t1.jpg",
+ "width": 1065,
+ "height": 1452,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    353,
+    640,
+    464
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    411,
+    427,
+    480
+   ],
+   "text": "N: 224.",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    464,
+    632,
+    593
+   ],
+   "text": "Gros Handtare",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    527,
+    627,
+    635
+   ],
+   "text": "Änkan Lotta",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    604,
+    626,
+    694
+   ],
+   "text": "Pettersson",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    669,
+    619,
+    749
+   ],
+   "text": "1: gr ehr.",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    732,
+    623,
+    817
+   ],
+   "text": "årl Hyra",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    794,
+    623,
+    895
+   ],
+   "text": "RDr 244: 21: 1.",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    861,
+    634,
+    965
+   ],
+   "text": "34. dubl. fenstl.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    928,
+    592,
+    1031
+   ],
+   "text": "15: mel: do",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    980,
+    623,
+    1109
+   ],
+   "text": "Madren Magd:",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1082,
+    632,
+    1167
+   ],
+   "text": "Klinth",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    1141,
+    635,
+    1266
+   ],
+   "text": "Jungfru Mo La",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1207,
+    624,
+    1283
+   ],
+   "text": "Arndts¬",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    1272,
+    638,
+    1390
+   ],
+   "text": "Ketskan Jac.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1323,
+    640,
+    1433
+   ],
+   "text": "Enström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    1380,
+    640,
+    1450
+   ],
+   "text": "1: Sn uhr.",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    1426,
+    647,
+    1450
+   ],
+   "text": "",
+   "conf": 0.151
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    1434,
+    640,
+    1450
+   ],
+   "text": "Stockholms",
+   "conf": 0.731
+  }
+ ]
+}

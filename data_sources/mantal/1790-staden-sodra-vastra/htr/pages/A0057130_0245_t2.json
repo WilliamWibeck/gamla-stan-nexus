@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0245_t2.jpg",
+ "width": 905,
+ "height": 1108,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    26,
+    681,
+    131
+   ],
+   "text": "Swärdfäijaren",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    103,
+    637,
+    209
+   ],
+   "text": "Isac Lind¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    172,
+    643,
+    256
+   ],
+   "text": "1: So uhr",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    229,
+    649,
+    337
+   ],
+   "text": "Hust.",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    280,
+    651,
+    388
+   ],
+   "text": "2do §",
+   "conf": 0.769
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    349,
+    636,
+    475
+   ],
+   "text": "Gossen Jan Eri¬",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    423,
+    663,
+    509
+   ],
+   "text": "Nordin¬",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    481,
+    649,
+    574
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    585,
+    678,
+    730
+   ],
+   "text": "G. Solds hust.",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    686,
+    688,
+    768
+   ],
+   "text": "Cath: Lindgren T",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    741,
+    611,
+    818
+   ],
+   "text": "brukar sidan",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    792,
+    550,
+    863
+   ],
+   "text": "man i fält.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    840,
+    671,
+    955
+   ],
+   "text": "Handtl. Hust.",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    913,
+    680,
+    1006
+   ],
+   "text": "Cath: Hellberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    976,
+    605,
+    1063
+   ],
+   "text": "i tjenste son",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    980,
+    397,
+    1063
+   ],
+   "text": "i Sjuß.",
+   "conf": 0.837
+  }
+ ]
+}

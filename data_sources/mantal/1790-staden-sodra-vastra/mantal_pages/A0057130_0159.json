@@ -1,0 +1,142 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  3,
+  27,
+  36
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 26,
+   "answer": {
+    "head_title": "Assessoren, Medic¬\nDoctoren och Regemte\nLättshåren",
+    "head_name": "E: Salomon",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       46
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       46
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20,
+       2,
+       3,
+       6
+      ]
+     },
+     {
+      "role": "hjelpkarlen",
+      "name": "J: G: Cederberg",
+      "count": 1,
+      "ages": [
+       24,
+       2,
+       24,
+       24
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: gd uhr",
+     "1: rum med sedan",
+     "Meublin.",
+     "54: dubl fenstl",
+     "11: ankla do",
+     "4 mindre do",
+     "1: Eqvipage häst"
+    ],
+    "rent": "Rsdr 626: 37: 4."
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 35,
+   "answer": {
+    "head_title": "Brefdragaren",
+    "head_name": "Joh: Westerberg",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       3,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 36,
+   "first": 36,
+   "last": 38,
+   "answer": {
+    "head_title": "1. Kam:",
+    "head_name": "Carl Åman",
+    "head_sex": null,
+    "head_age": 85,
+    "widow": false,
+    "people": [],
+    "items": [
+     "gr nu"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  27,
+  36
+ ]
+}

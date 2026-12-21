@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0212_t2.jpg",
+ "width": 867,
+ "height": 832,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    111,
+    597,
+    198
+   ],
+   "text": "Apologisten",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    153,
+    580,
+    277
+   ],
+   "text": "Er: Gewerberg",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    233,
+    570,
+    352
+   ],
+   "text": "30 tr Sps lön",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    291,
+    585,
+    397
+   ],
+   "text": "1. gulduhr",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    429,
+    596,
+    547
+   ],
+   "text": "Urmakare",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    518,
+    576,
+    641
+   ],
+   "text": "Gehöl.n And.",
+   "conf": 0.694
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    592,
+    553,
+    686
+   ],
+   "text": "Svedberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    656,
+    600,
+    739
+   ],
+   "text": "hos Forsserg d: 583.",
+   "conf": 0.848
+  }
+ ]
+}

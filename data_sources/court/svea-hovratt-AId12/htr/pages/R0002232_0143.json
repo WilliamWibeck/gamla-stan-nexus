@@ -1,0 +1,648 @@
+{
+ "image": "R0002232_0143.jpg",
+ "width": 3000,
+ "height": 2416,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    706,
+    109,
+    1045,
+    207
+   ],
+   "text": "Den 21 April.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    152,
+    1404,
+    294
+   ],
+   "text": "urskuldande sådant, som han påstod wara",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    253,
+    1389,
+    378
+   ],
+   "text": "osanning, Äfwen som at Öfwerste Lieute¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    326,
+    1427,
+    494
+   ],
+   "text": "nanten icke förmält Herr Baron och Gene¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    432,
+    1391,
+    581
+   ],
+   "text": "ral Majoren hafwa i annat fall ansett",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    531,
+    1390,
+    664
+   ],
+   "text": "lugnet här i Staden böra bibehållas, än",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    617,
+    1352,
+    750
+   ],
+   "text": "om wåld i Gefle kommo at brukas;",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    725,
+    1414,
+    850
+   ],
+   "text": "hwilke händelser icke kunna åtskiljas, utan",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    483,
+    799,
+    578,
+    857
+   ],
+   "text": "den",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    808,
+    1359,
+    942
+   ],
+   "text": "borde det sednare föregå, och hwaraf",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    896,
+    439,
+    967
+   ],
+   "text": "den",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    905,
+    1405,
+    1042
+   ],
+   "text": "det förra berodde Hwarpå Herr Baron",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1006,
+    1352,
+    1134
+   ],
+   "text": "och General Majoren swarade, at fastän",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    912,
+    1090,
+    1125,
+    1173
+   ],
+   "text": "i sig sielf",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1112,
+    886,
+    1229
+   ],
+   "text": "denne omständighet,",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    896,
+    1120,
+    1372,
+    1242
+   ],
+   "text": "wore ogrundad,",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1207,
+    1436,
+    1343
+   ],
+   "text": "lika som de emot honom i öfrigt gior¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1293,
+    1408,
+    1422
+   ],
+   "text": "de angifwanden, skulle dock däraf tyde¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1399,
+    1389,
+    1529
+   ],
+   "text": "ligen skönjas, det han ej wore skyldig",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1493,
+    1363,
+    1629
+   ],
+   "text": "till hwad de sagt, som orden föllo.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1603,
+    1387,
+    1722
+   ],
+   "text": "Borgmästaren Fagerström utlät sig, at",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1686,
+    1368,
+    1821
+   ],
+   "text": "då alla möjeliga föreställningar",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1781,
+    1350,
+    1927
+   ],
+   "text": "icke giort den wärkan, at Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1881,
+    1389,
+    2005
+   ],
+   "text": "Baron och General Majoren kunnat för¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1973,
+    1354,
+    2118
+   ],
+   "text": "mås till någon förklaring, som",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    2062,
+    1412,
+    2212
+   ],
+   "text": "röjde den minsta sanning, wore Borg¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    2182,
+    1394,
+    2288
+   ],
+   "text": "mästaren föranlåten anhålla at till",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1090,
+    2251,
+    1369,
+    2288
+   ],
+   "text": "Stockholms",
+   "conf": 0.7
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2074,
+    102,
+    2441,
+    193
+   ],
+   "text": "Den 21 April.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    145,
+    2732,
+    293
+   ],
+   "text": "Herr Baron och General Majorens öfwer¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    260,
+    2707,
+    411
+   ],
+   "text": "tygande, Confrontation emellan Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    356,
+    2704,
+    487
+   ],
+   "text": "Baron och General Majoren samt dem",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    455,
+    2709,
+    602
+   ],
+   "text": "af de anklagade, som anmält Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    561,
+    2715,
+    686
+   ],
+   "text": "General Majorens medvetenhet i brottet,",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    655,
+    2132,
+    795
+   ],
+   "text": "kunde anställas.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    771,
+    2706,
+    915
+   ],
+   "text": "Herr Baron och GeneralMajoren bestred",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    869,
+    2694,
+    1023
+   ],
+   "text": "Borgmästaren Fagerströms nyssnämde",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    993,
+    2698,
+    1129
+   ],
+   "text": "anhållan, den Herr Baron och General¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1092,
+    2738,
+    1228
+   ],
+   "text": "Majoren förmente ej leda till något",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1198,
+    2703,
+    1342
+   ],
+   "text": "ändamål, då Herr Baron och General¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1307,
+    2704,
+    1430
+   ],
+   "text": "Majoren wore oskyldig, och önskade det",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2124,
+    1391,
+    2474,
+    1476
+   ],
+   "text": "utan uppehåll",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1400,
+    2175,
+    1539
+   ],
+   "text": "Kong. HofRätten",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1401,
+    2738,
+    1562
+   ],
+   "text": "Kongl: HofRätten wille enl: Laghelt",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2185,
+    1420,
+    2737,
+    1562
+   ],
+   "text": "wille enl: Laghelt",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1508,
+    2388,
+    1643
+   ],
+   "text": "och hållet befria honom.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1618,
+    2728,
+    1756
+   ],
+   "text": "Borgmästaren Fagerström anmärkte,",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1727,
+    2910,
+    1854
+   ],
+   "text": "det större delen af de anklagades bekännelser",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1818,
+    2748,
+    1951
+   ],
+   "text": "berättelser innefattade, det Herr Baron",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1917,
+    2744,
+    2039
+   ],
+   "text": "och GeneralMajoren warit medretande",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    2003,
+    2703,
+    2135
+   ],
+   "text": "uti deras straffbarna förehafwande",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    2104,
+    2752,
+    2243
+   ],
+   "text": "emot Konungen och Riket, så at Herr",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    2208,
+    2687,
+    2319
+   ],
+   "text": "Baron och General Majoren ofelbart borde",
+   "conf": 0.994
+  }
+ ]
+}

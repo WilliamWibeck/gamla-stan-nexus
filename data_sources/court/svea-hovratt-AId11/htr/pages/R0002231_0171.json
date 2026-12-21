@@ -1,0 +1,360 @@
+{
+ "image": "R0002231_0171.jpg",
+ "width": 3000,
+ "height": 2525,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2723,
+    78,
+    2953,
+    160
+   ],
+   "text": "genomsort",
+   "conf": 0.827
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2766,
+    134,
+    2908,
+    210
+   ],
+   "text": "Erich",
+   "conf": 0.801
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1819,
+    114,
+    2532,
+    284
+   ],
+   "text": "1792. den 27. Martii.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    268,
+    2667,
+    418
+   ],
+   "text": "Närwarande Herrar HofRättsRåd",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    391,
+    1964,
+    507
+   ],
+   "text": "och Assessorer:",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1913,
+    411,
+    2739,
+    516
+   ],
+   "text": "Baron Fredric Cronstedt. Riddare",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1923,
+    487,
+    2684,
+    581
+   ],
+   "text": "af K. Mayts Nordstierne Orden",
+   "conf": 0.913
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1908,
+    538,
+    2384,
+    602
+   ],
+   "text": "Carl Johan Norell.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1914,
+    582,
+    2636,
+    689
+   ],
+   "text": "Isac Johan Hellmans son.",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1907,
+    649,
+    2617,
+    763
+   ],
+   "text": "Magnus Petter Rosbeck.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1908,
+    734,
+    2345,
+    848
+   ],
+   "text": "Carl Estenberg.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1915,
+    790,
+    2622,
+    909
+   ],
+   "text": "Johan Carl Stillman.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1920,
+    879,
+    2442,
+    976
+   ],
+   "text": "Carl Ziervogel.",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1929,
+    896,
+    2673,
+    1061
+   ],
+   "text": "Johan Wilhelm Herlin.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1916,
+    1022,
+    2571,
+    1126
+   ],
+   "text": "Carl Petter Sebenius.",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1932,
+    1087,
+    2629,
+    1210
+   ],
+   "text": "Eric Magnus Lönnrot.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1926,
+    1178,
+    2625,
+    1302
+   ],
+   "text": "Carl Gustaf Lindbom.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1935,
+    1271,
+    2383,
+    1359
+   ],
+   "text": "Eric Levin.",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1288,
+    2734,
+    1463
+   ],
+   "text": "S: D: Gaf Secreteraren wid han¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1413,
+    2691,
+    1538
+   ],
+   "text": "den det Politie-Mästaren Herr",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1496,
+    2657,
+    1597
+   ],
+   "text": "Lagmannen Liljensparre, med",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1561,
+    2675,
+    1683
+   ],
+   "text": "Corporalen vid Låtta Dragona",
+   "conf": 0.927
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1639,
+    2749,
+    1782
+   ],
+   "text": "Corpsen Elieser Kierulf, til Secrete¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1714,
+    2731,
+    1857
+   ],
+   "text": "raren upsändt en ifrån Herr Ge¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1799,
+    2733,
+    1920
+   ],
+   "text": "neral Adjutanten, General Lieute¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1887,
+    2712,
+    2003
+   ],
+   "text": "nanten och Commendeuren af",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1971,
+    2668,
+    2098
+   ],
+   "text": "Kongl. Majsts Swärds Orden",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    2053,
+    2694,
+    2185
+   ],
+   "text": "Högwälborne Baron Mauritz",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2760,
+    135,
+    2911,
+    209
+   ],
+   "text": "Erich",
+   "conf": 0.807
+  }
+ ]
+}

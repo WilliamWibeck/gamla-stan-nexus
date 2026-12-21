@@ -1,0 +1,396 @@
+{
+ "image": "R0002231_0180.jpg",
+ "width": 3000,
+ "height": 2509,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1737,
+    182,
+    2494,
+    303
+   ],
+   "text": "År 1792 Den 2 April",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1696,
+    272,
+    2626,
+    383
+   ],
+   "text": "Närwarande Herr Vice Presiden",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1693,
+    348,
+    2401,
+    432
+   ],
+   "text": "ten Adam Fredenstierna",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1721,
+    408,
+    2597,
+    510
+   ],
+   "text": "Herrar HofRättsRåder och Asses¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1715,
+    470,
+    1866,
+    545
+   ],
+   "text": "sorer:",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1897,
+    497,
+    2622,
+    577
+   ],
+   "text": "Baron Fredric Cronstedt, Rid¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2071,
+    565,
+    2631,
+    644
+   ],
+   "text": "dare af Kongl. Maijts Nordstne Orden,",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2096,
+    600,
+    2429,
+    646
+   ],
+   "text": "Nils Zellén.",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2090,
+    633,
+    2521,
+    710
+   ],
+   "text": "Carl Joh: Norell",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2085,
+    691,
+    2612,
+    777
+   ],
+   "text": "Isaac Joh: Hellmansson",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2078,
+    741,
+    2615,
+    808
+   ],
+   "text": "Joh: Ludo: von Ehrenheim",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2075,
+    803,
+    2594,
+    875
+   ],
+   "text": "Magnus Petter Rosbeck",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2074,
+    861,
+    2410,
+    949
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2069,
+    919,
+    2583,
+    993
+   ],
+   "text": "Johan Carl Stillman",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2068,
+    984,
+    2425,
+    1070
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2060,
+    1054,
+    2593,
+    1123
+   ],
+   "text": "Johan Wilhelm Herlin",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1800,
+    1071,
+    2612,
+    1200
+   ],
+   "text": "Herr Lagman Töran Schroderheim",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2059,
+    1153,
+    2555,
+    1227
+   ],
+   "text": "Carl Petter Sebenius",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2054,
+    1215,
+    2549,
+    1287
+   ],
+   "text": "Eric Magnus Lönnrot",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2049,
+    1276,
+    2587,
+    1373
+   ],
+   "text": "Carl Gustaf Gråstéen",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2047,
+    1343,
+    2602,
+    1417
+   ],
+   "text": "Joh: Adam Widman",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2043,
+    1414,
+    2603,
+    1512
+   ],
+   "text": "Carl Gustaf Lindbom och",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2041,
+    1483,
+    2316,
+    1561
+   ],
+   "text": "Eric Levin.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1678,
+    1537,
+    2596,
+    1670
+   ],
+   "text": "S: D: Sedan Kong. HofRätten",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1681,
+    1635,
+    2613,
+    1741
+   ],
+   "text": "ifrån Divitionerne sammanträdt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1673,
+    1711,
+    2620,
+    1806
+   ],
+   "text": "til planum, anmälte Actor, Borg¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1675,
+    1780,
+    2600,
+    1874
+   ],
+   "text": "mästaren Fagerström, nödwän¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1678,
+    1845,
+    2615,
+    1947
+   ],
+   "text": "digheten deraf, at wid den an¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1677,
+    1907,
+    2530,
+    2010
+   ],
+   "text": "befalte Inventeringen af de",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1682,
+    1986,
+    2587,
+    2080
+   ],
+   "text": "skrifter och Handlingar, som",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1675,
+    2048,
+    2601,
+    2149
+   ],
+   "text": "kunna finnas uti Afledne",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2339,
+    2133,
+    2567,
+    2214
+   ],
+   "text": "Henre",
+   "conf": 0.904
+  }
+ ]
+}

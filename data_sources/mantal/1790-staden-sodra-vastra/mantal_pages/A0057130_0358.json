@@ -1,0 +1,167 @@
+{
+ "version": 2,
+ "n_lines": 42,
+ "model_heads": [
+  3,
+  13,
+  34,
+  38
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "Jungkare",
+    "head_name": "Ankefrunkra Ma von Schantz",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Eva",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Eva",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "idkar bruksverelse.",
+     "äger 1500: Skllb smide"
+    ],
+    "rent": "1260"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 33,
+   "answer": {
+    "head_title": "An. Gr. von Schantz",
+    "head_name": "An. Gr. von Schantz",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dottren",
+      "name": "Ryttmäst",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "äntefrun",
+      "name": "Adriana Svedenstierna",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dottr:",
+      "name": "Gust. Lov",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Madsdr",
+      "name": "Soph: Vol:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gd ehr",
+     "g. uhr",
+     "Rsdr 802: 32.",
+     "dub. femst.",
+     "ankla do",
+     "rum med siden",
+     "Tapeter, och",
+     "siden Medelin.",
+     "rum med siden",
+     "Maller.",
+     "gd uhr"
+    ],
+    "rent": "802: 32."
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 37,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "St: Veller",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lisa Lundgren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "husbond",
+      "name": "Rutsk: Lars Sundberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 38,
+   "first": 38,
+   "last": 42,
+   "answer": {
+    "head_title": "Lagnagen",
+    "head_name": "Jon Broberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "vagn",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "häst",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "wagns",
+     "hästar"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  34,
+  38
+ ]
+}

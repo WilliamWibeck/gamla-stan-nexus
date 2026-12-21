@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0258_t2.jpg",
+ "width": 921,
+ "height": 1079,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    3,
+    646,
+    131
+   ],
+   "text": "Jungfru Lov:",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    67,
+    647,
+    174
+   ],
+   "text": "Lotta Dylander",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    151,
+    658,
+    254
+   ],
+   "text": "hos Dob: Fabriquarn",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    207,
+    575,
+    321
+   ],
+   "text": "Wigström att",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    320,
+    657,
+    451
+   ],
+   "text": "Slotts Lyckttänd",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    414,
+    657,
+    522
+   ],
+   "text": "Ande Wigren",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    481,
+    631,
+    583
+   ],
+   "text": "1: silf uhr",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    539,
+    642,
+    620
+   ],
+   "text": "Hust.",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    587,
+    642,
+    705
+   ],
+   "text": "2 Sr 1 dr",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    742,
+    661,
+    877
+   ],
+   "text": "Wacktmästare",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    814,
+    671,
+    931
+   ],
+   "text": "Ändtl: An: Falck",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    884,
+    607,
+    999
+   ],
+   "text": "dotre Eva",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    952,
+    665,
+    1071
+   ],
+   "text": "Swågersk. Lisa",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    1018,
+    627,
+    1077
+   ],
+   "text": "Falck",
+   "conf": 0.975
+  }
+ ]
+}

@@ -1,0 +1,792 @@
+{
+ "image": "R0002232_0303.jpg",
+ "width": 3000,
+ "height": 2451,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    564,
+    71,
+    864,
+    143
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    291,
+    149,
+    951,
+    279
+   ],
+   "text": "önskat och förmodat.",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    406,
+    229,
+    1279,
+    344
+   ],
+   "text": "Jag wil derunder icke ursäk¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    299,
+    306,
+    1270,
+    408
+   ],
+   "text": "ta mitt wärkeliga fel, det är¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    285,
+    372,
+    1261,
+    485
+   ],
+   "text": "Känner och ångwar jag, det skal",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    299,
+    448,
+    1271,
+    557
+   ],
+   "text": "jag ångra så länge jag lefwer",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    876,
+    520,
+    959,
+    574
+   ],
+   "text": "frå",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    299,
+    530,
+    883,
+    639
+   ],
+   "text": "min lifstid må blif¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    899,
+    531,
+    1266,
+    622
+   ],
+   "text": "längre eller",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    287,
+    598,
+    1269,
+    705
+   ],
+   "text": "Kortare; Men jag är skyldig mig",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    296,
+    672,
+    1275,
+    771
+   ],
+   "text": "sjelf, min ära, om hwilken jag al¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    309,
+    742,
+    1280,
+    831
+   ],
+   "text": "tid warit om, och min oskyldiga",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    307,
+    811,
+    1276,
+    907
+   ],
+   "text": "Famille, som uti min olycka delta¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    300,
+    863,
+    1239,
+    979
+   ],
+   "text": "ger, at icke påtaga ung me¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    301,
+    941,
+    1269,
+    1049
+   ],
+   "text": "ra än jag gjordt, eller med stil¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    302,
+    1015,
+    1239,
+    1119
+   ],
+   "text": "latigande förbigå alt hwad",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    310,
+    1080,
+    1239,
+    1197
+   ],
+   "text": "mig derutöfwer tillägges.",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    412,
+    1165,
+    1272,
+    1263
+   ],
+   "text": "At uptaga och wederlägga",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    302,
+    1224,
+    1273,
+    1317
+   ],
+   "text": "alla de mißtankar och swåra",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    308,
+    1296,
+    1218,
+    1386
+   ],
+   "text": "tilmälen Herr Actor hämtat",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    304,
+    1367,
+    1281,
+    1465
+   ],
+   "text": "af de af Herr Öfwerste Lieutenan¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    300,
+    1429,
+    1275,
+    1528
+   ],
+   "text": "ten Lilljeborn uti dess bekännel¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    299,
+    1500,
+    1258,
+    1610
+   ],
+   "text": "se anförde supositioner och andre",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    309,
+    1574,
+    1270,
+    1673
+   ],
+   "text": "omständigheter, wägar jag anse",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    313,
+    1640,
+    1268,
+    1754
+   ],
+   "text": "för öfwerflödigt, och endast med¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    314,
+    1709,
+    1235,
+    1829
+   ],
+   "text": "tagande anför Eder Excellence",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    309,
+    1775,
+    1281,
+    1889
+   ],
+   "text": "och Höglofl: Kongl: HofRätten dyr¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    306,
+    1851,
+    1272,
+    1951
+   ],
+   "text": "bar tid. För mig tror jag wa¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    308,
+    1913,
+    1261,
+    2035
+   ],
+   "text": "wa tilräckeligt, at Lagen emot",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    307,
+    1994,
+    1268,
+    2097
+   ],
+   "text": "de af Herr Öfwerste Lieutenanten",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    307,
+    2058,
+    1282,
+    2177
+   ],
+   "text": "Lilljeborn gjorde och mig graveran¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    304,
+    2128,
+    1280,
+    2235
+   ],
+   "text": "de berättelser, talar til mit fri¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1136,
+    2206,
+    1274,
+    2280
+   ],
+   "text": "Kal¬",
+   "conf": 0.918
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1949,
+    87,
+    2375,
+    194
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1705,
+    166,
+    2485,
+    280
+   ],
+   "text": "kallande från answar.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1842,
+    245,
+    2688,
+    353
+   ],
+   "text": "Frågan blifwer wäl rät¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1714,
+    320,
+    2694,
+    428
+   ],
+   "text": "teligen om hwad jag sjelf ärkänt,",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    399,
+    2701,
+    508
+   ],
+   "text": "och huruwida det straff fem inne¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1711,
+    466,
+    2702,
+    583
+   ],
+   "text": "hålles uti de af Herr Actor emot",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1709,
+    552,
+    2673,
+    660
+   ],
+   "text": "mig lämpade Lagens rum må",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1712,
+    632,
+    2627,
+    739
+   ],
+   "text": "med egenskapen af mitt brott",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1712,
+    694,
+    2665,
+    807
+   ],
+   "text": "rätteligen kunna förenas.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1710,
+    772,
+    2655,
+    867
+   ],
+   "text": "Först än mig då af Herr Actor",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1716,
+    839,
+    2657,
+    937
+   ],
+   "text": "til last lagt, at jag skall warit",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1713,
+    912,
+    2707,
+    1004
+   ],
+   "text": "med wetande om Konunga mordet.",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1713,
+    965,
+    2674,
+    1087
+   ],
+   "text": "Ingen annan Kunskap om det til¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1716,
+    1046,
+    2666,
+    1149
+   ],
+   "text": "ärnade Konunga mordet wid¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1704,
+    1120,
+    2693,
+    1220
+   ],
+   "text": "känner jag än den ganska ofull¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1707,
+    1185,
+    2690,
+    1296
+   ],
+   "text": "komliga Herr Öfwerste Lieutenan¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1714,
+    1254,
+    2656,
+    1357
+   ],
+   "text": "ten Lilljehorn mig den 14. Martii",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2000,
+    1320,
+    2077,
+    1372
+   ],
+   "text": "at",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1710,
+    1334,
+    2003,
+    1415
+   ],
+   "text": "meddelte,",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2023,
+    1346,
+    2682,
+    1433
+   ],
+   "text": "nemligen: Herr Baron",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1715,
+    1407,
+    2660,
+    1512
+   ],
+   "text": "Bjelke skall sagt honom det Ro¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1713,
+    1470,
+    2668,
+    1583
+   ],
+   "text": "nungens Höga Person fredagen",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1723,
+    1541,
+    2658,
+    1643
+   ],
+   "text": "förut, ifall masquerade då blifwit",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1725,
+    1607,
+    2687,
+    1712
+   ],
+   "text": "warit i fara, och at sådant än¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1723,
+    1686,
+    2695,
+    1789
+   ],
+   "text": "nu kunde förestå. För mig war",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1713,
+    1761,
+    2691,
+    1870
+   ],
+   "text": "således icke yppat hwarken när",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    1836,
+    2664,
+    1939
+   ],
+   "text": "hwaräst och huru olyckan kunde",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1722,
+    1910,
+    2660,
+    2014
+   ],
+   "text": "hända. Ingen person nämndes",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1722,
+    1989,
+    2650,
+    2090
+   ],
+   "text": "och ingen anledning gafs att",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1719,
+    2048,
+    2655,
+    2155
+   ],
+   "text": "mißtänka någon, icke heller",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1714,
+    2126,
+    2672,
+    2228
+   ],
+   "text": "sades hwarifrån Baron Bjelke",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2492,
+    2184,
+    2638,
+    2277
+   ],
+   "text": "fått",
+   "conf": 0.987
+  }
+ ]
+}

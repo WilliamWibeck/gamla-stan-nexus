@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0141_t2.jpg",
+ "width": 901,
+ "height": 1144,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    51,
+    648,
+    190
+   ],
+   "text": "Kramhandl",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    147,
+    578,
+    260
+   ],
+   "text": "änkan 9:",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    217,
+    645,
+    330
+   ],
+   "text": "Nymarck",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    279,
+    645,
+    360
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    336,
+    644,
+    451
+   ],
+   "text": "1: Sr 1 do §",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    436,
+    645,
+    524
+   ],
+   "text": "pigan",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    481,
+    636,
+    585
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    565,
+    545,
+    643
+   ],
+   "text": "Meubler.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    611,
+    482,
+    734
+   ],
+   "text": "1: Häst.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    747,
+    665,
+    871
+   ],
+   "text": "Cancellisten",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    855,
+    641,
+    939
+   ],
+   "text": "No Modin",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    923,
+    639,
+    1011
+   ],
+   "text": "wid KrigsColl:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    971,
+    629,
+    1078
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1076,
+    558,
+    1139
+   ],
+   "text": "N: 236 til 238.",
+   "conf": 0.979
+  }
+ ]
+}

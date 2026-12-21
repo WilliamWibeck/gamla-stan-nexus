@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0280_t1.jpg",
+ "width": 942,
+ "height": 924,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    425,
+    690,
+    519
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    471,
+    674,
+    598
+   ],
+   "text": "Skrädd: Lars",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    557,
+    620,
+    645
+   ],
+   "text": "Hedlund",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    607,
+    647,
+    690
+   ],
+   "text": "1: silf. riss",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    653,
+    677,
+    732
+   ],
+   "text": "Gust:",
+   "conf": 0.706
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    701,
+    658,
+    828
+   ],
+   "text": "Kyster Son",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    762,
+    673,
+    903
+   ],
+   "text": "Gösen Ol: Lind¬",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    850,
+    682,
+    915
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  }
+ ]
+}

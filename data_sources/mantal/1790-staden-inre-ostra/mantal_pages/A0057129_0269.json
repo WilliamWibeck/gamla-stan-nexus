@@ -1,0 +1,172 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  3,
+  18,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 17,
+   "answer": {
+    "head_title": "Rjatsmak: Sv:",
+    "head_name": "Hedman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "stjufdne",
+      "name": "Stjufdne",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Pet: Örngren",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Gust: Björkström",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Sv: Sandberg",
+      "count": 2,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "4 do",
+     "15: dulel: fenstl.",
+     "4 enk: do"
+    ],
+    "rent": "RDr 88: 42:8."
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 22,
+   "answer": {
+    "head_title": "Knappmakaren",
+    "head_name": "Joh: Dalberg",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       48
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       48
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr.",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 28,
+   "answer": {
+    "head_title": "Apesäl",
+    "head_name": "Joh: Wm",
+    "head_sex": null,
+    "head_age": 45,
+    "widow": false,
+    "people": [
+     {
+      "role": "Schötz",
+      "name": null,
+      "count": 1,
+      "ages": [
+       75
+      ]
+     },
+     {
+      "role": "Gossen",
+      "name": "Dav.",
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "Malmberg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25,
+       25
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  18,
+  23
+ ]
+}

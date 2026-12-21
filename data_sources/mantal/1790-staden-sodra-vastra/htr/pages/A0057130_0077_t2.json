@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0077_t2.jpg",
+ "width": 936,
+ "height": 1126,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    3,
+    603,
+    26
+   ],
+   "text": "Stockholms",
+   "conf": 0.652
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    2,
+    624,
+    109
+   ],
+   "text": "årl: Hyra Rs: 100",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    67,
+    619,
+    168
+   ],
+   "text": "13 dub. fenst.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    128,
+    546,
+    224
+   ],
+   "text": "9: ankl: do",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    162,
+    617,
+    286
+   ],
+   "text": "dräng. And:",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    234,
+    641,
+    329
+   ],
+   "text": "Söderström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    301,
+    617,
+    381
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    335,
+    628,
+    451
+   ],
+   "text": "tjenstgossen Carl",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    402,
+    644,
+    490
+   ],
+   "text": "Björckström",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    457,
+    629,
+    554
+   ],
+   "text": "4: pigor",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    530,
+    618,
+    645
+   ],
+   "text": "1: arbets häst",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    603,
+    608,
+    702
+   ],
+   "text": "för rörelsen i",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    638,
+    628,
+    743
+   ],
+   "text": "Staden och för",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    707,
+    620,
+    809
+   ],
+   "text": "Landtgården.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    865,
+    611,
+    1020
+   ],
+   "text": "Kongsholms",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    964,
+    642,
+    1084
+   ],
+   "text": "Glasbruks bod",
+   "conf": 0.887
+  }
+ ]
+}

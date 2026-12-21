@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0280_t3.jpg",
+ "width": 942,
+ "height": 1329,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    16,
+    680,
+    122
+   ],
+   "text": "Bco Commissar:",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    76,
+    705,
+    187
+   ],
+   "text": "Joh: Schagerström",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    150,
+    667,
+    231
+   ],
+   "text": "1: guldsche",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    202,
+    680,
+    269
+   ],
+   "text": "Frun",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    247,
+    680,
+    321
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    282,
+    660,
+    399
+   ],
+   "text": "Fröken Cath:",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    360,
+    689,
+    447
+   ],
+   "text": "Lotta Gripenstierna",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    410,
+    680,
+    540
+   ],
+   "text": "Laquaijen Te¬",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    481,
+    696,
+    576
+   ],
+   "text": "genström",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    531,
+    689,
+    616
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    590,
+    672,
+    685
+   ],
+   "text": "2 pigor 5",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    636,
+    701,
+    750
+   ],
+   "text": "2 rum med sida",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    731,
+    592,
+    792
+   ],
+   "text": "Heuleler.",
+   "conf": 0.781
+  }
+ ]
+}

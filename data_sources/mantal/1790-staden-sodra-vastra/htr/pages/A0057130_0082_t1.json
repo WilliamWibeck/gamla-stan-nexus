@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0082_t1.jpg",
+ "width": 904,
+ "height": 1124,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    376,
+    668,
+    472
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    437,
+    655,
+    554
+   ],
+   "text": "Wacktmäst. an¬",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    530,
+    647,
+    609
+   ],
+   "text": "Willjams",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    591,
+    603,
+    660
+   ],
+   "text": "Fläckmakerska.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    619,
+    649,
+    729
+   ],
+   "text": "2 Sr S",
+   "conf": 0.69
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    722,
+    652,
+    801
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    806,
+    654,
+    938
+   ],
+   "text": "Krom: Revisions",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    917,
+    653,
+    1014
+   ],
+   "text": "Rådet Wadström",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    972,
+    641,
+    1065
+   ],
+   "text": "1 gd uhr.",
+   "conf": 0.881
+  }
+ ]
+}

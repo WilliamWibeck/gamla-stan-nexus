@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0169_t2.jpg",
+ "width": 959,
+ "height": 923,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    18,
+    642,
+    134
+   ],
+   "text": "Skomak: Gese",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    88,
+    634,
+    176
+   ],
+   "text": "Lars Sälgren",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    152,
+    632,
+    245
+   ],
+   "text": "hos Lagerqvist No 267.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    203,
+    639,
+    308
+   ],
+   "text": "N: 23. Aprist.",
+   "conf": 0.706
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    270,
+    584,
+    386
+   ],
+   "text": "2 dr",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    461,
+    644,
+    599
+   ],
+   "text": "Skrädd: Mr",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    559,
+    651,
+    682
+   ],
+   "text": "Sv: Bergström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    641,
+    631,
+    712
+   ],
+   "text": "den",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    690,
+    607,
+    783
+   ],
+   "text": "dotr",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    778,
+    640,
+    841
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  }
+ ]
+}

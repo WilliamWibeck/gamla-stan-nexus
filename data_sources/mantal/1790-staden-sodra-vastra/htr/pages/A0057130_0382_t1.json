@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0382_t1.jpg",
+ "width": 895,
+ "height": 1148,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    336,
+    630,
+    438
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    86,
+    409,
+    614,
+    561
+   ],
+   "text": "136 Öfwer Directeur.",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    494,
+    605,
+    591
+   ],
+   "text": "A: Lidin",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    554,
+    610,
+    641
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    621,
+    627,
+    695
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    657,
+    618,
+    759
+   ],
+   "text": "1: rum med sina",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    720,
+    566,
+    799
+   ],
+   "text": "menbler.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    110,
+    861,
+    621,
+    1010
+   ],
+   "text": "4 Wacktmäst.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    947,
+    619,
+    1037
+   ],
+   "text": "Pet: Strömstedt",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1010,
+    616,
+    1132
+   ],
+   "text": "Hust:",
+   "conf": 0.905
+  }
+ ]
+}

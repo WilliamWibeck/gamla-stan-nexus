@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0150_t3.jpg",
+ "width": 889,
+ "height": 568,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    1,
+    597,
+    110
+   ],
+   "text": "hos Hohnberg No 894.",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    29,
+    643,
+    130
+   ],
+   "text": "Hust",
+   "conf": 0.674
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    98,
+    648,
+    253
+   ],
+   "text": "2 Sr 2 dr",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    31,
+    220,
+    677,
+    368
+   ],
+   "text": "63 582 Laqvan Hust: Lena",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    320,
+    666,
+    440
+   ],
+   "text": "Jernholm",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    537,
+    375,
+    638,
+    461
+   ],
+   "text": "10",
+   "conf": 0.73
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    424,
+    676,
+    551
+   ],
+   "text": "man hos Großh i Curio",
+   "conf": 0.842
+  }
+ ]
+}

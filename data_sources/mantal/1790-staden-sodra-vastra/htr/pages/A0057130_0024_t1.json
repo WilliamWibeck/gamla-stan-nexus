@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0024_t1.jpg",
+ "width": 939,
+ "height": 1060,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    394,
+    681,
+    487
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    405,
+    671,
+    563
+   ],
+   "text": "84 Kämnereraren",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    514,
+    674,
+    608
+   ],
+   "text": "Thom. Nyström",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    576,
+    546,
+    669
+   ],
+   "text": "i Am: Coll.",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    606,
+    659,
+    703
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    669,
+    639,
+    747
+   ],
+   "text": "Frun",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    722,
+    657,
+    816
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    776,
+    664,
+    873
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    850,
+    574,
+    931
+   ],
+   "text": "Mentler;",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    483,
+    889,
+    659,
+    967
+   ],
+   "text": "son",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    945,
+    659,
+    1035
+   ],
+   "text": "2 pegor",
+   "conf": 0.854
+  }
+ ]
+}

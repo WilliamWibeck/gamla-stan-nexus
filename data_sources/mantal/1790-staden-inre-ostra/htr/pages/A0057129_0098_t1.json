@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0098_t1.jpg",
+ "width": 949,
+ "height": 1225,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    449,
+    396,
+    699,
+    505
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    465,
+    697,
+    600
+   ],
+   "text": "HofContretteuren",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    539,
+    657,
+    639
+   ],
+   "text": "Lars Östedt",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    604,
+    668,
+    697
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    737,
+    703,
+    854
+   ],
+   "text": "Volontairs Änk",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    829,
+    698,
+    938
+   ],
+   "text": "Cath: Wennerlöf",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    992,
+    688,
+    1127
+   ],
+   "text": "Filthugg: Änk",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    1076,
+    688,
+    1197
+   ],
+   "text": "Ingrid Nyberg",
+   "conf": 0.998
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0324_t1.jpg",
+ "width": 907,
+ "height": 1275,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    355,
+    640,
+    458
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    425,
+    622,
+    535
+   ],
+   "text": "Peruque Mak.",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    502,
+    628,
+    626
+   ],
+   "text": "gess ank. Sara",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    572,
+    579,
+    694
+   ],
+   "text": "Gr: Forssberg",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    680,
+    616,
+    837
+   ],
+   "text": "Sillpack. Pet:",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    762,
+    626,
+    865
+   ],
+   "text": "Hedlund",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    825,
+    630,
+    915
+   ],
+   "text": "Hust.",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    891,
+    634,
+    1000
+   ],
+   "text": "1: Sn 2 drs",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    990,
+    636,
+    1065
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    1025,
+    638,
+    1171
+   ],
+   "text": "håller Sillpack",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    1104,
+    585,
+    1219
+   ],
+   "text": "Herrberge",
+   "conf": 0.868
+  }
+ ]
+}

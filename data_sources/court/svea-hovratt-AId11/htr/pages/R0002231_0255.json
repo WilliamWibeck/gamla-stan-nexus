@@ -1,0 +1,684 @@
+{
+ "image": "R0002231_0255.jpg",
+ "width": 3000,
+ "height": 2416,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    630,
+    118,
+    939,
+    184
+   ],
+   "text": "Den 4. April.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    176,
+    1323,
+    280
+   ],
+   "text": "tjenstgörande, ej eller kunde ut¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    247,
+    1309,
+    357
+   ],
+   "text": "rätta något, utan wore det Öf¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    330,
+    1327,
+    450
+   ],
+   "text": "werste Gyllengranat som disponerade",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    412,
+    1350,
+    520
+   ],
+   "text": "Regementet; Men jag wille än¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    505,
+    1331,
+    587
+   ],
+   "text": "då icke undandraga mig, om",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    581,
+    1329,
+    689
+   ],
+   "text": "tilfälle woro sådant, at jag",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    929,
+    648,
+    1010,
+    714
+   ],
+   "text": "ting",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    650,
+    1379,
+    770
+   ],
+   "text": "kunde gjöra någon. Generalen trod¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    729,
+    1325,
+    862
+   ],
+   "text": "de, at Gyllengranat wore sinnad",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    817,
+    1321,
+    959
+   ],
+   "text": "på samma sätt, och äfven nögd",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    897,
+    1329,
+    1034
+   ],
+   "text": "at deltaga uti Rikets wälfärd,",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    982,
+    1336,
+    1108
+   ],
+   "text": "när den är i fråga; Men han",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    786,
+    1059,
+    871,
+    1118
+   ],
+   "text": "icke",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    793,
+    1069,
+    1339,
+    1201
+   ],
+   "text": "haft tilfälle, at",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1105,
+    785,
+    1213
+   ],
+   "text": "hade icke sjelf",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1161,
+    1359,
+    1272
+   ],
+   "text": "tala derom med Gyllengranat. Ge¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1246,
+    1355,
+    1358
+   ],
+   "text": "neralen tillade, at om jag behöfde",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1345,
+    1327,
+    1473
+   ],
+   "text": "någon pålitelig menniska, så",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1442,
+    1348,
+    1549
+   ],
+   "text": "kunde jag hålla mig til Ehren¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1516,
+    1349,
+    1642
+   ],
+   "text": "svärd. Härmed war detta sam¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1605,
+    1341,
+    1745
+   ],
+   "text": "tal slutadt. Efter Riksdagen",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1691,
+    1358,
+    1841
+   ],
+   "text": "har jag en gång sökt Genera¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1814,
+    1346,
+    1917
+   ],
+   "text": "len och en annan gång, eller",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1889,
+    1372,
+    2003
+   ],
+   "text": "Thorsdagen före den olyckeliga",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1990,
+    1325,
+    2090
+   ],
+   "text": "Masqueraden, war jag hos honom",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    2055,
+    1329,
+    2176
+   ],
+   "text": "til middagen, utan at tala",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    2150,
+    603,
+    2229
+   ],
+   "text": "politique.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1974,
+    101,
+    2323,
+    179
+   ],
+   "text": "Den 4. April.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    167,
+    2700,
+    264
+   ],
+   "text": "Hwad Lilljehorn angår, så rå¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    243,
+    2711,
+    361
+   ],
+   "text": "kade jag honom under Riksdagen",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    320,
+    2721,
+    426
+   ],
+   "text": "då någon af oß, som jag nu il¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    404,
+    2688,
+    521
+   ],
+   "text": "ke mins, frågade den andra,",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    466,
+    2724,
+    596
+   ],
+   "text": "om han tätt wid Pecklin angå¬",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    541,
+    2729,
+    670
+   ],
+   "text": "ende Lugnets bibehållande här",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    621,
+    2711,
+    764
+   ],
+   "text": "i Staden. Jag berättade der¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    703,
+    2746,
+    835
+   ],
+   "text": "wid Lilljehorn mitt samtal med",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    777,
+    2727,
+    916
+   ],
+   "text": "Pahlin, som här ofwanföre fin¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    881,
+    2747,
+    1002
+   ],
+   "text": "nes intagit. Lilljehorn swarade:",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    958,
+    2722,
+    1082
+   ],
+   "text": "at man fick wäl se, hwad som",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1047,
+    2746,
+    1173
+   ],
+   "text": "blef at göra framdeles. Emed¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1145,
+    2709,
+    1259
+   ],
+   "text": "lertid sonderade jag Gyllengranat",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1237,
+    2733,
+    1351
+   ],
+   "text": "och frågte hwad för oß wore",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    1327,
+    2715,
+    1446
+   ],
+   "text": "at gjöra, i fall det blef nå¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1401,
+    2732,
+    1528
+   ],
+   "text": "got owäsände emellan Stän¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1511,
+    2708,
+    1622
+   ],
+   "text": "derne, hwarpå han icke an¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    1594,
+    2715,
+    1715
+   ],
+   "text": "nat swarade, än at det vore",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1694,
+    2690,
+    1823
+   ],
+   "text": "rätt olyckeligt, och at ingen",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1769,
+    2670,
+    1907
+   ],
+   "text": "ändring borde tänkas på,",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2361,
+    1839,
+    2527,
+    1911
+   ],
+   "text": "kommit",
+   "conf": 0.75
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2496,
+    1866,
+    2708,
+    1971
+   ],
+   "text": "rege¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1882,
+    2280,
+    1987
+   ],
+   "text": "så länge denne",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1967,
+    2691,
+    2085
+   ],
+   "text": "rar, och jag går aldrig in i",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    2027,
+    2742,
+    2161
+   ],
+   "text": "sådant. Jag frågade om Pahlin",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    2126,
+    2699,
+    2207
+   ],
+   "text": "talt wid honom, men han",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2826,
+    136,
+    2885,
+    219
+   ],
+   "text": "He",
+   "conf": 0.484
+  }
+ ]
+}

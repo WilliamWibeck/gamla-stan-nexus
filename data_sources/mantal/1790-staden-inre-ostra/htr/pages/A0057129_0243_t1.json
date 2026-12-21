@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0243_t1.jpg",
+ "width": 883,
+ "height": 1011,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    365,
+    629,
+    457
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    411,
+    616,
+    550
+   ],
+   "text": "Hof Lägraijen",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    507,
+    608,
+    632
+   ],
+   "text": "Jac: Carlberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    568,
+    558,
+    683
+   ],
+   "text": "på Kron Stat.",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    728,
+    619,
+    869
+   ],
+   "text": "Af. Skrädd:",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    827,
+    606,
+    956
+   ],
+   "text": "C: J: Gyllenbos",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    894,
+    593,
+    1009
+   ],
+   "text": "arfs Hus.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    974,
+    621,
+    1009
+   ],
+   "text": "Stockholms",
+   "conf": 0.677
+  }
+ ]
+}

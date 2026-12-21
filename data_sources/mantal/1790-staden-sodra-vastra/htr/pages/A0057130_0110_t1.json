@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0110_t1.jpg",
+ "width": 895,
+ "height": 1066,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    362,
+    654,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    412,
+    465,
+    489
+   ],
+   "text": "N: 234",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    477,
+    636,
+    577
+   ],
+   "text": "Winskjänken",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    538,
+    625,
+    649
+   ],
+   "text": "Hindr. Huner",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    599,
+    613,
+    687
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    647,
+    647,
+    742
+   ],
+   "text": "lijnstl",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    707,
+    559,
+    798
+   ],
+   "text": "dotren",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    764,
+    646,
+    888
+   ],
+   "text": "Kyparen Henning",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    834,
+    638,
+    925
+   ],
+   "text": "Mohrman",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    894,
+    597,
+    975
+   ],
+   "text": "1 da uhr.",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    935,
+    618,
+    1059
+   ],
+   "text": "Apbur Claes Er.",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1005,
+    646,
+    1064
+   ],
+   "text": "Hultman",
+   "conf": 0.968
+  }
+ ]
+}

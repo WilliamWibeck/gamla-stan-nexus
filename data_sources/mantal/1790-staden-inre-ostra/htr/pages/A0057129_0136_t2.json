@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0136_t2.jpg",
+ "width": 937,
+ "height": 1065,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    29,
+    667,
+    140
+   ],
+   "text": "Moderatorn",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    117,
+    676,
+    220
+   ],
+   "text": "J: T: Wachsmouth",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    177,
+    666,
+    265
+   ],
+   "text": "1: siltl: uhr",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    241,
+    662,
+    340
+   ],
+   "text": "Gustl:",
+   "conf": 0.747
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    300,
+    663,
+    419
+   ],
+   "text": "datr: Joh: Soph",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    362,
+    660,
+    475
+   ],
+   "text": "2 dotr",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    451,
+    666,
+    559
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    587,
+    665,
+    721
+   ],
+   "text": "Språkmäst",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    682,
+    663,
+    779
+   ],
+   "text": "Jac. Nicl: Bla¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    755,
+    616,
+    829
+   ],
+   "text": "schett",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    806,
+    668,
+    891
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    859,
+    666,
+    960
+   ],
+   "text": "tjust.",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    936,
+    661,
+    1023
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

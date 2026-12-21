@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0184_t3.jpg",
+ "width": 879,
+ "height": 1113,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    0,
+    639,
+    123
+   ],
+   "text": "Skrädd Aphul",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    91,
+    563,
+    188
+   ],
+   "text": "Er: Linberg",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    167,
+    604,
+    268
+   ],
+   "text": "hos Blanck N: 1195.",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    259,
+    471,
+    322
+   ],
+   "text": "i",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    278,
+    645,
+    409
+   ],
+   "text": "Do Jac: Östergren",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    380,
+    614,
+    480
+   ],
+   "text": "hos Burman N: 496.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    483,
+    646,
+    659
+   ],
+   "text": "Do Joh: Gjällström",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    613,
+    610,
+    718
+   ],
+   "text": "hos Diverlon E: 497.",
+   "conf": 0.828
+  }
+ ]
+}

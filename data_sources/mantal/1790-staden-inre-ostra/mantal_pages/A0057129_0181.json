@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  12,
+  18,
+  22,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "St: Lingberg",
+    "head_sex": "m",
+    "head_age": 23,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Ah: Cath",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Jon: Tilander",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Afsked: Hof¬",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "tavla",
+      "name": "Taffel Kåckaren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "Gosen And: Grönberg"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "And: Lundström",
+    "head_name": "And: Lundström",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: Gr",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Skog",
+      "count": 1,
+      "ages": [
+       20,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "håller Tractenn närig"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Soldat",
+    "head_name": "Hust.n",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: St: Widman",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "skofle",
+      "name": "Carl P:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 26,
+   "answer": {
+    "head_title": "Westergren",
+    "head_name": "Westergren",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       33
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "silf. resol",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 30,
+   "answer": {
+    "head_title": "H: Holmsten",
+    "head_name": "Holmsten",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Göbar Gust.",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Hagberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ol: Öberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  18,
+  22,
+  27
+ ]
+}

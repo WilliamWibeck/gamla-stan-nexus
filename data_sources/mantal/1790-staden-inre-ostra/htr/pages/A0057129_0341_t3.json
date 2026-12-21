@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0341_t3.jpg",
+ "width": 977,
+ "height": 1127,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    1,
+    662,
+    92
+   ],
+   "text": "Mätaren Chr.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    54,
+    589,
+    158
+   ],
+   "text": "Mengel",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    100,
+    647,
+    214
+   ],
+   "text": "Hust.",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    159,
+    669,
+    241
+   ],
+   "text": "1: Sn 1 drs",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    226,
+    665,
+    330
+   ],
+   "text": "Swarmode; Sta",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    291,
+    670,
+    383
+   ],
+   "text": "Fæderham",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    353,
+    671,
+    472
+   ],
+   "text": "håller Krög",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    422,
+    555,
+    511
+   ],
+   "text": "No 469.",
+   "conf": 0.99
+  }
+ ]
+}

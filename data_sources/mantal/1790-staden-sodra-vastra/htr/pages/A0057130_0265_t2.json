@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0265_t2.jpg",
+ "width": 898,
+ "height": 950,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    3,
+    635,
+    95
+   ],
+   "text": "årl hyra",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    41,
+    616,
+    153
+   ],
+   "text": "Rsdr — 44: 21: 11.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    119,
+    624,
+    211
+   ],
+   "text": "weckohyran up¬",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    170,
+    607,
+    279
+   ],
+   "text": "gifvas. K: Dls",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    243,
+    491,
+    318
+   ],
+   "text": "Cancell:",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    270,
+    621,
+    406
+   ],
+   "text": "drängen Joh:",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    358,
+    610,
+    445
+   ],
+   "text": "Alqvist",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    422,
+    622,
+    490
+   ],
+   "text": "1: Metall use.",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    474,
+    649,
+    569
+   ],
+   "text": "pigan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    600,
+    626,
+    737
+   ],
+   "text": "Majoren Rob:",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    687,
+    592,
+    767
+   ],
+   "text": "Rosen¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    751,
+    608,
+    831
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    791,
+    675,
+    906
+   ],
+   "text": "dreng. Lindgren",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    861,
+    621,
+    944
+   ],
+   "text": "1: gd up¬",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    877,
+    279,
+    944
+   ],
+   "text": "",
+   "conf": 0.446
+  }
+ ]
+}

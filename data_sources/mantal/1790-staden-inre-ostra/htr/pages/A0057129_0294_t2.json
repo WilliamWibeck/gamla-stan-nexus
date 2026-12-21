@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0294_t2.jpg",
+ "width": 910,
+ "height": 1027,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    1,
+    660,
+    96
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    53,
+    625,
+    166
+   ],
+   "text": "håller Krog",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    112,
+    541,
+    229
+   ],
+   "text": "No 409.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    253,
+    669,
+    409
+   ],
+   "text": "Landtmjölnare",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    354,
+    679,
+    501
+   ],
+   "text": "Ank: H: Engholm",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    512,
+    685,
+    653
+   ],
+   "text": "Båtföraren",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    594,
+    669,
+    697
+   ],
+   "text": "wid wedgårde",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    668,
+    678,
+    786
+   ],
+   "text": "Jon Norling",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    791,
+    645,
+    909
+   ],
+   "text": "Vedbäraren",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    869,
+    676,
+    964
+   ],
+   "text": "Er. Lundblad",
+   "conf": 0.925
+  }
+ ]
+}

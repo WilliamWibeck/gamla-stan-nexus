@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0284_t1.jpg",
+ "width": 901,
+ "height": 1237,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    366,
+    662,
+    463
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    424,
+    631,
+    571
+   ],
+   "text": "Hyrkutsken P:",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    509,
+    615,
+    606
+   ],
+   "text": "Nyman",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    564,
+    628,
+    646
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    613,
+    643,
+    719
+   ],
+   "text": "Hust.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    676,
+    645,
+    755
+   ],
+   "text": "1 Sr 2 dr 8",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    720,
+    632,
+    837
+   ],
+   "text": "6: dreng. And:",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    798,
+    646,
+    863
+   ],
+   "text": "Lundberg",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    840,
+    650,
+    929
+   ],
+   "text": "Joh: Hammarlund",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    909,
+    655,
+    988
+   ],
+   "text": "Peh: Rosengren",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    968,
+    645,
+    1052
+   ],
+   "text": "Bd Wissberg",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1022,
+    665,
+    1104
+   ],
+   "text": "Er: Lundström",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    1077,
+    656,
+    1182
+   ],
+   "text": "And: Insulunder",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    450,
+    1138,
+    660,
+    1232
+   ],
+   "text": "2 pigor",
+   "conf": 0.96
+  }
+ ]
+}

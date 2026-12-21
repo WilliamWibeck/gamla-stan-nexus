@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0293_t2.jpg",
+ "width": 917,
+ "height": 1182,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    4,
+    629,
+    58
+   ],
+   "text": "10: anklad",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    27,
+    615,
+    160
+   ],
+   "text": "2 Gesäl Cr:",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    96,
+    688,
+    161
+   ],
+   "text": "Levin",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    146,
+    655,
+    213
+   ],
+   "text": "1: do uhr",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    175,
+    651,
+    297
+   ],
+   "text": "Pet: Geting",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    239,
+    657,
+    319
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    294,
+    650,
+    421
+   ],
+   "text": "2 Gosar Gust:",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    363,
+    622,
+    456
+   ],
+   "text": "Säfvenberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    427,
+    641,
+    536
+   ],
+   "text": "Rågv: Hertzelius",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    489,
+    650,
+    592
+   ],
+   "text": "1: Melall åsa",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    546,
+    668,
+    647
+   ],
+   "text": "2 pigortz",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    612,
+    653,
+    742
+   ],
+   "text": "1: Eqvipage Häst.",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    761,
+    494,
+    849
+   ],
+   "text": "N: 641.",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    804,
+    665,
+    928
+   ],
+   "text": "Kranhandln",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    895,
+    662,
+    975
+   ],
+   "text": "Wm Schvartz",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    953,
+    639,
+    1019
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    991,
+    652,
+    1121
+   ],
+   "text": "Bodgaren L: G:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    1058,
+    659,
+    1145
+   ],
+   "text": "Berger",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    1109,
+    662,
+    1175
+   ],
+   "text": "1: Sr resa",
+   "conf": 0.843
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  4,
+  6,
+  11,
+  17,
+  21,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Trompetn",
+     "479"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 5,
+   "answer": {
+    "head_title": null,
+    "head_name": "Gust: Larsson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "systren",
+      "name": "Lisa Ek",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 10,
+   "answer": {
+    "head_title": "Skomakaren",
+    "head_name": "J: P: Schröder",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 16,
+   "answer": {
+    "head_title": "Apsäl: Magr",
+    "head_name": "Norberg",
+    "head_sex": null,
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "And: Chr. Holm",
+      "name": "And: Chr. Holm",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "Er: Hallgren",
+      "name": "Er: Hallgren",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "Goßen Fr: Fröberg",
+      "name": "Goßen Fr: Fröberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Skomak: ank:",
+    "head_name": "Ma Hartlin",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "sjuksvårdare",
+      "name": null,
+      "count": 1,
+      "ages": [
+       35
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 25,
+   "answer": {
+    "head_title": "G. Poh.s Änkl.",
+    "head_name": "Sara Ma Sellberg",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": true,
+    "people": [
+     {
+      "role": "Br",
+      "name": "Ullerström",
+      "count": 1,
+      "ages": [
+       61
+      ]
+     }
+    ],
+    "items": [
+     "brukar sidan."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Laquay:",
+    "head_name": "Änkan",
+    "head_sex": null,
+    "head_age": 58,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Br: St: Fougth",
+      "count": 1,
+      "ages": [
+       58,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Lov: M:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Lisa",
+      "count": 1,
+      "ages": [
+       81
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  6,
+  11,
+  17,
+  21,
+  26
+ ]
+}

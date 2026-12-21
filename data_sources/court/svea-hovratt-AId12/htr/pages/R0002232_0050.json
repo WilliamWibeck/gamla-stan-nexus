@@ -1,0 +1,948 @@
+{
+ "image": "R0002232_0050.jpg",
+ "width": 3000,
+ "height": 2446,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    601,
+    208,
+    972,
+    298
+   ],
+   "text": "den 17. April.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    209,
+    146,
+    254
+   ],
+   "text": "#",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    233,
+    339,
+    298
+   ],
+   "text": "Ao om Nordell",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    273,
+    1426,
+    394
+   ],
+   "text": "wäl en Söndag i detta ärende sökt Härads¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    286,
+    325,
+    335
+   ],
+   "text": "antingen på",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    93,
+    321,
+    313,
+    377
+   ],
+   "text": "nyßnämnde",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    350,
+    1476,
+    463
+   ],
+   "text": "höfdingen Nordell, men icke träffat honom",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    355,
+    331,
+    408
+   ],
+   "text": "wärdshus el¬",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    396,
+    325,
+    446
+   ],
+   "text": "ler sederme",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    427,
+    342,
+    482
+   ],
+   "text": "ra i Nystedts",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    432,
+    511,
+    490
+   ],
+   "text": "hemma.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    470,
+    332,
+    536
+   ],
+   "text": "sällskap fält",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    474,
+    1423,
+    567
+   ],
+   "text": "3o Om icke Klockan warit innemot et, då Nor¬",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    511,
+    340,
+    569
+   ],
+   "text": "någre utlåtet.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    559,
+    1431,
+    655
+   ],
+   "text": "ell med Nystedt och i Vetzel gått ifrån Dårds¬",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    96,
+    561,
+    351,
+    613
+   ],
+   "text": "ser som utmänte",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    95,
+    599,
+    355,
+    660
+   ],
+   "text": "någon Kunskap",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    625,
+    1456,
+    730
+   ],
+   "text": "huset York? Swarades: At Vittnet hört Brand¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    93,
+    643,
+    333,
+    690
+   ],
+   "text": "om den emot",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    96,
+    683,
+    354,
+    744
+   ],
+   "text": "Högstsalig Hans",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    703,
+    1438,
+    808
+   ],
+   "text": "rakten ropa 12, och hade det wäl dragit en",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    724,
+    335,
+    787
+   ],
+   "text": "Kongl. Maytz",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    771,
+    369,
+    840
+   ],
+   "text": "skedde mordiska",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    776,
+    1408,
+    880
+   ],
+   "text": "stund ut, innan de derefter hunnit afsluta",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    818,
+    334,
+    885
+   ],
+   "text": "anläggning?",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    856,
+    1419,
+    966
+   ],
+   "text": "spelet; men Vittnet kunde ej procist såga, hu¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    868,
+    344,
+    919
+   ],
+   "text": "Svarades Nej.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    909,
+    336,
+    975
+   ],
+   "text": "äfwensom wit¬",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    929,
+    1124,
+    1020
+   ],
+   "text": "ru mycket Klockan warit. #",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    950,
+    321,
+    1017
+   ],
+   "text": "net anförde,",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    1001,
+    327,
+    1053
+   ],
+   "text": "at det aldrig",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    1003,
+    1401,
+    1100
+   ],
+   "text": "Om Nordell på något sätt sökt anmoda",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    701,
+    1005,
+    814,
+    1063
+   ],
+   "text": "antagne",
+   "conf": 0.642
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    1044,
+    317,
+    1119
+   ],
+   "text": "i sin lifstid",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1087,
+    1402,
+    1179
+   ],
+   "text": "Systedt, at stanna qwar på Norrmalms¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    1088,
+    354,
+    1159
+   ],
+   "text": "hade hört ef¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    1137,
+    358,
+    1198
+   ],
+   "text": "Nordell någre",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1158,
+    1428,
+    1258
+   ],
+   "text": "Torg, samt derwid frågat Nystedt om han ha¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    95,
+    1185,
+    327,
+    1249
+   ],
+   "text": "sådane utlå¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    96,
+    1230,
+    273,
+    1299
+   ],
+   "text": "telser.",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1241,
+    1413,
+    1331
+   ],
+   "text": "de sin så kallade baton? Härtil swarades:",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1314,
+    1378,
+    1408
+   ],
+   "text": "Nej; Dittnet hade tykt det wara tid at gå",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1389,
+    1411,
+    1482
+   ],
+   "text": "hem, och såsom icke i Embets ärender stadd, ha¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1463,
+    1279,
+    1552
+   ],
+   "text": "de han ej eller då haft batonen med sig.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    1484,
+    1388,
+    1614
+   ],
+   "text": "2o Copisten Netzel; hwars munteliga berättel¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1595,
+    1379,
+    1689
+   ],
+   "text": "se uti ÖfwerStåthållare Embetets protocoll",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1667,
+    1381,
+    1772
+   ],
+   "text": "för den 6. i denne månad intagen nu för",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1755,
+    1385,
+    1845
+   ],
+   "text": "honom uplästes så lydande: At Netzel, som",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1828,
+    1368,
+    1923
+   ],
+   "text": "et par är skal warit bekant med Nordell,",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1904,
+    1376,
+    1991
+   ],
+   "text": "den han biträdt med domars och protocollers",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1974,
+    1376,
+    2080
+   ],
+   "text": "collationerande, samt äfwen tänkt medföl¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    2026,
+    1394,
+    2141
+   ],
+   "text": "på på Ting, Fredags morgonen den 16 i den¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2048,
+    163,
+    2448,
+    261
+   ],
+   "text": "den 17 April",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    244,
+    2700,
+    336
+   ],
+   "text": "ne Månaden träffat Nordell på Riddare¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    307,
+    2709,
+    396
+   ],
+   "text": "hus Torget, då Nordell anmodat honom råka",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    383,
+    2708,
+    478
+   ],
+   "text": "sig Klockan 4 på Maja Lisas Caffehus för",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    448,
+    2714,
+    535
+   ],
+   "text": "at följa Nordell hem och med Collationering ho¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    536,
+    2720,
+    612
+   ],
+   "text": "nom hjelpa: At Netzel likwäl kommit at för¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    593,
+    2719,
+    684
+   ],
+   "text": "summa det på Caffehuset utsatte mötet, och der¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    665,
+    2713,
+    763
+   ],
+   "text": "före Klockan 8 på aftonen gått hem til Nor¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    750,
+    2709,
+    836
+   ],
+   "text": "dell, då collationeringen redan warit slutad",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    821,
+    2721,
+    907
+   ],
+   "text": "och hwaräst Netzel sedt StadsFiscalen Nystedt",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    911,
+    2712,
+    999
+   ],
+   "text": "samt en fråmmande honom okänd person, som",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    959,
+    2713,
+    1071
+   ],
+   "text": "kanske warit AdvocatFiscalen Ternell, hwil¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1054,
+    2696,
+    1147
+   ],
+   "text": "ken senare dock om en kort stund gått sina",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1129,
+    2682,
+    1230
+   ],
+   "text": "färde; At Nordell derefter bjudit Nystedt",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1210,
+    2695,
+    1296
+   ],
+   "text": "och Netzel på York Savern til aftonen, dit",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1305,
+    2683,
+    1372
+   ],
+   "text": "de ock sig förfogat, samt fått et serskilt",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1370,
+    2689,
+    1457
+   ],
+   "text": "rum, där det endast för dem tre blifwit du¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    1448,
+    2683,
+    1526
+   ],
+   "text": "kadt och de satt sig at åta samt derunder",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1501,
+    2658,
+    1599
+   ],
+   "text": "förtärt blott en bouteille mosel win på 3",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1594,
+    2676,
+    1676
+   ],
+   "text": "Man hand, hwaraf Netzel dock tyckt, at",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1639,
+    2722,
+    1757
+   ],
+   "text": "Nordell blifwit något echaufferad; At de der¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1734,
+    2703,
+    1825
+   ],
+   "text": "efter hatt sig at spela L'Ombre, som räckt til",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1808,
+    2683,
+    1896
+   ],
+   "text": "niemot Klockan 1 om natten, efter hwad",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1886,
+    2716,
+    1983
+   ],
+   "text": "Netzel af brandwakten fått weta, hwar¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1960,
+    2698,
+    2059
+   ],
+   "text": "efter Nordell, Nystedt och Netzel begifwit",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    2053,
+    2724,
+    2125
+   ],
+   "text": "sig oerifrån och gått Däster långgatan fram¬",
+   "conf": 0.976
+  }
+ ]
+}

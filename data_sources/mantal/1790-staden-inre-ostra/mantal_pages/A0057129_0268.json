@@ -1,0 +1,170 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  2,
+  10,
+  23,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Kramhandl.",
+    "head_name": "Gust: Nordlund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 22,
+   "answer": {
+    "head_title": "Operan",
+    "head_name": "Joh: Gust:",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dr",
+      "name": "Gosen Er: Gust.",
+      "count": 1,
+      "ages": [
+       31
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Nyman",
+      "count": 1,
+      "ages": [
+       16,
+       19
+      ]
+     },
+     {
+      "role": "dr",
+      "name": "Zetterström",
+      "count": 1,
+      "ages": [
+       19,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "300: Rß: lön vid Opera",
+     "20: Tr Spl som Cantor",
+     "tynstl",
+     "1: Sr 1 dr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 33,
+   "answer": {
+    "head_title": "Kammereraren och Directn öfver Eclestiastique wärket och Kammarskrifn i Kam Coll: och do vid Num Lott: Dir.n",
+    "head_name": "Martin Högström",
+    "head_sex": null,
+    "head_age": 15,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Maden Sara Savary",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 39,
+   "answer": {
+    "head_title": "HofLagnaijen",
+    "head_name": "J: P:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "kom",
+      "name": "Stat.",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       2
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  23,
+  34
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0156_t2.jpg",
+ "width": 940,
+ "height": 1343,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    11,
+    623,
+    141
+   ],
+   "text": "Skrädd: Apehål",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    111,
+    618,
+    221
+   ],
+   "text": "Joh: Åkerman",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    186,
+    571,
+    281
+   ],
+   "text": "Hust:",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    241,
+    488,
+    342
+   ],
+   "text": "finig No 406.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    261,
+    618,
+    397
+   ],
+   "text": "1: Sr 2 Dr",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    426,
+    606,
+    558
+   ],
+   "text": "Skrädd Joh:",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    510,
+    598,
+    591
+   ],
+   "text": "Skagerlöf",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    572,
+    582,
+    648
+   ],
+   "text": "1: Ufl: uhr.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    612,
+    627,
+    713
+   ],
+   "text": "Hust.",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    671,
+    638,
+    788
+   ],
+   "text": "Gyssen Pet: Ramstedt",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    858,
+    631,
+    1000
+   ],
+   "text": "Skrädd: Ank:",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    947,
+    600,
+    1027
+   ],
+   "text": "Åkerbom",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    1002,
+    615,
+    1114
+   ],
+   "text": "håller Gesälls¬",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1072,
+    519,
+    1175
+   ],
+   "text": "Herrberga.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    1109,
+    636,
+    1209
+   ],
+   "text": "dotr: Br: Cath¬",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    1194,
+    633,
+    1304
+   ],
+   "text": "Gesäl: Carl Mag:",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1253,
+    637,
+    1332
+   ],
+   "text": "Åkerbom",
+   "conf": 0.996
+  }
+ ]
+}

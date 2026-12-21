@@ -1,0 +1,267 @@
+{
+ "version": 2,
+ "n_lines": 51,
+ "model_heads": [
+  2,
+  9,
+  14,
+  25,
+  33,
+  38
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Caffe Rökaren",
+    "head_name": "Ol: Lundin",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 12,
+   "answer": {
+    "head_title": "Kyrkoherde",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An Cath: Stenbeck",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "Klädståndet"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 24,
+   "answer": {
+    "head_title": "Wacktkarlen",
+    "head_name": "Lars Walgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Dassau",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       3,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gå uhr"
+    ],
+    "rent": "40 Chroshandl."
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 32,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Gahm",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "broder",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "bokhål",
+      "name": "Carl",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "dassau",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: g. uhr",
+     "4: Cont: betjenter"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 37,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl Fr: Palin",
+    "head_sex": "m",
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Klint",
+      "count": 1,
+      "ages": [
+       20,
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Klint",
+      "count": 1,
+      "ages": [
+       22,
+       1,
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: do uhr.",
+     "1: Sr uhr.",
+     "1: do uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 38,
+   "first": 38,
+   "last": 51,
+   "answer": {
+    "head_title": "von der Burg",
+    "head_name": "von der Burg",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "husdreng",
+      "name": "Pet: Össling",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ands Ersson",
+      "count": 1,
+      "ages": [
+       2,
+       30,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1. do uhr",
+     "1: So uhr",
+     "26: dubl: fenstln",
+     "1: mindre do af at",
+     "1: rum med sida Mans",
+     "1: do med do och inkta förgyll",
+     "1: Eqvipage häst.",
+     "1: häst til resor emel¬",
+     "Staden och landet.",
+     "8 falla förstad"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  14,
+  25,
+  33,
+  38
+ ]
+}

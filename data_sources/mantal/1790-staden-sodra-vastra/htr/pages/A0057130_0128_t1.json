@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0128_t1.jpg",
+ "width": 895,
+ "height": 1187,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    345,
+    655,
+    456
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    40,
+    428,
+    630,
+    564
+   ],
+   "text": "No 490 Skrädd: Nils",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    508,
+    520,
+    588
+   ],
+   "text": "Stille",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    557,
+    631,
+    637
+   ],
+   "text": "1. do uhr",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    606,
+    645,
+    686
+   ],
+   "text": "Hust.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    662,
+    639,
+    765
+   ],
+   "text": "1: Sn 2 dr",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    706,
+    647,
+    848
+   ],
+   "text": "Sjöms Änkan",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    799,
+    677,
+    880
+   ],
+   "text": "An: Blomberg",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    857,
+    643,
+    951
+   ],
+   "text": "Lundrengen",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    927,
+    671,
+    1020
+   ],
+   "text": "H: Wm Söderling",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    976,
+    620,
+    1060
+   ],
+   "text": "1. do uhr",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    1019,
+    608,
+    1133
+   ],
+   "text": "Gossen Ivac Fr:",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1085,
+    640,
+    1171
+   ],
+   "text": "Lundvall",
+   "conf": 0.981
+  }
+ ]
+}

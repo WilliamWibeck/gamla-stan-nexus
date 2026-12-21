@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0293_t1.jpg",
+ "width": 917,
+ "height": 1249,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    367,
+    676,
+    478
+   ],
+   "text": "N: 640. Transport",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    55,
+    448,
+    656,
+    574
+   ],
+   "text": "108. 1068 Jouveleraren J: C:",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    525,
+    612,
+    622
+   ],
+   "text": "Maas",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    579,
+    654,
+    659
+   ],
+   "text": "1: gd use",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    624,
+    660,
+    768
+   ],
+   "text": "Do Zach: Levin",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    726,
+    652,
+    815
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    787,
+    657,
+    892
+   ],
+   "text": "Hust.",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    841,
+    663,
+    916
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    901,
+    627,
+    982
+   ],
+   "text": "son",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    943,
+    674,
+    1058
+   ],
+   "text": "Jungfru St: Livin",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    1022,
+    665,
+    1127
+   ],
+   "text": "årl: Bodhyra",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    1092,
+    633,
+    1193
+   ],
+   "text": "RDr 55: 26: 8.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    1151,
+    655,
+    1247
+   ],
+   "text": "10: dubl: fast.",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    1212,
+    604,
+    1247
+   ],
+   "text": "do",
+   "conf": 0.564
+  }
+ ]
+}

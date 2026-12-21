@@ -1,0 +1,188 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  3,
+  13,
+  22,
+  35
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 11,
+   "answer": {
+    "head_title": "Skräddaren",
+    "head_name": "And. Nyströms Hus",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "J: Winge",
+      "count": 1,
+      "ages": [
+       52,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "8: dub. fenst.",
+     "4 mk. do",
+     "386",
+     "1: sist. uti"
+    ],
+    "rent": "Rs: 135."
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 21,
+   "answer": {
+    "head_title": "Trågs mäst.",
+    "head_name": "Cath:a Langenberg",
+    "head_sex": null,
+    "head_age": 71,
+    "widow": false,
+    "people": [
+     {
+      "role": "Peruque mak.",
+      "name": "N.s Wahlberg",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Do B: Ekblom v.",
+      "name": "Do B: Ekblom v.",
+      "count": 1,
+      "ages": [
+       43,
+       4
+      ]
+     },
+     {
+      "role": "gosen",
+      "name": "Carl Jac:",
+      "count": 1,
+      "ages": [
+       25,
+       15
+      ]
+     },
+     {
+      "role": "Edman",
+      "name": "Edman",
+      "count": 1,
+      "ages": [
+       13,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "287."
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 34,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Anders Nyström",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       1
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       9,
+       39,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Normarck Gustav Björck",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "Anke Greta Gräns",
+      "count": 1,
+      "ages": [
+       61,
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 35,
+   "first": 35,
+   "last": 36,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Alle Lotta Lind",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  22,
+  35
+ ]
+}

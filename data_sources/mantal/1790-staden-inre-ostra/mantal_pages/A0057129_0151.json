@@ -1,0 +1,203 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  1,
+  11,
+  23,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 1,
+   "first": 1,
+   "last": 10,
+   "answer": {
+    "head_title": "Transon",
+    "head_name": "För detta Grob",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jac: Contoirs",
+      "count": 1,
+      "ages": [
+       5,
+       9,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "och skrifn vid Tolags",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "cand:",
+      "name": "Cand:",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "83 handl.n Jacob",
+     "Galetski"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 22,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Joh: Campterg",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Gs Under Officeren",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "son",
+      "name": "C: P: Liljemarck",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     }
+    ],
+    "items": [
+     "584",
+     "N:o 395",
+     "585",
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 26,
+   "answer": {
+    "head_title": "Pådrifwaren",
+    "head_name": "Pet: Kjellmodin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "586"
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 35,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Ingrid Diberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "man i fält",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Caisa Meijerström",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "man i fält",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  1,
+  11,
+  23,
+  28
+ ]
+}

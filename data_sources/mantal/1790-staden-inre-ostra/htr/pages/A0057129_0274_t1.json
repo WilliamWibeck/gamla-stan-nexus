@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0274_t1.jpg",
+ "width": 957,
+ "height": 1161,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    464,
+    392,
+    709,
+    475
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    434,
+    695,
+    565
+   ],
+   "text": "Skarestensfäijar.",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    519,
+    690,
+    641
+   ],
+   "text": "III Poh: Ant: Seydell",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    586,
+    682,
+    681
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    472,
+    652,
+    699,
+    759
+   ],
+   "text": "lijust",
+   "conf": 0.549
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    719,
+    700,
+    857
+   ],
+   "text": "4. Gobar Carl Gust:",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    793,
+    693,
+    880
+   ],
+   "text": "Hellgren",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    854,
+    668,
+    941
+   ],
+   "text": "Isac Unér.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    924,
+    704,
+    1009
+   ],
+   "text": "Jan Hellgren",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    983,
+    670,
+    1077
+   ],
+   "text": "Jac: Beck",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    1050,
+    672,
+    1136
+   ],
+   "text": "pigan.",
+   "conf": 0.973
+  }
+ ]
+}

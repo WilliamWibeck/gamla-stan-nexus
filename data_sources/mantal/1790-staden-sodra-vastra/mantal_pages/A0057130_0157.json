@@ -1,0 +1,163 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  10,
+  14,
+  15,
+  20,
+  21,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Lars Edberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Bodgesär A:F",
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "dubbla fenst",
+     "ankla fenst"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "Borgmästaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Rådmannen",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "fullmägtigen",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "som Banco fulla",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 19,
+   "answer": {
+    "head_title": "Directeuren wid Assist. Cont:",
+    "head_name": "Andn Lidberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: g. uhr",
+     "Jämn",
+     "1: gd usa"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 23,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "horsedotter",
+      "name": "C: E: Åman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Johan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 27,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. rum med sidan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  14,
+  20,
+  24
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0138_t2.jpg",
+ "width": 931,
+ "height": 1313,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    9,
+    665,
+    128
+   ],
+   "text": "2 Ge Per And: G.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    70,
+    664,
+    137
+   ],
+   "text": "Stenström",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    109,
+    664,
+    226
+   ],
+   "text": "Dav: Is: Säbom",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    194,
+    663,
+    284
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    284,
+    458,
+    381
+   ],
+   "text": "vid",
+   "conf": 0.495
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    344,
+    660,
+    474
+   ],
+   "text": "Skredd. Gesäl",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    447,
+    662,
+    549
+   ],
+   "text": "Joh: Bergström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    510,
+    663,
+    605
+   ],
+   "text": "1: silf. use",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    576,
+    658,
+    676
+   ],
+   "text": "hos Hallboms Änka",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    634,
+    486,
+    690
+   ],
+   "text": "N. 350",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    631,
+    658,
+    747
+   ],
+   "text": "Hust.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    744,
+    657,
+    890
+   ],
+   "text": "Do Jac: Lind¬",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    848,
+    660,
+    972
+   ],
+   "text": "hos Söderholm N: 364",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    983,
+    657,
+    1078
+   ],
+   "text": "Sokerbr. Bod¬",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    1058,
+    650,
+    1151
+   ],
+   "text": "betjenten Carl",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    1113,
+    651,
+    1217
+   ],
+   "text": "C: Lagerlund",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1176,
+    645,
+    1286
+   ],
+   "text": "Hust.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    1231,
+    653,
+    1311
+   ],
+   "text": "1: guldehet",
+   "conf": 0.786
+  }
+ ]
+}

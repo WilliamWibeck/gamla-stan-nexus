@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0075_t1.jpg",
+ "width": 814,
+ "height": 794,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    130,
+    577,
+    258
+   ],
+   "text": "Transport",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    220,
+    586,
+    335
+   ],
+   "text": "Extra Lam: skrif¬",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    82,
+    294,
+    572,
+    424
+   ],
+   "text": "vid Posternek",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    362,
+    531,
+    465
+   ],
+   "text": "Lars Stock¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    429,
+    561,
+    528
+   ],
+   "text": "1: silfs: uhr.",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    39,
+    557,
+    581,
+    690
+   ],
+   "text": "Lectoren Pehr",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    652,
+    569,
+    732
+   ],
+   "text": "Rudin",
+   "conf": 0.99
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  11,
+  17,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Ext: Cont:r skrift",
+    "head_name": "Sv: J: Svänberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Sr",
+      "name": "Wacktmäst",
+      "count": 1,
+      "ages": [
+       26,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "Magr",
+      "name": "Lindgren",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Evart",
+      "name": "Memnon",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Kongl: Maijts",
+      "name": "och Kronans",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hus.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 16,
+   "answer": {
+    "head_title": "Kamerdreng",
+    "head_name": "Pet: Klefberg",
+    "head_sex": null,
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ulr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": "Mo Lov:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 18,
+   "answer": {
+    "head_title": "Bryggare",
+    "head_name": "Ankl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 23,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "20: dubla fenst",
+     "55: anklad",
+     "årl: Hyra",
+     "Rsdr 755: 26: 8."
+    ],
+    "rent": "755"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  17,
+  20
+ ]
+}

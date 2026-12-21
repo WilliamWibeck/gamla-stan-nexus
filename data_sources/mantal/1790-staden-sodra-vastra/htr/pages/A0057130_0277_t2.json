@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0277_t2.jpg",
+ "width": 931,
+ "height": 1165,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    59,
+    675,
+    162
+   ],
+   "text": "Soldat Änkan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    136,
+    678,
+    241
+   ],
+   "text": "Ingrid Stierning",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    182,
+    654,
+    285
+   ],
+   "text": "son",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    254,
+    682,
+    374
+   ],
+   "text": "1: Ogift. Stads Soldan",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    396,
+    671,
+    526
+   ],
+   "text": "Skuprodd: And:",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    488,
+    649,
+    572
+   ],
+   "text": "Lundberg",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    540,
+    657,
+    648
+   ],
+   "text": "Hust:",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    624,
+    358,
+    694
+   ],
+   "text": "Men",
+   "conf": 0.618
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    642,
+    657,
+    769
+   ],
+   "text": "Drengen Lars",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    716,
+    678,
+    804
+   ],
+   "text": "Salström",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    778,
+    483,
+    868
+   ],
+   "text": "hos Syren",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    845,
+    673,
+    938
+   ],
+   "text": "Volontz änkan",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    914,
+    675,
+    1009
+   ],
+   "text": "Cassa Br. Rosenlund",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    990,
+    650,
+    1104
+   ],
+   "text": "tjenstl: Lov:",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1055,
+    652,
+    1137
+   ],
+   "text": "stenberg",
+   "conf": 0.946
+  }
+ ]
+}

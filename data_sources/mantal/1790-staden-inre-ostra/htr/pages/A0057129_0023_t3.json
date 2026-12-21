@@ -1,0 +1,48 @@
+{
+ "image": "A0057129_0023_t3.jpg",
+ "width": 850,
+ "height": 892,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    1,
+    611,
+    109
+   ],
+   "text": "tjenstl: Ao Mo",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    64,
+    195,
+    650,
+    400
+   ],
+   "text": "1/68 Jungfru Ma",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    339,
+    630,
+    450
+   ],
+   "text": "Hartoreg",
+   "conf": 0.969
+  }
+ ]
+}

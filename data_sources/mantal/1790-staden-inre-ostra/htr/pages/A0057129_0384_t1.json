@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0384_t1.jpg",
+ "width": 840,
+ "height": 1136,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    347,
+    574,
+    449
+   ],
+   "text": "Transport",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    438,
+    546,
+    577
+   ],
+   "text": "Com: Rådet",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    93,
+    534,
+    569,
+    635
+   ],
+   "text": "BruksPatron",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    87,
+    596,
+    570,
+    700
+   ],
+   "text": "och Groshandl.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    654,
+    571,
+    767
+   ],
+   "text": "Joach: Dan: Wahredorff",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    727,
+    555,
+    823
+   ],
+   "text": "1: gulduju",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    785,
+    549,
+    869
+   ],
+   "text": "frun",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    831,
+    572,
+    917
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    106,
+    877,
+    508,
+    997
+   ],
+   "text": "öfwer 15: Sklb:",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    959,
+    430,
+    1039
+   ],
+   "text": "kunde",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    111,
+    1009,
+    569,
+    1129
+   ],
+   "text": "Son Gust: Studerar",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1065,
+    570,
+    1134
+   ],
+   "text": "1: gulduse.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    1117,
+    579,
+    1134
+   ],
+   "text": "Petter",
+   "conf": 0.482
+  }
+ ]
+}

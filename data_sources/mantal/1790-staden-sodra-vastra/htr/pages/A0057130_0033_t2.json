@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0033_t2.jpg",
+ "width": 883,
+ "height": 859,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    68,
+    108,
+    695,
+    246
+   ],
+   "text": "Qvart: Frivia",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    209,
+    615,
+    298
+   ],
+   "text": "No 81 til 86.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    46,
+    289,
+    666,
+    415
+   ],
+   "text": "24. 20 Skomakare",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    364,
+    673,
+    466
+   ],
+   "text": "Änk: Cath:a",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    433,
+    704,
+    532
+   ],
+   "text": "Apelman",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    504,
+    674,
+    597
+   ],
+   "text": "årl. hyra",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    567,
+    670,
+    670
+   ],
+   "text": "Rßr 138: 16",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    635,
+    677,
+    740
+   ],
+   "text": "42: dub. men",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    692,
+    718,
+    791
+   ],
+   "text": "laga bly fenstln",
+   "conf": 0.896
+  }
+ ]
+}

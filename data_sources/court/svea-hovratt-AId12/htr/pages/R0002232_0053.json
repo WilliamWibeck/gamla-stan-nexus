@@ -1,0 +1,636 @@
+{
+ "image": "R0002232_0053.jpg",
+ "width": 3000,
+ "height": 2438,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    603,
+    212,
+    982,
+    278
+   ],
+   "text": "den 17. April.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    281,
+    1392,
+    360
+   ],
+   "text": "nen hemkommit til Nordell hade, efter hvad",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    342,
+    1392,
+    442
+   ],
+   "text": "han nu wille påminna sig, utom Stads Fisca¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    410,
+    1399,
+    500
+   ],
+   "text": "lon Nystedt, äfwen Auditeur Runeberg wa¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    483,
+    1368,
+    572
+   ],
+   "text": "rit där, hwilken sistnämnde dock bortgått,",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    550,
+    1408,
+    644
+   ],
+   "text": "innan Nordell med Nystedt och Netzel begif¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    624,
+    1400,
+    722
+   ],
+   "text": "wit sig til Källaren: At när han och Nor¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    706,
+    1424,
+    789
+   ],
+   "text": "Adl på Norrmalmstorg skilgts ifrån Ny¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    781,
+    1421,
+    861
+   ],
+   "text": "stedt, hade wakten, (icke derunder, som i pro¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    854,
+    1375,
+    944
+   ],
+   "text": "tocollet finnes intagit, utan) derefter ropat i",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    924,
+    1401,
+    1021
+   ],
+   "text": "gewär, då Nystedt således redan warit från",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    997,
+    1415,
+    1095
+   ],
+   "text": "dem bortgången: At den gardes Karlen, som",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1079,
+    1427,
+    1164
+   ],
+   "text": "för Netzel berättat det Konungen blifwit",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1159,
+    1418,
+    1244
+   ],
+   "text": "öfwerfallen, hade äfwen tillagt, at Konun¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1234,
+    1407,
+    1326
+   ],
+   "text": "gen, när han sattes i wagnen, warit blek",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1309,
+    1375,
+    1401
+   ],
+   "text": "som et lik; at när de skulle begifwa sig",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1398,
+    1397,
+    1477
+   ],
+   "text": "hem ifrån Norrmalmstorg hade Nordell",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1468,
+    1360,
+    1548
+   ],
+   "text": "frågat Posten där Öfwerste Lieutenanten",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1543,
+    1395,
+    1630
+   ],
+   "text": "Liljehorn bodde, hwad som på Masqueraden",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1613,
+    1363,
+    1703
+   ],
+   "text": "förelupit, hwarå Gardeskarlen lemnat",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1685,
+    1377,
+    1794
+   ],
+   "text": "det swar som ofwan förmält är; samt",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1768,
+    1362,
+    1850
+   ],
+   "text": "sluteligen at aldeles icke något hamtal",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1829,
+    1388,
+    1926
+   ],
+   "text": "emellan Nordell och Netzel warit derom",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1909,
+    1369,
+    1999
+   ],
+   "text": "at i händelse de framdeles kommo at hö,",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1981,
+    1365,
+    2071
+   ],
+   "text": "ras, de då borde göra sine berättelser",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    2054,
+    1354,
+    2132
+   ],
+   "text": "i allmänna Termer; Netzel hade sig icke",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1987,
+    210,
+    2367,
+    275
+   ],
+   "text": "den 17 April.",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    269,
+    2738,
+    335
+   ],
+   "text": "ens wid ÖfwerStåthållare Embetet hört desse or¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    340,
+    2712,
+    419
+   ],
+   "text": "den i sådant afseende nämnas, utan för¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    396,
+    2739,
+    489
+   ],
+   "text": "mälte Netzel, at han under hemwägen yttrat",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    479,
+    2726,
+    554
+   ],
+   "text": "sig til Nordell, det wore ledsamt wara icke",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    549,
+    2744,
+    635
+   ],
+   "text": "wid sådane tilfällen, då någon olycka inträf¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    617,
+    2705,
+    702
+   ],
+   "text": "fade, emedan man oskyldigtwis kunde lätte¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    691,
+    2679,
+    782
+   ],
+   "text": "ligen blifwa inwecklad i åtskillige beswär",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    764,
+    2694,
+    852
+   ],
+   "text": "och förtentligheter, hwaruti äfwen Nordell",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    836,
+    2695,
+    937
+   ],
+   "text": "instämt, men något widare samtal hade dem",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    916,
+    2720,
+    1010
+   ],
+   "text": "emellan vå icke förelupit; Tilläggandes Net¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    997,
+    2701,
+    1094
+   ],
+   "text": "zel på fråga, at andamålet med hans ring¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1070,
+    2718,
+    1160
+   ],
+   "text": "ning på Herr General Majorens Baron Pechling",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1149,
+    2719,
+    1233
+   ],
+   "text": "port, icke warit at slippa in, hälst Notzel icke",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1218,
+    2706,
+    1324
+   ],
+   "text": "woro i huset bekant, utan endast at efterhö¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1298,
+    2685,
+    1392
+   ],
+   "text": "ra om Secreteraren Engeström, hwilken Netzel",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1383,
+    2688,
+    1471
+   ],
+   "text": "troot skulle göra dem sällskap på hemwä¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1466,
+    2684,
+    1548
+   ],
+   "text": "gen, inkommit, under det Netzel och Nor¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1529,
+    2552,
+    1620
+   ],
+   "text": "dell gjort en towi på Arsenals gården",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1767,
+    1590,
+    2702,
+    1719
+   ],
+   "text": "I anledning af Nordells anhållan fö¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1680,
+    2659,
+    1775
+   ],
+   "text": "restältes wittnet til beswärande följande",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1753,
+    1835,
+    1836
+   ],
+   "text": "frågor:",
+   "conf": 0.874
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1813,
+    2698,
+    1914
+   ],
+   "text": "1o Om Nordell antingen på Källaren eller",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1891,
+    2664,
+    2001
+   ],
+   "text": "sedermera å promenaden omkring torget",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1983,
+    2690,
+    2063
+   ],
+   "text": "fält någon utlåtelse, som utmärkt kun¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    2046,
+    2646,
+    2130
+   ],
+   "text": "skap hos honom om den anlagde mordisko",
+   "conf": 0.98
+  }
+ ]
+}

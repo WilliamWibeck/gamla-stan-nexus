@@ -1,0 +1,624 @@
+{
+ "image": "R0002231_0370.jpg",
+ "width": 3000,
+ "height": 2460,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    597,
+    120,
+    928,
+    182
+   ],
+   "text": "Den 14. April",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    157,
+    1339,
+    294
+   ],
+   "text": "Generalen är wäl så god och gjer",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    251,
+    1335,
+    358
+   ],
+   "text": "middag i dag, jag gerna, wäl¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    318,
+    1347,
+    440
+   ],
+   "text": "kommen. derpå talade jag honom",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    401,
+    1341,
+    520
+   ],
+   "text": "til och sade; men Baron får in¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    494,
+    1342,
+    611
+   ],
+   "text": "tet wara så ond och desperat, som",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    576,
+    1320,
+    697
+   ],
+   "text": "Ni war uti Gefle, då Baron sade",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    666,
+    1329,
+    787
+   ],
+   "text": "sig hafwa tagit sitt partie at öf¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    750,
+    1286,
+    887
+   ],
+   "text": "wergifwa sitt Fädernesland",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    840,
+    1323,
+    976
+   ],
+   "text": "och Baron har så mycket genie",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    947,
+    1328,
+    1062
+   ],
+   "text": "och som Grefwe Claës Leijonhufvud,",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    1025,
+    1283,
+    1158
+   ],
+   "text": "Stjerneld och Machlina sagt mig,",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    1129,
+    1330,
+    1243
+   ],
+   "text": "applicerar och upodlar det sam¬",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    1216,
+    1311,
+    1339
+   ],
+   "text": "ma dageligen och stundeligen",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    1289,
+    1315,
+    1429
+   ],
+   "text": "så at Baron kan bli den nytti¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    1379,
+    1312,
+    1511
+   ],
+   "text": "gaste ibland Ridderskap och Ade¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    1473,
+    1334,
+    1596
+   ],
+   "text": "len tjenst för Fädernes Landet,",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    1568,
+    1343,
+    1686
+   ],
+   "text": "hwarpå Baron swarade, at han",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    1648,
+    1318,
+    1788
+   ],
+   "text": "torde wäl komma igjen, om up¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    1735,
+    1273,
+    1865
+   ],
+   "text": "Lysning kunde winnas så",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    1833,
+    1254,
+    1964
+   ],
+   "text": "mycket, at man åtminstone",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    1917,
+    1331,
+    2056
+   ],
+   "text": "intet blefwe förfölgder oskyl¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    2003,
+    1276,
+    2147
+   ],
+   "text": "dig och njuta säkerhet til lif¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    2081,
+    1299,
+    2223
+   ],
+   "text": "ära och Person, samt få upu¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    2171,
+    1265,
+    2259
+   ],
+   "text": "ta åtminstone fri luft, jag",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1939,
+    129,
+    2268,
+    202
+   ],
+   "text": "Den 14. April",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    189,
+    2728,
+    305
+   ],
+   "text": "påminte Baron hwad Nottaire skrif¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    268,
+    2707,
+    381
+   ],
+   "text": "wit, at om man förlorade hop¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    354,
+    2734,
+    464
+   ],
+   "text": "pet, så hade man förlorat att;",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    428,
+    2684,
+    550
+   ],
+   "text": "men af alt hwad Baron sagt i",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1595,
+    503,
+    2647,
+    618
+   ],
+   "text": "Protocollet om mig, är alt intet",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    578,
+    2468,
+    705
+   ],
+   "text": "ord talt om eller samt.",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    663,
+    2689,
+    781
+   ],
+   "text": "3o Öfwerste Lieutenant Liljehorn",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    757,
+    2717,
+    876
+   ],
+   "text": "har sökt min bekantskap igenom",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1588,
+    838,
+    2673,
+    964
+   ],
+   "text": "en af mina wänner, som jag",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1588,
+    910,
+    2672,
+    1034
+   ],
+   "text": "intet mins, för någon tid",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1595,
+    990,
+    2692,
+    1119
+   ],
+   "text": "tilbakars; han war mig be¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1085,
+    2688,
+    1204
+   ],
+   "text": "skrifwen såsom den dygdiga¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1595,
+    1159,
+    2680,
+    1293
+   ],
+   "text": "ste af alla medborgare, som",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1587,
+    1253,
+    2728,
+    1387
+   ],
+   "text": "hade mycken kundskap och Ledure,",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    1331,
+    2617,
+    1489
+   ],
+   "text": "upfödd af Högst-Salig Hans",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1451,
+    2658,
+    1579
+   ],
+   "text": "Kongl. Majts och öfwerhopad",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1543,
+    2683,
+    1663
+   ],
+   "text": "af honom med wälgernin¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1588,
+    1616,
+    2661,
+    1753
+   ],
+   "text": "gar in til den stunden, så",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1590,
+    1704,
+    2649,
+    1836
+   ],
+   "text": "uplyst fant jag honom, som",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    1798,
+    2656,
+    1925
+   ],
+   "text": "han war mig beskrifwen",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    1882,
+    2692,
+    2014
+   ],
+   "text": "och war glad, at jag fått deß",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1964,
+    2660,
+    2107
+   ],
+   "text": "bekantskap; ibland de första",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1595,
+    2056,
+    2660,
+    2192
+   ],
+   "text": "och andra besök han gjorde",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1588,
+    2143,
+    2662,
+    2244
+   ],
+   "text": "mig, beskrif han för mig",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2850,
+    164,
+    2884,
+    246
+   ],
+   "text": "8",
+   "conf": 0.93
+  }
+ ]
+}

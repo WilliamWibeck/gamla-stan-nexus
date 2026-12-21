@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0348_t1.jpg",
+ "width": 885,
+ "height": 1103,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    340,
+    654,
+    442
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    412,
+    666,
+    525
+   ],
+   "text": "Ext: Cont:r skrift",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    500,
+    665,
+    615
+   ],
+   "text": "Sv: J: Svänberg",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    565,
+    591,
+    670
+   ],
+   "text": "1: Sr åhr.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    661,
+    650,
+    790
+   ],
+   "text": "Wacktmäst",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    753,
+    653,
+    870
+   ],
+   "text": "Magr Lindgren",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    70,
+    985,
+    709,
+    1101
+   ],
+   "text": "Evart Memnon",
+   "conf": 0.944
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  3,
+  17,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "man i sält",
+    "head_name": "An: Cath: Lundgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       9,
+       5,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       50
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 16,
+   "answer": {
+    "head_title": "Brygg: P: Pihlberg",
+    "head_name": "Pihlberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "enk",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "dubl: femst.",
+     "RDr 111: 5: 4."
+    ],
+    "rent": "årl: Hyra"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 26,
+   "answer": {
+    "head_title": "Drabanten",
+    "head_name": "Jonas",
+    "head_sex": "m",
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Westrand",
+      "count": 1,
+      "ages": [
+       30,
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Peter",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Peter",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Peter",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Håller Krog",
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 36,
+   "answer": {
+    "head_title": "Corporals hust.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma Lisa Holmberg",
+      "count": 1,
+      "ages": [
+       6,
+       24,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Skrädd Gesäl",
+      "count": 1,
+      "ages": [
+       18,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Gyllbränd",
+      "count": 1,
+      "ages": [
+       16,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "man på flottan",
+     "fivig N. 957."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  17,
+  28
+ ]
+}

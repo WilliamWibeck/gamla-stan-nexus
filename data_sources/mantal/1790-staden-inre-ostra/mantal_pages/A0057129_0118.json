@@ -1,0 +1,71 @@
+{
+ "version": 2,
+ "n_lines": 13,
+ "model_heads": [
+  2,
+  7
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Lieutenant",
+    "head_name": "Carl Fr: Cogeth",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldige",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "vid Stollan i sine land"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 13,
+   "answer": {
+    "head_title": "K: Pagen",
+    "head_name": "Coyeth",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gossen",
+      "name": "Math.r Sjöström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. siltl uhr",
+     "8: dubl: fenst",
+     "23: enk. do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7
+ ]
+}

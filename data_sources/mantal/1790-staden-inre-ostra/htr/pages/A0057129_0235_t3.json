@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0235_t3.jpg",
+ "width": 877,
+ "height": 918,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    1,
+    670,
+    108
+   ],
+   "text": "Jungfru Märta",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    43,
+    655,
+    173
+   ],
+   "text": "Magd: Teutinger",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    124,
+    644,
+    207
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    172,
+    650,
+    289
+   ],
+   "text": "1: rum med sitan",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    246,
+    600,
+    339
+   ],
+   "text": "Meubler.",
+   "conf": 0.846
+  }
+ ]
+}

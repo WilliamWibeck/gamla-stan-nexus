@@ -1,0 +1,127 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  11,
+  15,
+  16
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Donner",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gr uhr",
+     "1: rum med sedan",
+     "Menbar.",
+     "Kamarskrif",
+     "i Amir. Coll:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 14,
+   "answer": {
+    "head_title": "Fr: Lindstedt",
+    "head_name": "Notarien i Banquen S: Degerman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "An Bergström",
+      "count": 1,
+      "ages": [
+       25,
+       3,
+       16
+      ]
+     },
+     {
+      "role": "baker",
+      "name": "Bakar Bakelse",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gs uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 28,
+   "answer": {
+    "head_title": "Kong. Vetenskaps",
+    "head_name": "Acadiniz Hus.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "enk:",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rdr 162: 10: 8:",
+     "25: dubl. samtl",
+     "11: enk: do",
+     "4: mindre do"
+    ],
+    "rent": "årl: hyra"
+   }
+  }
+ ],
+ "heads": [
+  11,
+  15,
+  22
+ ]
+}

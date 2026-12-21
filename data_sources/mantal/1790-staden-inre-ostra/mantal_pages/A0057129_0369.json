@@ -1,0 +1,199 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  9,
+  16,
+  23,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "Parmmätare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ank. Greta",
+      "count": 1,
+      "ages": [
+       473
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Malmberg",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [
+     "stod",
+     "16: 32"
+    ],
+    "rent": "årl Hyra"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 11,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Ma Wellberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma Wellberg",
+      "count": 1,
+      "ages": [
+       58
+      ]
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "dubl. senstl",
+     "3 en kl. do",
+     "4 mindre do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 22,
+   "answer": {
+    "head_title": "Ext: Wacktmäst.",
+    "head_name": "Joh. Berggren",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       78
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr"
+    ],
+    "rent": "7475"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 26,
+   "answer": {
+    "head_title": "Directionens",
+    "head_name": "lius.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "14: dubl fenstl",
+     "12: en kl. do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 35,
+   "answer": {
+    "head_title": "Wacktmäst.",
+    "head_name": "Carl Elfström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "tjestl",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22,
+       1,
+       2,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1 silf. uhr."
+    ],
+    "rent": "1476"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  13,
+  16,
+  23,
+  28
+ ]
+}

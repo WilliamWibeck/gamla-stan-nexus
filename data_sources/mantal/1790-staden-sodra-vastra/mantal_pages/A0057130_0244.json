@@ -1,0 +1,199 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  10,
+  13,
+  22,
+  26,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Handlande Jude",
+    "head_name": "Samt Salomon",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "den Salom: Gericka",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: gd uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Mariana",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 21,
+   "answer": {
+    "head_title": "Capitains änka",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "frun",
+      "name": "Ulr. Silfverschöld",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16
+      ]
+     }
+    ],
+    "items": [
+     "10: dub. fenstl",
+     "1: ankel do"
+    ],
+    "rent": "284"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Cancellie Secre¬",
+    "head_name": "Georg Brandt",
+    "head_sex": "m",
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "tjenstfri",
+      "name": null,
+      "count": 1,
+      "ages": [
+       50,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 28,
+   "answer": {
+    "head_title": "Uthmakare",
+    "head_name": "Cath: Lov: Wickman",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 31,
+   "answer": {
+    "head_title": "Sadelkneckten",
+    "head_name": "Jöns Åberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: So uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  13,
+  22,
+  26,
+  29
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0155_t1.jpg",
+ "width": 882,
+ "height": 855,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    0,
+    593,
+    52
+   ],
+   "text": "Laquaijen von.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    15,
+    547,
+    102
+   ],
+   "text": "Åberg",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    71,
+    611,
+    172
+   ],
+   "text": "Hust.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    137,
+    613,
+    222
+   ],
+   "text": "son",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    191,
+    640,
+    287
+   ],
+   "text": "Swärmodren",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    245,
+    635,
+    351
+   ],
+   "text": "målare Ankl",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    304,
+    602,
+    386
+   ],
+   "text": "Svan",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    367,
+    614,
+    455
+   ],
+   "text": "pigan",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    420,
+    642,
+    529
+   ],
+   "text": "tjenstgossen",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    482,
+    633,
+    578
+   ],
+   "text": "Joh: Sundblad",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    537,
+    629,
+    680
+   ],
+   "text": "håller Billard",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    628,
+    455,
+    706
+   ],
+   "text": "och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    643,
+    614,
+    772
+   ],
+   "text": "Cattehus",
+   "conf": 0.878
+  }
+ ]
+}

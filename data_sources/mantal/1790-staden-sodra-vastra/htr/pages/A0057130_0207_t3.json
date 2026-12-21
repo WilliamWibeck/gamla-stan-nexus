@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0207_t3.jpg",
+ "width": 907,
+ "height": 1223,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    23,
+    645,
+    165
+   ],
+   "text": "3 Guldsmeds gus:",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    114,
+    639,
+    213
+   ],
+   "text": "Ol: Ekenberg",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    177,
+    680,
+    282
+   ],
+   "text": "Hust.",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    242,
+    660,
+    347
+   ],
+   "text": "sos Enroth N: 203",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    365,
+    666,
+    515
+   ],
+   "text": "4 Skrädd: gesäl.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    459,
+    684,
+    567
+   ],
+   "text": "I: Norling",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    535,
+    660,
+    655
+   ],
+   "text": "Hust.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    617,
+    659,
+    716
+   ],
+   "text": "sos Sundman N: 504.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    727,
+    681,
+    876
+   ],
+   "text": "5 Myntarb: änk",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    831,
+    692,
+    950
+   ],
+   "text": "H. Jungqvist",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    896,
+    631,
+    953
+   ],
+   "text": "1de",
+   "conf": 0.793
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0203_t3.jpg",
+ "width": 908,
+ "height": 1039,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    0,
+    490,
+    67
+   ],
+   "text": "N:o 495.",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    25,
+    648,
+    163
+   ],
+   "text": "Kjörsnären",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    106,
+    647,
+    241
+   ],
+   "text": "Georg Wegelin",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    173,
+    645,
+    273
+   ],
+   "text": "1: Sr och",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    229,
+    643,
+    341
+   ],
+   "text": "hust.",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    466,
+    284,
+    634,
+    361
+   ],
+   "text": "son",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    333,
+    639,
+    427
+   ],
+   "text": "dotter St: Lisa",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    382,
+    630,
+    509
+   ],
+   "text": "Apsal: Joh: Pet:",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    457,
+    587,
+    543
+   ],
+   "text": "Esberg",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    505,
+    643,
+    637
+   ],
+   "text": "2 Gosa sjuds",
+   "conf": 0.652
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    569,
+    614,
+    638
+   ],
+   "text": "Wiberg",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    619,
+    659,
+    718
+   ],
+   "text": "Joh: Gabr. Holm",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    683,
+    650,
+    770
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  }
+ ]
+}

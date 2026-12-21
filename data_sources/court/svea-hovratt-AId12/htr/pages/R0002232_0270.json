@@ -1,0 +1,600 @@
+{
+ "image": "R0002232_0270.jpg",
+ "width": 3000,
+ "height": 2440,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    594,
+    99,
+    941,
+    173
+   ],
+   "text": "Den 1. Maji",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    152,
+    1339,
+    276
+   ],
+   "text": "wåld emot dem, och at Öfwerste",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    233,
+    1359,
+    358
+   ],
+   "text": "Lieutenanten Lilljehorn skulle under¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    313,
+    1346,
+    445
+   ],
+   "text": "stödja Cadelens sak. Och ehuruwäl",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    406,
+    1336,
+    523
+   ],
+   "text": "Herr Secreteraren påstått, at han",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    490,
+    1363,
+    594
+   ],
+   "text": "icke känt någon Revolutionsplan,",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    584,
+    1357,
+    679
+   ],
+   "text": "har han dock icke kunnat neka",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    670,
+    1349,
+    795
+   ],
+   "text": "det han sett, såsom dess ord lyda,",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    755,
+    1363,
+    874
+   ],
+   "text": "Lösa tankar derom och upbränt",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    850,
+    1340,
+    960
+   ],
+   "text": "dem han fått i händer, och at",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    945,
+    1348,
+    1061
+   ],
+   "text": "han hört omtalas arresteringar",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    1042,
+    1359,
+    1170
+   ],
+   "text": "äfwen af hans Kongl. Höghet",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    1124,
+    1330,
+    1259
+   ],
+   "text": "Hertigen af Södermanland,",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    1228,
+    1375,
+    1349
+   ],
+   "text": "utan at hwarken wilja eller",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    1301,
+    1355,
+    1457
+   ],
+   "text": "kunna yppa, af hwilka Inge¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    1406,
+    1316,
+    1540
+   ],
+   "text": "ström om att detta fått del",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    1502,
+    748,
+    1631
+   ],
+   "text": "och kundskap",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1586,
+    1351,
+    1710
+   ],
+   "text": "Til sin ursägt har Herr Secrete¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    1693,
+    1343,
+    1793
+   ],
+   "text": "raren Engiström sökt undanflykt",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    1756,
+    1365,
+    1883
+   ],
+   "text": "dels genom dess föregifwande",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    1848,
+    1348,
+    1974
+   ],
+   "text": "at hwad han om ändring.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    1950,
+    1376,
+    2059
+   ],
+   "text": "Regeringssättet och arresteringar hört",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    2024,
+    1334,
+    2123
+   ],
+   "text": "omtalas, redan hade till ra¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    2096,
+    1367,
+    2177
+   ],
+   "text": "git sig under 1788 års fälttige",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1965,
+    91,
+    2284,
+    174
+   ],
+   "text": "Den 1. Maji",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1587,
+    125,
+    2609,
+    258
+   ],
+   "text": "Finland och hade afseende på",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1584,
+    211,
+    2690,
+    341
+   ],
+   "text": "hwad under den tiden förehu¬",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1585,
+    293,
+    2682,
+    422
+   ],
+   "text": "git, dels ock at hvad han före",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    392,
+    2716,
+    516
+   ],
+   "text": "Riksdagen om Adelens föresats",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1575,
+    476,
+    2705,
+    584
+   ],
+   "text": "at möta wåld med wåld, hört",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1575,
+    557,
+    2704,
+    659
+   ],
+   "text": "omtalas, hos honom icke kun¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1569,
+    653,
+    2701,
+    763
+   ],
+   "text": "nat winna någon upmärk¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1585,
+    746,
+    2697,
+    852
+   ],
+   "text": "samhet, så wida något wåld",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1571,
+    827,
+    2690,
+    947
+   ],
+   "text": "af Konungen mot dess under¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1585,
+    904,
+    2718,
+    1028
+   ],
+   "text": "såtare intet kunde befaras.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    989,
+    2667,
+    1104
+   ],
+   "text": "Men som Herr Sureteraren",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1073,
+    2670,
+    1187
+   ],
+   "text": "Engeström, enligt hwad förrut",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1576,
+    1147,
+    2707,
+    1272
+   ],
+   "text": "är anfördt, ägt kundskap om",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    1230,
+    2672,
+    1359
+   ],
+   "text": "förrädeliga stämplingar,",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1584,
+    1320,
+    2674,
+    1439
+   ],
+   "text": "och utan at sjelf dömma om",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    1417,
+    2698,
+    1550
+   ],
+   "text": "den wärkan och påfölgd der¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1578,
+    1505,
+    2684,
+    1631
+   ],
+   "text": "af kunde befaras, warit o¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1570,
+    1591,
+    2697,
+    1744
+   ],
+   "text": "wilkorligen skyldig, at med",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1566,
+    1695,
+    2729,
+    1839
+   ],
+   "text": "warsamhet gifwa Konungen",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1569,
+    1794,
+    2748,
+    1928
+   ],
+   "text": "eller någon dess Embetsman",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1578,
+    1882,
+    2686,
+    1985
+   ],
+   "text": "redeligen tilkänna de om¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1577,
+    1980,
+    2719,
+    2098
+   ],
+   "text": "ständigheter honom kunnige",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1565,
+    2074,
+    2698,
+    2200
+   ],
+   "text": "warit, men sådant emot",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1565,
+    2137,
+    2739,
+    2247
+   ],
+   "text": "dess Ed och undersåteliga skyl¬",
+   "conf": 0.991
+  }
+ ]
+}

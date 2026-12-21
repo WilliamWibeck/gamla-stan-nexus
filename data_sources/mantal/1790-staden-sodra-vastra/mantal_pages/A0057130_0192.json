@@ -1,0 +1,124 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  8,
+  16,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 6,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Pet: Berggren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Pengr mak.",
+     "Hust."
+    ],
+    "rent": "166."
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 15,
+   "answer": {
+    "head_title": "ÖfwerInspector",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "10: dubl fenst",
+     "7. ankta do"
+    ],
+    "rent": "122. 174."
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 21,
+   "answer": {
+    "head_title": "Snickman",
+    "head_name": "wid Theatron Joh: Bylander.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "heste"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 22,
+   "answer": {
+    "head_title": "Spilans",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  8,
+  16,
+  22
+ ]
+}

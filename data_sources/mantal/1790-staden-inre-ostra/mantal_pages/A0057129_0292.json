@@ -1,0 +1,262 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  7,
+  13,
+  19,
+  23,
+  28,
+  31,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "skredd",
+      "name": "Gusel",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "samtborgare",
+      "name": "Bergvall",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Hust."
+    ],
+    "rent": "777"
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Lovisa Nora",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "yhlomqvist",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "el. Gyllenspetz",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "är Theater Wacktmäst.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": "Skofl.",
+    "head_name": "Lars Öberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "asson",
+      "name": "Jan Andersson",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "2 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 22,
+   "answer": {
+    "head_title": "Linkrämaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "enk",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "13: enkla fenstl"
+    ],
+    "rent": "120."
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Linkräm",
+    "head_name": "Gust: Hindtzberg",
+    "head_sex": null,
+    "head_age": 46,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Hellström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: sistl. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 30,
+   "answer": {
+    "head_title": "Bokhål",
+    "head_name": "Joh: Lucas",
+    "head_sex": "m",
+    "head_age": 49,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh:",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 33,
+   "answer": {
+    "head_title": "Bodbetn",
+    "head_name": "Andersson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 36,
+   "answer": {
+    "head_title": "Bogges Ol:",
+    "head_name": "Oldberg",
+    "head_sex": null,
+    "head_age": 19,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  7,
+  13,
+  19,
+  23,
+  28,
+  31,
+  34
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0062_t3.jpg",
+ "width": 948,
+ "height": 1181,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    15,
+    614,
+    137
+   ],
+   "text": "Fabriqueuren",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    100,
+    610,
+    186
+   ],
+   "text": "H: R: Apiarius.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    148,
+    606,
+    236
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    208,
+    610,
+    301
+   ],
+   "text": "Hust:",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    265,
+    616,
+    352
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    311,
+    630,
+    434
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    396,
+    533,
+    467
+   ],
+   "text": "Meubler.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    424,
+    634,
+    538
+   ],
+   "text": "Jungfru Jul: Dreise",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    497,
+    604,
+    600
+   ],
+   "text": "bebor sin 1/2 hus",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    572,
+    368,
+    636
+   ],
+   "text": "andel.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    599,
+    610,
+    703
+   ],
+   "text": "15: dubl: fenstl:",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    672,
+    613,
+    776
+   ],
+   "text": "dreng: Söderblom",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    729,
+    602,
+    811
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    757,
+    594,
+    884
+   ],
+   "text": "Kutsk Joh: Florin",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    832,
+    604,
+    927
+   ],
+   "text": "2 pigor 5",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    902,
+    613,
+    1021
+   ],
+   "text": "1: pr vagns hästar",
+   "conf": 0.943
+  }
+ ]
+}

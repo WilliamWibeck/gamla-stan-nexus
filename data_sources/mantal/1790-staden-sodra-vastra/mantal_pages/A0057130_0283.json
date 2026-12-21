@@ -1,0 +1,198 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  11,
+  20,
+  25,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ulr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Ulr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Gr",
+      "count": 1,
+      "ages": [
+       1,
+       3,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "wacktmäst.",
+     "Turin",
+     "häst",
+     "2 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 19,
+   "answer": {
+    "head_title": "Hof Laquaijen",
+    "head_name": "A: Sauvage",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Hybenen",
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Ol: Nyström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 24,
+   "answer": {
+    "head_title": "E: Bergmans",
+    "head_name": "Jon: Engström",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "Er",
+      "name": "Almqvist",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "wagnar",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 29,
+   "answer": {
+    "head_title": "Ext: Myntarb.",
+    "head_name": "Hans Hedström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "HingstRidaren",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "Andn",
+    "head_name": "Walter",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jac",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  20,
+  25,
+  30
+ ]
+}

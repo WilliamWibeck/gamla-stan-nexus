@@ -1,0 +1,684 @@
+{
+ "image": "R0002231_0262.jpg",
+ "width": 3000,
+ "height": 2395,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    640,
+    87,
+    961,
+    157
+   ],
+   "text": "Den 4. April",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    151,
+    1368,
+    253
+   ],
+   "text": "man hade exempel derpå at ko¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    234,
+    1377,
+    357
+   ],
+   "text": "ningen lyckades uti alt och det",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    310,
+    1379,
+    415
+   ],
+   "text": "således kunde blifwa wärre",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    398,
+    1371,
+    500
+   ],
+   "text": "än det någonsin förr warit.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    481,
+    1384,
+    585
+   ],
+   "text": "Om detta samtal hade Majoren",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    559,
+    1371,
+    661
+   ],
+   "text": "sedermera underrättat Öfwer¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    648,
+    1349,
+    757
+   ],
+   "text": "ste Lieutenanten Lilljehorn, som",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    731,
+    1398,
+    843
+   ],
+   "text": "swarat honom, at ej något tor¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    823,
+    1361,
+    939
+   ],
+   "text": "de behöfwas, afgrdet förspordes,",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    911,
+    1370,
+    1026
+   ],
+   "text": "at alt wore tyst och stilla uti",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1003,
+    1346,
+    1111
+   ],
+   "text": "Gefle. Emedlertid hade, äfven",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1081,
+    1371,
+    1222
+   ],
+   "text": "Majoren någre gånger talt wid",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    1181,
+    1332,
+    1300
+   ],
+   "text": "Baron Ehrensvärd, som frågat honom",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1269,
+    1354,
+    1385
+   ],
+   "text": "huru man borde ställa sig,",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1360,
+    1370,
+    1490
+   ],
+   "text": "i fall något buller föreföllo",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1453,
+    1357,
+    1555
+   ],
+   "text": "wid Riksdagen; derå Majoren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1539,
+    1384,
+    1670
+   ],
+   "text": "swarat, at han ej gjorde nå¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1651,
+    1288,
+    1760
+   ],
+   "text": "got förrän han finge ordres,",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1097,
+    1704,
+    1223,
+    1761
+   ],
+   "text": "Baron",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1192,
+    1712,
+    1389,
+    1838
+   ],
+   "text": "Gyllen¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1748,
+    1178,
+    1846
+   ],
+   "text": "samt at Herr Öfwersten",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1840,
+    1391,
+    1946
+   ],
+   "text": "granat äfwen sagt sig ej wilja",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1912,
+    1370,
+    2025
+   ],
+   "text": "deruti ingå, hwarmed Baron",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    2007,
+    1282,
+    2118
+   ],
+   "text": "Ehrensvärd jemwäl instämt:",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    2081,
+    1384,
+    2160
+   ],
+   "text": "Majoren Hartmansdotter för fem berätta¬",
+   "conf": 0.812
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2015,
+    81,
+    2374,
+    153
+   ],
+   "text": "Den 4. April",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2283,
+    118,
+    2577,
+    208
+   ],
+   "text": "Hortmansdorff",
+   "conf": 0.925
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    154,
+    2362,
+    253
+   ],
+   "text": "de widare, at när h",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2455,
+    189,
+    2713,
+    261
+   ],
+   "text": "en fre¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    245,
+    2728,
+    341
+   ],
+   "text": "dag den 2. Martii upkommit til",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    318,
+    2726,
+    411
+   ],
+   "text": "Hofstens wid Riddarehus-Torget",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    387,
+    2735,
+    495
+   ],
+   "text": "för at spisa middag, hade han",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    473,
+    2742,
+    572
+   ],
+   "text": "der råkat Baron Ehrensvärd tilli¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    557,
+    2672,
+    645
+   ],
+   "text": "ka med Öfwerste Lieutenanten",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    648,
+    2723,
+    750
+   ],
+   "text": "Lilljehorn, hwilka tagit Majoren",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    732,
+    2671,
+    839
+   ],
+   "text": "å sito wid fenstret och den",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    818,
+    2729,
+    926
+   ],
+   "text": "förstnämde då för honom om¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    915,
+    2730,
+    1015
+   ],
+   "text": "talt, at något skulle om natten",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1000,
+    2698,
+    1101
+   ],
+   "text": "på Masqueraden förehafwas e¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1083,
+    2705,
+    1181
+   ],
+   "text": "mot Konungen; men på fråga",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1157,
+    2702,
+    1272
+   ],
+   "text": "af Majoren, hvad det wore och",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1246,
+    2702,
+    1360
+   ],
+   "text": "hwem sådant skulle företaga,",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1328,
+    2675,
+    1445
+   ],
+   "text": "hade Baron Ehrensvärd swarat,",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1422,
+    2675,
+    1536
+   ],
+   "text": "at han ej wore underrättad",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1510,
+    2664,
+    1619
+   ],
+   "text": "derom. Majoren hade derpå",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1611,
+    2670,
+    1709
+   ],
+   "text": "satt sig at äta, hwarefter",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1692,
+    2684,
+    1802
+   ],
+   "text": "han åtföljt Öfwerste Lieute¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1779,
+    2648,
+    1875
+   ],
+   "text": "nanten Lilljehorn til Norr¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1876,
+    2670,
+    1970
+   ],
+   "text": "Malms torg, samt under",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1955,
+    2691,
+    2056
+   ],
+   "text": "wägen frågat honom, hvem",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2204,
+    2013,
+    2368,
+    2064
+   ],
+   "text": "trände",
+   "conf": 0.561
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    2023,
+    2344,
+    2135
+   ],
+   "text": "det wore som skulle",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2365,
+    2039,
+    2681,
+    2112
+   ],
+   "text": "entamera",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    2102,
+    2666,
+    2196
+   ],
+   "text": "den omnämde saken emot",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2857,
+    155,
+    2899,
+    233
+   ],
+   "text": "83.",
+   "conf": 0.836
+  }
+ ]
+}

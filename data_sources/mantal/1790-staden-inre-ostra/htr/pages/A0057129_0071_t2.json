@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0071_t2.jpg",
+ "width": 962,
+ "height": 962,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    3,
+    626,
+    78
+   ],
+   "text": "Munte¬",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    41,
+    635,
+    156
+   ],
+   "text": "Ord: Hof Predikn",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    101,
+    635,
+    208
+   ],
+   "text": "L: G: Enelius",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    158,
+    642,
+    244
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    209,
+    637,
+    326
+   ],
+   "text": "Källar Gosen",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    283,
+    646,
+    365
+   ],
+   "text": "And: Sundström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    351,
+    641,
+    474
+   ],
+   "text": "Hushåfe An: Gr.",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    405,
+    643,
+    488
+   ],
+   "text": "Memell",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    466,
+    638,
+    565
+   ],
+   "text": "dreng: Joh:",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    517,
+    655,
+    652
+   ],
+   "text": "Larsson Renström",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    583,
+    648,
+    693
+   ],
+   "text": "4 pigor",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    671,
+    648,
+    783
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    756,
+    458,
+    822
+   ],
+   "text": "lång",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    760,
+    653,
+    886
+   ],
+   "text": "1: Eqvipagehust.",
+   "conf": 0.869
+  }
+ ]
+}

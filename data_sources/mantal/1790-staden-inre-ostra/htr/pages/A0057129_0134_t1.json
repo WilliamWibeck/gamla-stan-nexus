@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0134_t1.jpg",
+ "width": 942,
+ "height": 991,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    449,
+    433,
+    697,
+    515
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    461,
+    662,
+    583
+   ],
+   "text": "Skrädd: Pet:",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    554,
+    684,
+    652
+   ],
+   "text": "Söderholm",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    612,
+    666,
+    697
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    672,
+    673,
+    776
+   ],
+   "text": "hust.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    457,
+    729,
+    656,
+    809
+   ],
+   "text": "1 dr",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    787,
+    697,
+    907
+   ],
+   "text": "gos en Gust: Stenius",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    871,
+    669,
+    976
+   ],
+   "text": "2 pgor 2",
+   "conf": 0.793
+  }
+ ]
+}

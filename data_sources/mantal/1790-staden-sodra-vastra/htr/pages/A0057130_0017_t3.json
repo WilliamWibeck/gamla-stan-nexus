@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0017_t3.jpg",
+ "width": 824,
+ "height": 1019,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    22,
+    705,
+    162
+   ],
+   "text": "Swärdsäijare",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    125,
+    692,
+    252
+   ],
+   "text": "änkan Nora",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    181,
+    677,
+    282
+   ],
+   "text": "Weith",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    259,
+    694,
+    357
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    370,
+    699,
+    524
+   ],
+   "text": "Kong. Pram:",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    480,
+    717,
+    573
+   ],
+   "text": "Kamartjen: och",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    535,
+    711,
+    670
+   ],
+   "text": "PackhusInspectn",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    614,
+    704,
+    716
+   ],
+   "text": "Joh: St Weith",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    681,
+    681,
+    785
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    736,
+    708,
+    858
+   ],
+   "text": "drängen Carl",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    811,
+    712,
+    924
+   ],
+   "text": "Widerberg",
+   "conf": 0.994
+  }
+ ]
+}

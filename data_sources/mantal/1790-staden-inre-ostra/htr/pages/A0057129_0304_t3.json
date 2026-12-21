@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0304_t3.jpg",
+ "width": 832,
+ "height": 1062,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    67,
+    609,
+    196
+   ],
+   "text": "Inspectoren",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    134,
+    624,
+    250
+   ],
+   "text": "wid Confisc. Magaz",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    195,
+    608,
+    301
+   ],
+   "text": "Carl Acrell",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    260,
+    593,
+    366
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    348,
+    532,
+    433
+   ],
+   "text": "N: 798.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    406,
+    628,
+    553
+   ],
+   "text": "HofCapell Trom",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    493,
+    574,
+    597
+   ],
+   "text": "petaren Lars",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    536,
+    624,
+    644
+   ],
+   "text": "Merckell",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    598,
+    620,
+    701
+   ],
+   "text": "hust.",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    658,
+    609,
+    735
+   ],
+   "text": "pigan",
+   "conf": 0.983
+  }
+ ]
+}

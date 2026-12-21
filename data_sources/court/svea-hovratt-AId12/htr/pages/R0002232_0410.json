@@ -1,0 +1,348 @@
+{
+ "image": "R0002232_0410.jpg",
+ "width": 3000,
+ "height": 2388,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2554,
+    35,
+    2879,
+    146
+   ],
+   "text": "Imonsatt",
+   "conf": 0.889
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1871,
+    78,
+    2376,
+    244
+   ],
+   "text": "År 1792 den 9. Maji.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    185,
+    2735,
+    345
+   ],
+   "text": "Närwarande Hans Excellence Herr Riks¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    301,
+    2735,
+    426
+   ],
+   "text": "Drotset, Presidenten, Academia Cancelleren, Ridda¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    408,
+    2717,
+    506
+   ],
+   "text": "ren och Commendeuren af Kongl. Majts",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    475,
+    2702,
+    579
+   ],
+   "text": "Orden Högwälborne Grefve Carl Axel",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    532,
+    1949,
+    669
+   ],
+   "text": "Wachtmeister,",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    637,
+    2712,
+    765
+   ],
+   "text": "Herr Vice Presidenten Adam Fredenstierna",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    726,
+    2623,
+    847
+   ],
+   "text": "Herrar HofRättsRåder och Assessorer,",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1958,
+    828,
+    2730,
+    932
+   ],
+   "text": "Baron Fredric Cronstedt, Riddare",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1941,
+    896,
+    2732,
+    990
+   ],
+   "text": "af Kongl. Mts Nordsterne orden.",
+   "conf": 0.928
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1946,
+    941,
+    2238,
+    1016
+   ],
+   "text": "Nils Zellin",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1941,
+    994,
+    2483,
+    1080
+   ],
+   "text": "Carl Johan Norell",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1926,
+    1044,
+    2621,
+    1155
+   ],
+   "text": "Isaac Johan Hellmansson.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1922,
+    1125,
+    2687,
+    1218
+   ],
+   "text": "Johan Ludvig von Ehrenheim",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1919,
+    1188,
+    2555,
+    1298
+   ],
+   "text": "Magnus Peter Rosbeck",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1905,
+    1258,
+    2326,
+    1370
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1904,
+    1337,
+    2523,
+    1424
+   ],
+   "text": "Johan Carl Stillman",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1905,
+    1399,
+    2305,
+    1494
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1892,
+    1475,
+    2441,
+    1553
+   ],
+   "text": "Johan Wilh. Herlin",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1892,
+    1528,
+    2700,
+    1627
+   ],
+   "text": "Herr Lagn. Jöran Schröderheim",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1897,
+    1601,
+    2496,
+    1696
+   ],
+   "text": "Carl Peter Sebenius",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1896,
+    1675,
+    2544,
+    1772
+   ],
+   "text": "Eric Magnus Lönrerot",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1898,
+    1751,
+    2537,
+    1853
+   ],
+   "text": "Carl Gustaf Gråstein",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1894,
+    1813,
+    2534,
+    1921
+   ],
+   "text": "Johan Adam Widman",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1888,
+    1895,
+    2714,
+    2013
+   ],
+   "text": "Carl Gustaf Lindbom och",
+   "conf": 1.0
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1897,
+    1959,
+    2257,
+    2083
+   ],
+   "text": "Eric Liwin.",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    2030,
+    2719,
+    2157
+   ],
+   "text": "Herr Revisions Secreteraren, General¬",
+   "conf": 0.975
+  }
+ ]
+}

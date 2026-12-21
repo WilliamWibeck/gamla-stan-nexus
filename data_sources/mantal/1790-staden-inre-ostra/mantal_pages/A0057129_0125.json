@@ -1,0 +1,171 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  16,
+  20,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 15,
+   "answer": {
+    "head_title": "Kramhandl:",
+    "head_name": "Carl Fr: Arrhenius",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "dr",
+      "name": "Joh: Sundbeck",
+      "count": 3,
+      "ages": [
+       16,
+       2,
+       2
+      ]
+     },
+     {
+      "role": "Sr",
+      "name": "Spigis",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "gulduhr",
+     "silf. uhr.",
+     "rum med sedan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Kramhandlar",
+    "head_name": "Hust. Lundvik",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Man. Marstrand",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 5,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Peruque Mak.",
+    "head_name": "Math: Löngren",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gaben Jan Ad:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Dalberg",
+      "count": 1,
+      "ages": [
+       19,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": "21"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Kryddkram",
+    "head_name": "Berger Lindeberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gustl",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "3dje",
+      "count": 1,
+      "ages": [
+       3,
+       1,
+       3,
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       1,
+       1,
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: sist. uhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  16,
+  20,
+  26
+ ]
+}

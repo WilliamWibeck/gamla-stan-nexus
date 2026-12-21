@@ -1,0 +1,144 @@
+{
+ "image": "R0002232_0452.jpg",
+ "width": 3000,
+ "height": 2318,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    131,
+    1257,
+    238
+   ],
+   "text": "rien Harlingsson tilstädes kommit",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    207,
+    1235,
+    302
+   ],
+   "text": "aflämnades til honom omförmälte",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    271,
+    1251,
+    392
+   ],
+   "text": "menanter hwarjemte han om hwad",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    281,
+    563,
+    334
+   ],
+   "text": "handlingar",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    357,
+    1251,
+    474
+   ],
+   "text": "ofvanberördt är underrättades.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    436,
+    532,
+    553
+   ],
+   "text": "defträdde",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    520,
+    1230,
+    646
+   ],
+   "text": "Derefter Insterades Protocollerne för",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    610,
+    1247,
+    714
+   ],
+   "text": "den 23dje och 24de Maji samt den 7de",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    704,
+    1215,
+    787
+   ],
+   "text": "i denne månad. Johan Sejlvander",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    706,
+    708,
+    787
+   ],
+   "text": "i denne månad.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    791,
+    713,
+    1213,
+    787
+   ],
+   "text": "John Sejlvander",
+   "conf": 0.847
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0221_t3.jpg",
+ "width": 910,
+ "height": 1101,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    3,
+    676,
+    95
+   ],
+   "text": "hos Holmberg N: 532",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    128,
+    656,
+    274
+   ],
+   "text": "Hyrkutsken",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    218,
+    652,
+    312
+   ],
+   "text": "L. Åkerberg",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    282,
+    634,
+    367
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    338,
+    651,
+    417
+   ],
+   "text": "dotter",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    378,
+    643,
+    490
+   ],
+   "text": "3 dreng C Jac:",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    432,
+    686,
+    532
+   ],
+   "text": "Westerberg",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    505,
+    692,
+    588
+   ],
+   "text": "Carl Hagman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    569,
+    696,
+    655
+   ],
+   "text": "And: Lindqvist",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    636,
+    640,
+    707
+   ],
+   "text": "pigan",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    673,
+    657,
+    804
+   ],
+   "text": "håller 2: vagnar.",
+   "conf": 0.929
+  }
+ ]
+}

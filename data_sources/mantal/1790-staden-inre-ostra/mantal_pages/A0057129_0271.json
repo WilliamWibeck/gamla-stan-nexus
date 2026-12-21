@@ -1,0 +1,183 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  2,
+  20,
+  26,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 19,
+   "answer": {
+    "head_title": "HofPredikanten",
+    "head_name": "Walenius",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "gulduse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gulduse",
+      "name": "Lund",
+      "count": 1,
+      "ages": [
+       9,
+       1
+      ]
+     },
+     {
+      "role": "gulduse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "gulduse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       33
+      ]
+     }
+    ],
+    "items": [
+     "Collcoter",
+     "RDr 703: 16"
+    ],
+    "rent": "103. 16"
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Adjunctug Bs",
+    "head_name": "Lange",
+    "head_sex": "f",
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Hedv: Lieus",
+      "count": 1,
+      "ages": [
+       26,
+       25
+      ]
+     },
+     {
+      "role": "solitander",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "årlig fyra af 116"
+    ],
+    "rent": "116"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Krannhandl:",
+    "head_name": "Peter Westryntins",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       9,
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 37,
+   "answer": {
+    "head_title": "Bodges",
+    "head_name": "Gust: Alén",
+    "head_sex": "m",
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hindr",
+      "count": 1,
+      "ages": [
+       7
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  20,
+  26,
+  32
+ ]
+}

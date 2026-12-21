@@ -1,0 +1,48 @@
+{
+ "image": "A0057129_0260_t3.jpg",
+ "width": 921,
+ "height": 747,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    64,
+    664,
+    139
+   ],
+   "text": "För detta Adjun¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    102,
+    647,
+    209
+   ],
+   "text": "cten Pet: Wer¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    166,
+    651,
+    243
+   ],
+   "text": "nander",
+   "conf": 0.976
+  }
+ ]
+}

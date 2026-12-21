@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0313_t3.jpg",
+ "width": 676,
+ "height": 960,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    102,
+    232,
+    214
+   ],
+   "text": "Professoren",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    183,
+    230,
+    266
+   ],
+   "text": "nal. Ar",
+   "conf": 0.558
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1,
+    245,
+    224,
+    326
+   ],
+   "text": "C: Pasdo",
+   "conf": 0.671
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    99,
+    303,
+    209,
+    380
+   ],
+   "text": "1 g.",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1,
+    342,
+    211,
+    449
+   ],
+   "text": "hustrun",
+   "conf": 0.722
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    407,
+    211,
+    493
+   ],
+   "text": "Pag:",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    105,
+    476,
+    206,
+    549
+   ],
+   "text": "1 g.",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    44,
+    527,
+    209,
+    623
+   ],
+   "text": "Hedv:",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1,
+    598,
+    216,
+    679
+   ],
+   "text": "Krongl:",
+   "conf": 0.709
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    61,
+    660,
+    230,
+    755
+   ],
+   "text": "Wester",
+   "conf": 0.776
+  }
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "image": "R0002231_0223.jpg",
+ "width": 3000,
+ "height": 2414,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    562,
+    76,
+    999,
+    139
+   ],
+   "text": "Den 3 April 1782.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    139,
+    1351,
+    245
+   ],
+   "text": "och wänner, ja, äfwen en gång wid",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    216,
+    1347,
+    320
+   ],
+   "text": "et möte på gatan, af Öfwerstelt",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    292,
+    1374,
+    400
+   ],
+   "text": "Pontus Lilljehorn; och detta warden",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    371,
+    1373,
+    483
+   ],
+   "text": "enda gång jag med honom talat",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    450,
+    1376,
+    572
+   ],
+   "text": "i affairer som rörde Riket. Vårt",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    539,
+    1374,
+    644
+   ],
+   "text": "samtal war sådant, at Konun¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    619,
+    1373,
+    725
+   ],
+   "text": "gen och hwarje hederlig mennin¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    704,
+    1347,
+    817
+   ],
+   "text": "skja deraf kunnat wara witt¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    799,
+    497,
+    865
+   ],
+   "text": "ne.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    840,
+    1324,
+    937
+   ],
+   "text": "Under Riksdagen ärhölt",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    913,
+    1347,
+    1023
+   ],
+   "text": "jag twenne bref af Ankarström,",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    993,
+    1357,
+    1100
+   ],
+   "text": "ganska korta och sådane at de",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1081,
+    1370,
+    1191
+   ],
+   "text": "för hela werlden kunde up¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1165,
+    1208,
+    1253
+   ],
+   "text": "wisas i fall de existerade.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1237,
+    1328,
+    1340
+   ],
+   "text": "De uttryck deri förefalla, at",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1314,
+    1331,
+    1420
+   ],
+   "text": "ingen ting kunnat ännu ut¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1392,
+    1304,
+    1505
+   ],
+   "text": "rättas, må, om så behagas;",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1472,
+    1335,
+    1594
+   ],
+   "text": "ligga oß brottslige till last, ehu¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1574,
+    1322,
+    1679
+   ],
+   "text": "ru mitt egenhändiga bref till",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1650,
+    1322,
+    1754
+   ],
+   "text": "Ankarström, om det existerar,",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1740,
+    1366,
+    1842
+   ],
+   "text": "skall wittna, at jag efterfråga¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1814,
+    1344,
+    1921
+   ],
+   "text": "de endast, hvad Riksens Rän¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1900,
+    1341,
+    2010
+   ],
+   "text": "der samfält hade hunnit gjö¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1970,
+    1353,
+    2111
+   ],
+   "text": "ra, och för öfrigt, kanskje med",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    2046,
+    548,
+    2119
+   ],
+   "text": "kanskje",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    2069,
+    1357,
+    2196
+   ],
+   "text": "en Höetisk målning förans",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    2092,
+    426,
+    2146
+   ],
+   "text": "en",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    2150,
+    1354,
+    2269
+   ],
+   "text": "belöning i mitt bref, upmun¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1935,
+    97,
+    2430,
+    181
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    181,
+    2769,
+    274
+   ],
+   "text": "trar Ankarström, at med sitt Stånd",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    254,
+    2308,
+    370
+   ],
+   "text": "wara ståndagtig.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1737,
+    326,
+    2738,
+    437
+   ],
+   "text": "Wid återkomsten ifrån Riks¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    412,
+    2734,
+    507
+   ],
+   "text": "dagen, råkades ibland som förut",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    485,
+    2727,
+    598
+   ],
+   "text": "Grefwe Ribbing, Ankarström och jag,",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    570,
+    2711,
+    674
+   ],
+   "text": "hwartill likwäl å ömse sidor",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    650,
+    2766,
+    756
+   ],
+   "text": "anledning war tidsfördrif, hwil¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    725,
+    2725,
+    821
+   ],
+   "text": "ket dessa mina båda wänner",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    812,
+    2757,
+    908
+   ],
+   "text": "ibland sökte hos mig på Hufvudstad.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    891,
+    2724,
+    996
+   ],
+   "text": "Det fordna ämnet föreföll nu",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    976,
+    2739,
+    1081
+   ],
+   "text": "mera sällan eller alldrig, an¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    1046,
+    2731,
+    1158
+   ],
+   "text": "nerkunda, än en passant; Och",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1141,
+    2725,
+    1237
+   ],
+   "text": "då nämnde Ankarström Mas¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1217,
+    2731,
+    1332
+   ],
+   "text": "queraderne såsom et ypperligit",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1306,
+    2741,
+    1414
+   ],
+   "text": "tillfälle där man kunde rärl¬",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1395,
+    2712,
+    1523
+   ],
+   "text": "ställa den dristigaste och gena¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1484,
+    2687,
+    1597
+   ],
+   "text": "ste Revolution, helst man hade",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1572,
+    2732,
+    1686
+   ],
+   "text": "som en gifwen sak, at Kungen",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1663,
+    2720,
+    1761
+   ],
+   "text": "wore där. Ankarström pro¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1739,
+    2708,
+    1858
+   ],
+   "text": "ponerade mig en gång at wa¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1834,
+    2734,
+    1942
+   ],
+   "text": "ra honom följagtig på Masque",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1918,
+    2706,
+    2023
+   ],
+   "text": "raden; dag antog det; Men min",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1995,
+    2613,
+    2101
+   ],
+   "text": "Skydsängel hindrade det.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    2065,
+    2760,
+    2193
+   ],
+   "text": "Jag hade den dagen, under hwar¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    2155,
+    2716,
+    2281
+   ],
+   "text": "jehanda föregifwande för min",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2880,
+    142,
+    2944,
+    221
+   ],
+   "text": "44.",
+   "conf": 0.913
+  }
+ ]
+}

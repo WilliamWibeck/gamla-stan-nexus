@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  3,
+  9,
+  13,
+  17,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "KramHandlr",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "17: dubl: fenstl:",
+     "10: milk: do"
+    ],
+    "rent": "Msdr 212: 16"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 12,
+   "answer": {
+    "head_title": "HofKnappmäk:",
+    "head_name": "Er: Asplin",
+    "head_sex": null,
+    "head_age": 15,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Snörmak",
+    "head_name": "Christ: Bretzner",
+    "head_sex": null,
+    "head_age": 60,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 22,
+   "answer": {
+    "head_title": "Snickare",
+    "head_name": "Hans Snickare",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Sta Hedström",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Bn Cevisors",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Lina",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Sara",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Calsander",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 28,
+   "answer": {
+    "head_title": "Silfwer Kneckten",
+    "head_name": "Joh: Goltberg",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "siltl usen",
+      "name": null,
+      "count": 6,
+      "ages": []
+     },
+     {
+      "role": "Madner",
+      "name": "Ester Lena Ramberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  13,
+  17,
+  23
+ ]
+}

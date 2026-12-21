@@ -1,0 +1,672 @@
+{
+ "image": "R0002232_0154.jpg",
+ "width": 3000,
+ "height": 2440,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    655,
+    202,
+    1040,
+    296
+   ],
+   "text": "Den 23 April.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    246,
+    1360,
+    344
+   ],
+   "text": "10 til 12 stått post utanför Öfwerste Lieu¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    336,
+    1337,
+    414
+   ],
+   "text": "tenantens hus, berättat at Öfwerste Lieu¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    400,
+    1360,
+    486
+   ],
+   "text": "terianten, som han sett hemkomma Klockan",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    463,
+    1348,
+    552
+   ],
+   "text": "onikring 11, hedermera under berörde tid icke",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    528,
+    1340,
+    630
+   ],
+   "text": "utgått, samt Löf, hwars posten börjats",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    613,
+    1347,
+    699
+   ],
+   "text": "Klockan 12, och warat til 2, ej eller kunnat",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1147,
+    676,
+    1357,
+    725
+   ],
+   "text": "blifwit warse",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    698,
+    1366,
+    775
+   ],
+   "text": "säga sig hafwa under sistnämnde tid mondet",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    757,
+    1345,
+    841
+   ],
+   "text": "at Öfwerste Lieutenanten begifwit sig hem¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    839,
+    1358,
+    931
+   ],
+   "text": "ifrån; hwaraf således märktes, at Löfs ut¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    909,
+    1339,
+    1004
+   ],
+   "text": "sago, angående Öfwerste Lieutenantens hem¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    985,
+    1328,
+    1083
+   ],
+   "text": "komst Klockan 1., innefattade en werkelig",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1071,
+    1343,
+    1160
+   ],
+   "text": "contradiction; Äfwensom Öfwerste Lieutenan¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1138,
+    1345,
+    1237
+   ],
+   "text": "ten Liljenorn, underrättad om hwad drängen",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1206,
+    1332,
+    1314
+   ],
+   "text": "Lönngren berättat, nemligen at han tyckt,",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1299,
+    1357,
+    1389
+   ],
+   "text": "det den person, som fredags natten inslup¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1379,
+    1358,
+    1459
+   ],
+   "text": "pit i Herr General Majorens Baron Pechlins",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1451,
+    1362,
+    1543
+   ],
+   "text": "hus, öfwer warit Liljehorn, nu aldeles neka¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    875,
+    1526,
+    964,
+    1576
+   ],
+   "text": "3 där",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1530,
+    1349,
+    1625
+   ],
+   "text": "de. at han då warit där hälst Öfwerste¬",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1598,
+    1362,
+    1698
+   ],
+   "text": "Lieutenanten, som berördt är, kommit Kloc¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1684,
+    1326,
+    1761
+   ],
+   "text": "kan straxt efter Ellofva hem til sit hus,",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1765,
+    1361,
+    1838
+   ],
+   "text": "och derifrån sedermera den natten ej ut¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1829,
+    439,
+    1920
+   ],
+   "text": "gått.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    1890,
+    1364,
+    1994
+   ],
+   "text": "Öfwerste Lieutenanten Liljehorn erinra¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1991,
+    1321,
+    2075
+   ],
+   "text": "de sluteligen, at han påminte sig hafwa",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    2067,
+    1345,
+    2139
+   ],
+   "text": "nämnt, det han trodde Herr General Ma¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2001,
+    200,
+    2336,
+    295
+   ],
+   "text": "Den 23 April.",
+   "conf": 0.922
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    244,
+    2641,
+    353
+   ],
+   "text": "joren Baron Pechlin hafwa alstrat den för¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    332,
+    2635,
+    427
+   ],
+   "text": "sta olyckeliga idein angående Konungens",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    400,
+    2645,
+    494
+   ],
+   "text": "undanrödjande; men som Öfwerste Lieutenan¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    483,
+    2645,
+    560
+   ],
+   "text": "ten hedermera dragit sig til minnes, at An¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    553,
+    2640,
+    634
+   ],
+   "text": "Karström så wäl som Grefwarne Horn och",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    622,
+    2620,
+    707
+   ],
+   "text": "Ribbing, enligt deras afgifne bekännel¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    710,
+    2620,
+    784
+   ],
+   "text": "ser, redan för längre tid hedan, haft",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    770,
+    2641,
+    860
+   ],
+   "text": "detta brottsliga upsåt uti sinnet, så för¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2295,
+    844,
+    2355,
+    881
+   ],
+   "text": "nu",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    845,
+    2639,
+    930
+   ],
+   "text": "klarade Öfverste Lieutenanten, at, ehuru han",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    919,
+    2634,
+    1019
+   ],
+   "text": "wid yppandet för Herr Baron och Gene¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    995,
+    2660,
+    1092
+   ],
+   "text": "ral Majoren, af Grefwe Ribbings honom ogjor¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1088,
+    2653,
+    1173
+   ],
+   "text": "de förtroende, nogsamt kunnat förmärka,",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1153,
+    2656,
+    1246
+   ],
+   "text": "det Herr Baron och General Majoren redan",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1243,
+    2648,
+    1329
+   ],
+   "text": "om saken haft kunskap, kunde Öfwerste¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1308,
+    2635,
+    1404
+   ],
+   "text": "Lieutenanten likwäl, af nyssnämnde anled¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1397,
+    2622,
+    1474
+   ],
+   "text": "ning, icke med fullkomlig wisshet håga,",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1454,
+    2636,
+    1557
+   ],
+   "text": "huruwida Herr Baron och General Majo¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    1544,
+    2638,
+    1628
+   ],
+   "text": "ren warit den aldra första, som fallit på",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1623,
+    2640,
+    1715
+   ],
+   "text": "denna högst olyckeliga tanka. Anhållande",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1690,
+    2630,
+    1779
+   ],
+   "text": "Öfwerste Lieutenanten, at, för hans sam¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1768,
+    2633,
+    1844
+   ],
+   "text": "wetes tilfreds ställelse, denna anmärkning",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1844,
+    2252,
+    1929
+   ],
+   "text": "måtte blifwa anteknad.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1701,
+    1910,
+    2663,
+    2004
+   ],
+   "text": "Öfwerste Lieutenanten Lilljehorn blef här",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1996,
+    2623,
+    2083
+   ],
+   "text": "uppå utförd, och instältes Sådmannen",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    2065,
+    2649,
+    2143
+   ],
+   "text": "Alegren, då uppå Adors begäran, såsom",
+   "conf": 0.987
+  }
+ ]
+}

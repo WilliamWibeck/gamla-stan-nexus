@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0121_t3.jpg",
+ "width": 910,
+ "height": 1047,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    7,
+    655,
+    96
+   ],
+   "text": "Commissarien",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    74,
+    649,
+    161
+   ],
+   "text": "vid Assist: Cont.",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    128,
+    647,
+    226
+   ],
+   "text": "Carl Fr: Smedberg",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    177,
+    628,
+    258
+   ],
+   "text": "1: gde uhr",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    228,
+    650,
+    296
+   ],
+   "text": "Fruu",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    274,
+    637,
+    346
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    452,
+    326,
+    634,
+    400
+   ],
+   "text": "1: 9d uhr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    316,
+    433,
+    413
+   ],
+   "text": "2 dr",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    450,
+    386,
+    635,
+    450
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    502,
+    418,
+    655,
+    479
+   ],
+   "text": "den",
+   "conf": 0.676
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    436,
+    646,
+    547
+   ],
+   "text": "Madre An: Sto",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    510,
+    618,
+    592
+   ],
+   "text": "Hellberg.",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    557,
+    651,
+    643
+   ],
+   "text": "2 pigor",
+   "conf": 0.98
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0345_t2.jpg",
+ "width": 1036,
+ "height": 1097,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    5,
+    604,
+    90
+   ],
+   "text": "3 Bodgos an¬",
+   "conf": 0.774
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    48,
+    592,
+    155
+   ],
+   "text": "Lars Åberg.",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    114,
+    564,
+    184
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    160,
+    632,
+    274
+   ],
+   "text": "Lars Rodin",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    223,
+    561,
+    303
+   ],
+   "text": "1: do uhr",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    281,
+    580,
+    387
+   ],
+   "text": "Joh: Jerner",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    339,
+    617,
+    462
+   ],
+   "text": "Jungfru Mo",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    402,
+    575,
+    439
+   ],
+   "text": "Månan",
+   "conf": 0.565
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    430,
+    600,
+    503
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    600,
+    628,
+    689
+   ],
+   "text": "Vedbäraren",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    669,
+    652,
+    777
+   ],
+   "text": "A: Björckgren",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    731,
+    621,
+    836
+   ],
+   "text": "Hust.",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    798,
+    618,
+    899
+   ],
+   "text": "Löster dottren",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    850,
+    609,
+    936
+   ],
+   "text": "Ansta",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    904,
+    611,
+    1029
+   ],
+   "text": "Hålle Krog",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    970,
+    539,
+    1065
+   ],
+   "text": "No 418.",
+   "conf": 0.997
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  6,
+  14,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 13,
+   "answer": {
+    "head_title": "Kyrkoherden",
+    "head_name": "Nensons arfs och HrosHandln Sjöbergs hus.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "dulel: fenst"
+    ],
+    "rent": "RDr 236:5:1."
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 25,
+   "answer": {
+    "head_title": "Bagare",
+    "head_name": "Änkt Röta född Sasse",
+    "head_sex": "f",
+    "head_age": 26,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "2 Dr",
+      "count": 2,
+      "ages": [
+       7,
+       6,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "gosen And.e Berg",
+      "count": 1,
+      "ages": [
+       23,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Madrn Br: Sta",
+      "count": 1,
+      "ages": [
+       43,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Werander",
+      "count": 1,
+      "ages": [
+       40,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "dotter til Probsten",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "105"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 34,
+   "answer": {
+    "head_title": "Jouvileraren",
+    "head_name": "Joh: Fr. Möllerström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust.",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "döling",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8,
+       40
+      ]
+     }
+    ],
+    "items": [
+     "Extra Kammar",
+     "skrifn i Anin 15",
+     "Coll. Samt"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  6,
+  14,
+  26
+ ]
+}

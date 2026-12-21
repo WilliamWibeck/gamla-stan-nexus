@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0038_t1.jpg",
+ "width": 950,
+ "height": 1284,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    367,
+    691,
+    482
+   ],
+   "text": "N: 74. til 78. Transport",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    469,
+    687,
+    575
+   ],
+   "text": "Bco Bokhåll.",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    546,
+    662,
+    660
+   ],
+   "text": "hust. B: Lisa",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    624,
+    592,
+    725
+   ],
+   "text": "Berselia",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    699,
+    675,
+    837
+   ],
+   "text": "lefwer ej med man",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    767,
+    627,
+    868
+   ],
+   "text": "1 dr",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    460,
+    854,
+    685,
+    956
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    949,
+    684,
+    1116
+   ],
+   "text": "Kong. Secret:",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    1074,
+    689,
+    1184
+   ],
+   "text": "Derlöf Heike",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1146,
+    691,
+    1255
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.912
+  }
+ ]
+}

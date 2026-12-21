@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0289_t1.jpg",
+ "width": 836,
+ "height": 894,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    377,
+    584,
+    461
+   ],
+   "text": "N. 738. Transport.",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    391,
+    295,
+    461
+   ],
+   "text": "N. 738.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    85,
+    459,
+    536,
+    554
+   ],
+   "text": "Lecteuren de",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    29,
+    493,
+    107,
+    613
+   ],
+   "text": "1162",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    524,
+    509,
+    600
+   ],
+   "text": "Cheaux",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    575,
+    556,
+    669
+   ],
+   "text": "1: gulduse",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    638,
+    549,
+    724
+   ],
+   "text": "pigan",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    711,
+    430,
+    787
+   ],
+   "text": "No 739",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    114,
+    723,
+    568,
+    847
+   ],
+   "text": "Kammarskrifn",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    30,
+    817,
+    111,
+    892
+   ],
+   "text": "1163",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    818,
+    554,
+    892
+   ],
+   "text": "i Com: Coll:",
+   "conf": 0.878
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  2,
+  12,
+  14,
+  19,
+  23,
+  25,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Vickuall handl.",
+    "head_name": "And: Friedlesius",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hust.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "uhr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "v: Sara Sta",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Häggren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "studiosus",
+      "name": "Nath:",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gnospelius",
+      "count": 1,
+      "ages": [
+       4,
+       16
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "v: Sara Sta",
+     "Häggren",
+     "Studiosus Nath:",
+     "Gnospelius"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 13,
+   "answer": {
+    "head_title": "Bodgosar",
+    "head_name": "Hultin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 18,
+   "answer": {
+    "head_title": "Af 24 Lärftskräm",
+    "head_name": "Joh: Ph: Reichlin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       20,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 22,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1 g. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 24,
+   "answer": {
+    "head_title": "Bodgösen",
+    "head_name": "Säther",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 30,
+   "answer": {
+    "head_title": "Stutiosus J: A:",
+    "head_name": "J: A: Stutiosus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "fluur",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "lärftskrämmare",
+      "name": "An",
+      "count": 1,
+      "ages": [
+       29,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "fru",
+      "name": "Ad: Fr. Reichlin",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 38,
+   "answer": {
+    "head_title": "Wärderingsman",
+    "head_name": "And: Kihlgren",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       40
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "son",
+      "name": "den Studiosus",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "hålle",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "hust.",
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  14,
+  19,
+  23,
+  25,
+  31
+ ]
+}

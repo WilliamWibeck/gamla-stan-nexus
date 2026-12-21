@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0334_t3.jpg",
+ "width": 877,
+ "height": 906,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    21,
+    734,
+    117
+   ],
+   "text": "Hr wageshytar",
+   "conf": 0.697
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    88,
+    681,
+    228
+   ],
+   "text": "1. år 1/26 häst",
+   "conf": 0.709
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    252,
+    732,
+    433
+   ],
+   "text": "1338 HofPredikn och Kyrko",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    354,
+    718,
+    494
+   ],
+   "text": "herden Svederus",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    455,
+    436,
+    664,
+    546
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    547,
+    649,
+    697
+   ],
+   "text": "Husdreng And",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    626,
+    649,
+    730
+   ],
+   "text": "Wretmarck",
+   "conf": 0.929
+  }
+ ]
+}

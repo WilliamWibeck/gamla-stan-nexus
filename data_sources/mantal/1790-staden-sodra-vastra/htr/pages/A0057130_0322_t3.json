@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0322_t3.jpg",
+ "width": 907,
+ "height": 1040,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    26,
+    682,
+    119
+   ],
+   "text": "N: 717 til 719. & 914. af",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    100,
+    681,
+    198
+   ],
+   "text": "Arméns Pensions",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    164,
+    624,
+    283
+   ],
+   "text": "Cassas Hus.",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    219,
+    650,
+    337
+   ],
+   "text": "arf: hyra Rs: 322.",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    286,
+    648,
+    394
+   ],
+   "text": "18: dubl: fenstl",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    488,
+    368,
+    590,
+    435
+   ],
+   "text": "do",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    368,
+    602,
+    467
+   ],
+   "text": "2 enkl do",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    510,
+    425,
+    593,
+    497
+   ],
+   "text": "do",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    431,
+    595,
+    526
+   ],
+   "text": "4 mindre do",
+   "conf": 0.97
+  }
+ ]
+}

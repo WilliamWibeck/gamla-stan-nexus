@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0209_t1.jpg",
+ "width": 876,
+ "height": 1254,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    332,
+    640,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    418,
+    662,
+    572
+   ],
+   "text": "Svart: Androma",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    551,
+    554,
+    613
+   ],
+   "text": "N. 574.",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    613,
+    654,
+    736
+   ],
+   "text": "Gaungnen änka",
+   "conf": 0.651
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    696,
+    628,
+    789
+   ],
+   "text": "M: El: Norström",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    752,
+    616,
+    858
+   ],
+   "text": "1: gulduse.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    829,
+    600,
+    921
+   ],
+   "text": "årl Hyra",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    891,
+    626,
+    1002
+   ],
+   "text": "RDr 115: 26: 8.",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    969,
+    628,
+    1086
+   ],
+   "text": "23 dub. fanstl.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    1052,
+    560,
+    1138
+   ],
+   "text": "13: nek. do",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1114,
+    547,
+    1198
+   ],
+   "text": "1. mindre do",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    1178,
+    629,
+    1250
+   ],
+   "text": "1: rum med sedan",
+   "conf": 0.982
+  }
+ ]
+}

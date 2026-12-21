@@ -1,0 +1,194 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  3,
+  11,
+  17,
+  20,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "RevisionsCommissari"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "C: M: Werander",
+    "head_name": "C: M: Werander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "S: M: Mathlin",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "modren",
+      "name": "Gr: Lisa Matlin",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. siltl uhr",
+     "Mätarehäst"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 16,
+   "answer": {
+    "head_title": "Pobs Handl:",
+    "head_name": "Joh: Wahlin",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       41
+      ]
+     },
+     {
+      "role": "schrifts hos",
+      "name": "Ulvik N.",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "Hust."
+    ],
+    "rent": "833"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 19,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Rebecka Granqvist",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "Sjöms",
+    "head_name": "Hust:",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lisa Julius",
+      "count": 1,
+      "ages": [
+       55
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Hof Stall dreng",
+    "head_name": "Sven Wåhlgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hos hertig Carl.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Do hos Do Jan Er",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       24,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "Salström",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  17,
+  20,
+  23
+ ]
+}

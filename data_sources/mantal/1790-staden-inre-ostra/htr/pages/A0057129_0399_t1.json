@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0399_t1.jpg",
+ "width": 883,
+ "height": 894,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    371,
+    626,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    414,
+    623,
+    541
+   ],
+   "text": "Wictualii Handl",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    493,
+    605,
+    617
+   ],
+   "text": "Joh: Lidins Hus.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    581,
+    606,
+    694
+   ],
+   "text": "uptagit Indra",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    648,
+    600,
+    754
+   ],
+   "text": "De Dn under N: 135.",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    715,
+    612,
+    817
+   ],
+   "text": "et 136. detta qw.",
+   "conf": 0.815
+  }
+ ]
+}

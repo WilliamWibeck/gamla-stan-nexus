@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0137_t1.jpg",
+ "width": 901,
+ "height": 1134,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    377,
+    657,
+    467
+   ],
+   "text": "Transport",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    427,
+    652,
+    593
+   ],
+   "text": "Fost Controlleur",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    513,
+    639,
+    622
+   ],
+   "text": "Ol: Rulander",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    581,
+    639,
+    664
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    637,
+    644,
+    719
+   ],
+   "text": "Frun",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    693,
+    629,
+    767
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    728,
+    638,
+    847
+   ],
+   "text": "dotr: Lotta Nora",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    791,
+    631,
+    877
+   ],
+   "text": "1 gr åhr",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    852,
+    640,
+    946
+   ],
+   "text": "pigan",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    903,
+    643,
+    1008
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    971,
+    553,
+    1071
+   ],
+   "text": "Meubler.",
+   "conf": 0.908
+  }
+ ]
+}

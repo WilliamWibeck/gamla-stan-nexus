@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0262_t1.jpg",
+ "width": 964,
+ "height": 1331,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    418,
+    640,
+    531
+   ],
+   "text": "Transport",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    62,
+    484,
+    647,
+    643
+   ],
+   "text": "Mats Madria Nora Lisa",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    584,
+    590,
+    689
+   ],
+   "text": "Hallberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    698,
+    629,
+    817
+   ],
+   "text": "Cat: Ord: Cont:s",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    70,
+    787,
+    165,
+    877
+   ],
+   "text": "176",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    788,
+    639,
+    903
+   ],
+   "text": "skrif:n vid Lotts",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    858,
+    633,
+    951
+   ],
+   "text": "Cont: Gustaf",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    924,
+    598,
+    1017
+   ],
+   "text": "Aspling",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    978,
+    632,
+    1068
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    1074,
+    627,
+    1200
+   ],
+   "text": "Afsked: Lieuts",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    1160,
+    645,
+    1259
+   ],
+   "text": "Gristl: Carlbom",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    81,
+    1179,
+    175,
+    1270
+   ],
+   "text": "wop",
+   "conf": 0.56
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    1214,
+    646,
+    1303
+   ],
+   "text": "man skrift hos Lag¬",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    1276,
+    640,
+    1329
+   ],
+   "text": "man Radaholm",
+   "conf": 0.803
+  }
+ ]
+}

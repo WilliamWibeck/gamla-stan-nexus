@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0388_t1.jpg",
+ "width": 896,
+ "height": 1145,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    364,
+    637,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    422,
+    622,
+    538
+   ],
+   "text": "Bokbindaren",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    487,
+    631,
+    615
+   ],
+   "text": "G: A: Anander",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    560,
+    603,
+    671
+   ],
+   "text": "1. gulduhr",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    630,
+    618,
+    772
+   ],
+   "text": "Apban Pet: Asp¬",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    701,
+    577,
+    783
+   ],
+   "text": "lind",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    833,
+    634,
+    953
+   ],
+   "text": "Swarswaren",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    903,
+    644,
+    1005
+   ],
+   "text": "Math: Kihlbom",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    965,
+    628,
+    1048
+   ],
+   "text": "1: silfwuse",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    1017,
+    637,
+    1122
+   ],
+   "text": "Hustru",
+   "conf": 0.723
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    1074,
+    624,
+    1143
+   ],
+   "text": "1 dr",
+   "conf": 0.93
+  }
+ ]
+}

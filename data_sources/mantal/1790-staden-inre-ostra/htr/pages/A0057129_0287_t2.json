@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0287_t2.jpg",
+ "width": 825,
+ "height": 870,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    8,
+    562,
+    75
+   ],
+   "text": "2 rum med si¬",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    37,
+    566,
+    125
+   ],
+   "text": "den Meubl.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    126,
+    103,
+    465,
+    215
+   ],
+   "text": "1: Häst.",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    328,
+    595,
+    489
+   ],
+   "text": "Groshandln",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    128,
+    429,
+    575,
+    559
+   ],
+   "text": "Joh: Er: Schön",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    502,
+    592,
+    584
+   ],
+   "text": "1: guldehr",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    121,
+    548,
+    581,
+    651
+   ],
+   "text": "Cont:s bet: C: J:",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    614,
+    585,
+    705
+   ],
+   "text": "Hallberg",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    667,
+    600,
+    764
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    711,
+    567,
+    835
+   ],
+   "text": "dreng: J: T:",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    798,
+    599,
+    867
+   ],
+   "text": "Bohm",
+   "conf": 0.869
+  }
+ ]
+}

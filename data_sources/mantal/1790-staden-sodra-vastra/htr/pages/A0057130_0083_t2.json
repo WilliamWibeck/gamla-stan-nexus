@@ -1,0 +1,252 @@
+{
+ "image": "A0057130_0083_t2.jpg",
+ "width": 896,
+ "height": 1189,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    121,
+    24,
+    650,
+    169
+   ],
+   "text": "88 Kramhandl. And",
+   "conf": 0.781
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    127,
+    633,
+    210
+   ],
+   "text": "Wendelius",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    180,
+    635,
+    265
+   ],
+   "text": "1. g. uhr.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    236,
+    627,
+    314
+   ],
+   "text": "i Compel: med Kock.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    279,
+    639,
+    370
+   ],
+   "text": "Hust:",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    333,
+    636,
+    417
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    380,
+    626,
+    478
+   ],
+   "text": "2 Fester dottr",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    434,
+    646,
+    528
+   ],
+   "text": "An: Lov: Claren",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    488,
+    614,
+    566
+   ],
+   "text": "1: gd uti",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    524,
+    644,
+    612
+   ],
+   "text": "Joh: Lov: Grundt",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    593,
+    640,
+    705
+   ],
+   "text": "Bodbetjänten",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    651,
+    630,
+    733
+   ],
+   "text": "Nils Melin",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    704,
+    630,
+    773
+   ],
+   "text": "1. Do uhrt",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    734,
+    640,
+    868
+   ],
+   "text": "Kutsken Wenn¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    812,
+    613,
+    901
+   ],
+   "text": "ström",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    871,
+    635,
+    964
+   ],
+   "text": "2 pigor",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    940,
+    638,
+    1034
+   ],
+   "text": "dreng. Magr",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    1003,
+    655,
+    1106
+   ],
+   "text": "1: par wagns häste",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    1069,
+    641,
+    1169
+   ],
+   "text": "1: rum med sedan",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1132,
+    563,
+    1185
+   ],
+   "text": "gardiner.",
+   "conf": 0.866
+  }
+ ]
+}

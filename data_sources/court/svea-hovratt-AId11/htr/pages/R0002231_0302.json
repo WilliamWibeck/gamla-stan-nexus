@@ -1,0 +1,828 @@
+{
+ "image": "R0002231_0302.jpg",
+ "width": 3000,
+ "height": 2404,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    648,
+    65,
+    1007,
+    135
+   ],
+   "text": "Den 5 April",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    131,
+    1360,
+    223
+   ],
+   "text": "de sjelfwa mordet, och om ej tillika",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    186,
+    1356,
+    285
+   ],
+   "text": "någon öfwerlåggning skedt om",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    256,
+    1393,
+    344
+   ],
+   "text": "Revolution? Grefwen swarade:",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    317,
+    1387,
+    396
+   ],
+   "text": "at han icke warit upfinnare af",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    367,
+    1382,
+    463
+   ],
+   "text": "förslaget, och kände ej någon wi¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    428,
+    1351,
+    507
+   ],
+   "text": "dare complott eller öfwerlägg¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    491,
+    1376,
+    576
+   ],
+   "text": "ning om ett eller annat. Deß",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    541,
+    1375,
+    639
+   ],
+   "text": "utom erindrade Grefwen sig en",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    601,
+    1378,
+    687
+   ],
+   "text": "strophe utaf sin skrifteliga be¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    655,
+    1388,
+    750
+   ],
+   "text": "kännelse, nemligen at han an¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    720,
+    1378,
+    802
+   ],
+   "text": "sedt Konungens undandöljan¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    778,
+    1373,
+    858
+   ],
+   "text": "de ensamt wara en tilräckelig",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    832,
+    1367,
+    934
+   ],
+   "text": "signal til det öfriga: När före¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    894,
+    1353,
+    994
+   ],
+   "text": "målet för Enthousiasmen war",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    959,
+    1396,
+    1055
+   ],
+   "text": "borta, skulle den ock förswinna",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1035,
+    1380,
+    1146
+   ],
+   "text": "3o Om ej någon anstalt warit fö¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1099,
+    1385,
+    1200
+   ],
+   "text": "gad til Ankarströms biträde och",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1141,
+    1378,
+    1253
+   ],
+   "text": "förswar, då han skulle skjuta ko¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1224,
+    1382,
+    1317
+   ],
+   "text": "nungen uti Opera-Huset, i gån¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1276,
+    1378,
+    1382
+   ],
+   "text": "gen emellan Konungens grillerade",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1341,
+    1371,
+    1450
+   ],
+   "text": "loger? Grefwen swarade: at den",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1409,
+    1366,
+    1510
+   ],
+   "text": "olycklige Ankarström lärer sjelf",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1475,
+    1376,
+    1571
+   ],
+   "text": "erkänna, det han wid berörde til¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1541,
+    1345,
+    1638
+   ],
+   "text": "fälle drefs af en fanatisk yra,",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1613,
+    1372,
+    1706
+   ],
+   "text": "så at han ej tänkte på sig sjelf,",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1667,
+    1368,
+    1771
+   ],
+   "text": "eller följderne af gerningen; Och",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1745,
+    1387,
+    1846
+   ],
+   "text": "Grefwen hade icke warit med, hvar¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1800,
+    1330,
+    1899
+   ],
+   "text": "ken til hans hjelp eller förswar.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1869,
+    1374,
+    1967
+   ],
+   "text": "4o Om Grefwen ej hade sig bekant",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1127,
+    1922,
+    1273,
+    1967
+   ],
+   "text": "Maxorne",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1927,
+    1382,
+    2016
+   ],
+   "text": "at under det hos Generalen Pech¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1995,
+    1376,
+    2090
+   ],
+   "text": "lin förefallne och af Grefwen uti",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    2067,
+    1383,
+    2176
+   ],
+   "text": "hans skrifteliga bekännelse om¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1997,
+    74,
+    2401,
+    153
+   ],
+   "text": "Den 5 April",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    109,
+    2735,
+    188
+   ],
+   "text": "rörde samtal, angående den tilär¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    189,
+    2744,
+    271
+   ],
+   "text": "nade Revolutionen, någre wiße per¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    241,
+    2727,
+    327
+   ],
+   "text": "soner blifwit namngifne, som uti",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    285,
+    2723,
+    381
+   ],
+   "text": "werkställigheten skulle deltaga?",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    331,
+    2148,
+    428
+   ],
+   "text": "Swarades Nej.",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    392,
+    2731,
+    490
+   ],
+   "text": "Grefwen förestältes på det bewekliga",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    463,
+    2732,
+    563
+   ],
+   "text": "ste, hwad farliga följder af den förrå",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    522,
+    2730,
+    625
+   ],
+   "text": "diste anläggningen ännu woro at",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    585,
+    2735,
+    691
+   ],
+   "text": "befara, om ej alla, som deruti haft",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    642,
+    2696,
+    728
+   ],
+   "text": "del, blefwo uptäckte; at de dolda¬",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    704,
+    2729,
+    793
+   ],
+   "text": "stämplingarne förr eller sednare",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    762,
+    2713,
+    846
+   ],
+   "text": "kunde utbryta samt förorsaka oro",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    819,
+    2722,
+    921
+   ],
+   "text": "och gåsning, ja til och med inbördes",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    888,
+    2747,
+    979
+   ],
+   "text": "krig och blods utgjutelse undersata",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    938,
+    2740,
+    1029
+   ],
+   "text": "re emellan: at så wäl til förekom¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1005,
+    2696,
+    1104
+   ],
+   "text": "mande af dylika olyckor, som til",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1073,
+    2719,
+    1166
+   ],
+   "text": "winnande af egen bilfrids stället",
+   "conf": 0.933
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1140,
+    2721,
+    1241
+   ],
+   "text": "se och samwetslugn, Grefwen",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1213,
+    2713,
+    1305
+   ],
+   "text": "borde utan förbehållsamhet yp¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1274,
+    2727,
+    1360
+   ],
+   "text": "pa alla dem, som uti brottet wa¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1337,
+    2709,
+    1430
+   ],
+   "text": "rit i mer eller mindre mohn del¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1405,
+    2708,
+    1509
+   ],
+   "text": "aktige. Grefwen swarade: at",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1472,
+    2712,
+    1568
+   ],
+   "text": "deße skjäl woro så bindande, at",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1551,
+    2730,
+    1655
+   ],
+   "text": "han wißerligen ej skulle resistera",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1624,
+    2713,
+    1712
+   ],
+   "text": "dem, om han hade sig något me¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1685,
+    2722,
+    1778
+   ],
+   "text": "ra bekant, än hwad han redan",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1753,
+    2691,
+    1857
+   ],
+   "text": "yppat; Men han hade aldrig",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1823,
+    2718,
+    1932
+   ],
+   "text": "hört nämnas någre wißa per¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1890,
+    2710,
+    1999
+   ],
+   "text": "soner, som skulle wara med. Gref¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1964,
+    2684,
+    2051
+   ],
+   "text": "we Ribbing hade endast enkelt",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    2036,
+    2720,
+    2139
+   ],
+   "text": "nämnt, det ÖfwersteLieutenanten",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    2113,
+    2695,
+    2226
+   ],
+   "text": "Liljehorn wore at lita på med",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2822,
+    110,
+    2910,
+    191
+   ],
+   "text": "123",
+   "conf": 0.923
+  }
+ ]
+}

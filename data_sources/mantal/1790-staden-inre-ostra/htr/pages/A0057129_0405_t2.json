@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0405_t2.jpg",
+ "width": 848,
+ "height": 840,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    35,
+    36,
+    580,
+    158
+   ],
+   "text": "15 år Extra Skafferie",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    128,
+    96,
+    565,
+    212
+   ],
+   "text": "Betjenten Joh:",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    105,
+    152,
+    624,
+    290
+   ],
+   "text": "Jacob Maijsner I P: Uhr",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    48,
+    247,
+    661,
+    398
+   ],
+   "text": "1600 Hjelpkärlen i Skaffen",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    353,
+    640,
+    486
+   ],
+   "text": "rät Yxellbom",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    71,
+    459,
+    640,
+    595
+   ],
+   "text": "1601 Tenntwätterskan",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    551,
+    608,
+    665
+   ],
+   "text": "Chr: Brolamb.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    642,
+    252,
+    708
+   ],
+   "text": "6",
+   "conf": 0.586
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    640,
+    459,
+    714
+   ],
+   "text": "3",
+   "conf": 0.701
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    646,
+    650,
+    789
+   ],
+   "text": "Ano 1602 Kopparskererskan",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    736,
+    651,
+    830
+   ],
+   "text": "Cath: Kämpa",
+   "conf": 0.867
+  }
+ ]
+}

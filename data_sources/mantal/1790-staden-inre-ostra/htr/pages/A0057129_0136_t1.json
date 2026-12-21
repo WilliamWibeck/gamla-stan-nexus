@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0136_t1.jpg",
+ "width": 937,
+ "height": 967,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    420,
+    693,
+    513
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    442,
+    685,
+    564
+   ],
+   "text": "Klockaren Joh",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    555,
+    660,
+    661
+   ],
+   "text": "G. Werner",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    614,
+    667,
+    704
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    671,
+    673,
+    771
+   ],
+   "text": "Ajust.",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    739,
+    672,
+    824
+   ],
+   "text": "40. för lön.",
+   "conf": 0.647
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    796,
+    693,
+    862
+   ],
+   "text": "wärken hesta Kidron",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    830,
+    685,
+    909
+   ],
+   "text": "pigan",
+   "conf": 0.8
+  }
+ ]
+}

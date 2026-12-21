@@ -1,0 +1,612 @@
+{
+ "image": "R0002232_0223.jpg",
+ "width": 3000,
+ "height": 2389,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    635,
+    98,
+    1100,
+    200
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    173,
+    1410,
+    282
+   ],
+   "text": "underrättelse om förloppet derstädes",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    245,
+    1389,
+    363
+   ],
+   "text": "hwarest Herr Baron äfwen va¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    339,
+    1349,
+    449
+   ],
+   "text": "rit närwarande, intil deß den å",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    405,
+    1371,
+    520
+   ],
+   "text": "Konungens dyra Person föröfwade",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    485,
+    1298,
+    599
+   ],
+   "text": "mordegärning blifwit fullbordad.",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    560,
+    1358,
+    671
+   ],
+   "text": "Nu emedan det Herr Baron",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    647,
+    1385,
+    756
+   ],
+   "text": "Ehrensvärd således friwilligt",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    718,
+    1406,
+    826
+   ],
+   "text": "känt, genom de öfriga med brotts¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    816,
+    1416,
+    920
+   ],
+   "text": "liges sammanstämmande berättelser",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    898,
+    1375,
+    1010
+   ],
+   "text": "och andre inlupne omständigheter,",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    983,
+    1350,
+    1113
+   ],
+   "text": "är fulleligen styrkt, och Herr",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1071,
+    1382,
+    1199
+   ],
+   "text": "Baron således Lagligen öfver¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1162,
+    1403,
+    1285
+   ],
+   "text": "tygad, at ej allenast hafva wetat",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1247,
+    1369,
+    1362
+   ],
+   "text": "och haft kunskap om det emot",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1335,
+    1363,
+    1451
+   ],
+   "text": "Konungens dyra Person giorde",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1411,
+    1369,
+    1546
+   ],
+   "text": "förrådiska stämplingar, utan ock",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1502,
+    1391,
+    1632
+   ],
+   "text": "at hafwa de samma styrkt och",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1595,
+    1351,
+    1726
+   ],
+   "text": "befrämjat; ty anser jag Herr",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1680,
+    1347,
+    1803
+   ],
+   "text": "Baron Ehrensvärd derigenom",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1763,
+    1358,
+    1890
+   ],
+   "text": "hafva förvärkat ledeligt Stånd,",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1858,
+    1354,
+    1987
+   ],
+   "text": "heder och ära, samt giort sig",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1939,
+    1385,
+    2066
+   ],
+   "text": "skyldig, at undergå det i 2. §.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    2028,
+    1411,
+    2154
+   ],
+   "text": "4. Cap: Missg.s Bln stadgade döds¬",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    2114,
+    1379,
+    2202
+   ],
+   "text": "straff; Äfwen som jag ock påstår,",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1888,
+    109,
+    2344,
+    201
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.912
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    156,
+    2665,
+    278
+   ],
+   "text": "at deß egendom i löst och fast",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    240,
+    2676,
+    337
+   ],
+   "text": "måtte under Kronan indragas.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1762,
+    320,
+    2672,
+    440
+   ],
+   "text": "Efter det Herr Majoren vid Ar¬",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    390,
+    2657,
+    498
+   ],
+   "text": "tilleriet och Riddaren af Kongl: Svärds",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    466,
+    2614,
+    590
+   ],
+   "text": "orden Christopher von Hartmansdorff",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    548,
+    2624,
+    675
+   ],
+   "text": "af de i Konunga mordet delagtiga",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    640,
+    2668,
+    754
+   ],
+   "text": "personer uti deras afgifna berät¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    721,
+    2703,
+    815
+   ],
+   "text": "telser blifvit nämd såsom medvetande",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    789,
+    2664,
+    906
+   ],
+   "text": "och at i deras rådslag och beslut om",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    865,
+    2632,
+    980
+   ],
+   "text": "det, som så wäl förr, som efter",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    958,
+    2677,
+    1062
+   ],
+   "text": "Riksdagen sig tildragit, hafva tagit",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1043,
+    2693,
+    1148
+   ],
+   "text": "del, så har Herr Majoren uti deß",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1105,
+    2643,
+    1226
+   ],
+   "text": "til ÖfwerStåthållare Embetet af¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1179,
+    2671,
+    1303
+   ],
+   "text": "lämnade skrifteliga bekännelse er¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1279,
+    2704,
+    1391
+   ],
+   "text": "känt sin brottslighet, men seder¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    1362,
+    2697,
+    1479
+   ],
+   "text": "mera inför Eder Excellence och Hög¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1451,
+    2715,
+    1586
+   ],
+   "text": "lofl. Kongl. HofRätten ej allenast",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1543,
+    2664,
+    1647
+   ],
+   "text": "den 4. i denne månad, utan ock",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1630,
+    2641,
+    1748
+   ],
+   "text": "wid det den 14. dennes med",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1706,
+    2667,
+    1853
+   ],
+   "text": "honom anstälte munteliga för¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1800,
+    2670,
+    1943
+   ],
+   "text": "hör denna sin berättelse til",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1891,
+    2261,
+    2033
+   ],
+   "text": "någon del ändrat.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1768,
+    1954,
+    2730,
+    2101
+   ],
+   "text": "Af att detta är likwäl at",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    2043,
+    2716,
+    2158
+   ],
+   "text": "finna, det Herr Majoren erkänt",
+   "conf": 0.995
+  }
+ ]
+}

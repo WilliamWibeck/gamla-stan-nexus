@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0311_t2.jpg",
+ "width": 889,
+ "height": 1145,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    32,
+    640,
+    153
+   ],
+   "text": "Hof Stalldreng",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    124,
+    631,
+    218
+   ],
+   "text": "Joh: Tegenborg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    187,
+    621,
+    273
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    232,
+    638,
+    334
+   ],
+   "text": "Hust.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    312,
+    632,
+    394
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    436,
+    359,
+    610,
+    445
+   ],
+   "text": "son",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    413,
+    638,
+    538
+   ],
+   "text": "håller krog",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    474,
+    595,
+    587
+   ],
+   "text": "No 531.",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    651,
+    641,
+    763
+   ],
+   "text": "Professoren wid",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    722,
+    633,
+    818
+   ],
+   "text": "Mål. Academ:",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    788,
+    526,
+    871
+   ],
+   "text": "L: Pasch",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    841,
+    627,
+    932
+   ],
+   "text": "1 gd use",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    881,
+    630,
+    1014
+   ],
+   "text": "Systren Ulr: Fr.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    948,
+    582,
+    1028
+   ],
+   "text": "Pasch¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    1017,
+    626,
+    1099
+   ],
+   "text": "1 gs uhr",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    1058,
+    636,
+    1143
+   ],
+   "text": "do Hedv. Lova",
+   "conf": 0.848
+  }
+ ]
+}

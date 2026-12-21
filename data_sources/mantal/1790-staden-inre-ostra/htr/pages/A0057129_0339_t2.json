@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0339_t2.jpg",
+ "width": 878,
+ "height": 1179,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    12,
+    636,
+    134
+   ],
+   "text": "Besökare Hust",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    87,
+    633,
+    182
+   ],
+   "text": "Br: Stronsberg",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    163,
+    630,
+    264
+   ],
+   "text": "lefver ej med man.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    311,
+    625,
+    451
+   ],
+   "text": "Fabriq Änke",
+   "conf": 0.744
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    405,
+    614,
+    513
+   ],
+   "text": "Paulis hus",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    471,
+    638,
+    611
+   ],
+   "text": "årl: Hyra Rs: 350.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    530,
+    646,
+    661
+   ],
+   "text": "30: dubl: fenstl",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    665,
+    520,
+    744
+   ],
+   "text": "N: 847.",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    713,
+    652,
+    841
+   ],
+   "text": "Läderhandlarn",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    788,
+    627,
+    892
+   ],
+   "text": "Ank: N: Bjur",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    846,
+    646,
+    970
+   ],
+   "text": "Jungfru An: Gr:",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    912,
+    618,
+    990
+   ],
+   "text": "Malm",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    957,
+    646,
+    1084
+   ],
+   "text": "håller Castiljus",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1045,
+    565,
+    1110
+   ],
+   "text": "näring.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    1086,
+    648,
+    1162
+   ],
+   "text": "2 pigor",
+   "conf": 0.937
+  }
+ ]
+}

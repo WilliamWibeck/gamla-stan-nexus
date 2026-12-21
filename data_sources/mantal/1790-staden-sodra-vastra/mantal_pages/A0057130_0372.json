@@ -1,0 +1,155 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  10,
+  14,
+  21,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Commissarien",
+    "head_name": "Ol: Lindfors",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Uls Tiverman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "Kutsken",
+    "head_name": "Joh: Wenberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Pet",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 20,
+   "answer": {
+    "head_title": "Skomaksgafs",
+    "head_name": "Lov: Ja: britius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "man bärer vara hös"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 30,
+   "answer": {
+    "head_title": "Gallandska ministern",
+    "head_name": "Carl, och Kongl: Lif Drab: N. Malmenfeldt",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Joen Hed Anders",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigor",
+      "name": null,
+      "count": 8,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 33,
+   "answer": {
+    "head_title": "Laqväyen",
+    "head_name": "Jan Medlund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Madelle Hagman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  14,
+  21,
+  31
+ ]
+}

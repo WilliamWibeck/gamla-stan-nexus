@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0360_t3.jpg",
+ "width": 909,
+ "height": 952,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    1,
+    599,
+    65
+   ],
+   "text": "datr: St: Catha",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    45,
+    632,
+    150
+   ],
+   "text": "årl. Hyra R: 166: 32.",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    116,
+    640,
+    219
+   ],
+   "text": "19: dubl. fenstl.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    169,
+    628,
+    285
+   ],
+   "text": "Syster dottr Wilhn",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    226,
+    668,
+    314
+   ],
+   "text": "Bouchman",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    275,
+    665,
+    376
+   ],
+   "text": "Gesäl: Insulandes",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    334,
+    661,
+    433
+   ],
+   "text": "dr. ung. Bergström",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    404,
+    609,
+    488
+   ],
+   "text": "2 pigor",
+   "conf": 0.951
+  }
+ ]
+}

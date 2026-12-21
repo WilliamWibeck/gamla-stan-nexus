@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0256_t3.jpg",
+ "width": 921,
+ "height": 1166,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    30,
+    672,
+    158
+   ],
+   "text": "HofMundskjänk",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    109,
+    662,
+    205
+   ],
+   "text": "J: M: Sundvall",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    168,
+    532,
+    213
+   ],
+   "text": "utan här",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    170,
+    677,
+    289
+   ],
+   "text": "Jungfru Lotta",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    234,
+    651,
+    363
+   ],
+   "text": "Cath: Ticke",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    303,
+    654,
+    406
+   ],
+   "text": "pigan",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    418,
+    653,
+    560
+   ],
+   "text": "Ext: Myntarb:",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    511,
+    677,
+    628
+   ],
+   "text": "Ol: Lundvall",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    574,
+    644,
+    693
+   ],
+   "text": "hust",
+   "conf": 0.693
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    538,
+    644,
+    629,
+    726
+   ],
+   "text": "de",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    646,
+    629,
+    726
+   ],
+   "text": "1 do",
+   "conf": 0.866
+  }
+ ]
+}

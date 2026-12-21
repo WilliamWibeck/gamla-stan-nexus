@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0316_t2.jpg",
+ "width": 896,
+ "height": 1265,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    1,
+    628,
+    87
+   ],
+   "text": "3: Aprisal: Esaias",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    36,
+    638,
+    126
+   ],
+   "text": "Sylvest",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    96,
+    643,
+    170
+   ],
+   "text": "And: Lindqvin",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    152,
+    629,
+    223
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    206,
+    631,
+    284
+   ],
+   "text": "Mart: Arell",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    256,
+    629,
+    333
+   ],
+   "text": "1: Sr åhr",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    294,
+    643,
+    405
+   ],
+   "text": "3: Gosar And: Per:",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    370,
+    651,
+    441
+   ],
+   "text": "Zachaum",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    425,
+    639,
+    503
+   ],
+   "text": "Ol: Fanst",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    483,
+    655,
+    556
+   ],
+   "text": "M L Breiskom",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    541,
+    634,
+    647
+   ],
+   "text": "drängen Lars",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    606,
+    642,
+    681
+   ],
+   "text": "Johansson",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    665,
+    650,
+    747
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  }
+ ]
+}

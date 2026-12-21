@@ -1,0 +1,744 @@
+{
+ "image": "R0002232_0399.jpg",
+ "width": 3000,
+ "height": 2427,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    707,
+    116,
+    1071,
+    212
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    211,
+    1384,
+    322
+   ],
+   "text": "öfwerläggning skedt om det som",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    279,
+    1358,
+    379
+   ],
+   "text": "efter Konungens död borde wid¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    355,
+    1364,
+    448
+   ],
+   "text": "tagas, hwarwid fråga warit om",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    416,
+    1353,
+    528
+   ],
+   "text": "kund görelse, Conseilles formeran¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    492,
+    1382,
+    598
+   ],
+   "text": "de, hwartil Herr General Majoren",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    565,
+    1342,
+    660
+   ],
+   "text": "sjelf äfwen blifwit föreslagen",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    625,
+    1337,
+    712
+   ],
+   "text": "och andra til en Regement",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    687,
+    1316,
+    789
+   ],
+   "text": "förändring nödige anstalter:",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    745,
+    1374,
+    852
+   ],
+   "text": "af hvilket alt, med det nära, som",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    818,
+    1372,
+    927
+   ],
+   "text": "hos Herr Guneral Majoren förelu¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    886,
+    1347,
+    989
+   ],
+   "text": "pit Öfwerste Lieutenanten trodt",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    948,
+    1357,
+    1060
+   ],
+   "text": "sig på dess samwete kunna slu¬",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1018,
+    1326,
+    1122
+   ],
+   "text": "ta, at Herr General Majoren",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1080,
+    1361,
+    1192
+   ],
+   "text": "Pehlin alstrat den första olyckti¬",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1158,
+    1347,
+    1265
+   ],
+   "text": "ga idéen om en påtänkt Rege¬",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1230,
+    1021,
+    1341
+   ],
+   "text": "ments förändring.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    1281,
+    1335,
+    1401
+   ],
+   "text": "Herr General Majoren Pechlin,",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1354,
+    1360,
+    1465
+   ],
+   "text": "som bestridt förenämnde berät¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1433,
+    1335,
+    1537
+   ],
+   "text": "telse, och deraf endast ärkänt",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1497,
+    1347,
+    1608
+   ],
+   "text": "at Herr General Majoren någon",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1567,
+    1353,
+    1678
+   ],
+   "text": "gång yttrat sig, at Öfwersten",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1644,
+    1338,
+    1757
+   ],
+   "text": "Baron Gyllengranat icke wille",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1714,
+    1344,
+    1824
+   ],
+   "text": "hälsa på honom, har dock tilli¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1783,
+    1343,
+    1897
+   ],
+   "text": "ka måst widgå, at samtal och",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1858,
+    1365,
+    1962
+   ],
+   "text": "öfwerläggningar om politiska",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1930,
+    1371,
+    2022
+   ],
+   "text": "ärender i allmänhet emellan",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1999,
+    1355,
+    2098
+   ],
+   "text": "Herr General Majoren och Öfwer¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    2069,
+    1360,
+    2186
+   ],
+   "text": "ste Lieutenanten förefallit, samt",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1130,
+    2156,
+    1251,
+    2228
+   ],
+   "text": "icke",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1961,
+    111,
+    2331,
+    214
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    171,
+    2669,
+    288
+   ],
+   "text": "icke kunnat bestrida den san¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    259,
+    2658,
+    371
+   ],
+   "text": "ning, at Lilljeborn på de af",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    330,
+    2681,
+    441
+   ],
+   "text": "honom nämnde tider Herr Gun¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    393,
+    2313,
+    498
+   ],
+   "text": "ral Majoren besökt.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1744,
+    469,
+    2674,
+    551
+   ],
+   "text": "Af Lieutenanten Baron Ehren¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    540,
+    2660,
+    633
+   ],
+   "text": "svärde bekännelse finnes, at",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    603,
+    2644,
+    714
+   ],
+   "text": "Grefwe Ribbing berättat för",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    669,
+    2691,
+    779
+   ],
+   "text": "Ehrensvärd, det Herr General Ma¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    744,
+    2679,
+    844
+   ],
+   "text": "joren Pechlin hade sig den emot",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    808,
+    2659,
+    899
+   ],
+   "text": "Konungens dyra Person gjorde",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    878,
+    2680,
+    976
+   ],
+   "text": "anläggning bekant, hwaraf, så",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    942,
+    2670,
+    1044
+   ],
+   "text": "som förut är omnämt, tydeli¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1013,
+    2689,
+    1108
+   ],
+   "text": "gen synes at Grefwe Ribbing icke",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1068,
+    2681,
+    1180
+   ],
+   "text": "kunnat efteråt, såsom Herr Ge¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    1151,
+    2657,
+    1252
+   ],
+   "text": "neral Majoren påstått updickt.",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1221,
+    2704,
+    1322
+   ],
+   "text": "sådant; Och har Baron Ehrensvärd,",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1286,
+    2702,
+    1394
+   ],
+   "text": "som sjelf är lånt sig hafva i det¬",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1360,
+    2697,
+    1453
+   ],
+   "text": "ta mål brottslig, den olyckliga",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1421,
+    2682,
+    1528
+   ],
+   "text": "fredagen spisat til middag hos",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1493,
+    2658,
+    1597
+   ],
+   "text": "Herr General Majoren, som då",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1562,
+    2649,
+    1670
+   ],
+   "text": "frågat honom, om han skulle",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1642,
+    2633,
+    1735
+   ],
+   "text": "gå på Masqueraden den afton.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1700,
+    1691,
+    2649,
+    1795
+   ],
+   "text": "Herr Cancellie Rådet Jacob von",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1766,
+    2663,
+    1863
+   ],
+   "text": "Engeströms berättelse innehåller;",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1823,
+    2673,
+    1926
+   ],
+   "text": "i det som Herr General Majoren",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1880,
+    2709,
+    1960
+   ],
+   "text": "Pahlin angår: at Cancellie Radet",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1954,
+    2693,
+    2043
+   ],
+   "text": "den 16 sidstl Martii efter slutad mid¬",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    2013,
+    2640,
+    2114
+   ],
+   "text": "dags måltid uti Herr General",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    2069,
+    2687,
+    2191
+   ],
+   "text": "Majoren Pahlins sängkammare",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2493,
+    2158,
+    2592,
+    2233
+   ],
+   "text": "och",
+   "conf": 0.999
+  }
+ ]
+}

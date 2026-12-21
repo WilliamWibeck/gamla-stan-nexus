@@ -1,0 +1,176 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  5,
+  11,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Sm",
+    "head_name": "J: G: Wexell",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 8,
+   "answer": {
+    "head_title": "Magazis",
+    "head_name": "Sigrid Kempe",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 25,
+   "answer": {
+    "head_title": "Afl: Tracteur:",
+    "head_name": "Stenbergs Barns",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Säström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Kr",
+      "count": 2,
+      "ages": [
+       5,
+       11,
+       14,
+       1
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "B: Cath",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gossen",
+      "name": "Pet:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "8: dublfattl",
+     "3: mkla do",
+     "3: mindre do",
+     "10 Skoflick. Er:"
+    ],
+    "rent": "Rsdr 52: 37. 4."
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "Afsked: HofLaquäyen",
+    "head_name": "Erstenius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 32,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Lov:",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  11,
+  26,
+  30
+ ]
+}

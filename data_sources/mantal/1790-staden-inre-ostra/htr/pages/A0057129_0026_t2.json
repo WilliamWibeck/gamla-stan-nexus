@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0026_t2.jpg",
+ "width": 891,
+ "height": 1011,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    50,
+    611,
+    73
+   ],
+   "text": "Stockholms Christian",
+   "conf": 0.593
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    50,
+    620,
+    140
+   ],
+   "text": "lynstl",
+   "conf": 0.731
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    113,
+    628,
+    224
+   ],
+   "text": "2: Gestel: Alexand:",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    178,
+    624,
+    259
+   ],
+   "text": "Björckström",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    238,
+    617,
+    303
+   ],
+   "text": "1. silf. åhr",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    284,
+    628,
+    361
+   ],
+   "text": "Carl Björcklund",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    338,
+    617,
+    421
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    397,
+    631,
+    517
+   ],
+   "text": "2 Gebar Carl",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    468,
+    620,
+    551
+   ],
+   "text": "Wickström",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    522,
+    620,
+    601
+   ],
+   "text": "S: silf uhr",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    580,
+    631,
+    666
+   ],
+   "text": "And: Wennerberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    648,
+    626,
+    727
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    828,
+    634,
+    944
+   ],
+   "text": "Afskedade Capi¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    899,
+    624,
+    1009
+   ],
+   "text": "N: H: Schytte",
+   "conf": 0.994
+  }
+ ]
+}

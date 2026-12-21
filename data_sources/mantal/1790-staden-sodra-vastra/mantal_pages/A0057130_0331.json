@@ -1,0 +1,164 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  2,
+  12,
+  21,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "Carl. Fr. Breitfeldt.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Apphel: Conr. Björck",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "And: Barck",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Ma",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "ljust.",
+     "2 do",
+     "2 grß Wm Redfeldts",
+     "arck"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 20,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Ma Brunoff",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Handes Bokhål",
+     "Hust: An: C:",
+     "Nordeman i",
+     "lefwer ej med man"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 32,
+   "answer": {
+    "head_title": "AdvocatFiscal",
+    "head_name": "i Am: Coll: J: E: Skoge",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Pet: Moberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: g. up.",
+     "1: men med sidan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 37,
+   "answer": {
+    "head_title": "Bokbindaren",
+    "head_name": "J: A: Brusen",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  21,
+  33
+ ]
+}

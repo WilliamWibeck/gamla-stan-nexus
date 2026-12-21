@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0057_t2.jpg",
+ "width": 860,
+ "height": 928,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    4,
+    618,
+    86
+   ],
+   "text": "2 Cont: bet: Gust:",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    56,
+    593,
+    150
+   ],
+   "text": "G: Spolander",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    101,
+    583,
+    172
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    147,
+    666,
+    245
+   ],
+   "text": "C: G: Ekholm",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    196,
+    631,
+    276
+   ],
+   "text": "1: silfpuhr",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    249,
+    636,
+    340
+   ],
+   "text": "1: par wagns Hustru",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    312,
+    609,
+    427
+   ],
+   "text": "Laquaijen Don:",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    373,
+    597,
+    456
+   ],
+   "text": "Setterberg",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    428,
+    624,
+    503
+   ],
+   "text": "1 do uhr.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    456,
+    617,
+    561
+   ],
+   "text": "Kutskan Jon:",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    536,
+    551,
+    605
+   ],
+   "text": "Wedin",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    574,
+    639,
+    654
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    617,
+    643,
+    745
+   ],
+   "text": "Jungfru Cath¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    702,
+    596,
+    781
+   ],
+   "text": "Dahl",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    766,
+    640,
+    860
+   ],
+   "text": "2 pigor 5",
+   "conf": 0.88
+  }
+ ]
+}

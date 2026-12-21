@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0275_t1.jpg",
+ "width": 906,
+ "height": 872,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    95,
+    654,
+    183
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    127,
+    623,
+    292
+   ],
+   "text": "Kryddkrämn",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    237,
+    607,
+    332
+   ],
+   "text": "J: Tillman.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    289,
+    635,
+    368
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    346,
+    641,
+    445
+   ],
+   "text": "Hust.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    405,
+    646,
+    479
+   ],
+   "text": "1: gulduset",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    437,
+    637,
+    560
+   ],
+   "text": "BesterB: M: C:",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    511,
+    639,
+    584
+   ],
+   "text": "Lundell",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    563,
+    650,
+    674
+   ],
+   "text": "2: Bodgosten Carl",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    634,
+    650,
+    727
+   ],
+   "text": "Fr: Plomqvist",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    703,
+    645,
+    801
+   ],
+   "text": "Pgt: Lönqvist",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    763,
+    653,
+    832
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  }
+ ]
+}

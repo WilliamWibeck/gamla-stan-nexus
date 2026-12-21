@@ -1,0 +1,960 @@
+{
+ "image": "R0002232_0126.jpg",
+ "width": 3000,
+ "height": 2419,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    560,
+    36,
+    918,
+    123
+   ],
+   "text": "den 20. April",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    71,
+    1389,
+    184
+   ],
+   "text": "at Ankarström ej skall hafwa besökt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    145,
+    1365,
+    248
+   ],
+   "text": "honom sedan det innewarande",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    216,
+    1405,
+    297
+   ],
+   "text": "år blifwit slädföre, och at således",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    253,
+    1413,
+    359
+   ],
+   "text": "wittnets berättelse, det Ankarström",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    321,
+    1407,
+    416
+   ],
+   "text": "warit hos Nordell nyligen inman",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    384,
+    1393,
+    481
+   ],
+   "text": "den olyckeliga Masqueraden, ej woro",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    438,
+    1423,
+    569
+   ],
+   "text": "grundad; hwartill wittnet swarade",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    507,
+    1424,
+    638
+   ],
+   "text": "at hon desto säkrare kunde inty¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    577,
+    1394,
+    700
+   ],
+   "text": "ga, at Nordell haft besök af Ankar¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    631,
+    1400,
+    758
+   ],
+   "text": "ström, efter det slädföre inträffat,",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    693,
+    1397,
+    807
+   ],
+   "text": "som wittnet togo på sin Ed, at hon",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    763,
+    1393,
+    888
+   ],
+   "text": "sett Ankarström hos Nordell, flere",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    811,
+    1369,
+    956
+   ],
+   "text": "gånger efter sist öfwerståndne",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    873,
+    1405,
+    1010
+   ],
+   "text": "Riksdag, men, huruwida Ankarström",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    941,
+    1369,
+    1050
+   ],
+   "text": "warit där antingen Onsdagen",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1013,
+    1364,
+    1128
+   ],
+   "text": "Torsdagen eller Fredagen näst",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1070,
+    1390,
+    1202
+   ],
+   "text": "förr än Högsthalig Hans Kong. Maji",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1134,
+    1371,
+    1265
+   ],
+   "text": "blef skjuten, kunde wittnet icke",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1192,
+    1399,
+    1302
+   ],
+   "text": "minnas. Tilläggandes sluteliga",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1254,
+    1396,
+    1370
+   ],
+   "text": "wittnet, at Nordell hemkommit",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1318,
+    1347,
+    1448
+   ],
+   "text": "ifrån förrättade HäradsTing",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    1379,
+    1380,
+    1497
+   ],
+   "text": "natten emot ofwannämde Ons¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1443,
+    1347,
+    1566
+   ],
+   "text": "dag, och at efter hwad Nordell",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1503,
+    1366,
+    1634
+   ],
+   "text": "äfwen upgaf drängarne från",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1572,
+    1385,
+    1686
+   ],
+   "text": "hans gård på Landet berörde dag",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1638,
+    1335,
+    1757
+   ],
+   "text": "samt Torsdagen och Fredagen",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    1712,
+    1332,
+    1814
+   ],
+   "text": "warit i Staden, med hwilka",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1783,
+    1416,
+    1874
+   ],
+   "text": "Nordell då uti åtskillige hushålls.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    1834,
+    1130,
+    1941
+   ],
+   "text": "ärender haft utsyßla.",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1881,
+    1383,
+    1988
+   ],
+   "text": "wittnet afträdde, och Häradshöfdingen",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1952,
+    1223,
+    2054
+   ],
+   "text": "Nordell återfördes uti Arresten.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    2012,
+    1349,
+    2121
+   ],
+   "text": "Actor Borgmästaren Fagerström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    2088,
+    1358,
+    2186
+   ],
+   "text": "anmälte härefter, at han utaf de",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    2147,
+    1369,
+    2253
+   ],
+   "text": "hos ÖfwerStåthållare Ämbetet håll¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    2207,
+    1373,
+    2320
+   ],
+   "text": "ne Protocoller jämwäl inhämtat",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    45,
+    2033,
+    247,
+    2116
+   ],
+   "text": "Alegren.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    32,
+    2110,
+    255,
+    2211
+   ],
+   "text": "Enhörning.",
+   "conf": 0.914
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1892,
+    41,
+    2287,
+    105
+   ],
+   "text": "Den 20. April",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1592,
+    47,
+    2125,
+    153
+   ],
+   "text": "at Rådmännen",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2081,
+    80,
+    2272,
+    127
+   ],
+   "text": "här i Staden",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2125,
+    82,
+    2657,
+    164
+   ],
+   "text": "Johan Alegren och",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    131,
+    2720,
+    224
+   ],
+   "text": "Cancelisten och vice Notarien wid Rådstuld",
+   "conf": 0.915
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1596,
+    191,
+    2710,
+    276
+   ],
+   "text": "Rätten här i Staden Gerhard Fredric En¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1599,
+    245,
+    2699,
+    341
+   ],
+   "text": "hörning äfwen blifwit häcktade",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1596,
+    301,
+    2719,
+    408
+   ],
+   "text": "såsom de där skola haft weder¬",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    359,
+    2696,
+    462
+   ],
+   "text": "tenhet om den å Högtsalige hans",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    417,
+    2683,
+    521
+   ],
+   "text": "Kong. Majts höga Person föröf¬",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1595,
+    481,
+    2734,
+    584
+   ],
+   "text": "wade grufweliga wåldsgjerning,",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1594,
+    537,
+    2712,
+    656
+   ],
+   "text": "Och anhöll Borgmästaren derföre",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1596,
+    605,
+    2758,
+    714
+   ],
+   "text": "at Alegren och Enhörning kunde hwar",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1606,
+    676,
+    2699,
+    790
+   ],
+   "text": "för sig förekallas, för at deras",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1597,
+    725,
+    2709,
+    844
+   ],
+   "text": "berättelser härom afgifwa, och",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1592,
+    784,
+    2743,
+    895
+   ],
+   "text": "öfwer hwad emot dem förekommit",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1600,
+    854,
+    2383,
+    986
+   ],
+   "text": "höras och sig förklarat.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1704,
+    908,
+    2714,
+    1036
+   ],
+   "text": "I anledning deraf, fogade Kong. Hof¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    996,
+    2652,
+    1090
+   ],
+   "text": "Rätten anstalt om Rådmannen",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1592,
+    1063,
+    2718,
+    1163
+   ],
+   "text": "Alegrens och Cancellisten Eric Örnings up¬",
+   "conf": 0.921
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1596,
+    1134,
+    2706,
+    1230
+   ],
+   "text": "hämtande, och företog sig emedlertid",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1592,
+    1185,
+    2697,
+    1286
+   ],
+   "text": "at upläsa de, angående dem, hos Öf¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1597,
+    1248,
+    2665,
+    1349
+   ],
+   "text": "werStåthållare Ämbetet hålli",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1597,
+    1311,
+    2703,
+    1423
+   ],
+   "text": "och af Borgmästaren Fagerström",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1601,
+    1361,
+    2704,
+    1465
+   ],
+   "text": "nu inlämnade Protocoller för den",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1589,
+    1444,
+    2715,
+    1547
+   ],
+   "text": "21, 22, 26 och 30. sistl. Martii samt den 4,",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1599,
+    1495,
+    2714,
+    1611
+   ],
+   "text": "9, 16, 18. och 19. i denne månad; hwar",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1594,
+    1570,
+    2713,
+    1689
+   ],
+   "text": "på, efter slutad läsning af desse Pro¬",
+   "conf": 0.883
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1588,
+    1616,
+    2694,
+    1731
+   ],
+   "text": "tocoller Cancellisten inhörning blef af",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1588,
+    1671,
+    2721,
+    1802
+   ],
+   "text": "Befälhafwande officeraren instäld,",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1592,
+    1741,
+    2725,
+    1872
+   ],
+   "text": "då behörning om ändamålet af",
+   "conf": 0.91
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1889,
+    1760,
+    2032,
+    1807
+   ],
+   "text": "samt",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1594,
+    1796,
+    2737,
+    1941
+   ],
+   "text": "hans förekallande blef underrät¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1587,
+    1864,
+    2736,
+    1983
+   ],
+   "text": "tad och tillsagd, at angående hwad",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1585,
+    1931,
+    2708,
+    2074
+   ],
+   "text": "honom i detta mål sjelf rörde och",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1594,
+    2000,
+    2700,
+    2131
+   ],
+   "text": "han eljest kunde hafwa sta bekänt,",
+   "conf": 0.923
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1585,
+    2058,
+    2701,
+    2178
+   ],
+   "text": "afgifven en sanfärdig berättelse",
+   "conf": 0.905
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1586,
+    2123,
+    2684,
+    2230
+   ],
+   "text": "och förmälte Enhörning, at enär han",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1588,
+    2178,
+    2688,
+    2295
+   ],
+   "text": "Hr emellan 7. och 8. om aftonen den",
+   "conf": 0.919
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1606,
+    2254,
+    2718,
+    2369
+   ],
+   "text": "16. nästlidne Martii, då följande",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2729,
+    1530,
+    2934,
+    1654
+   ],
+   "text": "Enhörning",
+   "conf": 0.988
+  }
+ ]
+}

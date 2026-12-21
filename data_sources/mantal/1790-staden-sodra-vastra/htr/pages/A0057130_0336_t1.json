@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0336_t1.jpg",
+ "width": 896,
+ "height": 1278,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    345,
+    644,
+    457
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    423,
+    639,
+    543
+   ],
+   "text": "Groshandl:",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    503,
+    633,
+    594
+   ],
+   "text": "Joh: Fr: Julius",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    563,
+    628,
+    642
+   ],
+   "text": "1: gd uti",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    613,
+    633,
+    702
+   ],
+   "text": "Hust.",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    666,
+    639,
+    740
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    715,
+    636,
+    820
+   ],
+   "text": "i Comp: med Pemeresche",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    788,
+    626,
+    900
+   ],
+   "text": "2 pigor 1",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    867,
+    625,
+    949
+   ],
+   "text": "1: rum med sedan",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    930,
+    553,
+    1007
+   ],
+   "text": "Meubler.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    115,
+    1048,
+    637,
+    1198
+   ],
+   "text": "29 Madsm A: M:",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    1141,
+    637,
+    1229
+   ],
+   "text": "Hægerberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    1183,
+    622,
+    1276
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.832
+  }
+ ]
+}

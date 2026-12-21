@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0094_t2.jpg",
+ "width": 911,
+ "height": 958,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    24,
+    663,
+    194
+   ],
+   "text": "Kammartjen",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    137,
+    672,
+    261
+   ],
+   "text": "Hust. Märta",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    196,
+    606,
+    295
+   ],
+   "text": "Bergle",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    258,
+    577,
+    347
+   ],
+   "text": "man egend",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    303,
+    643,
+    370
+   ],
+   "text": "son",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    347,
+    647,
+    455
+   ],
+   "text": "pigan",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    434,
+    662,
+    572
+   ],
+   "text": "Skredd: Gehul.",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    534,
+    701,
+    635
+   ],
+   "text": "Pet: Fagergren",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    607,
+    574,
+    697
+   ],
+   "text": "sing No 201.",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    632,
+    679,
+    752
+   ],
+   "text": "Hust",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    507,
+    691,
+    677,
+    792
+   ],
+   "text": "son",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    790,
+    658,
+    930
+   ],
+   "text": "Do firig N: 202: D:",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    725,
+    864,
+    785,
+    933
+   ],
+   "text": "25",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    864,
+    694,
+    952
+   ],
+   "text": "Rudin",
+   "conf": 0.985
+  }
+ ]
+}

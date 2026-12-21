@@ -1,0 +1,153 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  8,
+  12,
+  17,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Kong. Secret:",
+    "head_name": "Detlof Heike",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Contunium",
+      "name": "Per Larsson",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 16,
+   "answer": {
+    "head_title": "Wacktmäst. i",
+    "head_name": "Just: Revis:, Jon",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "121."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "Änke fru Major",
+    "head_name": "Wrangell",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "frittig",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "122."
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 29,
+   "answer": {
+    "head_title": "Kramhandln",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ulr. Ström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  8,
+  12,
+  17,
+  24
+ ]
+}

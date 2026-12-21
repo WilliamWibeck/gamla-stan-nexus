@@ -1,0 +1,60 @@
+{
+ "image": "A0057129_0425_t1.jpg",
+ "width": 908,
+ "height": 881,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    372,
+    685,
+    465
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    492,
+    839,
+    685
+   ],
+   "text": "Östra Aurs h",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    656,
+    803,
+    815
+   ],
+   "text": "Kong. Pulldirection",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    754,
+    839,
+    879
+   ],
+   "text": "Groshandlaren Dahlr",
+   "conf": 0.971
+  }
+ ]
+}

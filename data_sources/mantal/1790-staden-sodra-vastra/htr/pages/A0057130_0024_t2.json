@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0024_t2.jpg",
+ "width": 939,
+ "height": 1154,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    11,
+    656,
+    119
+   ],
+   "text": "V: HofConsistor:",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    85,
+    638,
+    179
+   ],
+   "text": "Notarien No",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    154,
+    654,
+    227
+   ],
+   "text": "Flodin",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    205,
+    646,
+    281
+   ],
+   "text": "1 do åhr",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    258,
+    656,
+    333
+   ],
+   "text": "vicanmar uti Stor¬",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    309,
+    670,
+    419
+   ],
+   "text": "Rycken 60: Rss lön.",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    452,
+    663,
+    558
+   ],
+   "text": "Exl: Cancell:",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    520,
+    650,
+    609
+   ],
+   "text": "i Kron: Coll:",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    592,
+    672,
+    685
+   ],
+   "text": "J: T: Wennergren",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    653,
+    655,
+    759
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    784,
+    636,
+    854
+   ],
+   "text": "N: 54 til 56.",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    824,
+    617,
+    968
+   ],
+   "text": "Hofskaffare",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    913,
+    669,
+    1007
+   ],
+   "text": "Änk. S: Cath:",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    981,
+    659,
+    1071
+   ],
+   "text": "Hymarck",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    1041,
+    384,
+    1151
+   ],
+   "text": "3 dr",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1101,
+    500,
+    1152
+   ],
+   "text": "Sara",
+   "conf": 0.953
+  }
+ ]
+}

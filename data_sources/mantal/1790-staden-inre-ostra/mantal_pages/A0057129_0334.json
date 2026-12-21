@@ -1,0 +1,251 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  2,
+  16,
+  20,
+  24,
+  27,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 15,
+   "answer": {
+    "head_title": "Com: Rådet, Direct:",
+    "head_name": "Carl C: Arfvidson",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       1,
+       1,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "informator",
+      "name": "Studiohns",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "guldusen",
+     "3 Rum med Sida",
+     "Menb."
+    ],
+    "rent": "öfver 1500 Sklb Smide"
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Eckerbom",
+    "head_name": "Eckerbom",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "suhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "jungfrur",
+      "name": null,
+      "count": 3,
+      "ages": [
+       7,
+       4
+      ]
+     },
+     {
+      "role": "gr. marcks",
+      "name": null,
+      "count": 1,
+      "ages": [
+       7,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 23,
+   "answer": {
+    "head_title": "Mr",
+    "head_name": "Lindström",
+    "head_sex": "m",
+    "head_age": 31,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Anna",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Ketskan Lundell",
+      "count": 1,
+      "ages": [
+       39,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 26,
+   "answer": {
+    "head_title": "Laqvaij",
+    "head_name": "Er: Öbom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "sr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       44
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28,
+       18
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 33,
+   "answer": {
+    "head_title": "Hr",
+    "head_name": "Janua: Erlin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "tjenstgasten",
+      "name": "Andre",
+      "count": 1,
+      "ages": [
+       2,
+       92,
+       16,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "man",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "wageshytar",
+     "år 1/26 häst"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 38,
+   "answer": {
+    "head_title": "HofPredikn och Kyrko",
+    "head_name": "Svederus Wretmarck",
+    "head_sex": "m",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "husdreng",
+      "name": "And",
+      "count": 1,
+      "ages": [
+       55
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  16,
+  20,
+  24,
+  27,
+  34
+ ]
+}

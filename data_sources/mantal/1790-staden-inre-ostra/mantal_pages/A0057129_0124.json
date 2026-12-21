@@ -1,0 +1,118 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  7,
+  13,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Kamr Musicus",
+    "head_name": "Carl Salomoni",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Jungfru",
+      "name": "An: Lisa Nordqvist",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 12,
+   "answer": {
+    "head_title": "Handelsman",
+    "head_name": "Gottl: Gustlers",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": true,
+    "people": [],
+    "items": [
+     "33. dubl: som el.",
+     "24 en kl: do"
+    ],
+    "rent": "440. 40"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 27,
+   "answer": {
+    "head_title": "Kramhandl.",
+    "head_name": "Sv: H: Arrhenius",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. soltl uhr",
+     "1: gulduhr",
+     "2 dr 2/3",
+     "2 pagar",
+     "rum med sidan",
+     "Matler.",
+     "Mots Publs Casp",
+     "Liffers",
+     "1. silf. uti",
+     "Registratorn i"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 30,
+   "answer": {
+    "head_title": "Cancell: Call:",
+    "head_name": "Gustaf Starck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  13,
+  28
+ ]
+}

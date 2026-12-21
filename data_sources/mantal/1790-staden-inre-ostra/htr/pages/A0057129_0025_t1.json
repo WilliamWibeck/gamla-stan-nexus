@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0025_t1.jpg",
+ "width": 843,
+ "height": 919,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    367,
+    587,
+    453
+   ],
+   "text": "N: 40. til 42. Transport",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    41,
+    414,
+    607,
+    556
+   ],
+   "text": "75 Cgroshandl.",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    63,
+    503,
+    568,
+    630
+   ],
+   "text": "Robsahmshus",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    107,
+    570,
+    559,
+    686
+   ],
+   "text": "ärl: hyra",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    126,
+    654,
+    539,
+    787
+   ],
+   "text": "Rdr 81: 32",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    728,
+    633,
+    833
+   ],
+   "text": "5: dubl: samtl",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    128,
+    802,
+    517,
+    914
+   ],
+   "text": "3 mkl: do",
+   "conf": 0.781
+  }
+ ]
+}

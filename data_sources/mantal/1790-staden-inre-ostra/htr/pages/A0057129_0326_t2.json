@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0326_t2.jpg",
+ "width": 920,
+ "height": 1056,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    6,
+    691,
+    133
+   ],
+   "text": "Öfwer Inspector",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    86,
+    674,
+    208
+   ],
+   "text": "vid S: Tulli Norden",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    456,
+    145,
+    667,
+    240
+   ],
+   "text": "ström",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    201,
+    655,
+    290
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    258,
+    660,
+    365
+   ],
+   "text": "grum med si¬",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    329,
+    655,
+    416
+   ],
+   "text": "den mentel:",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    422,
+    675,
+    564
+   ],
+   "text": "komma utjenn",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    515,
+    679,
+    634
+   ],
+   "text": "wid Hofvet Carl",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    581,
+    683,
+    666
+   ],
+   "text": "Boman",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    640,
+    678,
+    726
+   ],
+   "text": "1: guldusen",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    690,
+    661,
+    777
+   ],
+   "text": "hustru",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    742,
+    692,
+    842
+   ],
+   "text": "Son Adolph: Kämn",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    802,
+    685,
+    919
+   ],
+   "text": "skrifn i Kamr",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    882,
+    529,
+    1000
+   ],
+   "text": "Revisuri",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    919,
+    676,
+    1014
+   ],
+   "text": "1: Juf. uhr",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    991,
+    686,
+    1049
+   ],
+   "text": "pigan",
+   "conf": 0.979
+  }
+ ]
+}

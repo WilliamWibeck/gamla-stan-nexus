@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0367_t1.jpg",
+ "width": 925,
+ "height": 1101,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    476,
+    668,
+    568
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    541,
+    637,
+    657
+   ],
+   "text": "Skomak: Abr:",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    614,
+    653,
+    704
+   ],
+   "text": "Wahlström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    672,
+    643,
+    769
+   ],
+   "text": "husfall 1: silf. use.",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    732,
+    653,
+    834
+   ],
+   "text": "Huß.",
+   "conf": 0.637
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    796,
+    659,
+    895
+   ],
+   "text": "Swärmodren",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    842,
+    649,
+    947
+   ],
+   "text": "under Officers",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    907,
+    657,
+    996
+   ],
+   "text": "äntl: St: Wahlqvist",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    964,
+    628,
+    1071
+   ],
+   "text": "dotr: St: Cath.a",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1020,
+    594,
+    1099
+   ],
+   "text": "fosterdr",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    536,
+    1080,
+    645,
+    1099
+   ],
+   "text": "tte",
+   "conf": 0.19
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0276_t2.jpg",
+ "width": 901,
+ "height": 864,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    6,
+    590,
+    81
+   ],
+   "text": "4 mindre i",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    25,
+    637,
+    131
+   ],
+   "text": "Ankefän Lov:",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    93,
+    633,
+    173
+   ],
+   "text": "Morin",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    151,
+    644,
+    232
+   ],
+   "text": "man varit Corporal",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    192,
+    641,
+    278
+   ],
+   "text": "vid LifRegemt.",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    244,
+    627,
+    360
+   ],
+   "text": "drengen Pet:",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    306,
+    685,
+    421
+   ],
+   "text": "Björckström",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    367,
+    637,
+    448
+   ],
+   "text": "1: Sr usa",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    432,
+    646,
+    536
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    523,
+    680,
+    650
+   ],
+   "text": "Häradshöfdingen",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    122,
+    610,
+    644,
+    716
+   ],
+   "text": "92 ProtoNotar.",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    668,
+    647,
+    773
+   ],
+   "text": "i HofRätten",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    718,
+    618,
+    808
+   ],
+   "text": "Pehr Borup",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    770,
+    610,
+    843
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.815
+  }
+ ]
+}

@@ -1,0 +1,732 @@
+{
+ "image": "R0002231_0347.jpg",
+ "width": 3000,
+ "height": 2357,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    736,
+    70,
+    1117,
+    179
+   ],
+   "text": "Den 12 April",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    162,
+    1367,
+    286
+   ],
+   "text": "tal med Thure Hensson för detta",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    250,
+    1350,
+    348
+   ],
+   "text": "Baronen Bjelke, angående ut¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    324,
+    1383,
+    441
+   ],
+   "text": "bref, som den sistnämde skrifvit",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    395,
+    1373,
+    500
+   ],
+   "text": "til sin måg Capitainen Baumaj",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    464,
+    1386,
+    567
+   ],
+   "text": "ten, upgaf Secreteraren at han",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    534,
+    1351,
+    635
+   ],
+   "text": "trodde sig med säkerhet kunna",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    599,
+    1390,
+    708
+   ],
+   "text": "säga det detta samtal förelupit",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    674,
+    1381,
+    784
+   ],
+   "text": "hos hans Broder, Herr Bergs Rå¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    745,
+    1380,
+    862
+   ],
+   "text": "det von Engeström efter midda¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    832,
+    1379,
+    934
+   ],
+   "text": "gen Söndagen näst efter den",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    891,
+    1382,
+    991
+   ],
+   "text": "olyckliga Masqueraden; Och enär",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    969,
+    1396,
+    1067
+   ],
+   "text": "Actor Borgmästaren Fagerström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    1040,
+    1364,
+    1135
+   ],
+   "text": "därwid anmärkte, at, jemlikt",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    1098,
+    1346,
+    1203
+   ],
+   "text": "den underrättelse han ägde,",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    1170,
+    1392,
+    1259
+   ],
+   "text": "Fliure Stensson städje warit hem¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    1241,
+    1401,
+    1352
+   ],
+   "text": "ma i sitt rum ifrån och med",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    1315,
+    1363,
+    1420
+   ],
+   "text": "samma Söndag eller den 18",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    1389,
+    1339,
+    1483
+   ],
+   "text": "nästledne Martii til deß han",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    1459,
+    1391,
+    1542
+   ],
+   "text": "sedermera den 22 i samma må¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    1522,
+    1396,
+    1621
+   ],
+   "text": "nad afhändt sig lifwet, yttrade",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    1600,
+    1382,
+    1692
+   ],
+   "text": "Secreteraren, at han igenom Ban¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    1671,
+    1370,
+    1775
+   ],
+   "text": "co Commissarien Wennerstierna",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    1736,
+    1333,
+    1839
+   ],
+   "text": "wille, om så fordrades, i bewis",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    1800,
+    1396,
+    1909
+   ],
+   "text": "leda sitt föregifvande om Thure",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    1865,
+    1416,
+    1961
+   ],
+   "text": "stenssons wistande hos Herr Bergs¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    1935,
+    1409,
+    2031
+   ],
+   "text": "Rådet von Engeström berörde dag.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    2003,
+    1400,
+    2102
+   ],
+   "text": "Hwarförutan på Borgmästaren",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1096,
+    2073,
+    1309,
+    2151
+   ],
+   "text": "Fager¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2736,
+    59,
+    2796,
+    125
+   ],
+   "text": "24",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1905,
+    62,
+    2268,
+    182
+   ],
+   "text": "Den 12 April",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1642,
+    150,
+    2606,
+    283
+   ],
+   "text": "Fagerströms anmaning, at upgif¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1643,
+    237,
+    2579,
+    350
+   ],
+   "text": "wa orsaken, hwarföre sedan",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    305,
+    2656,
+    432
+   ],
+   "text": "efter hwad Secreteraren sjelf ärkant;",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1662,
+    386,
+    2633,
+    494
+   ],
+   "text": "Anna Stensson för honom yppat",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1682,
+    455,
+    2603,
+    557
+   ],
+   "text": "med vatenhet om hela til¬",
+   "conf": 0.926
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1683,
+    524,
+    2619,
+    639
+   ],
+   "text": "Tillningen af Konunga Mor¬",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1653,
+    600,
+    2589,
+    692
+   ],
+   "text": "det, Secreteraren, som hade sig",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1652,
+    656,
+    2638,
+    758
+   ],
+   "text": "bekant at undersökningen där¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1650,
+    730,
+    2612,
+    822
+   ],
+   "text": "om redan vår börjad i Kongl.",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1645,
+    796,
+    2654,
+    917
+   ],
+   "text": "HofRätten, och hwar ock en genom",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1646,
+    856,
+    2622,
+    974
+   ],
+   "text": "här i Staden utfärdade kund¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1646,
+    942,
+    2629,
+    1044
+   ],
+   "text": "görelser wid härdaste answar",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1651,
+    1011,
+    2630,
+    1108
+   ],
+   "text": "antydd, at därwid samma up¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1649,
+    1070,
+    2630,
+    1186
+   ],
+   "text": "lysning, om hwad som kunde",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1645,
+    1142,
+    2651,
+    1252
+   ],
+   "text": "leda til det grufveliga brottets",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1651,
+    1228,
+    2620,
+    1331
+   ],
+   "text": "uptädande, likwäl ej allenast",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    1278,
+    2623,
+    1393
+   ],
+   "text": "underlåtit at yppa den kund¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1649,
+    1353,
+    2621,
+    1466
+   ],
+   "text": "skap han derom fått, utan ock",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1659,
+    1415,
+    2659,
+    1529
+   ],
+   "text": "i stället för at enligt sin skyldig¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    1483,
+    2630,
+    1599
+   ],
+   "text": "het söka utleta sammanhan¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1654,
+    1557,
+    2640,
+    1670
+   ],
+   "text": "get därmed, sökt, på sätt som",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1649,
+    1625,
+    2643,
+    1735
+   ],
+   "text": "hans eget anförande innehål¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1646,
+    1699,
+    2648,
+    1822
+   ],
+   "text": "ler, förekomma den yrymma",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1651,
+    1767,
+    2639,
+    1871
+   ],
+   "text": "nordgerningens uptäckande.",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1648,
+    1849,
+    2639,
+    1952
+   ],
+   "text": "Secreteraren förebar, at han wa¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1646,
+    1912,
+    2628,
+    2018
+   ],
+   "text": "rit öfwertygad det sådant än¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1652,
+    1980,
+    2662,
+    2093
+   ],
+   "text": "dock skulle blifva yppadt utan Secrete¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1652,
+    2056,
+    2110,
+    2153
+   ],
+   "text": "rarens åtgärd.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2330,
+    2066,
+    2553,
+    2161
+   ],
+   "text": "Borg¬",
+   "conf": 0.991
+  }
+ ]
+}

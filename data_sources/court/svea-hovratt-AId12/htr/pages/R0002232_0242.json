@@ -1,0 +1,996 @@
+{
+ "image": "R0002232_0242.jpg",
+ "width": 3000,
+ "height": 2434,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    670,
+    60,
+    1124,
+    159
+   ],
+   "text": "Den 27. April",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    134,
+    1325,
+    234
+   ],
+   "text": "teraren wid ÖfwerStåthållare",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    214,
+    1312,
+    295
+   ],
+   "text": "EmbetetsCancellie Högaktad",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    274,
+    1360,
+    375
+   ],
+   "text": "Isaac Dellviik, hwilken ock, efter",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    340,
+    1373,
+    441
+   ],
+   "text": "någon stunds förlopp, sig inställ¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    395,
+    1354,
+    507
+   ],
+   "text": "te, och underrättades om Kongl:",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    467,
+    1346,
+    568
+   ],
+   "text": "HofRättens nyßnämnde beslut",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    531,
+    1364,
+    629
+   ],
+   "text": "på det ÖfwerStåthållare Embetet",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    590,
+    1369,
+    669
+   ],
+   "text": "måtte låta Secreteraren von Enge¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    650,
+    1255,
+    751
+   ],
+   "text": "ström få til sig uti arresten",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1197,
+    652,
+    1316,
+    697
+   ],
+   "text": "hämta",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1261,
+    688,
+    1351,
+    742
+   ],
+   "text": "si¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    709,
+    1319,
+    811
+   ],
+   "text": "ne skrifter och handlingar",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    770,
+    1338,
+    881
+   ],
+   "text": "Secreteraren Delvik afträdde.",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    843,
+    1350,
+    956
+   ],
+   "text": "Sedermera inställdes Häradshöf¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    916,
+    1328,
+    1018
+   ],
+   "text": "dingen Nordell, då han anhöll",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    980,
+    1350,
+    1069
+   ],
+   "text": "at få det af hwad Actor nästled¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1045,
+    1353,
+    1137
+   ],
+   "text": "ne dag emot honom skrifteli¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1100,
+    1323,
+    1193
+   ],
+   "text": "gen anfört, och at under be¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1154,
+    1314,
+    1250
+   ],
+   "text": "wakning få wistas hemma i",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1223,
+    1344,
+    1318
+   ],
+   "text": "sitt hus, eller åtminstone war¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1288,
+    1344,
+    1393
+   ],
+   "text": "da befriad ifrån den stränga¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1347,
+    1337,
+    1450
+   ],
+   "text": "re wackt, hwarmed han nu",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1420,
+    1348,
+    1513
+   ],
+   "text": "wore försedd, i thy at en Offi¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1488,
+    1327,
+    1564
+   ],
+   "text": "cerare och twänne Soldater be¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1547,
+    1308,
+    1643
+   ],
+   "text": "ständigt wistades inne hos ho¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1611,
+    1318,
+    1705
+   ],
+   "text": "nom i Arrest-rummet, med",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1674,
+    1322,
+    1765
+   ],
+   "text": "hwilka han ej fingo tala; Äf¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1725,
+    1339,
+    1829
+   ],
+   "text": "wensom Häradshöfdingen on¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1795,
+    1331,
+    1876
+   ],
+   "text": "skade at hans Hustru måtte",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1851,
+    1323,
+    1939
+   ],
+   "text": "tillåtas besöka honom, och de",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1911,
+    1322,
+    2010
+   ],
+   "text": "äga tilfälle at samtala om",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1972,
+    1328,
+    2094
+   ],
+   "text": "deras enskilte angelägenheter,",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    2055,
+    1329,
+    2149
+   ],
+   "text": "utan flere personers närwa¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    2115,
+    1041,
+    2222
+   ],
+   "text": "ro. Afträdde. Afträdde.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2008,
+    59,
+    2459,
+    174
+   ],
+   "text": "Den 27. April.",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    136,
+    2699,
+    263
+   ],
+   "text": "Och beslöts, samt i Befällaf",
+   "conf": 0.897
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    218,
+    2694,
+    313
+   ],
+   "text": "nande Officerarens nämnande kun¬",
+   "conf": 0.907
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1950,
+    278,
+    2209,
+    332
+   ],
+   "text": "Häradzhöfdingen",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    281,
+    2005,
+    369
+   ],
+   "text": "gjordes, det",
+   "conf": 0.893
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2012,
+    294,
+    2666,
+    364
+   ],
+   "text": "Hordell fingo del",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    342,
+    2691,
+    427
+   ],
+   "text": "af Actors sednaste skrifteliga",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    396,
+    2692,
+    490
+   ],
+   "text": "anförande, och at Häradshöfdin¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    454,
+    2688,
+    555
+   ],
+   "text": "gen hädanefter kommo at hål¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    524,
+    2676,
+    612
+   ],
+   "text": "las under lika bewakning, som",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    582,
+    2682,
+    686
+   ],
+   "text": "Secreteraren von Engeström, samt",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    655,
+    2688,
+    754
+   ],
+   "text": "få emottaga besök af sin Hustru;",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    723,
+    2676,
+    821
+   ],
+   "text": "äfwen som Vice Häradshöfdingen",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    790,
+    2677,
+    878
+   ],
+   "text": "Lidman, hwilken nu förestår den",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    848,
+    2682,
+    956
+   ],
+   "text": "Häradshöfdingen Nordell i nå¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2682,
+    869,
+    2928,
+    961
+   ],
+   "text": "hwilket för",
+   "conf": 0.922
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    924,
+    2651,
+    1021
+   ],
+   "text": "der anförtrodde Domsaga, skulle",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2688,
+    937,
+    2931,
+    991
+   ],
+   "text": "Nordell åter",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2682,
+    982,
+    2932,
+    1040
+   ],
+   "text": "inkallad, blef",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    988,
+    2660,
+    1094
+   ],
+   "text": "til winnande af nödige uplysnin¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2677,
+    1024,
+    2954,
+    1083
+   ],
+   "text": "i Befälhafwande",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1058,
+    2636,
+    1153
+   ],
+   "text": "gar i hwad Embetet rörde, äga",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2682,
+    1063,
+    2955,
+    1133
+   ],
+   "text": "Officerarens när",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2675,
+    1110,
+    2940,
+    1173
+   ],
+   "text": "waro kundgjord",
+   "conf": 0.919
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1116,
+    2668,
+    1226
+   ],
+   "text": "fritt tilträde til Nordell uti Arre¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1822,
+    1180,
+    2651,
+    1278
+   ],
+   "text": "Nordell blef tils wida¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1181,
+    1805,
+    1286
+   ],
+   "text": "sten.",
+   "conf": 0.815
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1248,
+    2060,
+    1332
+   ],
+   "text": "ne utfördes.",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1767,
+    1293,
+    2608,
+    1420
+   ],
+   "text": "Uppå anmälan förekom",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1366,
+    2651,
+    1474
+   ],
+   "text": "Vice Notarien Hammar och gaf",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1437,
+    2661,
+    1540
+   ],
+   "text": "tillkänna Herr Cancellie Nådet von",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1500,
+    2659,
+    1605
+   ],
+   "text": "Engeströms begäran, at antingen",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1562,
+    2659,
+    1671
+   ],
+   "text": "sjelf få del af de öfrige anklaga¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1627,
+    2680,
+    1724
+   ],
+   "text": "des bekännelser, eller ock at Ham¬",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1715,
+    1690,
+    2101,
+    1738
+   ],
+   "text": "kunde tillåtas",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1908,
+    1690,
+    2100,
+    1738
+   ],
+   "text": "tillåtas",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1766,
+    1693,
+    2654,
+    1793
+   ],
+   "text": "fångo befälle at låsa un¬",
+   "conf": 0.847
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1718,
+    1700,
+    1866,
+    1738
+   ],
+   "text": "kunde",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    1724,
+    1743,
+    1773
+   ],
+   "text": "mar",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1758,
+    2651,
+    1848
+   ],
+   "text": "dersöknings Protocollerne, i hwad",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    1814,
+    2670,
+    1922
+   ],
+   "text": "som rörde Herr Cancellie Nådet.",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1889,
+    2658,
+    1980
+   ],
+   "text": "och honom blifwit tillast fördt;",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    1946,
+    2646,
+    2065
+   ],
+   "text": "hwilket sednare Kongl: HofRät¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    2016,
+    1947,
+    2114
+   ],
+   "text": "ten biföll.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1737,
+    2079,
+    2875,
+    2192
+   ],
+   "text": "Derefter förekallades åter hemmsedt",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    2161,
+    1832,
+    2268
+   ],
+   "text": "Härads",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    2162,
+    2641,
+    2280
+   ],
+   "text": "Häradshöfdingen Nordell och Se¬",
+   "conf": 0.997
+  }
+ ]
+}

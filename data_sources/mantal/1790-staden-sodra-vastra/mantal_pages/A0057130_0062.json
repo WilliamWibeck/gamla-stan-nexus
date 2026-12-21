@@ -1,0 +1,198 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  16,
+  22,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 15,
+   "answer": {
+    "head_title": "Rd Hof Medicus",
+    "head_name": "Hofsbergs hus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "J: T:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Fr: Soph",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Pagander",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "22: dubl: fenstl",
+     "6: en kl do",
+     "2 mindre do",
+     "1 gd uhr"
+    ],
+    "rent": "355: 268."
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 21,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "J: Le Ferre",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "ryster dr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Marqueuren",
+    "head_name": "Claes E: Malmstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       3,
+       30
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "håller Billard"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 28,
+   "answer": {
+    "head_title": "Graveuren",
+    "head_name": "Carl Åman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 33,
+   "answer": {
+    "head_title": "Inspectoren",
+    "head_name": "Carl Gust: Hunerus",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "tjenstf.",
+      "name": "Lov: Uli",
+      "count": 1,
+      "ages": [
+       4,
+       1,
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  16,
+  22,
+  26,
+  29
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0187_t2.jpg",
+ "width": 900,
+ "height": 1127,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    74,
+    552,
+    155
+   ],
+   "text": "N: ung til 450.",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    115,
+    128,
+    634,
+    235
+   ],
+   "text": "36 Snickaren Ludvi¬",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    213,
+    622,
+    291
+   ],
+   "text": "Heijber",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    257,
+    599,
+    342
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    313,
+    634,
+    408
+   ],
+   "text": "Gust.",
+   "conf": 0.751
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    361,
+    384,
+    442
+   ],
+   "text": "dotter:",
+   "conf": 0.763
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    363,
+    678,
+    442
+   ],
+   "text": "Dottr: Eva Lov:",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    415,
+    625,
+    496
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    468,
+    629,
+    553
+   ],
+   "text": "arl. hyra",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    528,
+    615,
+    623
+   ],
+   "text": "RDr 88. 42.8.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    581,
+    646,
+    675
+   ],
+   "text": "12: dubl. fenst.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    645,
+    619,
+    725
+   ],
+   "text": "5. ankta do",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    701,
+    637,
+    829
+   ],
+   "text": "2 Gusteln Erland",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    771,
+    611,
+    842
+   ],
+   "text": "Tunberg",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    820,
+    688,
+    906
+   ],
+   "text": "Zachr Beckström",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    878,
+    655,
+    1010
+   ],
+   "text": "2 Gebre Pet: Wal¬",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    924,
+    688,
+    1017
+   ],
+   "text": "ström",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    973,
+    649,
+    1066
+   ],
+   "text": "Joh: Eklund",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    1046,
+    649,
+    1110
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  }
+ ]
+}

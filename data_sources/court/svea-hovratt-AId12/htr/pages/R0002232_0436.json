@@ -1,0 +1,672 @@
+{
+ "image": "R0002232_0436.jpg",
+ "width": 3000,
+ "height": 2401,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    501,
+    119,
+    962,
+    260
+   ],
+   "text": "Den 23 Maji.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    203,
+    1326,
+    323
+   ],
+   "text": "Herrar Ledamöter ifrån Divi¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    289,
+    1343,
+    406
+   ],
+   "text": "sionorne in pleno sammanträdt,",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    364,
+    1348,
+    486
+   ],
+   "text": "uplästes Kongl: Mayts: ankomne",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    442,
+    1327,
+    573
+   ],
+   "text": "Nådiga Rescript af denna dag",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    518,
+    1344,
+    632
+   ],
+   "text": "innehållande at Kong. Mayst:",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    587,
+    1293,
+    704
+   ],
+   "text": "i Nåder låtit sig föredraga",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    671,
+    1348,
+    787
+   ],
+   "text": "Kong. HofRättens underdåni¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    743,
+    1346,
+    867
+   ],
+   "text": "ga skrifwelse den 10de i denne",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    808,
+    1359,
+    946
+   ],
+   "text": "månad jemte Kong. HofRättens",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    879,
+    1324,
+    1006
+   ],
+   "text": "samma dag affattade och til",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    952,
+    1332,
+    1086
+   ],
+   "text": "följe af Kong. Brefwet den 28",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1030,
+    1347,
+    1142
+   ],
+   "text": "September 1757. Kongl. Maijts nå¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1119,
+    1331,
+    1237
+   ],
+   "text": "digste ompröfwande under",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1184,
+    1353,
+    1297
+   ],
+   "text": "stälte Utslag, öfwer Clas Fredric",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1257,
+    1333,
+    1388
+   ],
+   "text": "Fredrichsson eller för detta",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1334,
+    1344,
+    1449
+   ],
+   "text": "Kammar Junkaren och Majo¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1418,
+    1347,
+    1540
+   ],
+   "text": "ren och Majoren Grefwe Horn,",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1499,
+    1358,
+    1608
+   ],
+   "text": "Adolph Ludvig Fredrichsson eller",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1586,
+    1365,
+    1709
+   ],
+   "text": "för detta Capitainen Grefwe",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1661,
+    1362,
+    1786
+   ],
+   "text": "Ribbing, Carl Pontus Samuelsson",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    1753,
+    1358,
+    1854
+   ],
+   "text": "eller för detta Öfwerste Lieu¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1823,
+    1362,
+    1938
+   ],
+   "text": "tenanten och Riddaren af Kong.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1893,
+    1334,
+    2007
+   ],
+   "text": "Mayts: SwärdsOrden Lillje.",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1974,
+    1358,
+    2108
+   ],
+   "text": "horn, Carl Fredric Carlsson eller",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    2047,
+    1368,
+    2170
+   ],
+   "text": "för detta Lieutenanten Friherre",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    2132,
+    1354,
+    2215
+   ],
+   "text": "Ehrensvärd Jacob Engström",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1832,
+    92,
+    2358,
+    214
+   ],
+   "text": "Den 23 Maji.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    183,
+    2694,
+    276
+   ],
+   "text": "eller för detta Cancellie Rådet",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    259,
+    2672,
+    379
+   ],
+   "text": "och Riddaren af Kong. Mayts:",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    329,
+    2699,
+    449
+   ],
+   "text": "llord Stierne Orden von Engeström,",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    398,
+    2687,
+    514
+   ],
+   "text": "för detta Majoren Riddaren af",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    470,
+    2675,
+    582
+   ],
+   "text": "Kongl. Mayts SwerdsOrden",
+   "conf": 0.9
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    549,
+    2677,
+    651
+   ],
+   "text": "Christopher von Hartmans Dorff,",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    623,
+    2660,
+    741
+   ],
+   "text": "Copisten Ingemund Liljestråle,",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    693,
+    2682,
+    808
+   ],
+   "text": "för detta Protocolls Secreteraren",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    772,
+    2660,
+    892
+   ],
+   "text": "Johan von Engeström, Härads",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    843,
+    2684,
+    959
+   ],
+   "text": "Höfdingen Anders Nordell, General",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    913,
+    2688,
+    1029
+   ],
+   "text": "Majoren och Riddaren af Kongl.",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    991,
+    2643,
+    1106
+   ],
+   "text": "Mayts: Hwards Orden Baron",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    1064,
+    2677,
+    1185
+   ],
+   "text": "Carl Fredric Pechlin, Rådman",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1134,
+    2690,
+    1244
+   ],
+   "text": "nen Johan Alegren Cantzlisten",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    1208,
+    2695,
+    1314
+   ],
+   "text": "och Vice Notarien Gerhard Fredric",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    1283,
+    2693,
+    1389
+   ],
+   "text": "Enhörning, Thure Stensson eller",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1355,
+    2681,
+    1476
+   ],
+   "text": "före detta Friherre Bjelke,",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1437,
+    2675,
+    1533
+   ],
+   "text": "Lieutenanten Friherre Johan",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1519,
+    2696,
+    1649
+   ],
+   "text": "Thure Funck och Stallmästaren",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1598,
+    2681,
+    1718
+   ],
+   "text": "Henric Bruce af hwilka Kongl.",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1679,
+    2665,
+    1810
+   ],
+   "text": "HofRätten genom ofwanbe¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1759,
+    2673,
+    1872
+   ],
+   "text": "rörde theß Utslag af anförde",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1828,
+    2651,
+    1947
+   ],
+   "text": "skäl för brottslige ansedt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1913,
+    2694,
+    2042
+   ],
+   "text": "och i förmågo af 2 och 3 §. jemför.",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    1995,
+    2694,
+    2110
+   ],
+   "text": "de med förra Mom: af 19. 4 Cap:",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    2084,
+    2677,
+    2174
+   ],
+   "text": "Mißg: Balken pröfwat: Gref¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2613,
+    2156,
+    2649,
+    2174
+   ],
+   "text": "för",
+   "conf": 0.44
+  }
+ ]
+}

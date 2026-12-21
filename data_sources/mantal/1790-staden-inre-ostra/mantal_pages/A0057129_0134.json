@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  9,
+  10,
+  18
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Pet: Söderholm",
+    "head_sex": null,
+    "head_age": 47,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       43
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "lärgosse",
+      "name": "Gust: Stenius",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1 dr",
+     "2 pgor"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 17,
+   "answer": {
+    "head_title": "Uhr Fabriqueur",
+    "head_name": "P: H: Beurling",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Samt",
+      "count": 4,
+      "ages": [
+       38,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "kingren",
+      "name": "Kingren",
+      "count": 1,
+      "ages": [
+       38,
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lars Ågren",
+      "count": 1,
+      "ages": [
+       28,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Pet: Hamstedt",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jon: Beckman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Goßen Pet: Wessman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 24,
+   "answer": {
+    "head_title": "Hushål Ma Holm",
+    "head_name": "Ma Holm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "berg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       39,
+       4
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "rum",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "menbler.",
+     "Tyske Kyrkans",
+     "hus."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 30,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "25| 41: dubl: fenstl",
+     "26| 43: mk. do",
+     "27| 2 mindre do",
+     "28| härlig Hyra",
+     "29| RD: 265. 26 2/3",
+     "30| 1. waning outsynd."
+    ],
+    "rent": "265. 26 2/3"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  18,
+  25
+ ]
+}

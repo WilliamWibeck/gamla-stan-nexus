@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0013_t3.jpg",
+ "width": 908,
+ "height": 936,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    0,
+    538,
+    81
+   ],
+   "text": "N: 27.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    34,
+    693,
+    175
+   ],
+   "text": "Peruque Mak",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    124,
+    681,
+    238
+   ],
+   "text": "Joh: W: Duhn",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    180,
+    662,
+    273
+   ],
+   "text": "1 Da uhr.",
+   "conf": 0.692
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    236,
+    700,
+    343
+   ],
+   "text": "Hust.",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    290,
+    717,
+    417
+   ],
+   "text": "årl. Hyra Rs: 50.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    376,
+    696,
+    486
+   ],
+   "text": "7: dubl: fem",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    458,
+    494,
+    555
+   ],
+   "text": "5: mkl.",
+   "conf": 0.824
+  }
+ ]
+}

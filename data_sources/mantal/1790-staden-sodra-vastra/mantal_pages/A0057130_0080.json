@@ -1,0 +1,192 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  2,
+  21,
+  30,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 20,
+   "answer": {
+    "head_title": "Kryddkrämaren",
+    "head_name": "Joh: Dahlgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "C: D: Grahn",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Bodgeson",
+      "count": 9,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Aspman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Lina Salqvist",
+      "count": 1,
+      "ages": [
+       59
+      ]
+     },
+     {
+      "role": "inhyses",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1. gd uhr",
+     "1: gd uhr",
+     "14. dubl: fenstl:",
+     "8: mk Storkförl.",
+     "8: ock",
+     "1. do uhr.",
+     "2 pigor",
+     "do"
+    ],
+    "rent": "127."
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 29,
+   "answer": {
+    "head_title": "HofSkaffaren",
+    "head_name": "Joh: Cassunen Cloos",
+    "head_sex": null,
+    "head_age": 76,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hjälphustrun",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "ank. An: Boreng",
+      "count": 1,
+      "ages": [
+       26,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigall",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "Artill: Tygwäkt",
+     "Porcellaines Vitare",
+     "1. gd uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "Slottsbomaren",
+    "head_name": "Er: Wadström",
+    "head_sex": null,
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 36,
+   "answer": {
+    "head_title": "Kramhandl",
+    "head_name": "Carl Otto Asplund",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  21,
+  30,
+  34
+ ]
+}

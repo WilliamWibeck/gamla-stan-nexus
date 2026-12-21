@@ -1,0 +1,145 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  14,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Sergeanten",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "M: Mengel",
+      "count": 1,
+      "ages": [
+       8,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "tjenstgosne",
+      "name": "Gå",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhre"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 19,
+   "answer": {
+    "head_title": "Hof Stalldren",
+    "head_name": "Joh: Tegenson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "tyn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 31,
+   "answer": {
+    "head_title": "Professoren i Mål. Acaden",
+    "head_name": "L: Pasch",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "syster",
+      "name": "Ulr: G Pasch",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Lars Westman",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gd up",
+     "1 g.s uhr",
+     "do sjedr: Los"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  13,
+  21
+ ]
+}

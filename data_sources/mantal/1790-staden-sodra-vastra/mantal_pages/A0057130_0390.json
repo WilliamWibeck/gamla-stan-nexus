@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  2,
+  7,
+  14,
+  17,
+  21,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Sockenbagaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 77,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh: Alberg",
+      "count": 1,
+      "ages": [
+       69
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       69
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 13,
+   "answer": {
+    "head_title": "Kranhandl",
+    "head_name": "Anth: Ra Carslén",
+    "head_sex": null,
+    "head_age": 63,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Hinde Lindgren",
+      "count": 1,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Studiosens Magr",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 16,
+   "answer": {
+    "head_title": "Kram Handl",
+    "head_name": "Joh: Fr. Schele",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Bodbetjenten",
+    "head_name": "Duhringshoff",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 27,
+   "answer": {
+    "head_title": "Mentre Handl:",
+    "head_name": "Trevesman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Sockenmäst:",
+      "name": "Cath: Soph: Blomberg",
+      "count": 1,
+      "ages": [
+       2,
+       32,
+       40,
+       4
+      ]
+     },
+     {
+      "role": "Jungfru",
+      "name": "St: Gr: Örström",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  14,
+  17,
+  21
+ ]
+}

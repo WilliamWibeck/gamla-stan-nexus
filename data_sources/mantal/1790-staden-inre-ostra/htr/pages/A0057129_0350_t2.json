@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0350_t2.jpg",
+ "width": 929,
+ "height": 1328,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    12,
+    657,
+    123
+   ],
+   "text": "Skrädd: Gesäl",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    79,
+    636,
+    177
+   ],
+   "text": "Jon: Österberg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    161,
+    655,
+    251
+   ],
+   "text": "pes Hultgren N: 877.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    367,
+    662,
+    500
+   ],
+   "text": "vart: Castor",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    476,
+    591,
+    560
+   ],
+   "text": "N: 878 til 880.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    542,
+    675,
+    687
+   ],
+   "text": "Groshandl. Änk",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    636,
+    664,
+    751
+   ],
+   "text": "Hedv: Öman",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    678,
+    670,
+    775
+   ],
+   "text": "1. gulduhr",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    750,
+    660,
+    840
+   ],
+   "text": "Carl Hyra",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    804,
+    650,
+    908
+   ],
+   "text": "Rsdr 244: 21: 4.",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    870,
+    666,
+    972
+   ],
+   "text": "41: dubl: fenstl",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    935,
+    588,
+    1026
+   ],
+   "text": "2: en kl: do",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    989,
+    653,
+    1107
+   ],
+   "text": "Fosterdotr: Lisa",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1065,
+    638,
+    1158
+   ],
+   "text": "Hallberg",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    1123,
+    655,
+    1238
+   ],
+   "text": "Jungfru Lov.",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1186,
+    663,
+    1283
+   ],
+   "text": "Fr. Zetterberg",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    1256,
+    665,
+    1317
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  }
+ ]
+}

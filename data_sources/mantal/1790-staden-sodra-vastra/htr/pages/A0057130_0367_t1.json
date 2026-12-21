@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0367_t1.jpg",
+ "width": 1011,
+ "height": 1252,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    352,
+    590,
+    467
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    118,
+    431,
+    569,
+    575
+   ],
+   "text": "Pigan Ma",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    519,
+    572,
+    609
+   ],
+   "text": "Kohlbom",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    607,
+    590,
+    773
+   ],
+   "text": "Do Gr. Törn",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    778,
+    447,
+    847
+   ],
+   "text": "S: 812.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    841,
+    589,
+    965
+   ],
+   "text": "HofBagaren",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    907,
+    580,
+    1008
+   ],
+   "text": "Nils Luchau",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    963,
+    571,
+    1043
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1014,
+    567,
+    1110
+   ],
+   "text": "Hust.",
+   "conf": 0.769
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1065,
+    571,
+    1149
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    1116,
+    584,
+    1202
+   ],
+   "text": "2 dr 9 öre",
+   "conf": 0.656
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    1175,
+    590,
+    1250
+   ],
+   "text": "doto",
+   "conf": 0.732
+  }
+ ]
+}

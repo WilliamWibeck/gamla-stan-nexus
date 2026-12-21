@@ -1,0 +1,174 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  3,
+  15,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 14,
+   "answer": {
+    "head_title": "Krämaren",
+    "head_name": "Wendts",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ankan An: Lisa Hanssen",
+      "count": 1,
+      "ages": [
+       32,
+       2,
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Aur. Lov:",
+      "count": 1,
+      "ages": [
+       32,
+       2,
+       25
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Joh: Magd",
+      "count": 1,
+      "ages": [
+       35,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       35
+      ]
+     }
+    ],
+    "items": [
+     "14: dubl: fem tl",
+     "13: en kl: do"
+    ],
+    "rent": "Rsdr 138: 16."
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 24,
+   "answer": {
+    "head_title": "Knappmakare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lotta",
+      "count": 1,
+      "ages": [
+       65
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Rob Strömberg",
+      "count": 1,
+      "ages": [
+       21,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Gosen Carl",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "capell-dreng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. upp."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 28,
+   "answer": {
+    "head_title": "Ch: Drotzig",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 52,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gustl",
+      "count": 1,
+      "ages": [
+       6,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  15,
+  25
+ ]
+}

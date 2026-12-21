@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0069_t1.jpg",
+ "width": 903,
+ "height": 1156,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    372,
+    649,
+    467
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    22,
+    436,
+    636,
+    574
+   ],
+   "text": "No 24 Pigan Er: Gustaf",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    541,
+    585,
+    605
+   ],
+   "text": "Öman",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    591,
+    650,
+    691
+   ],
+   "text": "hos Contzbat: Greve",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    26,
+    738,
+    691,
+    895
+   ],
+   "text": "51 42 Tobaks Handl:",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    835,
+    669,
+    934
+   ],
+   "text": "And: Kempes",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    19,
+    877,
+    106,
+    969
+   ],
+   "text": "52",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    894,
+    635,
+    969
+   ],
+   "text": "antangar hus",
+   "conf": 0.685
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    937,
+    633,
+    1012
+   ],
+   "text": "garl. Hyra",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    952,
+    354,
+    1012
+   ],
+   "text": "arfs",
+   "conf": 0.416
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    986,
+    614,
+    1084
+   ],
+   "text": "RDr 191: 32",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    1046,
+    670,
+    1154
+   ],
+   "text": "20: JuleC: finnstl",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    1118,
+    585,
+    1154
+   ],
+   "text": "h. A",
+   "conf": 0.524
+  }
+ ]
+}

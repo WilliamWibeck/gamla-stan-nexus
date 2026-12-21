@@ -1,0 +1,660 @@
+{
+ "image": "R0002231_0034.jpg",
+ "width": 3000,
+ "height": 2467,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    656,
+    89,
+    1111,
+    158
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    140,
+    1383,
+    269
+   ],
+   "text": "låtit söka Öfwerste Lieutenanten",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    238,
+    1365,
+    351
+   ],
+   "text": "i dess hemwist, där han dock",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    316,
+    1361,
+    432
+   ],
+   "text": "icke blifwit funnen, utan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    399,
+    1373,
+    511
+   ],
+   "text": "hade Herr Lagmannen Kloc¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    461,
+    1364,
+    581
+   ],
+   "text": "kan emellan 9. och 10. om af¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    545,
+    1365,
+    659
+   ],
+   "text": "tonen af en händelse träf¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    624,
+    1332,
+    728
+   ],
+   "text": "fat Öfwerste Lieutenanten,",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    712,
+    1369,
+    815
+   ],
+   "text": "gående å Nybron wid La¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    782,
+    1377,
+    908
+   ],
+   "text": "dugårdslandet, då han, efter",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    884,
+    1378,
+    994
+   ],
+   "text": "Herr Lagmannens anmodan,",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    970,
+    1387,
+    1085
+   ],
+   "text": "och uppå tilsägelse at han ha¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1052,
+    1379,
+    1171
+   ],
+   "text": "de med honom något angå¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1148,
+    1355,
+    1261
+   ],
+   "text": "laget at tala, satt sig ut¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1225,
+    1331,
+    1347
+   ],
+   "text": "med Herr Lagmannen i",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1315,
+    1350,
+    1428
+   ],
+   "text": "slädan, hwaruppå Herr Lag¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1400,
+    1398,
+    1499
+   ],
+   "text": "mannen underrättat öfver¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1471,
+    1310,
+    1582
+   ],
+   "text": "ste Lieutenanten om hans",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1566,
+    1327,
+    1686
+   ],
+   "text": "Kongl. Höghets ordres til hans",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1657,
+    1385,
+    1771
+   ],
+   "text": "arresterande samt förestält honom",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1748,
+    1369,
+    1869
+   ],
+   "text": "om icke, til undwikande af up¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1827,
+    1359,
+    1949
+   ],
+   "text": "märksamhet i händelse Öf¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1909,
+    1339,
+    2017
+   ],
+   "text": "werste Lieutenanten skulle i¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1995,
+    1357,
+    2108
+   ],
+   "text": "från sine rum under bevak¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    2087,
+    1339,
+    2172
+   ],
+   "text": "ning föras i arrest, det wore",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1932,
+    94,
+    2330,
+    152
+   ],
+   "text": "Den 18 Martii.",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    140,
+    2767,
+    272
+   ],
+   "text": "rådligast at åtfölja Herr Lagman¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    230,
+    2750,
+    350
+   ],
+   "text": "nen. Öfwerste Lieutenanten, som här¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    280,
+    2731,
+    426
+   ],
+   "text": "wid låtit förmärka någon häp¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    357,
+    2725,
+    494
+   ],
+   "text": "nad, hade likwäl förklarat sig",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    448,
+    2723,
+    551
+   ],
+   "text": "willig at fullgöra hwad Herr",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    510,
+    2700,
+    634
+   ],
+   "text": "Lagmannen föreslagit samt",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    578,
+    2646,
+    700
+   ],
+   "text": "fölgt honom hem, som då",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2517,
+    591,
+    2770,
+    651
+   ],
+   "text": "Herr Lagmannen",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2627,
+    636,
+    2736,
+    694
+   ],
+   "text": "ge¬",
+   "conf": 0.828
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    659,
+    2711,
+    784
+   ],
+   "text": "nast uti sin wagn fört Öf¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    739,
+    2742,
+    854
+   ],
+   "text": "werste Lieutenanten til Kong. Lif¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    817,
+    2740,
+    952
+   ],
+   "text": "Gardes Högwakten, hwarest han",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    908,
+    2745,
+    1018
+   ],
+   "text": "sedermera blifwit hållen un¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    982,
+    2190,
+    1072
+   ],
+   "text": "der bewakning.",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1756,
+    1071,
+    2728,
+    1188
+   ],
+   "text": "Hans Excellence Herr Grefwen",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1136,
+    2671,
+    1277
+   ],
+   "text": "och Riks Drotset gaf häruppå",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1216,
+    2752,
+    1339
+   ],
+   "text": "tilkänna, at Hans Kong. Majt",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1296,
+    2765,
+    1423
+   ],
+   "text": "behagat til honom öfwerläm¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1387,
+    2695,
+    1509
+   ],
+   "text": "na förr omnämde billette,",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1473,
+    2742,
+    1575
+   ],
+   "text": "hwilken war med blyarts",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1560,
+    2755,
+    1685
+   ],
+   "text": "skrifwen på fransyska språket,",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1636,
+    2162,
+    1762
+   ],
+   "text": "och nu uplästes.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1776,
+    1724,
+    2700,
+    1835
+   ],
+   "text": "Innan undersökningen",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1809,
+    2745,
+    1916
+   ],
+   "text": "widare företogs, anmälte As¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1892,
+    2763,
+    1995
+   ],
+   "text": "sessoren Lindbom, at han, til wärk¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1969,
+    2709,
+    2089
+   ],
+   "text": "ställande af den å afskedade",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    2045,
+    2750,
+    2165
+   ],
+   "text": "Capitainen Ankarströms papper an¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    2121,
+    2756,
+    2197
+   ],
+   "text": "befalte försegling, uti hans",
+   "conf": 0.992
+  }
+ ]
+}

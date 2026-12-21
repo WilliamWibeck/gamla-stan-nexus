@@ -1,0 +1,732 @@
+{
+ "image": "R0002231_0344.jpg",
+ "width": 3000,
+ "height": 2356,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    724,
+    97,
+    1079,
+    214
+   ],
+   "text": "Den 12 April",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    467,
+    174,
+    1376,
+    301
+   ],
+   "text": "Secreteraren alfwarsammeligen",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    267,
+    1388,
+    366
+   ],
+   "text": "förehållen at afgifva en uprigtig",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    332,
+    1364,
+    440
+   ],
+   "text": "och okonstlad bekännelse, om",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    401,
+    1356,
+    496
+   ],
+   "text": "alt hwad honom i denne del",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    474,
+    1218,
+    587
+   ],
+   "text": "woro bekant, bedyrade, at",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    553,
+    1351,
+    654
+   ],
+   "text": "icke kände någon plan til redo",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    622,
+    1391,
+    730
+   ],
+   "text": "tion eller eljest hört omtalas hwa",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    692,
+    1398,
+    813
+   ],
+   "text": "dermed åsyftades: anledningen",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    769,
+    1376,
+    876
+   ],
+   "text": "til Secreterarius yttrande härom",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    834,
+    1380,
+    944
+   ],
+   "text": "uti skriftelige anförandet, skul¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    915,
+    1386,
+    1005
+   ],
+   "text": "le endast wara reflexioner, som",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    991,
+    1389,
+    1078
+   ],
+   "text": "enär rykte inlupit, at Högst salig",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    1050,
+    1391,
+    1155
+   ],
+   "text": "Hans Kongl. Majt och Hans Kongl.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    1118,
+    1387,
+    1233
+   ],
+   "text": "Höghet Hertigen af Södermän¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    1183,
+    1383,
+    1307
+   ],
+   "text": "land med Swenska Slottorne",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    1265,
+    1379,
+    1366
+   ],
+   "text": "i Björkösund woro af Fjenden",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    1342,
+    1366,
+    1437
+   ],
+   "text": "instängde hos en och annan",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    1418,
+    1336,
+    1509
+   ],
+   "text": "upstått, om hvad, i händelse",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    1471,
+    1354,
+    1582
+   ],
+   "text": "af olycka med Konungen, då",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    1543,
+    1362,
+    1633
+   ],
+   "text": "warit at gjöra: De som med",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    1611,
+    1376,
+    1710
+   ],
+   "text": "slika tankar umgåtts och äfven",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    1691,
+    1350,
+    1771
+   ],
+   "text": "angående berörde arresteringar",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    1744,
+    1362,
+    1836
+   ],
+   "text": "talat, men hwilkas namn Se¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    1806,
+    1366,
+    1899
+   ],
+   "text": "creteraren icke skulle kunna up¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    1885,
+    1387,
+    1980
+   ],
+   "text": "gifwa, hälst han derigenom kun¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    1941,
+    1396,
+    2044
+   ],
+   "text": "de kasta skingga på oskyldige, hade",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    2019,
+    1353,
+    2126
+   ],
+   "text": "låtit sig regeras af lyssnad til",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1172,
+    2082,
+    1354,
+    2154
+   ],
+   "text": "frihet",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1985,
+    76,
+    2348,
+    194
+   ],
+   "text": "Den 12 April",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    174,
+    2632,
+    299
+   ],
+   "text": "frihet och warit intagne en del",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    263,
+    2618,
+    371
+   ],
+   "text": "af det Engelska och andre åter",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    341,
+    2633,
+    433
+   ],
+   "text": "af det i Frankrike rådande re¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    406,
+    2641,
+    506
+   ],
+   "text": "gerings sätt; dock hade Secretera¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    473,
+    2611,
+    583
+   ],
+   "text": "ren icke anledning tro det slike",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    538,
+    2609,
+    653
+   ],
+   "text": "tankesätt ännu warade, som",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    612,
+    2627,
+    707
+   ],
+   "text": "han icke eller för nummit nå¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    682,
+    2629,
+    802
+   ],
+   "text": "got, som kunde ledas til åsyf¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    746,
+    2640,
+    851
+   ],
+   "text": "tad ändring uti Regerings sät¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    818,
+    2655,
+    926
+   ],
+   "text": "tet; han hade icke hört någon",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    885,
+    2629,
+    990
+   ],
+   "text": "revolution wärkeligen wara",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    949,
+    2617,
+    1077
+   ],
+   "text": "påtänkt, utan endast omtalas",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1017,
+    2587,
+    1150
+   ],
+   "text": "hvad i händelsen theraf woro",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1091,
+    1942,
+    1191
+   ],
+   "text": "at gjöra.",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1701,
+    1162,
+    2668,
+    1272
+   ],
+   "text": "Med denna förklaring förmäl¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1234,
+    2612,
+    1346
+   ],
+   "text": "te Actor sig icke kunna åtnöjas,",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1294,
+    2644,
+    1401
+   ],
+   "text": "utan påstod, at til undwikande",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1368,
+    2631,
+    1456
+   ],
+   "text": "af alfwarsammare nedels wid",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1432,
+    2619,
+    1536
+   ],
+   "text": "tagande, dem Borgmästaren",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1494,
+    2641,
+    1584
+   ],
+   "text": "i annor händelse icke skulle kun¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1560,
+    2621,
+    1656
+   ],
+   "text": "na underlåta at till sannin¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1625,
+    2621,
+    1726
+   ],
+   "text": "gens updagande yrka, Secretera¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1697,
+    2631,
+    1799
+   ],
+   "text": "ren borde afgifwa en med rätta",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1760,
+    2575,
+    1859
+   ],
+   "text": "förhållandet enlig bekännelse,",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1822,
+    2644,
+    1924
+   ],
+   "text": "men Secreteraren förblef wid hwad",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1889,
+    2623,
+    1990
+   ],
+   "text": "han här ofwanföre til förklaring",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1954,
+    2664,
+    2052
+   ],
+   "text": "andragit och påstod sig icke hafwa der¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    2012,
+    2606,
+    2125
+   ],
+   "text": "uti til det ringaste emot sanning",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2394,
+    2114,
+    2585,
+    2181
+   ],
+   "text": "felat",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2756,
+    105,
+    2831,
+    174
+   ],
+   "text": "21",
+   "conf": 0.961
+  }
+ ]
+}

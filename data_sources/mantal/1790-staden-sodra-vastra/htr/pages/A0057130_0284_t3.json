@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0284_t3.jpg",
+ "width": 901,
+ "height": 931,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    37,
+    539,
+    131
+   ],
+   "text": "N: 658. et 659.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    93,
+    627,
+    225
+   ],
+   "text": "Ahuldsmeden",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    163,
+    640,
+    275
+   ],
+   "text": "RG: Sauers m f.s",
+   "conf": 0.782
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    239,
+    531,
+    340
+   ],
+   "text": "hus.",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    273,
+    643,
+    425
+   ],
+   "text": "årl. Hyra Rs: 50.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    362,
+    659,
+    490
+   ],
+   "text": "12: enkla fenstl:",
+   "conf": 0.834
+  }
+ ]
+}

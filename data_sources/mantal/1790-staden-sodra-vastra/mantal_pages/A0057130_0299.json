@@ -1,0 +1,100 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  2,
+  12,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Stats Secreteraren",
+    "head_name": "H: G: Franc",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Malström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Anders",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "Meubler.",
+     "1: gd uhr",
+     "1: rum med sidan"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 19,
+   "answer": {
+    "head_title": "Commissarien vid Assist: Cont.n",
+    "head_name": "Fr. Gerdes",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "dörrgård",
+      "name": "Dobois",
+      "count": 1,
+      "ages": [
+       1,
+       37,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: pinspr uhr",
+     "Kam: dreng: vid",
+     "Klädståndet"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 25,
+   "answer": {
+    "head_title": "Bru Torgstedts",
+    "head_name": "Nyoper Bod.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Cassimirborgs",
+     "Askas. Bruks",
+     "Bod"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  21
+ ]
+}

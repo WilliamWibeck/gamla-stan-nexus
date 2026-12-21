@@ -1,0 +1,133 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  16,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 15,
+   "answer": {
+    "head_title": "Groshandlare",
+    "head_name": "Hust. Carre",
+    "head_sex": null,
+    "head_age": 88,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Laquagen Peter",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jernholm",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: Sr uhr.",
+     "Menb. och äkta¬",
+     "förgyll: å Sänge",
+     "2 rum med sida",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 23,
+   "answer": {
+    "head_title": "Mr",
+    "head_name": "B: Sandells",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "Hof Jungke",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Notarium",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Wacktmäst.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gd uhr",
+     "Allmänna Brandförsäkr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 34,
+   "answer": {
+    "head_title": "Inrättningen",
+    "head_name": "And: Almqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Kryddkrämn",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "J: J: Jestrin",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. gd uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  16,
+  24
+ ]
+}

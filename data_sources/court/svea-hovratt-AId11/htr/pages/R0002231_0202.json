@@ -1,0 +1,648 @@
+{
+ "image": "R0002231_0202.jpg",
+ "width": 3000,
+ "height": 2394,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    583,
+    38,
+    1076,
+    140
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    138,
+    1344,
+    241
+   ],
+   "text": "det han icke kunde få honom",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    220,
+    1335,
+    337
+   ],
+   "text": "till sig. Han trodde ock nö¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    302,
+    1338,
+    412
+   ],
+   "text": "digt, med någon af Cheferne vid",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    384,
+    1362,
+    491
+   ],
+   "text": "Enke Drottningens Regemen¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    448,
+    1326,
+    559
+   ],
+   "text": "te öfwerenskomma, om",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    536,
+    1274,
+    651
+   ],
+   "text": "det samma, och chargerade",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    624,
+    1358,
+    735
+   ],
+   "text": "mig med den detaillen. Jag",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    704,
+    1335,
+    787
+   ],
+   "text": "uträttade likwäl icke den",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    791,
+    1353,
+    895
+   ],
+   "text": "Commission, ehuru jag sade ho¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    867,
+    1357,
+    978
+   ],
+   "text": "nom, at alt war bestäldt, all¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    947,
+    1340,
+    1062
+   ],
+   "text": "denstund jag tykte den Troup¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1037,
+    1348,
+    1144
+   ],
+   "text": "pen wara så obetydelig i fle¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1124,
+    1350,
+    1229
+   ],
+   "text": "re afseenden, at den förmo¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1203,
+    1315,
+    1322
+   ],
+   "text": "deligen då Casus inträffade",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1288,
+    1370,
+    1413
+   ],
+   "text": "skulle gjöra som de andre. Jag",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1377,
+    1358,
+    1493
+   ],
+   "text": "låfwade at bibehålla lugnet",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1458,
+    1348,
+    1572
+   ],
+   "text": "och det, men icke mera ha¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1548,
+    1355,
+    1649
+   ],
+   "text": "de jag ärnat göra. Jag kan",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1627,
+    1362,
+    1747
+   ],
+   "text": "heligt försäkra, at ingen Öf¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1706,
+    1388,
+    1842
+   ],
+   "text": "ficer, Under Officer eller Soldat",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1786,
+    1371,
+    1899
+   ],
+   "text": "i Gardiet, derom i minsta måt¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1870,
+    1360,
+    1970
+   ],
+   "text": "to war avexterade; Men Baron",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1956,
+    1345,
+    2080
+   ],
+   "text": "Carl Fredrik Ehrensvärd jemte fö¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    2047,
+    1358,
+    2178
+   ],
+   "text": "renämde Hartmansdorff wore",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    2121,
+    1371,
+    2243
+   ],
+   "text": "de enda officerare, med hvilka",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1945,
+    32,
+    2443,
+    146
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    124,
+    2695,
+    233
+   ],
+   "text": "jag communicerat den saken.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    200,
+    2701,
+    317
+   ],
+   "text": "Cancellie Rådet von Engeström",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    290,
+    2679,
+    403
+   ],
+   "text": "samt deß broder, Kongl: Secre¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    365,
+    2697,
+    478
+   ],
+   "text": "teraren Johan von Engeström vo¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    453,
+    2721,
+    573
+   ],
+   "text": "re derom af Påhlin averterade.",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    548,
+    2683,
+    667
+   ],
+   "text": "Riksdagen slöts hugnt, som",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    636,
+    2676,
+    756
+   ],
+   "text": "bekant är, och war åtgjärd",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    723,
+    2666,
+    844
+   ],
+   "text": "behöfdes lykligtwis på intet",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    812,
+    2679,
+    936
+   ],
+   "text": "sätt. Iag war sedan ibland",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    889,
+    2704,
+    1017
+   ],
+   "text": "hos Gubben Pechlin, och wi tal¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    987,
+    2710,
+    1112
+   ],
+   "text": "te wißerligen om helt indiffi¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1064,
+    2717,
+    1178
+   ],
+   "text": "ränta saker, utom et parda¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1155,
+    2731,
+    1261
+   ],
+   "text": "gar innan den stora olyckan",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1214,
+    2678,
+    1337
+   ],
+   "text": "skjedde, som nu utgjör må¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1307,
+    2681,
+    1434
+   ],
+   "text": "let för wår uprigtigaste häp¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1387,
+    2698,
+    1504
+   ],
+   "text": "nad, oro och sorg. Huru conver¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1480,
+    2659,
+    1611
+   ],
+   "text": "sation då föll sig, har jag re¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1565,
+    2714,
+    1703
+   ],
+   "text": "dan i min gårdags förklaring",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1636,
+    2688,
+    1758
+   ],
+   "text": "anfört, hwarwid intet är at",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1735,
+    2693,
+    1842
+   ],
+   "text": "andra. Wid min visite hos Can¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1816,
+    2687,
+    1930
+   ],
+   "text": "cellie Rådet von Engeström sam¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1896,
+    2700,
+    2014
+   ],
+   "text": "ma afton får jag endast til¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1967,
+    2710,
+    2096
+   ],
+   "text": "lägga det han sade, at om en",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    2095,
+    2673,
+    2187
+   ],
+   "text": "sådan coup någonsin skulle",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    2163,
+    2663,
+    2278
+   ],
+   "text": "skje, wore det tjenligast, under",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2810,
+    112,
+    2884,
+    187
+   ],
+   "text": "23.",
+   "conf": 0.992
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0197_t3.jpg",
+ "width": 913,
+ "height": 931,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    2,
+    665,
+    110
+   ],
+   "text": "8: enkla fenstl:",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    86,
+    671,
+    191
+   ],
+   "text": "pigan",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    121,
+    207,
+    639,
+    362
+   ],
+   "text": "89 Mur Gesäln",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    282,
+    683,
+    391
+   ],
+   "text": "Lars Lundström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    355,
+    653,
+    437
+   ],
+   "text": "1. Sr uti",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    400,
+    663,
+    495
+   ],
+   "text": "Hust:",
+   "conf": 0.774
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    470,
+    649,
+    558
+   ],
+   "text": "sos C: C: Frisa N: 478.",
+   "conf": 0.893
+  }
+ ]
+}

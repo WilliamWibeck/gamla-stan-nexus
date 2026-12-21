@@ -1,0 +1,195 @@
+{
+ "version": 2,
+ "n_lines": 41,
+ "model_heads": [
+  3,
+  23,
+  30,
+  36
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gandelsman",
+      "name": "Nisberg",
+      "count": 1,
+      "ages": [
+       94
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 22,
+   "answer": {
+    "head_title": "Annon Lamm",
+    "head_name": "Annon Lamm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "broder",
+      "name": "David",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Juda Pigan Rachen",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "betjent",
+      "name": "Jac:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "livisson",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "gulduhn",
+     "so uhr",
+     "guldehe",
+     "do",
+     "helm",
+     "wärden sjelf",
+     "huset",
+     "12: dubl: fenst.",
+     "1: enk. do"
+    ],
+    "rent": "36."
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "Gust: Cederman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "njo.",
+      "count": 1,
+      "ages": [
+       7,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Jan Pet:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Ernberg",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 34,
+   "answer": {
+    "head_title": "Jungfru Magd",
+    "head_name": "H: Kalbrecht",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "C: J: Cedderstedt",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 36,
+   "first": 36,
+   "last": 41,
+   "answer": {
+    "head_title": "Kjörberärs",
+    "head_name": "Hesslers",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "Rdr 251",
+     "5: 4",
+     "25: dub. fenst.",
+     "9 enkla do"
+    ],
+    "rent": "251"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  23,
+  30,
+  36
+ ]
+}

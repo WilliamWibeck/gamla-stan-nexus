@@ -1,0 +1,154 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  12,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Gros Handl:",
+    "head_name": "Carl Magr Nyströms",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "35: dubl: femt.",
+     "20 ank. do"
+    ],
+    "rent": "618: 16"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 24,
+   "answer": {
+    "head_title": "Snickaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Fr: Ivarsson",
+      "count": 1,
+      "ages": [
+       38,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "St uhr",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Er: Jerper",
+      "count": 1,
+      "ages": [
+       26,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Do And: Ekström",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Godar And: Westerberg",
+      "count": 1,
+      "ages": [
+       21,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lars Qvarnberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lars Svanberg",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "2 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 31,
+   "answer": {
+    "head_title": "Commissionarien",
+    "head_name": "And: Möller",
+    "head_sex": null,
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "hos Pålske nimestera",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     }
+    ],
+    "items": [
+     "3de",
+     "håller krog"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  12,
+  25
+ ]
+}

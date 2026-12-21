@@ -1,0 +1,171 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  3,
+  7,
+  12,
+  17
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Stalldrängen",
+    "head_name": "Ol: Wahlberg",
+    "head_sex": "m",
+    "head_age": 48,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Meijen",
+      "count": 1,
+      "ages": [
+       46
+      ]
+     },
+     {
+      "role": "son",
+      "name": "N:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "H: J:"
+    ],
+    "rent": "80."
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 11,
+   "answer": {
+    "head_title": "HofLaquayen",
+    "head_name": "Er: Hallgren",
+    "head_sex": null,
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       33,
+       5
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       9,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       9,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Slägtingen Ma",
+      "count": 1,
+      "ages": [
+       9,
+       9,
+       40
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Willardt",
+      "count": 1,
+      "ages": [
+       9,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 16,
+   "answer": {
+    "head_title": "Mannfarter",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "arbetare",
+      "name": null,
+      "count": 1,
+      "ages": [
+       38,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Marza A: Sella",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "Com: Rådet",
+    "head_name": "Brandenburgs hus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "29: dubl: fem",
+     "8 mkl. do"
+    ],
+    "rent": "Rdr 400."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  12,
+  17
+ ]
+}

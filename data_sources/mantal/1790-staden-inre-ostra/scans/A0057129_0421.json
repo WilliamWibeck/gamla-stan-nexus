@@ -1,0 +1,66 @@
+{
+ "image": "A0057129_0421.jpg",
+ "width": 5000,
+ "height": 3830,
+ "crop": [
+  765,
+  385,
+  1631,
+  3516
+ ],
+ "columns": {
+  "numbers": [
+   765,
+   929
+  ],
+  "name": [
+   929,
+   1428
+  ],
+  "ages": [
+   1428,
+   1631
+  ]
+ },
+ "lines": [
+  {
+   "text": "Hustru Erling",
+   "conf": 0.988,
+   "bbox": [
+    947,
+    3064,
+    1525,
+    3161
+   ],
+   "numbers": null,
+   "age": "1",
+   "n": 1
+  },
+  {
+   "text": "Södra Vict: Wäges",
+   "conf": 0.919,
+   "bbox": [
+    1040,
+    3116,
+    1629,
+    3228
+   ],
+   "numbers": null,
+   "age": "4",
+   "n": 2
+  },
+  {
+   "text": "Hustru Ekman",
+   "conf": 0.982,
+   "bbox": [
+    943,
+    3164,
+    1465,
+    3319
+   ],
+   "numbers": null,
+   "age": "1",
+   "n": 3
+  }
+ ]
+}

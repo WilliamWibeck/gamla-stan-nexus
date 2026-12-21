@@ -1,0 +1,328 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  3,
+  10,
+  12,
+  14,
+  16,
+  18,
+  20,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       3,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Groshandl",
+    "head_name": "Joh: Schön",
+    "head_sex": null,
+    "head_age": 86,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25,
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": [
+       29,
+       40
+      ]
+     }
+    ],
+    "items": [
+     "guldusa",
+     "guldusen",
+     "Cont: bete"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "N: G: Eichstedt",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gublusa",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 13,
+   "answer": {
+    "head_title": "C: D: Nisser",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1. gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 15,
+   "answer": {
+    "head_title": "N: Svahn",
+    "head_name": "Svahn",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 17,
+   "answer": {
+    "head_title": "J: C: Pfarr",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": "Gust:",
+    "head_name": "Gust: Löfling",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 26,
+   "answer": {
+    "head_title": "Madern",
+    "head_name": "St: Levin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "And:s",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "Nyberg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "silf. uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "pigale",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "2 rum med sidan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 38,
+   "answer": {
+    "head_title": "Greshandl. Magr",
+    "head_name": "Lindgren",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Er: Söder",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "stedt",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: guldehr",
+     "1: rum med sedan",
+     "13: dubl: fenst.",
+     "2: nekl: do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  12,
+  14,
+  16,
+  18,
+  20,
+  27
+ ]
+}

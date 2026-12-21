@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0051_t2.jpg",
+ "width": 1014,
+ "height": 1240,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    58,
+    32,
+    686,
+    156
+   ],
+   "text": "Aller 18 Registratoren",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    58,
+    32,
+    185,
+    157
+   ],
+   "text": "No 78.",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    108,
+    691,
+    211
+   ],
+   "text": "Nils Löfvengren",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    173,
+    592,
+    283
+   ],
+   "text": "i Packhuset.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    208,
+    652,
+    308
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    280,
+    662,
+    381
+   ],
+   "text": "Hust.",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    340,
+    663,
+    425
+   ],
+   "text": "1 gd uhr.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    378,
+    687,
+    493
+   ],
+   "text": "Den Gust: Ad:, Cont:",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    459,
+    683,
+    581
+   ],
+   "text": "skrifr i L. tulle",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    516,
+    667,
+    593
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    565,
+    667,
+    666
+   ],
+   "text": "2 dr 5 öre",
+   "conf": 0.6
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    643,
+    651,
+    782
+   ],
+   "text": "pigan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    63,
+    825,
+    712,
+    1006
+   ],
+   "text": "Ann 79 SilfwerKneckten",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    935,
+    720,
+    1044
+   ],
+   "text": "Er: Löfström",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    991,
+    672,
+    1081
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    1046,
+    689,
+    1129
+   ],
+   "text": "Hust.",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    1113,
+    668,
+    1216
+   ],
+   "text": "3. Sr 1 dr",
+   "conf": 0.832
+  }
+ ]
+}

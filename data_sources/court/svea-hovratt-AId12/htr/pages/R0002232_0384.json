@@ -1,0 +1,420 @@
+{
+ "image": "R0002232_0384.jpg",
+ "width": 3000,
+ "height": 2294,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2612,
+    45,
+    2860,
+    143
+   ],
+   "text": "Genomsatt",
+   "conf": 0.89
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1785,
+    124,
+    2422,
+    254
+   ],
+   "text": "År 1792 Den 7 Maji",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    239,
+    2616,
+    342
+   ],
+   "text": "Närwarande: Hans Excellence Herr",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    312,
+    2587,
+    407
+   ],
+   "text": "Nils Drotset, Presidenten Academia",
+   "conf": 0.934
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    383,
+    2604,
+    465
+   ],
+   "text": "Cancelleren, Riddaren och Commen¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    438,
+    2616,
+    551
+   ],
+   "text": "deuren af Kongl. Majts Orden, Hög¬",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    512,
+    2595,
+    611
+   ],
+   "text": "välborne Grefwe Carl Axel Wacht¬",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    587,
+    1852,
+    665
+   ],
+   "text": "Meister",
+   "conf": 0.928
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    604,
+    2690,
+    724
+   ],
+   "text": "Herr Vice Presidenten Adam Fredenstierna",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    687,
+    2592,
+    794
+   ],
+   "text": "Herrar HofRättsRåder och Assessorer:",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1826,
+    744,
+    2670,
+    851
+   ],
+   "text": "Baron Fredric Cronstedt, Riddare",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1839,
+    814,
+    2672,
+    915
+   ],
+   "text": "af Kong. Majts Nord Järne Orden",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1852,
+    880,
+    2166,
+    962
+   ],
+   "text": "Nils Zellén",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1857,
+    942,
+    2273,
+    1006
+   ],
+   "text": "Carl Joh: Norell",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1850,
+    989,
+    2488,
+    1067
+   ],
+   "text": "Isaac Joh: Hellmansson",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1845,
+    1043,
+    2587,
+    1138
+   ],
+   "text": "Johan Ludvig von Ehrenheim",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1848,
+    1103,
+    2462,
+    1194
+   ],
+   "text": "Magnus Petter Rosbeck",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1852,
+    1168,
+    2219,
+    1244
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1860,
+    1232,
+    2392,
+    1294
+   ],
+   "text": "Joh: Carl Stillman",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1860,
+    1285,
+    2249,
+    1357
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1854,
+    1329,
+    2431,
+    1415
+   ],
+   "text": "Joh: Wilhelm Herlin",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1393,
+    2518,
+    1502
+   ],
+   "text": "Herr Lagman Jör: Schroderlvin",
+   "conf": 0.932
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1868,
+    1449,
+    2358,
+    1527
+   ],
+   "text": "Carl Pet: Sebenius",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1876,
+    1515,
+    2431,
+    1587
+   ],
+   "text": "Eric Magnus Lönrerot",
+   "conf": 0.924
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1873,
+    1561,
+    2438,
+    1645
+   ],
+   "text": "Carl Guttaf Gråsteen",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1875,
+    1618,
+    2471,
+    1694
+   ],
+   "text": "Joh: Adam Widman",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1884,
+    1680,
+    2545,
+    1775
+   ],
+   "text": "Carl Gustaf Lindbom och",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1882,
+    1745,
+    2190,
+    1812
+   ],
+   "text": "Eric Lewin",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1708,
+    1792,
+    2683,
+    1891
+   ],
+   "text": "S: D: Sedan Protocollerne uti föra¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1698,
+    1851,
+    2696,
+    1955
+   ],
+   "text": "warande Högmål för den 1sta och 2dre",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1698,
+    1917,
+    2660,
+    2002
+   ],
+   "text": "i denne månad nu blifwit juste",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    1977,
+    2643,
+    2084
+   ],
+   "text": "rade, återstälte Actor, Borgmä¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2453,
+    2049,
+    2591,
+    2121
+   ],
+   "text": "sta¬",
+   "conf": 0.928
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2675,
+    138,
+    2876,
+    231
+   ],
+   "text": "Hald",
+   "conf": 0.729
+  }
+ ]
+}

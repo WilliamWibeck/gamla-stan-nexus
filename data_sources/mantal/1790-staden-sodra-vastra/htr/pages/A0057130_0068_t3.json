@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0068_t3.jpg",
+ "width": 917,
+ "height": 1323,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    73,
+    628,
+    187
+   ],
+   "text": "Assessoren och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    155,
+    642,
+    242
+   ],
+   "text": "Secreter: i Knogs",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    215,
+    649,
+    316
+   ],
+   "text": "Coll: Ol: Kumblin",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    281,
+    607,
+    367
+   ],
+   "text": "1 ynhr.",
+   "conf": 0.738
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    324,
+    647,
+    396
+   ],
+   "text": "Frun",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    371,
+    632,
+    459
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    406,
+    649,
+    529
+   ],
+   "text": "dreng. Pet: Hill¬",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    488,
+    641,
+    553
+   ],
+   "text": "bom",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    527,
+    633,
+    641
+   ],
+   "text": "2 pigor",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    579,
+    641,
+    694
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    669,
+    545,
+    751
+   ],
+   "text": "meubler.",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    705,
+    644,
+    818
+   ],
+   "text": "M ynpgifne förförl.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    776,
+    452,
+    833
+   ],
+   "text": "år",
+   "conf": 0.798
+  }
+ ]
+}

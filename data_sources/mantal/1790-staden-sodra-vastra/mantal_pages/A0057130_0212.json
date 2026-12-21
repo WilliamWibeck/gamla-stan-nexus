@@ -1,0 +1,150 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  3,
+  10,
+  16,
+  36
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "vunder",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Kopparslagaren",
+    "head_name": "Mr And: Roloff",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dr",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "751"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 14,
+   "answer": {
+    "head_title": "Gros Handl.",
+    "head_name": "Nyströms",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Stadens Pant"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 35,
+   "answer": {
+    "head_title": "Greshandl:",
+    "head_name": "Carl Robsansson",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lagnaij Jac Björck",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lund",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "29 dubel: fenstl",
+     "20. ankladt",
+     "årl: Hyra R: 373.",
+     "1: rum med sedan",
+     "menbler",
+     "1: do med do gredine",
+     "1: arbets häst"
+    ],
+    "rent": "R: 373."
+   }
+  },
+  {
+   "head": 36,
+   "first": 36,
+   "last": 38,
+   "answer": {
+    "head_title": "Husdreng",
+    "head_name": "And: Lundblom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1. Sr uhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  16,
+  36
+ ]
+}

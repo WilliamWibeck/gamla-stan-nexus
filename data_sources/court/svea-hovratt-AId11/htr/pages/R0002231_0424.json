@@ -1,0 +1,132 @@
+{
+ "image": "R0002231_0424.jpg",
+ "width": 3000,
+ "height": 2448,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    579,
+    56,
+    1011,
+    191
+   ],
+   "text": "Den 14 April",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    141,
+    1308,
+    285
+   ],
+   "text": "re med sanningen öfwerens¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    240,
+    690,
+    349
+   ],
+   "text": "stämmande.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    308,
+    1341,
+    440
+   ],
+   "text": "Samtelige witnen afträd¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    390,
+    1307,
+    495
+   ],
+   "text": "de och Öfwerste Lieutenanten",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    464,
+    1332,
+    579
+   ],
+   "text": "återfördes til Arresten; hwar¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    534,
+    1336,
+    656
+   ],
+   "text": "efter Kongl: HofRätten åt¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    614,
+    542,
+    728
+   ],
+   "text": "skildes.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    720,
+    633,
+    1285,
+    798
+   ],
+   "text": "E. R. Laurins",
+   "conf": 0.757
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2806,
+    67,
+    2876,
+    143
+   ],
+   "text": "62",
+   "conf": 0.857
+  }
+ ]
+}

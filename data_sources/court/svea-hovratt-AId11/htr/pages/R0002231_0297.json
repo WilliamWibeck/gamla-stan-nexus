@@ -1,0 +1,912 @@
+{
+ "image": "R0002231_0297.jpg",
+ "width": 3000,
+ "height": 2388,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    587,
+    55,
+    1010,
+    160
+   ],
+   "text": "Den 5 April",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    108,
+    1368,
+    240
+   ],
+   "text": "föröfwade swåra brott; med erin¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    179,
+    1357,
+    281
+   ],
+   "text": "dran til Herr Cancellie Rådet",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    247,
+    1366,
+    351
+   ],
+   "text": "at den delaktighet han redan er¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    312,
+    1368,
+    413
+   ],
+   "text": "känt torde finnas af swårare",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    374,
+    1380,
+    475
+   ],
+   "text": "beskaffenhet, än han sig föreställt",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    428,
+    1363,
+    532
+   ],
+   "text": "och at således Herr Cancellie Rå¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    495,
+    1336,
+    582
+   ],
+   "text": "det ej borde, genom et falskt hopp",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    555,
+    1352,
+    646
+   ],
+   "text": "låta sig hindras ifrån en upriktig",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    606,
+    1352,
+    717
+   ],
+   "text": "och fullständig bekännelse; men",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    664,
+    1377,
+    774
+   ],
+   "text": "Herr Cancellie Rådet nekade enstän¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    734,
+    1318,
+    849
+   ],
+   "text": "digt och bedyrade wid alt hwad",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    794,
+    1354,
+    907
+   ],
+   "text": "heligt wore, at han icke med sig",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    856,
+    1322,
+    976
+   ],
+   "text": "wißte någon mera brottslighet",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    917,
+    1346,
+    1035
+   ],
+   "text": "eller ägde annan Kunskap i",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    996,
+    1372,
+    1095
+   ],
+   "text": "förwarande mål, än den han",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1057,
+    1358,
+    1158
+   ],
+   "text": "redan upgifwit; förmenandes,",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1120,
+    1326,
+    1212
+   ],
+   "text": "at hans upriktighet och rena",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1179,
+    1359,
+    1273
+   ],
+   "text": "tänkesätt nogsamt wora åda¬",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1237,
+    1354,
+    1349
+   ],
+   "text": "ga lagde derigenom, at han",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1305,
+    1350,
+    1412
+   ],
+   "text": "genast friwilligt bekänt hvad",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1360,
+    1363,
+    1478
+   ],
+   "text": "tiläfwentyrs aldrig kunnat ho¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1437,
+    992,
+    1547
+   ],
+   "text": "nom öfwerbewisas.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1506,
+    1352,
+    1622
+   ],
+   "text": "På frågor tillade och förklarade",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1574,
+    1325,
+    1686
+   ],
+   "text": "Herr Cancellie Rådet widare: At",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1651,
+    1350,
+    1740
+   ],
+   "text": "han aldrig sjelf warit omtänkt",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1698,
+    1353,
+    1806
+   ],
+   "text": "om någre utwågar til föran¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1767,
+    1353,
+    1864
+   ],
+   "text": "dring i Regerings sättet, ej eller",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1833,
+    1346,
+    1940
+   ],
+   "text": "i öfwerläggning derom med nå¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1894,
+    1366,
+    2005
+   ],
+   "text": "gon annan sig inlåtit; At det",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    549,
+    1958,
+    1360,
+    2066
+   ],
+   "text": "emellan honom och Öfwer¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    546,
+    1959,
+    620,
+    2010
+   ],
+   "text": "som",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1970,
+    536,
+    2068
+   ],
+   "text": "samtal,",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    2029,
+    1346,
+    2158
+   ],
+   "text": "ste Lieutenanten Liljehorn i",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2004,
+    34,
+    2440,
+    172
+   ],
+   "text": "Den 5 April",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    110,
+    2727,
+    229
+   ],
+   "text": "i detta ämne förefallit, ej kunde",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    195,
+    2702,
+    291
+   ],
+   "text": "få namn af öfwerläggning, så",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    256,
+    2733,
+    346
+   ],
+   "text": "wida de ej asyftat något wist an¬",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2111,
+    305,
+    2281,
+    351
+   ],
+   "text": "wid dem",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2731,
+    309,
+    2948,
+    413
+   ],
+   "text": "blifwit tagite",
+   "conf": 0.914
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2117,
+    312,
+    2941,
+    410
+   ],
+   "text": "så ut någre beslut. blifwit tagit",
+   "conf": 0.81
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    323,
+    2073,
+    408
+   ],
+   "text": "damål, eller",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2108,
+    345,
+    2321,
+    415
+   ],
+   "text": "ståtel",
+   "conf": 0.461
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    371,
+    2721,
+    464
+   ],
+   "text": "utan hade desse bestått i blotta re¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    373,
+    2114,
+    464
+   ],
+   "text": "utan hade deße",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2126,
+    375,
+    2725,
+    448
+   ],
+   "text": "bestått i blotta re¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    440,
+    2740,
+    526
+   ],
+   "text": "flexioner, sådane som uti privata",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    492,
+    2731,
+    591
+   ],
+   "text": "sålskaper wänner emellan kun¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2252,
+    551,
+    2363,
+    592
+   ],
+   "text": "Herr",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2257,
+    552,
+    2709,
+    630
+   ],
+   "text": "Cancellie Rå¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    557,
+    2261,
+    652
+   ],
+   "text": "na förefalla; At",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    621,
+    2718,
+    720
+   ],
+   "text": "det ej kunde påminna sig näm¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    681,
+    2732,
+    787
+   ],
+   "text": "nen på de Chefoss, som han utur",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    728,
+    2722,
+    844
+   ],
+   "text": "Almanackan teknat på sin Pro¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    805,
+    2724,
+    913
+   ],
+   "text": "Memoria; At han under Riksda¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    883,
+    2710,
+    993
+   ],
+   "text": "gen i Gefle icke försport någon",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    940,
+    2719,
+    1056
+   ],
+   "text": "öfwerläggning om Konunga",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1009,
+    2685,
+    1110
+   ],
+   "text": "mordet, eller någon tilämnad",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1080,
+    2685,
+    1189
+   ],
+   "text": "förändring i Regerings sättet,",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1144,
+    2691,
+    1252
+   ],
+   "text": "eller då han hemkom ifrån",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1217,
+    2710,
+    1314
+   ],
+   "text": "Riksdagen haft minsta Kun¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1281,
+    2687,
+    1381
+   ],
+   "text": "skap, at sådant war å färde,",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1348,
+    2707,
+    1458
+   ],
+   "text": "förr än han om onsdagen den",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1409,
+    2723,
+    1505
+   ],
+   "text": "14. Martii af ÖfwersteLieutenan¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1480,
+    2691,
+    1586
+   ],
+   "text": "ten Liljehorn hört berättas",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1543,
+    2711,
+    1641
+   ],
+   "text": "hwad ofwanförmält är, hälst",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1609,
+    2707,
+    1710
+   ],
+   "text": "man wid Riksdagens slut trodt,",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1675,
+    2709,
+    1776
+   ],
+   "text": "at allmänna sakerne woro på",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1746,
+    2701,
+    1855
+   ],
+   "text": "ganska goda fötter. Han ha¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1809,
+    2703,
+    1933
+   ],
+   "text": "de i Gefle icke umgåtts hwar¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1875,
+    2683,
+    1974
+   ],
+   "text": "ken med Grefwe Ribbing eller",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1952,
+    2714,
+    2050
+   ],
+   "text": "Ankarström; den förre hade Herr",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    2027,
+    2701,
+    2143
+   ],
+   "text": "Cancellie Rådet någre gånger sedt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2799,
+    60,
+    2898,
+    138
+   ],
+   "text": "118.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2742,
+    309,
+    2954,
+    405
+   ],
+   "text": "blifwit tagite",
+   "conf": 0.921
+  }
+ ]
+}

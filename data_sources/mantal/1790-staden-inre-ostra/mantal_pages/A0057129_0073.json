@@ -1,0 +1,147 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  2,
+  7,
+  11,
+  18,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "A.a Kruus",
+    "head_sex": "f",
+    "head_age": 70,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       50
+      ]
+     }
+    ],
+    "items": [
+     "silf."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 10,
+   "answer": {
+    "head_title": "Gros Handle",
+    "head_name": "S Wm Leijon",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       40
+      ]
+     }
+    ],
+    "items": [
+     "silf.",
+     "uhr"
+    ],
+    "rent": "258"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Kronortjenaren",
+    "head_name": "Herr Jacobssons",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Stall och Vagns",
+     "husbyggnad",
+     "uthyres mot",
+     "RDr 66: 32",
+     "Commidet och"
+    ],
+    "rent": "RDr 66: 32"
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Groshandl.",
+    "head_name": "Brundenburgs",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Stallbyggnad",
+     "nyttjas til egit behöf"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 26,
+   "answer": {
+    "head_title": "Com: Rådet och",
+    "head_name": "L: Reiniers",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Stallbyggnad",
+     "nyttjas til egit behof"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  11,
+  18,
+  22
+ ]
+}

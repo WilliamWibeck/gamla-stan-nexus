@@ -1,0 +1,131 @@
+{
+ "version": 2,
+ "n_lines": 16,
+ "model_heads": [
+  3,
+  6,
+  13
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "kranckjandl",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 5,
+   "answer": {
+    "head_title": "And: De Jounge",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1. silf. uhr",
+     "2"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 12,
+   "answer": {
+    "head_title": "Dan: Keiser",
+    "head_name": "Dan: Keiser",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "wågdräng",
+      "name": "ank",
+      "count": 1,
+      "ages": [
+       58
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Stina Zetterbom",
+      "count": 1,
+      "ages": [
+       58,
+       25,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: rum med sidan"
+    ],
+    "rent": "474"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Kutskhust.",
+    "head_name": "Eva St:",
+    "head_sex": "f",
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "ses",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Consulan",
+      "name": "Piiron",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  6,
+  13
+ ]
+}

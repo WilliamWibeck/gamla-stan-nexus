@@ -1,0 +1,159 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  22,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 21,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Hans Wessman",
+    "head_sex": "m",
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Msr",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Fosterson",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Gesäl Lars",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Widström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Grsten Joh: Jo¬lander",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "A: Löfgren",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "6. della fr lufter",
+     "3. ankla",
+     "Uhr Fabriquarn",
+     "1: sr uhr",
+     "1: g. uhn",
+     "1: do uhr"
+    ],
+    "rent": "115:-"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 31,
+   "answer": {
+    "head_title": "Bokbindaren",
+    "head_name": "Joh: Goth: DitZinger",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       33
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10
+      ]
+     },
+     {
+      "role": "foster son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "And: Chr: Bergsten",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 34,
+   "answer": {
+    "head_title": "Gosen",
+    "head_name": "Ands Westerberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  22,
+  32
+ ]
+}

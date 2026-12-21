@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0302_t3.jpg",
+ "width": 896,
+ "height": 891,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    79,
+    622,
+    196
+   ],
+   "text": "Bagaren Pet:",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    133,
+    683,
+    223
+   ],
+   "text": "Dalman",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    188,
+    633,
+    270
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    239,
+    642,
+    325
+   ],
+   "text": "Hust.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    290,
+    640,
+    382
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    338,
+    633,
+    443
+   ],
+   "text": "foster dotter",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    409,
+    600,
+    527
+   ],
+   "text": "2 Gosar E l",
+   "conf": 0.766
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    472,
+    606,
+    549
+   ],
+   "text": "Elander",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    513,
+    645,
+    618
+   ],
+   "text": "Eri Lundell",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    574,
+    644,
+    694
+   ],
+   "text": "2 pigor",
+   "conf": 0.909
+  }
+ ]
+}

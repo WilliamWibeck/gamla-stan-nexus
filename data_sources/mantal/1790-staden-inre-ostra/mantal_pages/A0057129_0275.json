@@ -1,0 +1,247 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  13,
+  19,
+  29,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Kryddkrämn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "J: Tillman.",
+    "head_name": "J: Tillman.",
+    "head_sex": null,
+    "head_age": 56,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Bodgosten Carl",
+      "count": 2,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Fr: Plomqvist",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Pgt: Lönqvist",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: gulduset"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 18,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "Lars Lindberg",
+    "head_sex": "m",
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Cron",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Thenn Jut:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 28,
+   "answer": {
+    "head_title": "Hust: Höijer",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "besvära",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "Victualle hand",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "Olof Wiman",
+      "name": "Olof Wiman",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "Bodgas Axel",
+      "name": "Bodgas Axel",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "Pontan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 33,
+   "answer": {
+    "head_title": "Underskeppn",
+    "head_name": "Lena C: Tornberg",
+    "head_sex": "f",
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "på Klotten",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hon",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 35,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Cath Lundahl",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  19,
+  29,
+  34
+ ]
+}

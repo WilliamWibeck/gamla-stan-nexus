@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0020_t3.jpg",
+ "width": 962,
+ "height": 826,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    55,
+    706,
+    150
+   ],
+   "text": "Bokhandlaren",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    101,
+    719,
+    191
+   ],
+   "text": "B: Holmén",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    160,
+    640,
+    233
+   ],
+   "text": "1: do uhr",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    177,
+    718,
+    287
+   ],
+   "text": "dotr: An: Bendick",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    264,
+    678,
+    346
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  }
+ ]
+}

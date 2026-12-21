@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0392_t1.jpg",
+ "width": 878,
+ "height": 1080,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    22,
+    294,
+    162,
+    348
+   ],
+   "text": "3 1/2 ör",
+   "conf": 0.629
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    342,
+    643,
+    446
+   ],
+   "text": "n. 876. Transport",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    21,
+    414,
+    625,
+    544
+   ],
+   "text": "Anno Austitiarien M.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    488,
+    607,
+    574
+   ],
+   "text": "Toffén",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    539,
+    608,
+    612
+   ],
+   "text": "1. gd up¬",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    580,
+    526,
+    684
+   ],
+   "text": "vid Drab: Carpian",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    615,
+    606,
+    756
+   ],
+   "text": "dreng: B: Rd",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    685,
+    662,
+    780
+   ],
+   "text": "Wibom",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    802,
+    651,
+    923
+   ],
+   "text": "Expeditions",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    21,
+    884,
+    642,
+    1006
+   ],
+   "text": "Afl. 2 Lang. Secreter",
+   "conf": 0.731
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    947,
+    662,
+    1055
+   ],
+   "text": "Lagerbring",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1010,
+    618,
+    1078
+   ],
+   "text": "1: gd åhr",
+   "conf": 0.912
+  }
+ ]
+}

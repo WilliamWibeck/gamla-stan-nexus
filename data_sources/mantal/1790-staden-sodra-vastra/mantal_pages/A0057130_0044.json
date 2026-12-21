@@ -1,0 +1,260 @@
+{
+ "version": 2,
+ "n_lines": 44,
+ "model_heads": [
+  4,
+  18,
+  26,
+  28,
+  32,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 4,
+   "first": 4,
+   "last": 17,
+   "answer": {
+    "head_title": "Gros Handl: A: T:",
+    "head_name": "Westerberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "Compagnonen",
+      "name": "G: Wickman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "informatoren",
+      "name": "Arti",
+      "count": 1,
+      "ages": [
+       39,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: guldehr",
+     "1: gulduse",
+     "1 gd uhr",
+     "1 gd uhr",
+     "i Handels Compel",
+     "C: Mantalen"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 25,
+   "answer": {
+    "head_title": "Pastoren",
+    "head_name": "Frontin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Usa",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: rum med sidan Mars",
+     "1: par väget hästar",
+     "1: par arbets do",
+     "32 dubl: förestl:",
+     "19: ankl: d",
+     "4: Contr bete O"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 27,
+   "answer": {
+    "head_title": "Nordeling",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 31,
+   "answer": {
+    "head_title": "J: C:",
+    "head_name": "C: Floor.",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Schönmeijer",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Schönmeijer",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 44,
+   "answer": {
+    "head_title": "And:",
+    "head_name": "And: Broberg",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "Jungfru",
+      "name": "An: Hr Åkerblom",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Laquaijen",
+      "name": "B: Sjöström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Sr",
+      "name": "Uhr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Kutskan",
+      "name": "Er. Ehrenström",
+      "count": 1,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "Sr",
+      "name": "Up",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Husrus arbetsdräng",
+      "name": "And: Schalin",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "Sn",
+      "name": "Uhr",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Pigar",
+      "name": null,
+      "count": 4,
+      "ages": [
+       25,
+       2,
+       28,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "Sr uhr",
+     "1: Sr up",
+     "husrus arbetsdräng",
+     "4 pigar"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  18,
+  26,
+  28,
+  32
+ ]
+}

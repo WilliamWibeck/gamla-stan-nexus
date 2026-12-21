@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0081_t3.jpg",
+ "width": 901,
+ "height": 948,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    387,
+    1,
+    647,
+    74
+   ],
+   "text": "1. do uhr",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    1,
+    646,
+    75
+   ],
+   "text": "1. do uhr",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    178,
+    21,
+    651,
+    162
+   ],
+   "text": "Assen Salom.",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    27,
+    644,
+    166
+   ],
+   "text": "G. os en Salom.",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    101,
+    638,
+    200
+   ],
+   "text": "Flyth",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    376,
+    101,
+    642,
+    202
+   ],
+   "text": "Flyth",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    173,
+    653,
+    283
+   ],
+   "text": "2 pgor",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    393,
+    174,
+    649,
+    301
+   ],
+   "text": "2 pgor",
+   "conf": 0.843
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0228_t1.jpg",
+ "width": 927,
+ "height": 1106,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    377,
+    665,
+    471
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    446,
+    656,
+    555
+   ],
+   "text": "Skrädd: Aphul",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    531,
+    672,
+    619
+   ],
+   "text": "And: Blomgren",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    601,
+    543,
+    696
+   ],
+   "text": "fing N: 632.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    698,
+    672,
+    811
+   ],
+   "text": "Peruque Mak",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    774,
+    667,
+    893
+   ],
+   "text": "Gesäln Johan",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    848,
+    644,
+    932
+   ],
+   "text": "Lithbom",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    907,
+    653,
+    1011
+   ],
+   "text": "hos Längren N: 687.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    960,
+    653,
+    1062
+   ],
+   "text": "Hust:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    1035,
+    652,
+    1102
+   ],
+   "text": "pigan",
+   "conf": 0.983
+  }
+ ]
+}

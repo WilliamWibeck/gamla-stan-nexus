@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0359_t3.jpg",
+ "width": 858,
+ "height": 931,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    126,
+    25,
+    632,
+    132
+   ],
+   "text": "Af General Lieutenn",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    89,
+    603,
+    200
+   ],
+   "text": "och Lundshöfding:",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    150,
+    630,
+    248
+   ],
+   "text": "Carl Rappe",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    223,
+    615,
+    320
+   ],
+   "text": "2 pigor 5",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    276,
+    597,
+    388
+   ],
+   "text": "dess öfrige folck",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    347,
+    631,
+    459
+   ],
+   "text": "skrift. Småland",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    503,
+    574,
+    677
+   ],
+   "text": "Pigan Sta",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    614,
+    654,
+    718
+   ],
+   "text": "Holmström",
+   "conf": 0.986
+  }
+ ]
+}

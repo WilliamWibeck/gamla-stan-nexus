@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0191_t3.jpg",
+ "width": 835,
+ "height": 1075,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    4,
+    655,
+    144
+   ],
+   "text": "Skomak: gesä",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    111,
+    653,
+    232
+   ],
+   "text": "Borenholm",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    179,
+    630,
+    286
+   ],
+   "text": "Hust.",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    255,
+    625,
+    358
+   ],
+   "text": "hos Wahlman N: 521.",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    323,
+    641,
+    406
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    371,
+    339,
+    442
+   ],
+   "text": "O",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    378,
+    653,
+    514
+   ],
+   "text": "håller Krog",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    463,
+    596,
+    579
+   ],
+   "text": "No 411.",
+   "conf": 0.994
+  }
+ ]
+}

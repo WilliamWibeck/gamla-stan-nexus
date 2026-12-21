@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0427_t2.jpg",
+ "width": 916,
+ "height": 1252,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    103,
+    816,
+    275
+   ],
+   "text": "Notfiskare Ansbetet",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    225,
+    899,
+    394
+   ],
+   "text": "LotsInspectoren Björk",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    679,
+    347,
+    902,
+    494
+   ],
+   "text": "Aprol",
+   "conf": 0.716
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    427,
+    739,
+    598
+   ],
+   "text": "Hustru Hudding",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    554,
+    893,
+    742
+   ],
+   "text": "Hustru Brita Fischer",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    690,
+    692,
+    849
+   ],
+   "text": "Hustru Steglund",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    825,
+    694,
+    983
+   ],
+   "text": "Hustru Dahlman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    926,
+    888,
+    1061
+   ],
+   "text": "Söder i Stagta",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    1030,
+    835,
+    1154
+   ],
+   "text": "Ålderman Djurberg",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    1158,
+    906,
+    1246
+   ],
+   "text": "Bisittaren Lars Kinnning",
+   "conf": 0.813
+  }
+ ]
+}

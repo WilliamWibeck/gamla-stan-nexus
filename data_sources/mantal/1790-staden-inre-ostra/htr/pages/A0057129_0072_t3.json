@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0072_t3.jpg",
+ "width": 1013,
+ "height": 979,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    74,
+    685,
+    164
+   ],
+   "text": "Intendenten vid Alle",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    138,
+    673,
+    213
+   ],
+   "text": "25 manna Brandför¬",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    190,
+    674,
+    267
+   ],
+   "text": "säkringen och Stads",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    240,
+    661,
+    328
+   ],
+   "text": "v: Archstecten Er:",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    292,
+    665,
+    360
+   ],
+   "text": "Palmstedt",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    319,
+    257,
+    397
+   ],
+   "text": "4",
+   "conf": 0.328
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    341,
+    662,
+    422
+   ],
+   "text": "1 gulduhr",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    393,
+    642,
+    464
+   ],
+   "text": "Frun",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    447,
+    653,
+    518
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    485,
+    618,
+    549
+   ],
+   "text": "son",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    436,
+    530,
+    652,
+    628
+   ],
+   "text": "3 pigor 2",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    566,
+    652,
+    708
+   ],
+   "text": "3: rum med sedan",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    672,
+    579,
+    758
+   ],
+   "text": "Meubler.",
+   "conf": 0.965
+  }
+ ]
+}

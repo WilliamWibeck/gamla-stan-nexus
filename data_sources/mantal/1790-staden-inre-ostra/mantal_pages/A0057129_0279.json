@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  13,
+  18,
+  23,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "Cls Röhl",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "gulduse",
+      "name": "Sus: Gusta",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "guldelhe",
+      "name": "Dr H: Ström",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "Gesäl",
+      "name": "Svan",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "And",
+      "name": "Gust: Rosander",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Dreng",
+      "name": "Jan Grandin",
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "pigor",
+      "name": null,
+      "count": 4,
+      "ages": [
+       2,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "gulduse",
+     "guldelhe",
+     "silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": "Band Fabriquens",
+    "head_name": "And: Gust: Genrzell",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gulduhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "gultuhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: gultuhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 22,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfrun",
+      "name": "Öberg",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "B: Glanstedt",
+      "count": 1,
+      "ages": [
+       20,
+       22,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Boden.",
+     "Boden"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 31,
+   "answer": {
+    "head_title": "Sillpackaren",
+    "head_name": "Lars Lundin",
+    "head_sex": "m",
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "swärmodren",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jerle",
+      "count": 1,
+      "ages": [
+       5,
+       20,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 33,
+   "answer": {
+    "head_title": "Mobergs Priviln",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  18,
+  23,
+  32
+ ]
+}

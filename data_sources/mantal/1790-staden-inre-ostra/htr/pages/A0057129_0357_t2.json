@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0357_t2.jpg",
+ "width": 881,
+ "height": 1061,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    22,
+    395,
+    105
+   ],
+   "text": "Hof",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    22,
+    659,
+    163
+   ],
+   "text": "Ericksdotter",
+   "conf": 0.739
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    115,
+    660,
+    210
+   ],
+   "text": "Nils Rosengren",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    169,
+    645,
+    251
+   ],
+   "text": "1 silf. uhr",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    230,
+    562,
+    326
+   ],
+   "text": "på Kronostat.",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    249,
+    660,
+    368
+   ],
+   "text": "Hust:",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    459,
+    319,
+    637,
+    400
+   ],
+   "text": "son",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    374,
+    625,
+    471
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    471,
+    645,
+    605
+   ],
+   "text": "Contrall: wid",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    554,
+    645,
+    687
+   ],
+   "text": "Sps Mag: Direct:",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    622,
+    646,
+    747
+   ],
+   "text": "Joh: Jac: Wolff",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    698,
+    643,
+    800
+   ],
+   "text": "1: sist. uhr",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    749,
+    634,
+    859
+   ],
+   "text": "Hust.",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    804,
+    637,
+    890
+   ],
+   "text": "date",
+   "conf": 0.686
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    864,
+    654,
+    936
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    904,
+    663,
+    1023
+   ],
+   "text": "håller Krog",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    959,
+    522,
+    1041
+   ],
+   "text": "No 661.",
+   "conf": 0.998
+  }
+ ]
+}

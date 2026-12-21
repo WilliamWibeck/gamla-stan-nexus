@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0225_t1.jpg",
+ "width": 911,
+ "height": 1017,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    373,
+    680,
+    484
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    445,
+    693,
+    626
+   ],
+   "text": "Qvart: Erisicton",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    598,
+    602,
+    697
+   ],
+   "text": "N. 546 til 550.",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    11,
+    666,
+    658,
+    832
+   ],
+   "text": "43 799 Registrateren No",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    787,
+    667,
+    910
+   ],
+   "text": "32. dublig Förster lufter",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    6,
+    805,
+    101,
+    904
+   ],
+   "text": "53.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    878,
+    647,
+    976
+   ],
+   "text": "är Herr Rp. 198:16",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    942,
+    672,
+    1015
+   ],
+   "text": "1/2 års do 57. 27.",
+   "conf": 0.887
+  }
+ ]
+}

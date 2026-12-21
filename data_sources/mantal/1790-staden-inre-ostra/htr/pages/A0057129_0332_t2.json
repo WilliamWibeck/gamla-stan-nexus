@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0332_t2.jpg",
+ "width": 842,
+ "height": 973,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    29,
+    598,
+    167
+   ],
+   "text": "Pobs Handl: Bet",
+   "conf": 0.775
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    116,
+    598,
+    227
+   ],
+   "text": "Joh: Wahlin",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    171,
+    602,
+    253
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    230,
+    597,
+    327
+   ],
+   "text": "Hust.",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    302,
+    600,
+    415
+   ],
+   "text": "skrifts hos Ulvik N. 833",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    359,
+    583,
+    440
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    452,
+    613,
+    625
+   ],
+   "text": "Jungfru Rebecka",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    548,
+    606,
+    657
+   ],
+   "text": "Granqvist",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    617,
+    372,
+    683
+   ],
+   "text": ".tz",
+   "conf": 0.45
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    685,
+    608,
+    834
+   ],
+   "text": "Sjöms Hust:",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    788,
+    598,
+    904
+   ],
+   "text": "An: Lisa Julius",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    858,
+    522,
+    966
+   ],
+   "text": "man rymd.",
+   "conf": 0.973
+  }
+ ]
+}

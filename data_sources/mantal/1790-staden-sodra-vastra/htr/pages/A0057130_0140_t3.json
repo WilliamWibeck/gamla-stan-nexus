@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0140_t3.jpg",
+ "width": 891,
+ "height": 1182,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    455,
+    1,
+    590,
+    64
+   ],
+   "text": "do",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    39,
+    642,
+    157
+   ],
+   "text": "dreng: Carl Dalgren",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    115,
+    614,
+    206
+   ],
+   "text": "2 pigor",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    162,
+    641,
+    277
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    258,
+    552,
+    341
+   ],
+   "text": "Mendler.",
+   "conf": 0.721
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    303,
+    638,
+    410
+   ],
+   "text": "1: par Häster",
+   "conf": 0.945
+  }
+ ]
+}

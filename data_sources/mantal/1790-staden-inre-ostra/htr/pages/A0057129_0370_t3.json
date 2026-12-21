@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0370_t3.jpg",
+ "width": 895,
+ "height": 1104,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    25,
+    674,
+    156
+   ],
+   "text": "För detta Hof¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    118,
+    635,
+    229
+   ],
+   "text": "Junkaren",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    153,
+    703,
+    285
+   ],
+   "text": "Mannercrantz",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    287,
+    532,
+    357
+   ],
+   "text": "N: 933.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    327,
+    709,
+    456
+   ],
+   "text": "Bco Kammereran",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    405,
+    703,
+    521
+   ],
+   "text": "ankefrun Ma Ge¬",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    461,
+    680,
+    539
+   ],
+   "text": "Jerdes",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    512,
+    684,
+    615
+   ],
+   "text": "dotr: Sta Grn",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    454,
+    570,
+    636,
+    665
+   ],
+   "text": "son",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    625,
+    682,
+    732
+   ],
+   "text": "2 pigor",
+   "conf": 0.969
+  }
+ ]
+}

@@ -1,0 +1,672 @@
+{
+ "image": "R0002231_0129.jpg",
+ "width": 3000,
+ "height": 2424,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    727,
+    81,
+    1139,
+    173
+   ],
+   "text": "Den 24 Martii.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    129,
+    1396,
+    273
+   ],
+   "text": "banemannen och då Lundquist svarat",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    234,
+    1369,
+    367
+   ],
+   "text": "sig sådant icke weta, ytterligare",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    327,
+    1397,
+    448
+   ],
+   "text": "uprepat, at det icke wore möjeligt.",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    389,
+    996,
+    462
+   ],
+   "text": "Widare berättade Lundqvist",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    428,
+    1382,
+    527
+   ],
+   "text": "At han aldrig sett Rådman Alegren",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    494,
+    1358,
+    623
+   ],
+   "text": "hos Baronen; men det påminte sig",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    580,
+    1376,
+    711
+   ],
+   "text": "Lundquist, at han ifrån Alegren häm¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    672,
+    1364,
+    808
+   ],
+   "text": "tat böcker åt Baronen, hwaraf en",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    752,
+    1404,
+    881
+   ],
+   "text": "ännu wore uti Baronens rum qvar¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    860,
+    1380,
+    985
+   ],
+   "text": "liggande, äfwen som at Lundquist",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    955,
+    1370,
+    1079
+   ],
+   "text": "en gång warit af Baronen skickad",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1032,
+    1311,
+    1156
+   ],
+   "text": "med et bref till Alegren. Afträdde.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1141,
+    1358,
+    1275
+   ],
+   "text": "Assessoren Svensson och Stads Chivurgus",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1237,
+    1399,
+    1360
+   ],
+   "text": "Nathorst fingo på anmälan företräde,",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    690,
+    1312,
+    782,
+    1365
+   ],
+   "text": "dem",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    713,
+    1334,
+    1363,
+    1461
+   ],
+   "text": "deras felacktighet wid",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1341,
+    689,
+    1443
+   ],
+   "text": "och förehöllss",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1421,
+    1374,
+    1538
+   ],
+   "text": "Besicktnings attestens underskrifwande,",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1079,
+    1503,
+    1209,
+    1571
+   ],
+   "text": "samt",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1514,
+    1396,
+    1634
+   ],
+   "text": "utan Edelig förplicktelse, och tillsades",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1164,
+    1521,
+    1392,
+    1635
+   ],
+   "text": "tillsades",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1617,
+    1385,
+    1721
+   ],
+   "text": "nu at witnesEd aflägga, hwilket de",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1690,
+    1371,
+    1814
+   ],
+   "text": "ock fullgiorde, och därefter förmälte",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1790,
+    1382,
+    1907
+   ],
+   "text": "sig icke hafwa något at till sam¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1875,
+    1415,
+    2002
+   ],
+   "text": "ma Attest lägga. I öfrigt och uppå Borg¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1970,
+    1396,
+    2087
+   ],
+   "text": "mästaren Fagersköms anhållan, skul¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    2055,
+    1387,
+    2194
+   ],
+   "text": "le Majoren von Rofen, Assessoren Schult¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    2147,
+    1421,
+    2262
+   ],
+   "text": "zenheim, Kong. HofPredikanten Lehn¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1895,
+    99,
+    2541,
+    254
+   ],
+   "text": "1792. den 24. Martii.",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    231,
+    2676,
+    332
+   ],
+   "text": "Vid Protocollet vice Notarien Orbom.",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    319,
+    2652,
+    437
+   ],
+   "text": "S: D: Anmälte underteknad at",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    434,
+    2639,
+    526
+   ],
+   "text": "då Protocollerne för den 17. och 18.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    493,
+    2645,
+    582
+   ],
+   "text": "i denne månad uti undersök",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    573,
+    2673,
+    663
+   ],
+   "text": "ningsmålet, rörande det å Ko¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    639,
+    2665,
+    744
+   ],
+   "text": "nungens höga Person tilärna",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    702,
+    2658,
+    812
+   ],
+   "text": "de grufweliga mord, i dag blif¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    799,
+    2618,
+    900
+   ],
+   "text": "wit för de til uplysning här¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    857,
+    2654,
+    952
+   ],
+   "text": "utinnan berörde dagar af¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    924,
+    2655,
+    1042
+   ],
+   "text": "hörde personer justeradt, hade",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1003,
+    2669,
+    1119
+   ],
+   "text": "deras uti samma Protocoller in¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1094,
+    2670,
+    1215
+   ],
+   "text": "tagne berättelser blifwit til",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1179,
+    2659,
+    1272
+   ],
+   "text": "alla delar erkände, utom det",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1258,
+    2662,
+    1361
+   ],
+   "text": "at drängen Peter Barck, Ca¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1339,
+    2649,
+    1467
+   ],
+   "text": "pitainen Carl Johan Gyllencreutz",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1426,
+    2660,
+    1553
+   ],
+   "text": "och Pistol-Smeden Kauffman, där¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1501,
+    2668,
+    1630
+   ],
+   "text": "wid gjort följande tilläggnin¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1627,
+    1881,
+    1723
+   ],
+   "text": "gar.",
+   "conf": 0.912
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1679,
+    2651,
+    1793
+   ],
+   "text": "1o Drängen Barck, hwilken wid",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1777,
+    2666,
+    1895
+   ],
+   "text": "förhöret den 17. i denne månad",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1858,
+    2610,
+    1962
+   ],
+   "text": "sagt sig wara den, som til",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1921,
+    2648,
+    2034
+   ],
+   "text": "Kongl. Kanner-Tjenaren Remij",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    2019,
+    2577,
+    2107
+   ],
+   "text": "upburit et å Norrmalms",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    2096,
+    2680,
+    2185
+   ],
+   "text": "torg af en okänd person emot¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2732,
+    116,
+    2790,
+    200
+   ],
+   "text": "17.",
+   "conf": 0.973
+  }
+ ]
+}

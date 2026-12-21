@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0144_t1.jpg",
+ "width": 937,
+ "height": 1231,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    436,
+    672,
+    525
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    509,
+    631,
+    590
+   ],
+   "text": "N: 371. til 380.",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    570,
+    681,
+    667
+   ],
+   "text": "Kämnären",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    635,
+    652,
+    736
+   ],
+   "text": "Carl Rydin",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    695,
+    646,
+    780
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    752,
+    683,
+    845
+   ],
+   "text": "Frun",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    810,
+    677,
+    921
+   ],
+   "text": "16 dubl: senstl",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    888,
+    600,
+    977
+   ],
+   "text": "8: mkl. do",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    935,
+    640,
+    1038
+   ],
+   "text": "6 mindre do",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    1014,
+    652,
+    1122
+   ],
+   "text": "årl. hyra",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    1082,
+    647,
+    1204
+   ],
+   "text": "Rßr 161: 5: 4.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1151,
+    645,
+    1226
+   ],
+   "text": "pigan",
+   "conf": 0.962
+  }
+ ]
+}

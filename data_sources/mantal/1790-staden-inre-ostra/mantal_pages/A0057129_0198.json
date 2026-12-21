@@ -1,0 +1,184 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  3,
+  20,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 19,
+   "answer": {
+    "head_title": "Gjörielmak",
+    "head_name": "Sam: Renner",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "fru A: G: Stålberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Fosterson",
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "And: Malm",
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. silf. uhr",
+     "1 do   [age: 8]",
+     "1: sistl uhr",
+     "14 dubbl: fenstl",
+     "5: mel: do",
+     "to",
+     "11: mindre 5",
+     "RägtingensJung"
+    ],
+    "rent": "211: 5: 1."
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Chr: Wigelius",
+    "head_name": "Chr: Wigelius",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "Lor",
+      "name": "Ekebom",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Gossen",
+      "name": "Jan Er:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Forssberg",
+      "name": "Forssberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Landttulls",
+      "name": "Wackt",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "mäst:",
+    "head_name": "And: Lundberg",
+    "head_sex": "m",
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Krog N: 200"
+    ],
+    "rent": "200"
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 37,
+   "answer": {
+    "head_title": "V: Häradshöfding",
+    "head_name": "Lor: Engzelius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "än Märta",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Madric St: Lov:",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Pauli",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "hästl"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  20,
+  26,
+  30
+ ]
+}

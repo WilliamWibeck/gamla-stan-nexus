@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0222_t2.jpg",
+ "width": 882,
+ "height": 1240,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    6,
+    627,
+    107
+   ],
+   "text": "An: St: Nordgren",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    50,
+    566,
+    129
+   ],
+   "text": "son",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    104,
+    618,
+    229
+   ],
+   "text": "Jungfru Soph.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    165,
+    617,
+    283
+   ],
+   "text": "Klinth",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    355,
+    623,
+    483
+   ],
+   "text": "UpbördsCom¬",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    431,
+    614,
+    528
+   ],
+   "text": "Ankan Ebba",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    494,
+    621,
+    599
+   ],
+   "text": "Soph: Hageman",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    570,
+    600,
+    649
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    614,
+    621,
+    737
+   ],
+   "text": "håller Tracturs",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    697,
+    538,
+    778
+   ],
+   "text": "näring",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    770,
+    621,
+    936
+   ],
+   "text": "Jungfru Ma",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    890,
+    631,
+    988
+   ],
+   "text": "Lotta Ekerman",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    949,
+    610,
+    1039
+   ],
+   "text": "vid Dram Theat:",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    1049,
+    631,
+    1204
+   ],
+   "text": "Pigan Lov: Ulr:",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1131,
+    640,
+    1238
+   ],
+   "text": "Nyström",
+   "conf": 0.997
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0179_t2.jpg",
+ "width": 902,
+ "height": 1039,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    3,
+    657,
+    141
+   ],
+   "text": "LandtRänt¬",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    102,
+    627,
+    225
+   ],
+   "text": "Mästl: N: A:",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    176,
+    601,
+    264
+   ],
+   "text": "Falck",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    238,
+    600,
+    320
+   ],
+   "text": "1. gd uhr",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    298,
+    648,
+    378
+   ],
+   "text": "Frun",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    342,
+    641,
+    432
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    404,
+    647,
+    514
+   ],
+   "text": "4 Sr 1 dr",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    478,
+    642,
+    607
+   ],
+   "text": "Sotv. Soph: Cass:",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    582,
+    637,
+    715
+   ],
+   "text": "2 pagor",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    880,
+    686,
+    1033
+   ],
+   "text": "vart: Jason",
+   "conf": 0.89
+  }
+ ]
+}

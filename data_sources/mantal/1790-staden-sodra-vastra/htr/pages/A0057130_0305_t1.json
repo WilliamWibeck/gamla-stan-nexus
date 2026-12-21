@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0305_t1.jpg",
+ "width": 890,
+ "height": 1211,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    397,
+    644,
+    493
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    434,
+    644,
+    560
+   ],
+   "text": "Krögare Ålder",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    537,
+    596,
+    640
+   ],
+   "text": "man Peter",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    584,
+    598,
+    684
+   ],
+   "text": "Lidberg",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    636,
+    618,
+    729
+   ],
+   "text": "1: Sr njo",
+   "conf": 0.744
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    701,
+    635,
+    799
+   ],
+   "text": "tjest",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    768,
+    622,
+    859
+   ],
+   "text": "ken Carl Magr",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    816,
+    553,
+    933
+   ],
+   "text": "gar i Acholan",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    869,
+    633,
+    983
+   ],
+   "text": "dottr: Lena Soph:",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    966,
+    643,
+    1064
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    1017,
+    638,
+    1134
+   ],
+   "text": "håller Krog",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1075,
+    464,
+    1150
+   ],
+   "text": "N: 1.",
+   "conf": 0.917
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  8,
+  19,
+  24,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Lars",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 12,
+   "answer": {
+    "head_title": "Ekengren",
+    "head_name": "Ekengren",
+    "head_sex": null,
+    "head_age": 35,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ms Ekström",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ol: Nyqvist",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "håller 2: wagnar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 18,
+   "answer": {
+    "head_title": "Föreståndare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Contt och Acteu¬ren wid Canska",
+     "Thantun, R: L:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 23,
+   "answer": {
+    "head_title": "Söderberg",
+    "head_name": "Hust.",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Änkan Gr.",
+      "count": 1,
+      "ages": [
+       64
+      ]
+     },
+     {
+      "role": "Schneidler",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 33,
+   "answer": {
+    "head_title": "Skomakaren",
+    "head_name": "Math: Kihlmark",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jon:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Boström",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "lärgosse",
+      "name": "Pet: Nyman",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "No Ro¬",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "den",
+     "do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 36,
+   "answer": {
+    "head_title": "Er: Backman",
+    "head_name": "Er: Backman",
+    "head_sex": null,
+    "head_age": 19,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  8,
+  14,
+  19,
+  24,
+  34
+ ]
+}

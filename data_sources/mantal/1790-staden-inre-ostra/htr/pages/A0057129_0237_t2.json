@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0237_t2.jpg",
+ "width": 861,
+ "height": 940,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    5,
+    633,
+    137
+   ],
+   "text": "årl: Hyra Rp: 13. 16",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    181,
+    640,
+    297
+   ],
+   "text": "Vedbär: Hinde",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    271,
+    546,
+    356
+   ],
+   "text": "Salberg",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    321,
+    621,
+    430
+   ],
+   "text": "på Kron Stat",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    489,
+    682,
+    648
+   ],
+   "text": "Groshandl.",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    588,
+    698,
+    716
+   ],
+   "text": "Robsamssons hus",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    665,
+    682,
+    787
+   ],
+   "text": "årl: Hyra R: 166: 32.",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    734,
+    666,
+    875
+   ],
+   "text": "25: dubl: förestl:",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    871,
+    588,
+    935
+   ],
+   "text": "N: 648.",
+   "conf": 0.968
+  }
+ ]
+}

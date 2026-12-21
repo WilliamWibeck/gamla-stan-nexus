@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0322_t3.jpg",
+ "width": 852,
+ "height": 955,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    11,
+    608,
+    129
+   ],
+   "text": "Wict: Handl: Pet:",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    73,
+    628,
+    149
+   ],
+   "text": "Svedman",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    114,
+    612,
+    186
+   ],
+   "text": "1: silbl uhr",
+   "conf": 0.755
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    161,
+    581,
+    259
+   ],
+   "text": "2. Bodgöster Ol:",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    201,
+    609,
+    264
+   ],
+   "text": "Norsten.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    240,
+    619,
+    320
+   ],
+   "text": "1: Jul: uhr",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    296,
+    658,
+    376
+   ],
+   "text": "9: F: Bartus",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    340,
+    636,
+    465
+   ],
+   "text": "drengs And: Persson",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    426,
+    612,
+    504
+   ],
+   "text": "pigan",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    470,
+    613,
+    571
+   ],
+   "text": "1. arbrodshöst.",
+   "conf": 0.732
+  }
+ ]
+}

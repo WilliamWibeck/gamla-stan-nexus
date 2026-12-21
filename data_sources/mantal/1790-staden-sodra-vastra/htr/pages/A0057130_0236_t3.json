@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0236_t3.jpg",
+ "width": 909,
+ "height": 1303,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    31,
+    661,
+    129
+   ],
+   "text": "Stads Båtsmans",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    104,
+    655,
+    217
+   ],
+   "text": "hust: Elsa Mr",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    165,
+    635,
+    265
+   ],
+   "text": "Ekman",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    520,
+    221,
+    640,
+    290
+   ],
+   "text": "do",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    273,
+    659,
+    369
+   ],
+   "text": "man i finland",
+   "conf": 0.948
+  }
+ ]
+}

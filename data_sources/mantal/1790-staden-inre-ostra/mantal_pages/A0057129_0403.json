@@ -1,0 +1,307 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  8,
+  10,
+  13,
+  18,
+  20,
+  23,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Kammar Fröken",
+    "head_name": "Löna",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Kammar Jungfru",
+      "name": "Wersten",
+      "count": 1,
+      "ages": [
+       10,
+       4
+      ]
+     },
+     {
+      "role": "Piga",
+      "name": "Lotta",
+      "count": 1,
+      "ages": [
+       20,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "Ekebladigs Uhr",
+     "berg 1 gde Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "A: Strokeris",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "1585"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Kammar Jungfrun",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Juliana Stenman",
+      "count": 1,
+      "ages": [
+       31
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Zaderblom",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "fröken",
+      "name": "Chr: Gyllenstohren",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "ugde uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "kammar jungfrun",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "anna rosenblad",
+      "name": "Anna Rosenblad",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "gr uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "Ugde Uhr",
+     "1 gr Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "Ibm",
+    "head_name": "Mademois: Ulla Egerström",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "Åhr",
+      "name": null,
+      "count": 26,
+      "ages": [
+       26,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "Pigan",
+      "name": "Stina",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "Ibm",
+    "head_name": "Maria Hallström",
+    "head_sex": "f",
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Ulla",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1 gd Uhr"
+    ],
+    "rent": "1582"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 34,
+   "answer": {
+    "head_title": "Förste Kammartjenaren",
+    "head_name": "J: F: Jans Haak",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Lindman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "betjent",
+      "name": "Sorligen",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "betjent",
+      "name": "Floberg",
+      "count": 1,
+      "ages": [
+       20,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 gd Uhr",
+     "1 gd Uhr"
+    ],
+    "rent": "1529"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  10,
+  13,
+  18,
+  20,
+  23,
+  26
+ ]
+}

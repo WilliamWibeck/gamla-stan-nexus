@@ -1,0 +1,167 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  17,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 16,
+   "answer": {
+    "head_title": "Groshandl.",
+    "head_name": "Carl Olbers",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hust.",
+      "count": 1,
+      "ages": [
+       68
+      ]
+     },
+     {
+      "role": "son",
+      "name": "gulduha",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "guldelse",
+      "count": 2,
+      "ages": [
+       23,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "gulduhr",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Mellström",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhn",
+     "1: gulduha",
+     "2 Dr 1. guldelse",
+     "1 gulduhr",
+     "17: hela fenstl:",
+     "5. anklado",
+     "1: rum medsedan"
+    ],
+    "rent": "R: 75."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 21,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       38
+      ]
+     },
+     {
+      "role": "p.r arbs",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15,
+       16
+      ]
+     }
+    ],
+    "items": [
+     "Mennler",
+     "Hästar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 31,
+   "answer": {
+    "head_title": "termäst",
+    "head_name": "Joh: Meijer",
+    "head_sex": "m",
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "widow",
+      "name": "Lif Cossakerne",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       2,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "soldat",
+      "name": "Hust. M: Kråka",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "finlande"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  17,
+  22
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0187_t1.jpg",
+ "width": 900,
+ "height": 1294,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    350,
+    644,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    75,
+    432,
+    632,
+    578
+   ],
+   "text": "633 Skrädd Georg",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    512,
+    625,
+    608
+   ],
+   "text": "Asplund",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    569,
+    623,
+    643
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    617,
+    619,
+    702
+   ],
+   "text": "2 Sr 9",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    667,
+    638,
+    804
+   ],
+   "text": "Swågersk. M",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    753,
+    578,
+    839
+   ],
+   "text": "Roselia",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    810,
+    593,
+    942
+   ],
+   "text": "Gesäl: Pet:",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    876,
+    624,
+    963
+   ],
+   "text": "Wederberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    929,
+    633,
+    1071
+   ],
+   "text": "2: Gosar Jan Sö¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    997,
+    608,
+    1062
+   ],
+   "text": "derberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    1051,
+    642,
+    1139
+   ],
+   "text": "Jan Peh: Bergman",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    1122,
+    643,
+    1218
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    1172,
+    640,
+    1292
+   ],
+   "text": "1. Eqvipaga häst.",
+   "conf": 0.897
+  }
+ ]
+}

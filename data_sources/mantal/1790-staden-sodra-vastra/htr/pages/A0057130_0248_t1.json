@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0248_t1.jpg",
+ "width": 903,
+ "height": 868,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    371,
+    657,
+    455
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    80,
+    435,
+    603,
+    564
+   ],
+   "text": "898 Språkmäst: Chr.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    511,
+    606,
+    604
+   ],
+   "text": "Knoppel. Koppel",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    559,
+    618,
+    631
+   ],
+   "text": "1: do uhr",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    599,
+    640,
+    668
+   ],
+   "text": "Hust.",
+   "conf": 0.693
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    642,
+    651,
+    741
+   ],
+   "text": "2. do Sopho",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    696,
+    514,
+    787
+   ],
+   "text": "Agata",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    750,
+    664,
+    818
+   ],
+   "text": "pigan",
+   "conf": 0.905
+  }
+ ]
+}

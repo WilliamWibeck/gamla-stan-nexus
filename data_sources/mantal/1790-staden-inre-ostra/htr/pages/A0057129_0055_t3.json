@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0055_t3.jpg",
+ "width": 894,
+ "height": 1079,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    1,
+    671,
+    104
+   ],
+   "text": "Swågersk: Ma",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    62,
+    682,
+    148
+   ],
+   "text": "El: Gottnisch",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    130,
+    678,
+    257
+   ],
+   "text": "Gesäl: Carl Gel¬",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    196,
+    592,
+    319
+   ],
+   "text": "lerstedt",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    246,
+    671,
+    394
+   ],
+   "text": "Gosen Carl And:",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    330,
+    676,
+    442
+   ],
+   "text": "Ekström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    392,
+    664,
+    476
+   ],
+   "text": "pigan",
+   "conf": 0.986
+  }
+ ]
+}

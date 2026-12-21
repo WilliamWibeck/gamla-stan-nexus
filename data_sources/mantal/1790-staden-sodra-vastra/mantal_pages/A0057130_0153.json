@@ -1,0 +1,132 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  3,
+  9,
+  15,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "Apotheraren",
+    "head_name": "H: Barks",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "15. delen fr lufter",
+     "6. ankla Do"
+    ],
+    "rent": "411. 10 2/3"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 14,
+   "answer": {
+    "head_title": "Apothecaren",
+    "head_name": "C: C: Törnqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "Appä.",
+      "name": "J: Wm",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 22,
+   "answer": {
+    "head_title": "Harhansen",
+    "head_name": "Dan: Heijer",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Jon:",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Gosne",
+      "count": 2,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 26,
+   "answer": {
+    "head_title": "Beridaren",
+    "head_name": "J: W: Westée",
+    "head_sex": null,
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. 9de uhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  15,
+  23
+ ]
+}

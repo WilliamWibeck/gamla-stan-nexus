@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  6,
+  8,
+  11,
+  13,
+  15,
+  16,
+  18,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "skrift",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hos",
+      "name": "Wahrendorff",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 7,
+   "answer": {
+    "head_title": "Sjöms",
+    "head_name": "Gr: Lindqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 10,
+   "answer": {
+    "head_title": "Skrädd: Gesäl.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "El:",
+      "count": 1,
+      "ages": [
+       66
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "922"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Julqvist",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 14,
+   "answer": {
+    "head_title": "Sas",
+    "head_name": "Tobi Fabriquarn",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "923"
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 17,
+   "answer": {
+    "head_title": "Kyrkoherde",
+    "head_name": "Eva Hallman",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Afskjedade Hofjunkare",
+    "head_name": "Johan A: Rosenmullen",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Anna Ule",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 30,
+   "answer": {
+    "head_title": "Coopvandi Capit",
+    "head_name": "Cath: Bergs",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "8. dubl: fenstl:",
+     "10: en Kl: do",
+     "årl. Hyra",
+     "Rßr 100.",
+     "en våning och synd"
+    ],
+    "rent": "Rßr 100."
+   }
+  }
+ ],
+ "heads": [
+  6,
+  8,
+  11,
+  13,
+  15,
+  18,
+  23
+ ]
+}

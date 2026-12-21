@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0057_t1.jpg",
+ "width": 860,
+ "height": 898,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    375,
+    620,
+    447
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    407,
+    585,
+    536
+   ],
+   "text": "GrosHandl: T:",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    488,
+    571,
+    571
+   ],
+   "text": "Horsing",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    534,
+    562,
+    618
+   ],
+   "text": "1 gd uhr.",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    593,
+    597,
+    651
+   ],
+   "text": "Frun",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    633,
+    582,
+    712
+   ],
+   "text": "1 gr uhr",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    678,
+    591,
+    776
+   ],
+   "text": "2: rum med sedan",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    752,
+    514,
+    812
+   ],
+   "text": "Målar.",
+   "conf": 0.706
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    777,
+    616,
+    878
+   ],
+   "text": "1: do med sidan",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    826,
+    603,
+    896
+   ],
+   "text": "och förgyld Dång.",
+   "conf": 0.971
+  }
+ ]
+}

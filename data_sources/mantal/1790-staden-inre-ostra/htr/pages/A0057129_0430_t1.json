@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0430_t1.jpg",
+ "width": 968,
+ "height": 1135,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    224,
+    677,
+    357
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    376,
+    966,
+    568
+   ],
+   "text": "Inteckning på Staden",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    520,
+    813,
+    640
+   ],
+   "text": "Nommalm",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    585,
+    966,
+    742
+   ],
+   "text": "Räknadt ifrån d. 1 october",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    723,
+    754,
+    851
+   ],
+   "text": "ma tid 1790",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    811,
+    743,
+    966,
+    867
+   ],
+   "text": "Cast",
+   "conf": 0.659
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    858,
+    966,
+    1032
+   ],
+   "text": "Kallarmästaren Röbbin",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    979,
+    966,
+    1125
+   ],
+   "text": "Inquarterings Commissio",
+   "conf": 0.959
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  2,
+  13,
+  17
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Tobs Fabriqn Gold¬",
+    "head_name": "Kuhls arfs hus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma Uppman",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "son",
+      "name": "man i Förland.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rßr 100",
+     "GS. flere rum",
+     "under Separatn",
+     "10: dulel fansbl:",
+     "17: ank: do",
+     "Proskutskhust."
+    ],
+    "rent": "årl: Bodhyra"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       38,
+       4
+      ]
+     },
+     {
+      "role": "antonsin",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       3
+      ]
+     },
+     {
+      "role": "håller",
+      "name": "Schola",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "vart",
+      "name": "Pygmalion",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 26,
+   "answer": {
+    "head_title": "D Finska Kyrkans",
+    "head_name": "Walenius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "6: delel: fenstl:",
+     "2 enkla do"
+    ],
+    "rent": "R: 66: 32"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  18
+ ]
+}

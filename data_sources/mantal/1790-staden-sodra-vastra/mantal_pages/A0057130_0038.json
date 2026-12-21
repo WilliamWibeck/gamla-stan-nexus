@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  2,
+  9,
+  13,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "Cont:r bet:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Pouletman",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "C: E: Schultzberg",
+      "count": 1,
+      "ages": [
+       2,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: Sn uhr",
+     "2 rum med sidan",
+     "meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 12,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Gr: Hagberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Rutskan",
+      "name": "Knut",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Lustig",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: do uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 18,
+   "answer": {
+    "head_title": "Lagärijen",
+    "head_name": "Schenberg",
+    "head_sex": "m",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ol: Broström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: So uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 23,
+   "answer": {
+    "head_title": "Fabriqueuren",
+    "head_name": "Joh: Gladberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1:ge uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  13,
+  19
+ ]
+}

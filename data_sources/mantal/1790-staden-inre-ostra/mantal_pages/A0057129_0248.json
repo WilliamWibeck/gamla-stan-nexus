@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  13,
+  24,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Bokbindaren",
+    "head_name": "M: D: Stadhlander",
+    "head_sex": "m",
+    "head_age": 63,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Bokbindn",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Mr Er: Dan:",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Stadslander",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "J: G: Stadstander",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "dotren",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr.",
+     "1. Suhr.",
+     "1. Sochn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 23,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "H: E: Granbeck",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Lars Tenström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Suhr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Gosten And Hedforss.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       36
+      ]
+     }
+    ],
+    "items": [
+     "Kammarskrifw:",
+     "i S: Tullen C: J:",
+     "Stadtlander."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 29,
+   "answer": {
+    "head_title": "Guldsmeden",
+    "head_name": "J: Granbom",
+    "head_sex": "m",
+    "head_age": 44,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh.",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Nyberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 32,
+   "answer": {
+    "head_title": "Skrädd: gesel",
+    "head_name": "C: M: Engberg",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       90
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  24,
+  30
+ ]
+}

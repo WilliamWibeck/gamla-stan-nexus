@@ -1,0 +1,171 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  5,
+  22,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Er: Gustaf",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 20,
+   "answer": {
+    "head_title": "Tobaks Handl:",
+    "head_name": "And: Kempes",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh: Kempis",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "20: JuleC: finnstl",
+     "3 mkl: d",
+     "7: dubl: fenstl",
+     "4 enk. do"
+    ],
+    "rent": "RDr 191: 32"
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 29,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "M: Lundqvist",
+    "head_sex": "m",
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hust.",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "2 Sr",
+      "count": 2,
+      "ages": [
+       5,
+       1,
+       2,
+       1
+      ]
+     },
+     {
+      "role": "hjelphustrun",
+      "name": "Eva: Blom",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "sjöman",
+      "name": "H:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 34,
+   "answer": {
+    "head_title": "Skomak.",
+    "head_name": "Ansal:",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lindvall",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       6,
+       3,
+       48
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "285."
+   }
+  }
+ ],
+ "heads": [
+  5,
+  21,
+  30
+ ]
+}

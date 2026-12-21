@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0396_t1.jpg",
+ "width": 934,
+ "height": 1282,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    361,
+    614,
+    461
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    418,
+    394,
+    490
+   ],
+   "text": "2 N: 971.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    438,
+    610,
+    563
+   ],
+   "text": "ÖfwerDirecteur",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    518,
+    599,
+    621
+   ],
+   "text": "M: Tavelin",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    571,
+    601,
+    654
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    622,
+    588,
+    694
+   ],
+   "text": "frun",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    671,
+    590,
+    737
+   ],
+   "text": "1: guldusa",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    703,
+    598,
+    817
+   ],
+   "text": "Madma Lov: Ulr.",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    768,
+    606,
+    855
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    834,
+    592,
+    957
+   ],
+   "text": "2. Jungfrun An¬",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    890,
+    594,
+    967
+   ],
+   "text": "M: Sellberg.",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    952,
+    602,
+    1052
+   ],
+   "text": "St: Hamarin",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    1000,
+    582,
+    1124
+   ],
+   "text": "Laquagen Ol:",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1062,
+    596,
+    1142
+   ],
+   "text": "Willing",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1122,
+    602,
+    1210
+   ],
+   "text": "1: silfverson",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    1144,
+    611,
+    1262
+   ],
+   "text": "Kutskan Petersson",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1218,
+    608,
+    1280
+   ],
+   "text": "1: silf uhr",
+   "conf": 0.788
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0359_t2.jpg",
+ "width": 858,
+ "height": 848,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    75,
+    593,
+    148
+   ],
+   "text": "för detta Super¬",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    126,
+    599,
+    227
+   ],
+   "text": "cargeuren Abr. Alnor¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    176,
+    585,
+    263
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    233,
+    592,
+    314
+   ],
+   "text": "tjust.",
+   "conf": 0.683
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    296,
+    587,
+    372
+   ],
+   "text": "ge uhr",
+   "conf": 0.649
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    329,
+    569,
+    467
+   ],
+   "text": "Frang. And:",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    404,
+    594,
+    498
+   ],
+   "text": "Lundqvist",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    477,
+    604,
+    579
+   ],
+   "text": "2 pigor",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    536,
+    606,
+    640
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    618,
+    470,
+    697
+   ],
+   "text": "lång",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    640,
+    581,
+    734
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    720,
+    511,
+    778
+   ],
+   "text": "Meubler.",
+   "conf": 0.886
+  }
+ ]
+}

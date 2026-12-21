@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0380_t2.jpg",
+ "width": 876,
+ "height": 1115,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    3,
+    630,
+    117
+   ],
+   "text": "A Jungfrus Soph",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    68,
+    588,
+    143
+   ],
+   "text": "Noréll",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    119,
+    503,
+    233
+   ],
+   "text": "pigan Br: Ste",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    235,
+    639,
+    404
+   ],
+   "text": "59 Hyrkutskan",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    332,
+    656,
+    429
+   ],
+   "text": "And: Hamarin",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    395,
+    618,
+    498
+   ],
+   "text": "Hust.",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    449,
+    601,
+    529
+   ],
+   "text": "1 dr",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    550,
+    634,
+    691
+   ],
+   "text": "Kongl: Maijts",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    649,
+    637,
+    783
+   ],
+   "text": "och Kronans hus",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    760,
+    526,
+    835
+   ],
+   "text": "N: 845.",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    817,
+    624,
+    921
+   ],
+   "text": "60 Midailleuren",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    885,
+    644,
+    1001
+   ],
+   "text": "Carl Gust: Fehrman",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    955,
+    606,
+    1042
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    994,
+    633,
+    1072
+   ],
+   "text": "frun",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1050,
+    623,
+    1113
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.933
+  }
+ ]
+}

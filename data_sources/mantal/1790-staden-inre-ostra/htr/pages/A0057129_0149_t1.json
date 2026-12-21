@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0149_t1.jpg",
+ "width": 871,
+ "height": 938,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    363,
+    621,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    427,
+    602,
+    543
+   ],
+   "text": "Stalldrengen",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    505,
+    582,
+    594
+   ],
+   "text": "Er: Fyhr",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    569,
+    572,
+    664
+   ],
+   "text": "hos Hertig Carl",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    613,
+    614,
+    710
+   ],
+   "text": "Hust.",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    667,
+    607,
+    774
+   ],
+   "text": "2 do Tr",
+   "conf": 0.592
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    752,
+    607,
+    882
+   ],
+   "text": "tjenstfl: St: Lisa",
+   "conf": 0.886
+  }
+ ]
+}

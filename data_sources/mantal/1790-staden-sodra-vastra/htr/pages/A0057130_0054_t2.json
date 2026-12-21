@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0054_t2.jpg",
+ "width": 952,
+ "height": 1068,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    3,
+    617,
+    76
+   ],
+   "text": "mentelin.",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    119,
+    670,
+    238
+   ],
+   "text": "Änkefru Major¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    204,
+    676,
+    311
+   ],
+   "text": "skan Ulr. Melin",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    260,
+    674,
+    350
+   ],
+   "text": "1: gd usa.",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    334,
+    643,
+    409
+   ],
+   "text": "pigan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    357,
+    670,
+    475
+   ],
+   "text": "S: rummedsidan",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    442,
+    556,
+    530
+   ],
+   "text": "säng.",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    562,
+    636,
+    652
+   ],
+   "text": "Kokhus",
+   "conf": 0.756
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    611,
+    683,
+    747
+   ],
+   "text": "Stadens Bodar",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    714,
+    459,
+    785
+   ],
+   "text": "och",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    730,
+    676,
+    859
+   ],
+   "text": "Notsiskaren",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    814,
+    553,
+    926
+   ],
+   "text": "hus.",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    916,
+    663,
+    1061
+   ],
+   "text": "Krogen No 64",
+   "conf": 0.976
+  }
+ ]
+}

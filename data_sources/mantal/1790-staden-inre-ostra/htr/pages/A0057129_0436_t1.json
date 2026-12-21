@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0436_t1.jpg",
+ "width": 1021,
+ "height": 1421,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    173,
+    564,
+    318
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    73,
+    288,
+    820,
+    501
+   ],
+   "text": "Exel: Sillpackaren Borg",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    48,
+    454,
+    847,
+    604
+   ],
+   "text": "Spanmålshandl: Novell",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    60,
+    545,
+    875,
+    754
+   ],
+   "text": "G Stora Jernvågen",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    75,
+    658,
+    892,
+    846
+   ],
+   "text": "Groshandl: Lundholm",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    71,
+    758,
+    971,
+    937
+   ],
+   "text": "Kong. Serret: Hallencreutz",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    79,
+    882,
+    979,
+    1076
+   ],
+   "text": "Groshandl: Tottie et Arvisson",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    72,
+    1017,
+    945,
+    1204
+   ],
+   "text": "Ryttmästaren Killebrand",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    84,
+    1135,
+    894,
+    1333
+   ],
+   "text": "Assessor Hertienschold",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    111,
+    1258,
+    1008,
+    1415
+   ],
+   "text": "Grosshandl: Massel Boma",
+   "conf": 0.934
+  }
+ ]
+}

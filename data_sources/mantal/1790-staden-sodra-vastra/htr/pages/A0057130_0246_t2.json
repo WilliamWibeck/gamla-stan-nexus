@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0246_t2.jpg",
+ "width": 907,
+ "height": 1136,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    6,
+    655,
+    72
+   ],
+   "text": "RDr 108: 16:",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    59,
+    655,
+    148
+   ],
+   "text": "13: dubl: fanstl",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    127,
+    605,
+    238
+   ],
+   "text": "13: ank. do",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    241,
+    696,
+    391
+   ],
+   "text": "Hattstofferare",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    319,
+    655,
+    445
+   ],
+   "text": "jänkl M: C:",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    398,
+    685,
+    494
+   ],
+   "text": "Boman",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    522,
+    686,
+    663
+   ],
+   "text": "Sergeantshustru",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    557,
+    183,
+    675
+   ],
+   "text": "93",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    608,
+    641,
+    705
+   ],
+   "text": "Krabbe",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    674,
+    620,
+    760
+   ],
+   "text": "man i fält.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    716,
+    626,
+    801
+   ],
+   "text": "1 dr",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    814,
+    689,
+    935
+   ],
+   "text": "Conditorie Hafva",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    714,
+    912,
+    792,
+    1015
+   ],
+   "text": "39",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    906,
+    687,
+    1039
+   ],
+   "text": "Georg Dan Böken",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    979,
+    651,
+    1061
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    1029,
+    655,
+    1096
+   ],
+   "text": "hust.",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    1086,
+    650,
+    1133
+   ],
+   "text": "1: gr uhr",
+   "conf": 0.834
+  }
+ ]
+}

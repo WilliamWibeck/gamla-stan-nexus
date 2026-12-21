@@ -1,0 +1,214 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  3,
+  7,
+  10,
+  13,
+  18,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "språkmäst.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "Ank.",
+    "head_name": "Mr Ge¬Stenmetz",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 8,
+   "answer": {
+    "head_title": "Actuarien",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 12,
+   "answer": {
+    "head_title": "i HofRätten",
+    "head_name": "Carl Ad: Lönbohm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. uhr",
+     "med Cancellist två 100 Rs"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": "Under Officera",
+    "head_name": "Joh Fr: Kjellbergs Hust.",
+    "head_sex": null,
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "man å Flotten",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 24,
+   "answer": {
+    "head_title": "Klädmaktersk",
+    "head_name": "nekan Bergerantz",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "gulduse",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "R: Lön i Kam: boll",
+      "name": null,
+      "count": 100,
+      "ages": []
+     },
+     {
+      "role": "do vid Num Lott:",
+      "name": null,
+      "count": 125,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduse",
+     "R: Lön i Kam: boll",
+     "do vid Num Lott:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 30,
+   "answer": {
+    "head_title": "Upbs skrefre",
+    "head_name": "Hust. Boman",
+    "head_sex": null,
+    "head_age": 63,
+    "widow": false,
+    "people": [
+     {
+      "role": "assistonten",
+      "name": "Sundbergen",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  9,
+  13,
+  18,
+  25
+ ]
+}

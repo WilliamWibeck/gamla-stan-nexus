@@ -1,0 +1,252 @@
+{
+ "image": "A0057130_0329_t3.jpg",
+ "width": 849,
+ "height": 1122,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    22,
+    667,
+    131
+   ],
+   "text": "Vinskjänksänk",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    691,
+    85,
+    763,
+    176
+   ],
+   "text": "65",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    107,
+    661,
+    218
+   ],
+   "text": "Victa Dor. Hauff.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    691,
+    170,
+    766,
+    270
+   ],
+   "text": "41.",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    188,
+    631,
+    271
+   ],
+   "text": "pigan",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    308,
+    645,
+    413
+   ],
+   "text": "Couveleraren",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    389,
+    780,
+    491
+   ],
+   "text": "Carl Zetterström v. 46.",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    451,
+    668,
+    549
+   ],
+   "text": "1: g. uhr.",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    495,
+    770,
+    603
+   ],
+   "text": "hust. 36",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    500,
+    651,
+    603
+   ],
+   "text": "hust.",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    570,
+    640,
+    657
+   ],
+   "text": "2 Dr",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    633,
+    633,
+    708
+   ],
+   "text": "S: d: uhr",
+   "conf": 0.738
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    674,
+    645,
+    765
+   ],
+   "text": "3 dr 5",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    698,
+    674,
+    848
+   ],
+   "text": "2: Gesel: C: A: Carls¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    458,
+    791,
+    597,
+    857
+   ],
+   "text": "son",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    828,
+    678,
+    903
+   ],
+   "text": "Carl E: Näsman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    881,
+    677,
+    992
+   ],
+   "text": "2 Gosar Jan Holm¬",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    456,
+    927,
+    680,
+    999
+   ],
+   "text": "ström",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    964,
+    688,
+    1059
+   ],
+   "text": "Carl Fr Wickberg",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    1023,
+    772,
+    1098
+   ],
+   "text": "pigan 25",
+   "conf": 0.934
+  }
+ ]
+}

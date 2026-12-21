@@ -1,0 +1,768 @@
+{
+ "image": "R0002232_0339.jpg",
+ "width": 3000,
+ "height": 2433,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    560,
+    67,
+    885,
+    145
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    117,
+    1299,
+    239
+   ],
+   "text": "tydelige och emot rätta förhål¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    220,
+    1286,
+    315
+   ],
+   "text": "landet stridande anledningar",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    285,
+    1322,
+    383
+   ],
+   "text": "hwilka ingen ting bewisa om de",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    358,
+    1314,
+    459
+   ],
+   "text": "ock woro sanfärdige, tager om",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    432,
+    1304,
+    536
+   ],
+   "text": "sider Herr Actor för afgjordt,",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    505,
+    1305,
+    611
+   ],
+   "text": "hwad som likwäl är hans blot¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    576,
+    1280,
+    678
+   ],
+   "text": "ta gißning, eller ogrundade",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    644,
+    1305,
+    746
+   ],
+   "text": "mißtanka, det jag måtte om",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    711,
+    1299,
+    832
+   ],
+   "text": "aftonen den 16. Martii hafwa",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    789,
+    1315,
+    886
+   ],
+   "text": "haft och ärhållit underrättel¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    853,
+    1218,
+    959
+   ],
+   "text": "se derom, at förrådista",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    919,
+    1302,
+    1023
+   ],
+   "text": "stämglingar wore å färde",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    998,
+    1292,
+    1104
+   ],
+   "text": "samt skyndar sig at påstå, det",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1065,
+    1296,
+    1189
+   ],
+   "text": "arbitrairt straff, enligt 4. Cap:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1152,
+    1270,
+    1255
+   ],
+   "text": "4. §. Mißgjärnings Balken mig",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1230,
+    1274,
+    1347
+   ],
+   "text": "måtte åläggas, och at jag så",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1295,
+    1308,
+    1409
+   ],
+   "text": "som sjelf Lagkunnig måtte för¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1369,
+    1310,
+    1477
+   ],
+   "text": "klaras owärdig, at förwalta",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1441,
+    1105,
+    1557
+   ],
+   "text": "något widare Embete.",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    1510,
+    1299,
+    1635
+   ],
+   "text": "Men huru detta påstående kan",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1587,
+    1288,
+    1689
+   ],
+   "text": "förenas med Lag och hwad som",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1651,
+    1291,
+    1769
+   ],
+   "text": "af mig är wärkeligen är",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1731,
+    1272,
+    1863
+   ],
+   "text": "kjändt, eller emot mig uplyst,",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1811,
+    1286,
+    1935
+   ],
+   "text": "det återstår nu at utreda.",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    1876,
+    1269,
+    1987
+   ],
+   "text": "Genom någre wittnen har",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1941,
+    1298,
+    2049
+   ],
+   "text": "jag icke blifwit graverad. Evän",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    2002,
+    1295,
+    2124
+   ],
+   "text": "ne af dem som emot mig hörde",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    2070,
+    1290,
+    2196
+   ],
+   "text": "blifwit och hwilka utgjordt mitt",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    2143,
+    1265,
+    2257
+   ],
+   "text": "sällskap hela fredags aftonen,",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1120,
+    2245,
+    1291,
+    2303
+   ],
+   "text": "nemli¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1952,
+    85,
+    2289,
+    166
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    134,
+    2636,
+    261
+   ],
+   "text": "nemligen Netzel och Nystedt",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    222,
+    2664,
+    336
+   ],
+   "text": "hafwa twärt om intygat min",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    300,
+    2677,
+    410
+   ],
+   "text": "oskuld och min okunnighet. In¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    371,
+    2632,
+    478
+   ],
+   "text": "gen af de anklagade öfrige",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    445,
+    2667,
+    562
+   ],
+   "text": "personer hafwa icke eller mig",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    517,
+    2658,
+    636
+   ],
+   "text": "för någon med wetenhet an¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    597,
+    2655,
+    691
+   ],
+   "text": "gifwit. Det är således en¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    668,
+    2687,
+    763
+   ],
+   "text": "dast mitt egit erkännande, som",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    741,
+    2623,
+    844
+   ],
+   "text": "kan tagas til grund för",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2595,
+    743,
+    2695,
+    806
+   ],
+   "text": "Herr",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2621,
+    778,
+    2696,
+    824
+   ],
+   "text": "A¬",
+   "conf": 0.861
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    818,
+    2678,
+    913
+   ],
+   "text": "ctors påstående. Men hwad är",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1696,
+    883,
+    2649,
+    998
+   ],
+   "text": "det då som jag bekändt? Jo!",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    958,
+    2683,
+    1051
+   ],
+   "text": "twänne saker: den ena: at",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    1036,
+    2689,
+    1135
+   ],
+   "text": "Herr General Majoren Baron",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1702,
+    1102,
+    2687,
+    1212
+   ],
+   "text": "Pechlin bad mig til sig åter¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1177,
+    2679,
+    1278
+   ],
+   "text": "komma klockan tio om afto¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    1244,
+    2660,
+    1344
+   ],
+   "text": "nen, och sade, at det imedler",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1697,
+    1326,
+    2703,
+    1436
+   ],
+   "text": "tid ej kunde skada, at jag ha¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1698,
+    1413,
+    2662,
+    1503
+   ],
+   "text": "de några wånner hos mig",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1702,
+    1479,
+    2692,
+    1583
+   ],
+   "text": "til deß wi råkades; hwilket",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1697,
+    1541,
+    2649,
+    1660
+   ],
+   "text": "alt föreföll mig underligt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1698,
+    1631,
+    2675,
+    1733
+   ],
+   "text": "och owanligt, så at, af sådan",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1701,
+    1697,
+    2686,
+    1797
+   ],
+   "text": "anledning, det swäfwade för",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1703,
+    1771,
+    2653,
+    1865
+   ],
+   "text": "min inbildning, en få kallad",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    1835,
+    2690,
+    1931
+   ],
+   "text": "aning, som gjorde mig willrå¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1698,
+    1908,
+    2698,
+    2012
+   ],
+   "text": "dig, eller liksom warnade mig",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1702,
+    1972,
+    2695,
+    2069
+   ],
+   "text": "at jag icke andra gången bor¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1700,
+    2034,
+    2681,
+    2136
+   ],
+   "text": "de gå til Herr Baron Pechlin",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1705,
+    2108,
+    2667,
+    2213
+   ],
+   "text": "och hwilken aning äfwen gaf",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2490,
+    2197,
+    2652,
+    2256
+   ],
+   "text": "mig",
+   "conf": 0.806
+  }
+ ]
+}

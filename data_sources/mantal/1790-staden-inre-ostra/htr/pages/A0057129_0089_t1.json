@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0089_t1.jpg",
+ "width": 879,
+ "height": 1246,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    138,
+    617,
+    242
+   ],
+   "text": "N: 201. til 203. Transport",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    229,
+    631,
+    330
+   ],
+   "text": "Borstbindaren",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    298,
+    562,
+    393
+   ],
+   "text": "Er: Thun",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    353,
+    604,
+    442
+   ],
+   "text": "1: sist. usa.",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    405,
+    610,
+    488
+   ],
+   "text": "Gust.",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    460,
+    619,
+    553
+   ],
+   "text": "Son, Borstbind",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    523,
+    573,
+    610
+   ],
+   "text": "Chr: Ad: Thun¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    589,
+    624,
+    676
+   ],
+   "text": "arbetar som gesäll",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    662,
+    606,
+    802
+   ],
+   "text": "årl: Hejra Rs: 50.",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    745,
+    609,
+    865
+   ],
+   "text": "4: dubl: fenstl:",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    820,
+    554,
+    920
+   ],
+   "text": "10: ank. do",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    881,
+    533,
+    987
+   ],
+   "text": "8 små do",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    942,
+    631,
+    1071
+   ],
+   "text": "Systren Cath:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    1014,
+    623,
+    1117
+   ],
+   "text": "Thun, ogift",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    1091,
+    631,
+    1225
+   ],
+   "text": "Gesäl: den Gottl:",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1169,
+    599,
+    1244
+   ],
+   "text": "Hagen¬",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    543,
+    1225,
+    624,
+    1244
+   ],
+   "text": "i",
+   "conf": 0.364
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0203_t1.jpg",
+ "width": 872,
+ "height": 1016,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    255,
+    624,
+    349
+   ],
+   "text": "Transport",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    334,
+    580,
+    402
+   ],
+   "text": "No 554 til 559.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    362,
+    616,
+    467
+   ],
+   "text": "Tunbindaren",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    101,
+    431,
+    612,
+    544
+   ],
+   "text": "25 Aplunds gafs hus",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    503,
+    391,
+    578
+   ],
+   "text": "neml:",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    502,
+    503,
+    593
+   ],
+   "text": "neml: h:r",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    541,
+    625,
+    668
+   ],
+   "text": "Kyrkoherden",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    627,
+    651,
+    733
+   ],
+   "text": "Asplunds andel",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    700,
+    595,
+    806
+   ],
+   "text": "uthyras mot",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    751,
+    610,
+    852
+   ],
+   "text": "RDr 50.",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    820,
+    622,
+    950
+   ],
+   "text": "8: dubl: fenstl:",
+   "conf": 0.848
+  }
+ ]
+}

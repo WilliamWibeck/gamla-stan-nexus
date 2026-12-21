@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0398_t1.jpg",
+ "width": 1086,
+ "height": 1199,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1002,
+    153,
+    1084,
+    165
+   ],
+   "text": "1662.",
+   "conf": 0.603
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    928,
+    153,
+    992,
+    166
+   ],
+   "text": "Man",
+   "conf": 0.564
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    849,
+    153,
+    921,
+    215
+   ],
+   "text": "15 öre",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    774,
+    153,
+    848,
+    218
+   ],
+   "text": "15 ör.",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    922,
+    162,
+    1004,
+    231
+   ],
+   "text": "Foll.",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1002,
+    164,
+    1084,
+    238
+   ],
+   "text": "1113 ör",
+   "conf": 0.569
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    576,
+    153,
+    647,
+    264
+   ],
+   "text": "Stons Körk",
+   "conf": 0.567
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    344,
+    615,
+    472
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    540,
+    1076,
+    715
+   ],
+   "text": "A andra sidan stående",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    656,
+    1082,
+    829
+   ],
+   "text": "30ß uti 1sta Artikaln Fjorton tus",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    807,
+    1057,
+    954
+   ],
+   "text": "keln Ett Tusen Femtjo Rs 11",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    931,
+    1081,
+    1085
+   ],
+   "text": "uti 4de Artikeln Ett Pusen Tem¬",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    1066,
+    1072,
+    1195
+   ],
+   "text": "Nilljo Twå Rsr 4 ß Slottz byg",
+   "conf": 0.852
+  }
+ ]
+}

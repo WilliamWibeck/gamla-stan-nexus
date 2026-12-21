@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0033_t3.jpg",
+ "width": 883,
+ "height": 1147,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    17,
+    679,
+    148
+   ],
+   "text": "Listor Smedes",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    101,
+    680,
+    229
+   ],
+   "text": "J: G: Metzger",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    164,
+    677,
+    257
+   ],
+   "text": "hust.",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    229,
+    680,
+    324
+   ],
+   "text": "Den M: G:, Elias",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    284,
+    690,
+    387
+   ],
+   "text": "för Professor Sergel",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    342,
+    686,
+    435
+   ],
+   "text": "8 gd uhr",
+   "conf": 0.768
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    404,
+    682,
+    504
+   ],
+   "text": "dat: An: Gr:",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    561,
+    696,
+    699
+   ],
+   "text": "Krono Pistol",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    657,
+    700,
+    763
+   ],
+   "text": "Smeden Jac:",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    723,
+    701,
+    801
+   ],
+   "text": "Nänsbom",
+   "conf": 0.962
+  }
+ ]
+}

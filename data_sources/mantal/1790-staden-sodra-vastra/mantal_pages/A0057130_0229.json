@@ -1,0 +1,150 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  13,
+  23,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Hyrkutsk",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 11,
+   "answer": {
+    "head_title": "hust",
+    "head_name": "Cam: Lisa Sundvall",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ibm 18 Do Ulr: Lindqvist",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "man hos",
+      "name": "Åkerberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 22,
+   "answer": {
+    "head_title": "Sockerbagare",
+    "head_name": "H: Starck",
+    "head_sex": null,
+    "head_age": 33,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Er: Lännström",
+      "count": 1,
+      "ages": [
+       88
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "Gust:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "dubl: fenstl",
+     "Rsr 55: 26: 8.",
+     "årl: hyra"
+    ],
+    "rent": "årl: hyra"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "Fogman",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       49
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Ankn A: C:",
+    "head_name": "Langberg",
+    "head_sex": null,
+    "head_age": 52,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: Sr uhr",
+     "Rsdr 16: 32",
+     "5: dubl: fenstl:"
+    ],
+    "rent": "årl hyra"
+   }
+  }
+ ],
+ "heads": [
+  4,
+  13,
+  23,
+  26
+ ]
+}

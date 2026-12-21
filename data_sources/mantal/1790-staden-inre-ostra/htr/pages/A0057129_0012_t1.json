@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0012_t1.jpg",
+ "width": 841,
+ "height": 846,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    361,
+    586,
+    452
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    101,
+    433,
+    550,
+    554
+   ],
+   "text": "Guttstott. dott:",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    506,
+    479,
+    600
+   ],
+   "text": "Raissell",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    558,
+    548,
+    642
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    102,
+    618,
+    551,
+    712
+   ],
+   "text": "Borgesen Wm",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    672,
+    574,
+    785
+   ],
+   "text": "Wennerdahl",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    755,
+    628,
+    844
+   ],
+   "text": "N: 20 til 23. oc 971.",
+   "conf": 0.826
+  }
+ ]
+}

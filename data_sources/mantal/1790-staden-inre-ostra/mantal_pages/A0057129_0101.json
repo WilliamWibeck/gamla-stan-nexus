@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  3,
+  10,
+  12,
+  13,
+  14,
+  18
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Peruque Matar",
+    "head_name": "Peruque Matar",
+    "head_sex": null,
+    "head_age": 33,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Math: Westerberg",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "24: del fenstl:",
+     "4 mk. do"
+    ],
+    "rent": "111: 5: 4."
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "Lieutenanten",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 33,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 13,
+   "answer": {
+    "head_title": "J: Kjöpke.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 17,
+   "answer": {
+    "head_title": "man",
+    "head_name": "Er. Åkerlund",
+    "head_sex": "m",
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Pet: Lindroth",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. åhr.",
+     "L: Ls Vacktmäst."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Er",
+    "head_name": "Wennerberg",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1 silf. uhr",
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 29,
+   "answer": {
+    "head_title": "Afsked: Art:",
+    "head_name": "Westerström",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       1,
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  12,
+  14,
+  18,
+  25
+ ]
+}

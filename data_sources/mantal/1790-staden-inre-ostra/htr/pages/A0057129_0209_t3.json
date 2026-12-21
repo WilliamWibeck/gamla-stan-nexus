@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0209_t3.jpg",
+ "width": 876,
+ "height": 982,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    62,
+    667,
+    157
+   ],
+   "text": "Linne och Bom",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    126,
+    666,
+    223
+   ],
+   "text": "Fabriqueuren",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    181,
+    675,
+    268
+   ],
+   "text": "Pehr L: Ekorn",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    239,
+    681,
+    333
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    299,
+    683,
+    395
+   ],
+   "text": "Hust:",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    364,
+    657,
+    470
+   ],
+   "text": "2 Dr 1 do",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    443,
+    660,
+    579
+   ],
+   "text": "Systren Iseatu",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    532,
+    664,
+    618
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

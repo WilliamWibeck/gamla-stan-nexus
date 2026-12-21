@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0115_t3.jpg",
+ "width": 911,
+ "height": 968,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    99,
+    673,
+    194
+   ],
+   "text": "Vinskjänken",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    156,
+    682,
+    282
+   ],
+   "text": "Ginds Hägv: Wahlberg",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    216,
+    650,
+    308
+   ],
+   "text": "1: Sr 6 sk.",
+   "conf": 0.593
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    277,
+    640,
+    417
+   ],
+   "text": "Ahrson Joh: Fr.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    356,
+    651,
+    446
+   ],
+   "text": "Rydman",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    420,
+    677,
+    530
+   ],
+   "text": "Dreng: Adolph",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    492,
+    644,
+    590
+   ],
+   "text": "Refeldt",
+   "conf": 0.984
+  }
+ ]
+}

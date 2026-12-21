@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0213_t2.jpg",
+ "width": 909,
+ "height": 1130,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    44,
+    673,
+    186
+   ],
+   "text": "Kjörsn: Mr Carl",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    132,
+    649,
+    219
+   ],
+   "text": "Humbla",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    120,
+    312,
+    635,
+    448
+   ],
+   "text": "54 Pret: Secreter:",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    395,
+    651,
+    515
+   ],
+   "text": "Joh: Fr: Råbergh",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    463,
+    610,
+    554
+   ],
+   "text": "1: do uhr",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    521,
+    640,
+    625
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    593,
+    511,
+    671
+   ],
+   "text": "Lång.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    665,
+    668,
+    814
+   ],
+   "text": "35 Kammereraren",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    772,
+    687,
+    891
+   ],
+   "text": "G: R: Wirell",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    836,
+    656,
+    946
+   ],
+   "text": "frun",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    910,
+    650,
+    1035
+   ],
+   "text": "2 Sr 5",
+   "conf": 0.746
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    1011,
+    658,
+    1113
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  }
+ ]
+}

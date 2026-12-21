@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0029_t2.jpg",
+ "width": 1012,
+ "height": 1318,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    31,
+    655,
+    159
+   ],
+   "text": "Skomak: Mn",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    16,
+    63,
+    124,
+    186
+   ],
+   "text": "Ma",
+   "conf": 0.656
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    126,
+    652,
+    232
+   ],
+   "text": "Pet: Enberg",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    187,
+    668,
+    300
+   ],
+   "text": "tjustl",
+   "conf": 0.739
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    293,
+    667,
+    411
+   ],
+   "text": "Vacktmästare",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    38,
+    336,
+    193,
+    456
+   ],
+   "text": "Sr 104",
+   "conf": 0.759
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    369,
+    660,
+    473
+   ],
+   "text": "änkan John",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    430,
+    643,
+    544
+   ],
+   "text": "Sjöberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    471,
+    481,
+    673,
+    597
+   ],
+   "text": "2 dr",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    575,
+    674,
+    678
+   ],
+   "text": "3 pagar",
+   "conf": 0.762
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    657,
+    668,
+    778
+   ],
+   "text": "haller Spirqvr",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    720,
+    519,
+    826
+   ],
+   "text": "SS: 26.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    838,
+    684,
+    979
+   ],
+   "text": "Öfwer Upsyns",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    53,
+    875,
+    228,
+    1015
+   ],
+   "text": "106",
+   "conf": 0.706
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    925,
+    711,
+    1044
+   ],
+   "text": "man Egenvall",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    999,
+    692,
+    1093
+   ],
+   "text": "pigan",
+   "conf": 0.985
+  }
+ ]
+}

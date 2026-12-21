@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0312_t1.jpg",
+ "width": 904,
+ "height": 904,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    369,
+    663,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    420,
+    663,
+    530
+   ],
+   "text": "Afsked: Sergeanten",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    503,
+    661,
+    590
+   ],
+   "text": "C: M: Mengel",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    558,
+    637,
+    637
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.774
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    614,
+    671,
+    713
+   ],
+   "text": "Hust.",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    450,
+    677,
+    652,
+    783
+   ],
+   "text": "2 dr S",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    747,
+    635,
+    825
+   ],
+   "text": "dotter",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    804,
+    649,
+    895
+   ],
+   "text": "2 pigor",
+   "conf": 0.909
+  }
+ ]
+}

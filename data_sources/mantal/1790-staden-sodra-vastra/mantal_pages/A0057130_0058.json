@@ -1,0 +1,170 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  2,
+  10,
+  13,
+  18,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Lagmans",
+    "head_name": "N: D:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "frun",
+      "name": "Leopold",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Eva Ulrica",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Lindrich",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "Upb: Rte"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Bokhållaren",
+    "head_name": "Sivers",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": "Baron",
+    "head_name": "Ruth",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Söder Telje Kruk",
+     "Bod.",
+     "Nyby: Glasbr:",
+     "bode"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Fabriqueuren",
+    "head_name": "Norelii bod.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Beata",
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Wibom",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 29,
+   "answer": {
+    "head_title": "Friseuren",
+    "head_name": "Opnan Er. Österlund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 4,
+      "ages": [
+       15,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  13,
+  18,
+  25
+ ]
+}

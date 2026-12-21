@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0410_t2.jpg",
+ "width": 905,
+ "height": 1143,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    0,
+    589,
+    99
+   ],
+   "text": "Landricken wid",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    88,
+    637,
+    195
+   ],
+   "text": "Östgjöta Infanterse",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    155,
+    608,
+    242
+   ],
+   "text": "Baron B: Lieven",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    233,
+    612,
+    344
+   ],
+   "text": "Lieutenanten wid",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    332,
+    642,
+    429
+   ],
+   "text": "Sprengportske Regeni",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    397,
+    628,
+    497
+   ],
+   "text": "Baron B. G: Sverin",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    480,
+    473,
+    631,
+    576
+   ],
+   "text": "1 g: Ulr",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    525,
+    673,
+    656
+   ],
+   "text": "Jändricken wid Nyland",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    623,
+    660,
+    738
+   ],
+   "text": "Inf: C: M: Tigerstedt",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    738,
+    655,
+    890
+   ],
+   "text": "Carl W: Grönhagen.",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    72,
+    884,
+    674,
+    1031
+   ],
+   "text": "1633 Carl Reinh: v: Brunou",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    989,
+    666,
+    1136
+   ],
+   "text": "Rid och Stall Pager",
+   "conf": 0.988
+  }
+ ]
+}

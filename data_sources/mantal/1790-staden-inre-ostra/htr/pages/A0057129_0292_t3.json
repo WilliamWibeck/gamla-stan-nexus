@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0292_t3.jpg",
+ "width": 905,
+ "height": 1026,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    0,
+    637,
+    110
+   ],
+   "text": "Carl Hellström",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    85,
+    627,
+    167
+   ],
+   "text": "1: sistl. uhr",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    147,
+    618,
+    240
+   ],
+   "text": "Bokhål. Joh:",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    216,
+    603,
+    282
+   ],
+   "text": "M: Lucas",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    267,
+    620,
+    348
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    316,
+    619,
+    433
+   ],
+   "text": "Bodbetn And:",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    384,
+    631,
+    471
+   ],
+   "text": "Bartilsson",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    441,
+    608,
+    532
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    496,
+    606,
+    618
+   ],
+   "text": "Bogges Ol:",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    554,
+    617,
+    643
+   ],
+   "text": "Oldberg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    612,
+    631,
+    718
+   ],
+   "text": "2 pigord",
+   "conf": 0.903
+  }
+ ]
+}

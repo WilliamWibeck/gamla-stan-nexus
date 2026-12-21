@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0284_t2.jpg",
+ "width": 901,
+ "height": 1053,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    0,
+    632,
+    91
+   ],
+   "text": "3: wägnar.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    123,
+    672,
+    236
+   ],
+   "text": "Victualii handl",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    210,
+    685,
+    319
+   ],
+   "text": "Er: Walström",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1,
+    328,
+    669,
+    478
+   ],
+   "text": "Mtz 28 Myntsmeds gesäl",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    430,
+    683,
+    524
+   ],
+   "text": "Jon: Broman",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    489,
+    628,
+    592
+   ],
+   "text": "1: Sn uhr",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    533,
+    648,
+    635
+   ],
+   "text": "Hust.",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    601,
+    637,
+    698
+   ],
+   "text": "son",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1,
+    674,
+    657,
+    865
+   ],
+   "text": "Mr 29 Kutskhust:",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    791,
+    656,
+    901
+   ],
+   "text": "str Westerberg",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    852,
+    600,
+    938
+   ],
+   "text": "son",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    917,
+    598,
+    1004
+   ],
+   "text": "man skrift hos",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    964,
+    659,
+    1048
+   ],
+   "text": "Schultzenhiem N: 657.",
+   "conf": 0.917
+  }
+ ]
+}

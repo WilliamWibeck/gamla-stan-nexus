@@ -1,0 +1,864 @@
+{
+ "image": "R0002231_0399.jpg",
+ "width": 3000,
+ "height": 2419,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    627,
+    88,
+    1068,
+    177
+   ],
+   "text": "Den 14 April",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    161,
+    1340,
+    277
+   ],
+   "text": "tad om Grefwe Ribbings och Öfwer¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    235,
+    1344,
+    353
+   ],
+   "text": "ste Lieutenanten Lilljehorns berät¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    312,
+    1348,
+    414
+   ],
+   "text": "telser i det som rörer förenämnde",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    378,
+    1332,
+    480
+   ],
+   "text": "tilfälle, föreställtes, huru som Rib¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    444,
+    1346,
+    552
+   ],
+   "text": "bing och Lilljehorn, med flere af",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    524,
+    1324,
+    616
+   ],
+   "text": "de anklagade, hwilke erkänt",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    593,
+    1309,
+    699
+   ],
+   "text": "sitt brott, ej skäligen kunde",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    656,
+    1346,
+    769
+   ],
+   "text": "mißtänkas för en falsk an¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    733,
+    1366,
+    828
+   ],
+   "text": "gifwelse, då den aldeles icke min¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    804,
+    1353,
+    906
+   ],
+   "text": "skade deras brottsighet och såle¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    871,
+    1350,
+    974
+   ],
+   "text": "des ej kunde lända dem til nå¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    939,
+    1327,
+    1049
+   ],
+   "text": "gon förmon, hwarföre Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1000,
+    1324,
+    1112
+   ],
+   "text": "General Majoren alfwarligen",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1079,
+    1350,
+    1187
+   ],
+   "text": "förmantes at hålla sig wid sanningen.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1147,
+    1346,
+    1256
+   ],
+   "text": "Herr General Majoren swarade, at",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1213,
+    1333,
+    1314
+   ],
+   "text": "han aldrig haft något samtal om",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1281,
+    1313,
+    1392
+   ],
+   "text": "revolution, hwarken med Grefwe",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1353,
+    1341,
+    1453
+   ],
+   "text": "Ribbing Liljehorn, von Engeström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1409,
+    1323,
+    1509
+   ],
+   "text": "Ehrens wärd bom Hartmansdorff eller",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1480,
+    1344,
+    1574
+   ],
+   "text": "någon annan: at de sagt osant",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1558,
+    1339,
+    1654
+   ],
+   "text": "allesamman, samt at de af list",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1615,
+    1310,
+    1717
+   ],
+   "text": "bekant på Herr General Majoren",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1681,
+    1341,
+    1799
+   ],
+   "text": "för at urskulda sig sjelfwa; at",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1761,
+    1337,
+    1844
+   ],
+   "text": "det wore en ren sammansätt¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1835,
+    1355,
+    1932
+   ],
+   "text": "ning emot Herr General Majoren",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1910,
+    1351,
+    2003
+   ],
+   "text": "och at de säkerligen skulle sagt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1974,
+    1351,
+    2072
+   ],
+   "text": "annat, om undersökningen skedt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    2037,
+    1350,
+    2154
+   ],
+   "text": "hos Kong. HofRätten, i stället för",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    2111,
+    1349,
+    2237
+   ],
+   "text": "öfwerStåthållare Embetet, där de",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1969,
+    104,
+    2404,
+    204
+   ],
+   "text": "Den 14 April",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    172,
+    2706,
+    287
+   ],
+   "text": "haft rådrum och utwäg at öf¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    250,
+    2707,
+    355
+   ],
+   "text": "werlägga om osanfärdiga be¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1732,
+    310,
+    1922,
+    360
+   ],
+   "text": "rättel¬",
+   "conf": 0.922
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    321,
+    2723,
+    424
+   ],
+   "text": "kanna ser på Herr General Ma¬",
+   "conf": 0.895
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    332,
+    1902,
+    412
+   ],
+   "text": "känner",
+   "conf": 0.673
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    397,
+    1889,
+    474
+   ],
+   "text": "joren.",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1753,
+    451,
+    2722,
+    557
+   ],
+   "text": "Kong. HofRätten förehöll åter",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1748,
+    524,
+    1955,
+    580
+   ],
+   "text": "Baron och",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    526,
+    1811,
+    623
+   ],
+   "text": "Herr",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1810,
+    528,
+    2717,
+    628
+   ],
+   "text": "General Majoren, hurusom flere",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    599,
+    2711,
+    705
+   ],
+   "text": "personer, utan at imedlertid haf¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    656,
+    2717,
+    736
+   ],
+   "text": "wa råkat eller talt med hwar annan",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    727,
+    2704,
+    814
+   ],
+   "text": "likwäl instämt deruti at Herr",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    782,
+    1847,
+    851
+   ],
+   "text": "Jacon och",
+   "conf": 0.878
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    788,
+    2674,
+    888
+   ],
+   "text": "Generat Majoren ägt Kunskap",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    856,
+    2710,
+    954
+   ],
+   "text": "om det förehafde brottet och uti",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    926,
+    2709,
+    1034
+   ],
+   "text": "öfwerläggningarne derom del¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    987,
+    2709,
+    1098
+   ],
+   "text": "tagit, och at således wore mäst",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2460,
+    1060,
+    2648,
+    1108
+   ],
+   "text": "Majorens",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1062,
+    2526,
+    1179
+   ],
+   "text": "enligt med Herr Generalén",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2551,
+    1080,
+    2709,
+    1150
+   ],
+   "text": "både",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1142,
+    2713,
+    1241
+   ],
+   "text": "ålder och stånd, at upgifwa rät¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1213,
+    2710,
+    1318
+   ],
+   "text": "ta sammanhanget; men Herr",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1278,
+    2724,
+    1390
+   ],
+   "text": "General Majoren kunde genom fle¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1354,
+    2687,
+    1471
+   ],
+   "text": "re sådane föreställningar ej",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1441,
+    2711,
+    1559
+   ],
+   "text": "förmås til någon närmare be¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1517,
+    2698,
+    1614
+   ],
+   "text": "kännelse, utan nekade bestån¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1599,
+    2113,
+    1704
+   ],
+   "text": "digt till alt.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    1639,
+    2727,
+    1777
+   ],
+   "text": "Med Kong. HofRättens tillstånd,",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1738,
+    2672,
+    1858
+   ],
+   "text": "uprepade Actor styckewis utaf",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2228,
+    1795,
+    2529,
+    1859
+   ],
+   "text": "bekännelser",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1817,
+    2704,
+    1920
+   ],
+   "text": "de anklagades berättelser, hvad",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1827,
+    2183,
+    1914
+   ],
+   "text": "de anklagades",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1894,
+    2660,
+    2001
+   ],
+   "text": "han för sin del ansåg komma",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1823,
+    1959,
+    2708,
+    2080
+   ],
+   "text": "General Majoren Pechlin til",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1790,
+    1962,
+    2007,
+    2023
+   ],
+   "text": "Baron och",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1981,
+    1809,
+    2093
+   ],
+   "text": "Herr",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    2061,
+    2449,
+    2160
+   ],
+   "text": "last; bestående deruti:",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    2134,
+    2730,
+    2257
+   ],
+   "text": "1o At Grefwe Ribbings skrifteliga",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2826,
+    104,
+    2885,
+    182
+   ],
+   "text": "37.",
+   "conf": 0.934
+  }
+ ]
+}

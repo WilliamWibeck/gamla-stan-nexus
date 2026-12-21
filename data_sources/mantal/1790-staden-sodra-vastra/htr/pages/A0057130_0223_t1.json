@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0223_t1.jpg",
+ "width": 905,
+ "height": 994,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    365,
+    666,
+    457
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    430,
+    668,
+    548
+   ],
+   "text": "Skomak: Änk:",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    511,
+    632,
+    617
+   ],
+   "text": "Ma Lisa Budde",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    584,
+    658,
+    671
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    647,
+    636,
+    736
+   ],
+   "text": "son",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    692,
+    626,
+    774
+   ],
+   "text": "1: gd up¬",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    739,
+    618,
+    834
+   ],
+   "text": "fosterdoter",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    807,
+    656,
+    938
+   ],
+   "text": "5: Gesäln Er. Wahl¬",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    871,
+    688,
+    943
+   ],
+   "text": "ström",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    918,
+    690,
+    992
+   ],
+   "text": "Ol: Silfver",
+   "conf": 0.983
+  }
+ ]
+}

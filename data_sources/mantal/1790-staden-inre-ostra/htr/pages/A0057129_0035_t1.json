@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0035_t1.jpg",
+ "width": 896,
+ "height": 1139,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    365,
+    631,
+    454
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    89,
+    418,
+    630,
+    551
+   ],
+   "text": "Förgyllare Änck",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    69,
+    505,
+    619,
+    628
+   ],
+   "text": "116 Lov: Mr. Löfqvist",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    572,
+    555,
+    661
+   ],
+   "text": "1de",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    642,
+    603,
+    724
+   ],
+   "text": "pigan",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    688,
+    597,
+    812
+   ],
+   "text": "håller Spisg:",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    760,
+    465,
+    845
+   ],
+   "text": "N: 82.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    862,
+    640,
+    1014
+   ],
+   "text": "Kocks Änkan",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    982,
+    588,
+    1103
+   ],
+   "text": "Gr: Nyman.",
+   "conf": 0.956
+  }
+ ]
+}

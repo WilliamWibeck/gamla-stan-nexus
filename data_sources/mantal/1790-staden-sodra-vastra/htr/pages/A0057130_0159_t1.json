@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0159_t1.jpg",
+ "width": 832,
+ "height": 938,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    373,
+    679,
+    471
+   ],
+   "text": "Transport",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    418,
+    523,
+    488
+   ],
+   "text": "N: 397: til 423.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    456,
+    660,
+    581
+   ],
+   "text": "Assessoren, Medic¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    531,
+    664,
+    619
+   ],
+   "text": "Doctoren och Regemte",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    589,
+    660,
+    706
+   ],
+   "text": "Lättshåren E:",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    649,
+    665,
+    735
+   ],
+   "text": "Salomon",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    710,
+    478,
+    780
+   ],
+   "text": "i sinlan",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    721,
+    664,
+    794
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    783,
+    658,
+    851
+   ],
+   "text": "Frun",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    815,
+    652,
+    883
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    868,
+    632,
+    936
+   ],
+   "text": "4 Sr 1 dr",
+   "conf": 0.909
+  }
+ ]
+}

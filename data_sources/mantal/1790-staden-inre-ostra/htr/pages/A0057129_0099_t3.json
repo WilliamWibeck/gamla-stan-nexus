@@ -1,0 +1,36 @@
+{
+ "image": "A0057129_0099_t3.jpg",
+ "width": 948,
+ "height": 708,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    134,
+    640,
+    233
+   ],
+   "text": "Kongl: Maijts och",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    193,
+    638,
+    310
+   ],
+   "text": "Kronans Hus¬",
+   "conf": 0.933
+  }
+ ]
+}

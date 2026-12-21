@@ -1,0 +1,214 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  8,
+  12,
+  15,
+  18,
+  23,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Skrudd",
+    "head_name": "Er:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "421."
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 7,
+   "answer": {
+    "head_title": "Berggren",
+    "head_name": "Gust.",
+    "head_sex": null,
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": "Apban Joh: Wessman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Skrädd: Gesäl",
+    "head_name": "Gotf: Södergren.",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "289"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "Do P: F: Präkell",
+    "head_name": "Edholm N.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Do",
+     "P:",
+     "F:",
+     "Präkell"
+    ],
+    "rent": "290."
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 17,
+   "answer": {
+    "head_title": "Wacktmäst",
+    "head_name": "Änk",
+    "head_sex": "f",
+    "head_age": 53,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lisa Lindgren",
+      "count": 1,
+      "ages": [
+       2,
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Här Friseuren",
+    "head_name": "Steph: Östbeck",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Herlin",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 31,
+   "answer": {
+    "head_title": "Assked: Capitn",
+    "head_name": "Sam: Klingenstierna",
+    "head_sex": null,
+    "head_age": 54,
+    "widow": false,
+    "people": [
+     {
+      "role": "gulduse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "21: dubl: fenstl",
+     "12 enk. do",
+     "1: rum med sedan"
+    ],
+    "rent": "Rdr 273:16"
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 34,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": "An Gr. Tengmarck",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  8,
+  12,
+  15,
+  18,
+  23,
+  32
+ ]
+}

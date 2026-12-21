@@ -1,0 +1,284 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  5,
+  11,
+  14,
+  15,
+  18,
+  21,
+  27,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Öfwersten och Hof¬\nMarskalken samt",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 10,
+   "answer": {
+    "head_title": "Riddaren Baron",
+    "head_name": "Carl A: Strömfelt",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "Laquey",
+      "name": "L. Ekström",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "Br Uhr"
+    ],
+    "rent": "57"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 13,
+   "answer": {
+    "head_title": "Prinsen Grefve Gyllen",
+    "head_name": "Stolpe",
+    "head_sex": null,
+    "head_age": 55,
+    "widow": false,
+    "people": [],
+    "items": [
+     "19de Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 17,
+   "answer": {
+    "head_title": "Laqueij",
+    "head_name": "Carl Wiberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Maji",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Anna Lisa",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 20,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "skjöterska",
+      "name": "Drottningen S: Dahlberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gd",
+      "name": "Uhn",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 26,
+   "answer": {
+    "head_title": "Man warit Salt Fabru",
+    "head_name": "queur",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "Bottrar",
+      "name": "Cajsa",
+      "count": 1,
+      "ages": [
+       2,
+       8,
+       8,
+       4
+      ]
+     },
+     {
+      "role": "Beata",
+      "name": "Fullana v",
+      "count": 1,
+      "ages": [
+       25,
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "role": "Maja",
+      "name": null,
+      "count": 1,
+      "ages": [
+       13,
+       25
+      ]
+     },
+     {
+      "role": "Pigan",
+      "name": "Anna",
+      "count": 1,
+      "ages": [
+       52
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 30,
+   "answer": {
+    "head_title": "Commersse Råd",
+    "head_name": "Ibm 1582 Dricke Fru De Brunck",
+    "head_sex": null,
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "Warit",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Dansk",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Lovisa",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 34,
+   "answer": {
+    "head_title": "Bibliothecarien",
+    "head_name": "Lapold.",
+    "head_sex": null,
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "Uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Betjenten",
+      "name": "Björcklund",
+      "count": 1,
+      "ages": [
+       28,
+       4,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1 gd Uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  11,
+  14,
+  18,
+  21,
+  27,
+  31
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0039_t1.jpg",
+ "width": 815,
+ "height": 943,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    377,
+    585,
+    448
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    96,
+    406,
+    583,
+    553
+   ],
+   "text": "Groshandl:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    123,
+    492,
+    550,
+    584
+   ],
+   "text": "A: Reimers",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    548,
+    540,
+    639
+   ],
+   "text": "1. gd uhr.",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    99,
+    599,
+    561,
+    701
+   ],
+   "text": "i Comp. med Doffer.",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    87,
+    675,
+    555,
+    771
+   ],
+   "text": "2 Magar: betn",
+   "conf": 0.752
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    734,
+    552,
+    816
+   ],
+   "text": "Isac Edberg",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    791,
+    549,
+    861
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.739
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    836,
+    535,
+    918
+   ],
+   "text": "Lar: Nilsson",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    884,
+    561,
+    941
+   ],
+   "text": "1: 8t och a.",
+   "conf": 0.614
+  }
+ ]
+}

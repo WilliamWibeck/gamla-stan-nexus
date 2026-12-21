@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0403_t2.jpg",
+ "width": 813,
+ "height": 1093,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    2,
+    573,
+    129
+   ],
+   "text": "1585 Broken A: A. Strokeris",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    91,
+    572,
+    165
+   ],
+   "text": "19de åhr",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    107,
+    109,
+    526,
+    213
+   ],
+   "text": "Kammar Jungfrun",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    191,
+    580,
+    266
+   ],
+   "text": "Juliana Stenman",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    248,
+    617,
+    333
+   ],
+   "text": "Pigan Zaderblom",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    45,
+    310,
+    670,
+    463
+   ],
+   "text": "152 Fröken Chr: Gyllenstohren",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    409,
+    596,
+    502
+   ],
+   "text": "Ugde Uhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    111,
+    433,
+    631,
+    540
+   ],
+   "text": "Kammar Jungfrun",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    519,
+    548,
+    618
+   ],
+   "text": "Anna Rosenblad",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    560,
+    595,
+    655
+   ],
+   "text": "1 gr Uhr",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    626,
+    590,
+    738
+   ],
+   "text": "Pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    72,
+    685,
+    774,
+    827
+   ],
+   "text": "Hertiginnans Kammar Framr",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    850,
+    688,
+    957
+   ],
+   "text": "Ibm 158 Mademois: Ulla Egerström v",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    921,
+    742,
+    1009
+   ],
+   "text": "1ge Åhr — 26",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    984,
+    655,
+    1091
+   ],
+   "text": "Pigan Stina",
+   "conf": 0.923
+  }
+ ]
+}

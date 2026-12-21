@@ -1,0 +1,239 @@
+{
+ "version": 2,
+ "n_lines": 43,
+ "model_heads": [
+  4,
+  14,
+  20,
+  27,
+  38
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 13,
+   "answer": {
+    "head_title": "Böckers Änka",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: C: Kröger",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: 3d uhr",
+     "RiDr 300.",
+     "22. dubl: senstl",
+     "13: enk. do",
+     "1. rum med sedan",
+     "Säng."
+    ],
+    "rent": "Hyra"
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 19,
+   "answer": {
+    "head_title": "Klensmeden",
+    "head_name": "Joh: Wiesbeck",
+    "head_sex": "m",
+    "head_age": 59,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Två dahlr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       58
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Ombudsman",
+    "head_name": "Isac Tunberg",
+    "head_sex": null,
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "håller Spilajer"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 37,
+   "answer": {
+    "head_title": "Groshandl.",
+    "head_name": "Sim¬P: Lindell",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": "Frantz Just: Carre",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "d",
+      "name": "Frantz Just: Carre",
+      "count": 9,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "Contr",
+      "name": "Kugelberg.",
+      "count": 2,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "Sn",
+      "name": "Joh. Utterman",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "uhr",
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 38,
+   "first": 38,
+   "last": 43,
+   "answer": {
+    "head_title": "St: Ström",
+    "head_name": "St: Ström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       1,
+       3
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       13
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Gabr. Falck",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Eqvipage Hästi¬"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  14,
+  20,
+  27,
+  38
+ ]
+}

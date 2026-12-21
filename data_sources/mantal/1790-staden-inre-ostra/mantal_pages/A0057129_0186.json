@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  9,
+  11,
+  17,
+  22,
+  24,
+  26,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Afl. Groshandl.",
+    "head_name": "Ank. Habechts",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "11: dubl: fenstl:",
+     "4: enk. do"
+    ],
+    "rent": "Rg: 100"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 10,
+   "answer": {
+    "head_title": "Afsk: Piparen",
+    "head_name": null,
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Ol: Riddersporre",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 16,
+   "answer": {
+    "head_title": "Hindr",
+    "head_name": "Junkaren",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Cath: Lotta",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "silf: åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [
+     "Spisqv"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 23,
+   "answer": {
+    "head_title": "Heyduks",
+    "head_name": "Cath: Lind",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Lind",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 25,
+   "answer": {
+    "head_title": "Walmak.",
+    "head_name": "Apso",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Margman",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Artill: Sergenats",
+    "head_name": "Neppiu",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Swägersk: Ma",
+      "count": 1,
+      "ages": [
+       64,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Hagelberg",
+      "count": 1,
+      "ages": [
+       6,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  11,
+  17,
+  22,
+  24,
+  26
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  14,
+  22,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Hof Lägraijen",
+    "head_name": "Jac: Carlberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "RDr 128: 16.",
+     "19: dubl: fenstl.",
+     "9: en 2: do"
+    ],
+    "rent": "RDr 128: 16."
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 21,
+   "answer": {
+    "head_title": "BruksInspector",
+    "head_name": "M: E: Dahlström",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lisa",
+      "count": 1,
+      "ages": [
+       65
+      ]
+     },
+     {
+      "role": "tjenstf.",
+      "name": "Lena Justrin",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Koppartwätterskor"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "Pedagogus Mag:",
+    "head_name": "Abr: Becklund",
+    "head_sex": "m",
+    "head_age": 68,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       60
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Märta Lina",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Fattig"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 31,
+   "answer": {
+    "head_title": "Tobaksarbetare",
+    "head_name": "An: Lisa Örström",
+    "head_sex": "f",
+    "head_age": 59,
+    "widow": true,
+    "people": [
+     {
+      "role": "inhyses",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  14,
+  22,
+  28
+ ]
+}

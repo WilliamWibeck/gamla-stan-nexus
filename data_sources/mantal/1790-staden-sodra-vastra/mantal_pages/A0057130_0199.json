@@ -1,0 +1,170 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  7,
+  17,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Susanna",
+      "count": 1,
+      "ages": [
+       1,
+       29,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Schervik",
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 14,
+   "answer": {
+    "head_title": "Kocksgoden",
+    "head_name": "Jon Stongberg",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "Kammereraren",
+      "name": "Hjelm",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 do uhr",
+     "varit brännmäst.",
+     "i Wisby."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "Sim¬merts",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "17: dubl: fenstl",
+     "3 enkla do"
+    ],
+    "rent": "Msdr 116: 32"
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 33,
+   "answer": {
+    "head_title": "Bokbind:",
+    "head_name": "L: Fr. Säfbom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Cyrsä C: Joh:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Högström",
+      "count": 1,
+      "ages": [
+       22,
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "Gossen Gust:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lindström",
+      "count": 1,
+      "ages": [
+       28,
+       24,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  7,
+  17,
+  24
+ ]
+}

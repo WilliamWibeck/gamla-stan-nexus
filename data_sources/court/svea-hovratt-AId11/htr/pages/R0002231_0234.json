@@ -1,0 +1,708 @@
+{
+ "image": "R0002231_0234.jpg",
+ "width": 3000,
+ "height": 2411,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    585,
+    88,
+    1067,
+    166
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    155,
+    1336,
+    265
+   ],
+   "text": "wi icke fingo några bud, wak¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    239,
+    1331,
+    341
+   ],
+   "text": "nade wi med en stillhet i själen",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    316,
+    1363,
+    408
+   ],
+   "text": "som åtminstone jag nu saknar.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    377,
+    1333,
+    498
+   ],
+   "text": "Till Fredags afton därpå hade",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    461,
+    1377,
+    567
+   ],
+   "text": "Grefwe Ribbing af Öfwer skillitinant",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    540,
+    1318,
+    654
+   ],
+   "text": "Lilljehorn talts wid härom, och",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    617,
+    1339,
+    713
+   ],
+   "text": "denne sednare med Major Hart¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    688,
+    1326,
+    790
+   ],
+   "text": "mansdorff. Contramandation",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    770,
+    1356,
+    870
+   ],
+   "text": "af Masqueraden gjorde, at wi bör¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    838,
+    1323,
+    943
+   ],
+   "text": "jade tro at intet skulle skje.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    907,
+    1353,
+    1022
+   ],
+   "text": "Hwi upfyltes icke nu så gladtan¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    989,
+    1370,
+    1096
+   ],
+   "text": "ke.- Öfwerstehieutenant Lilljeborn",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1058,
+    1339,
+    1168
+   ],
+   "text": "och jag, då wi talte om den",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1143,
+    1325,
+    1250
+   ],
+   "text": "ne Revolution, ryste ofta wid",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1219,
+    1315,
+    1319
+   ],
+   "text": "åtankan af medlet. Det",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1293,
+    1321,
+    1401
+   ],
+   "text": "war faseligt redan då för",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1364,
+    1327,
+    1475
+   ],
+   "text": "wår inbildning; Hwad skalle",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1445,
+    1324,
+    1553
+   ],
+   "text": "det icke nu wara? Major",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1523,
+    1328,
+    1632
+   ],
+   "text": "Hartmansdorff på samma sätt;",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1606,
+    1347,
+    1714
+   ],
+   "text": "önskade alla n wore medel till",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1682,
+    1326,
+    1789
+   ],
+   "text": "en Revolutions början; Men",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1764,
+    1349,
+    1871
+   ],
+   "text": "ty wärr, ingen å oß afrådde",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1845,
+    1367,
+    1946
+   ],
+   "text": "dettad förtwiflade ti olyckeli¬",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1923,
+    1321,
+    2039
+   ],
+   "text": "ga steg. dag reste kiööbörjan",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    2008,
+    1341,
+    2118
+   ],
+   "text": "af werkan på landet till Ju¬",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    2081,
+    1346,
+    2200
+   ],
+   "text": "stitiæ Cancelleren Lilljestråle, och å¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    2171,
+    1342,
+    2280
+   ],
+   "text": "terkom den olyckeliga Freda¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1936,
+    83,
+    2376,
+    159
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    151,
+    2685,
+    261
+   ],
+   "text": "gen, då jag i sällskap med Öfwer¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    243,
+    2706,
+    352
+   ],
+   "text": "stehieutenanten Lilljehorn, gerk till",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    319,
+    2682,
+    434
+   ],
+   "text": "Generalen Pechlin för at åta mid¬",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    407,
+    2669,
+    502
+   ],
+   "text": "dags.- Wid min ankomst dit,",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    489,
+    2637,
+    609
+   ],
+   "text": "träffade jag Grefwe Ribbings",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    576,
+    2687,
+    672
+   ],
+   "text": "som i enrum sade mig, at",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    658,
+    2676,
+    742
+   ],
+   "text": "han om alt averterat Generalen.",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    722,
+    2707,
+    832
+   ],
+   "text": "Baron Bjilke kom till mig regsa¬",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    812,
+    2679,
+    915
+   ],
+   "text": "de, at han disponerade en stordel",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    896,
+    2637,
+    997
+   ],
+   "text": "af Borgerskapet. När desse",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    964,
+    2689,
+    1074
+   ],
+   "text": "gamle Politici wore med, tred¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1044,
+    2672,
+    1162
+   ],
+   "text": "de jag wärkställigheten möje¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1132,
+    2698,
+    1237
+   ],
+   "text": "lig: Och då ÖfwersteLieutenanten",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1217,
+    2665,
+    1319
+   ],
+   "text": "Lilljeborn war Militairisk Exe¬",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1310,
+    2677,
+    1415
+   ],
+   "text": "cutor, war hans Caractair mig",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1374,
+    2615,
+    1489
+   ],
+   "text": "en borgen, at ytterligheter",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1465,
+    2695,
+    1568
+   ],
+   "text": "skulle så mycket möjeligt wore",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1532,
+    2716,
+    1656
+   ],
+   "text": "undwikas. Så dag hade wäl låf¬",
+   "conf": 0.916
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2057,
+    1622,
+    2161,
+    1685
+   ],
+   "text": "an",
+   "conf": 0.767
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1625,
+    2671,
+    1745
+   ],
+   "text": "wat Grefwe Ebbing, at gå på",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2140,
+    1650,
+    2667,
+    1746
+   ],
+   "text": "bling, at gå på",
+   "conf": 0.893
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1712,
+    2684,
+    1837
+   ],
+   "text": "Masqueraden nen sedan han",
+   "conf": 0.899
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1777,
+    2656,
+    1905
+   ],
+   "text": "bortgått, Eric jag icke neka",
+   "conf": 0.935
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1881,
+    2668,
+    1991
+   ],
+   "text": "at detta Carl fastun gillat af",
+   "conf": 0.896
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1948,
+    2695,
+    2068
+   ],
+   "text": "min få Joska ifwer, icke gil¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    2026,
+    2681,
+    2142
+   ],
+   "text": "lades af mitt hjerta. dag sa¬",
+   "conf": 0.932
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    2108,
+    2654,
+    2228
+   ],
+   "text": "de derföre åt ÖfwersteLieute",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    2183,
+    2681,
+    2304
+   ],
+   "text": "nanten Lilljehorn, at jag trodde",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2789,
+    145,
+    2862,
+    225
+   ],
+   "text": "56",
+   "conf": 0.742
+  }
+ ]
+}

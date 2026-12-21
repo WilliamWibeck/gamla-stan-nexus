@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0058_t1.jpg",
+ "width": 897,
+ "height": 1249,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    369,
+    642,
+    488
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    75,
+    432,
+    621,
+    564
+   ],
+   "text": "200 Lagmans Änke.",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    513,
+    586,
+    629
+   ],
+   "text": "frun N: D:",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    570,
+    619,
+    665
+   ],
+   "text": "Leopold",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    632,
+    607,
+    722
+   ],
+   "text": "1 gd uhr.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    677,
+    613,
+    786
+   ],
+   "text": "den, Lindrich wid",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    746,
+    470,
+    835
+   ],
+   "text": "Upb: Rte",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    800,
+    590,
+    916
+   ],
+   "text": "dotr: Eva Ulr¬",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    854,
+    615,
+    958
+   ],
+   "text": "pigan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    77,
+    981,
+    618,
+    1114
+   ],
+   "text": "201. Bokhållaren",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1054,
+    583,
+    1135
+   ],
+   "text": "Sivers¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1107,
+    602,
+    1189
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    1162,
+    555,
+    1247
+   ],
+   "text": "hos Baron Ruth.",
+   "conf": 0.982
+  }
+ ]
+}

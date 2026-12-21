@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0302_t3.jpg",
+ "width": 978,
+ "height": 969,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    58,
+    671,
+    144
+   ],
+   "text": "Manufacturit",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    109,
+    665,
+    199
+   ],
+   "text": "Änk: Ulr",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    169,
+    665,
+    254
+   ],
+   "text": "Hörberg",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    219,
+    653,
+    321
+   ],
+   "text": "son",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    303,
+    623,
+    489
+   ],
+   "text": "Pigan Gra",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    415,
+    616,
+    504
+   ],
+   "text": "Joberg",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    467,
+    678,
+    566
+   ],
+   "text": "tärkrara skrifven",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    534,
+    626,
+    627
+   ],
+   "text": "hos Kramhandl.",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    594,
+    614,
+    686
+   ],
+   "text": "Westzyntius,",
+   "conf": 0.836
+  }
+ ]
+}

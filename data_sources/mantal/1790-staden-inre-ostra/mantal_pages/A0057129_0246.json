@@ -1,0 +1,210 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  3,
+  7,
+  9,
+  14,
+  17,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "windragare",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Stina",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Söderberg",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 8,
+   "answer": {
+    "head_title": "Ext. Myntrisbet.",
+    "head_name": "Sv: Östling",
+    "head_sex": null,
+    "head_age": 48,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 13,
+   "answer": {
+    "head_title": "Petter Protocoller propria",
+    "head_name": "Petter Protocoller",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Joh:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "refelmacker",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Strumpträfwer"
+    ],
+    "rent": "hos Wallen No 1014"
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 16,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Bengt Norman",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "No 1015"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 21,
+   "answer": {
+    "head_title": "Tobs Handt.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "wacktmäst",
+    "head_name": "Eva Cath:",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Lilja",
+      "count": 1,
+      "ages": [
+       34
+      ]
+     },
+     {
+      "role": "son",
+      "name": "tostarde",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Mr Widgren",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  9,
+  14,
+  17,
+  22
+ ]
+}

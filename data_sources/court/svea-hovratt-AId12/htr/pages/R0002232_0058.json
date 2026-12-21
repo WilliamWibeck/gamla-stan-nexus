@@ -1,0 +1,588 @@
+{
+ "image": "R0002232_0058.jpg",
+ "width": 3000,
+ "height": 2427,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    696,
+    94,
+    1027,
+    193
+   ],
+   "text": "Den 17 April.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    152,
+    994,
+    286
+   ],
+   "text": "för hans oskyldiga Famille.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    244,
+    1393,
+    381
+   ],
+   "text": "Det samtal, som förelupit emellan Herr",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    332,
+    1373,
+    477
+   ],
+   "text": "General Majoren Baron Pechlin och Öfver¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    421,
+    1368,
+    568
+   ],
+   "text": "ste Lieutenanten före Riksdagen i Gefle,",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    514,
+    1386,
+    651
+   ],
+   "text": "hade han uti den skrifteliga förklarin¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    626,
+    1348,
+    750
+   ],
+   "text": "gen omständeligen berättat och wille",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    724,
+    1365,
+    862
+   ],
+   "text": "endast tillägga den anmärkning, at",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    824,
+    1367,
+    960
+   ],
+   "text": "Generalen rest till Riksdagen med den",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    925,
+    1348,
+    1054
+   ],
+   "text": "aldrastörsta föresats at befordra lupn",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1027,
+    1376,
+    1152
+   ],
+   "text": "och Tranquillité, hwarföre ock Generalen",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1129,
+    1356,
+    1259
+   ],
+   "text": "beslutat, at i möjeligaste måtto foga",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1222,
+    1377,
+    1366
+   ],
+   "text": "sig efter Konungens wilja och önskan,",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1346,
+    1369,
+    1467
+   ],
+   "text": "samt upmuntra till enighet och sämja",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1427,
+    1370,
+    1556
+   ],
+   "text": "så wäl innom sit Stånd, som de öfri¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1529,
+    1392,
+    1655
+   ],
+   "text": "ge Ständerne emellan; Men tillika yt¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1631,
+    1305,
+    1740
+   ],
+   "text": "trat, at om det blefwo wåld af, skulle",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1721,
+    1353,
+    1840
+   ],
+   "text": "man bruka wåld igen samt bedt Öfwer¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1808,
+    1372,
+    1944
+   ],
+   "text": "ste Lieutenanten, at i sådant fall under¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    1915,
+    1347,
+    2035
+   ],
+   "text": "stödja saken här i Hufwudstaden. Up¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    1990,
+    1344,
+    2127
+   ],
+   "text": "på Öfwerste Lieutenantens fråga, hwaruti",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    2081,
+    1384,
+    2216
+   ],
+   "text": "detta understöd skulle bestå, hade Genera¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    2170,
+    1342,
+    2283
+   ],
+   "text": "len swarat, hwad medborgerlig skyl¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2086,
+    106,
+    2427,
+    211
+   ],
+   "text": "Den 17 April.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1385,
+    170,
+    2800,
+    314
+   ],
+   "text": "dighet fordrade, och då Öfwerste Lieutenan¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    278,
+    2746,
+    430
+   ],
+   "text": "ten därwid yttrat, det han ej kunde",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    359,
+    2752,
+    516
+   ],
+   "text": "utfästa sig till annat, än hwad som",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    472,
+    2753,
+    613
+   ],
+   "text": "instämde med hans öfwertygelse, hade",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    555,
+    2752,
+    697
+   ],
+   "text": "Generalen sagt, at något wißt ej kunde",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    649,
+    2759,
+    809
+   ],
+   "text": "förutsättas, utan berodde på hwad i Gef¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2344,
+    659,
+    2426,
+    715
+   ],
+   "text": "det",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2369,
+    679,
+    2760,
+    810
+   ],
+   "text": "på hwad i Gef¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    763,
+    2761,
+    897
+   ],
+   "text": "le förelupo, hwarom Öfwerste Lieutenan¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    854,
+    2720,
+    1014
+   ],
+   "text": "ten genom bref ifrån Herr Generalen",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    944,
+    1786,
+    1005
+   ],
+   "text": "skulle",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    969,
+    2043,
+    1060
+   ],
+   "text": "underrättas.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1040,
+    2727,
+    1181
+   ],
+   "text": "Men den tilläggning Öfwerste Lieute¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1152,
+    2739,
+    1278
+   ],
+   "text": "nanten föresatt sig at nu göra, bestodo",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1252,
+    2717,
+    1396
+   ],
+   "text": "förmänligast däruti; at i anledning",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1353,
+    2757,
+    1493
+   ],
+   "text": "af den protNemoria, som Herr Cantzlie¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1465,
+    2700,
+    1601
+   ],
+   "text": "Rådet von Engesköm upläst wid deras",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1557,
+    2709,
+    1701
+   ],
+   "text": "sammanraro hos Herr General Majoren",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1665,
+    2729,
+    1787
+   ],
+   "text": "Baron Lechlin, man framför alt yrkat",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1752,
+    2729,
+    1887
+   ],
+   "text": "då warande Hans Kongl: Höghet Kron¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1861,
+    2688,
+    2006
+   ],
+   "text": "Prinsens uphöjelse på Thronen, och at",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1961,
+    2702,
+    2093
+   ],
+   "text": "en Deputation skulle afgå för at up¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    2068,
+    2722,
+    2195
+   ],
+   "text": "wackta Hennes Mayt Enke Drottnin¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    2162,
+    2697,
+    2272
+   ],
+   "text": "gen och avertera om Konungens bort¬",
+   "conf": 0.997
+  }
+ ]
+}

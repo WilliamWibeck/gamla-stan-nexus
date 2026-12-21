@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0286_t1.jpg",
+ "width": 897,
+ "height": 1265,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    363,
+    643,
+    468
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    110,
+    455,
+    617,
+    592
+   ],
+   "text": "Evart: Acolus",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    560,
+    506,
+    634
+   ],
+   "text": "N: 737.",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    611,
+    629,
+    713
+   ],
+   "text": "Directeuren vid Di¬",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    687,
+    608,
+    772
+   ],
+   "text": "scont Cont: och",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    744,
+    622,
+    867
+   ],
+   "text": "Gros Handl: No",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    808,
+    573,
+    895
+   ],
+   "text": "Pauli",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    872,
+    611,
+    958
+   ],
+   "text": "1: guldehr",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    921,
+    598,
+    1007
+   ],
+   "text": "Frun¬",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    977,
+    620,
+    1061
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    1010,
+    602,
+    1156
+   ],
+   "text": "Systerd.n H: C:",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1091,
+    594,
+    1161
+   ],
+   "text": "Devell",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    1133,
+    605,
+    1249
+   ],
+   "text": "Cont:s bet: J: T:",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1195,
+    580,
+    1263
+   ],
+   "text": "Westé",
+   "conf": 0.986
+  }
+ ]
+}

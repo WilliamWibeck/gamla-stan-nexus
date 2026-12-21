@@ -1,0 +1,312 @@
+{
+ "image": "R0002231_0170.jpg",
+ "width": 3000,
+ "height": 2496,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    579,
+    70,
+    1043,
+    183
+   ],
+   "text": "Den 26. Martii.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    186,
+    1275,
+    306
+   ],
+   "text": "förwärkat adeligt namn och",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    263,
+    1315,
+    378
+   ],
+   "text": "wärdighet, samt at, til följe af 13.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    341,
+    1325,
+    439
+   ],
+   "text": "Cap: 1. SS: Missgjernings Balken och",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    418,
+    1314,
+    520
+   ],
+   "text": "2. Cap: 1. SS: Straff-Balken Thure",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    508,
+    1256,
+    605
+   ],
+   "text": "Stenssons döda kropp skal af",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    580,
+    1286,
+    679
+   ],
+   "text": "Skarprättaren utföras samt",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    658,
+    1304,
+    751
+   ],
+   "text": "gräfwas i Galge backen neder.",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    721,
+    1347,
+    788
+   ],
+   "text": "och vill Kongl. HofRätten, angående den påstådde Sequestern",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    759,
+    815,
+    808
+   ],
+   "text": "framdeles utlåta.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    772,
+    1337,
+    861
+   ],
+   "text": "3 Tin hwilket Kong. HofRättens",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    824,
+    1328,
+    915
+   ],
+   "text": "beslut, Politie Mästaren Herr Lag¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    894,
+    1317,
+    990
+   ],
+   "text": "mannen och Riddaren Liljensparre;",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    954,
+    1313,
+    1051
+   ],
+   "text": "som efter någon stund uppå an",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1027,
+    1314,
+    1123
+   ],
+   "text": "mälan förekom, underrättades",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1098,
+    1327,
+    1204
+   ],
+   "text": "på det Kraf. Öfwer-Ståthållare",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1103,
+    542,
+    1198
+   ],
+   "text": "på det",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1165,
+    1307,
+    1287
+   ],
+   "text": "Embetet om werkställigheten",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1256,
+    1072,
+    1366
+   ],
+   "text": "däraf måtte besörja.",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    941,
+    1305,
+    1243,
+    1399
+   ],
+   "text": "jsipeterson.",
+   "conf": 0.77
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1793,
+    99,
+    2912,
+    234
+   ],
+   "text": "ang. Konungamordet",
+   "conf": 0.921
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    297,
+    2913,
+    532
+   ],
+   "text": "Kongl. HofRättens protokoll",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1948,
+    498,
+    2133,
+    618
+   ],
+   "text": "för",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2179,
+    539,
+    2451,
+    635
+   ],
+   "text": "28 och 29",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1732,
+    594,
+    2791,
+    763
+   ],
+   "text": "den 27 Mars 1792.",
+   "conf": 0.997
+  }
+ ]
+}

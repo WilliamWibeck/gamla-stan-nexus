@@ -1,0 +1,131 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  2,
+  10,
+  12,
+  16
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "Pet:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Höök",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 5,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 dr 2 do 4"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "Capit: Apelqvists",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "Snickare",
+    "head_name": "Ann Betets",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 23,
+   "answer": {
+    "head_title": "Assessoren",
+    "head_name": "Joh: Ahrlanders",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       4,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 8,
+      "ages": []
+     }
+    ],
+    "items": [
+     "dubl: fenstl",
+     "ankla do"
+    ],
+    "rent": "Mdr 463. 16."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  12,
+  16
+ ]
+}

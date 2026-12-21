@@ -1,0 +1,152 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  2,
+  6,
+  15,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Boktryckare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Carl Nordblad",
+      "count": 1,
+      "ages": [
+       9,
+       19
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "162."
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 14,
+   "answer": {
+    "head_title": "Inkjöparen",
+    "head_name": "Hört",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Slägtingen Jung",
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "fru An: Hageman",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "tjenstl",
+      "name": "Gr. Spiring",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": "hos Keyserlige Munister"
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 18,
+   "answer": {
+    "head_title": "Crom: Musicus",
+    "head_name": "Fr: Jos: Wirthe",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       14
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Tyske Kyrkans",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hus",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 8,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 10,
+      "ages": [
+       54
+      ]
+     }
+    ],
+    "items": [
+     "8: dub. fenstl",
+     "10: rid. do",
+     "årlig hyren Rsd"
+    ],
+    "rent": "Rsd"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  15,
+  20
+ ]
+}

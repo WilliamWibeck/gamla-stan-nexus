@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  4,
+  26,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 4,
+   "first": 4,
+   "last": 25,
+   "answer": {
+    "head_title": "F Uhr Fabriqu",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Kock",
+      "count": 1,
+      "ages": [
+       27,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16,
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Pet: Solo¬mon",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "lärgosse",
+      "name": "Carl H: Peterson",
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "lärgosse",
+      "name": "And: Berg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "lärgosse",
+      "name": "Gust: Snäckling",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Er: Bruhn",
+      "count": 1,
+      "ages": [
+       23,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       21,
+       28,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "22: dubl: funst",
+     "2: inklädo",
+     "4: Gosar Carl H: Peterson",
+     "And: Berg",
+     "Gust: Snäckling",
+     "Er: Bruhn"
+    ],
+    "rent": "RDr 41:32."
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Hof Gulddrag.",
+    "head_name": "Widmans hus.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "enk",
+      "name": null,
+      "count": 1,
+      "ages": [
+       46
+      ]
+     }
+    ],
+    "items": [
+     "7: enkla fenstl"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 36,
+   "answer": {
+    "head_title": null,
+    "head_name": "Malmberg",
+    "head_sex": null,
+    "head_age": 46,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "då",
+      "name": null,
+      "count": 1,
+      "ages": [
+       48
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": "Widmans försältningbod."
+   }
+  }
+ ],
+ "heads": [
+  4,
+  26,
+  31
+ ]
+}

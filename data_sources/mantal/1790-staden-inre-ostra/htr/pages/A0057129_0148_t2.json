@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0148_t2.jpg",
+ "width": 945,
+ "height": 1230,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    0,
+    572,
+    57
+   ],
+   "text": "N: 670.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    20,
+    676,
+    140
+   ],
+   "text": "Notarien Adam",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    105,
+    661,
+    216
+   ],
+   "text": "Fredholm",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    171,
+    644,
+    254
+   ],
+   "text": "Frun",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    219,
+    666,
+    326
+   ],
+   "text": "1 Sr 1 Dr",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    311,
+    667,
+    427
+   ],
+   "text": "Gossen Mag: A¬",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    371,
+    680,
+    452
+   ],
+   "text": "kerblom",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    427,
+    648,
+    528
+   ],
+   "text": "pigan",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    565,
+    678,
+    659
+   ],
+   "text": "B: 390 til 392.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    640,
+    677,
+    778
+   ],
+   "text": "Gjördelmåhl",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    720,
+    656,
+    822
+   ],
+   "text": "Chr: Böckler",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    790,
+    654,
+    859
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    837,
+    673,
+    915
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    881,
+    698,
+    1011
+   ],
+   "text": "årl: Hyra Rp. 411. vid",
+   "conf": 0.762
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    970,
+    678,
+    1065
+   ],
+   "text": "31. dubl: fenstl:",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    1036,
+    606,
+    1149
+   ],
+   "text": "39 ank. do",
+   "conf": 0.873
+  }
+ ]
+}

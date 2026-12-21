@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0195_t2.jpg",
+ "width": 916,
+ "height": 1144,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    37,
+    659,
+    185
+   ],
+   "text": "Hr Rustmäst.",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    135,
+    640,
+    265
+   ],
+   "text": "Hust. Ma Sta",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    197,
+    643,
+    310
+   ],
+   "text": "Bergsten",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    263,
+    651,
+    354
+   ],
+   "text": "man i Finland",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    327,
+    656,
+    422
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    436,
+    649,
+    566
+   ],
+   "text": "Skrädd: gesäl",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    541,
+    651,
+    653
+   ],
+   "text": "Pet: Svänberg",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    602,
+    646,
+    700
+   ],
+   "text": "Hust.",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    657,
+    559,
+    770
+   ],
+   "text": "sos Seren No 905.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    757,
+    638,
+    886
+   ],
+   "text": "Skofl: Erland",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    856,
+    635,
+    957
+   ],
+   "text": "Wm Broberg",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    912,
+    651,
+    1005
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    986,
+    658,
+    1102
+   ],
+   "text": "gosan Carl Adam",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1038,
+    655,
+    1127
+   ],
+   "text": "Wallin",
+   "conf": 0.901
+  }
+ ]
+}

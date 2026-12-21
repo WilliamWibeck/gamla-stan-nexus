@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0023_t2.jpg",
+ "width": 850,
+ "height": 964,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    50,
+    3,
+    616,
+    145
+   ],
+   "text": "66. GrosHandl:",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    74,
+    611,
+    179
+   ],
+   "text": "Robsahms hus",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    136,
+    626,
+    238
+   ],
+   "text": "7: dubl. fenstl",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    206,
+    548,
+    296
+   ],
+   "text": "3: ankel do",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    271,
+    600,
+    366
+   ],
+   "text": "årl. hyra",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    331,
+    598,
+    467
+   ],
+   "text": "Rdr 87: 26: 8.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    5,
+    544,
+    622,
+    682
+   ],
+   "text": "Martij Laquayhustrun",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    646,
+    634,
+    764
+   ],
+   "text": "An: Cath: Engström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    710,
+    616,
+    803
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    768,
+    628,
+    879
+   ],
+   "text": "2: Sönd",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    834,
+    652,
+    959
+   ],
+   "text": "man hos Kongl: Secret.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    903,
+    441,
+    960
+   ],
+   "text": "Norén.",
+   "conf": 0.975
+  }
+ ]
+}

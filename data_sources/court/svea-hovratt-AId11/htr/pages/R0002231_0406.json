@@ -1,0 +1,900 @@
+{
+ "image": "R0002231_0406.jpg",
+ "width": 3000,
+ "height": 2387,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    701,
+    43,
+    1077,
+    143
+   ],
+   "text": "Den 14 April",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    126,
+    1374,
+    231
+   ],
+   "text": "denne Herr General Majorens wän va¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    201,
+    1366,
+    292
+   ],
+   "text": "rit Lieutenanten Strussenfelt, som",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    262,
+    1347,
+    355
+   ],
+   "text": "först nekat, men sedan wid gått,",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    323,
+    1335,
+    421
+   ],
+   "text": "at han på masqueraden den 2dra",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    390,
+    1351,
+    482
+   ],
+   "text": "Martii sedt sådant, och det för",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    451,
+    1349,
+    553
+   ],
+   "text": "Herr General Majoren berättat:",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    517,
+    1375,
+    620
+   ],
+   "text": "At någre dagar derefter, Öfwerste",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    580,
+    1350,
+    678
+   ],
+   "text": "Lieutenanten Lilljehorn kommit",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    651,
+    1340,
+    742
+   ],
+   "text": "til Herr General Majoren samt",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    706,
+    1379,
+    795
+   ],
+   "text": "dem emellan då förefallit sam¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    777,
+    1378,
+    880
+   ],
+   "text": "tal om denne pistol, och hwad Herr",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    835,
+    1370,
+    938
+   ],
+   "text": "General Majoren hört af sin wän.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    913,
+    1378,
+    1014
+   ],
+   "text": "I anseende härtil frågades Herr",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    968,
+    564,
+    1024
+   ],
+   "text": "Baron och",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    975,
+    1359,
+    1077
+   ],
+   "text": "Generat Majoren: hwarföre han",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1047,
+    1371,
+    1138
+   ],
+   "text": "ej genast hos wederbörande an¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1118,
+    1373,
+    1228
+   ],
+   "text": "gaf en så besynnerlig och vigtig",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    1185,
+    1345,
+    1275
+   ],
+   "text": "omständighet? Swarades: at",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1264,
+    1379,
+    1371
+   ],
+   "text": "då Herr General Majoren med sitt",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    1335,
+    1372,
+    1432
+   ],
+   "text": "förtroende om berörde händelse",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    1401,
+    1376,
+    1491
+   ],
+   "text": "wändt sig till Öfwerste Lieute¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1468,
+    1353,
+    1570
+   ],
+   "text": "nanten såsom Embetsman och",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    1530,
+    1288,
+    1635
+   ],
+   "text": "den där efter hwad han sjelf",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1598,
+    1363,
+    1700
+   ],
+   "text": "yttrat, stod i så utmärkt nåd",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    1662,
+    1382,
+    1766
+   ],
+   "text": "hos Konungen, at han, när han",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1727,
+    1382,
+    1829
+   ],
+   "text": "wille, kunde gå in til Hans Maijt",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    1793,
+    1345,
+    1909
+   ],
+   "text": "förmente Herr General Majoren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    853,
+    1793,
+    1349,
+    1890
+   ],
+   "text": "General Majoren",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    795,
+    1794,
+    968,
+    1839
+   ],
+   "text": "Baron och",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1798,
+    852,
+    1902
+   ],
+   "text": "förmente Herr",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    1867,
+    1393,
+    1980
+   ],
+   "text": "sig hafwa fullgjort alt hwad han",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1936,
+    1383,
+    2055
+   ],
+   "text": "såsom hederlig man och god med bor¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    2011,
+    1352,
+    2132
+   ],
+   "text": "gare kunnat göra, hälst Herr",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    2094,
+    1374,
+    2215
+   ],
+   "text": "General Majoren icke på minsta",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1982,
+    44,
+    2376,
+    146
+   ],
+   "text": "Den 14. April",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    109,
+    2689,
+    211
+   ],
+   "text": "sätt haft anledning mißtänka",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    174,
+    2669,
+    287
+   ],
+   "text": "Öfwerste Lieutenanten Lilljehorn",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    249,
+    2673,
+    333
+   ],
+   "text": "den Herr GeneralMajoren trodt",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    313,
+    2685,
+    399
+   ],
+   "text": "wara en Ängel, och Fader Abra¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    372,
+    2664,
+    465
+   ],
+   "text": "ham sjelf, som orden föllo; Til¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2171,
+    435,
+    2369,
+    479
+   ],
+   "text": "Baron och",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    436,
+    2226,
+    536
+   ],
+   "text": "läggandes Herr",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2217,
+    440,
+    2686,
+    538
+   ],
+   "text": "Genera Majoren",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    513,
+    2683,
+    592
+   ],
+   "text": "det han, som af ålder och bräck¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    564,
+    2685,
+    650
+   ],
+   "text": "ligheter wore hindrad at kom¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    629,
+    2669,
+    724
+   ],
+   "text": "ma utur sine rum, och deß",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    692,
+    2682,
+    788
+   ],
+   "text": "utan ej haft någon närmare",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    745,
+    2679,
+    854
+   ],
+   "text": "kunskap om händelsen med piston",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    809,
+    2670,
+    901
+   ],
+   "text": "len, än hwad ofwanberördt år,",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    874,
+    2700,
+    977
+   ],
+   "text": "omöjeligen kunnat widtaga nå¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    928,
+    2276,
+    1022
+   ],
+   "text": "gon annan utwäg.",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2077,
+    992,
+    2280,
+    1054
+   ],
+   "text": "Baron och",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    996,
+    2096,
+    1090
+   ],
+   "text": "3tio. At Herr",
+   "conf": 0.916
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2105,
+    999,
+    2657,
+    1090
+   ],
+   "text": "General Majoren ej",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1066,
+    2655,
+    1159
+   ],
+   "text": "talt med Grefwe Ribbing flere",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1121,
+    2647,
+    1223
+   ],
+   "text": "än Fem gånger i sin lifstid,",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    1188,
+    2690,
+    1278
+   ],
+   "text": "nemligen twänne gånger här",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1246,
+    2669,
+    1349
+   ],
+   "text": "i Stockholm för Riksdagen, en",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1308,
+    2677,
+    1403
+   ],
+   "text": "eller twänne gånger i Gefle och",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1366,
+    2692,
+    1467
+   ],
+   "text": "twänne gånger här i Stockholm",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1438,
+    2704,
+    1540
+   ],
+   "text": "efter Riksdagen, aldrig i en rum",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1511,
+    2689,
+    1589
+   ],
+   "text": "utan i andras närwaro, och at",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1573,
+    2671,
+    1686
+   ],
+   "text": "Grefwe Ribbing endast warit",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    1642,
+    2683,
+    1753
+   ],
+   "text": "buden en gång at åta mid¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1703,
+    2681,
+    1824
+   ],
+   "text": "dag hos Herr General Majoren och",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1772,
+    2691,
+    1894
+   ],
+   "text": "andra gången kommit obuden",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2540,
+    1847,
+    2748,
+    1916
+   ],
+   "text": "Baron och",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1791,
+    1858,
+    2703,
+    1966
+   ],
+   "text": "Frågades: om icke Herr Gene",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1935,
+    2713,
+    2030
+   ],
+   "text": "ral Majoren, Fredagen den 16. Martii",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1980,
+    2697,
+    2104
+   ],
+   "text": "före middagen haft något enskilt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    2040,
+    2712,
+    2162
+   ],
+   "text": "samtal med Grefwe Ribbing?",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    2117,
+    2238,
+    2242
+   ],
+   "text": "Swarades: Nej.",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2842,
+    57,
+    2901,
+    115
+   ],
+   "text": "44",
+   "conf": 0.962
+  }
+ ]
+}

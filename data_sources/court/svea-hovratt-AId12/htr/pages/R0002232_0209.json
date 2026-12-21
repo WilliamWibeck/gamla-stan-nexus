@@ -1,0 +1,708 @@
+{
+ "image": "R0002232_0209.jpg",
+ "width": 3000,
+ "height": 2384,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    615,
+    101,
+    1059,
+    216
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    193,
+    1146,
+    321
+   ],
+   "text": "nästkommande måndag.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    543,
+    267,
+    1341,
+    389
+   ],
+   "text": "Secreteraren von Engeström.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    333,
+    1360,
+    469
+   ],
+   "text": "lät äfwen ingifwa en af ho¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    429,
+    1366,
+    546
+   ],
+   "text": "nom undertecknad skrift så ly¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    508,
+    537,
+    601
+   ],
+   "text": "dande:",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    492,
+    567,
+    1386,
+    691
+   ],
+   "text": "Hos Eders Excellence och Höglof¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    640,
+    1397,
+    761
+   ],
+   "text": "lige Kongl. HofRätten jag aldra¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1050,
+    640,
+    1217,
+    701
+   ],
+   "text": "anhåller",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1077,
+    665,
+    1399,
+    761
+   ],
+   "text": "jag aldra¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    732,
+    1359,
+    852
+   ],
+   "text": "ödmjukast, at Eders Excellence och",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    817,
+    1344,
+    939
+   ],
+   "text": "Kong. HofRätten täcktes tillåta",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    911,
+    1390,
+    1024
+   ],
+   "text": "eller för ung utwärka tillåtel¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    978,
+    1339,
+    1110
+   ],
+   "text": "se, at blifwa flyttad hem i til",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1081,
+    1383,
+    1197
+   ],
+   "text": "mina rum. Om bevakning än",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1174,
+    1359,
+    1294
+   ],
+   "text": "widare finnes nödig, och en Of¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1246,
+    1365,
+    1386
+   ],
+   "text": "ficerare får den commissionen, at",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1339,
+    1358,
+    1457
+   ],
+   "text": "blifwa hemma hos mig, torde",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1417,
+    1400,
+    1551
+   ],
+   "text": "Eders Excellence och Höglofl: Kongl:",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1504,
+    1339,
+    1658
+   ],
+   "text": "Hof Rätten pröfwa tilräckelig",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1599,
+    1400,
+    1725
+   ],
+   "text": "säkerhet wara wunnen. Utom",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1696,
+    1353,
+    1833
+   ],
+   "text": "egna angelägenheter har jag",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1785,
+    1395,
+    1908
+   ],
+   "text": "någre andres saker om händer,",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1876,
+    1339,
+    2021
+   ],
+   "text": "och i synnerhet är fråga om",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1988,
+    1309,
+    2102
+   ],
+   "text": "et förmynderskap, som jag",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    2074,
+    1398,
+    2179
+   ],
+   "text": "har hopp, at kunna få afläm¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1859,
+    103,
+    2311,
+    209
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    165,
+    2635,
+    295
+   ],
+   "text": "na. De härtil hörande hand¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    264,
+    2702,
+    383
+   ],
+   "text": "lingar kan ingen annan bringa",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    336,
+    2627,
+    452
+   ],
+   "text": "i säker ordning, hälst de vid",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    422,
+    2675,
+    544
+   ],
+   "text": "förseglingen af alla mina pap¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    514,
+    2665,
+    640
+   ],
+   "text": "per med dem blefwo blandade om",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1600,
+    599,
+    1958,
+    731
+   ],
+   "text": "hvarandra.",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2005,
+    664,
+    2663,
+    791
+   ],
+   "text": "Johan von Engeström.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1813,
+    765,
+    2674,
+    887
+   ],
+   "text": "Efter upläsande öfwerlämna¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1853,
+    846,
+    2028,
+    901
+   ],
+   "text": "skrift",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    855,
+    2669,
+    961
+   ],
+   "text": "des denna samma til Actor, Borgmästa¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    927,
+    2671,
+    1049
+   ],
+   "text": "ren Fagerström, för at deröfwer afgifva",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1008,
+    2635,
+    1118
+   ],
+   "text": "det yttrande, hwartil han å Embe¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1084,
+    2644,
+    1207
+   ],
+   "text": "tes wägnar kunde finna sig befo¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1162,
+    1717,
+    1283
+   ],
+   "text": "gad.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2369,
+    1196,
+    2683,
+    1282
+   ],
+   "text": "under tiltal stäldte",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1740,
+    1203,
+    2453,
+    1322
+   ],
+   "text": "Sedan alla ofwanbemälte",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2488,
+    1275,
+    2628,
+    1347
+   ],
+   "text": "per¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1290,
+    2667,
+    1408
+   ],
+   "text": "soner, utom Copistens Liljestråle här¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1374,
+    2611,
+    1497
+   ],
+   "text": "efter blifwit förekallade, upläste",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1457,
+    2642,
+    1594
+   ],
+   "text": "Borgmästaren Fagerström och ifrån",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2391,
+    1463,
+    2647,
+    1533
+   ],
+   "text": "sitt i målet",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    1530,
+    2329,
+    1598
+   ],
+   "text": "författade skrifteliga påstående och",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2026,
+    1563,
+    2645,
+    1677
+   ],
+   "text": "anförande och påstå¬",
+   "conf": 0.926
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1600,
+    1570,
+    2007,
+    1667
+   ],
+   "text": "ort få lydande,",
+   "conf": 0.898
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1624,
+    2075,
+    1719
+   ],
+   "text": "ende så lydande",
+   "conf": 0.924
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1755,
+    1705,
+    2649,
+    1844
+   ],
+   "text": "Det är åtminstone denna gån¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1792,
+    2601,
+    1901
+   ],
+   "text": "gen, som mig bör wara tillåtit,",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1874,
+    2668,
+    1988
+   ],
+   "text": "at yppa den bedröfwelse mitt hjerta",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1953,
+    2573,
+    2100
+   ],
+   "text": "fått komme, under loppet af",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    2055,
+    2200,
+    2156
+   ],
+   "text": "denna ransakning.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1747,
+    2124,
+    2626,
+    2196
+   ],
+   "text": "Den dageliga påminnelse jag",
+   "conf": 0.992
+  }
+ ]
+}

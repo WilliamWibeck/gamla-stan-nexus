@@ -1,0 +1,252 @@
+{
+ "image": "A0057129_0046_t2.jpg",
+ "width": 934,
+ "height": 1269,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    14,
+    634,
+    36
+   ],
+   "text": "Stockholms",
+   "conf": 0.751
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    14,
+    650,
+    120
+   ],
+   "text": "arf: hyrer d: 100",
+   "conf": 0.73
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    86,
+    631,
+    160
+   ],
+   "text": "warden har 2ne",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    133,
+    683,
+    203
+   ],
+   "text": "rum mera i år an",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    182,
+    650,
+    278
+   ],
+   "text": "20: dub. fenst.",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    250,
+    613,
+    349
+   ],
+   "text": "13: enk. do",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    310,
+    647,
+    415
+   ],
+   "text": "1: arbets Häst¬",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    371,
+    663,
+    470
+   ],
+   "text": "oumbärlig för",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    440,
+    511,
+    520
+   ],
+   "text": "rörelsen",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    489,
+    667,
+    600
+   ],
+   "text": "2: Candidater Joh:",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    562,
+    576,
+    634
+   ],
+   "text": "Edberg",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    613,
+    658,
+    710
+   ],
+   "text": "1: sist. uhr",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    689,
+    659,
+    795
+   ],
+   "text": "Sjöström",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    742,
+    645,
+    841
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    799,
+    665,
+    926
+   ],
+   "text": "3 Diciplar Hindr.",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    876,
+    673,
+    964
+   ],
+   "text": "Molander",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    942,
+    672,
+    1035
+   ],
+   "text": "Pet: Er. Wålstrand",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    1001,
+    679,
+    1101
+   ],
+   "text": "Joh: Dav: Åberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    1072,
+    688,
+    1196
+   ],
+   "text": "dreng. Pet: Boman",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    1153,
+    670,
+    1243
+   ],
+   "text": "3 pigor",
+   "conf": 0.896
+  }
+ ]
+}

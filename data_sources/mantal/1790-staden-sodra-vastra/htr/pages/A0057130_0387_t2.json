@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0387_t2.jpg",
+ "width": 850,
+ "height": 1069,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    6,
+    576,
+    126
+   ],
+   "text": "Auscultanten i",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    62,
+    584,
+    177
+   ],
+   "text": "Banquen Hier¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    126,
+    547,
+    210
+   ],
+   "text": "Zett",
+   "conf": 0.707
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    226,
+    592,
+    359
+   ],
+   "text": "Kramhandl.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    316,
+    537,
+    409
+   ],
+   "text": "Falck",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    378,
+    574,
+    466
+   ],
+   "text": "1. Sr nhr",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    474,
+    597,
+    594
+   ],
+   "text": "Ditkes Rederie",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    553,
+    589,
+    670
+   ],
+   "text": "Idkaren Oijes",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    624,
+    449,
+    737
+   ],
+   "text": "Bod.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    736,
+    581,
+    868
+   ],
+   "text": "Lohesske Soc¬",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    820,
+    589,
+    931
+   ],
+   "text": "ker Bruks",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    898,
+    529,
+    1003
+   ],
+   "text": "Boden.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    987,
+    494,
+    1065
+   ],
+   "text": "N: 862 til 866.",
+   "conf": 0.975
+  }
+ ]
+}

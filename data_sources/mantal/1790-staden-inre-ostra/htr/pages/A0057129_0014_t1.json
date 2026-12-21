@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0014_t1.jpg",
+ "width": 943,
+ "height": 1208,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    485,
+    690,
+    573
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    543,
+    673,
+    695
+   ],
+   "text": "HofLaquaijen",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    653,
+    663,
+    763
+   ],
+   "text": "Pet: Österman",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    714,
+    643,
+    804
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    782,
+    622,
+    890
+   ],
+   "text": "hos Hertig Carl",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    830,
+    682,
+    934
+   ],
+   "text": "Hust.",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    895,
+    673,
+    986
+   ],
+   "text": "1: gäldige",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    481,
+    957,
+    644,
+    1037
+   ],
+   "text": "son",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    1033,
+    630,
+    1124
+   ],
+   "text": "2 pigor",
+   "conf": 0.972
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  16,
+  26,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 15,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Georg Asplund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Swågersk. M",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Roselia",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Pet:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Wederberg",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan Söderberg",
+      "count": 1,
+      "ages": [
+       21,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan Peh: Bergman",
+      "count": 1,
+      "ages": [
+       21,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "2: Gosar Jan Söderberg",
+     "1. Eqvipaga häst.",
+     "N: ung til 450."
+    ],
+    "rent": "450"
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 25,
+   "answer": {
+    "head_title": "Snickaren",
+    "head_name": "Ludvig Heijber",
+    "head_sex": "m",
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Gust.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Eva Lov:",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: gd uhr.",
+     "12: dubl. fenst."
+    ],
+    "rent": "RDr 88. 42.8."
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 33,
+   "answer": {
+    "head_title": "Ankta",
+    "head_name": "Gusteln Erland Tunberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Zachr Beckström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Gebre Pet: Walström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Eklund",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 35,
+   "answer": {
+    "head_title": "LifDrabanten",
+    "head_name": "C: J: Jernfeldt",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  16,
+  26,
+  34
+ ]
+}

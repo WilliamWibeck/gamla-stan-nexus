@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0434_t1.jpg",
+ "width": 1023,
+ "height": 1260,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    950,
+    282,
+    1019,
+    383
+   ],
+   "text": "Coller.",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    378,
+    674,
+    502
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    563,
+    1005,
+    712
+   ],
+   "text": "Vid Brunkeberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    703,
+    1015,
+    870
+   ],
+   "text": "Ext: Parmmäkeren Wel",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    861,
+    992,
+    1023
+   ],
+   "text": "Tillkommer sedan 1789.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    979,
+    996,
+    1123
+   ],
+   "text": "Rundboms Enkas hy¬",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    561,
+    1119,
+    1000,
+    1258
+   ],
+   "text": "Z: 1117",
+   "conf": 0.839
+  }
+ ]
+}

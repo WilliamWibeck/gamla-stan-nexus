@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0179_t2.jpg",
+ "width": 836,
+ "height": 1009,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    1,
+    551,
+    68
+   ],
+   "text": "Trede",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    29,
+    573,
+    107
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    120,
+    81,
+    591,
+    200
+   ],
+   "text": "båda i RiksgäldsContr",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    157,
+    555,
+    247
+   ],
+   "text": "dotr",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    198,
+    594,
+    298
+   ],
+   "text": "sa i gulduhr",
+   "conf": 0.732
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    123,
+    256,
+    576,
+    372
+   ],
+   "text": "Jungfru Brn",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    317,
+    528,
+    426
+   ],
+   "text": "Ostrall",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    371,
+    589,
+    488
+   ],
+   "text": "2 pigor",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    525,
+    596,
+    693
+   ],
+   "text": "Kryddkräm¬",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    642,
+    599,
+    783
+   ],
+   "text": "Pet: Hindr. Petersson",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    708,
+    584,
+    805
+   ],
+   "text": "1. silf. uhr.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    775,
+    592,
+    863
+   ],
+   "text": "bärne wara som",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    835,
+    579,
+    914
+   ],
+   "text": "betjent hos Ko:",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    877,
+    579,
+    972
+   ],
+   "text": "komm: Berger.",
+   "conf": 0.95
+  }
+ ]
+}

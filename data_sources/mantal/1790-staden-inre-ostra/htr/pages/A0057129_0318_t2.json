@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0318_t2.jpg",
+ "width": 909,
+ "height": 1082,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    4,
+    639,
+    85
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    134,
+    651,
+    259
+   ],
+   "text": "Linkrämare",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    218,
+    645,
+    343
+   ],
+   "text": "Hust: An: Hindts¬",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    290,
+    590,
+    369
+   ],
+   "text": "berg",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    335,
+    641,
+    424
+   ],
+   "text": "man skrift hos Com¬",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    393,
+    637,
+    497
+   ],
+   "text": "pag.n Hellström",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    439,
+    628,
+    522
+   ],
+   "text": "son",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    449,
+    481,
+    640,
+    560
+   ],
+   "text": "dote",
+   "conf": 0.689
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    546,
+    645,
+    628
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    676,
+    645,
+    819
+   ],
+   "text": "Mål: Apehåll:",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    781,
+    652,
+    894
+   ],
+   "text": "And: Jordmander",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    848,
+    628,
+    953
+   ],
+   "text": "hust:",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    917,
+    616,
+    1038
+   ],
+   "text": "hos Halling N. 794.",
+   "conf": 0.965
+  }
+ ]
+}

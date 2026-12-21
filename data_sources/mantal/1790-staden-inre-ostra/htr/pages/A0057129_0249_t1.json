@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0249_t1.jpg",
+ "width": 933,
+ "height": 1195,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    81,
+    636,
+    199
+   ],
+   "text": "Transport",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    220,
+    592,
+    345
+   ],
+   "text": "Lerfts Kräm:",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    306,
+    650,
+    393
+   ],
+   "text": "Enkan An: Cath:",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    371,
+    615,
+    472
+   ],
+   "text": "Lönnberg",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    443,
+    586,
+    556
+   ],
+   "text": "Son, Samt Fr:",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    511,
+    617,
+    609
+   ],
+   "text": "Kämnerskrifer",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    578,
+    625,
+    656
+   ],
+   "text": "wid Riksgälds och",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    634,
+    627,
+    729
+   ],
+   "text": "Landt tills Contoir",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    691,
+    614,
+    786
+   ],
+   "text": "1. Suhr.",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    769,
+    570,
+    854
+   ],
+   "text": "2. dötrar",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    837,
+    628,
+    966
+   ],
+   "text": "drängen Pet.",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    931,
+    673,
+    1042
+   ],
+   "text": "Ljungström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1018,
+    595,
+    1126
+   ],
+   "text": "Pigan",
+   "conf": 0.996
+  }
+ ]
+}

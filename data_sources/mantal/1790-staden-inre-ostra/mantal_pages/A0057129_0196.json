@@ -1,0 +1,178 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  3,
+  6,
+  12,
+  16,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Skrädd: Gesä.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Lindblad",
+      "count": 1,
+      "ages": [
+       63
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "530."
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 11,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "And:r Hellstén",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Lilja",
+      "count": 1,
+      "ages": [
+       26,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "modren",
+      "name": "Tjäruwräk",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "ank.",
+      "name": "Brolin",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Stalldrengs Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 15,
+   "answer": {
+    "head_title": "Cath:",
+    "head_name": "Cath Zetterberg",
+    "head_sex": "f",
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 21,
+   "answer": {
+    "head_title": "Kutskhustl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Trygg",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Sparre",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "An: Md",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: Sn 1 do 7"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Organist",
+    "head_name": "Lisa Lillström",
+    "head_sex": "f",
+    "head_age": 42,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  12,
+  16,
+  22
+ ]
+}

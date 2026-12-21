@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0314_t2.jpg",
+ "width": 926,
+ "height": 1190,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    14,
+    650,
+    134
+   ],
+   "text": "Band Fabriqn",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    91,
+    653,
+    202
+   ],
+   "text": "Joh: Fr: Hylphers",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    152,
+    654,
+    261
+   ],
+   "text": "Hust.",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    225,
+    659,
+    331
+   ],
+   "text": "2. pinspakense",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    441,
+    273,
+    628,
+    365
+   ],
+   "text": "1 dr",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    342,
+    637,
+    438
+   ],
+   "text": "pigan",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    444,
+    661,
+    622
+   ],
+   "text": "Hof Laquagen",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    569,
+    652,
+    684
+   ],
+   "text": "Fr: Söderman",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    618,
+    647,
+    704
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    672,
+    658,
+    785
+   ],
+   "text": "Hust.",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    738,
+    663,
+    817
+   ],
+   "text": "pigan",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    809,
+    667,
+    955
+   ],
+   "text": "SjömansHust.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    898,
+    665,
+    1006
+   ],
+   "text": "Lisa Öfverlund",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    980,
+    665,
+    1064
+   ],
+   "text": "dottren",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    1044,
+    668,
+    1149
+   ],
+   "text": "men på flotta N. 787.",
+   "conf": 0.94
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0157_t2.jpg",
+ "width": 873,
+ "height": 1128,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    1,
+    629,
+    111
+   ],
+   "text": "Do Sv: Hultberg",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    73,
+    603,
+    187
+   ],
+   "text": "Hos Hammar. No 415.",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    169,
+    618,
+    283
+   ],
+   "text": "Do Pet: Åberg",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    250,
+    612,
+    364
+   ],
+   "text": "hos hammar N: 414.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    338,
+    634,
+    464
+   ],
+   "text": "Do And: Schärdin.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    444,
+    590,
+    544
+   ],
+   "text": "hos Hammar N: 413.",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    531,
+    648,
+    653
+   ],
+   "text": "Do Hans Dalström",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    626,
+    632,
+    735
+   ],
+   "text": "hos Lindblad N: ma¬",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    722,
+    631,
+    841
+   ],
+   "text": "Do Ands Östberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    813,
+    611,
+    921
+   ],
+   "text": "hos Söderholm N: 109.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    853,
+    640,
+    938
+   ],
+   "text": "1: metall uhr.",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    938,
+    653,
+    1044
+   ],
+   "text": "Do Zachar Graf",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    1022,
+    596,
+    1117
+   ],
+   "text": "hos Wefors N: 417.",
+   "conf": 0.89
+  }
+ ]
+}

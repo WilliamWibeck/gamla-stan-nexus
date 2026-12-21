@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0147_t3.jpg",
+ "width": 895,
+ "height": 750,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    37,
+    693,
+    135
+   ],
+   "text": "Sergeants ank:",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    84,
+    669,
+    164
+   ],
+   "text": "Lisa Karth",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    137,
+    666,
+    234
+   ],
+   "text": "dotv: Lisa Stn",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    212,
+    439,
+    277
+   ],
+   "text": "e.",
+   "conf": 0.548
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    255,
+    695,
+    393
+   ],
+   "text": "Juli Informan",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    343,
+    683,
+    438
+   ],
+   "text": "Marcus Mauri",
+   "conf": 0.977
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0343_t2.jpg",
+ "width": 868,
+ "height": 832,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    1,
+    620,
+    82
+   ],
+   "text": "årl hyra",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    54,
+    612,
+    178
+   ],
+   "text": "Rdr 22:10:8.",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    113,
+    621,
+    223
+   ],
+   "text": "10: dubl. fenst.",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    194,
+    562,
+    292
+   ],
+   "text": "wenkla do",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    243,
+    605,
+    357
+   ],
+   "text": "dreng: Pet:",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    318,
+    579,
+    415
+   ],
+   "text": "Berents",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    386,
+    615,
+    494
+   ],
+   "text": "2 pigor",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    487,
+    715,
+    596
+   ],
+   "text": "Cancellisten i Kr: Colle",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    577,
+    624,
+    654
+   ],
+   "text": "Storeteraren",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    628,
+    626,
+    753
+   ],
+   "text": "Joh: Fr: Hedeberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    683,
+    612,
+    769
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.96
+  }
+ ]
+}

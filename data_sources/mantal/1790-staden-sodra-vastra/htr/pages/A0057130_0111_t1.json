@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0111_t1.jpg",
+ "width": 907,
+ "height": 913,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    376,
+    655,
+    475
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    443,
+    508,
+    522
+   ],
+   "text": "M 235 til 239.",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    495,
+    626,
+    603
+   ],
+   "text": "Directeuren med",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    579,
+    642,
+    663
+   ],
+   "text": "Kongl: Fullmagt",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    636,
+    643,
+    734
+   ],
+   "text": "Elias von Langenberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    697,
+    615,
+    792
+   ],
+   "text": "1. g.s uhr",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    752,
+    647,
+    865
+   ],
+   "text": "upsagt Burskap som",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    823,
+    518,
+    911
+   ],
+   "text": "Groshand.",
+   "conf": 0.733
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    835,
+    643,
+    911
+   ],
+   "text": "Frun",
+   "conf": 0.885
+  }
+ ]
+}

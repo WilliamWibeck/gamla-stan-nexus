@@ -32,7 +32,8 @@ for KEY in "$@"; do
     --prefix "$(vol "$KEY" prefix)" --start "${START:-1}" --max-results "${LIMIT:-100000}" --width 5000 --delay 0.5 \
     2>&1 | thin 25
   step "$KEY: cropping the name column"
-  "$PY" mantal_crop.py --images "$DIR/images" --out "$DIR/crop" --preview | thin 50
+  "$PY" mantal_crop.py --images "$DIR/images" --out "$DIR/crop" --preview \
+    --invalidate "$DIR/htr/pages" "$DIR/scans" | thin 50
   step "$KEY: handwriting recognition (tiles)"
   "$PY" htr_handwritten.py --images "$DIR/crop/tiles" --out "$DIR/htr" --one-page --chunk 32 --batch 128 \
     2>&1 | grep -vE 'YOLO: Running|Warning' | tee -a "$DIR/htr_stage1.log"

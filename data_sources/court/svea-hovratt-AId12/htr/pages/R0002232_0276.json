@@ -1,0 +1,564 @@
+{
+ "image": "R0002232_0276.jpg",
+ "width": 3000,
+ "height": 2366,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    692,
+    126,
+    1010,
+    212
+   ],
+   "text": "Den 1. Maji.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    163,
+    1455,
+    315
+   ],
+   "text": "at kunna förringa det intygan¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    286,
+    1408,
+    400
+   ],
+   "text": "de som et witne om Konunga¬",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    360,
+    1428,
+    488
+   ],
+   "text": "mördaren Ankarströms besök hos",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    447,
+    1427,
+    572
+   ],
+   "text": "Nordell före och efter sistledne",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    541,
+    1412,
+    655
+   ],
+   "text": "Riksdag inför Eder Excellence",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    626,
+    1457,
+    768
+   ],
+   "text": "och Höglofliga Kongl. HofRätten",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    722,
+    1356,
+    858
+   ],
+   "text": "aflämnat, och hvaraf en i",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    820,
+    1424,
+    947
+   ],
+   "text": "sitt samwete oskyldig man, icke",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    922,
+    1410,
+    1047
+   ],
+   "text": "haft något at befara, u¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    998,
+    1441,
+    1115
+   ],
+   "text": "tom alt annat äfwen gjör",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    1111,
+    1394,
+    1241
+   ],
+   "text": "HäradsHöfdingens redeliga",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1197,
+    1435,
+    1320
+   ],
+   "text": "förhållande misstänkt.",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    1286,
+    1403,
+    1399
+   ],
+   "text": "Och emedan genom hwad nu",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    1376,
+    1478,
+    1481
+   ],
+   "text": "är anfördt samt Härads Höfdingen",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    1459,
+    1442,
+    1574
+   ],
+   "text": "Nordell sjelf ärkänt det är både",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1553,
+    1461,
+    1649
+   ],
+   "text": "utredt och ostridigt, at Nordell om",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1645,
+    1486,
+    1751
+   ],
+   "text": "aftonen den 16 Mars innan den gruf¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    1713,
+    1440,
+    1839
+   ],
+   "text": "weliga gerningen på Konungens",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1813,
+    1457,
+    1926
+   ],
+   "text": "dyra Person om natten utöfva¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1884,
+    1432,
+    2015
+   ],
+   "text": "des, haft och erhållit kundskap",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1976,
+    1443,
+    2102
+   ],
+   "text": "derom, at förrådeliga stämplin¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    2063,
+    1457,
+    2168
+   ],
+   "text": "gar warit å färde, men Lik¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1979,
+    96,
+    2293,
+    183
+   ],
+   "text": "Den 1. Maji",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    146,
+    2706,
+    271
+   ],
+   "text": "wäl underlåtit at efter Lagens",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    237,
+    2767,
+    359
+   ],
+   "text": "föreskrift i 4. §. 4. Cap. Missgernings¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    313,
+    2744,
+    431
+   ],
+   "text": "Balken sådant redeliga tilkänna¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    393,
+    2722,
+    505
+   ],
+   "text": "gifwa, hwarigenom, om det skedt,",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    473,
+    2734,
+    586
+   ],
+   "text": "den derefter timade stora olycka",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    559,
+    2709,
+    682
+   ],
+   "text": "och wåldsgerning kunnat före¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    635,
+    2693,
+    752
+   ],
+   "text": "kommas och hindras; så nödgas",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    706,
+    2730,
+    869
+   ],
+   "text": "jag påstå, at HäradsHöfdingen Nor¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    805,
+    2755,
+    956
+   ],
+   "text": "dell, hwilken således brutit emot",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    929,
+    2768,
+    1056
+   ],
+   "text": "den undersåteliga Ed han Konun¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1026,
+    2743,
+    1155
+   ],
+   "text": "gen och Riket swurit och hwar¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1131,
+    2688,
+    1247
+   ],
+   "text": "med han såsom undersåte och",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1217,
+    2757,
+    1322
+   ],
+   "text": "Embetsman warit på dubbelt",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1301,
+    2756,
+    1435
+   ],
+   "text": "sätt förbunden, så mycket me¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1406,
+    2749,
+    1512
+   ],
+   "text": "ra gjort sig skyldig til det straff",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1503,
+    2741,
+    1610
+   ],
+   "text": "och answar, Eder Excellence och",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1580,
+    2771,
+    1699
+   ],
+   "text": "Högloflige Kong. Hofrätten, i stöd",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1674,
+    2740,
+    1811
+   ],
+   "text": "af åberopade Lagrum, efter brot¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1760,
+    2774,
+    1882
+   ],
+   "text": "tets beskaffenhet pröfwar rätt¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1858,
+    2767,
+    1970
+   ],
+   "text": "wist, som han, såsom Lagkunnig",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1960,
+    2736,
+    2062
+   ],
+   "text": "sjelf, mera än någon annan",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    2032,
+    2728,
+    2119
+   ],
+   "text": "känt och wetat hwad honom",
+   "conf": 0.984
+  }
+ ]
+}

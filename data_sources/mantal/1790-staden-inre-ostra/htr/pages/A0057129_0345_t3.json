@@ -1,0 +1,60 @@
+{
+ "image": "A0057129_0345_t3.jpg",
+ "width": 932,
+ "height": 596,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    68,
+    662,
+    202
+   ],
+   "text": "Anno 138 Jungfru Gre",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    118,
+    649,
+    208
+   ],
+   "text": "Fahlborg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    165,
+    665,
+    291
+   ],
+   "text": "tjenstfl: An: St:",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    222,
+    674,
+    325
+   ],
+   "text": "Hudding",
+   "conf": 0.989
+  }
+ ]
+}

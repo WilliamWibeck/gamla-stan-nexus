@@ -1,0 +1,612 @@
+{
+ "image": "R0002231_0033.jpg",
+ "width": 3000,
+ "height": 2467,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    601,
+    97,
+    1064,
+    165
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    179,
+    1382,
+    294
+   ],
+   "text": "han då för honom i et fenster",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    255,
+    1363,
+    363
+   ],
+   "text": "skrifwit någre ord med bly¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    345,
+    1327,
+    453
+   ],
+   "text": "arts på et papper, hwilket",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    413,
+    1394,
+    528
+   ],
+   "text": "Herr Lagmannen funnit va¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    495,
+    1353,
+    597
+   ],
+   "text": "ra til stilen Lika med den",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    583,
+    1390,
+    692
+   ],
+   "text": "äfwen med blyarts skrifne",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    656,
+    1361,
+    781
+   ],
+   "text": "billetten, som Herr Lagman¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    744,
+    1386,
+    874
+   ],
+   "text": "nen förrut sedt: at Öfwerste¬",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    828,
+    1389,
+    945
+   ],
+   "text": "Lieutenanten wid efterfrågan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    915,
+    1350,
+    1033
+   ],
+   "text": "hwad Sigill han dertil nyt¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1009,
+    1373,
+    1123
+   ],
+   "text": "tjat, förklarat, at det wo¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1099,
+    1348,
+    1208
+   ],
+   "text": "re hans egit, som i hans",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1175,
+    1357,
+    1300
+   ],
+   "text": "ungdom blifwit brukadt.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1268,
+    1368,
+    1383
+   ],
+   "text": "en slags orden, inrättad ef¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1362,
+    1389,
+    1460
+   ],
+   "text": "ter öfwerenskommelse emel¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1436,
+    1357,
+    1544
+   ],
+   "text": "lan honom och någre hans",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1515,
+    1368,
+    1619
+   ],
+   "text": "wänner; och til bewis at Öf¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1599,
+    1359,
+    1711
+   ],
+   "text": "werste Lieutenanten ägde så¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1687,
+    1392,
+    1795
+   ],
+   "text": "dant Sigill, hade han detsam¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1778,
+    1319,
+    1885
+   ],
+   "text": "ma utur fickan uptagit",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1847,
+    1366,
+    1960
+   ],
+   "text": "samt Herr Lagmannen til¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1941,
+    1323,
+    2043
+   ],
+   "text": "stält, och hwilket jemwäl",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    2003,
+    1344,
+    2139
+   ],
+   "text": "nu til Kong. Hofrätten öf¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    2082,
+    1380,
+    2181
+   ],
+   "text": "werlämnades, samt, i Likhet",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1941,
+    88,
+    2395,
+    159
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    156,
+    2750,
+    287
+   ],
+   "text": "med aftrycket å billettin, hade",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    250,
+    2754,
+    347
+   ],
+   "text": "den devise: Andras wäl, min Säll¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    330,
+    2713,
+    444
+   ],
+   "text": "het. Herr Lagmannen, som",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    408,
+    2736,
+    528
+   ],
+   "text": "då mera icke twiflat på san¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    485,
+    2735,
+    612
+   ],
+   "text": "ningen af hwad Öfwerste Lieu¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    562,
+    2724,
+    674
+   ],
+   "text": "tenanten således ärkänt, hade",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    655,
+    2725,
+    765
+   ],
+   "text": "frågat honom om han äfven",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    733,
+    2743,
+    831
+   ],
+   "text": "å den ort och ställe, der Herr",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    819,
+    2701,
+    935
+   ],
+   "text": "Lägmannen icke kunde und¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    905,
+    2700,
+    1004
+   ],
+   "text": "ga at härom anmälan gö¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    980,
+    2664,
+    1097
+   ],
+   "text": "ra, wille upriktigt widgå",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1058,
+    2705,
+    1172
+   ],
+   "text": "denna berättelse, derom Öf¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1158,
+    2728,
+    1252
+   ],
+   "text": "werste Lieutenanten wid Cavail¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1238,
+    2704,
+    1349
+   ],
+   "text": "lers paroll honom försäkrat; Och",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1319,
+    2702,
+    1425
+   ],
+   "text": "hade Herr Lagmannen ef¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1392,
+    2697,
+    1513
+   ],
+   "text": "ter slutadt samtal med Öf¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1494,
+    2685,
+    1610
+   ],
+   "text": "werste Lieutenanten genast",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1583,
+    2713,
+    1689
+   ],
+   "text": "förfogat sig til Hans Kongl.",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1651,
+    2691,
+    1771
+   ],
+   "text": "höghet Hertig Carl, som up¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1729,
+    2698,
+    1854
+   ],
+   "text": "på Herr Lagmannens här¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1833,
+    2685,
+    1951
+   ],
+   "text": "om giorde anmälan anbe¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1918,
+    2714,
+    2025
+   ],
+   "text": "falt Öfwerste Lieutenantens ar¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    2003,
+    2691,
+    2106
+   ],
+   "text": "resterande; i hwilket afseende",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    2084,
+    2714,
+    2178
+   ],
+   "text": "Herr Lagmannen och genast",
+   "conf": 0.998
+  }
+ ]
+}

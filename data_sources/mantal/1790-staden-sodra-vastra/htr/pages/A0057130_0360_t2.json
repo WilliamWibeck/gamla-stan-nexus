@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0360_t2.jpg",
+ "width": 810,
+ "height": 952,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    13,
+    653,
+    156
+   ],
+   "text": "Kammererar",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    122,
+    632,
+    227
+   ],
+   "text": "Joh: Hindr. Boll¬",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    193,
+    631,
+    289
+   ],
+   "text": "i Com. Coll. 1: Sr uhr",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    257,
+    627,
+    359
+   ],
+   "text": "Hustru",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    307,
+    633,
+    389
+   ],
+   "text": "1. g. uhr",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    373,
+    606,
+    465
+   ],
+   "text": "2 Sr 1 dr",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    466,
+    650,
+    564
+   ],
+   "text": "Modren Mr Magr.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    527,
+    589,
+    601
+   ],
+   "text": "Bolt¬",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    571,
+    647,
+    677
+   ],
+   "text": "foster dottr: Lov:",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    638,
+    617,
+    708
+   ],
+   "text": "Lotta",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    685,
+    633,
+    790
+   ],
+   "text": "drung. Joh.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    746,
+    652,
+    847
+   ],
+   "text": "Runström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    822,
+    643,
+    929
+   ],
+   "text": "Jungfru An¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    879,
+    644,
+    950
+   ],
+   "text": "Tidström",
+   "conf": 0.994
+  }
+ ]
+}

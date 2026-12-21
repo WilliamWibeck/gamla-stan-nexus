@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0259_t3.jpg",
+ "width": 996,
+ "height": 853,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    76,
+    639,
+    159
+   ],
+   "text": "Wacktmäst: änk",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    138,
+    625,
+    242
+   ],
+   "text": "Reb: Norling",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    281,
+    628,
+    432
+   ],
+   "text": "v: Häradshöfdinge",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    374,
+    628,
+    485
+   ],
+   "text": "Länkefrun E: D:",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    443,
+    635,
+    555
+   ],
+   "text": "Ronander",
+   "conf": 0.973
+  }
+ ]
+}

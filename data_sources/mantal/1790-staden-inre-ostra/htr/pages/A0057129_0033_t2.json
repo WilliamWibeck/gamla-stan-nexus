@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0033_t2.jpg",
+ "width": 807,
+ "height": 798,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    55,
+    654,
+    176
+   ],
+   "text": "Handelsn Änk:",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    119,
+    648,
+    221
+   ],
+   "text": "Lotta Hagelström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    183,
+    597,
+    272
+   ],
+   "text": "Barnmorska.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    240,
+    637,
+    346
+   ],
+   "text": "Den Hust. Landrichs¬",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    298,
+    608,
+    417
+   ],
+   "text": "Hust. Ma Ste",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    355,
+    629,
+    467
+   ],
+   "text": "Hagelström",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    409,
+    621,
+    504
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    481,
+    633,
+    572
+   ],
+   "text": "man på Flottan",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    525,
+    626,
+    638
+   ],
+   "text": "och CarlsCronan Stat¬",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    709,
+    557,
+    793,
+    650
+   ],
+   "text": "26",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    593,
+    606,
+    676
+   ],
+   "text": "pigan",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    725,
+    648,
+    776
+   ],
+   "text": "priske",
+   "conf": 0.519
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    725,
+    639,
+    776
+   ],
+   "text": "prisa",
+   "conf": 0.573
+  }
+ ]
+}

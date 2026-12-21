@@ -1,0 +1,252 @@
+{
+ "image": "A0057129_0374_t2.jpg",
+ "width": 815,
+ "height": 1155,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    10,
+    422,
+    101
+   ],
+   "text": "2 dr Gustz",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    12,
+    591,
+    100
+   ],
+   "text": "wid Infann",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    69,
+    404,
+    152
+   ],
+   "text": "Adolph",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    110,
+    596,
+    220
+   ],
+   "text": "25: dubl: Junst",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    172,
+    563,
+    276
+   ],
+   "text": "10: en kl do",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    235,
+    596,
+    348
+   ],
+   "text": "3: rum med sidan",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    310,
+    541,
+    397
+   ],
+   "text": "Menkler.",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    359,
+    586,
+    462
+   ],
+   "text": "1: par wagns",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    422,
+    531,
+    511
+   ],
+   "text": "hästan.",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    453,
+    583,
+    586
+   ],
+   "text": "Casseuren J: O:",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    528,
+    596,
+    614
+   ],
+   "text": "Rönnor",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    573,
+    607,
+    660
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    639,
+    613,
+    751
+   ],
+   "text": "Jungfru Gusta",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    696,
+    615,
+    781
+   ],
+   "text": "Christersson",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    745,
+    615,
+    860
+   ],
+   "text": "Kutskin Johan",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    812,
+    618,
+    891
+   ],
+   "text": "Bergman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    856,
+    615,
+    940
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    915,
+    576,
+    1006
+   ],
+   "text": "dreng: Lars",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    977,
+    618,
+    1074
+   ],
+   "text": "Östengren",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1031,
+    618,
+    1133
+   ],
+   "text": "Spigor",
+   "conf": 0.895
+  }
+ ]
+}

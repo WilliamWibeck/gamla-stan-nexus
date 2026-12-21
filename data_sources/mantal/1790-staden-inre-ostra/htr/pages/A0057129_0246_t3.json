@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0246_t3.jpg",
+ "width": 980,
+ "height": 1065,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    7,
+    686,
+    145
+   ],
+   "text": "wacktmäst: änk",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    111,
+    609,
+    199
+   ],
+   "text": "Eva Cath:",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    175,
+    496,
+    278
+   ],
+   "text": "Lilja",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    226,
+    648,
+    337
+   ],
+   "text": "tostarde",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    342,
+    677,
+    499
+   ],
+   "text": "Soldat hustrun",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    471,
+    663,
+    590
+   ],
+   "text": "Mr Widgren",
+   "conf": 0.973
+  }
+ ]
+}

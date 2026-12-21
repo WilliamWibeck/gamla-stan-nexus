@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0214_t2.jpg",
+ "width": 945,
+ "height": 1098,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    11,
+    683,
+    114
+   ],
+   "text": "Gossen Magr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    57,
+    683,
+    182
+   ],
+   "text": "Andersson",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    224,
+    697,
+    376
+   ],
+   "text": "Juda Slagtar",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    329,
+    734,
+    449
+   ],
+   "text": "Herren Nathman",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    391,
+    714,
+    464
+   ],
+   "text": "Tuden",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    442,
+    683,
+    541
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    506,
+    696,
+    628
+   ],
+   "text": "tynstl",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    462,
+    584,
+    678,
+    674
+   ],
+   "text": "son",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    635,
+    662,
+    726
+   ],
+   "text": "ankommer nyligen",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    694,
+    643,
+    775
+   ],
+   "text": "från Curland.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    857,
+    716,
+    981
+   ],
+   "text": "Bagare änk:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    949,
+    721,
+    1037
+   ],
+   "text": "Lisa Widman",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    1013,
+    670,
+    1096
+   ],
+   "text": "dottr: Elis: Sta",
+   "conf": 0.936
+  }
+ ]
+}

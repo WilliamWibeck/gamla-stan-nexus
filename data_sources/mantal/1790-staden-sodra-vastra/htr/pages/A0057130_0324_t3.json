@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0324_t3.jpg",
+ "width": 813,
+ "height": 1095,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    57,
+    675,
+    184
+   ],
+   "text": "51 General Lieuten",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    139,
+    650,
+    256
+   ],
+   "text": "Hr Baron H: S:",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    207,
+    658,
+    282
+   ],
+   "text": "Mörner",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    259,
+    653,
+    341
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    268,
+    664,
+    416
+   ],
+   "text": "Kamartjenn",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    367,
+    695,
+    470
+   ],
+   "text": "Joh: Hoffman",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    431,
+    662,
+    505
+   ],
+   "text": "1: Sr uti",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    458,
+    670,
+    584
+   ],
+   "text": "Kutsken And",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    548,
+    670,
+    636
+   ],
+   "text": "Hallberg",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    605,
+    657,
+    678
+   ],
+   "text": "1: Sr Lisa",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    624,
+    627,
+    764
+   ],
+   "text": "2 Laquayor Hindr.",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    711,
+    681,
+    778
+   ],
+   "text": "Algren",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    762,
+    676,
+    855
+   ],
+   "text": "Hindr: Boin",
+   "conf": 0.896
+  }
+ ]
+}

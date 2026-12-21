@@ -1,0 +1,252 @@
+{
+ "image": "A0057130_0144_t2.jpg",
+ "width": 1015,
+ "height": 1252,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    25,
+    638,
+    168
+   ],
+   "text": "HrosHandl:n",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    121,
+    629,
+    225
+   ],
+   "text": "J: Clason junior",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    170,
+    616,
+    256
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    219,
+    632,
+    291
+   ],
+   "text": "Frun",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    271,
+    620,
+    355
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    319,
+    595,
+    399
+   ],
+   "text": "1 dr",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    357,
+    634,
+    472
+   ],
+   "text": "Cont: bet: Andr",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    430,
+    621,
+    511
+   ],
+   "text": "Porath",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    488,
+    637,
+    582
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    524,
+    628,
+    648
+   ],
+   "text": "Laquaijen Er.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    592,
+    642,
+    681
+   ],
+   "text": "Widlund",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    661,
+    639,
+    758
+   ],
+   "text": "Magaz dreng:",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    716,
+    644,
+    827
+   ],
+   "text": "Pet: Tillstadius",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    778,
+    646,
+    888
+   ],
+   "text": "1: rum med sida",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    843,
+    634,
+    926
+   ],
+   "text": "menbler och",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    891,
+    645,
+    984
+   ],
+   "text": "äkta förgyll.",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    964,
+    581,
+    1034
+   ],
+   "text": "å sängen.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    979,
+    646,
+    1095
+   ],
+   "text": "1: do med sidan",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    1060,
+    599,
+    1150
+   ],
+   "text": "Meubler.",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1120,
+    651,
+    1226
+   ],
+   "text": "3 pigor",
+   "conf": 0.99
+  }
+ ]
+}

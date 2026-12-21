@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0299_t1.jpg",
+ "width": 918,
+ "height": 1174,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    383,
+    671,
+    477
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    438,
+    661,
+    544
+   ],
+   "text": "Stats Secreteraren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    522,
+    625,
+    634
+   ],
+   "text": "H: G: Franc",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    582,
+    646,
+    677
+   ],
+   "text": "1: gd usa",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    638,
+    652,
+    750
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    724,
+    564,
+    803
+   ],
+   "text": "Meubler.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    765,
+    650,
+    867
+   ],
+   "text": "Kamm: tjen: Johan",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    825,
+    658,
+    912
+   ],
+   "text": "Malström",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    886,
+    638,
+    975
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    959,
+    647,
+    1049
+   ],
+   "text": "dreng: Anders",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1011,
+    665,
+    1126
+   ],
+   "text": "Almström",
+   "conf": 0.996
+  }
+ ]
+}

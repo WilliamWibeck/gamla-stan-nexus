@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0016_t3.jpg",
+ "width": 903,
+ "height": 1342,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    14,
+    0,
+    642,
+    137
+   ],
+   "text": "Mr H Revisoren wid",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    85,
+    631,
+    203
+   ],
+   "text": "Sps Dir. Adrn",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    145,
+    577,
+    220
+   ],
+   "text": "Ehn",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    200,
+    622,
+    281
+   ],
+   "text": "1: Sn resa",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    11,
+    302,
+    654,
+    450
+   ],
+   "text": "de 51 Gr Bataills fäldt",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    377,
+    644,
+    484
+   ],
+   "text": "schärs Hust. Re¬",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    445,
+    597,
+    532
+   ],
+   "text": "becka Reg¬",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    492,
+    644,
+    592
+   ],
+   "text": "är Barnmorska",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    441,
+    552,
+    604,
+    620
+   ],
+   "text": "1 do",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    587,
+    668,
+    684
+   ],
+   "text": "dotr. Lotta Schans¬",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    649,
+    666,
+    747
+   ],
+   "text": "berg",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    20,
+    766,
+    656,
+    930
+   ],
+   "text": "Sn 52 Jungfru Sta",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    861,
+    671,
+    962
+   ],
+   "text": "Törnqvist",
+   "conf": 0.979
+  }
+ ]
+}

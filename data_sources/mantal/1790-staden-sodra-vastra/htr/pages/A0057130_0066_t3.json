@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0066_t3.jpg",
+ "width": 945,
+ "height": 1094,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    2,
+    671,
+    111
+   ],
+   "text": "Stadsmäktaren",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    82,
+    661,
+    167
+   ],
+   "text": "And: Broberg",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    147,
+    640,
+    240
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    210,
+    666,
+    308
+   ],
+   "text": "Hust.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    269,
+    662,
+    351
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    316,
+    658,
+    407
+   ],
+   "text": "den Gust¬",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    381,
+    665,
+    458
+   ],
+   "text": "1: Sr 1dr",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    434,
+    653,
+    563
+   ],
+   "text": "Cont:n bet: O: G:",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    518,
+    629,
+    609
+   ],
+   "text": "Höyer¬",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    577,
+    656,
+    689
+   ],
+   "text": "2 pigor",
+   "conf": 0.901
+  }
+ ]
+}

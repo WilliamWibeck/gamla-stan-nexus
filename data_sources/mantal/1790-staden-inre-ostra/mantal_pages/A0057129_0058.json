@@ -1,0 +1,135 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  19,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 18,
+   "answer": {
+    "head_title": "Notarien",
+    "head_name": "Sunner",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "goss",
+      "name": "Joh: Jansson",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "timmerdräng",
+      "name": "Ank: Mr Sisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Elfström",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "dubl: fenstl:",
+     "ank. do",
+     "RDr 83:16.",
+     "Skofl: Pet: Sund¬berg"
+    ],
+    "rent": "Hyra"
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 23,
+   "answer": {
+    "head_title": "Kammarhusaren",
+    "head_name": "Wessman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 31,
+   "answer": {
+    "head_title": "Handelsman",
+    "head_name": "Svanström",
+    "head_sex": null,
+    "head_age": 88,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       68
+      ]
+     }
+    ],
+    "items": [
+     "2: gulduhr.",
+     "1: rum med sidning",
+     "Måler."
+    ],
+    "rent": "206 hust. An: St:"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  19,
+  24
+ ]
+}

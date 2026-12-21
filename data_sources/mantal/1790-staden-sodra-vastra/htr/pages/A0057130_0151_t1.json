@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0151_t1.jpg",
+ "width": 903,
+ "height": 869,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    352,
+    661,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    27,
+    426,
+    654,
+    573
+   ],
+   "text": "No 30 Krono Bokhål",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    526,
+    674,
+    659
+   ],
+   "text": "N: G: Donner",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    591,
+    600,
+    651
+   ],
+   "text": "mel:",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    628,
+    632,
+    705
+   ],
+   "text": "1 gr uhr",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    686,
+    631,
+    762
+   ],
+   "text": "pigan",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    711,
+    641,
+    829
+   ],
+   "text": "1: rum med sedan",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    793,
+    559,
+    866
+   ],
+   "text": "Menbar.",
+   "conf": 0.811
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0358_t2.jpg",
+ "width": 806,
+ "height": 966,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    9,
+    624,
+    34
+   ],
+   "text": "för detta",
+   "conf": 0.385
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    9,
+    683,
+    102
+   ],
+   "text": "3: Son döttrar",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    79,
+    671,
+    147
+   ],
+   "text": "Eva",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    83,
+    358,
+    147
+   ],
+   "text": "Eva",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    116,
+    673,
+    205
+   ],
+   "text": "An. Gr. von Schantz",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    179,
+    676,
+    270
+   ],
+   "text": "M.)",
+   "conf": 0.549
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    187,
+    361,
+    271
+   ],
+   "text": "Mr.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    222,
+    669,
+    324
+   ],
+   "text": "dottren Ryttmäst",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    295,
+    665,
+    387
+   ],
+   "text": "äntefrun Adriana",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    359,
+    682,
+    440
+   ],
+   "text": "Svedenstierna",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    422,
+    604,
+    505
+   ],
+   "text": "1: gd ehr",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    458,
+    685,
+    571
+   ],
+   "text": "des dottr: Gust. Lov",
+   "conf": 0.782
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    538,
+    612,
+    625
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    595,
+    616,
+    680
+   ],
+   "text": "årl Herr",
+   "conf": 0.696
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    656,
+    617,
+    750
+   ],
+   "text": "Rsdr 802: 32.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    717,
+    643,
+    813
+   ],
+   "text": "M: dub. femst.",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    784,
+    592,
+    868
+   ],
+   "text": "4 ankla do",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    823,
+    647,
+    946
+   ],
+   "text": "1: rum med siden",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    898,
+    639,
+    959
+   ],
+   "text": "Tapeter, och",
+   "conf": 0.974
+  }
+ ]
+}

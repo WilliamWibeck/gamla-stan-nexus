@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0200_t2.jpg",
+ "width": 924,
+ "height": 1185,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    2,
+    618,
+    88
+   ],
+   "text": "årl: hyra",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    51,
+    647,
+    173
+   ],
+   "text": "An 322:10:8.",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    126,
+    649,
+    234
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    215,
+    530,
+    288
+   ],
+   "text": "Meubler.",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    255,
+    649,
+    358
+   ],
+   "text": "28: dubl: fenstl",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    326,
+    566,
+    423
+   ],
+   "text": "18: inbl: do",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    391,
+    595,
+    543
+   ],
+   "text": "2 Gr: Rus Pet:",
+   "conf": 0.765
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    467,
+    655,
+    544
+   ],
+   "text": "Dalström",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    520,
+    640,
+    633
+   ],
+   "text": "hindr: Engstedt",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    600,
+    656,
+    687
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    812,
+    649,
+    928
+   ],
+   "text": "Wacktmäst:",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    901,
+    652,
+    1009
+   ],
+   "text": "Änkl: St: Lisa",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    973,
+    639,
+    1060
+   ],
+   "text": "Söderqvist",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1051,
+    641,
+    1121
+   ],
+   "text": "pigan",
+   "conf": 0.946
+  }
+ ]
+}

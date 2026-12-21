@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0318_t1.jpg",
+ "width": 883,
+ "height": 1243,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    345,
+    640,
+    448
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    406,
+    537,
+    479
+   ],
+   "text": "N: 880: til 882.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    436,
+    634,
+    561
+   ],
+   "text": "Afsked: Cornetten",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    524,
+    633,
+    626
+   ],
+   "text": "och KronoInspect",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    585,
+    636,
+    706
+   ],
+   "text": "April C: Liden¬",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    647,
+    619,
+    789
+   ],
+   "text": "Hustrun uhro",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    696,
+    635,
+    786
+   ],
+   "text": "Dotterne",
+   "conf": 0.754
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    757,
+    630,
+    845
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    797,
+    647,
+    900
+   ],
+   "text": "Manskrift i Mannesund",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    859,
+    630,
+    968
+   ],
+   "text": "Brodren Carl Fr.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    924,
+    627,
+    1001
+   ],
+   "text": "Hulting",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    973,
+    623,
+    1064
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    1019,
+    640,
+    1141
+   ],
+   "text": "årl: hyra Rs: 144. 21 2/3",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    1093,
+    632,
+    1197
+   ],
+   "text": "21: dubl: fenst.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1162,
+    583,
+    1239
+   ],
+   "text": "10: enkta do",
+   "conf": 0.833
+  }
+ ]
+}

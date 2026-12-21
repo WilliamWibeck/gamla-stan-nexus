@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0048_t2.jpg",
+ "width": 948,
+ "height": 1132,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    4,
+    614,
+    19
+   ],
+   "text": "1755",
+   "conf": 0.175
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    4,
+    643,
+    71
+   ],
+   "text": "1 g. åhr",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    43,
+    622,
+    137
+   ],
+   "text": "4 Sr 2 dr",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    112,
+    672,
+    249
+   ],
+   "text": "Cont: Cont: A: S:",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    202,
+    677,
+    278
+   ],
+   "text": "Carlsson",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    251,
+    672,
+    317
+   ],
+   "text": "1: gd uthi.",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    279,
+    693,
+    394
+   ],
+   "text": "årl. Hyra ABr 457: 37: 2",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    360,
+    683,
+    444
+   ],
+   "text": "men bet: sjelf — 60",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    429,
+    688,
+    508
+   ],
+   "text": "Pestor 397: 37: 4",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    467,
+    669,
+    592
+   ],
+   "text": "dreng. Lars",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    521,
+    721,
+    600
+   ],
+   "text": "Nyström",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    578,
+    677,
+    645
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    625,
+    682,
+    721
+   ],
+   "text": "1: par Vagas Hästar",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    455,
+    688,
+    680,
+    790
+   ],
+   "text": "4 pigor L",
+   "conf": 0.742
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    747,
+    686,
+    854
+   ],
+   "text": "20: dubbl: senstl",
+   "conf": 0.78
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    827,
+    615,
+    910
+   ],
+   "text": "9: enkla do",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    873,
+    642,
+    967
+   ],
+   "text": "9: mindre do",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    924,
+    697,
+    1018
+   ],
+   "text": "3: rum med sedan",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    995,
+    570,
+    1067
+   ],
+   "text": "mallen.",
+   "conf": 0.719
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  11,
+  22,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Magr",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "St",
+      "count": 1,
+      "ages": [
+       138
+      ]
+     }
+    ],
+    "items": [
+     "Hattmakaren",
+     "Arf.s Hus",
+     "årl. Hyra",
+     "St Sr 127: 37: 4.",
+     "9: ank: hust.",
+     "6: dribl: do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 20,
+   "answer": {
+    "head_title": "Stadig",
+    "head_name": "Carl Mag: Apså: Ol: Hægerstrand",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "gosse",
+      "name": "Chr:",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "man",
+      "name": "i finland.",
+      "count": 1,
+      "ages": [
+       25,
+       3,
+       26
+      ]
+     }
+    ],
+    "items": [
+     "FoderHerren",
+     "vid Artill: Carl",
+     "Fr. Widegrens hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 29,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Er: Westin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Christel: Ol: Heden gren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 31,
+   "answer": {
+    "head_title": "Blomqvist",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  11,
+  21,
+  30
+ ]
+}

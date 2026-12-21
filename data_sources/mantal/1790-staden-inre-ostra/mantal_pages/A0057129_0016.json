@@ -1,0 +1,173 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "heads": [
+  3,
+  8,
+  28,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "Kongl: Maijts och\nKronans Hus.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "alla har boende",
+     "Brifves på Kong. Slottet."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 27,
+   "answer": {
+    "head_title": "Kram Handln",
+    "head_name": "Jac: Björckman",
+    "head_sex": null,
+    "head_age": 52,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jon: Ol¬",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "St: Nora",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": [
+       26,
+       1,
+       12,
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Sv. Jansson",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: guldusa",
+     "1: gulduthi",
+     "1: silf. uhr",
+     "20: dub. fenstl:",
+     "8: mk. do",
+     "7: mindre do 20/206",
+     "200",
+     "urs: Hyra Rp:",
+     "neko hyran upgifwes"
+    ],
+    "rent": "200"
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 31,
+   "answer": {
+    "head_title": "Grefwe",
+    "head_name": "Claes Sparre",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Lundgren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 37,
+   "answer": {
+    "head_title": "Lif Drabanten",
+    "head_name": "Lagercrantz",
+    "head_sex": "m",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ]
+}

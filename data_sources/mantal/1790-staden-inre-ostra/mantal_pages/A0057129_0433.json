@@ -1,0 +1,183 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  3,
+  8,
+  10,
+  11,
+  12,
+  13,
+  14,
+  17,
+  18
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "styrman",
+      "name": "Grönvalt",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "Nipperhandl:",
+    "head_name": "Lillsan",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 9,
+   "answer": {
+    "head_title": "Slagtaren",
+    "head_name": "Rundbom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Johanna",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "Brygare Ålderman",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 13,
+   "answer": {
+    "head_title": "Bokbindaren",
+    "head_name": "Abr. Borstbind: Aldeman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 16,
+   "answer": {
+    "head_title": "Krydkrämaren",
+    "head_name": "Lönbor Entian Cath: Carlbor",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Blaheholm",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "Handskmakaren",
+    "head_name": "Be",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Tist",
+      "name": "bloter Stoor",
+      "count": 8,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Tracteuron",
+      "name": "Anders Oss",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "kong i holm",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Tracteuren",
+      "name": "M. Ben",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  10,
+  12,
+  14,
+  17
+ ]
+}

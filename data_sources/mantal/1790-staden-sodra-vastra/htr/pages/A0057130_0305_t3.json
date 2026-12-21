@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0305_t3.jpg",
+ "width": 890,
+ "height": 1081,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    0,
+    623,
+    112
+   ],
+   "text": "tjenstl. Joh å",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    69,
+    621,
+    186
+   ],
+   "text": "håller Caffe",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    141,
+    638,
+    237
+   ],
+   "text": "skjänks näring",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    189,
+    646,
+    318
+   ],
+   "text": "Hjelphust. Bann",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    270,
+    638,
+    360
+   ],
+   "text": "Gahm",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    330,
+    632,
+    436
+   ],
+   "text": "dreng. Ands",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    394,
+    639,
+    490
+   ],
+   "text": "gahm",
+   "conf": 0.787
+  }
+ ]
+}

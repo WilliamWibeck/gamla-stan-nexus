@@ -1,0 +1,180 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  19,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "unbindaren",
+    "head_name": "Lars Wahlberg",
+    "head_sex": "m",
+    "head_age": 68,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "fosterson",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": "årl. hyra"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 18,
+   "answer": {
+    "head_title": "Gesälr",
+    "head_name": "J: H: Walberg",
+    "head_sex": "m",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Jac: Sjöberg",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gosne Chr: Palmgren",
+      "count": 2,
+      "ages": [
+       24,
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Hr Rickström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "dubl: fenstl:",
+     "do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 23,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "Gustav Boltenhagen",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20,
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       32,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 32,
+   "answer": {
+    "head_title": "Skrädd i Math:",
+    "head_name": "Moberg",
+    "head_sex": null,
+    "head_age": 42,
+    "widow": false,
+    "people": [
+     {
+      "role": "g.",
+      "name": "Joh Er: Lind¬ Stjufdot.v: Ulr: Lenberg",
+      "count": 1,
+      "ages": [
+       19,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "ut",
+     "Hust.",
+     "gd usa"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  19,
+  24
+ ]
+}

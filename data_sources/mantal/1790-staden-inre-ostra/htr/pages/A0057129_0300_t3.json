@@ -1,0 +1,48 @@
+{
+ "image": "A0057129_0300_t3.jpg",
+ "width": 933,
+ "height": 710,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    111,
+    66,
+    655,
+    210
+   ],
+   "text": "Jungfru Lina",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    138,
+    654,
+    235
+   ],
+   "text": "Herkepeä",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    213,
+    597,
+    300
+   ],
+   "text": "utan tjenst.",
+   "conf": 0.967
+  }
+ ]
+}

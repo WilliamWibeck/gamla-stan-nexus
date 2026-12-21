@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0419_t2.jpg",
+ "width": 904,
+ "height": 1096,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    20,
+    644,
+    168
+   ],
+   "text": "Sprutlagaren",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    179,
+    897,
+    356
+   ],
+   "text": "Noflickaren Carl H",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    316,
+    902,
+    484
+   ],
+   "text": "I Kustru Maria Rosli",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    448,
+    901,
+    619
+   ],
+   "text": "Witgarfvaren Petter Ni",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    577,
+    864,
+    725
+   ],
+   "text": "Wictual handlaren G",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    702,
+    902,
+    832
+   ],
+   "text": "Rättmakare Enkan So",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    803,
+    899,
+    979
+   ],
+   "text": "Bagaren Christi Lund",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    959,
+    781,
+    1085
+   ],
+   "text": "Extra Sillpackaren",
+   "conf": 0.957
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  13,
+  20,
+  26,
+  35
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Adolph Forssberg",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Lena",
+      "count": 1,
+      "ages": [
+       62
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "An: Gr: Svartbock",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "Contoir.",
+     "B: varit på Wegelins"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 19,
+   "answer": {
+    "head_title": "Kort Fabriqueur",
+    "head_name": "Hedmanshus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "nek",
+      "name": null,
+      "count": 5,
+      "ages": [
+       80,
+       1,
+       2,
+       4
+      ]
+     },
+     {
+      "role": "mindre",
+      "name": null,
+      "count": 3,
+      "ages": [
+       16
+      ]
+     }
+    ],
+    "items": [
+     "dubl: fenst",
+     "nek. do",
+     "mindre do"
+    ],
+    "rent": "rD. 223"
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Secreteraren",
+    "head_name": "J: C: de Villeneuve",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "swågerskan",
+      "name": "Stn",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "ma",
+      "name": "Dyk",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 34,
+   "answer": {
+    "head_title": "Marqueuren",
+    "head_name": "And: Cederström",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "ZehrOtto",
+      "count": 1,
+      "ages": [
+       14,
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Gust: Gedda",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Billard",
+     "Caffe Piskjänkeri",
+     "Persionairer"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 35,
+   "first": 35,
+   "last": 38,
+   "answer": {
+    "head_title": "Cancellist:",
+    "head_name": "Fr: Molin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  14,
+  20,
+  26,
+  35
+ ]
+}

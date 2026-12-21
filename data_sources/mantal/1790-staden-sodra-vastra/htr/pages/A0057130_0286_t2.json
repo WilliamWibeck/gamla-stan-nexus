@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0286_t2.jpg",
+ "width": 894,
+ "height": 1215,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    19,
+    659,
+    189
+   ],
+   "text": "Kamarskrifn",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    129,
+    645,
+    227
+   ],
+   "text": "i Kam: Coll:",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    199,
+    675,
+    313
+   ],
+   "text": "Gabr: Bergbom",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    247,
+    631,
+    352
+   ],
+   "text": "1: 9d uhr",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    121,
+    395,
+    647,
+    503
+   ],
+   "text": "38 Medailleuren G:",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    470,
+    619,
+    567
+   ],
+   "text": "C: Wechter",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    671,
+    670,
+    793
+   ],
+   "text": "Bakelse Baga",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    753,
+    618,
+    858
+   ],
+   "text": "ren Jeremias",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    816,
+    641,
+    915
+   ],
+   "text": "Schann",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    869,
+    638,
+    959
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    932,
+    626,
+    1057
+   ],
+   "text": "Gesäl: Georg",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1003,
+    682,
+    1087
+   ],
+   "text": "Schann",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    1061,
+    640,
+    1153
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    1125,
+    644,
+    1213
+   ],
+   "text": "pigan",
+   "conf": 0.968
+  }
+ ]
+}

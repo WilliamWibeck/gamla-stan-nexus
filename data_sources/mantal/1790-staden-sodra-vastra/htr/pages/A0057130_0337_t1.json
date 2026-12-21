@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0337_t1.jpg",
+ "width": 910,
+ "height": 1002,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    369,
+    673,
+    461
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    422,
+    665,
+    542
+   ],
+   "text": "Kamerer: Carl",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    512,
+    649,
+    601
+   ],
+   "text": "Fr. Stråhle",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    576,
+    495,
+    661
+   ],
+   "text": "i Käm: Coll:",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    604,
+    650,
+    707
+   ],
+   "text": "1: Sn uhr",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    725,
+    666,
+    845
+   ],
+   "text": "Ext: Ord: Cancel",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    815,
+    648,
+    914
+   ],
+   "text": "listen vid Poster",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    873,
+    650,
+    996
+   ],
+   "text": "C: T: Jungstedt",
+   "conf": 0.99
+  }
+ ]
+}

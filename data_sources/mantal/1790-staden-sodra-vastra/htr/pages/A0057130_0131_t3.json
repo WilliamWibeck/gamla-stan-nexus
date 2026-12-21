@@ -1,0 +1,60 @@
+{
+ "image": "A0057130_0131_t3.jpg",
+ "width": 904,
+ "height": 989,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    436,
+    0,
+    655,
+    97
+   ],
+   "text": "3 pigor",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    46,
+    641,
+    185
+   ],
+   "text": "Husdrängen",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    125,
+    739,
+    237
+   ],
+   "text": "Er: Wennström",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    183,
+    629,
+    257
+   ],
+   "text": "1: do uhr.",
+   "conf": 0.889
+  }
+ ]
+}

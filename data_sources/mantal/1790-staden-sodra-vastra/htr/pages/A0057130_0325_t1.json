@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0325_t1.jpg",
+ "width": 883,
+ "height": 1117,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    407,
+    617,
+    490
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    53,
+    521,
+    613,
+    645
+   ],
+   "text": "Qvart: Tritona",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    616,
+    449,
+    684
+   ],
+   "text": "N: 723.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    644,
+    605,
+    772
+   ],
+   "text": "Rhensmelan",
+   "conf": 0.725
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    726,
+    612,
+    833
+   ],
+   "text": "Crasmus Ramberg",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    790,
+    534,
+    861
+   ],
+   "text": "ank.",
+   "conf": 0.706
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    840,
+    601,
+    931
+   ],
+   "text": "årl: hyra",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    895,
+    600,
+    999
+   ],
+   "text": "Rsdr 123:16.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    960,
+    606,
+    1060
+   ],
+   "text": "5: dubl: fenst.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    1029,
+    568,
+    1115
+   ],
+   "text": "12 enklade",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    1086,
+    566,
+    1115
+   ],
+   "text": "de",
+   "conf": 0.305
+  }
+ ]
+}

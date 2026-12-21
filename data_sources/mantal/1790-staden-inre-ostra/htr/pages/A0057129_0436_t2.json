@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0436_t2.jpg",
+ "width": 1021,
+ "height": 1145,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    7,
+    534,
+    56
+   ],
+   "text": "S 6 Dlr",
+   "conf": 0.45
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    8,
+    944,
+    135
+   ],
+   "text": "Secretoraren Lundström",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    107,
+    968,
+    323
+   ],
+   "text": "Grosshandl. Martin Schörs",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    99,
+    282,
+    758,
+    427
+   ],
+   "text": "do Robsamsson",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    99,
+    383,
+    1013,
+    565
+   ],
+   "text": "E: Wahrendorff et Comp.",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    557,
+    832,
+    710
+   ],
+   "text": "Do Reimers et Comp",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    111,
+    698,
+    979,
+    879
+   ],
+   "text": "Kongl. Bränn: Direction",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    126,
+    787,
+    1008,
+    1031
+   ],
+   "text": "Grosshand C. Wahrendorg",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    120,
+    980,
+    644,
+    1123
+   ],
+   "text": "dito Herbst",
+   "conf": 0.923
+  }
+ ]
+}

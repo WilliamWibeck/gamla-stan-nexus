@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0306_t2.jpg",
+ "width": 903,
+ "height": 1277,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    9,
+    651,
+    141
+   ],
+   "text": "Kamartjen:",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    107,
+    654,
+    208
+   ],
+   "text": "änkan An: Sta",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    178,
+    647,
+    266
+   ],
+   "text": "Scharnberg",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    239,
+    637,
+    341
+   ],
+   "text": "född Bromander",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    287,
+    654,
+    393
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    403,
+    651,
+    556
+   ],
+   "text": "Klädstånder",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    519,
+    542,
+    665
+   ],
+   "text": "No 19.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    678,
+    681,
+    798
+   ],
+   "text": "Ext: Järnbär",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    761,
+    684,
+    884
+   ],
+   "text": "Joseph Bergman",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    828,
+    656,
+    936
+   ],
+   "text": "1: Sr åhr",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    977,
+    629,
+    1121
+   ],
+   "text": "Spelat La¬",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    1083,
+    553,
+    1196
+   ],
+   "text": "Bell.",
+   "conf": 0.948
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0217_t1.jpg",
+ "width": 886,
+ "height": 1234,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    77,
+    610,
+    156
+   ],
+   "text": "Transport",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    125,
+    600,
+    234
+   ],
+   "text": "Ext: S: 66 Bn¬",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    197,
+    597,
+    314
+   ],
+   "text": "sökarne Joh: Er¬",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    249,
+    606,
+    359
+   ],
+   "text": "Nordblad",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    316,
+    609,
+    428
+   ],
+   "text": "Hust.",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    382,
+    613,
+    476
+   ],
+   "text": "son",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    422,
+    609,
+    571
+   ],
+   "text": "Systring Best:",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    501,
+    603,
+    598
+   ],
+   "text": "Moström",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    565,
+    615,
+    643
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    668,
+    606,
+    786
+   ],
+   "text": "Skrädd: Mr",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    743,
+    630,
+    861
+   ],
+   "text": "Jon: Norberg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    807,
+    617,
+    940
+   ],
+   "text": "Hust.",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    891,
+    610,
+    978
+   ],
+   "text": "son.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    937,
+    562,
+    1021
+   ],
+   "text": "de",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    967,
+    633,
+    1096
+   ],
+   "text": "Lunndreng.n",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    1049,
+    590,
+    1153
+   ],
+   "text": "Lars Ung¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    1106,
+    623,
+    1220
+   ],
+   "text": "tjenstln",
+   "conf": 0.862
+  }
+ ]
+}

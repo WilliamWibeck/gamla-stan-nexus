@@ -1,0 +1,708 @@
+{
+ "image": "R0002231_0352.jpg",
+ "width": 3000,
+ "height": 2362,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    746,
+    61,
+    1131,
+    161
+   ],
+   "text": "Den 12 April",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    152,
+    1420,
+    274
+   ],
+   "text": "här i Staden hade jag anmo¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    236,
+    1448,
+    335
+   ],
+   "text": "dat Nystedt at komma til mig",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    299,
+    1448,
+    407
+   ],
+   "text": "och biträda mig med Protocollers",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    372,
+    1400,
+    481
+   ],
+   "text": "munderande, det han äfwen",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    449,
+    1438,
+    552
+   ],
+   "text": "lofwat, och jämwäl ankom til",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    510,
+    1431,
+    625
+   ],
+   "text": "mig en Söndags föremiddag,",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    585,
+    1442,
+    694
+   ],
+   "text": "i tanka at blifwa qwar hos mig",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    667,
+    1412,
+    760
+   ],
+   "text": "hela dagen om jag då icke re¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    728,
+    1402,
+    833
+   ],
+   "text": "dan hade gått ut. Jag gick",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    795,
+    1456,
+    893
+   ],
+   "text": "sedermera til Kameren Edqvist",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    879,
+    1416,
+    976
+   ],
+   "text": "och öfverlade med honom om",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    930,
+    1411,
+    1039
+   ],
+   "text": "General Arbens Sterbhus utred¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    996,
+    1437,
+    1100
+   ],
+   "text": "ning, samt wända om til Maja",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    1077,
+    1442,
+    1181
+   ],
+   "text": "Lisas Cafféhus, hwarifrån Nystedt",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    1144,
+    1409,
+    1254
+   ],
+   "text": "följde mig hem; men under",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    1212,
+    1407,
+    1334
+   ],
+   "text": "wägen gingo wi up til Herr",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    1289,
+    1431,
+    1392
+   ],
+   "text": "Kongl Secreteraren ingeström, så¬",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    1363,
+    1411,
+    1472
+   ],
+   "text": "som förut är berättat, då jag",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    441,
+    1429,
+    1382,
+    1534
+   ],
+   "text": "i enemn tilsade Herr Kongl.",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    1511,
+    1408,
+    1605
+   ],
+   "text": "Secreteraren vit Herr Generalen",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    1586,
+    1427,
+    1677
+   ],
+   "text": "Pahlin wille tala wid honom",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    1659,
+    1392,
+    1748
+   ],
+   "text": "samt äfwen frågade honom,",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    1724,
+    1426,
+    1812
+   ],
+   "text": "om han trodde at någon revo¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    1791,
+    1367,
+    1889
+   ],
+   "text": "lution kunde wara å färde;",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    1857,
+    1427,
+    1951
+   ],
+   "text": "men hwartil han swarade nej,",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    1914,
+    1369,
+    2011
+   ],
+   "text": "och hwarföre jag bad honom",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    1988,
+    1381,
+    2078
+   ],
+   "text": "komma tilbaka til Söder och",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1190,
+    2054,
+    1368,
+    2131
+   ],
+   "text": "säga",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1953,
+    51,
+    2351,
+    167
+   ],
+   "text": "Den 12 April",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    146,
+    2640,
+    253
+   ],
+   "text": "såga mig hwad Generalen berät¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    223,
+    2668,
+    327
+   ],
+   "text": "tat, och om någon Revolution woro",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    298,
+    2621,
+    407
+   ],
+   "text": "infråga, efter som Generalen",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    366,
+    2650,
+    476
+   ],
+   "text": "bedt mig komma tillbaka om",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    445,
+    2632,
+    540
+   ],
+   "text": "afböra klockan Tio. derpå geck",
+   "conf": 0.858
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    520,
+    2637,
+    624
+   ],
+   "text": "Myssedt och jag hem och började",
+   "conf": 0.916
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    591,
+    2615,
+    687
+   ],
+   "text": "cellationera, derunder tilkom",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    654,
+    2649,
+    764
+   ],
+   "text": "Anditeuren Runeberg, som berät¬",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    728,
+    2611,
+    838
+   ],
+   "text": "tade, mig at han och Advocat¬",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    800,
+    2609,
+    913
+   ],
+   "text": "Fiscalen Ternell stämt möte¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    868,
+    2603,
+    993
+   ],
+   "text": "hos mig klockan Åtta för at",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    934,
+    2655,
+    1047
+   ],
+   "text": "widare rådigöra huru Rumberg",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1012,
+    2668,
+    1129
+   ],
+   "text": "skulle frälsas från gäldstufwan,",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1103,
+    2653,
+    1194
+   ],
+   "text": "ther Capitainen Ankarström wil¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1166,
+    2645,
+    1280
+   ],
+   "text": "le sätta honom för en Sedel på",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1236,
+    2628,
+    1345
+   ],
+   "text": "Twå hundrade RDr, samt at",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1304,
+    2638,
+    1420
+   ],
+   "text": "persvudera mig at i alt fall ta¬",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1384,
+    2630,
+    1483
+   ],
+   "text": "ga emot Runebergs Cessions an¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1436,
+    2621,
+    1560
+   ],
+   "text": "sökning, hwilket jag förut lå¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1505,
+    2621,
+    1629
+   ],
+   "text": "tit förstå, at jag ej kunde be¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1595,
+    2636,
+    1708
+   ],
+   "text": "fatta mig med, såsom at mål",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1654,
+    2569,
+    1764
+   ],
+   "text": "hörande til Rådhus Rätten.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1725,
+    2637,
+    1851
+   ],
+   "text": "Nystedt och jag fortsatte collatio¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1793,
+    2635,
+    1923
+   ],
+   "text": "neringen och wid dess slut ankom",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1879,
+    2608,
+    1985
+   ],
+   "text": "Å propos Secreteraren Netzel, om",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1952,
+    2620,
+    2095
+   ],
+   "text": "kring klockan Åtta. Jag bad Ny¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2386,
+    2027,
+    2548,
+    2102
+   ],
+   "text": "stedt",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2744,
+    69,
+    2805,
+    149
+   ],
+   "text": "29",
+   "conf": 0.956
+  }
+ ]
+}

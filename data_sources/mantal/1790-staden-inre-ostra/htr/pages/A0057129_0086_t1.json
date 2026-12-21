@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0086_t1.jpg",
+ "width": 961,
+ "height": 1167,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    472,
+    388,
+    715,
+    490
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    436,
+    699,
+    571
+   ],
+   "text": "Skofle Joh: And:",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    535,
+    699,
+    643
+   ],
+   "text": "Heidman",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    619,
+    697,
+    730
+   ],
+   "text": "Hust.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    770,
+    722,
+    896
+   ],
+   "text": "Uhrmak Gesäl:",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    857,
+    720,
+    958
+   ],
+   "text": "Israel Dahlström",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    930,
+    686,
+    1012
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    1003,
+    600,
+    1084
+   ],
+   "text": "hos Berg N: 196.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    1043,
+    701,
+    1130
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    535,
+    1089,
+    696,
+    1133
+   ],
+   "text": "a",
+   "conf": 0.249
+  }
+ ]
+}

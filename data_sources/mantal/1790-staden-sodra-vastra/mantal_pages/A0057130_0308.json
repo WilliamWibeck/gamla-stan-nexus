@@ -1,0 +1,193 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  13,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "sergeanten",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "C: M:",
+    "head_name": "Mengel",
+    "head_sex": "m",
+    "head_age": 68,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "tjenstgoss",
+      "name": "Gustav",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "Billard",
+     "priviln"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 19,
+   "answer": {
+    "head_title": "Hof Stalldreng",
+    "head_name": "Joh: Tegenborg",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 31,
+   "answer": {
+    "head_title": "Professoren",
+    "head_name": "Mål. Academ:",
+    "head_sex": null,
+    "head_age": 56,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "L: Pasch",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Systren Ulr: Fr:",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Pasch",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Hedr. Lova",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Westman",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1 gd use",
+     "1 g.s uhr",
+     "Do Hedr. Lova"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  21
+ ]
+}

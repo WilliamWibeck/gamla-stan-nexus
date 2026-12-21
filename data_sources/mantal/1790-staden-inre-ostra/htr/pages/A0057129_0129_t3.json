@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0129_t3.jpg",
+ "width": 872,
+ "height": 967,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    101,
+    144,
+    685,
+    343
+   ],
+   "text": "Qvart: Cassiopea",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    240,
+    580,
+    328
+   ],
+   "text": "w: 326.",
+   "conf": 0.756
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    128,
+    320,
+    665,
+    479
+   ],
+   "text": "486 Tyska Kyrkans",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    390,
+    545,
+    470
+   ],
+   "text": "hus",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    435,
+    679,
+    542
+   ],
+   "text": "10: dulel: fenstl:",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    503,
+    599,
+    608
+   ],
+   "text": "1: liten do",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    572,
+    772,
+    719
+   ],
+   "text": "Årlig Hyra rD. 180",
+   "conf": 0.831
+  }
+ ]
+}

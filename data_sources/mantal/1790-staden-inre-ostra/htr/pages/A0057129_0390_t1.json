@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0390_t1.jpg",
+ "width": 813,
+ "height": 1161,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    366,
+    586,
+    449
+   ],
+   "text": "Transport",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    102,
+    432,
+    576,
+    544
+   ],
+   "text": "Bagare Gesäl:",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    514,
+    576,
+    636
+   ],
+   "text": "And: Wälgren",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    106,
+    619,
+    572,
+    746
+   ],
+   "text": "Do Lars Öberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    25,
+    676,
+    106,
+    783
+   ],
+   "text": "1548",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    75,
+    764,
+    585,
+    882
+   ],
+   "text": "Do Gust Procapen",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    31,
+    892,
+    568,
+    1025
+   ],
+   "text": "1550 Do Carl Fr. Schötz",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    33,
+    1018,
+    591,
+    1159
+   ],
+   "text": "1551 Do Pet: Söderberg",
+   "conf": 0.967
+  }
+ ]
+}

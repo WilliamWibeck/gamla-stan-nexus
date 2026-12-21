@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0377_t3.jpg",
+ "width": 875,
+ "height": 1251,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    468,
+    4,
+    626,
+    63
+   ],
+   "text": "den",
+   "conf": 0.751
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    37,
+    667,
+    143
+   ],
+   "text": "den Wacktmäst.",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    102,
+    679,
+    200
+   ],
+   "text": "And: Hedman",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    160,
+    592,
+    251
+   ],
+   "text": "2 dr",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    219,
+    733,
+    329
+   ],
+   "text": "4. enklan fr lufte",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    291,
+    538,
+    374
+   ],
+   "text": "2. mindre",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    357,
+    659,
+    479
+   ],
+   "text": "vart Mars.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    496,
+    685,
+    641
+   ],
+   "text": "Stadens Rådhus",
+   "conf": 0.997
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "image": "R0002232_0415.jpg",
+ "width": 3000,
+ "height": 2328,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1829,
+    116,
+    2621,
+    227
+   ],
+   "text": "År 1792. den 10de Maji",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1716,
+    210,
+    2672,
+    336
+   ],
+   "text": "Närwarande Hans Excellence",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1723,
+    299,
+    2665,
+    400
+   ],
+   "text": "Herr Riksdrotset, Presidenten,",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1718,
+    374,
+    2673,
+    466
+   ],
+   "text": "Academiæ Cancelleren, Riddaren",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1713,
+    445,
+    2694,
+    565
+   ],
+   "text": "och Commendeuren af Kongl. Majts",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1709,
+    512,
+    2697,
+    622
+   ],
+   "text": "Orden, Högwälborne Grefwe Carl",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1712,
+    601,
+    2457,
+    701
+   ],
+   "text": "Axel Wachtmeister,",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1776,
+    668,
+    2675,
+    784
+   ],
+   "text": "Herr Vice Presidenten Adam",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1721,
+    760,
+    2183,
+    843
+   ],
+   "text": "Fredenstierna,",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1800,
+    812,
+    2649,
+    918
+   ],
+   "text": "Herrar HofRätts Råder",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1712,
+    902,
+    2168,
+    992
+   ],
+   "text": "och Assessoren",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1903,
+    938,
+    2655,
+    1053
+   ],
+   "text": "Baron Fredric Cronstedt",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1936,
+    1027,
+    2737,
+    1113
+   ],
+   "text": "Riddare af Kgl. Mts Nordstjerne Orden,",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1895,
+    1081,
+    2379,
+    1158
+   ],
+   "text": "Nils Zellén,",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1898,
+    1140,
+    2532,
+    1225
+   ],
+   "text": "Carl Johan Norell,",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1908,
+    1202,
+    2653,
+    1298
+   ],
+   "text": "Isac Johan Hellmansson,",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1915,
+    1266,
+    2637,
+    1344
+   ],
+   "text": "Johan Ludv: von Ehrenheim",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1912,
+    1330,
+    2496,
+    1382
+   ],
+   "text": "Magnus Peter Rosbeck,",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1909,
+    1378,
+    2315,
+    1448
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1915,
+    1395,
+    2545,
+    1477
+   ],
+   "text": "Johan Carl Stillman",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1909,
+    1461,
+    2338,
+    1516
+   ],
+   "text": "Carl Ziervogel,",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1920,
+    1488,
+    2584,
+    1564
+   ],
+   "text": "Johan Wilhelm Herlin",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1712,
+    1537,
+    2557,
+    1618
+   ],
+   "text": "Herr Lagman Jöran Schröderheim",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1920,
+    1587,
+    2451,
+    1637
+   ],
+   "text": "Carl Peter Sebenius,",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1920,
+    1626,
+    2555,
+    1687
+   ],
+   "text": "Erik Magnus Lönnroh,",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1915,
+    1666,
+    2512,
+    1730
+   ],
+   "text": "Carl Gustaf Gråstéen,",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1914,
+    1712,
+    2580,
+    1789
+   ],
+   "text": "Johan Adam Widman,",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1904,
+    1763,
+    2655,
+    1851
+   ],
+   "text": "Carl Gustaf Lindbom och",
+   "conf": 1.0
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1903,
+    1819,
+    2336,
+    1911
+   ],
+   "text": "Erik Lewin.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1691,
+    1949,
+    2656,
+    2078
+   ],
+   "text": "S: D: Sedan Undersöknings Protocol¬",
+   "conf": 0.994
+  }
+ ]
+}

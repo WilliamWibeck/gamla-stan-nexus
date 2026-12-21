@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0006_t4.jpg",
+ "width": 758,
+ "height": 614,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    25,
+    39,
+    530,
+    150
+   ],
+   "text": "Byggmäst: Änk:",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    16,
+    103,
+    475,
+    210
+   ],
+   "text": "Fr: Lov: Bergström",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    163,
+    477,
+    237
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    12,
+    215,
+    480,
+    335
+   ],
+   "text": "Madma Gr. Lov: Holm",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    279,
+    470,
+    334
+   ],
+   "text": "Greta Lisa",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    297,
+    417,
+    386
+   ],
+   "text": "2 pigor",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    325,
+    532,
+    425
+   ],
+   "text": "An. Ragdelsdotter",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    395,
+    544,
+    445
+   ],
+   "text": "dato A",
+   "conf": 0.501
+  }
+ ]
+}

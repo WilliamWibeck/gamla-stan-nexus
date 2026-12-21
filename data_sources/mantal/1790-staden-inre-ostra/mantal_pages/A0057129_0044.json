@@ -1,0 +1,174 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  3,
+  13,
+  22,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 11,
+   "answer": {
+    "head_title": "Slottsmäster",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Kocken Carl Cederholm",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Gust:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: sistl uhr.",
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 21,
+   "answer": {
+    "head_title": "Kramhandl:",
+    "head_name": "Jon: Bosell",
+    "head_sex": null,
+    "head_age": 46,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. uhr",
+     "24: dubl. fenstl:",
+     "12 nekl. do"
+    ],
+    "rent": "Rßr 224: 26: 8."
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 32,
+   "answer": {
+    "head_title": "Siden och klädeshandlar",
+    "head_name": "Mr Grahn",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Juli quinnan",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ands Fredric",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Bodgossen And:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 39,
+   "answer": {
+    "head_title": "CancellieRådet",
+    "head_name": "Wessman",
+    "head_sex": null,
+    "head_age": 49,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  22,
+  33
+ ]
+}

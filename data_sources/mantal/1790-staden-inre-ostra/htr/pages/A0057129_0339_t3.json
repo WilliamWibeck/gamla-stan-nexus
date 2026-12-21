@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0339_t3.jpg",
+ "width": 878,
+ "height": 881,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    40,
+    668,
+    162
+   ],
+   "text": "Groshandz",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    113,
+    675,
+    246
+   ],
+   "text": "358 Sven G. Hollström",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    162,
+    646,
+    268
+   ],
+   "text": "1. guldusen",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    460,
+    223,
+    670,
+    312
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    317,
+    667,
+    465
+   ],
+   "text": "Aduarien Sam:",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    408,
+    662,
+    482
+   ],
+   "text": "Cavallin",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    419,
+    207,
+    505
+   ],
+   "text": "1359",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    460,
+    668,
+    542
+   ],
+   "text": "1. siltl up¬",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    461,
+    399,
+    542
+   ],
+   "text": "i Kr: Coll:",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    462,
+    670,
+    542
+   ],
+   "text": "i Kr: Coll: 1. silfl uti",
+   "conf": 0.876
+  }
+ ]
+}

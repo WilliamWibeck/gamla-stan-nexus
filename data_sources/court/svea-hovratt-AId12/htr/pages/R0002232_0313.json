@@ -1,0 +1,744 @@
+{
+ "image": "R0002232_0313.jpg",
+ "width": 3000,
+ "height": 2458,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    556,
+    68,
+    901,
+    152
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    123,
+    1264,
+    241
+   ],
+   "text": "laga mål: I min förwirring har",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    194,
+    1205,
+    313
+   ],
+   "text": "jag afgifwit en berättelse, den",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    278,
+    1255,
+    380
+   ],
+   "text": "jag wid närmare eftersinnan¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    345,
+    1228,
+    441
+   ],
+   "text": "de, hos Eder Excellence och Höglofl:",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    417,
+    1246,
+    513
+   ],
+   "text": "Kong. HofRätten icke til alla de¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    477,
+    1242,
+    578
+   ],
+   "text": "lar Kunnat ärkänna wara",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    544,
+    1173,
+    646
+   ],
+   "text": "enlig med wåtta förloppet.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    612,
+    1264,
+    723
+   ],
+   "text": "Eders Excellence och Höglofl: Kongl:",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    664,
+    1200,
+    782
+   ],
+   "text": "HofRätten täckes derföre nu",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    753,
+    1264,
+    847
+   ],
+   "text": "med wälwilja och önhet emot¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    819,
+    1256,
+    922
+   ],
+   "text": "taga denna okenstlade för¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    881,
+    1234,
+    978
+   ],
+   "text": "klaring, deße med fanningen",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    961,
+    1256,
+    1076
+   ],
+   "text": "instämmande anmärkningar.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1026,
+    1243,
+    1124
+   ],
+   "text": "måtte de wärka mildt behjer¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1082,
+    1250,
+    1197
+   ],
+   "text": "tande, medföra rådrättwist af¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1161,
+    1266,
+    1257
+   ],
+   "text": "seende til mitt ur skuldande.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1241,
+    1260,
+    1336
+   ],
+   "text": "1o Jag har ingen bekantskap haft",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1314,
+    1235,
+    1399
+   ],
+   "text": "med Ankarström, ej eller med",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1377,
+    1257,
+    1487
+   ],
+   "text": "Herr Grefwe Ribbing; följag¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1446,
+    1239,
+    1568
+   ],
+   "text": "teligen icke eller kunnat af",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1522,
+    1222,
+    1628
+   ],
+   "text": "dem inhämta Kunskap om det",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1583,
+    1241,
+    1684
+   ],
+   "text": "tilämnade Konunga mordet,",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1667,
+    1242,
+    1763
+   ],
+   "text": "eller genom dem blifwa med¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1733,
+    584,
+    1826
+   ],
+   "text": "wetande",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1792,
+    1212,
+    1916
+   ],
+   "text": "2o De för med brottslighet och",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1868,
+    1250,
+    1970
+   ],
+   "text": "medwetande häftade Herrar,",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1933,
+    1218,
+    2041
+   ],
+   "text": "Öfwerste Lieutenanten Lilljeborn",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    2010,
+    1254,
+    2103
+   ],
+   "text": "och Lieutenanten Baron Ehrensvärd",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    2079,
+    1173,
+    2181
+   ],
+   "text": "hafwa wäl hwar för sig",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    2149,
+    1209,
+    2245
+   ],
+   "text": "särskildt berättat, den förre",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1043,
+    2230,
+    1229,
+    2315
+   ],
+   "text": "Herr",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1904,
+    80,
+    2243,
+    177
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    151,
+    2622,
+    262
+   ],
+   "text": "Herr Öfwerste Lieutenant Lilljeborn:",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    241,
+    2634,
+    336
+   ],
+   "text": "At Herr Generalen Baron Pechlin med",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    299,
+    2609,
+    416
+   ],
+   "text": "mig oftaftalt om lugnets bibe¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    386,
+    2621,
+    483
+   ],
+   "text": "hållande uti Hufwudstaden i hän¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    461,
+    2331,
+    565
+   ],
+   "text": "delse af wåld i Gefle¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1723,
+    536,
+    2631,
+    657
+   ],
+   "text": "At jag frågat honom om Grefwe",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    602,
+    2621,
+    728
+   ],
+   "text": "Ribbings project skulle gå i wärk¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    675,
+    2631,
+    775
+   ],
+   "text": "ställighet den ohyggeliga fredagen,",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    750,
+    2606,
+    844
+   ],
+   "text": "då han swarat, at han det icke",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    833,
+    2606,
+    926
+   ],
+   "text": "trodde, hwilket swar han gifwit",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    912,
+    2626,
+    1018
+   ],
+   "text": "i förtröstan på sitt bref til Konun¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    987,
+    2122,
+    1089
+   ],
+   "text": "gen om saken.",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1743,
+    1027,
+    2596,
+    1177
+   ],
+   "text": "Sedermera har Herr Öfwerste",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    1135,
+    2629,
+    1243
+   ],
+   "text": "Lieutenanten wid confrontation den",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1216,
+    2629,
+    1315
+   ],
+   "text": "4. April förklarat, at på gifwen",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    1294,
+    2628,
+    1402
+   ],
+   "text": "anledning af Generalen Pechlin",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    1370,
+    2640,
+    1475
+   ],
+   "text": "före Riksdagen, rörande händel¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1457,
+    2625,
+    1557
+   ],
+   "text": "se af yppande wåldsamheter",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1696,
+    1538,
+    2621,
+    1658
+   ],
+   "text": "i Gefle, någon gång samtat",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1612,
+    2635,
+    1725
+   ],
+   "text": "förefallit med mig, men at han",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    1694,
+    2657,
+    1818
+   ],
+   "text": "aldrig ingått i någon Specifique",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1770,
+    2635,
+    1894
+   ],
+   "text": "detaille eller öfwerläggning;",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1855,
+    2639,
+    1968
+   ],
+   "text": "at äfwen Baron Ehrensvärd eft¬",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1704,
+    1928,
+    2618,
+    2048
+   ],
+   "text": "tradt sig för ung, utan i ge¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    2026,
+    2649,
+    2123
+   ],
+   "text": "nerde termer, ej eller nämndt",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    2107,
+    2647,
+    2211
+   ],
+   "text": "någon person, och at Lilljekom",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1696,
+    2167,
+    2606,
+    2278
+   ],
+   "text": "sagdt, at sedan att aflupit",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2486,
+    2244,
+    2634,
+    2307
+   ],
+   "text": "stilla",
+   "conf": 0.961
+  }
+ ]
+}

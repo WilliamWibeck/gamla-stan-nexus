@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0090_t3.jpg",
+ "width": 953,
+ "height": 951,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    2,
+    593,
+    102
+   ],
+   "text": "Gesäl: Joh: H:",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    53,
+    593,
+    143
+   ],
+   "text": "Freund",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    91,
+    616,
+    208
+   ],
+   "text": "Dragerskan",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    168,
+    621,
+    275
+   ],
+   "text": "An: Lindström",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    238,
+    621,
+    333
+   ],
+   "text": "3 Aprilsson",
+   "conf": 0.621
+  }
+ ]
+}

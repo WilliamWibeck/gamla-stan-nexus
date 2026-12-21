@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0276_t1.jpg",
+ "width": 923,
+ "height": 1031,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    475,
+    669,
+    559
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    522,
+    667,
+    663
+   ],
+   "text": "Sjötulls Bokhål",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    620,
+    625,
+    723
+   ],
+   "text": "Ank. Elisabet",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    681,
+    586,
+    777
+   ],
+   "text": "Ståhl",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    741,
+    592,
+    821
+   ],
+   "text": "1 dr",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    793,
+    657,
+    893
+   ],
+   "text": "Modren Bergs",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    854,
+    654,
+    943
+   ],
+   "text": "mans änk. Cath:",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    916,
+    648,
+    1004
+   ],
+   "text": "Berglind",
+   "conf": 0.898
+  }
+ ]
+}

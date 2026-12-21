@@ -1,0 +1,195 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  16
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "fabriquesmästare",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 14,
+   "answer": {
+    "head_title": "Sos",
+    "head_name": "Jacob Isac Levin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Moses Lamm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Jac: Ramb.",
+      "count": 3,
+      "ages": [
+       25,
+       26,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       36,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Abr. Möller",
+      "count": 1,
+      "ages": [
+       28,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Garth",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Apper Jac Lipmans",
+      "count": 3,
+      "ages": [
+       29,
+       20,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Abr. Moses Cohen",
+      "count": 1,
+      "ages": [
+       14
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Pet: Dalberg",
+      "count": 1,
+      "ages": [
+       14
+      ]
+     }
+    ],
+    "items": [
+     "do use"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 31,
+   "answer": {
+    "head_title": "Gros Handl:",
+    "head_name": "Weijlandts",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Madrne Joha Hem",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ano Lisa",
+      "count": 1,
+      "ages": [
+       38,
+       3
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Weijlandt",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "foster dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "35: dubl: fenst",
+     "10: enkla do",
+     "1: gd uhr",
+     "1: gd uhr.",
+     "1: rum med siden",
+     "Meubler."
+    ],
+    "rent": "Rsdr 327: 37:4."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  16
+ ]
+}

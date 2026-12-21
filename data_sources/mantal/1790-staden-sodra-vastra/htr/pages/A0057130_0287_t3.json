@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0287_t3.jpg",
+ "width": 916,
+ "height": 1128,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    7,
+    657,
+    86
+   ],
+   "text": "Victualii handl:",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    62,
+    665,
+    149
+   ],
+   "text": "And: Broberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    114,
+    657,
+    195
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    154,
+    661,
+    263
+   ],
+   "text": "Brors dotr: Catha",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    228,
+    651,
+    320
+   ],
+   "text": "10. dubl: fenstl.",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    288,
+    594,
+    372
+   ],
+   "text": "6: enklade",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    346,
+    656,
+    469
+   ],
+   "text": "Compagnon Ol: Eng¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    415,
+    590,
+    496
+   ],
+   "text": "ström",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    453,
+    647,
+    520
+   ],
+   "text": "1: do uhr",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    486,
+    651,
+    600
+   ],
+   "text": "2 Bodgosar Ad: Fr.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    549,
+    647,
+    618
+   ],
+   "text": "Ekström",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    596,
+    656,
+    682
+   ],
+   "text": "And: Persson",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    656,
+    662,
+    738
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  }
+ ]
+}

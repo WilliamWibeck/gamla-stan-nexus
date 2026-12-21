@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0071_t1.jpg",
+ "width": 876,
+ "height": 1104,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    370,
+    645,
+    463
+   ],
+   "text": "Transport",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    439,
+    532,
+    490
+   ],
+   "text": "ton",
+   "conf": 0.579
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    16,
+    425,
+    422,
+    572
+   ],
+   "text": "And 25 Skrädd.",
+   "conf": 0.642
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    527,
+    622,
+    639
+   ],
+   "text": "Joh: Stockman.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    597,
+    597,
+    724
+   ],
+   "text": "hos Lundberg N: 289.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    722,
+    653,
+    846
+   ],
+   "text": "2 Do Er: Sammberg.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    806,
+    500,
+    898
+   ],
+   "text": "frig N: 290.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    99,
+    879,
+    652,
+    1021
+   ],
+   "text": "3. Do And: Dahlin",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    981,
+    603,
+    1097
+   ],
+   "text": "hos Fagerholm N: 291.",
+   "conf": 0.992
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0150_t2.jpg",
+ "width": 889,
+ "height": 1129,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    4,
+    584,
+    129
+   ],
+   "text": "Kyrkoskrifn",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    78,
+    595,
+    183
+   ],
+   "text": "wid Tyska Församl",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    142,
+    591,
+    233
+   ],
+   "text": "Joh: Dallus",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    201,
+    594,
+    289
+   ],
+   "text": "informerar barn",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    247,
+    602,
+    355
+   ],
+   "text": "Hust.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    310,
+    601,
+    400
+   ],
+   "text": "pigan",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    441,
+    613,
+    573
+   ],
+   "text": "Afsked: Sergemb:",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    534,
+    605,
+    639
+   ],
+   "text": "Olof Westerberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    593,
+    611,
+    700
+   ],
+   "text": "Hust.",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    654,
+    607,
+    744
+   ],
+   "text": "1 dr",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    718,
+    589,
+    844
+   ],
+   "text": "2 pigor",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    878,
+    627,
+    1007
+   ],
+   "text": "Boktryckare",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    965,
+    630,
+    1106
+   ],
+   "text": "Chresäl.n Alexander",
+   "conf": 0.729
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1046,
+    566,
+    1127
+   ],
+   "text": "Noblin",
+   "conf": 0.977
+  }
+ ]
+}

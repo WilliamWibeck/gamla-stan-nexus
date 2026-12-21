@@ -1,0 +1,153 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  11,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 4,
+   "first": 4,
+   "last": 10,
+   "answer": {
+    "head_title": "Informat.s",
+    "head_name": "Bokhål",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dul",
+      "name": "C: Const.",
+      "count": 6,
+      "ages": []
+     },
+     {
+      "role": "enk",
+      "name": null,
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "mindre",
+      "name": null,
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "24"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 24,
+   "answer": {
+    "head_title": "Victualii Handln",
+    "head_name": "And: Wallins",
+    "head_sex": null,
+    "head_age": 47,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Bodgester Ol:",
+      "count": 1,
+      "ages": [
+       29,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "siltjuse",
+      "name": "Ol: Lindborg",
+      "count": 1,
+      "ages": [
+       19,
+       19,
+       4
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Jon: Scha¬gerström",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan Sjöström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Pet: Ahlgren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "silfverson",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "2: arbets hästar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 29,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "Carl E: Hamarlind",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  11,
+  25
+ ]
+}

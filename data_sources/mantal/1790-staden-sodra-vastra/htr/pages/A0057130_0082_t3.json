@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0082_t3.jpg",
+ "width": 904,
+ "height": 1158,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    6,
+    2,
+    623,
+    137
+   ],
+   "text": "No 84 Drengen Pet:",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    49,
+    680,
+    171
+   ],
+   "text": "Lundholm",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    122,
+    660,
+    228
+   ],
+   "text": "Hust.",
+   "conf": 0.743
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    173,
+    639,
+    254
+   ],
+   "text": "1de",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    8,
+    320,
+    656,
+    474
+   ],
+   "text": "No 85 Pigan St: Ma",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    401,
+    604,
+    496
+   ],
+   "text": "Borg",
+   "conf": 0.905
+  }
+ ]
+}

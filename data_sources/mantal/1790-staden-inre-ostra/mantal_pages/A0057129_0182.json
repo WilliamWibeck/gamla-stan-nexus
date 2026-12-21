@@ -1,0 +1,187 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  5,
+  11,
+  14,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "vindrag",
+      "name": "Ank",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Catharina Svedlund",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Johann",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 10,
+   "answer": {
+    "head_title": "Hof Stalldreng",
+    "head_name": "And: Åström",
+    "head_sex": "m",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 13,
+   "answer": {
+    "head_title": "Arbetskarlen",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh: Söderberg",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 20,
+   "answer": {
+    "head_title": "Pobek: Arbet",
+    "head_name": "Joh: Ekeblad",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "sos",
+      "name": "Beiberth",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Pappers Polenaren",
+     "Er: Åkerblom"
+    ],
+    "rent": "N.o 483"
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 23,
+   "answer": {
+    "head_title": "Hust:",
+    "head_name": "Holmberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "485."
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 29,
+   "answer": {
+    "head_title": "Skrädd: Gehulr",
+    "head_name": "Joh: Lindholm",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6,
+       1,
+       2,
+       40
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       12,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. use",
+     "1: Sn 1: do"
+    ],
+    "rent": "487."
+   }
+  }
+ ],
+ "heads": [
+  5,
+  11,
+  15,
+  21,
+  24
+ ]
+}

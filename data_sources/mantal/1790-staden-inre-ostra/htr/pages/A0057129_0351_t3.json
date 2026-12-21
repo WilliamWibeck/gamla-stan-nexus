@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0351_t3.jpg",
+ "width": 873,
+ "height": 1283,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    52,
+    564,
+    138
+   ],
+   "text": "N: 881. til 889.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    116,
+    632,
+    251
+   ],
+   "text": "Brygg: P:",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    195,
+    648,
+    307
+   ],
+   "text": "Pihlbergs hus",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    275,
+    653,
+    380
+   ],
+   "text": "17: enkl: fenstl",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    341,
+    653,
+    449
+   ],
+   "text": "Carl Hyra",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    407,
+    621,
+    547
+   ],
+   "text": "RSr 111: 5: 4.",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    575,
+    666,
+    698
+   ],
+   "text": "Wacktmäst. Ol:",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    663,
+    640,
+    745
+   ],
+   "text": "shoman.",
+   "conf": 0.683
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    718,
+    575,
+    809
+   ],
+   "text": "vid Tull der:",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    745,
+    663,
+    850
+   ],
+   "text": "hust.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    813,
+    680,
+    919
+   ],
+   "text": "håller krog",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    861,
+    573,
+    954
+   ],
+   "text": "No 563.",
+   "conf": 0.992
+  }
+ ]
+}

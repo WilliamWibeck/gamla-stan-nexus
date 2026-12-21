@@ -1,0 +1,166 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  11,
+  18,
+  24,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Informatr",
+    "head_name": "Bok",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Hål: G: Toduhus.",
+     "årl: Hyra",
+     "RDr 236: 40.",
+     "för detta och No 14",
+     "detta qvarter",
+     "10: dulel: fenstl:",
+     "6: mindre do"
+    ],
+    "rent": "236: 40."
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Manufacturis",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Reth",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "kamr",
+      "name": "Musicus",
+      "count": 1,
+      "ages": [
+       33,
+       4,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Arfv: Arfvidsson",
+    "head_name": "Arfv: Arfvidsson",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduse"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 27,
+   "answer": {
+    "head_title": "Magr",
+    "head_name": "Eklund",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldahl",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 32,
+   "answer": {
+    "head_title": "Skrädd: Er:",
+    "head_name": "Burman Gustl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  18,
+  24,
+  28
+ ]
+}

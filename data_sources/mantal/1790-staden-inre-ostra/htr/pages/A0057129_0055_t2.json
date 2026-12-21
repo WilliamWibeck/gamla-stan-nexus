@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0055_t2.jpg",
+ "width": 894,
+ "height": 992,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    25,
+    614,
+    152
+   ],
+   "text": "Kalkmät: Sv:",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    109,
+    647,
+    210
+   ],
+   "text": "Nyström",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    165,
+    630,
+    272
+   ],
+   "text": "1. siltl uhr.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    220,
+    656,
+    331
+   ],
+   "text": "Hust.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    281,
+    623,
+    400
+   ],
+   "text": "4 Sr 2/3",
+   "conf": 0.644
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    382,
+    649,
+    483
+   ],
+   "text": "2 pigor 5",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    484,
+    440,
+    645,
+    537
+   ],
+   "text": "Krog",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    448,
+    643,
+    599
+   ],
+   "text": "håller Spisrop",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    541,
+    577,
+    633
+   ],
+   "text": "No 325.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    680,
+    678,
+    831
+   ],
+   "text": "Bokbind: Carl",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    774,
+    670,
+    898
+   ],
+   "text": "Gust: Hasselgren",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    823,
+    660,
+    933
+   ],
+   "text": "1: guldutz r",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    881,
+    659,
+    987
+   ],
+   "text": "Hust.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    945,
+    600,
+    990
+   ],
+   "text": "son",
+   "conf": 0.985
+  }
+ ]
+}

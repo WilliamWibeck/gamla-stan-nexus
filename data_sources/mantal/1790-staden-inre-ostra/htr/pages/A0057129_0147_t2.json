@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0147_t2.jpg",
+ "width": 895,
+ "height": 1200,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    25,
+    647,
+    146
+   ],
+   "text": "Actuarie änk",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    117,
+    628,
+    227
+   ],
+   "text": "Lena Ägerin¬",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    185,
+    638,
+    275
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    290,
+    654,
+    407
+   ],
+   "text": "Skrädd: Ajnsäl",
+   "conf": 0.751
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    370,
+    647,
+    477
+   ],
+   "text": "Sam: Norberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    433,
+    581,
+    543
+   ],
+   "text": "firig N: 389.",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    535,
+    444,
+    633
+   ],
+   "text": "och",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    575,
+    649,
+    695
+   ],
+   "text": "Skrädd: Jon:",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    662,
+    651,
+    736
+   ],
+   "text": "Wennberg.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    709,
+    637,
+    821
+   ],
+   "text": "Hust:",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    772,
+    644,
+    855
+   ],
+   "text": "son",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    801,
+    665,
+    918
+   ],
+   "text": "Lundvang: Zachar",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    883,
+    666,
+    952
+   ],
+   "text": "Blom",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    925,
+    663,
+    1056
+   ],
+   "text": "Gossen Carl Gust:",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    993,
+    661,
+    1094
+   ],
+   "text": "Liljedahl",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    1059,
+    667,
+    1145
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    1125,
+    674,
+    1145
+   ],
+   "text": "",
+   "conf": 0.406
+  }
+ ]
+}

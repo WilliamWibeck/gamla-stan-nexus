@@ -1,0 +1,443 @@
+{
+ "image": "A0057129_0169.jpg",
+ "width": 5000,
+ "height": 3750,
+ "crop": [
+  538,
+  189,
+  1497,
+  3405
+ ],
+ "columns": {
+  "numbers": [
+   538,
+   704
+  ],
+  "name": [
+   704,
+   1269
+  ],
+  "ages": [
+   1269,
+   1497
+  ]
+ },
+ "lines": [
+  {
+   "text": "Transport",
+   "conf": 0.997,
+   "bbox": [
+    919,
+    548,
+    1168,
+    652
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 1
+  },
+  {
+   "text": "Skaflickaren",
+   "conf": 0.982,
+   "bbox": [
+    690,
+    603,
+    1162,
+    729
+   ],
+   "numbers": "Mon — 4",
+   "age": null,
+   "n": 2
+  },
+  {
+   "text": "M:r Hans Norman",
+   "conf": 0.929,
+   "bbox": [
+    689,
+    693,
+    1165,
+    828
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 3
+  },
+  {
+   "text": "Sjömans Hust.",
+   "conf": 0.927,
+   "bbox": [
+    690,
+    829,
+    1156,
+    972
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 4
+  },
+  {
+   "text": "Caisa Almgren",
+   "conf": 0.984,
+   "bbox": [
+    690,
+    920,
+    1132,
+    1024
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 5
+  },
+  {
+   "text": "1 dr",
+   "conf": 0.93,
+   "bbox": [
+    895,
+    983,
+    1089,
+    1081
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 6
+  },
+  {
+   "text": "Tobaks arb:",
+   "conf": 0.897,
+   "bbox": [
+    705,
+    1136,
+    1144,
+    1270
+   ],
+   "numbers": "Alena — 1",
+   "age": null,
+   "n": 7
+  },
+  {
+   "text": "Pet: Boman",
+   "conf": 0.987,
+   "bbox": [
+    715,
+    1231,
+    1148,
+    1336
+   ],
+   "numbers": "65 ./.",
+   "age": null,
+   "n": 8
+  },
+  {
+   "text": "Hust.",
+   "conf": 0.882,
+   "bbox": [
+    837,
+    1295,
+    1146,
+    1411
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 9
+  },
+  {
+   "text": "hos Wigström No 998",
+   "conf": 0.932,
+   "bbox": [
+    714,
+    1384,
+    1148,
+    1488
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 10
+  },
+  {
+   "text": "Skomak: Gese",
+   "conf": 0.8,
+   "bbox": [
+    708,
+    1519,
+    1180,
+    1635
+   ],
+   "numbers": "Styn — 4",
+   "age": null,
+   "n": 11
+  },
+  {
+   "text": "Lars Sälgren",
+   "conf": 0.977,
+   "bbox": [
+    735,
+    1589,
+    1172,
+    1677
+   ],
+   "numbers": "Mpn 653",
+   "age": null,
+   "n": 12
+  },
+  {
+   "text": "hos Lagerqvist No 267.",
+   "conf": 0.893,
+   "bbox": [
+    708,
+    1653,
+    1170,
+    1746
+   ],
+   "numbers": null,
+   "age": "41",
+   "n": 13
+  },
+  {
+   "text": "N: 23. Aprist.",
+   "conf": 0.706,
+   "bbox": [
+    712,
+    1704,
+    1177,
+    1809
+   ],
+   "numbers": null,
+   "age": "4/4",
+   "n": 14
+  },
+  {
+   "text": "2 dr",
+   "conf": 0.929,
+   "bbox": [
+    895,
+    1771,
+    1122,
+    1887
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 15
+  },
+  {
+   "text": "Skrädd: Mr",
+   "conf": 0.942,
+   "bbox": [
+    716,
+    1962,
+    1182,
+    2100
+   ],
+   "numbers": "Man — 4",
+   "age": "53",
+   "n": 16
+  },
+  {
+   "text": "Sv: Bergström",
+   "conf": 0.997,
+   "bbox": [
+    728,
+    2060,
+    1189,
+    2183
+   ],
+   "numbers": "659 — 4",
+   "age": "63",
+   "n": 17
+  },
+  {
+   "text": "den",
+   "conf": 0.798,
+   "bbox": [
+    936,
+    2142,
+    1169,
+    2213
+   ],
+   "numbers": null,
+   "age": "1",
+   "n": 18
+  },
+  {
+   "text": "dotr",
+   "conf": 0.819,
+   "bbox": [
+    925,
+    2191,
+    1145,
+    2284
+   ],
+   "numbers": null,
+   "age": "4",
+   "n": 19
+  },
+  {
+   "text": "pigan",
+   "conf": 0.988,
+   "bbox": [
+    923,
+    2279,
+    1178,
+    2342
+   ],
+   "numbers": null,
+   "age": "1",
+   "n": 20
+  },
+  {
+   "text": "Gjördelmak",
+   "conf": 0.841,
+   "bbox": [
+    721,
+    2440,
+    1209,
+    2566
+   ],
+   "numbers": "Ann 660",
+   "age": "49",
+   "n": 21
+  },
+  {
+   "text": "Carl Lor: Mangeot",
+   "conf": 0.944,
+   "bbox": [
+    719,
+    2517,
+    1216,
+    2645
+   ],
+   "numbers": "Anno 660",
+   "age": "43",
+   "n": 22
+  },
+  {
+   "text": "Hust.",
+   "conf": 0.759,
+   "bbox": [
+    897,
+    2592,
+    1196,
+    2732
+   ],
+   "numbers": null,
+   "age": "23/4/25/25",
+   "n": 23
+  },
+  {
+   "text": "1: silfver",
+   "conf": 0.776,
+   "bbox": [
+    882,
+    2688,
+    1218,
+    2791
+   ],
+   "numbers": null,
+   "age": "4",
+   "n": 24
+  },
+  {
+   "text": "2 Dr 1 dr",
+   "conf": 0.802,
+   "bbox": [
+    883,
+    2767,
+    1183,
+    2893
+   ],
+   "numbers": null,
+   "age": "4/4",
+   "n": 25
+  },
+  {
+   "text": "Alle 661: Murdr. Lars Dalström",
+   "conf": 0.864,
+   "bbox": [
+    604,
+    2851,
+    1275,
+    3005
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 26
+  },
+  {
+   "text": "sos Seren No 1000",
+   "conf": 0.952,
+   "bbox": [
+    776,
+    2961,
+    1200,
+    3049
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 27
+  },
+  {
+   "text": "Hr 662 Skr: gef: H: Boman",
+   "conf": 0.884,
+   "bbox": [
+    566,
+    3025,
+    1239,
+    3176
+   ],
+   "numbers": null,
+   "age": "29/8/25",
+   "n": 28
+  },
+  {
+   "text": "finge No 1001",
+   "conf": 0.967,
+   "bbox": [
+    850,
+    3110,
+    1165,
+    3205
+   ],
+   "numbers": null,
+   "age": "76",
+   "n": 29
+  },
+  {
+   "text": "No 663 Do H: Zetterström",
+   "conf": 0.959,
+   "bbox": [
+    567,
+    3137,
+    1242,
+    3282
+   ],
+   "numbers": null,
+   "age": "27",
+   "n": 30
+  },
+  {
+   "text": "A:o 664. Do Jon. Hellerstedt",
+   "conf": 0.85,
+   "bbox": [
+    563,
+    3233,
+    1254,
+    3376
+   ],
+   "numbers": null,
+   "age": "96",
+   "n": 31
+  },
+  {
+   "text": "fram No 1002",
+   "conf": 0.838,
+   "bbox": [
+    809,
+    3356,
+    1115,
+    3403
+   ],
+   "numbers": "1 — 1/22",
+   "age": null,
+   "n": 32
+  }
+ ]
+}

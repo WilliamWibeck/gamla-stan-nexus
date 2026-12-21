@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0375_t2.jpg",
+ "width": 913,
+ "height": 958,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    5,
+    621,
+    53
+   ],
+   "text": "1: guldesi",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    13,
+    628,
+    123
+   ],
+   "text": "Cont:r bet: A: C:",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    89,
+    628,
+    182
+   ],
+   "text": "Kempe",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    142,
+    643,
+    217
+   ],
+   "text": "1: silfwer",
+   "conf": 0.681
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    174,
+    646,
+    301
+   ],
+   "text": "Madmn Mr. Clason",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    266,
+    647,
+    368
+   ],
+   "text": "37: dubl: fenstl",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    329,
+    578,
+    415
+   ],
+   "text": "4 en Kl. do",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    385,
+    639,
+    490
+   ],
+   "text": "3: Egenpage Hästar.",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    456,
+    626,
+    557
+   ],
+   "text": "1: mabets Häst.",
+   "conf": 0.768
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    521,
+    630,
+    605
+   ],
+   "text": "1: rum med sedan",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    566,
+    635,
+    655
+   ],
+   "text": "Tapeten och sidan",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    631,
+    501,
+    715
+   ],
+   "text": "muster.",
+   "conf": 0.763
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    674,
+    624,
+    766
+   ],
+   "text": "2: rum med sedan",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    740,
+    560,
+    810
+   ],
+   "text": "Maliter.",
+   "conf": 0.548
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    787,
+    624,
+    895
+   ],
+   "text": "2. Jungfr: An:",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    846,
+    620,
+    928
+   ],
+   "text": "Soph: Berg.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    894,
+    642,
+    953
+   ],
+   "text": "Cath: Albeck",
+   "conf": 0.996
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0107_t2.jpg",
+ "width": 847,
+ "height": 1199,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    14,
+    618,
+    131
+   ],
+   "text": "tråßdrengsHust.",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    90,
+    597,
+    203
+   ],
+   "text": "Karnarström",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    158,
+    526,
+    266
+   ],
+   "text": "man i fäldt.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    305,
+    602,
+    442
+   ],
+   "text": "Skomakaren",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    399,
+    598,
+    507
+   ],
+   "text": "Pehr Almqvist",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    464,
+    566,
+    558
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    523,
+    592,
+    626
+   ],
+   "text": "lijnstl",
+   "conf": 0.731
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    133,
+    588,
+    565,
+    721
+   ],
+   "text": "3: Gesäf: Sv:",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    635,
+    593,
+    748
+   ],
+   "text": "Starbeck",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    712,
+    596,
+    824
+   ],
+   "text": "Jon: Hedberg",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    766,
+    608,
+    851
+   ],
+   "text": "1. silf. uhr",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    812,
+    599,
+    923
+   ],
+   "text": "Sv: Wetterlöf",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    890,
+    589,
+    1032
+   ],
+   "text": "Gossen Joh:",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    940,
+    612,
+    1055
+   ],
+   "text": "Danielsson",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1028,
+    596,
+    1131
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1120,
+    559,
+    1194
+   ],
+   "text": "N: 270. til 272.",
+   "conf": 0.972
+  }
+ ]
+}

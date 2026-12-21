@@ -1,0 +1,166 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  2,
+  9,
+  15,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Rådman",
+    "head_name": "Abr: Dalgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "styrmann",
+      "name": "Ank.",
+      "count": 1,
+      "ages": [
+       98
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "C: Plath",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 14,
+   "answer": {
+    "head_title": "Sjöberg",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "2 rum med si¬den Meubl.",
+     "1: Häst."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 23,
+   "answer": {
+    "head_title": "Groshandln",
+    "head_name": "Joh: Er: Schön",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hallberg",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "J: T:",
+      "count": 1,
+      "ages": [
+       32,
+       4
+      ]
+     },
+     {
+      "role": "studerskan",
+      "name": "Bohm",
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1: guldehr",
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 27,
+   "answer": {
+    "head_title": "An: Lindberg",
+    "head_name": "An: Lindberg",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "Eqvipage",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "2 rum",
+     "si¬den Mintel.",
+     "1: Eqvipage höest"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  15,
+  24
+ ]
+}

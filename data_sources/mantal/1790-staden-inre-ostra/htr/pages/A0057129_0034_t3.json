@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0034_t3.jpg",
+ "width": 940,
+ "height": 1301,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    34,
+    666,
+    190
+   ],
+   "text": "Skrädd: Joh",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    152,
+    646,
+    234
+   ],
+   "text": "Lönqvist",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    216,
+    634,
+    301
+   ],
+   "text": "1: silfft uhr",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    248,
+    665,
+    328
+   ],
+   "text": "tjuf el:",
+   "conf": 0.769
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    296,
+    673,
+    387
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    341,
+    679,
+    462
+   ],
+   "text": "Foster Son Jan",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    427,
+    636,
+    540
+   ],
+   "text": "Glemsing",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    495,
+    446,
+    561
+   ],
+   "text": "2 g.",
+   "conf": 0.427
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    500,
+    663,
+    635
+   ],
+   "text": "Gos en Saml",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    583,
+    611,
+    686
+   ],
+   "text": "Imberg",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    661,
+    634,
+    757
+   ],
+   "text": "pigan",
+   "conf": 0.858
+  }
+ ]
+}

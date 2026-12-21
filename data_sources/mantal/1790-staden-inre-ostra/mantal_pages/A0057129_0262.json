@@ -1,0 +1,232 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  19,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 17,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Mats",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Madria",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Nora",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Hallberg",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Aspling",
+      "count": 1,
+      "ages": [
+       7,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ekeby",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jun Philjo",
+      "count": 1,
+      "ages": [
+       11,
+       16,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "wop",
+     "man skrift hos Lag",
+     "man Radaholm"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 25,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Joh: Bergqvist",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "silver",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "watch",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "rent",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "upsagt burskap.",
+     "årl: Hyra",
+     "Rdr 137: 10: 8.",
+     "10: dubl: fenst."
+    ],
+    "rent": "Rdr 137: 10: 8."
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "Landtmätare",
+    "head_name": "Jämtl Lara C:",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 38,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Jon: Fogelgren",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gust: Sund",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Grot",
+      "count": 1,
+      "ages": [
+       17
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Brandt",
+      "count": 1,
+      "ages": [
+       17
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf.",
+     "uhr",
+     "hust."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  19,
+  26,
+  30
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0223_t3.jpg",
+ "width": 905,
+ "height": 1284,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    60,
+    652,
+    143
+   ],
+   "text": "Corporalen vid",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    116,
+    668,
+    241
+   ],
+   "text": "Cossakerne Paul",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    186,
+    640,
+    280
+   ],
+   "text": "Edmarck",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    245,
+    649,
+    336
+   ],
+   "text": "1: Dr uhr",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    295,
+    661,
+    401
+   ],
+   "text": "warit Kjörtnärs",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    370,
+    564,
+    459
+   ],
+   "text": "Gesäll.",
+   "conf": 0.928
+  }
+ ]
+}

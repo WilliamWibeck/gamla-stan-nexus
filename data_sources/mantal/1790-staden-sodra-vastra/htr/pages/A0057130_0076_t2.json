@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0076_t2.jpg",
+ "width": 941,
+ "height": 971,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    20,
+    670,
+    127
+   ],
+   "text": "Klensmeden",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    97,
+    708,
+    196
+   ],
+   "text": "Joh: Wiesbeck",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    160,
+    675,
+    265
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    220,
+    673,
+    303
+   ],
+   "text": "Hust:",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    278,
+    669,
+    382
+   ],
+   "text": "dotr: Två dahlr",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    466,
+    661,
+    578
+   ],
+   "text": "Charta Sigill:",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    562,
+    657,
+    646
+   ],
+   "text": "Ombudsman",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    615,
+    657,
+    706
+   ],
+   "text": "Isac Tunberg",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    671,
+    676,
+    775
+   ],
+   "text": "Hust.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    728,
+    669,
+    819
+   ],
+   "text": "1. dlr inse",
+   "conf": 0.66
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    796,
+    687,
+    861
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    823,
+    678,
+    935
+   ],
+   "text": "håller Spilajer",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    898,
+    539,
+    968
+   ],
+   "text": "N: 87.",
+   "conf": 0.959
+  }
+ ]
+}

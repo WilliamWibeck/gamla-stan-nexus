@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0408_t1.jpg",
+ "width": 917,
+ "height": 1234,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    373,
+    662,
+    490
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    454,
+    605,
+    568
+   ],
+   "text": "Brandmästaren",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    549,
+    654,
+    677
+   ],
+   "text": "Olof Boholm idr Uh¬",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    536,
+    622,
+    649,
+    765
+   ],
+   "text": "3 Sr",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    715,
+    648,
+    867
+   ],
+   "text": "Slacktingen Sara",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    105,
+    866,
+    602,
+    1009
+   ],
+   "text": "1626 Lyckttändaren",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    970,
+    654,
+    1103
+   ],
+   "text": "Sam: Wahlgren dr 10",
+   "conf": 0.868
+  }
+ ]
+}

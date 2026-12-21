@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0089_t2.jpg",
+ "width": 899,
+ "height": 1136,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    32,
+    633,
+    180
+   ],
+   "text": "Pigarne Sara Gr.",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    125,
+    634,
+    202
+   ],
+   "text": "Wenander",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    185,
+    632,
+    267
+   ],
+   "text": "Ma Ringbom,",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    232,
+    637,
+    312
+   ],
+   "text": "Ullkam:n änka",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    284,
+    533,
+    360
+   ],
+   "text": "son",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    326,
+    630,
+    425
+   ],
+   "text": "i Madme Knaaks Sths.",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    473,
+    644,
+    588
+   ],
+   "text": "Ext: Cancellisten",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    550,
+    645,
+    641
+   ],
+   "text": "Ba Nyström",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    612,
+    639,
+    724
+   ],
+   "text": "i Com: Coll: Hust.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    673,
+    642,
+    771
+   ],
+   "text": "1. Sr 1 do §",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    747,
+    634,
+    847
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    834,
+    648,
+    976
+   ],
+   "text": "Aproshandl: Carl",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    917,
+    607,
+    1008
+   ],
+   "text": "Chr. Pauli",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    988,
+    639,
+    1083
+   ],
+   "text": "1. rum med gl. sedan",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1054,
+    522,
+    1120
+   ],
+   "text": "säng.",
+   "conf": 0.945
+  }
+ ]
+}

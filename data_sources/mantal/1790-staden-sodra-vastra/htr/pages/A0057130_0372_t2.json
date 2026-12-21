@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0372_t2.jpg",
+ "width": 1047,
+ "height": 1057,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    0,
+    619,
+    158
+   ],
+   "text": "Kutsken Joh:",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    119,
+    619,
+    215
+   ],
+   "text": "Wenberg",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    174,
+    615,
+    260
+   ],
+   "text": "1: So uhr",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    238,
+    580,
+    341
+   ],
+   "text": "dreng: Pet",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    374,
+    629,
+    507
+   ],
+   "text": "Skomaksgafs",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    465,
+    631,
+    561
+   ],
+   "text": "ank: Lov: Ja:",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    531,
+    573,
+    631
+   ],
+   "text": "britius",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    619,
+    645,
+    770
+   ],
+   "text": "Laquaij hust.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    732,
+    629,
+    821
+   ],
+   "text": "Denin¬",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    798,
+    636,
+    899
+   ],
+   "text": "1: Sr 1 dr",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    865,
+    640,
+    960
+   ],
+   "text": "man bärer vara hös",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    939,
+    635,
+    1024
+   ],
+   "text": "Gallandska ministern",
+   "conf": 0.856
+  }
+ ]
+}

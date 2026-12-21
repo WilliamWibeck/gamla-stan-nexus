@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0120_t3.jpg",
+ "width": 950,
+ "height": 959,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    4,
+    689,
+    82
+   ],
+   "text": "2 dotr",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    51,
+    672,
+    164
+   ],
+   "text": "beborsin husandel",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    131,
+    636,
+    239
+   ],
+   "text": "8 dubl: Junst.",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    193,
+    588,
+    302
+   ],
+   "text": "2 enk: do",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    265,
+    701,
+    368
+   ],
+   "text": "pigan",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    318,
+    687,
+    435
+   ],
+   "text": "årl: Hyra R: 16: 32",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    396,
+    673,
+    518
+   ],
+   "text": "So för förl:ne 16: 32",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    461,
+    666,
+    560
+   ],
+   "text": "rD: 33. 16",
+   "conf": 0.835
+  }
+ ]
+}

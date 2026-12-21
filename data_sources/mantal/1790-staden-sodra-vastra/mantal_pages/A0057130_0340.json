@@ -1,0 +1,117 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  4,
+  26,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 4,
+   "first": 4,
+   "last": 24,
+   "answer": {
+    "head_title": "BruksPatron",
+    "head_name": "Herm: af Petersens",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Kullberg",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Drengen Ad:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ryman",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "An: St: Ivitz",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Ma Sta",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "56: dubl: fenst.",
+     "24: enk. do"
+    ],
+    "rent": "Rsdr 1098: 16."
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Ext: Brander:",
+    "head_name": "Håkan Nystrand",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "7 öre"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 32,
+   "answer": {
+    "head_title": "Kongl.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  26,
+  32
+ ]
+}

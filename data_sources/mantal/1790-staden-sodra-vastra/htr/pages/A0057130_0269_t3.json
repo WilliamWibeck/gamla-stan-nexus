@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0269_t3.jpg",
+ "width": 897,
+ "height": 1040,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    4,
+    642,
+    126
+   ],
+   "text": "2 pigor",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    85,
+    648,
+    216
+   ],
+   "text": "Adjuncten Magist:",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    171,
+    601,
+    262
+   ],
+   "text": "Möller",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    236,
+    587,
+    326
+   ],
+   "text": "g: uhr",
+   "conf": 0.581
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    261,
+    569,
+    384
+   ],
+   "text": "24 dubbis fönster",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    346,
+    399,
+    445
+   ],
+   "text": "13 kala",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    423,
+    639,
+    543
+   ],
+   "text": "Tunason Ma¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    514,
+    649,
+    617
+   ],
+   "text": "nufactur Bod.",
+   "conf": 0.921
+  }
+ ]
+}

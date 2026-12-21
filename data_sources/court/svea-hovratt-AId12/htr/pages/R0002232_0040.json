@@ -1,0 +1,612 @@
+{
+ "image": "R0002232_0040.jpg",
+ "width": 3000,
+ "height": 2475,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    624,
+    120,
+    1061,
+    239
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    190,
+    1386,
+    307
+   ],
+   "text": "at ansökningen bestrida, Kongl.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    284,
+    1384,
+    408
+   ],
+   "text": "HofRätten pröfwar skäligt dertil",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    358,
+    1380,
+    483
+   ],
+   "text": "i så måtto bifalla at Copisten",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    453,
+    1372,
+    571
+   ],
+   "text": "Liljestråle tillåtes uti Fadrens",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    529,
+    1381,
+    646
+   ],
+   "text": "hus under tjenlig bevakning",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    625,
+    1412,
+    722
+   ],
+   "text": "tils widare wistas; Om werk¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    694,
+    1359,
+    821
+   ],
+   "text": "ställigheten hvaraf Kongl.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    789,
+    1396,
+    907
+   ],
+   "text": "Majots Befallnings hafwan¬",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    871,
+    1404,
+    990
+   ],
+   "text": "de här i Stockholm skulle an¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    947,
+    1374,
+    1068
+   ],
+   "text": "modas genom Utdrag af",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1034,
+    1336,
+    1174
+   ],
+   "text": "protocollet, som i följande",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1130,
+    1354,
+    1286
+   ],
+   "text": "Form kommo at expedieras:",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1225,
+    1395,
+    1378
+   ],
+   "text": "S: D: Uplästes en af Herr Justitia",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1339,
+    1370,
+    1465
+   ],
+   "text": "Canzleren och Riddaren af Kong.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1439,
+    1369,
+    1541
+   ],
+   "text": "Majsts Nordstjerne orden Wäl¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1515,
+    1355,
+    1655
+   ],
+   "text": "borne Joachim Wilhelm Lilje¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1619,
+    1362,
+    1737
+   ],
+   "text": "stråle ingifwen skrift, ther¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1708,
+    1369,
+    1833
+   ],
+   "text": "uti anföres, at som Herr",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1787,
+    1377,
+    1913
+   ],
+   "text": "Justitiæ Canzlerens Son, Copisten",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1886,
+    1402,
+    1991
+   ],
+   "text": "uti Kongl. Majsts Cancellie Wäl¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1975,
+    1401,
+    2083
+   ],
+   "text": "borne Ingemund Liljestråle, hwil¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    2060,
+    1371,
+    2177
+   ],
+   "text": "ken, wid undersökningen om",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    2142,
+    1358,
+    2236
+   ],
+   "text": "det här förewarande högmål",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2008,
+    100,
+    2409,
+    229
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    173,
+    2672,
+    310
+   ],
+   "text": "warit så olycklig, at bland flere",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    285,
+    2700,
+    395
+   ],
+   "text": "blifwa i häckte inmant, al¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    366,
+    2707,
+    474
+   ],
+   "text": "deles ingen delagtighet eller min¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    434,
+    2718,
+    557
+   ],
+   "text": "sta handläggning uti den förskräcke¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    519,
+    2614,
+    633
+   ],
+   "text": "liga ogerningen skall haft;",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    594,
+    2695,
+    700
+   ],
+   "text": "och han tillika fallit i sjukdom,",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    660,
+    2654,
+    785
+   ],
+   "text": "den han sig ådragit genom",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    737,
+    2692,
+    884
+   ],
+   "text": "förkylning på en hastig resa,",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    818,
+    2659,
+    938
+   ],
+   "text": "för at dess skyndesammare",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    901,
+    2701,
+    1030
+   ],
+   "text": "sig inställa då han blef kallad;",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    969,
+    2681,
+    1108
+   ],
+   "text": "Kgl. HofRätten altså ville tillåta,",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1067,
+    2708,
+    1179
+   ],
+   "text": "det Copisten Liljestråle kunde warda,",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1152,
+    2677,
+    1278
+   ],
+   "text": "emot Herr Justitiæ Canzlerens i alt",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1215,
+    2685,
+    1362
+   ],
+   "text": "lagligt afseende fulla bor¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1308,
+    2683,
+    1437
+   ],
+   "text": "gen, utur häcktet endtledigad",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1379,
+    2650,
+    1529
+   ],
+   "text": "och få vistas uti Herr Justitiæ",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1461,
+    2668,
+    1590
+   ],
+   "text": "Cancellerens hus hwarest Herr",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1561,
+    2648,
+    1682
+   ],
+   "text": "Justitiæ Canzleren om sonens",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1630,
+    2685,
+    1770
+   ],
+   "text": "hälsas wård och återställande",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1707,
+    2685,
+    1844
+   ],
+   "text": "kunde besörja; Hvilket uti ar¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1816,
+    2692,
+    1930
+   ],
+   "text": "resten icke nog låto sig gjöra",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1896,
+    2657,
+    2029
+   ],
+   "text": "Hwarjemte företeddes pro¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1970,
+    2677,
+    2066
+   ],
+   "text": "vincial Medici Doctor Carl Wert¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    2058,
+    2662,
+    2158
+   ],
+   "text": "Müllers den 14de i denne må",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    2133,
+    2661,
+    2226
+   ],
+   "text": "nad, på Embetes Ed meddelte",
+   "conf": 0.982
+  }
+ ]
+}

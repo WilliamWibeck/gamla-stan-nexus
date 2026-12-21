@@ -1,0 +1,163 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  8,
+  15
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "SkeppsClareraren",
+    "head_name": "Sv: Wernander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       22,
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 14,
+   "answer": {
+    "head_title": "Öfwer Inspector",
+    "head_name": "vid S: Tulli Norden",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gulduhr",
+     "grum med si¬den mentel:",
+     "komma utjenn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 28,
+   "answer": {
+    "head_title": "Hofvet",
+    "head_name": "Carl Boman",
+    "head_sex": "m",
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Adolph: Kämn",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Skrifn i Kamr",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "revisuri",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Juf. uhr",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Madell Gr: Wad",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "strand",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1: guldusen",
+     "1: Juf. uhr",
+     "äger person af Carl",
+     "De Geér enl: Attest"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "Evart: Wagen",
+    "head_name": "Östrin Victuani",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  15,
+  30
+ ]
+}

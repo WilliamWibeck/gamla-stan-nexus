@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0322_t2.jpg",
+ "width": 907,
+ "height": 985,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    21,
+    620,
+    104
+   ],
+   "text": "Cancellisten i",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    70,
+    639,
+    167
+   ],
+   "text": "Am: Coll: Axel",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    134,
+    563,
+    215
+   ],
+   "text": "Conteur",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    180,
+    637,
+    263
+   ],
+   "text": "1: Sr ehr",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    236,
+    600,
+    328
+   ],
+   "text": "Supenargeuren",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    273,
+    648,
+    379
+   ],
+   "text": "Afstaten vid",
+   "conf": 0.652
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    349,
+    652,
+    459
+   ],
+   "text": "Öst Ind: Comp.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    409,
+    671,
+    493
+   ],
+   "text": "P: Schenling",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    463,
+    572,
+    551
+   ],
+   "text": "1: gd ust",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    521,
+    679,
+    647
+   ],
+   "text": "dräng. Hans Thorin",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    649,
+    673,
+    779
+   ],
+   "text": "Do G: Palm",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    749,
+    635,
+    832
+   ],
+   "text": "1: gd: use",
+   "conf": 0.808
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    798,
+    659,
+    891
+   ],
+   "text": "dreng: Joh: Holm",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    853,
+    623,
+    942
+   ],
+   "text": "gren",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    905,
+    645,
+    978
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.882
+  }
+ ]
+}

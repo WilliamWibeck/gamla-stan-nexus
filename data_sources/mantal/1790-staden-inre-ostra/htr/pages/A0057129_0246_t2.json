@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0246_t2.jpg",
+ "width": 980,
+ "height": 1029,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    6,
+    593,
+    26
+   ],
+   "text": "Petter Protocoller propria",
+   "conf": 0.431
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    5,
+    632,
+    104
+   ],
+   "text": "Strumpträfwer",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    74,
+    582,
+    193
+   ],
+   "text": "Gesul: Joh:",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    118,
+    647,
+    245
+   ],
+   "text": "Refelmacker",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    219,
+    658,
+    346
+   ],
+   "text": "hos Wallen No 1014",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    337,
+    605,
+    467
+   ],
+   "text": "Do Bengt",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    443,
+    630,
+    535
+   ],
+   "text": "Norman",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    523,
+    637,
+    638
+   ],
+   "text": "Att est No 1015.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    644,
+    614,
+    747
+   ],
+   "text": "Tobs Handt.",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    709,
+    658,
+    815
+   ],
+   "text": "Bitpienten Et¬",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    787,
+    571,
+    865
+   ],
+   "text": "Berssell",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    845,
+    638,
+    941
+   ],
+   "text": "hos Brandberg &",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    908,
+    635,
+    998
+   ],
+   "text": "Paulin No 1016.",
+   "conf": 0.994
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  3,
+  10,
+  13,
+  16,
+  18,
+  20,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Chros Handlr",
+    "head_name": "J: de Ron",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27,
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. gd uhr",
+     "1: g. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Bokhål",
+    "head_name": "And Lindström",
+    "head_sex": null,
+    "head_age": 34,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "Cont:",
+    "head_name": "L. H: Wretman",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldust",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "guldust",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "guldust"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 17,
+   "answer": {
+    "head_title": "Fr:",
+    "head_name": "Winberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: do åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": "J. L: Wendt",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "M:",
+    "head_name": "Grahn",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 30,
+   "answer": {
+    "head_title": "Assistents änkan",
+    "head_name": "C: Forssberg",
+    "head_sex": null,
+    "head_age": 53,
+    "widow": true,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Boström",
+      "count": 1,
+      "ages": [
+       31,
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       3,
+       4
+      ]
+     },
+     {
+      "role": "rum",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       29,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "gd uhr",
+     "Häst",
+     "menbler"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  13,
+  16,
+  18,
+  20,
+  23
+ ]
+}

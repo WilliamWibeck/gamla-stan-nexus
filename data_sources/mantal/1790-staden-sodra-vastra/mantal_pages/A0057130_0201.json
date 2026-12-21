@@ -1,0 +1,120 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  2,
+  13,
+  18,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Städerskan",
+    "head_name": "Lisa Ulr. Wallema",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lina Zetterberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lagander",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 do",
+     "lefver grund mån",
+     "tjenstf. An: Lov:",
+     "Stads Pådrif"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Joh: Lundgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Gardes Sergeantz",
+    "head_name": "Hust. C: F: Stolpe",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "man i finland.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Stads Handtln",
+    "head_name": "And: Algren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  18,
+  22
+ ]
+}

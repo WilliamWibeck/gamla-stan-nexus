@@ -1,0 +1,201 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  12,
+  13,
+  18,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 11,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Benjamin Wedenberg",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "pinspaks uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "bodgossen",
+      "name": "han",
+      "count": 1,
+      "ages": [
+       1,
+       4
+      ]
+     },
+     {
+      "role": "hindr. wässman",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr",
+     "1: pinspaks uhr",
+     "3 drs",
+     "2 pigor"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "Skomak. Mr",
+    "head_name": "Am Granstedt",
+    "head_sex": "f",
+    "head_age": 6,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": "An: Ma",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Kjöllström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Tornander.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Medicine Canditus",
+    "head_name": "Joh: N. Brandt",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [
+     "silf: use"
+    ],
+    "rent": "SS 496"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 31,
+   "answer": {
+    "head_title": "Badare",
+    "head_name": "Änkl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma Lisa Geisler",
+      "count": 1,
+      "ages": [
+       58
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1/2 års do 8: 16",
+     "143: 42. 8",
+     "13 dubl: fenstl",
+     "5: rsk. do",
+     "1: mindre do"
+    ],
+    "rent": "135: 26: 8"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  12,
+  18,
+  23
+ ]
+}

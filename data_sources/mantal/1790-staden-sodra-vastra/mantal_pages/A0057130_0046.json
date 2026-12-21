@@ -1,0 +1,175 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  5,
+  13,
+  16,
+  23,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Kryddkrämare",
+    "head_name": "Pehr Alström",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: guldehr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 11,
+   "answer": {
+    "head_title": "Borgesmästar",
+    "head_name": "Ol: Kihlblad",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust. Griberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Enberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Jan Ersson",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "Bco Casseuren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Abr: Kolmodin",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 22,
+   "answer": {
+    "head_title": "Ext: Ord: Kammar",
+    "head_name": "C: A: Kolmodin",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Do Do Ns Kolmodin",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "Do Do Ns Kolmodin"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "Ext:",
+    "head_name": "Olof Sundström",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       36
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Apothecaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "25: dubl: fenstl",
+     "10: mkl do"
+    ],
+    "rent": "Riksdalr 444: 21: 4."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  13,
+  16,
+  23,
+  26
+ ]
+}

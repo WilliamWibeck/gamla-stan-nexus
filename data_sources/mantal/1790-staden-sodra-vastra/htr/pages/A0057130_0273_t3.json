@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0273_t3.jpg",
+ "width": 892,
+ "height": 1339,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1,
+    498,
+    77
+   ],
+   "text": "N: 629.",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    25,
+    664,
+    194
+   ],
+   "text": "Gros Handl: Hust.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    145,
+    692,
+    247
+   ],
+   "text": "Engströms F",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    204,
+    459,
+    276
+   ],
+   "text": "och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    227,
+    682,
+    351
+   ],
+   "text": "Rådman Reimers",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    306,
+    475,
+    410
+   ],
+   "text": "hus",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    367,
+    630,
+    458
+   ],
+   "text": "årl: hyra",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    440,
+    551,
+    561
+   ],
+   "text": "Rßr 65",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    515,
+    639,
+    633
+   ],
+   "text": "9: dubl: fenstl:",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    590,
+    613,
+    688
+   ],
+   "text": "3: enkla do",
+   "conf": 0.945
+  }
+ ]
+}

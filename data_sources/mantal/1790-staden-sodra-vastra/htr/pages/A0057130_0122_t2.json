@@ -1,0 +1,252 @@
+{
+ "image": "A0057130_0122_t2.jpg",
+ "width": 1017,
+ "height": 1159,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    2,
+    512,
+    68
+   ],
+   "text": "N: 260.",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    44,
+    643,
+    165
+   ],
+   "text": "BruksPatron",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    129,
+    638,
+    236
+   ],
+   "text": "och Groshandl.",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    185,
+    616,
+    299
+   ],
+   "text": "änkan G: C:",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    246,
+    606,
+    321
+   ],
+   "text": "Falck",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    302,
+    620,
+    382
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    356,
+    631,
+    439
+   ],
+   "text": "1250: Skatts Smide.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    413,
+    629,
+    507
+   ],
+   "text": "upsagt Burskap.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    466,
+    633,
+    561
+   ],
+   "text": "den Carl, Studiosus",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    528,
+    614,
+    598
+   ],
+   "text": "1: gd uhr:",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    578,
+    627,
+    660
+   ],
+   "text": "Jan P: Ol:, Committ",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    626,
+    615,
+    691
+   ],
+   "text": "1. gd uhr.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    676,
+    619,
+    761
+   ],
+   "text": "Artill: Balaill",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    725,
+    619,
+    836
+   ],
+   "text": "Predikn Lars",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    787,
+    599,
+    867
+   ],
+   "text": "Rebren",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    834,
+    633,
+    921
+   ],
+   "text": "1: gd uti",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    900,
+    628,
+    975
+   ],
+   "text": "årl. Hyra",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    951,
+    573,
+    1056
+   ],
+   "text": "RDr 200",
+   "conf": 0.732
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    1011,
+    637,
+    1135
+   ],
+   "text": "29 dubl: fenst.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    1091,
+    609,
+    1153
+   ],
+   "text": "20: enkla do",
+   "conf": 0.915
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0250_t2.jpg",
+ "width": 896,
+ "height": 1185,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    28,
+    676,
+    160
+   ],
+   "text": "Capit: Apelqvists",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    122,
+    675,
+    228
+   ],
+   "text": "Manuf: Bod",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    246,
+    670,
+    376
+   ],
+   "text": "Snickare Ann",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    335,
+    648,
+    436
+   ],
+   "text": "betets försälg¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    396,
+    640,
+    490
+   ],
+   "text": "nings Bod.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    590,
+    537,
+    669
+   ],
+   "text": "N: 588. til 592.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    642,
+    649,
+    761
+   ],
+   "text": "gor Assessoren Joh:",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    725,
+    672,
+    829
+   ],
+   "text": "Ahrlanders",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    793,
+    502,
+    903
+   ],
+   "text": "Hus.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    854,
+    672,
+    942
+   ],
+   "text": "gårl: Hyra",
+   "conf": 0.745
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    916,
+    640,
+    1017
+   ],
+   "text": "Mdr 463. 16.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    986,
+    429,
+    1058
+   ],
+   "text": "man At sjelf",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    1009,
+    669,
+    1146
+   ],
+   "text": "29: dubl: fenstl",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    1084,
+    641,
+    1183
+   ],
+   "text": "8: ankla do",
+   "conf": 0.924
+  }
+ ]
+}

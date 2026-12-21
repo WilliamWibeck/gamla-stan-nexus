@@ -1,0 +1,444 @@
+{
+ "image": "R0002232_0405.jpg",
+ "width": 3000,
+ "height": 2402,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2652,
+    41,
+    2937,
+    148
+   ],
+   "text": "Genomsatt",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1798,
+    107,
+    2506,
+    246
+   ],
+   "text": "År 1792 Den 8 Maji",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    210,
+    2686,
+    292
+   ],
+   "text": "Närwarande: Hans Excellence Herr",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    282,
+    2694,
+    381
+   ],
+   "text": "RiksDrotset, Presidenten, Academie",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    354,
+    2702,
+    433
+   ],
+   "text": "Cancelleren, Riddaren och Commenden¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    418,
+    2672,
+    516
+   ],
+   "text": "ren af Kong. Majts Orden Högwäl¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    478,
+    2666,
+    579
+   ],
+   "text": "borne Grefve Carl Axel Wadetmeister",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    543,
+    2687,
+    644
+   ],
+   "text": "Herr Vice Presidenten Adam Fredenstur",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    624,
+    1736,
+    670
+   ],
+   "text": "na",
+   "conf": 0.882
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    639,
+    2629,
+    740
+   ],
+   "text": "Herrar HofRättsRåder och Assessorer",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1803,
+    706,
+    2669,
+    805
+   ],
+   "text": "Baron Fredric Cronstedt Riddare",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1826,
+    771,
+    2704,
+    878
+   ],
+   "text": "af Kongl. Majts nordstjärne Orden",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1827,
+    827,
+    2146,
+    899
+   ],
+   "text": "Nils Zellen¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1833,
+    879,
+    2291,
+    948
+   ],
+   "text": "Carl Joh: Norell",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1834,
+    941,
+    2512,
+    1021
+   ],
+   "text": "Isaac Joh: Hellmansson",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1836,
+    997,
+    2613,
+    1094
+   ],
+   "text": "Joh: Ludv: von Ehrenheim",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1836,
+    1051,
+    2396,
+    1134
+   ],
+   "text": "Magn: Pet: Rosbeck",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1825,
+    1114,
+    2215,
+    1205
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1834,
+    1174,
+    2382,
+    1257
+   ],
+   "text": "Joh: Carl Hillman",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1844,
+    1238,
+    2232,
+    1308
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1829,
+    1292,
+    2366,
+    1377
+   ],
+   "text": "Joh: Wilh: Herlin",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1329,
+    2587,
+    1446
+   ],
+   "text": "Herr Lägman Tör: Schroderheim",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1857,
+    1402,
+    2384,
+    1477
+   ],
+   "text": "Carl Pet: Sebenius",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1858,
+    1468,
+    2419,
+    1536
+   ],
+   "text": "Eric Magn: Lönnrot.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1849,
+    1526,
+    2423,
+    1621
+   ],
+   "text": "Carl Gustaf Gråstéen",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1845,
+    1583,
+    2404,
+    1665
+   ],
+   "text": "Joh: Ad: Widman",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1857,
+    1661,
+    2576,
+    1741
+   ],
+   "text": "Carl Gustaf Lindbom och",
+   "conf": 1.0
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1849,
+    1713,
+    2168,
+    1791
+   ],
+   "text": "Eric Lewin.",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1753,
+    2680,
+    1871
+   ],
+   "text": "Herr RevisionsSecreteraren, General",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1833,
+    2684,
+    1938
+   ],
+   "text": "Auditeuren, Lagmannen och Leda¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1897,
+    2677,
+    1998
+   ],
+   "text": "möten i Konungens Högsta Dom¬",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1963,
+    2675,
+    2065
+   ],
+   "text": "stol samt Riddaren af Lästbom war",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    2017,
+    2038,
+    2092
+   ],
+   "text": "och tilstädes.",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    2047,
+    2651,
+    2167
+   ],
+   "text": "S: D: Justerades Protocollet för den",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2497,
+    2139,
+    2628,
+    2205
+   ],
+   "text": "30de",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2736,
+    148,
+    2920,
+    242
+   ],
+   "text": "Hald,",
+   "conf": 0.776
+  }
+ ]
+}

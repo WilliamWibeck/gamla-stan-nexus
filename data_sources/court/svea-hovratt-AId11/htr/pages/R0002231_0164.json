@@ -1,0 +1,636 @@
+{
+ "image": "R0002231_0164.jpg",
+ "width": 3000,
+ "height": 2435,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    527,
+    65,
+    1039,
+    188
+   ],
+   "text": "Den 26. Martii.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    203,
+    1363,
+    292
+   ],
+   "text": "är wordet hotadt, ej kunnat be¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    268,
+    1382,
+    378
+   ],
+   "text": "wekas anläggningens samman¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    352,
+    1342,
+    452
+   ],
+   "text": "hang och medbrottslige up¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    426,
+    1376,
+    534
+   ],
+   "text": "täcka. När, hwad i så måtto",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    517,
+    1334,
+    623
+   ],
+   "text": "Baron Bjelke om sin egen",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    604,
+    1400,
+    704
+   ],
+   "text": "brottslighet någre timar före",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    679,
+    1367,
+    807
+   ],
+   "text": "sit wissa föresedde lifsslut er¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    784,
+    1342,
+    877
+   ],
+   "text": "känt, wore och därjemte",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    860,
+    1361,
+    974
+   ],
+   "text": "af Betjenten Lundqvists samt Pigan",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    954,
+    1377,
+    1053
+   ],
+   "text": "Susanna Almgrens edelige intygan¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1034,
+    1317,
+    1120
+   ],
+   "text": "den om Baron Bjelkes iniss¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1113,
+    1359,
+    1230
+   ],
+   "text": "tänksamma upförande natten",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1195,
+    1353,
+    1300
+   ],
+   "text": "enär Konungens afdagata¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1294,
+    1344,
+    1409
+   ],
+   "text": "gande stämplades i wisse",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1363,
+    1371,
+    1486
+   ],
+   "text": "afseenden styrkt, hwaremot",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1476,
+    1341,
+    1563
+   ],
+   "text": "å andra sidan ej anledning",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1540,
+    1346,
+    1667
+   ],
+   "text": "sig företer, som skulle Baron",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1625,
+    1355,
+    1742
+   ],
+   "text": "Bjelke af annor orsak lifvet",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1714,
+    1351,
+    1841
+   ],
+   "text": "sig afhändt. Vid hwilka om¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1781,
+    1390,
+    1907
+   ],
+   "text": "ständigheter, och då blotta kun¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1868,
+    1372,
+    1999
+   ],
+   "text": "skapen om sådane afskyvär¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1947,
+    1344,
+    2060
+   ],
+   "text": "de brott, hwilka icke afvärjas,",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    2030,
+    1327,
+    2174
+   ],
+   "text": "som för denna ransakning",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    2099,
+    1328,
+    2239
+   ],
+   "text": "utgiöra ämnet, är uti 4. Cap: 3. SS:",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1079,
+    2191,
+    1305,
+    2304
+   ],
+   "text": "Missg.",
+   "conf": 0.92
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1947,
+    37,
+    2414,
+    161
+   ],
+   "text": "Den 26. Martii.",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    157,
+    2712,
+    289
+   ],
+   "text": "Missg. Bln med det swåraste straff",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    246,
+    2684,
+    354
+   ],
+   "text": "belagd, fann Assessoren at det i 13 Cap: 1. §.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    333,
+    2684,
+    428
+   ],
+   "text": "Missg. Bln stadgade förfarande med",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    395,
+    2678,
+    513
+   ],
+   "text": "en förutan brott befunnen sjelf¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    482,
+    2684,
+    587
+   ],
+   "text": "spilling icke til Thure Stenssons för¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    564,
+    2659,
+    667
+   ],
+   "text": "hållande wore swarande, utan",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    634,
+    2673,
+    760
+   ],
+   "text": "förenade sig med Assessoren Lind¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    722,
+    2671,
+    819
+   ],
+   "text": "bom däruti, at det förra alter¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    798,
+    2693,
+    921
+   ],
+   "text": "nativet af 2. Cap: 1. §: Straff-Balken",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    891,
+    2679,
+    991
+   ],
+   "text": "borde wid Thure Stenssons kropps",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    970,
+    2672,
+    1086
+   ],
+   "text": "utförande widtagas. I det öfriga",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    1032,
+    2703,
+    1183
+   ],
+   "text": "förklarade Assessoren sig ense med",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1122,
+    2581,
+    1254
+   ],
+   "text": "Assessorerne Levin och Lindbom.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1245,
+    2618,
+    1358
+   ],
+   "text": "Assessoren Gråstéen instämde",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    1335,
+    2622,
+    1437
+   ],
+   "text": "med Assessorerne Lindbom och",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1424,
+    1926,
+    1507
+   ],
+   "text": "Widman.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1492,
+    2678,
+    1629
+   ],
+   "text": "Assessoren Lönnrot yttrade sig med",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1588,
+    2668,
+    1714
+   ],
+   "text": "egne ord: Det wore farligt för¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1696,
+    2669,
+    1804
+   ],
+   "text": "samhållet, om missdådare hade",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1775,
+    2724,
+    1898
+   ],
+   "text": "tilfälle genom konster och hwarje¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1861,
+    2691,
+    1976
+   ],
+   "text": "handa medelförekomma lagens wer¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1935,
+    2676,
+    2046
+   ],
+   "text": "kan til brotts och brottsligas up¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    2035,
+    2640,
+    2133
+   ],
+   "text": "täckande. Det kan därföre ej",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    2120,
+    2666,
+    2224
+   ],
+   "text": "annat än wara emot lagen",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2805,
+    46,
+    2868,
+    104
+   ],
+   "text": "14.",
+   "conf": 0.967
+  }
+ ]
+}

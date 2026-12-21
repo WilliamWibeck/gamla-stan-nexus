@@ -1,0 +1,161 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  14,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 13,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Mengel",
+      "count": 1,
+      "ages": [
+       68
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Mengel",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "Mengel",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "servant",
+      "name": "Gustav",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "dr kr",
+     "Hust.",
+     "Billand",
+     "Fru Bengtes",
+     "priviln."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 20,
+   "answer": {
+    "head_title": "C Hof Stalldreng",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Tegenborg",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 32,
+   "answer": {
+    "head_title": "Professoren",
+    "head_name": "Mål. Academ: L: Pasch.",
+    "head_sex": null,
+    "head_age": 56,
+    "widow": false,
+    "people": [
+     {
+      "role": "systren",
+      "name": "Ulr: Fr. Pasch",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Lars Westman",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Hedr. Lova",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1 gd åhr",
+     "1: gs uhr",
+     "do"
+    ],
+    "rent": "1 gd åhr"
+   }
+  }
+ ],
+ "heads": [
+  14,
+  22
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  5,
+  10,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "vart: Marsyäs",
+     "N: 777 den",
+     "Linkräm: No"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 9,
+   "answer": {
+    "head_title": "Hultman",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       29,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       4,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Badgebar C: G:",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "1 silf.",
+     "ljust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 22,
+   "answer": {
+    "head_title": "Flidholm",
+    "head_name": "Pet: Dalberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Bodbetjent",
+      "name": "Ms",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "Joh. Berg",
+      "name": "Joh. Berg",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       26,
+       30
+      ]
+     },
+     {
+      "role": "fenst",
+      "name": null,
+      "count": 9,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "enkla",
+      "name": null,
+      "count": 5,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "do",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. silf: uhr",
+     "9: dubl: fenstl:",
+     "5: enk: do",
+     "2 mindre do",
+     "årl. Hyra Rs: 130.",
+     "men bete sjelfstän",
+     "en elr 175 Rs: bod¬",
+     "hyra."
+    ],
+    "rent": "130"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 32,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "An. Noxberg",
+    "head_sex": "f",
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Linkräm Jon Hasselgren",
+      "count": 1,
+      "ages": [
+       2,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Borgeson Dan",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hindr. Wargenten",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Cath: Coprea",
+      "count": 1,
+      "ages": [
+       53
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  5,
+  10,
+  23
+ ]
+}

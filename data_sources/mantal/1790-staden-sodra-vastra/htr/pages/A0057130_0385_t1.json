@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0385_t1.jpg",
+ "width": 912,
+ "height": 1118,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    418,
+    666,
+    508
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    461,
+    504,
+    534
+   ],
+   "text": "N: 856 til 861.",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    86,
+    521,
+    661,
+    659
+   ],
+   "text": "61. 1376 Ryntstofferare",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    575,
+    651,
+    684
+   ],
+   "text": "Änk. Ma Cath.",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    642,
+    612,
+    734
+   ],
+   "text": "Dellvik.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    705,
+    598,
+    780
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    742,
+    637,
+    860
+   ],
+   "text": "årle hyra.",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    812,
+    604,
+    914
+   ],
+   "text": "Rßr 406:32.",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    869,
+    648,
+    981
+   ],
+   "text": "18 dubl: fenst.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    936,
+    605,
+    1045
+   ],
+   "text": "18: enklado",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    1001,
+    647,
+    1105
+   ],
+   "text": "1: ännu med seda¬",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    1068,
+    558,
+    1116
+   ],
+   "text": "Malla",
+   "conf": 0.471
+  }
+ ]
+}

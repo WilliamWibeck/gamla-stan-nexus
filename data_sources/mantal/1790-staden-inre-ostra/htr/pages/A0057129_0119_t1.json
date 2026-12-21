@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0119_t1.jpg",
+ "width": 876,
+ "height": 876,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    359,
+    627,
+    448
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    408,
+    611,
+    545
+   ],
+   "text": "Hof Laquagen",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    490,
+    645,
+    590
+   ],
+   "text": "And: Behvil",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    563,
+    577,
+    651
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    612,
+    643,
+    723
+   ],
+   "text": "tjust.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    674,
+    581,
+    774
+   ],
+   "text": "3 dotr",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    772,
+    622,
+    872
+   ],
+   "text": "2 pigor T",
+   "conf": 0.806
+  }
+ ]
+}

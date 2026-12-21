@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0290_t1.jpg",
+ "width": 870,
+ "height": 1029,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    375,
+    620,
+    463
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    441,
+    587,
+    558
+   ],
+   "text": "Ledamöten i",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    528,
+    601,
+    642
+   ],
+   "text": "Högsta Rätten",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    106,
+    597,
+    595,
+    691
+   ],
+   "text": "Lagman och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    122,
+    662,
+    595,
+    762
+   ],
+   "text": "Borgmästaren i",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    720,
+    607,
+    843
+   ],
+   "text": "Åbo, Carl Ullnér",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    788,
+    593,
+    873
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    842,
+    604,
+    934
+   ],
+   "text": "Son, Hindric, An¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    906,
+    571,
+    989
+   ],
+   "text": "scultant i Åbo",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    960,
+    581,
+    1027
+   ],
+   "text": "HofRätt",
+   "conf": 0.855
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0060_t3.jpg",
+ "width": 930,
+ "height": 1165,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    37,
+    665,
+    150
+   ],
+   "text": "Skrädd: Joh: F",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    129,
+    645,
+    212
+   ],
+   "text": "Wahlbom",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    181,
+    625,
+    255
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    227,
+    651,
+    316
+   ],
+   "text": "Hust.",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    274,
+    645,
+    390
+   ],
+   "text": "foster det",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    330,
+    650,
+    444
+   ],
+   "text": "Lönedreng. And:",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    418,
+    657,
+    496
+   ],
+   "text": "Pet: Stenberg",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    476,
+    627,
+    591
+   ],
+   "text": "Goßen Nils",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    536,
+    633,
+    627
+   ],
+   "text": "Åman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    609,
+    647,
+    676
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  }
+ ]
+}

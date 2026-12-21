@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0047_t2.jpg",
+ "width": 889,
+ "height": 980,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    37,
+    672,
+    182
+   ],
+   "text": "HandelsBokhål.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    125,
+    648,
+    232
+   ],
+   "text": "P: O: Hagström",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    188,
+    650,
+    309
+   ],
+   "text": "skrift hos Dalmon",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    56,
+    418,
+    674,
+    575
+   ],
+   "text": "Qvart: Echo¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    545,
+    565,
+    615
+   ],
+   "text": "N: 10.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    592,
+    650,
+    702
+   ],
+   "text": "Byggmästar:",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    47,
+    618,
+    183,
+    750
+   ],
+   "text": "39 162",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    671,
+    660,
+    787
+   ],
+   "text": "Dieder. Battrand",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    727,
+    640,
+    820
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    793,
+    655,
+    884
+   ],
+   "text": "hust.",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    849,
+    655,
+    931
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    890,
+    660,
+    978
+   ],
+   "text": "1 rum und sidan",
+   "conf": 0.9
+  }
+ ]
+}

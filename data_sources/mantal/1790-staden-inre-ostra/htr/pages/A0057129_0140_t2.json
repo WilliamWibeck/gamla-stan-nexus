@@ -1,0 +1,252 @@
+{
+ "image": "A0057129_0140_t2.jpg",
+ "width": 926,
+ "height": 1222,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    1,
+    660,
+    107
+   ],
+   "text": "2 pigor",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    115,
+    656,
+    237
+   ],
+   "text": "Hof Birckman",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    193,
+    646,
+    294
+   ],
+   "text": "och Mästaren",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    247,
+    616,
+    332
+   ],
+   "text": "i ämbetet L:",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    287,
+    656,
+    379
+   ],
+   "text": "Hallmén",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    347,
+    661,
+    440
+   ],
+   "text": "1: sist. uhr",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    407,
+    654,
+    509
+   ],
+   "text": "Hust.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    464,
+    641,
+    565
+   ],
+   "text": "3 do 1/4",
+   "conf": 0.577
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    520,
+    644,
+    634
+   ],
+   "text": "Slagtingen Lov:",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    598,
+    608,
+    675
+   ],
+   "text": "Weser¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    630,
+    609,
+    737
+   ],
+   "text": "3: Cynsul: Birger",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    702,
+    649,
+    772
+   ],
+   "text": "Wälander",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    754,
+    654,
+    840
+   ],
+   "text": "hans Mandin",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    804,
+    663,
+    876
+   ],
+   "text": "Pehr Hasselgren",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    847,
+    659,
+    937
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    904,
+    633,
+    1025
+   ],
+   "text": "3 Gosar Jan Er.",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    978,
+    627,
+    1036
+   ],
+   "text": "Norman",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    1022,
+    655,
+    1108
+   ],
+   "text": "Chr: Hasselqvist",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    1082,
+    646,
+    1170
+   ],
+   "text": "Math: Dalgren",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    1148,
+    643,
+    1220
+   ],
+   "text": "pigan",
+   "conf": 0.938
+  }
+ ]
+}

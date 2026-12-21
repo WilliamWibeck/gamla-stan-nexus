@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0366_t2.jpg",
+ "width": 926,
+ "height": 961,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1,
+    571,
+    21
+   ],
+   "text": "Stockholms",
+   "conf": 0.648
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    1,
+    658,
+    125
+   ],
+   "text": "4: Gesäller Pet.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    53,
+    618,
+    131
+   ],
+   "text": "Berg",
+   "conf": 0.77
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    107,
+    658,
+    182
+   ],
+   "text": "1: silfverse",
+   "conf": 0.716
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    157,
+    692,
+    251
+   ],
+   "text": "Pet: Nr Ridderström",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    214,
+    659,
+    301
+   ],
+   "text": "1 silf. uta.",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    258,
+    693,
+    358
+   ],
+   "text": "Carl Fr: Ström",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    326,
+    703,
+    419
+   ],
+   "text": "Carl Magn: Restin",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    397,
+    657,
+    528
+   ],
+   "text": "2 Gebar Jan Pet:",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    468,
+    705,
+    562
+   ],
+   "text": "Halling",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    526,
+    702,
+    641
+   ],
+   "text": "And: Forssbom",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    650,
+    676,
+    797
+   ],
+   "text": "Skrädd Carl P:",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    750,
+    543,
+    837
+   ],
+   "text": "Lilja",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    789,
+    665,
+    881
+   ],
+   "text": "1 silf. resa",
+   "conf": 0.732
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    853,
+    664,
+    924
+   ],
+   "text": "Hust.",
+   "conf": 0.691
+  }
+ ]
+}

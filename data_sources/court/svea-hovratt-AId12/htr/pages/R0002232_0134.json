@@ -1,0 +1,924 @@
+{
+ "image": "R0002232_0134.jpg",
+ "width": 3000,
+ "height": 2422,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    508,
+    54,
+    898,
+    119
+   ],
+   "text": "den 20. April",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    56,
+    1378,
+    175
+   ],
+   "text": "oskuld, och skulle i ditta mål icke wilja",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    140,
+    1341,
+    233
+   ],
+   "text": "begagna sig af något jäf, om ock",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    202,
+    1364,
+    301
+   ],
+   "text": "anledning dertill kunde förekom¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    264,
+    502,
+    334
+   ],
+   "text": "ma.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    273,
+    1381,
+    400
+   ],
+   "text": "Wacktmästaren Riddersporre och pigan",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    360,
+    1355,
+    452
+   ],
+   "text": "Brita Stina Ersdotter blefwo altså först",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    425,
+    1327,
+    529
+   ],
+   "text": "förekallade, aflade wittnesEd och",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    463,
+    1370,
+    589
+   ],
+   "text": "efter ärhållen föreställning at för",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    532,
+    1369,
+    643
+   ],
+   "text": "menEd sig noga till wåra taga, hör¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    601,
+    1342,
+    730
+   ],
+   "text": "des serskilt och berättade: 1mo Ridder¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    85,
+    642,
+    1381,
+    789
+   ],
+   "text": "1mo Riddersporre: at han, et och et halft års tid",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    708,
+    1372,
+    870
+   ],
+   "text": "gaf Rådmannen Alegren tillhanda",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    751,
+    421,
+    806
+   ],
+   "text": "uppastat",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    777,
+    1378,
+    931
+   ],
+   "text": "med uppstning, dock ej annorledes,",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    853,
+    1393,
+    986
+   ],
+   "text": "än at han gått dit och dädan, och",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    918,
+    1387,
+    1030
+   ],
+   "text": "enär Riddersporre Lördags morgonen",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    980,
+    1382,
+    1111
+   ],
+   "text": "den 17. nästledne Martii, efter wan¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    1039,
+    1378,
+    1181
+   ],
+   "text": "ligheten kln emellan 8 och 9, infun¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1102,
+    1379,
+    1245
+   ],
+   "text": "nit sig hos Rådmannen, hwilken",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    1171,
+    1415,
+    1290
+   ],
+   "text": "då ännu icke upstigit, och för honom",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    1230,
+    1393,
+    1357
+   ],
+   "text": "berättat, at Högsthalig hans Kongl.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1290,
+    1360,
+    1435
+   ],
+   "text": "Majt i lifstiden natten förut på",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    1373,
+    1345,
+    1479
+   ],
+   "text": "Masqueraden blifwit skjuten, hade",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    1419,
+    1364,
+    1534
+   ],
+   "text": "Rådmannen under utrop af i Korf",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1494,
+    1359,
+    1612
+   ],
+   "text": "i Jesu namn, utlåtit sig, at han",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1555,
+    1380,
+    1669
+   ],
+   "text": "äfwen ärent sig til Masqueraden",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1614,
+    1382,
+    1713
+   ],
+   "text": "men at det war guds lycka, at",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1670,
+    1378,
+    1777
+   ],
+   "text": "han ej fick låna någon Domino.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1746,
+    1395,
+    1844
+   ],
+   "text": "Joland de flere personer som mor",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    1802,
+    1361,
+    1909
+   ],
+   "text": "genstunderne besökt Rådman",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    1874,
+    1358,
+    1978
+   ],
+   "text": "Alegren, hade Åtta eller fjorton",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1928,
+    1354,
+    2057
+   ],
+   "text": "dagar innan denne olycklige",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    1998,
+    1381,
+    2120
+   ],
+   "text": "händelse timat, äfwen warit en",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    2050,
+    1398,
+    2176
+   ],
+   "text": "Herre med grå Kapprock, den witt¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    997,
+    2113,
+    1399,
+    2214
+   ],
+   "text": "på efterfrå¬",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    2116,
+    1396,
+    2228
+   ],
+   "text": "net icke kändt, men på efterfrå¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    2128,
+    800,
+    2228
+   ],
+   "text": "net icke kändt,",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    2185,
+    1409,
+    2298
+   ],
+   "text": "gan, fått utaf Rådmannen weta",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1945,
+    42,
+    2356,
+    99
+   ],
+   "text": "den 20. April.",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    48,
+    2731,
+    154
+   ],
+   "text": "wara Thure Hensson för detta Baron",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    128,
+    2674,
+    222
+   ],
+   "text": "Bjelke i lifstiden, men huruwida",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    188,
+    2666,
+    278
+   ],
+   "text": "Rådmannen besökt Thure Hensson",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    222,
+    2735,
+    351
+   ],
+   "text": "hade wittnet sig icke bekant. Witt¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    295,
+    2736,
+    397
+   ],
+   "text": "net hade ock då och då på morgon¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    354,
+    2745,
+    458
+   ],
+   "text": "stunderne sett Cancellisten Enhörning",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    405,
+    2741,
+    520
+   ],
+   "text": "hos Rådmannen, utan at wittnet",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    475,
+    2769,
+    570
+   ],
+   "text": "likwäl haft tillfälle at höra deras",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    525,
+    2748,
+    650
+   ],
+   "text": "samtal, emedan wittnet, så snart",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    578,
+    2720,
+    697
+   ],
+   "text": "någon främmande infunnit sig",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    644,
+    2719,
+    780
+   ],
+   "text": "hos Rådmannen, gått utur rum¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    707,
+    2730,
+    828
+   ],
+   "text": "met, som deßutom woro ganska",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    755,
+    2738,
+    877
+   ],
+   "text": "trängt och litet, då wittnet tagit",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    821,
+    2724,
+    957
+   ],
+   "text": "sin plats antingen i förstufwan",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    879,
+    2734,
+    1008
+   ],
+   "text": "eller på gården och därstädes bor",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    949,
+    2756,
+    1098
+   ],
+   "text": "stat kläder eller Skor; tilläggandes",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1014,
+    2751,
+    1144
+   ],
+   "text": "wittnet, at han, såsom Betjent fölgt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1068,
+    2741,
+    1210
+   ],
+   "text": "Rådmannen Alegren till Riksdagen",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1135,
+    2785,
+    1265
+   ],
+   "text": "i Gefle, där han, Rådmannen Reimers",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1197,
+    2753,
+    1351
+   ],
+   "text": "och Grosshandlaren Asplund bokt till¬",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1255,
+    2760,
+    1401
+   ],
+   "text": "samman, och hade wittnet derun¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1317,
+    2772,
+    1473
+   ],
+   "text": "der sitt flere främmande personer",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1384,
+    2717,
+    1535
+   ],
+   "text": "som oftast besöka Rådmannen",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1444,
+    2755,
+    1576
+   ],
+   "text": "men ibland dem ej blifwit warse",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1507,
+    2755,
+    1633
+   ],
+   "text": "Thure Hensson; Äfwen som wittnet",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1581,
+    2761,
+    1703
+   ],
+   "text": "icke hört hwad samtal kunnat",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1649,
+    2774,
+    1771
+   ],
+   "text": "förklöpa emellan Rådmannen och",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1697,
+    2759,
+    1838
+   ],
+   "text": "hans främmande, dem wittnet",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1766,
+    2747,
+    1876
+   ],
+   "text": "icke eller kändt. Wittnet, som",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1826,
+    2746,
+    1933
+   ],
+   "text": "icke fölgt med Rådman Ålegren gå",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1881,
+    2773,
+    2020
+   ],
+   "text": "hemresan ifrån Gefle, utan kört",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1942,
+    2753,
+    2076
+   ],
+   "text": "för Rådmannen Reimers, hade",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1997,
+    2715,
+    2139
+   ],
+   "text": "sig icke bekant, när Rådman",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    2066,
+    2754,
+    2190
+   ],
+   "text": "Alegren hit til Staden anländt, och",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    2127,
+    2777,
+    2270
+   ],
+   "text": "ej eller hwad tid han hemkommit,",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    2189,
+    2782,
+    2298
+   ],
+   "text": "natten emellan den 16 och 17de nästl:",
+   "conf": 0.973
+  }
+ ]
+}

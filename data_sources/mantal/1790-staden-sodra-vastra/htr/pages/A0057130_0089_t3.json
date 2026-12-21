@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0089_t3.jpg",
+ "width": 899,
+ "height": 1176,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    27,
+    647,
+    157
+   ],
+   "text": "Pedagoges Magr",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    111,
+    637,
+    194
+   ],
+   "text": "Ridelius",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    161,
+    639,
+    249
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    213,
+    651,
+    320
+   ],
+   "text": "Hust.",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    335,
+    661,
+    470
+   ],
+   "text": "Penninge Räknar",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    437,
+    651,
+    519
+   ],
+   "text": "wid myntet och",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    480,
+    650,
+    572
+   ],
+   "text": "Carl Karin Brefn",
+   "conf": 0.738
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    543,
+    638,
+    640
+   ],
+   "text": "wid Kps Din L:L:",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    601,
+    649,
+    681
+   ],
+   "text": "Ekman",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    653,
+    643,
+    737
+   ],
+   "text": "1: gs uhr",
+   "conf": 0.869
+  }
+ ]
+}

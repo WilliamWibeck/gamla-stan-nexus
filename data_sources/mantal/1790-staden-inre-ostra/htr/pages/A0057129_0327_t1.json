@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0327_t1.jpg",
+ "width": 930,
+ "height": 1171,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    360,
+    674,
+    462
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    422,
+    451,
+    489
+   ],
+   "text": "N: 623.",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    467,
+    662,
+    589
+   ],
+   "text": "Ungbrodren",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    535,
+    661,
+    635
+   ],
+   "text": "wid Krögare",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    611,
+    640,
+    720
+   ],
+   "text": "ombetet Nils",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    656,
+    628,
+    749
+   ],
+   "text": "Berger¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    718,
+    660,
+    803
+   ],
+   "text": "1: JufC åhrs",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    771,
+    665,
+    865
+   ],
+   "text": "Hust.",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    464,
+    822,
+    651,
+    912
+   ],
+   "text": "son",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    480,
+    867,
+    631,
+    941
+   ],
+   "text": "de",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    907,
+    682,
+    1047
+   ],
+   "text": "Sjömans Hust.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    987,
+    696,
+    1091
+   ],
+   "text": "Lovisa Kkoman",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    1054,
+    664,
+    1166
+   ],
+   "text": "man å Flottare",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1119,
+    533,
+    1169
+   ],
+   "text": "No 824.",
+   "conf": 0.906
+  }
+ ]
+}

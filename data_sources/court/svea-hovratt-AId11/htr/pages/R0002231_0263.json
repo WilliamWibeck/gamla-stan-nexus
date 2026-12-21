@@ -1,0 +1,684 @@
+{
+ "image": "R0002231_0263.jpg",
+ "width": 3000,
+ "height": 2417,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    659,
+    81,
+    962,
+    156
+   ],
+   "text": "Den 4. April",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    142,
+    1346,
+    260
+   ],
+   "text": "Konungen; derå Lilljehorn yttrat",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    241,
+    1383,
+    341
+   ],
+   "text": "sig, at han ej wiste det, om man",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    327,
+    1349,
+    435
+   ],
+   "text": "ej skulle souponera at Grefwe",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    396,
+    1362,
+    501
+   ],
+   "text": "Ribbing wore med deruti, som",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    481,
+    1361,
+    589
+   ],
+   "text": "orden lydt. Majoren kunde ej",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    545,
+    1357,
+    660
+   ],
+   "text": "erinra sig, at något widare",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    640,
+    1369,
+    751
+   ],
+   "text": "samtal i detta ämne dem e¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    720,
+    1389,
+    820
+   ],
+   "text": "mellan då förefallit; men se¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    794,
+    1383,
+    914
+   ],
+   "text": "dermera hade han åter om",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    881,
+    1391,
+    1010
+   ],
+   "text": "fredagen den 16. Martii wid bort¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    962,
+    1390,
+    1105
+   ],
+   "text": "gåendet ifrån Kong. Krigs¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1049,
+    1406,
+    1185
+   ],
+   "text": "Hofrätten i sällskap med Öfwer¬",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1150,
+    1370,
+    1261
+   ],
+   "text": "ste Lieutenanten Lilljehorn, på¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1233,
+    1390,
+    1338
+   ],
+   "text": "mint honom härom samt frå¬",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1304,
+    1370,
+    1438
+   ],
+   "text": "gat om det blefwe af med",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1393,
+    1399,
+    1508
+   ],
+   "text": "det som Grefwe Ribbing ha¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1466,
+    1434,
+    1595
+   ],
+   "text": "de för händer, hwilket Öfwer¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1572,
+    1368,
+    1689
+   ],
+   "text": "ste Lieutenanten sagt sig då ej",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1651,
+    1380,
+    1755
+   ],
+   "text": "weta; men at han hos Herr",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    764,
+    1716,
+    886,
+    1768
+   ],
+   "text": "Baron",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    856,
+    1720,
+    1408,
+    1815
+   ],
+   "text": "Puhlin, der han",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1748,
+    848,
+    1849
+   ],
+   "text": "GeneralMajoren",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1822,
+    1371,
+    1936
+   ],
+   "text": "samma dag ämnade spisa",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1899,
+    1436,
+    2008
+   ],
+   "text": "middag, wäntade blifwa när¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1972,
+    1386,
+    2073
+   ],
+   "text": "mare underrättad härom. Och",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    2065,
+    1373,
+    2153
+   ],
+   "text": "hade Majoren, när han då",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1995,
+    70,
+    2314,
+    147
+   ],
+   "text": "Den 4. April",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    122,
+    2703,
+    232
+   ],
+   "text": "skiljts wid Öfwerste Lieutenanten",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    213,
+    2734,
+    322
+   ],
+   "text": "Lilljehorn, yttrat sig, at han ön¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    293,
+    2704,
+    398
+   ],
+   "text": "skade att ibland de personer, som",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    370,
+    2712,
+    475
+   ],
+   "text": "anmat företaga detta, wore",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    457,
+    2735,
+    560
+   ],
+   "text": "så Klokt folk at de ej gjorde",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    532,
+    2716,
+    642
+   ],
+   "text": "något widare försök, sedan det",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    624,
+    2727,
+    721
+   ],
+   "text": "då hade manquerat; hwilket han",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    701,
+    2724,
+    796
+   ],
+   "text": "bedt Öfwerste Lieutenanten höra",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    786,
+    2723,
+    885
+   ],
+   "text": "efter, och således hade Majorens",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    875,
+    2700,
+    969
+   ],
+   "text": "ord icke så fallit, som i den",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    942,
+    2703,
+    1055
+   ],
+   "text": "skrifteliga berättelsen funnos",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1035,
+    2718,
+    1137
+   ],
+   "text": "intagit, och meningen ej wa¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1114,
+    2706,
+    1217
+   ],
+   "text": "rit annan, än at dermed sö¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1190,
+    2735,
+    1301
+   ],
+   "text": "ka afböja deras företagande;",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1269,
+    2696,
+    1375
+   ],
+   "text": "dock kunde Majoren icke på¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1354,
+    2681,
+    1475
+   ],
+   "text": "minna sig, om han tillagt",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1451,
+    2725,
+    1554
+   ],
+   "text": "at de skulle skaffa oss i större",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1519,
+    2744,
+    1644
+   ],
+   "text": "olycka, som orden uti berät¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1599,
+    2689,
+    1726
+   ],
+   "text": "telser lyda. Baron Ehrensvärd",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1692,
+    2728,
+    1820
+   ],
+   "text": "hade sedermera om eftermid¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1772,
+    2700,
+    1900
+   ],
+   "text": "dagen kommit hem til Majo¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1852,
+    2667,
+    1965
+   ],
+   "text": "ren och åter omtalt detta",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1945,
+    2666,
+    2051
+   ],
+   "text": "anslaget emot Konungen och",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1933,
+    2008,
+    2711,
+    2106
+   ],
+   "text": "trodde, det skulle skjä¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1778,
+    2016,
+    1962,
+    2073
+   ],
+   "text": "Ehrenswärd",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    2052,
+    1762,
+    2126
+   ],
+   "text": "at",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    2084,
+    2731,
+    2183
+   ],
+   "text": "följande nätter på masqueraden",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2855,
+    113,
+    2908,
+    192
+   ],
+   "text": "84",
+   "conf": 0.938
+  }
+ ]
+}

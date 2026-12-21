@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0226_t3.jpg",
+ "width": 933,
+ "height": 757,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    19,
+    615,
+    95
+   ],
+   "text": "No 625 til 630.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    86,
+    680,
+    244
+   ],
+   "text": "168 928 Skrädd Dalgrens",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    180,
+    539,
+    273
+   ],
+   "text": "hus.",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    230,
+    652,
+    327
+   ],
+   "text": "4: dubl: fenstl",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    298,
+    580,
+    393
+   ],
+   "text": "20: mbl: do",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    338,
+    673,
+    461
+   ],
+   "text": "årl: Hyra Rs: 186.",
+   "conf": 0.874
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  10,
+  14,
+  18,
+  21,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Vindrag.",
+    "head_name": "Sön Dalqvist",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       25,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "systren",
+      "name": "An: Dalqvist",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "Kläddrängen",
+    "head_name": "Sven Tulander",
+    "head_sex": null,
+    "head_age": 14,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "An: Stor",
+      "count": 1,
+      "ages": [
+       14
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 16,
+   "answer": {
+    "head_title": "Skrädd: Apehul",
+    "head_name": "And: Bergström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 20,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Jon Dalström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Joh.",
+      "name": "Rönblad",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "N: 570."
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 24,
+   "answer": {
+    "head_title": "Kortarb:",
+    "head_name": "Doh: Grahn",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Hedman",
+      "count": 1,
+      "ages": [
+       62
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "571."
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 32,
+   "answer": {
+    "head_title": "Sluprodd:",
+    "head_name": "Ol: Åkerman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Bergman",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  14,
+  18,
+  21,
+  25
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0221_t2.jpg",
+ "width": 910,
+ "height": 887,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    70,
+    659,
+    173
+   ],
+   "text": "Postillon hos Han¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    135,
+    638,
+    245
+   ],
+   "text": "tig Carl, C: L:",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    206,
+    647,
+    308
+   ],
+   "text": "Bergqvist",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    273,
+    657,
+    393
+   ],
+   "text": "Hust.",
+   "conf": 0.697
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    540,
+    335,
+    644,
+    398
+   ],
+   "text": "de",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    335,
+    645,
+    410
+   ],
+   "text": "1 do",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    459,
+    387,
+    657,
+    466
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    93,
+    430,
+    625,
+    555
+   ],
+   "text": "2 do hos do Er:",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    502,
+    556,
+    592
+   ],
+   "text": "Pihl",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    568,
+    654,
+    667
+   ],
+   "text": "1. Sr resa",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    675,
+    662,
+    787
+   ],
+   "text": "Boktryck: gesi",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    753,
+    644,
+    856
+   ],
+   "text": "Ol: Svederus",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    818,
+    648,
+    885
+   ],
+   "text": "1. Sr uti",
+   "conf": 0.862
+  }
+ ]
+}

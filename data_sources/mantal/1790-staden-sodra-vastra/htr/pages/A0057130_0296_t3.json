@@ -1,0 +1,264 @@
+{
+ "image": "A0057130_0296_t3.jpg",
+ "width": 893,
+ "height": 1061,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    2,
+    624,
+    73
+   ],
+   "text": "5: dubl: samt",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    37,
+    625,
+    121
+   ],
+   "text": "20: nekla do",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    84,
+    642,
+    165
+   ],
+   "text": "1: arbets Häst",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    141,
+    601,
+    216
+   ],
+   "text": "1: tjenst do",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    180,
+    638,
+    278
+   ],
+   "text": "Bokhål: J: H:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    710,
+    225,
+    776,
+    302
+   ],
+   "text": "50",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    247,
+    665,
+    320
+   ],
+   "text": "Nordenholm",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    289,
+    640,
+    361
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    321,
+    616,
+    435
+   ],
+   "text": "3 Gesuln T: C:",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    387,
+    671,
+    486
+   ],
+   "text": "Wilhelmij",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    450,
+    631,
+    521
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    491,
+    673,
+    564
+   ],
+   "text": "Jan Söderström",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    544,
+    631,
+    622
+   ],
+   "text": "1: Sr uhr.",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    584,
+    787,
+    665
+   ],
+   "text": "Pet: Westerberg i vin",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    639,
+    770,
+    739
+   ],
+   "text": "Apbru Mats Wester — 11",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    705,
+    644,
+    809
+   ],
+   "text": "2 dreng: Jon Ny¬",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    748,
+    770,
+    835
+   ],
+   "text": "ström 26",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    769,
+    636,
+    836
+   ],
+   "text": "ström",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    809,
+    770,
+    890
+   ],
+   "text": "And: Kjellström 29",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    858,
+    773,
+    953
+   ],
+   "text": "Hrigor Sn",
+   "conf": 0.547
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    562,
+    916,
+    772,
+    957
+   ],
+   "text": "1/2",
+   "conf": 0.548
+  }
+ ]
+}

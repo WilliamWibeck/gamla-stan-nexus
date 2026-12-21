@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0273_t3.jpg",
+ "width": 879,
+ "height": 833,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    12,
+    627,
+    86
+   ],
+   "text": "1: siltl uhr",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    46,
+    636,
+    214
+   ],
+   "text": "Jungfru AnLica",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    130,
+    663,
+    235
+   ],
+   "text": "2 pigor,",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    199,
+    647,
+    340
+   ],
+   "text": "HofRätts Adv.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    292,
+    670,
+    408
+   ],
+   "text": "änk. Cath: Lind",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    355,
+    674,
+    435
+   ],
+   "text": "dotren",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    417,
+    657,
+    535
+   ],
+   "text": "håller Spisgr",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    482,
+    523,
+    563
+   ],
+   "text": "No 71:",
+   "conf": 0.918
+  }
+ ]
+}

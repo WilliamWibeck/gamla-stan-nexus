@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0052_t2.jpg",
+ "width": 950,
+ "height": 1257,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    20,
+    685,
+    149
+   ],
+   "text": "Winskjänken",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    117,
+    672,
+    229
+   ],
+   "text": "Magr Aspling",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    194,
+    679,
+    312
+   ],
+   "text": "Kyparen Ol: Wester¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    254,
+    668,
+    334
+   ],
+   "text": "1. Sn uhr.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    293,
+    674,
+    433
+   ],
+   "text": "Kr Gosten Carl Fr.",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    380,
+    676,
+    480
+   ],
+   "text": "Österholm",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    443,
+    662,
+    524
+   ],
+   "text": "pigan",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    591,
+    674,
+    727
+   ],
+   "text": "82 Skrädd: And:r",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    687,
+    645,
+    769
+   ],
+   "text": "Sandman",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    735,
+    665,
+    825
+   ],
+   "text": "1 Sr uhr",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    788,
+    675,
+    904
+   ],
+   "text": "Hust.",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    850,
+    674,
+    945
+   ],
+   "text": "2 Sr 3/4",
+   "conf": 0.704
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    921,
+    674,
+    1066
+   ],
+   "text": "2 Gosar Carl Er¬",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1005,
+    641,
+    1090
+   ],
+   "text": "Ekeberg",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1064,
+    668,
+    1167
+   ],
+   "text": "Er: Roselius",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    1130,
+    673,
+    1210
+   ],
+   "text": "pigan",
+   "conf": 0.964
+  }
+ ]
+}

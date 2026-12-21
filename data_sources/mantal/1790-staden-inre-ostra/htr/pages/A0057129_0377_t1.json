@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0377_t1.jpg",
+ "width": 914,
+ "height": 1063,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    464,
+    653,
+    551
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    513,
+    645,
+    637
+   ],
+   "text": "Skeps Clareraren",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    592,
+    637,
+    706
+   ],
+   "text": "E: H: Källstedt",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    651,
+    644,
+    761
+   ],
+   "text": "i Compag. med Torn¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    719,
+    624,
+    822
+   ],
+   "text": "gren och Vernander",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    769,
+    643,
+    850
+   ],
+   "text": "1: gulduhn",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    821,
+    638,
+    932
+   ],
+   "text": "Hust.",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    900,
+    627,
+    986
+   ],
+   "text": "1. guldehr",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    950,
+    578,
+    1025
+   ],
+   "text": "son",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    997,
+    643,
+    1061
+   ],
+   "text": "1 silf. uhr",
+   "conf": 0.869
+  }
+ ]
+}

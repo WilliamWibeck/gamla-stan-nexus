@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0017_t2.jpg",
+ "width": 824,
+ "height": 1029,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    3,
+    642,
+    93
+   ],
+   "text": "Swärmodren",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    44,
+    639,
+    135
+   ],
+   "text": "under Offiscos",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    89,
+    651,
+    201
+   ],
+   "text": "änk. An: Sto",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    159,
+    657,
+    267
+   ],
+   "text": "Djurberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    220,
+    651,
+    332
+   ],
+   "text": "Swågerskan Jo¬",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    281,
+    683,
+    413
+   ],
+   "text": "Djurberg elr Rindel.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    497,
+    344,
+    694,
+    428
+   ],
+   "text": "bom",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    412,
+    500,
+    509
+   ],
+   "text": "sirig N: 82.",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    551,
+    595,
+    629
+   ],
+   "text": "N: 33 til 39.",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    592,
+    703,
+    738
+   ],
+   "text": "Professors Änke",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    695,
+    689,
+    803
+   ],
+   "text": "frun Ljungberg",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    759,
+    586,
+    878
+   ],
+   "text": "gers ljus.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    826,
+    718,
+    956
+   ],
+   "text": "årl: Hyra A: 500.",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    901,
+    725,
+    1027
+   ],
+   "text": "41: senstl:r dubla",
+   "conf": 0.813
+  }
+ ]
+}

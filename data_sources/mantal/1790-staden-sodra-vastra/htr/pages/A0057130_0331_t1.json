@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0331_t1.jpg",
+ "width": 1051,
+ "height": 1213,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    428,
+    639,
+    519
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    468,
+    647,
+    593
+   ],
+   "text": "Kjörsnären",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    555,
+    659,
+    681
+   ],
+   "text": "Carl. Fr. Breitfeldt.",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    614,
+    619,
+    695
+   ],
+   "text": "1: Sr ehr",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    667,
+    621,
+    766
+   ],
+   "text": "ljust.",
+   "conf": 0.682
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    726,
+    609,
+    820
+   ],
+   "text": "2 do",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    775,
+    658,
+    928
+   ],
+   "text": "Apphel: Conr. Björck",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    870,
+    662,
+    990
+   ],
+   "text": "2 grß Wm Redfeldts",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    929,
+    548,
+    977
+   ],
+   "text": "arck",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    930,
+    543,
+    990
+   ],
+   "text": "And: Barck",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    500,
+    940,
+    632,
+    1012
+   ],
+   "text": "Ma",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    941,
+    630,
+    1063
+   ],
+   "text": "Jungfru Ma",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    971,
+    470,
+    1068
+   ],
+   "text": "Jungfru",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    999,
+    663,
+    1104
+   ],
+   "text": "Brunoff",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    1073,
+    626,
+    1176
+   ],
+   "text": "2 pigor",
+   "conf": 0.937
+  }
+ ]
+}

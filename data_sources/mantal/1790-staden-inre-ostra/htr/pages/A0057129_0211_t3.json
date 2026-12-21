@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0211_t3.jpg",
+ "width": 878,
+ "height": 1213,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    48,
+    622,
+    172
+   ],
+   "text": "Ext: Scholæ",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    134,
+    648,
+    235
+   ],
+   "text": "Wacktmäst.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    213,
+    656,
+    306
+   ],
+   "text": "Joh: Wahlgren",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    282,
+    652,
+    381
+   ],
+   "text": "1. siltl uhr",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    349,
+    656,
+    439
+   ],
+   "text": "Hust.",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    412,
+    647,
+    525
+   ],
+   "text": "2 Sr 1 dr kr",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    491,
+    467,
+    596
+   ],
+   "text": "frihem så",
+   "conf": 0.66
+  }
+ ]
+}

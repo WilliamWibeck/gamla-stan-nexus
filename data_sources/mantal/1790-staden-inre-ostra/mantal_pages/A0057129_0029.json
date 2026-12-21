@@ -1,0 +1,131 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  2,
+  15,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 14,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "Fr: Joh: Krejger",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Chrestu.r Paul",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Bergström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Nils Haldin",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Borell",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       26,
+       2,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: silfl uhr.",
+     "1: silf. utsa",
+     "1: silf. uhr",
+     "2: Goßar Er. Wählgren"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 20,
+   "answer": {
+    "head_title": "TobaksHandl: och Manufacturister",
+    "head_name": "And: Billmgren",
+    "head_sex": null,
+    "head_age": 46,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       40
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Gosan Elias Holm",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 24,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Gr. Westerberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "M: Ulr: Sundins.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  15,
+  21
+ ]
+}

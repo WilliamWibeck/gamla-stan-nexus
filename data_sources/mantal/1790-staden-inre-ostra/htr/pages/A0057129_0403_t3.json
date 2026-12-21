@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0403_t3.jpg",
+ "width": 813,
+ "height": 1227,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    2,
+    0,
+    668,
+    121
+   ],
+   "text": "Ibm 1582 Do Maria Hallström",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    84,
+    602,
+    164
+   ],
+   "text": "1 gd Uhr",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    146,
+    618,
+    267
+   ],
+   "text": "Pigan Ulla",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    3,
+    231,
+    609,
+    376
+   ],
+   "text": "ttre 1529 Garde Robo Pigan M:",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    327,
+    632,
+    448
+   ],
+   "text": "Lindman",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    2,
+    412,
+    679,
+    569
+   ],
+   "text": "Ibm 1590 Förste Kammartjenaren",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    511,
+    621,
+    627
+   ],
+   "text": "J: F: Jans 1 gd Uhr",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    582,
+    609,
+    735
+   ],
+   "text": "Betjent: Sorligen 1de",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    701,
+    677,
+    846
+   ],
+   "text": "Oeconomie Directeu¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    811,
+    672,
+    910
+   ],
+   "text": "ren M: Haak",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    877,
+    629,
+    958
+   ],
+   "text": "1gd Uhr",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    931,
+    627,
+    1087
+   ],
+   "text": "Betjent: Floberg",
+   "conf": 0.972
+  }
+ ]
+}

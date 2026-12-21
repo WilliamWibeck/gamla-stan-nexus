@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0176_t3.jpg",
+ "width": 915,
+ "height": 1004,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    100,
+    60,
+    653,
+    189
+   ],
+   "text": "600 Expedit: Secret:",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    149,
+    654,
+    242
+   ],
+   "text": "S: C: Franck",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    211,
+    630,
+    326
+   ],
+   "text": "1: gd uthi",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    333,
+    660,
+    493
+   ],
+   "text": "Packhuskarlen",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    422,
+    721,
+    563
+   ],
+   "text": "Söderström",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    508,
+    489,
+    705,
+    587
+   ],
+   "text": "1. Suhr",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    539,
+    650,
+    656
+   ],
+   "text": "tjenar hos Lagman",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    609,
+    678,
+    727
+   ],
+   "text": "Harak, som Kutß",
+   "conf": 0.763
+  }
+ ]
+}

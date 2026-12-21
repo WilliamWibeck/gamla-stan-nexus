@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0094_t1.jpg",
+ "width": 905,
+ "height": 877,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    399,
+    669,
+    480
+   ],
+   "text": "Transport",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    27,
+    409,
+    646,
+    550
+   ],
+   "text": "Skomakaren",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    78,
+    507,
+    669,
+    609
+   ],
+   "text": "342 Lars Hultbom",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    79,
+    519,
+    171,
+    610
+   ],
+   "text": "342",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    568,
+    642,
+    680
+   ],
+   "text": "hust:",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    636,
+    658,
+    737
+   ],
+   "text": "Soldat Änkan",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    698,
+    648,
+    815
+   ],
+   "text": "st: Lundvall",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    759,
+    576,
+    857
+   ],
+   "text": "i tjenst",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    803,
+    638,
+    872
+   ],
+   "text": "son",
+   "conf": 0.988
+  }
+ ]
+}

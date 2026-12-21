@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0098_t2.jpg",
+ "width": 949,
+ "height": 914,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    32,
+    691,
+    156
+   ],
+   "text": "Sjömans Hust.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    105,
+    684,
+    194
+   ],
+   "text": "Mr Tornberg",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    178,
+    680,
+    279
+   ],
+   "text": "man utrikes Attest",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    226,
+    535,
+    305
+   ],
+   "text": "N: 258.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    295,
+    691,
+    444
+   ],
+   "text": "Skrädd. Apsäc",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    386,
+    209,
+    478
+   ],
+   "text": "35.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    400,
+    686,
+    494
+   ],
+   "text": "And. Bremer",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    477,
+    687,
+    587
+   ],
+   "text": "hos Söderholm N: 255",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    603,
+    664,
+    746
+   ],
+   "text": "Pigan Hedvig",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    693,
+    649,
+    779
+   ],
+   "text": "Weckberg",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    756,
+    656,
+    842
+   ],
+   "text": "hos Hofmästaren",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    807,
+    620,
+    884
+   ],
+   "text": "Ibodman N: 256.",
+   "conf": 0.963
+  }
+ ]
+}

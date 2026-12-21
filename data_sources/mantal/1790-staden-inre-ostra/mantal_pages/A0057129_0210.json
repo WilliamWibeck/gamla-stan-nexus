@@ -1,0 +1,211 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  5,
+  12,
+  18,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 1,
+   "first": 1,
+   "last": 4,
+   "answer": {
+    "head_title": "Refsendarien",
+    "head_name": "Bn Consillisten Gust: Bergman",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust: Bergman",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. silf: uhn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 11,
+   "answer": {
+    "head_title": "Jude",
+    "head_name": "Handelsonn",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Livie Randsburg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "informator",
+      "name": "Hirsch",
+      "count": 1,
+      "ages": [
+       22,
+       2,
+       3
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Nächman",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Cremer",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 25,
+   "answer": {
+    "head_title": "Lagmans Änka",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Frun Margr:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Bergman",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Juden, Pitser",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "stickaren Isac",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Abraham",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "Stadens Hus¬"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 31,
+   "answer": {
+    "head_title": "Vice Collega",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       36
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "33 1/3 Rss lön"
+    ],
+    "rent": "33 1/3 Rss lön"
+   }
+  }
+ ],
+ "heads": [
+  1,
+  5,
+  12,
+  18,
+  27
+ ]
+}

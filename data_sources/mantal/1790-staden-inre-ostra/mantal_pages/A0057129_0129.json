@@ -1,0 +1,105 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  15,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 14,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport",
+     "res.",
+     "dranhandl.",
+     "Kocks Hus.",
+     "årl: hyra d: 108:16.",
+     "en våning ruthgud.",
+     "B: Kont:n bet: sjelf",
+     "där han bör större hyra.",
+     "15. dubl. fenstl.",
+     "å",
+     "8: mil. do",
+     "8: mill"
+    ],
+    "rent": "108:16"
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 36,
+   "answer": {
+    "head_title": "Cancellisten i",
+    "head_name": "Kam: Res: Joh:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh:",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       1,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Tull Fiscal:",
+      "count": 2,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "P: J: Junbeck",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Nordbergske",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhn",
+     "1: gulduhri",
+     "1: gulduhn",
+     "10: dulel: fenstl:",
+     "1: liten do"
+    ],
+    "rent": "rD. 180"
+   }
+  }
+ ],
+ "heads": [
+  15
+ ]
+}

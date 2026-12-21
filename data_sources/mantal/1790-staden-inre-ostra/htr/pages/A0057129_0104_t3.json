@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0104_t3.jpg",
+ "width": 904,
+ "height": 1093,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    85,
+    624,
+    205
+   ],
+   "text": "Laquaij hn stl",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    176,
+    572,
+    251
+   ],
+   "text": "Vorberg",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    233,
+    611,
+    319
+   ],
+   "text": "man hos R: Rådet",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    289,
+    452,
+    365
+   ],
+   "text": "Sparre.",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    468,
+    294,
+    631,
+    414
+   ],
+   "text": "son.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    454,
+    633,
+    590
+   ],
+   "text": "HofRätts Asscult",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    547,
+    593,
+    622
+   ],
+   "text": "Dan: Östling",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    601,
+    610,
+    685
+   ],
+   "text": "skrifs i Gestrikland",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    651,
+    625,
+    725
+   ],
+   "text": "hos Fadren Länsman",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    699,
+    480,
+    781
+   ],
+   "text": "Östling.",
+   "conf": 0.945
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  7,
+  13,
+  16,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "Gust: Hultstedt",
+    "head_name": "Gust: Hultstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "siltluse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Jungten Mastr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 12,
+   "answer": {
+    "head_title": "HofTrompet:",
+    "head_name": "Lisa Cath: Hindrichsson",
+    "head_sex": "f",
+    "head_age": 29,
+    "widow": true,
+    "people": [
+     {
+      "role": "swärmodr",
+      "name": "Skräd",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "gesells änk",
+      "name": "Gr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Lisa Hindrichsson",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "warit fri"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "Actuarie",
+    "head_name": "Änk",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "pigan",
+      "name": "Lena Ägerin",
+      "count": 1,
+      "ages": [
+       48
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       40
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Ajnsäl",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "Sam",
+      "name": "Norberg",
+      "count": 1,
+      "ages": [
+       6,
+       4,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "firig N: 389."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 23,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Jon: Wennberg",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 35,
+   "answer": {
+    "head_title": "Sergeants ank:",
+    "head_name": "Zachar Blom",
+    "head_sex": null,
+    "head_age": 18,
+    "widow": false,
+    "people": [
+     {
+      "role": "gossen",
+      "name": "Carl Gust: Liljedahl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Lisa Stn",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "informator",
+      "name": "Juli",
+      "count": 1,
+      "ages": [
+       4,
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Marcus Mauri",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  13,
+  16,
+  20,
+  24
+ ]
+}

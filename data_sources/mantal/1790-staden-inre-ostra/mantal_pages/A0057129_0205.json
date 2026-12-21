@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  6,
+  12,
+  17,
+  22,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Stadens Hus",
+     "Stads Auctions",
+     "Kammaren"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 11,
+   "answer": {
+    "head_title": "Vacktmäst.",
+    "head_name": "Magr Ljungström",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Brorsdotter No",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Cath: Hioberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 16,
+   "answer": {
+    "head_title": "Notarie",
+    "head_name": "Änka Ekholm",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Adr:",
+      "count": 1,
+      "ages": [
+       60
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "dote",
+      "count": 1,
+      "ages": [
+       60,
+       65,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 21,
+   "answer": {
+    "head_title": "Kammarskrifn",
+    "head_name": "Pehr Stenius",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Casseuren",
+    "head_name": "J: R: Forssberg",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "Hager",
+      "name": "Stodbet",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "schrift",
+      "name": "hos Direct: Fyrberg",
+      "count": 1,
+      "ages": [
+       8,
+       4,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "Notarien",
+    "head_name": "Pt",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ruth.",
+      "count": 1,
+      "ages": [
+       3,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr"
+    ],
+    "rent": "239"
+   }
+  }
+ ],
+ "heads": [
+  6,
+  12,
+  17,
+  22,
+  26
+ ]
+}

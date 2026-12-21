@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0250_t1.jpg",
+ "width": 896,
+ "height": 1084,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    365,
+    660,
+    465
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    5,
+    428,
+    650,
+    555
+   ],
+   "text": "No 906 Tracteuren Pet:",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    505,
+    628,
+    588
+   ],
+   "text": "Höök",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    562,
+    629,
+    657
+   ],
+   "text": "Hust.",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    620,
+    646,
+    725
+   ],
+   "text": "1 dr 2 do 4",
+   "conf": 0.769
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    701,
+    648,
+    846
+   ],
+   "text": "5 pigor",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    893,
+    657,
+    1015
+   ],
+   "text": "Brukspatron",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    6,
+    912,
+    114,
+    1069
+   ],
+   "text": "Ibm",
+   "conf": 0.75
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    965,
+    649,
+    1082
+   ],
+   "text": "Kræmersbod.",
+   "conf": 0.948
+  }
+ ]
+}

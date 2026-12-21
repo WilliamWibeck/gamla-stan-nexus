@@ -1,0 +1,163 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  3,
+  15,
+  21,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "mek",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 13,
+   "answer": {
+    "head_title": "A: E: Pfarr",
+    "head_name": "den Georg",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Soph",
+      "count": 2,
+      "ages": [
+       22,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Lov",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: gd uhr",
+     "1: gd uhn",
+     "3: rum med sidan"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 20,
+   "answer": {
+    "head_title": "Lieutn",
+    "head_name": "Beng: Tersmeden",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Walström",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "Do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 23,
+   "answer": {
+    "head_title": "A 77",
+    "head_name": "Carl: Not: i Hof",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Rätten",
+      "name": "J: G:",
+      "count": 1,
+      "ages": [
+       20,
+       4,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "Sandell",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 30,
+   "answer": {
+    "head_title": "General Auditeuren",
+    "head_name": "Ol: Malmerfeldts",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "11: mkl. fenstl:"
+    ],
+    "rent": "RSr 100."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  14,
+  21,
+  25
+ ]
+}

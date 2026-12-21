@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0047_t1.jpg",
+ "width": 889,
+ "height": 1118,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    284,
+    633,
+    368
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    340,
+    632,
+    477
+   ],
+   "text": "HandelsBetjen¬",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    430,
+    618,
+    521
+   ],
+   "text": "Stenberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    495,
+    577,
+    582
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    540,
+    626,
+    638
+   ],
+   "text": "lärer vara i Comp.",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    605,
+    618,
+    683
+   ],
+   "text": "med Kronohandlare",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    660,
+    622,
+    750
+   ],
+   "text": "änkan Mejorian K.",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    819,
+    635,
+    935
+   ],
+   "text": "V: Not: i HofRät¬",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    902,
+    623,
+    1009
+   ],
+   "text": "ten Ludv: Em",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    962,
+    615,
+    1064
+   ],
+   "text": "Notzell",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1027,
+    620,
+    1110
+   ],
+   "text": "1: sist. uhr",
+   "conf": 0.859
+  }
+ ]
+}

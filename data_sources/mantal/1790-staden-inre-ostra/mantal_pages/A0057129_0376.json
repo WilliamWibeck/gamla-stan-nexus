@@ -1,0 +1,256 @@
+{
+ "version": 2,
+ "n_lines": 40,
+ "model_heads": [
+  3,
+  11,
+  13,
+  17,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "BruksPatron"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Comp.",
+    "head_name": "Carl Währendorff",
+    "head_sex": "m",
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "frun",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "fader",
+      "name": "Fader",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": "son",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1. gulduhr",
+     "1: guldehu¬"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "An¬",
+      "count": 1,
+      "ages": [
+       38
+      ]
+     },
+     {
+      "role": "st",
+      "name": "Sten",
+      "count": 1,
+      "ages": [
+       3,
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Laquagin",
+    "head_name": "Carl",
+    "head_sex": "m",
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jan: Soph: Kamp",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jaquens",
+      "count": 1,
+      "ages": [
+       3,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1. siltl uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 27,
+   "answer": {
+    "head_title": "Kutsken",
+    "head_name": "Joh: Gierss",
+    "head_sex": "m",
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Marg",
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       20,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hjorth",
+      "count": 1,
+      "ages": [
+       29,
+       50,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       28,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "4: rum med sedan",
+     "Meubler.",
+     "1: par wagns",
+     "hästan."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 40,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "C: R: Carlsson",
+    "head_sex": null,
+    "head_age": 48,
+    "widow": true,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Hedvig",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "ranisten",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: rum med siden",
+     "Måller.",
+     "Rdr 227:16",
+     "20: dubl: fenst.",
+     "5: enk. do"
+    ],
+    "rent": "årl. hyra"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  13,
+  17,
+  29
+ ]
+}

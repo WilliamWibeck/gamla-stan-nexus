@@ -1,0 +1,237 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  9,
+  12,
+  16,
+  20,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Kopparsbagaren",
+    "head_name": "Dav: Lindskog",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Cynsal: Er: Run¬dahl",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And: Svedelius",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 Do uhr",
+     "1 do åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 11,
+   "answer": {
+    "head_title": "Gosar Magr",
+    "head_name": "Boman P. Elglund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "Joh: Elglund",
+    "head_name": "Joh: Elglund",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       13
+      ]
+     }
+    ],
+    "items": [
+     "Hushål Sto do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 18,
+   "answer": {
+    "head_title": "Casseuren",
+    "head_name": "And: Hesselstedt",
+    "head_sex": "m",
+    "head_age": 24,
+    "widow": true,
+    "people": [
+     {
+      "role": "moder",
+      "name": "Phil: Magi",
+      "count": 1,
+      "ages": [
+       20,
+       4,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 22,
+   "answer": {
+    "head_title": "sters änk.",
+    "head_name": "Lisa",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": true,
+    "people": [
+     {
+      "role": "dr",
+      "name": "An: Lisa",
+      "count": 2,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Lotta Regina",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 33,
+   "answer": {
+    "head_title": "Stadsmäktaren",
+    "head_name": "Fr: Nettelblad",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       3
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Sjögren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Coll Jegerschöld",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "18o 1 do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  12,
+  15,
+  19,
+  23
+ ]
+}

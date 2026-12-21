@@ -1,0 +1,147 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  3,
+  10,
+  16,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Peruque Mak.",
+    "head_name": "Joh: Goth: Halles Hus.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "11. dublan för lufter",
+     "2. enkla. Do"
+    ],
+    "rent": "RD: 125."
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 15,
+   "answer": {
+    "head_title": "Coopv: Skeppn C: A",
+    "head_name": "Coopv: Skeppn C: A",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "fogel",
+      "name": null,
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [
+     "1 Sr uhr",
+     "1570 Wacktmest: wid Assist: Con¬"
+    ],
+    "rent": "1570"
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Ands",
+    "head_name": "Björnstedt",
+    "head_sex": null,
+    "head_age": 35,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "år",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       4
+      ]
+     },
+     {
+      "role": "Håller krog",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       9
+      ]
+     }
+    ],
+    "items": [
+     "No 20"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Kämneraren",
+    "head_name": "Sellbecks arfs",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "N: 134. detta qv: Indra Delen."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  16,
+  20
+ ]
+}

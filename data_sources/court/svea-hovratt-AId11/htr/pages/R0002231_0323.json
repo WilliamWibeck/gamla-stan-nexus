@@ -1,0 +1,60 @@
+{
+ "image": "R0002231_0323.jpg",
+ "width": 3000,
+ "height": 2514,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1698,
+    172,
+    2552,
+    352
+   ],
+   "text": "ang. Konungarnordet",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1502,
+    345,
+    2811,
+    549
+   ],
+   "text": "Kongl. HofRättens Protokoll för",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1781,
+    489,
+    2405,
+    680
+   ],
+   "text": "d. 12 April 1792.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1705,
+    750,
+    2405,
+    874
+   ],
+   "text": "obs, § 8 : tryckes ej.",
+   "conf": 0.871
+  }
+ ]
+}

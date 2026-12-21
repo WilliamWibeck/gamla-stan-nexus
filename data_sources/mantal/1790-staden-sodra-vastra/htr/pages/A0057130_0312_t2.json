@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0312_t2.jpg",
+ "width": 904,
+ "height": 918,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    0,
+    657,
+    97
+   ],
+   "text": "tjenstgossen Gust:",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    57,
+    655,
+    181
+   ],
+   "text": "hållen Billard",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    131,
+    633,
+    235
+   ],
+   "text": "på Fru Bengtes",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    195,
+    493,
+    295
+   ],
+   "text": "priviln",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    332,
+    658,
+    475
+   ],
+   "text": "22 Hof Stalldreng",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    415,
+    640,
+    521
+   ],
+   "text": "Joh: Tegenborg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    484,
+    629,
+    554
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    525,
+    650,
+    626
+   ],
+   "text": "Hust.",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    604,
+    642,
+    681
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    662,
+    610,
+    744
+   ],
+   "text": "son.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    709,
+    650,
+    838
+   ],
+   "text": "håller Krog",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    768,
+    606,
+    865
+   ],
+   "text": "No 531.",
+   "conf": 0.989
+  }
+ ]
+}

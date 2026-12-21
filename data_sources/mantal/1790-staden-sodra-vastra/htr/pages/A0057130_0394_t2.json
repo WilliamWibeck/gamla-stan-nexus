@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0394_t2.jpg",
+ "width": 875,
+ "height": 1197,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    1,
+    616,
+    92
+   ],
+   "text": "2 Bodgeson",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    52,
+    631,
+    158
+   ],
+   "text": "Jac: Lundqvist",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    111,
+    623,
+    195
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    172,
+    650,
+    285
+   ],
+   "text": "Jan Abr: Hammert",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    244,
+    624,
+    334
+   ],
+   "text": "2 pigor",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    298,
+    638,
+    433
+   ],
+   "text": "15: dubl: fenstl",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    485,
+    671,
+    820,
+    820
+   ],
+   "text": "Stockhm",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    890,
+    866,
+    1071
+   ],
+   "text": "Sålunda wara Texerad",
+   "conf": 0.877
+  }
+ ]
+}

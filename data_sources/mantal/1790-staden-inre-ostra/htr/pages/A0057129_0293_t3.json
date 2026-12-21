@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0293_t3.jpg",
+ "width": 870,
+ "height": 1247,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    2,
+    619,
+    94
+   ],
+   "text": "Skredd: Carl",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    61,
+    619,
+    141
+   ],
+   "text": "Belm",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    113,
+    642,
+    185
+   ],
+   "text": "1: medal uhr.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    161,
+    644,
+    264
+   ],
+   "text": "hust:",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    213,
+    604,
+    349
+   ],
+   "text": "Ahrsten, Lars",
+   "conf": 0.759
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    290,
+    627,
+    396
+   ],
+   "text": "Österberg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    346,
+    650,
+    443
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    480,
+    650,
+    598
+   ],
+   "text": "Cancellisten i",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    563,
+    657,
+    696
+   ],
+   "text": "1181. HofRätten Fr.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    629,
+    660,
+    727
+   ],
+   "text": "Gropman",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    678,
+    659,
+    771
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.955
+  }
+ ]
+}

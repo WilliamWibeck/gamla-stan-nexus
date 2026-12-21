@@ -1,0 +1,63 @@
+{
+ "version": 2,
+ "n_lines": 7,
+ "model_heads": [
+  2,
+  5
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Ulltwäddaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lars",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "Brudh",
+    "head_name": "An: Sr",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Abra",
+      "count": 1,
+      "ages": [
+       42
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "No 453"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "image": "R0002231_0039.jpg",
+ "width": 3000,
+ "height": 2423,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    632,
+    100,
+    1053,
+    165
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    160,
+    1369,
+    277
+   ],
+   "text": "någon stund samtalat. Deri:",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    247,
+    1332,
+    364
+   ],
+   "text": "från hade Ankarström åter",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    336,
+    1308,
+    467
+   ],
+   "text": "gådt hem at spisa middag,",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    429,
+    1383,
+    550
+   ],
+   "text": "hwarefter han Klockan än ge¬",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    523,
+    1311,
+    656
+   ],
+   "text": "färligen 2 utgåds för at til",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    607,
+    1370,
+    732
+   ],
+   "text": "knifwens eller dolkens vär¬",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    702,
+    1358,
+    825
+   ],
+   "text": "sande köpa någre dertil tjen¬",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    801,
+    1345,
+    921
+   ],
+   "text": "tige filar, i hvilket af¬",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    880,
+    1361,
+    1001
+   ],
+   "text": "seende han först ingått til en",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    982,
+    1345,
+    1101
+   ],
+   "text": "uti hörnhuset nära Ankar¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1075,
+    1370,
+    1175
+   ],
+   "text": "ströms hemwist boende Nema¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1162,
+    1356,
+    1287
+   ],
+   "text": "kare, hwars namn han nu ej",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1265,
+    1362,
+    1382
+   ],
+   "text": "kunde sig erinra, och efter den",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1343,
+    1319,
+    1486
+   ],
+   "text": "anwisning han derstädes und¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1437,
+    1339,
+    1587
+   ],
+   "text": "fått, hade han begifwit sig",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1542,
+    1361,
+    1658
+   ],
+   "text": "til en å Badstufwugatan å",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1647,
+    1342,
+    1757
+   ],
+   "text": "Södermalm nära Rågwalds",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1743,
+    1328,
+    1867
+   ],
+   "text": "backe belägen Sockerbruks",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1830,
+    1328,
+    1955
+   ],
+   "text": "bod, der han för Tio Styfwer",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1928,
+    1409,
+    2049
+   ],
+   "text": "tilhandlat sig en fil, hwarmed",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    2010,
+    1352,
+    2105
+   ],
+   "text": "han genast förfogat sig hem",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2004,
+    82,
+    2392,
+    157
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    139,
+    2733,
+    239
+   ],
+   "text": "och uti sin kammare med samma",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    226,
+    2747,
+    333
+   ],
+   "text": "fit förfärdigat den å Knifwen be¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    319,
+    2712,
+    426
+   ],
+   "text": "fintelige hulling; äfwen som han",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    388,
+    2739,
+    519
+   ],
+   "text": "med filande och slipning å båda",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    478,
+    2724,
+    587
+   ],
+   "text": "sidor den samma hwästat. Sedan",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    568,
+    2708,
+    685
+   ],
+   "text": "han slutat detta arbete, hade han",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    655,
+    2710,
+    772
+   ],
+   "text": "klockan wid pass 6 gått ut, at",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    756,
+    2731,
+    874
+   ],
+   "text": "hälsa på Capitaine Gyllencreutz, hwar¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    851,
+    2740,
+    972
+   ],
+   "text": "est han qvarblifwit til klockan, 8,",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    939,
+    2719,
+    1064
+   ],
+   "text": "och hade derunder då ej warit",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1035,
+    2758,
+    1161
+   ],
+   "text": "annan främmande, än en Ritmä¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1138,
+    2701,
+    1267
+   ],
+   "text": "stare, som informerat Gyllencreutz",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1214,
+    2753,
+    1339
+   ],
+   "text": "Swägerska, en i huset warande Jung¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1324,
+    2712,
+    1440
+   ],
+   "text": "fru Tanderfeldt uti ritande. Deri¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1420,
+    2679,
+    1544
+   ],
+   "text": "från hade Ankarström begifwit",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1510,
+    2735,
+    1623
+   ],
+   "text": "sig åter hem, och sedan han ätit",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1609,
+    2719,
+    1743
+   ],
+   "text": "aftonmåltid, hade han gått up¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1709,
+    2718,
+    1815
+   ],
+   "text": "i sin Kammare, der han genast",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1799,
+    2707,
+    1920
+   ],
+   "text": "i beredskap framtagit pistoler",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1899,
+    2704,
+    2009
+   ],
+   "text": "ne och knifwen, samt deruppå",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1980,
+    2665,
+    2102
+   ],
+   "text": "lagt sig en stund at sofwa. Så",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    2067,
+    2724,
+    2162
+   ],
+   "text": "snart han upwaknat hade han",
+   "conf": 0.997
+  }
+ ]
+}

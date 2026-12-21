@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0278_t2.jpg",
+ "width": 903,
+ "height": 881,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    14,
+    684,
+    133
+   ],
+   "text": "Skeps Piens Hust:",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    92,
+    683,
+    179
+   ],
+   "text": "Sara Ekman",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    149,
+    633,
+    241
+   ],
+   "text": "man på flottan",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    190,
+    625,
+    305
+   ],
+   "text": "Foster dr",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    255,
+    646,
+    384
+   ],
+   "text": "håller Krog",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    335,
+    477,
+    461
+   ],
+   "text": "N: 196.",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    380,
+    671,
+    476
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    499,
+    650,
+    608
+   ],
+   "text": "Skomak: gess",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    584,
+    655,
+    703
+   ],
+   "text": "hust: An: Ma",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    647,
+    618,
+    728
+   ],
+   "text": "Broberg",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    707,
+    643,
+    824
+   ],
+   "text": "tjenstl. Caisa",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    758,
+    642,
+    835
+   ],
+   "text": "B: Klint",
+   "conf": 0.898
+  }
+ ]
+}

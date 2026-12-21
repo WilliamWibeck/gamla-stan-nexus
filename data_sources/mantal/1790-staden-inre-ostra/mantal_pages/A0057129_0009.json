@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  2,
+  18,
+  24,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 17,
+   "answer": {
+    "head_title": "Kranhandl:",
+    "head_name": "Joh Skock i Comp. med Wendlieus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Frants",
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl",
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       25,
+       2,
+       26,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "pr wagnshästar",
+     "pr wagnshästar",
+     "Cont: skrif.n"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 20,
+   "answer": {
+    "head_title": "And: Segerstedt",
+    "head_name": "And: Segerstedt",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "wid",
+      "name": "Postwärket",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 23,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 30,
+   "answer": {
+    "head_title": "ÖfwerInspector",
+    "head_name": "Gripshus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "enk",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 9,
+      "ages": [
+       23,
+       10
+      ]
+     }
+    ],
+    "items": [
+     "16: dubl: fenst.",
+     "1: våning omthyrd."
+    ],
+    "rent": "183: 16"
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 38,
+   "answer": {
+    "head_title": "Köping",
+    "head_name": "Trägårds Änka",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Modr: Cafféskjänks",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Ank Ekenberg",
+      "count": 1,
+      "ages": [
+       7
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Claßon Per Anderßon i Koppermundh",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Håller Caffehus",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "på Hust. Dittlings",
+     "privilegier."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  18,
+  22,
+  24,
+  31
+ ]
+}

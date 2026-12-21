@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0050_t1.jpg",
+ "width": 954,
+ "height": 1200,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    456,
+    464,
+    698,
+    559
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    485,
+    694,
+    619
+   ],
+   "text": "Kramhand",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    597,
+    693,
+    710
+   ],
+   "text": "Eric Lundberg Petsr",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    654,
+    682,
+    748
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    721,
+    687,
+    803
+   ],
+   "text": "Hust.",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    776,
+    690,
+    849
+   ],
+   "text": "1: guldschr",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    793,
+    689,
+    911
+   ],
+   "text": "KramHandl:",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    885,
+    677,
+    969
+   ],
+   "text": "Engel Gevalm",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    935,
+    669,
+    1037
+   ],
+   "text": "som betjent.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    992,
+    675,
+    1104
+   ],
+   "text": "Jungfru Elsa",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1059,
+    652,
+    1157
+   ],
+   "text": "Soph: Lang",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    1123,
+    675,
+    1197
+   ],
+   "text": "pigan",
+   "conf": 0.985
+  }
+ ]
+}

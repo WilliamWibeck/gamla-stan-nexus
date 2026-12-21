@@ -1,0 +1,215 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  14,
+  16,
+  19,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 13,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "Joh Ekenstrum",
+    "head_sex": null,
+    "head_age": 48,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       43
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Gr. Öman",
+      "count": 1,
+      "ages": [
+       2,
+       36,
+       15
+      ]
+     }
+    ],
+    "items": [
+     "Rsdr: 41: 32",
+     "7: dubl. fenst.",
+     "4 mkl: do"
+    ],
+    "rent": "41: 32"
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 15,
+   "answer": {
+    "head_title": "Swärmodren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       73
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 18,
+   "answer": {
+    "head_title": "Kellinghausen",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 73,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Linkrämare",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 25,
+   "answer": {
+    "head_title": "Hust: An: Hindtsberg",
+    "head_name": "An: Hindtsberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6,
+       15
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "Mål: Apehåll:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Jordmander",
+      "name": null,
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "hust",
+      "name": null,
+      "count": 1,
+      "ages": [
+       42
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "N. 794."
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "Victualiehandl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "Rs: 50."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  14,
+  16,
+  19,
+  26,
+  30
+ ]
+}

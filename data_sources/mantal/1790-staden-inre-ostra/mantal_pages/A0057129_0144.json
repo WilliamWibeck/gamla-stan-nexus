@@ -1,0 +1,153 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  13,
+  14,
+  25,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "Kämnären",
+    "head_name": "Carl Rydin",
+    "head_sex": "m",
+    "head_age": 65,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Frun",
+      "count": 1,
+      "ages": [
+       60
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Rßr",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "16 dubl: senstl",
+     "8: mkl. do",
+     "6 mindre do",
+     "årl. hyra"
+    ],
+    "rent": "161: 5: 4"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 24,
+   "answer": {
+    "head_title": "Guldsmeds Ap¬",
+    "head_name": "Cath: Stoltz",
+    "head_sex": "f",
+    "head_age": 52,
+    "widow": true,
+    "people": [
+     {
+      "role": "Barnmorska",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Juda",
+      "count": 1,
+      "ages": [
+       21,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "Betjent",
+      "name": "Levin. Sam: Meijer",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "man",
+      "name": "Isac N:",
+      "count": 1,
+      "ages": [
+       383
+      ]
+     }
+    ],
+    "items": [
+     "3 Sr.",
+     "tynstl",
+     "man skrift hos Jac.",
+     "Isac N: 383."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 26,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Gesäls",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "550"
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 33,
+   "answer": {
+    "head_title": "Änk.",
+    "head_name": "Lena Dun¬derhake",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": true,
+    "people": [
+     {
+      "role": "Gesäll",
+      "name": "Joh: Lindahl",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "551",
+     "385."
+    ],
+    "rent": "385."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  25,
+  27
+ ]
+}

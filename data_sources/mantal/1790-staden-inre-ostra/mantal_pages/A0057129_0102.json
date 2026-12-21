@@ -1,0 +1,150 @@
+{
+ "version": 2,
+ "n_lines": 24,
+ "model_heads": [
+  3,
+  8,
+  12,
+  17,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Beniem C: Com:",
+    "head_name": "Ol: Bergius",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silfsuss"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 10,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Lisa",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "Carl Ström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hos",
+      "name": "Wissmans",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 16,
+   "answer": {
+    "head_title": "Bokbind:",
+    "head_name": "Pet: Björnström",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": true,
+    "people": [
+     {
+      "role": "tjenstf.",
+      "name": "Soph Lindmarck",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 21,
+   "answer": {
+    "head_title": "Ext: Kam: Dreng",
+    "head_name": "Joh: Chr. Reiman",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "perssons Cassan",
+     "Tornwäcktar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 24,
+   "answer": {
+    "head_title": "Hust:",
+    "head_name": "Carl Malmgren",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  11,
+  17,
+  22
+ ]
+}

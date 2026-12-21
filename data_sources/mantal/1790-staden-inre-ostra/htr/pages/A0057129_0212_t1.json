@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0212_t1.jpg",
+ "width": 867,
+ "height": 1247,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    354,
+    598,
+    456
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    387,
+    556,
+    503
+   ],
+   "text": "Krono Lager",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    471,
+    590,
+    561
+   ],
+   "text": "Källaredreng.",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    531,
+    589,
+    633
+   ],
+   "text": "Pet. Uhrberg",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    585,
+    592,
+    705
+   ],
+   "text": "Hust.",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    670,
+    596,
+    745
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    724,
+    588,
+    832
+   ],
+   "text": "håller Krog",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    786,
+    512,
+    884
+   ],
+   "text": "Sr: 435:",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    133,
+    925,
+    592,
+    1097
+   ],
+   "text": "Hyrs Laquaijen",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    1037,
+    593,
+    1154
+   ],
+   "text": "Steph: Lange¬",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1105,
+    589,
+    1208
+   ],
+   "text": "tjustl:",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    1185,
+    415,
+    1245
+   ],
+   "text": "Attest N: 686.",
+   "conf": 0.908
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  2,
+  6,
+  12,
+  19,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Alm 103 Kamereraren",
+    "head_name": "Carlan Aulin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 8,
+   "answer": {
+    "head_title": "M 404 Kammarskrifn",
+    "head_name": "And: Borg",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "BruksPatron och Groshandl.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 18,
+   "answer": {
+    "head_title": "Änkan",
+    "head_name": "G: C: Falck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "den Carl",
+      "count": 1,
+      "ages": [
+       68
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1250: Skatts Smide.",
+     "upsagt Burskap."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 21,
+   "answer": {
+    "head_title": "Committ",
+    "head_name": "Jan P: Ol:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1. gd uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 36,
+   "answer": {
+    "head_title": "Predikn",
+    "head_name": "Lars Rebren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "J: Dannerus",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Eva Stenberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Meubler och äkta",
+     "forgyllning",
+     "RDr 200",
+     "29 dubl: fenst.",
+     "20: enkla do",
+     "num med sedan"
+    ],
+    "rent": "årl. Hyra"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  10,
+  12,
+  19,
+  22
+ ]
+}

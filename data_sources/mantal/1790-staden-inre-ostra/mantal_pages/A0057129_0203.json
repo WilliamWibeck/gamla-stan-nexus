@@ -1,0 +1,220 @@
+{
+ "version": 2,
+ "n_lines": 44,
+ "model_heads": [
+  7,
+  12,
+  23,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "Tunbindaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 11,
+   "answer": {
+    "head_title": "Kyrkoherden",
+    "head_name": "Asplunds andel",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "RDr 50.",
+     "8: dubl: fenstl:"
+    ],
+    "rent": "RDr 50."
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 22,
+   "answer": {
+    "head_title": "Tunbindare",
+    "head_name": "Cath: Asplund",
+    "head_sex": "f",
+    "head_age": 26,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 7,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "1 Dr 2 do kr",
+     "2 dubl senstl",
+     "7: enk: do"
+    ],
+    "rent": "Rs: 33:16"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 32,
+   "answer": {
+    "head_title": "Timbindaren",
+    "head_name": "Er: Hollén",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jan Er: Grandin",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ol. Olofsson",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Carl Pet: Granbom",
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: silf utan",
+     "1: sistl uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 44,
+   "answer": {
+    "head_title": "Gros Handl: Hust.",
+    "head_name": "Dahlman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lov",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Lisa",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22,
+       18,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       30,
+       1,
+       30
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "dubl: fem st.",
+     "2 mk do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  12,
+  23,
+  33
+ ]
+}

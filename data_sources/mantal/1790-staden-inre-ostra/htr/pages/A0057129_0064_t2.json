@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0064_t2.jpg",
+ "width": 999,
+ "height": 1435,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    1,
+    679,
+    113
+   ],
+   "text": "tjenstl Gr. Spiring",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    153,
+    668,
+    275
+   ],
+   "text": "Crom: Musicus",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    218,
+    200,
+    343
+   ],
+   "text": "227.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    246,
+    664,
+    340
+   ],
+   "text": "Fr: Jos: Wirthe",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    304,
+    668,
+    397
+   ],
+   "text": "pigan.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    548,
+    666,
+    686
+   ],
+   "text": "Qvart: Juno",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    656,
+    667,
+    834
+   ],
+   "text": "228 Tyske Kyrkans",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    772,
+    573,
+    865
+   ],
+   "text": "Hus.",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    844,
+    662,
+    952
+   ],
+   "text": "8: dub. fenstl",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    915,
+    627,
+    1018
+   ],
+   "text": "10: rid. do",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    976,
+    667,
+    1092
+   ],
+   "text": "årlig hyren Rsd",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    1051,
+    663,
+    1200
+   ],
+   "text": "Klädståndet",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1180,
+    502,
+    1266
+   ],
+   "text": "No 9.",
+   "conf": 0.995
+  }
+ ]
+}

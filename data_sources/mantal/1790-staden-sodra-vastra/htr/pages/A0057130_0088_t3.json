@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0088_t3.jpg",
+ "width": 908,
+ "height": 1007,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    20,
+    485,
+    82
+   ],
+   "text": "N: 180.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    52,
+    680,
+    201
+   ],
+   "text": "Groshandl: Änk",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    138,
+    697,
+    237
+   ],
+   "text": "An: Ma Wrelman",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    197,
+    643,
+    281
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    253,
+    648,
+    339
+   ],
+   "text": "upsagt burskap",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    312,
+    642,
+    400
+   ],
+   "text": "Källaren antsgod.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    367,
+    662,
+    486
+   ],
+   "text": "19: dubl: samptl",
+   "conf": 0.762
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    428,
+    658,
+    541
+   ],
+   "text": "Jungfru Sus: Helenia",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    495,
+    650,
+    599
+   ],
+   "text": "Rutsk: Er: Landgren",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    536,
+    632,
+    628
+   ],
+   "text": "1: sist. uhr",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    585,
+    648,
+    670
+   ],
+   "text": "hust.",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    485,
+    626,
+    652,
+    690
+   ],
+   "text": "son",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    494,
+    655,
+    659,
+    724
+   ],
+   "text": "2 pigor",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    677,
+    670,
+    783
+   ],
+   "text": "2 rummed sidan mina",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    746,
+    637,
+    847
+   ],
+   "text": "1: par wagnshästar:",
+   "conf": 0.89
+  }
+ ]
+}

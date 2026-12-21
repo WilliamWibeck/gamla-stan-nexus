@@ -1,0 +1,189 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  3,
+  8,
+  17,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Jouvel",
+      "name": "Ajnsäl",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Gust: Malmgren",
+    "head_name": "Gust: Malmgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       46
+      ]
+     },
+     {
+      "role": "hri",
+      "name": "Hoffsten",
+      "count": 1,
+      "ages": [
+       542
+      ]
+     },
+     {
+      "role": "Wacktmäst.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       62
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": "75"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 16,
+   "answer": {
+    "head_title": "Chr: Thun",
+    "head_name": "Chr: Thun",
+    "head_sex": null,
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma Reg:",
+      "count": 1,
+      "ages": [
+       40
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Systerdotr: Br: Ma",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr.",
+     "Msr 100.",
+     "14 dub. fanstl:"
+    ],
+    "rent": "årl: Hyra\n100."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 21,
+   "answer": {
+    "head_title": "BodsJungfrun",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lisa Rosling",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "544"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 29,
+   "answer": {
+    "head_title": "Öman",
+    "head_name": "Hust. Johan Lotta Hasserström",
+    "head_sex": "m",
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Sergeants",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Man i Finland",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Pigan",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  17,
+  22
+ ]
+}

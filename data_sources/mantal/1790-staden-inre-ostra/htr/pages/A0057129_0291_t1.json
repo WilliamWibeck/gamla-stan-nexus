@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0291_t1.jpg",
+ "width": 919,
+ "height": 1170,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    321,
+    660,
+    421
+   ],
+   "text": "Transport",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    97,
+    422,
+    628,
+    571
+   ],
+   "text": "Qvart: Botes.",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    545,
+    554,
+    635
+   ],
+   "text": "N: 744 et 745.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    102,
+    595,
+    670,
+    737
+   ],
+   "text": "1168 Informat.s Bokhål:",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    680,
+    620,
+    812
+   ],
+   "text": "G: Todes Hus",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    751,
+    658,
+    874
+   ],
+   "text": "hyra uptages Husen",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    827,
+    649,
+    905
+   ],
+   "text": "N: 24 detta Qvarter.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    888,
+    656,
+    985
+   ],
+   "text": "6: dul: C: Const.",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    949,
+    568,
+    1049
+   ],
+   "text": "4: enk. do",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    1008,
+    588,
+    1140
+   ],
+   "text": "4. mindre do",
+   "conf": 0.979
+  }
+ ]
+}

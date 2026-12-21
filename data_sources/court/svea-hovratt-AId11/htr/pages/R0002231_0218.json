@@ -1,0 +1,660 @@
+{
+ "image": "R0002231_0218.jpg",
+ "width": 3000,
+ "height": 2400,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    562,
+    40,
+    1036,
+    123
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    113,
+    1261,
+    241
+   ],
+   "text": "tingshausen, Düben; Grefwar",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    209,
+    1349,
+    309
+   ],
+   "text": "Döhna eller någon Ribbing, el¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    281,
+    1329,
+    402
+   ],
+   "text": "ler någon af fordna Kame¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    363,
+    1334,
+    463
+   ],
+   "text": "rater wid Garditt eller wän¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    456,
+    505,
+    523
+   ],
+   "text": "ner.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    504,
+    1326,
+    602
+   ],
+   "text": "Måtte denna min sann¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    590,
+    1308,
+    684
+   ],
+   "text": "färdiga berättelse, och mitt",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    655,
+    1316,
+    764
+   ],
+   "text": "snart instundande lagliga",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    735,
+    1340,
+    850
+   ],
+   "text": "straff, milldra den afsky, jag",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    807,
+    1320,
+    904
+   ],
+   "text": "och mitt minne Lärer wäl¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    888,
+    1336,
+    993
+   ],
+   "text": "ka hos deße män, mine ford¬",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    961,
+    1315,
+    1058
+   ],
+   "text": "na wänner, hos det Stånd",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1040,
+    1335,
+    1142
+   ],
+   "text": "hwaraf jag warit medlem¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1112,
+    1312,
+    1217
+   ],
+   "text": "och hos samtelige Sweriges",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1183,
+    1270,
+    1300
+   ],
+   "text": "Innebyggare. Fengelset,",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1268,
+    993,
+    1343
+   ],
+   "text": "den 25 Martii 1792.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    736,
+    1341,
+    1325,
+    1463
+   ],
+   "text": "Adolph Ludvig Ribbing.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1423,
+    1314,
+    1546
+   ],
+   "text": "Grefwe Ribbing, hos hvilken för¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1504,
+    1322,
+    1620
+   ],
+   "text": "märktes rörelse och ånger",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1589,
+    1313,
+    1693
+   ],
+   "text": "öfwer sitt brott, men tilli¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1663,
+    1215,
+    1776
+   ],
+   "text": "ka en frimodighet, som",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1733,
+    1313,
+    1853
+   ],
+   "text": "tycktes wittna om mycken",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1816,
+    1337,
+    1927
+   ],
+   "text": "uprigtighet, förklarade, at",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1896,
+    1326,
+    2016
+   ],
+   "text": "han till alla delar widginge",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1978,
+    1302,
+    2098
+   ],
+   "text": "och förblefwo wid ofwanin¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    2057,
+    1293,
+    2173
+   ],
+   "text": "tagne sin bekiännelse, och",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    2147,
+    1305,
+    2250
+   ],
+   "text": "förmälte sig hafwa den",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1917,
+    59,
+    2355,
+    153
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    159,
+    2692,
+    276
+   ],
+   "text": "samma egenhändigt skrifwit och un¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    242,
+    2699,
+    368
+   ],
+   "text": "derskrifwit, med bedyrande derjem¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    336,
+    2673,
+    439
+   ],
+   "text": "te, at han deruti icke dölgt det",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    425,
+    2657,
+    522
+   ],
+   "text": "ringaste, som honom om detta",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    506,
+    2698,
+    615
+   ],
+   "text": "faseliga brott woro kunnogt, u¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    600,
+    2680,
+    713
+   ],
+   "text": "tan upgifwit att med den uprik",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    673,
+    2678,
+    789
+   ],
+   "text": "tighet, som et waknat samwe¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    767,
+    2677,
+    875
+   ],
+   "text": "te fordrat och icke kunnat til¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    856,
+    2676,
+    981
+   ],
+   "text": "låta at inskränka; Hwaruppå",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    939,
+    2614,
+    1054
+   ],
+   "text": "Grefwen återfördes i Arresten.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1697,
+    1012,
+    2686,
+    1152
+   ],
+   "text": "Efter det Kong. HofRätten wi¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1111,
+    2694,
+    1242
+   ],
+   "text": "dare tillsagt wakthafwande Of¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1202,
+    2663,
+    1317
+   ],
+   "text": "ficeraren, at uphämta Kamar¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1285,
+    2699,
+    1407
+   ],
+   "text": "Junkaren Grefwe Claes Fredriks¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1360,
+    2650,
+    1479
+   ],
+   "text": "son Horn och han efter någon",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1453,
+    2683,
+    1593
+   ],
+   "text": "stund blifwit instäld, lät Kongl.",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1544,
+    2656,
+    1697
+   ],
+   "text": "HofRätten bemälte Grefwe",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1637,
+    2654,
+    1754
+   ],
+   "text": "29 år gammal föreläsas,",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1726,
+    2673,
+    1846
+   ],
+   "text": "ej mindre hans den 22 och 23",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1814,
+    2678,
+    1941
+   ],
+   "text": "sistledne Martii skrifteligen förfat¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1892,
+    2652,
+    2007
+   ],
+   "text": "tade och underskrifne bekännelse,",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1982,
+    2690,
+    2082
+   ],
+   "text": "än det swar, han på de af Öfwer¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    2062,
+    2694,
+    2182
+   ],
+   "text": "Råthålla reEmbetet förestälde frå¬",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    2148,
+    2667,
+    2255
+   ],
+   "text": "gor den 30 i berörde månad af¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2855,
+    88,
+    2914,
+    172
+   ],
+   "text": "39",
+   "conf": 0.964
+  }
+ ]
+}

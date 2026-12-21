@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0196_t3.jpg",
+ "width": 890,
+ "height": 1164,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    0,
+    545,
+    84
+   ],
+   "text": "hus.",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    23,
+    636,
+    150
+   ],
+   "text": "årl hyra",
+   "conf": 0.715
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    111,
+    612,
+    217
+   ],
+   "text": "Rsdr 44: 21: 7.",
+   "conf": 0.769
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    166,
+    606,
+    280
+   ],
+   "text": "9: ankla femst",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    236,
+    564,
+    346
+   ],
+   "text": "1: mindre do",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    372,
+    646,
+    489
+   ],
+   "text": "För detta Frälse",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    469,
+    639,
+    585
+   ],
+   "text": "Inspectoren Joh.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    530,
+    609,
+    622
+   ],
+   "text": "Stoos",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    578,
+    644,
+    678
+   ],
+   "text": "hust.",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    652,
+    590,
+    736
+   ],
+   "text": "varit fria.",
+   "conf": 0.905
+  }
+ ]
+}

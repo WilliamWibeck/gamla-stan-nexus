@@ -1,0 +1,223 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  13,
+  15,
+  16,
+  21,
+  25,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "KrainHandtaren",
+    "head_name": "Carstens Hus.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Sara Gr. Wenander",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Ma Ringbom",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "18: dubl: fenst.",
+     "15: mkl: do"
+    ],
+    "rent": "153: 10: 8."
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 14,
+   "answer": {
+    "head_title": "Ullkam:n",
+    "head_name": "änka",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 20,
+   "answer": {
+    "head_title": "Com: Coll: Hust.",
+    "head_name": "Ba Nyström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 24,
+   "answer": {
+    "head_title": "Aproshandl:",
+    "head_name": "Carl Chr. Pauli",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "rum",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gl.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "sedan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "säng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "rum",
+     "gl.",
+     "sedan",
+     "säng"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 28,
+   "answer": {
+    "head_title": "Pedagoges Magr",
+    "head_name": "Ridelius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       55
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 34,
+   "answer": {
+    "head_title": "Penninge Räknar",
+    "head_name": "Carl Karin Brefn",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Kps Din L:L:",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Ekman",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1: gs uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  15,
+  21,
+  25,
+  29
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  2,
+  8,
+  13,
+  19,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Mr",
+    "head_name": "Jon. Bergman",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1: do uhr"
+    ],
+    "rent": "No 60 Sergeants Hust."
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 12,
+   "answer": {
+    "head_title": "Caivalisa Sivers",
+    "head_name": "Caivalisa Sivers",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "i finland",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Afsked",
+      "name": "Skog",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "waktar",
+      "name": "And",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Åkerberg",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": "Gust. Brandw? Sold.",
+    "head_name": "Ingeb: Jungvall",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       3
+      ]
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Skrädd: Gesäl",
+    "head_name": "Els Schultz",
+    "head_sex": null,
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Sven",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "Stånd Drabanten",
+    "head_name": "Er: Åkerberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       6,
+       3,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  13,
+  18,
+  22
+ ]
+}

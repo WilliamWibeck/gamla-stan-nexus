@@ -1,0 +1,888 @@
+{
+ "image": "R0002232_0286.jpg",
+ "width": 3000,
+ "height": 2426,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    565,
+    60,
+    943,
+    163
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    152,
+    1265,
+    247
+   ],
+   "text": "ej eller wore här fråga om en",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    218,
+    1268,
+    325
+   ],
+   "text": "blott och naken bekännelse af ett",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    279,
+    1272,
+    381
+   ],
+   "text": "okändt brott. Den grufliga miß¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    352,
+    1305,
+    460
+   ],
+   "text": "gjärning hwartil Grefwen erkjändt",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    427,
+    1296,
+    535
+   ],
+   "text": "sig wara skyldig wore ty wärr",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    495,
+    1230,
+    589
+   ],
+   "text": "til hela swenska Allmänhetens",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    565,
+    1282,
+    668
+   ],
+   "text": "bestörtning, både känd och fullbor¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    623,
+    1258,
+    721
+   ],
+   "text": "dad; och deßutom saknades under",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    689,
+    1265,
+    786
+   ],
+   "text": "denna ransakning hwarken anled¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    762,
+    1274,
+    871
+   ],
+   "text": "ningar til Grefwens deltagande",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    838,
+    1246,
+    937
+   ],
+   "text": "i brottet, eller sådane skjäl, som",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    898,
+    1250,
+    989
+   ],
+   "text": "woro beswärande, än mindre",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    958,
+    1246,
+    1061
+   ],
+   "text": "omständigheter, som bekännelsen",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1025,
+    1228,
+    1134
+   ],
+   "text": "styrka. På det Grefwen sjelf",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1088,
+    1219,
+    1198
+   ],
+   "text": "måtte få öfwertygelse härom",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1185,
+    1229,
+    1269
+   ],
+   "text": "upregade nu Actor, huruludes",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1239,
+    1213,
+    1351
+   ],
+   "text": "sedan Ankarström af de wid",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1302,
+    1228,
+    1408
+   ],
+   "text": "Konunga mordets wärkstäl¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1384,
+    1232,
+    1488
+   ],
+   "text": "lande nyttjade Pistoler blif¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1447,
+    1233,
+    1559
+   ],
+   "text": "wit rögd och mißgjärningen",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1514,
+    1246,
+    1628
+   ],
+   "text": "widgått; men innan han än¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1584,
+    1254,
+    1690
+   ],
+   "text": "nu kommit til en sannfär¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1637,
+    1221,
+    1736
+   ],
+   "text": "dig bekännelse om sina med¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1713,
+    786,
+    1815
+   ],
+   "text": "brotsliga, det af",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1713,
+    1233,
+    1822
+   ],
+   "text": "brotsliga, det af Grefwe Rib¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    726,
+    1713,
+    837,
+    1763
+   ],
+   "text": "emot",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    826,
+    1722,
+    1226,
+    1824
+   ],
+   "text": "Grefwe Rib¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1787,
+    1173,
+    1889
+   ],
+   "text": "bing blifwit yppadt, at han",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1849,
+    1255,
+    1942
+   ],
+   "text": "om Thorsdagen den 15. Mars med",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1918,
+    1245,
+    2008
+   ],
+   "text": "Grefwe Horn och Ankarström wa¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1981,
+    1238,
+    2085
+   ],
+   "text": "rit tilsammans på Hufvudstad:",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    2041,
+    1242,
+    2143
+   ],
+   "text": "at Ankarströms utlåtelser en",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    478,
+    2095,
+    742,
+    2140
+   ],
+   "text": "om Konungen",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    2106,
+    649,
+    2197
+   ],
+   "text": "Konungen",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    664,
+    2112,
+    1231,
+    2203
+   ],
+   "text": "både då och wid an¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    2171,
+    1209,
+    2263
+   ],
+   "text": "dra samtal med Grefwarne",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1042,
+    2241,
+    1217,
+    2305
+   ],
+   "text": "Horn",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1527,
+    56,
+    1570,
+    105
+   ],
+   "text": "2.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1949,
+    75,
+    2296,
+    173
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1738,
+    133,
+    2681,
+    251
+   ],
+   "text": "Horn och Ribbing nöjt hat och mißnöje",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1731,
+    229,
+    2686,
+    335
+   ],
+   "text": "mot Konungen: at Ankarström den",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1732,
+    315,
+    2693,
+    421
+   ],
+   "text": "olyckliga Fredagen på eftermiddagen",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1731,
+    391,
+    2695,
+    499
+   ],
+   "text": "jämte Grefwe Horn warit hos Gref¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1728,
+    459,
+    2701,
+    576
+   ],
+   "text": "we Ribbing här i Staden, då de öf¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2110,
+    527,
+    2310,
+    596
+   ],
+   "text": "öfwerens",
+   "conf": 0.898
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1810,
+    530,
+    1919,
+    586
+   ],
+   "text": "ens",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1731,
+    555,
+    2698,
+    650
+   ],
+   "text": "wer kommit at gå på Masqueraden",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1727,
+    567,
+    1871,
+    623
+   ],
+   "text": "wer",
+   "conf": 0.924
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1727,
+    613,
+    2634,
+    727
+   ],
+   "text": "och Grefwe Ribbing wist dem sin",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1730,
+    692,
+    2649,
+    812
+   ],
+   "text": "domino och sina twära stöflar",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1734,
+    778,
+    2706,
+    902
+   ],
+   "text": "och at Grefwe Ribbing på Masquera¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1726,
+    854,
+    2656,
+    955
+   ],
+   "text": "den, sedan han och de andra blif¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1729,
+    948,
+    2687,
+    1055
+   ],
+   "text": "wit dem asquerade, talt med Ankar¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1733,
+    1022,
+    2679,
+    1146
+   ],
+   "text": "ström på et sätt, som gifwit an¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1739,
+    1105,
+    2682,
+    1226
+   ],
+   "text": "ledning til mißtankar. Då Gref¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1737,
+    1191,
+    2682,
+    1311
+   ],
+   "text": "wen den 18. sidstledne Mars på såda¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1730,
+    1282,
+    2669,
+    1390
+   ],
+   "text": "ne mot honom inlupne anlednin¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1733,
+    1357,
+    2666,
+    1472
+   ],
+   "text": "gar, blifwit til Öfwerståtkjälla¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1722,
+    1451,
+    2641,
+    1560
+   ],
+   "text": "re Embetet inkallad, hade han,",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1724,
+    1532,
+    2663,
+    1640
+   ],
+   "text": "under enskildt förhör, intet er¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1725,
+    1611,
+    2646,
+    1713
+   ],
+   "text": "känt alla deßa omständigheter,",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1723,
+    1674,
+    2642,
+    1785
+   ],
+   "text": "utan först under confrontation",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2586,
+    1743,
+    2780,
+    1826
+   ],
+   "text": "widgått",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1724,
+    1748,
+    2619,
+    1859
+   ],
+   "text": "med Grefwe Horn de samma i",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1726,
+    1827,
+    2633,
+    1925
+   ],
+   "text": "kändt. Derpå hade den 19. Mars",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1731,
+    1894,
+    2660,
+    2013
+   ],
+   "text": "fölgt Ankarströms bekännelse om",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1727,
+    1976,
+    2667,
+    2097
+   ],
+   "text": "sina medbrottsliga, hwilken inne¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1724,
+    2035,
+    2666,
+    2157
+   ],
+   "text": "höllo det samma som Grefwen",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2032,
+    2111,
+    2140,
+    2165
+   ],
+   "text": "sielf",
+   "conf": 0.922
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1720,
+    2116,
+    2060,
+    2235
+   ],
+   "text": "sedermera",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2067,
+    2128,
+    2654,
+    2252
+   ],
+   "text": "erkjändt, och under",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2494,
+    2217,
+    2651,
+    2312
+   ],
+   "text": "Gref¬",
+   "conf": 0.982
+  }
+ ]
+}

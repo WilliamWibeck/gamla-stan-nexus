@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0230_t1.jpg",
+ "width": 917,
+ "height": 1282,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    363,
+    650,
+    468
+   ],
+   "text": "N: Ar, tils 27. Transport",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    444,
+    639,
+    543
+   ],
+   "text": "Taffeltäckare",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    520,
+    651,
+    628
+   ],
+   "text": "Hust: Hellström",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    588,
+    512,
+    678
+   ],
+   "text": "Hus.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    635,
+    632,
+    757
+   ],
+   "text": "årl: Hyra d: 83: 16",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    716,
+    638,
+    829
+   ],
+   "text": "13: rickl: fenstl:",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    833,
+    655,
+    974
+   ],
+   "text": "Hof Paffeltäck",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    913,
+    652,
+    1018
+   ],
+   "text": "Nils Hellström",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    975,
+    638,
+    1071
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    1032,
+    643,
+    1131
+   ],
+   "text": "Hust.",
+   "conf": 0.768
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1092,
+    646,
+    1209
+   ],
+   "text": "2 Sr 1 do",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    1184,
+    647,
+    1264
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  }
+ ]
+}

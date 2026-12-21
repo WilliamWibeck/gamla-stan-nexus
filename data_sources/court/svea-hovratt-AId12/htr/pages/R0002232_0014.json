@@ -1,0 +1,612 @@
+{
+ "image": "R0002232_0014.jpg",
+ "width": 3000,
+ "height": 2459,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    627,
+    74,
+    1034,
+    218
+   ],
+   "text": "den 16. April.",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    192,
+    1395,
+    317
+   ],
+   "text": "häraf genom Befälhafwande officeraren",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    277,
+    1410,
+    379
+   ],
+   "text": "instäld, hwarvid Herr Baron och Ge¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    354,
+    1394,
+    450
+   ],
+   "text": "neral Majoren inlämnade et af ho¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    433,
+    1408,
+    545
+   ],
+   "text": "nom i 3ne puncter författadt egen¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    505,
+    1397,
+    624
+   ],
+   "text": "händigt underteknadt skrifteligt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    592,
+    1390,
+    732
+   ],
+   "text": "anförande, lydande ord i¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    671,
+    1346,
+    815
+   ],
+   "text": "från ord som följer:",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    479,
+    766,
+    999,
+    868
+   ],
+   "text": "Aldra ödmjukast,",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    829,
+    1378,
+    968
+   ],
+   "text": "1o Om jag för måltiden den högst",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    930,
+    1434,
+    1033
+   ],
+   "text": "\"olyckeliga dag eller efter måltiden",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1017,
+    1382,
+    1116
+   ],
+   "text": "\"til bränvin eller Caffe drickande",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1080,
+    1420,
+    1190
+   ],
+   "text": "# utmanad Cancellie Rådet Engeström och",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1154,
+    1381,
+    1289
+   ],
+   "text": "\"Ofwerste Lieutenanten Lilljehorn utur",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1235,
+    1385,
+    1367
+   ],
+   "text": "\" min sängkamare, förändrar",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1339,
+    893,
+    1437
+   ],
+   "text": "intet händelsen.",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1415,
+    1402,
+    1548
+   ],
+   "text": "\" 2o Äfven so lite beviser något Herr",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1520,
+    1412,
+    1625
+   ],
+   "text": "\"Advocat Fiscalens förmodeliga van¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1579,
+    1402,
+    1730
+   ],
+   "text": "\"liga intygande om Baron Bjelkes",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1665,
+    1389,
+    1795
+   ],
+   "text": "\"ypperligare förstånds gåfwor och",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1747,
+    1376,
+    1875
+   ],
+   "text": "\" redighet då han med des död",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1831,
+    1385,
+    1978
+   ],
+   "text": "# fullkomlig bestyrkt des oredig¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1932,
+    984,
+    2067
+   ],
+   "text": "\"het och galenskap.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    2017,
+    1411,
+    2162
+   ],
+   "text": "3o Drängen Nils Åberg ibland mit",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    2141,
+    1312,
+    2224
+   ],
+   "text": "\"husfolk är en Elfva års",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1949,
+    90,
+    2352,
+    211
+   ],
+   "text": "den 16. April.",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    178,
+    2696,
+    283
+   ],
+   "text": "bonde gosse, upfödd af mig som jag",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    274,
+    2648,
+    370
+   ],
+   "text": "således bör rätta. Stockholm i",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    343,
+    2479,
+    440
+   ],
+   "text": "\" min arrest den 16de April 1792.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2166,
+    384,
+    2706,
+    537
+   ],
+   "text": "\"Carl Fried: Pechlin.\"",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    467,
+    2675,
+    621
+   ],
+   "text": "Efter upläsande häraf förbehöll",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    574,
+    2698,
+    717
+   ],
+   "text": "sig Actor, at hwad de 2ne först¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    670,
+    2682,
+    770
+   ],
+   "text": "nämnde puncterne angick, få de",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    739,
+    2691,
+    872
+   ],
+   "text": "samma wid et annat tilfälle",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    820,
+    2701,
+    948
+   ],
+   "text": "besvara; och widkommande den",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    899,
+    2665,
+    1024
+   ],
+   "text": "3dje om gossen Åbergs hörande,",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1002,
+    2727,
+    1123
+   ],
+   "text": "så wore den samma genom",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1076,
+    2668,
+    1191
+   ],
+   "text": "Actors redan gjorde medgif¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1157,
+    2720,
+    1272
+   ],
+   "text": "wande, at Åberg, såsom minder¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1226,
+    2689,
+    1366
+   ],
+   "text": "årig, kunde utan Ed sin be¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1331,
+    2676,
+    1457
+   ],
+   "text": "rättelse afgifwa, undanröjd.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1731,
+    1419,
+    2673,
+    1561
+   ],
+   "text": "På efterfrågan om jäf",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1512,
+    2674,
+    1617
+   ],
+   "text": "wore emot de öfriga så¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1581,
+    2717,
+    1728
+   ],
+   "text": "som witnen åberopade Per¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1682,
+    2718,
+    1806
+   ],
+   "text": "soner, hvilka samtelige nu",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1742,
+    2726,
+    1924
+   ],
+   "text": "förekallades, anmälte Baron",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1835,
+    2710,
+    1987
+   ],
+   "text": "Hjerta sig wara Systerson til Herr",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1911,
+    2673,
+    2069
+   ],
+   "text": "Baron och General Majoren Pechlins",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    2018,
+    2690,
+    2189
+   ],
+   "text": "framledna fru; deruti Herr",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    2101,
+    2750,
+    2230
+   ],
+   "text": "Baron och General Majoren äfwen instämde.",
+   "conf": 0.985
+  }
+ ]
+}

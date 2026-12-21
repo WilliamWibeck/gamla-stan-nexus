@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0148_t1.jpg",
+ "width": 945,
+ "height": 1040,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    448,
+    680,
+    538
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    481,
+    661,
+    627
+   ],
+   "text": "Kronor drengs",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    588,
+    631,
+    684
+   ],
+   "text": "Ankari Sta",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    643,
+    648,
+    729
+   ],
+   "text": "Lindlöf¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    705,
+    658,
+    807
+   ],
+   "text": "Foster dotr A:o",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    765,
+    554,
+    842
+   ],
+   "text": "Lisa",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    813,
+    669,
+    902
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    873,
+    674,
+    1001
+   ],
+   "text": "håller Krog N: 398.",
+   "conf": 0.932
+  }
+ ]
+}

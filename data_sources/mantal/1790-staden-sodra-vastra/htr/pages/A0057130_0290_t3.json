@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0290_t3.jpg",
+ "width": 898,
+ "height": 1155,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    23,
+    675,
+    130
+   ],
+   "text": "Elevan vid Musical.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    106,
+    661,
+    204
+   ],
+   "text": "Academn Joh: Gust:",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    176,
+    607,
+    283
+   ],
+   "text": "Grönros",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    265,
+    656,
+    415
+   ],
+   "text": "255 Do Joh: Faxell",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    424,
+    641,
+    574
+   ],
+   "text": "56 Stalldr: änkl",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    518,
+    655,
+    636
+   ],
+   "text": "A: Fernström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    575,
+    783,
+    699
+   ],
+   "text": "den No Jac: — 20.",
+   "conf": 0.894
+  }
+ ]
+}

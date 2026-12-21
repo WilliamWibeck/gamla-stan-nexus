@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0009_t3.jpg",
+ "width": 809,
+ "height": 888,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    1,
+    348,
+    22
+   ],
+   "text": "1735",
+   "conf": 0.354
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    1,
+    591,
+    107
+   ],
+   "text": "ÖfwerInspector:",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    57,
+    563,
+    168
+   ],
+   "text": "Gripshus.",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    121,
+    590,
+    234
+   ],
+   "text": "16: dubl: fenst.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    196,
+    525,
+    319
+   ],
+   "text": "9: enk: do",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    268,
+    635,
+    401
+   ],
+   "text": "årl: Hyra R: 183: 16.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    345,
+    623,
+    490
+   ],
+   "text": "1: våning omthyrd.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    550,
+    633,
+    670
+   ],
+   "text": "Stads Fiscalen i Lin¬",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    632,
+    630,
+    753
+   ],
+   "text": "Köping, Trägårds Änka",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    692,
+    627,
+    762
+   ],
+   "text": "dotren",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    717,
+    628,
+    845
+   ],
+   "text": "Modr: Cafféskjänks",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    810,
+    611,
+    886
+   ],
+   "text": "Ank Ekenberg",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    859,
+    630,
+    886
+   ],
+   "text": "Claßon Per Anderßon i Koppermundh",
+   "conf": 0.471
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  3,
+  9,
+  18,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Matts Sundstens",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "huggare",
+    "head_name": "Ma Löfqvist",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Gr: Lena",
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "Peruque måhl",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       4,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 12,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl Fr: Liljeberg",
+    "head_sex": "m",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gesen Jan Ir",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 17,
+   "answer": {
+    "head_title": "Coopv: Skepp",
+    "head_name": "I: Nystedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dottren",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. gd uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 25,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Mo Lin",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "arle",
+      "name": "Hyra",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Rdr",
+      "count": 5,
+      "ages": [
+       89,
+       21,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "49: dubl: fenst.",
+     "3. enklado",
+     "75 Winskjänken"
+    ],
+    "rent": "589"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 27,
+   "answer": {
+    "head_title": "S: D:",
+    "head_name": "Holtzheit",
+    "head_sex": null,
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  14,
+  18,
+  26
+ ]
+}

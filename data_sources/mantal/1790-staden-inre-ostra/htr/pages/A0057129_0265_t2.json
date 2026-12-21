@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0265_t2.jpg",
+ "width": 960,
+ "height": 1087,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    20,
+    637,
+    141
+   ],
+   "text": "Jungfruarna",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    78,
+    589,
+    217
+   ],
+   "text": "Antonsin",
+   "conf": 0.517
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    175,
+    587,
+    271
+   ],
+   "text": "håller Schola.",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    81,
+    845,
+    652,
+    1021
+   ],
+   "text": "vart: Pygmalion",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    948,
+    490,
+    1014
+   ],
+   "text": "N: 695.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    74,
+    972,
+    650,
+    1085
+   ],
+   "text": "160. 108 D Finska Kyrkans",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1046,
+    592,
+    1085
+   ],
+   "text": "i",
+   "conf": 0.33
+  }
+ ]
+}

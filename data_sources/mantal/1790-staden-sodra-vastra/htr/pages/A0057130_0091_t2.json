@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0091_t2.jpg",
+ "width": 1067,
+ "height": 1464,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    11,
+    669,
+    127
+   ],
+   "text": "BruksBokhål¬",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    85,
+    679,
+    201
+   ],
+   "text": "Gust. Hoffman",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    146,
+    609,
+    225
+   ],
+   "text": "1. Ske uhr",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    179,
+    640,
+    258
+   ],
+   "text": "Hust.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    240,
+    641,
+    332
+   ],
+   "text": "dotte Wendla Sta",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    295,
+    639,
+    384
+   ],
+   "text": "Fosterson",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    358,
+    648,
+    455
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    446,
+    654,
+    580
+   ],
+   "text": "Kammar För¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    554,
+    659,
+    643
+   ],
+   "text": "wandten Carl",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    602,
+    680,
+    687
+   ],
+   "text": "Zandt",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    645,
+    467,
+    734
+   ],
+   "text": "i Kr. Coll.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    661,
+    663,
+    767
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    842,
+    651,
+    963
+   ],
+   "text": "Skrädd: Gesäl",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    928,
+    661,
+    1019
+   ],
+   "text": "Jon: Renström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    978,
+    659,
+    1078
+   ],
+   "text": "wid opera värkstad",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    1038,
+    667,
+    1156
+   ],
+   "text": "Hust.",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    463,
+    1098,
+    654,
+    1193
+   ],
+   "text": "son",
+   "conf": 0.868
+  }
+ ]
+}

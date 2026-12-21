@@ -1,0 +1,226 @@
+{
+ "version": 2,
+ "n_lines": 43,
+ "model_heads": [
+  2,
+  10,
+  28,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Jouveleraren",
+    "head_name": "J: C:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Maas",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Zach: Levin",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gd use",
+     "1: gd uhr",
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 26,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "St: Livin",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Årl: Bodhyra",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "RDr",
+      "count": 5,
+      "ages": [
+       26,
+       8
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Cr: Levin",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Pet: Geting",
+      "count": 1,
+      "ages": [
+       23,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gosar",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Gust: Säfvenberg",
+      "count": 1,
+      "ages": [
+       20,
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Rågv: Hertzelius",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Melall åsa",
+      "count": 2,
+      "ages": [
+       2,
+       1,
+       23,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "10: dubl: fast.",
+     "do",
+     "10: anklad",
+     "1: do uhr",
+     "1: Sr uhr",
+     "1: Eqvipage Häst."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 30,
+   "answer": {
+    "head_title": "Kranhandln",
+    "head_name": "Wm Schvartz",
+    "head_sex": null,
+    "head_age": 88,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 43,
+   "answer": {
+    "head_title": "Bodgaren",
+    "head_name": "L: G:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "resa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "2: rum med sidan",
+     "menbler",
+     "1: do med äkta för gylla dången",
+     "30: dubl: fenst.",
+     "10: ankla do",
+     "3 mindre do",
+     "anl: Hynna"
+    ],
+    "rent": "316: 5:4."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  28,
+  31
+ ]
+}

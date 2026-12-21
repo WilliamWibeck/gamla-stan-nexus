@@ -1,0 +1,213 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  3,
+  8,
+  12,
+  18,
+  24,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "soldat",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Wahlin",
+    "head_name": "Wahlin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Gs Dott:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Mo Gr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "soldat",
+      "name": "ogifte",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Spegel Pfabriq:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "Arbet",
+    "head_name": "Olof Löfström",
+    "head_sex": null,
+    "head_age": 49,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Löfström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Mynt arbet",
+     "Er: Bergström"
+    ],
+    "rent": "244"
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Lönn",
+    "head_sex": "m",
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "No",
+      "count": 1,
+      "ages": [
+       2,
+       9,
+       24
+      ]
+     },
+     {
+      "role": "enhörning",
+      "name": "Hultén",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "Silf.",
+     "uhr"
+    ],
+    "rent": "85"
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 27,
+   "answer": {
+    "head_title": "S:",
+    "head_name": "Do Pet: Aström",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": "86."
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 30,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "Aphål Lundqvist",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Skogland",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "87."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  12,
+  18,
+  24,
+  28
+ ]
+}

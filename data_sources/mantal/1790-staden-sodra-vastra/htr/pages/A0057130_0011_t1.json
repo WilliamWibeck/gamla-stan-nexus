@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0011_t1.jpg",
+ "width": 913,
+ "height": 1128,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    392,
+    653,
+    489
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    464,
+    639,
+    604
+   ],
+   "text": "Skrädd:s Gesäl:",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    99,
+    527,
+    143,
+    629
+   ],
+   "text": "26.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    568,
+    646,
+    666
+   ],
+   "text": "Er: Hoffman",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    643,
+    590,
+    746
+   ],
+   "text": "sas Öberg N. 19.",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    756,
+    673,
+    906
+   ],
+   "text": "Guldsmedsgesäl",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    99,
+    817,
+    152,
+    910
+   ],
+   "text": "27.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    848,
+    682,
+    958
+   ],
+   "text": "Mr Björckegren",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    923,
+    645,
+    1012
+   ],
+   "text": "1: sist. åhr",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    984,
+    605,
+    1095
+   ],
+   "text": "hos Enroth N: 20.",
+   "conf": 0.971
+  }
+ ]
+}

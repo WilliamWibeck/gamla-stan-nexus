@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0088_t1.jpg",
+ "width": 1001,
+ "height": 1336,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    427,
+    712,
+    553
+   ],
+   "text": "No 242. Transport",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    458,
+    494,
+    556
+   ],
+   "text": "No 42.",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    509,
+    697,
+    622
+   ],
+   "text": "Agenten och Gros¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    589,
+    695,
+    694
+   ],
+   "text": "Handlaren Selées",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    655,
+    597,
+    733
+   ],
+   "text": "Änke Fru",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    725,
+    690,
+    823
+   ],
+   "text": "Son, Carl Wilhm",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    793,
+    700,
+    882
+   ],
+   "text": "Protocolls Secreterare",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    856,
+    690,
+    953
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    918,
+    687,
+    1014
+   ],
+   "text": "dottr: Lovisa",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    968,
+    684,
+    1051
+   ],
+   "text": "1: gulduse",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    1023,
+    688,
+    1115
+   ],
+   "text": "Fröken Petron:",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1084,
+    695,
+    1171
+   ],
+   "text": "Linnerhielm",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    1145,
+    698,
+    1246
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1212,
+    609,
+    1286
+   ],
+   "text": "Meubler.",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    1241,
+    693,
+    1334
+   ],
+   "text": "1: Egrs page Häst.",
+   "conf": 0.8
+  }
+ ]
+}

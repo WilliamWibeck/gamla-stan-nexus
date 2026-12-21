@@ -1,0 +1,155 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  2,
+  10,
+  18,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Skredd:",
+    "head_name": "Wärkgesäll",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Samt",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       36,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1: silt. uhr",
+     "hos Chr. Wollin N. 183."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 17,
+   "answer": {
+    "head_title": "Stads Tapitserar",
+    "head_name": "Ol: Sponglund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "siltjust",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Jan Er\nÖman",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "hosen",
+      "name": "Jac: Levin",
+      "count": 1,
+      "ages": [
+       20,
+       35,
+       10
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Mäst.",
+    "head_name": "Olof Österborg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Apsäl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Dan Sverd",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "vid Opera värkst",
+     "Do",
+     "fing N: 184."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  18,
+  22
+ ]
+}

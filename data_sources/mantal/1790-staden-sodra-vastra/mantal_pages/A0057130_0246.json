@@ -1,0 +1,214 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  6,
+  14,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Afsk: HofJungkaren",
+    "head_name": "Lostierna",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 13,
+   "answer": {
+    "head_title": "Hof Conditors",
+    "head_name": "Hankan Keiser",
+    "head_sex": null,
+    "head_age": 69,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "RDr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dubl",
+      "name": null,
+      "count": 13,
+      "ages": []
+     },
+     {
+      "role": "ank.",
+      "name": null,
+      "count": 13,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gd uhr",
+     "RDr 108: 16:",
+     "13: dubl: fanstl",
+     "13: ank. do"
+    ],
+    "rent": "105: 26: 8"
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 21,
+   "answer": {
+    "head_title": "Hattstofferare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jänkl",
+      "name": "M: C:",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "Boman",
+      "name": null,
+      "count": 1,
+      "ages": [
+       68,
+       15
+      ]
+     },
+     {
+      "role": "Sergeantshustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       25
+      ]
+     },
+     {
+      "role": "man i fält",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "93"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 34,
+   "answer": {
+    "head_title": "Conditorie",
+    "head_name": "Hafva",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Georg Dan Böken",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "Wilh",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lundin",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Olof",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       3,
+       26,
+       4
+      ]
+     },
+     {
+      "role": "equippage",
+      "name": "häst",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1: gr uhr",
+     "1: gs uhr",
+     "1: Eqvipage häst",
+     "hust."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  14,
+  22
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0307_t2.jpg",
+ "width": 885,
+ "height": 995,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    7,
+    582,
+    102
+   ],
+   "text": "arl. Hyra",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    74,
+    582,
+    174
+   ],
+   "text": "Rsdr 331: 32.",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    133,
+    396,
+    209
+   ],
+   "text": "men bet: sjelf",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    193,
+    399,
+    258
+   ],
+   "text": "bod och Magnz¬",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    218,
+    506,
+    340
+   ],
+   "text": "Hyrd med 175:",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    289,
+    601,
+    390
+   ],
+   "text": "Jerst: Ny 156: 32:",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    350,
+    626,
+    452
+   ],
+   "text": "36: dubl: fenstl",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    424,
+    565,
+    510
+   ],
+   "text": "15: enkl. do",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    472,
+    624,
+    583
+   ],
+   "text": "1: rum med siden",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    563,
+    538,
+    637
+   ],
+   "text": "Meubler",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    597,
+    612,
+    696
+   ],
+   "text": "1: arbets Häst.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    676,
+    611,
+    784
+   ],
+   "text": "Scholægosen Hindr.",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    747,
+    539,
+    849
+   ],
+   "text": "holm",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    799,
+    610,
+    924
+   ],
+   "text": "2: Bodgesar And:r",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    884,
+    609,
+    952
+   ],
+   "text": "Norlund",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    930,
+    617,
+    992
+   ],
+   "text": "And.s Beck",
+   "conf": 0.848
+  }
+ ]
+}

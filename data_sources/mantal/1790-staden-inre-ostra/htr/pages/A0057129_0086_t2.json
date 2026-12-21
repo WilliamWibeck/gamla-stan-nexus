@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0086_t2.jpg",
+ "width": 961,
+ "height": 1161,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    12,
+    559,
+    94
+   ],
+   "text": "N: 197: til 199.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    34,
+    695,
+    173
+   ],
+   "text": "Bagare Änk:",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    136,
+    696,
+    246
+   ],
+   "text": "Wahlbergs arfs",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    213,
+    532,
+    311
+   ],
+   "text": "hus.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    266,
+    697,
+    393
+   ],
+   "text": "årl: hyra Rp: 80:",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    351,
+    693,
+    476
+   ],
+   "text": "4: dubl: fem tl:",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    422,
+    604,
+    534
+   ],
+   "text": "2 enkla do",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    567,
+    692,
+    692
+   ],
+   "text": "Notarien vid",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    661,
+    678,
+    738
+   ],
+   "text": "Aucts Krimn",
+   "conf": 0.759
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    721,
+    692,
+    804
+   ],
+   "text": "No Leonh: Algren",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    770,
+    690,
+    893
+   ],
+   "text": "1: sist. uhr",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    843,
+    695,
+    958
+   ],
+   "text": "Hushål. Skrädd",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    911,
+    688,
+    1023
+   ],
+   "text": "Gesels Änkan",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    982,
+    663,
+    1089
+   ],
+   "text": "Br. H: Holm",
+   "conf": 0.844
+  }
+ ]
+}

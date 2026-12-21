@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0438_t2.jpg",
+ "width": 1036,
+ "height": 1006,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    15,
+    658,
+    185
+   ],
+   "text": "Wägskripl: Et",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    112,
+    120,
+    659,
+    295
+   ],
+   "text": "Inspector Bod",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    105,
+    252,
+    570,
+    447
+   ],
+   "text": "Cont: skrif.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    114,
+    410,
+    596,
+    575
+   ],
+   "text": "dito Åberg",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    115,
+    537,
+    569,
+    706
+   ],
+   "text": "Dito Pauli",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    105,
+    669,
+    663,
+    885
+   ],
+   "text": "Inspector Litz",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    109,
+    863,
+    529,
+    992
+   ],
+   "text": "dito Lind",
+   "conf": 0.9
+  }
+ ]
+}

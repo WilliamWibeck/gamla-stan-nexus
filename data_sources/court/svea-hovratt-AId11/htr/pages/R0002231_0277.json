@@ -1,0 +1,72 @@
+{
+ "image": "R0002231_0277.jpg",
+ "width": 3000,
+ "height": 2411,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    614,
+    59,
+    1013,
+    152
+   ],
+   "text": "Den 4. April",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    142,
+    1408,
+    249
+   ],
+   "text": "Herrar Ledamöter åtskiljdes.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    947,
+    216,
+    1304,
+    318
+   ],
+   "text": "pipeterson",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    167,
+    2258,
+    241,
+    2338
+   ],
+   "text": "do",
+   "conf": 0.66
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2794,
+    86,
+    2852,
+    153
+   ],
+   "text": "98.",
+   "conf": 0.989
+  }
+ ]
+}

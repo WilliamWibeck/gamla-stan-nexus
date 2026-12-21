@@ -1,0 +1,223 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  3,
+  9,
+  19,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Anicat Casseuren",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "N: M: Nyström",
+    "head_name": "Nyström",
+    "head_sex": null,
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       1,
+       2,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduse",
+     "1: gulduhr"
+    ],
+    "rent": "Hust."
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 18,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Pet: Hultén",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       42,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28,
+       4
+      ]
+     },
+     {
+      "role": "lönedreng",
+      "name": "Er: Blomberg",
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "gos",
+      "name": "en Jon: Nyman",
+      "count": 1,
+      "ages": [
+       26,
+       16,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 silf. uhr",
+     "1: silf. uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 27,
+   "answer": {
+    "head_title": "Sockenbagaren",
+    "head_name": "Ands Hytter",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "modren",
+      "name": "An: Mag:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Hytter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       34
+      ]
+     },
+     {
+      "role": "gossen",
+      "name": "Joh: Lindqvist",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 38,
+   "answer": {
+    "head_title": "Borgmäst.",
+    "head_name": "Forsbergs arfde",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "genkz",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "genkl",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "do",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "10: dub. fenstl:",
+     "13. do do"
+    ],
+    "rent": "140"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  19,
+  30
+ ]
+}

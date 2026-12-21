@@ -1,0 +1,188 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  9,
+  16,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Jonveleraren",
+    "head_name": "And: Hallman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gossen",
+      "name": "W:n Bildman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 14,
+   "answer": {
+    "head_title": "Wacktmäst.",
+    "head_name": "Pet: Edlander",
+    "head_sex": "m",
+    "head_age": 73,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       14,
+       15
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 21,
+   "answer": {
+    "head_title": "Kammermannen",
+    "head_name": "Joh: Wickmansson",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29,
+       1,
+       23
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr"
+    ],
+    "rent": "50"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 34,
+   "answer": {
+    "head_title": "Mr H Revisoren",
+    "head_name": "Sps Dir. Adrn",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ehn",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "son",
+      "name": "de 51 Gr Bataills fäldt",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "schärs Hust. Rebecka Reg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "dotr. Lotta Schansberg",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sn 52 Jungfru Sta Törnqvist",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  16,
+  22
+ ]
+}

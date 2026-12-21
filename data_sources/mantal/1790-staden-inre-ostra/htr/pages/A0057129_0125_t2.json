@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0125_t2.jpg",
+ "width": 926,
+ "height": 1316,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    20,
+    644,
+    148
+   ],
+   "text": "Kramhandlar",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    102,
+    647,
+    222
+   ],
+   "text": "Hust. Lundvik",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    165,
+    638,
+    265
+   ],
+   "text": "2 Sr 5.",
+   "conf": 0.781
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    235,
+    650,
+    354
+   ],
+   "text": "Man. Marstrand",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    404,
+    652,
+    525
+   ],
+   "text": "Peruque Mak.",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    481,
+    661,
+    595
+   ],
+   "text": "Math: Löngren",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    559,
+    642,
+    641
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    607,
+    654,
+    746
+   ],
+   "text": "Gaben Jan Ad:",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    681,
+    618,
+    785
+   ],
+   "text": "Dalberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    750,
+    441,
+    836
+   ],
+   "text": "21",
+   "conf": 0.529
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    833,
+    647,
+    957
+   ],
+   "text": "Kryddkram¬",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    106,
+    919,
+    662,
+    1055
+   ],
+   "text": "469. Berger Lindeberg",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    987,
+    658,
+    1079
+   ],
+   "text": "1: sist. uhr.",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    1039,
+    647,
+    1145
+   ],
+   "text": "Gustl",
+   "conf": 0.733
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    1097,
+    631,
+    1198
+   ],
+   "text": "3dje",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    1169,
+    653,
+    1281
+   ],
+   "text": "pigan",
+   "conf": 0.962
+  }
+ ]
+}

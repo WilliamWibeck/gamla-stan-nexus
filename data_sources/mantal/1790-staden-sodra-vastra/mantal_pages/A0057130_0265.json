@@ -1,0 +1,139 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  3,
+  26,
+  32,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 25,
+   "answer": {
+    "head_title": "Jouveleraren",
+    "head_name": "Franck Wilhelmsson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ext: Ord: Cancell:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Joh: Alqvist",
+      "count": 1,
+      "ages": [
+       43
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: gd uti",
+     "1 g. uhr.",
+     "16: dubl: fenstl",
+     "4: ankla do",
+     "1: Metall use.",
+     "årl hyra",
+     "Rsdr — 44: 21: 11.",
+     "weckohyran upgifvas. K: Dls"
+    ],
+    "rent": "44: 21: 11."
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Majoren",
+    "head_name": "Rob: Rosen",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Rosen",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Lindgren",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: gd up"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 33,
+   "answer": {
+    "head_title": "Majoren",
+    "head_name": "wid jemtl. Rte",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 39,
+   "answer": {
+    "head_title": "Cavaelleren hos Hertiginnan Fr:",
+    "head_name": "Klingsporr",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Zach Björklund",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: g. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  26,
+  32,
+  34
+ ]
+}

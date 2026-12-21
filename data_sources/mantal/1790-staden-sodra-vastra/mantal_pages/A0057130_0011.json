@@ -1,0 +1,210 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  4,
+  12,
+  19,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Skrädd:s",
+    "head_name": "Gesäl",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Gesäl",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 10,
+   "answer": {
+    "head_title": "Er: Hoffman",
+    "head_name": "sas Öberg N.",
+    "head_sex": null,
+    "head_age": 19,
+    "widow": false,
+    "people": [
+     {
+      "role": "Guldsmedsgesäl",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "Mr",
+      "name": "Björckegren",
+      "count": 1,
+      "ages": [
+       30,
+       25
+      ]
+     },
+     {
+      "role": "sist.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "åhr"
+    ],
+    "rent": "20."
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 18,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "Ol: Salenius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "hyra",
+     "fenstl."
+    ],
+    "rent": "66v 32"
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 26,
+   "answer": {
+    "head_title": "Knappmakaren",
+    "head_name": "J: H: Wulff",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gossen",
+      "name": "Carl Tiblin",
+      "count": 1,
+      "ages": [
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "Kam: Musicus",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: Sn uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 32,
+   "answer": {
+    "head_title": "J. Stranenski",
+    "head_name": "J. Stranenski",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "fru",
+      "name": "Frånt",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Do uhr.",
+     "Hust."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  12,
+  19,
+  27
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "image": "A0057130_0057_t3.jpg",
+ "width": 860,
+ "height": 1327,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    19,
+    654,
+    142
+   ],
+   "text": "Groshandlare",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    86,
+    639,
+    201
+   ],
+   "text": "Hust. Fru",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    155,
+    672,
+    242
+   ],
+   "text": "Langenberg",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    208,
+    651,
+    294
+   ],
+   "text": "Rgd uhr.",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    262,
+    660,
+    338
+   ],
+   "text": "man skrift i Comp.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    319,
+    671,
+    394
+   ],
+   "text": "med Tottie Arfvidson",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    371,
+    691,
+    479
+   ],
+   "text": "Laquaijen Almgren",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    486,
+    426,
+    685,
+    491
+   ],
+   "text": "1 Sr åhr",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    471,
+    646,
+    570
+   ],
+   "text": "Kutsk: Catofski¬",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    490,
+    516,
+    672,
+    579
+   ],
+   "text": "1. Sup",
+   "conf": 0.685
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    543,
+    790,
+    639
+   ],
+   "text": "hustreng. Åkerlund v 23.",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    604,
+    793,
+    691
+   ],
+   "text": "Kokarskan Lisa Abelman 40",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    653,
+    655,
+    770
+   ],
+   "text": "4. Pigor",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    718,
+    668,
+    827
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    800,
+    577,
+    869
+   ],
+   "text": "menbler",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    831,
+    661,
+    926
+   ],
+   "text": "1: do med do och",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    883,
+    663,
+    986
+   ],
+   "text": "säng med förgyl",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    940,
+    646,
+    1002
+   ],
+   "text": "och Eqvipaga",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    575,
+    971,
+    690,
+    1039
+   ],
+   "text": "hästar",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    959,
+    694,
+    1053
+   ],
+   "text": "3. st. wagnsgästar",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    1022,
+    643,
+    1127
+   ],
+   "text": "1. tjenst häst.",
+   "conf": 0.972
+  }
+ ]
+}

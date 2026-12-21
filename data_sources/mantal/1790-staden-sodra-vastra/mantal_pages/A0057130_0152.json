@@ -1,0 +1,162 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  8,
+  15,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Professoren och\nSecreteraren",
+    "head_name": "Joh: Carl Wilcke",
+    "head_sex": null,
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Z",
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 14,
+   "answer": {
+    "head_title": "Professoren och",
+    "head_name": "Madu: Doctor: Sparrman",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: rum med sidan",
+     "dång."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 22,
+   "answer": {
+    "head_title": "Registratoren",
+    "head_name": "Gust: Regner",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1 gd up."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 32,
+   "answer": {
+    "head_title": "Organisten vid Ridd Holms Kyrkan och Wacktmäst wid Wetenskaps Academ:",
+    "head_name": "Nils Wiklund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6,
+       1,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 Sr uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  15,
+  23
+ ]
+}

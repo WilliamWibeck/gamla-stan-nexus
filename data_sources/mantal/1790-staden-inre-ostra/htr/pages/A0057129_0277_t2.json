@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0277_t2.jpg",
+ "width": 869,
+ "height": 1062,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    3,
+    585,
+    63
+   ],
+   "text": "N: 725.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    41,
+    621,
+    153
+   ],
+   "text": "Linkwänare",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    127,
+    621,
+    260
+   ],
+   "text": "Ms Hellersten",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    194,
+    621,
+    280
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    251,
+    617,
+    359
+   ],
+   "text": "Hust.",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    318,
+    605,
+    403
+   ],
+   "text": "Dotr",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    380,
+    606,
+    476
+   ],
+   "text": "årl: Hyra",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    430,
+    597,
+    556
+   ],
+   "text": "Rsdr 68: 16",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    494,
+    641,
+    603
+   ],
+   "text": "14: en kl: fenstl",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    567,
+    570,
+    668
+   ],
+   "text": "2 mindre do",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    642,
+    640,
+    759
+   ],
+   "text": "Bodbetjenten",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    711,
+    633,
+    811
+   ],
+   "text": "Ol: Österman",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    759,
+    625,
+    836
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    812,
+    634,
+    919
+   ],
+   "text": "Bokhållare",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    876,
+    646,
+    1002
+   ],
+   "text": "Jöns Heggman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    941,
+    650,
+    1030
+   ],
+   "text": "3 pigor",
+   "conf": 0.899
+  }
+ ]
+}

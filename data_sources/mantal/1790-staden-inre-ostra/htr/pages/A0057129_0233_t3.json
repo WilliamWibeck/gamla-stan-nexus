@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0233_t3.jpg",
+ "width": 875,
+ "height": 946,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    539,
+    11,
+    793,
+    97
+   ],
+   "text": "hust: N:",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    48,
+    788,
+    200
+   ],
+   "text": "5. Pigor — 35",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    204,
+    833,
+    332
+   ],
+   "text": "3. Rum med Siden Tapoter",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    290,
+    842,
+    376
+   ],
+   "text": "och Siden Mellb.",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    335,
+    865,
+    461
+   ],
+   "text": "5. Krono med Riden Meub.",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    427,
+    840,
+    582
+   ],
+   "text": "2 pr wagnshustrur",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    524,
+    665,
+    656
+   ],
+   "text": "2. st: Ridhästar",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    592,
+    717,
+    688
+   ],
+   "text": "för Quinbetet",
+   "conf": 0.809
+  }
+ ]
+}

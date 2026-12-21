@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0129_t2.jpg",
+ "width": 872,
+ "height": 1175,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    51,
+    591,
+    161
+   ],
+   "text": "Cancellisten i",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    132,
+    608,
+    224
+   ],
+   "text": "Kam: Res: Joh:",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    186,
+    582,
+    275
+   ],
+   "text": "Kock",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    253,
+    619,
+    341
+   ],
+   "text": "1: gulduhn",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    302,
+    627,
+    385
+   ],
+   "text": "Hust.",
+   "conf": 0.745
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    354,
+    609,
+    436
+   ],
+   "text": "1: gulduhri",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    402,
+    566,
+    479
+   ],
+   "text": "son",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    449,
+    632,
+    564
+   ],
+   "text": "2 pigor",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    621,
+    644,
+    736
+   ],
+   "text": "v: Tull Fiscal:",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    710,
+    641,
+    796
+   ],
+   "text": "P: J: Junbeck",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    772,
+    638,
+    866
+   ],
+   "text": "1: gulduhn",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    827,
+    637,
+    913
+   ],
+   "text": "pigan",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    954,
+    649,
+    1064
+   ],
+   "text": "Nordbergske",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    1041,
+    647,
+    1133
+   ],
+   "text": "Bolags Fabriques",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    1102,
+    514,
+    1173
+   ],
+   "text": "boden.",
+   "conf": 0.974
+  }
+ ]
+}

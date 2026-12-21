@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0072_t1.jpg",
+ "width": 911,
+ "height": 1304,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    384,
+    656,
+    481
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    444,
+    636,
+    559
+   ],
+   "text": "Skomak: Hans",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    524,
+    586,
+    622
+   ],
+   "text": "Söderberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    591,
+    608,
+    688
+   ],
+   "text": "Hust:",
+   "conf": 0.765
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    646,
+    647,
+    764
+   ],
+   "text": "2 Gesäl: No Lind¬",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    458,
+    712,
+    647,
+    794
+   ],
+   "text": "ström",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    773,
+    649,
+    861
+   ],
+   "text": "Ms Skoström",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    838,
+    565,
+    975
+   ],
+   "text": "2 Gosar And",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    911,
+    475,
+    982
+   ],
+   "text": "Jac",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    965,
+    635,
+    1050
+   ],
+   "text": "pigan",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1019,
+    642,
+    1178
+   ],
+   "text": "Axt: Kammarskrifn",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    1133,
+    626,
+    1228
+   ],
+   "text": "Joh: Hedberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1207,
+    597,
+    1298
+   ],
+   "text": "19d uhr",
+   "conf": 0.798
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0387_t1.jpg",
+ "width": 932,
+ "height": 948,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    436,
+    682,
+    534
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    475,
+    480,
+    569
+   ],
+   "text": "No 961.",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    528,
+    664,
+    672
+   ],
+   "text": "GrosHandl. H.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    618,
+    666,
+    701
+   ],
+   "text": "Dahlman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    684,
+    664,
+    774
+   ],
+   "text": "weckohyran up¬",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    737,
+    669,
+    855
+   ],
+   "text": "gifvas i K: Ol: Can¬",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    810,
+    417,
+    888
+   ],
+   "text": "celliet.",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    829,
+    663,
+    946
+   ],
+   "text": "11: dubl. fenstl.",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    500,
+    911,
+    567,
+    946
+   ],
+   "text": "Jo",
+   "conf": 0.802
+  }
+ ]
+}

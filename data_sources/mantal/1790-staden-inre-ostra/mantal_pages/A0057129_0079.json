@@ -1,0 +1,184 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  10,
+  20,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Kammar Laqueij",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Abr: Lundebom",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "syster",
+      "name": "Soph:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "jungfru",
+      "name": "Stn Ma",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Apelberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. ute"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 19,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Nils Sandberg",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       1,
+       2
+      ]
+     },
+     {
+      "role": "gosse",
+      "name": "Jan Ad: Haldin",
+      "count": 2,
+      "ages": [
+       1,
+       2
+      ]
+     },
+     {
+      "role": "gosse",
+      "name": "Er: Berggren",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 5,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 26,
+   "answer": {
+    "head_title": "Hofmuntz tjänsk",
+    "head_name": "Peter Zetterling",
+    "head_sex": "m",
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "Häst."
+    ],
+    "rent": "[age: 18/15/16]"
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 33,
+   "answer": {
+    "head_title": "Skredd",
+    "head_name": "Chr:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hus",
+      "name": "Wollins",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "hyra",
+      "name": null,
+      "count": 1,
+      "ages": [
+       44,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "Rsdr 110: 37: 4",
+     "11: nekl: fenstl:",
+     "1: mindre do"
+    ],
+    "rent": "110: 37: 4"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  20,
+  28
+ ]
+}

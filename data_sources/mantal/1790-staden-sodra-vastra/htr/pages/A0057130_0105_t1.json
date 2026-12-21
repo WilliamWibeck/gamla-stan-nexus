@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0105_t1.jpg",
+ "width": 907,
+ "height": 1164,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    356,
+    651,
+    463
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    367,
+    368,
+    483
+   ],
+   "text": "No 227.",
+   "conf": 0.709
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    451,
+    639,
+    536
+   ],
+   "text": "Fabrigs Änkan",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    513,
+    639,
+    608
+   ],
+   "text": "An: Dor: Schönmeijer",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    579,
+    628,
+    657
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    617,
+    639,
+    702
+   ],
+   "text": "den Nath:",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    677,
+    626,
+    753
+   ],
+   "text": "1. do uhr",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    706,
+    632,
+    805
+   ],
+   "text": "dotr: Ulr. Carol:",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    780,
+    628,
+    874
+   ],
+   "text": "årl. Hyra",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    843,
+    584,
+    966
+   ],
+   "text": "RDr 161: 4 1/4.",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    915,
+    641,
+    996
+   ],
+   "text": "24: dubl: fenst",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    973,
+    601,
+    1064
+   ],
+   "text": "14 enk. do",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    1040,
+    635,
+    1143
+   ],
+   "text": "Cont:n bet: Isac",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1105,
+    642,
+    1162
+   ],
+   "text": "Northman",
+   "conf": 0.987
+  }
+ ]
+}

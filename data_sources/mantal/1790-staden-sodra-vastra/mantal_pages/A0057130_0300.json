@@ -1,0 +1,191 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  12,
+  23,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Capitaine och Slotts",
+    "head_name": "Byggmäst: Kersteins Hus.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 14,
+      "ages": [
+       6,
+       4
+      ]
+     },
+     {
+      "role": "ankla",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "mindre",
+      "name": null,
+      "count": 8,
+      "ages": []
+     }
+    ],
+    "items": [
+     "2 rum med Damars",
+     "Tapeter",
+     "dub. fenst.",
+     "ankla do",
+     "mindre do"
+    ],
+    "rent": "Rdr 391: 32"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 22,
+   "answer": {
+    "head_title": "Rs Stallmäst:",
+    "head_name": "C: G: von Stocrenström",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Laquaijer",
+      "name": "Chr.",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "Sr",
+      "name": "Corell",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "åhr",
+      "name": "Joh: Holmström",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "Rutskan",
+      "name": "Lars",
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "Hallberg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       39,
+       4
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Kjöksmäst.",
+    "head_name": "Sundgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: rum med sedan meubler.",
+     "40"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "Band Fabriq",
+    "head_name": "Tibergs Bod.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Fabriqn J. 202"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  23,
+  30
+ ]
+}

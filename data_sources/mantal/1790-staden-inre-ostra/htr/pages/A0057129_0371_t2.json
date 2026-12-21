@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0371_t2.jpg",
+ "width": 953,
+ "height": 1139,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    12,
+    591,
+    96
+   ],
+   "text": "N: 934 a 935.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    67,
+    631,
+    185
+   ],
+   "text": "Panter Musicus",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    134,
+    555,
+    211
+   ],
+   "text": "Fr. Arel",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    185,
+    605,
+    289
+   ],
+   "text": "hos härtig Carl",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    485,
+    220,
+    629,
+    268
+   ],
+   "text": "S: D: uti",
+   "conf": 0.724
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    549,
+    259,
+    627,
+    317
+   ],
+   "text": "H:",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    243,
+    548,
+    338
+   ],
+   "text": "lijns",
+   "conf": 0.717
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    310,
+    633,
+    401
+   ],
+   "text": "1: Sr 1 Dr 2",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    393,
+    636,
+    469
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    461,
+    628,
+    594
+   ],
+   "text": "Madren Beata",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    566,
+    633,
+    687
+   ],
+   "text": "Soph: Hernholst.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    716,
+    647,
+    877
+   ],
+   "text": "Cont:n bet: hust.",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    844,
+    627,
+    949
+   ],
+   "text": "Calvander¬",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    921,
+    617,
+    1017
+   ],
+   "text": "man skrifs hos",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    979,
+    504,
+    1083
+   ],
+   "text": "Arfvidsson",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    1003,
+    636,
+    1095
+   ],
+   "text": "son",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    1066,
+    643,
+    1126
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  }
+ ]
+}

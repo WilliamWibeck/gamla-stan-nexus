@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0009_t2.jpg",
+ "width": 947,
+ "height": 1171,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    0,
+    647,
+    139
+   ],
+   "text": "Kammarskrifn",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    87,
+    652,
+    203
+   ],
+   "text": "i Sjutulla och Do",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    154,
+    650,
+    251
+   ],
+   "text": "vid HofContoiret",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    211,
+    648,
+    340
+   ],
+   "text": "Magr Finarus",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    359,
+    662,
+    490
+   ],
+   "text": "18 Peruque Mackar",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    440,
+    665,
+    567
+   ],
+   "text": "Apehåls Häst.",
+   "conf": 0.724
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    509,
+    591,
+    595
+   ],
+   "text": "Lov: Öhrn",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    565,
+    637,
+    660
+   ],
+   "text": "lefver ej med man",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    460,
+    603,
+    644,
+    678
+   ],
+   "text": "1: do",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    653,
+    543,
+    764
+   ],
+   "text": "Friherar här.",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    781,
+    686,
+    918
+   ],
+   "text": "Mynderbetare",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    860,
+    671,
+    992
+   ],
+   "text": "Hust. St: Wäg¬",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    928,
+    672,
+    1028
+   ],
+   "text": "ström",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    991,
+    645,
+    1096
+   ],
+   "text": "beswär ej med man",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    1030,
+    652,
+    1122
+   ],
+   "text": "2 Dr",
+   "conf": 0.889
+  }
+ ]
+}

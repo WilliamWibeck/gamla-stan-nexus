@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0200_t3.jpg",
+ "width": 890,
+ "height": 1053,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    1,
+    645,
+    102
+   ],
+   "text": "Gesel: Pet: Holmberg",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    41,
+    638,
+    116
+   ],
+   "text": "Erics Winberg",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    96,
+    642,
+    189
+   ],
+   "text": "3: Gosur Carl Nis",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    149,
+    608,
+    237
+   ],
+   "text": "Er: Ägren¬",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    199,
+    640,
+    329
+   ],
+   "text": "Wolter Julius",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    391,
+    638,
+    530
+   ],
+   "text": "Skrädd. Gess",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    472,
+    648,
+    579
+   ],
+   "text": "ankl: H: Eklund",
+   "conf": 0.904
+  }
+ ]
+}

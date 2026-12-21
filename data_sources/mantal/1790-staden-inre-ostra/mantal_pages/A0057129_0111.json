@@ -1,0 +1,235 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  3,
+  13,
+  16,
+  19,
+  26,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "Klensmeden",
+    "head_name": "Er. Holmberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "fosterson",
+      "name": "gren",
+      "count": 1,
+      "ages": [
+       23,
+       15
+      ]
+     },
+     {
+      "role": "dubbla",
+      "name": null,
+      "count": 5,
+      "ages": []
+     },
+     {
+      "role": "enkla",
+      "name": null,
+      "count": 6,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "lynstl",
+     "5: dub. fem st.",
+     "6: enk: do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Joh:",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Brolm",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 18,
+   "answer": {
+    "head_title": null,
+    "head_name": "Jöran Hillström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Löfström",
+      "count": 1,
+      "ages": [
+       28,
+       25,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 25,
+   "answer": {
+    "head_title": "Gosar",
+    "head_name": "Jan Lundgren",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Anders Schärling",
+      "count": 1,
+      "ages": [
+       29,
+       19,
+       19
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hindrik Bomärck",
+      "count": 1,
+      "ages": [
+       29,
+       3,
+       30,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       20,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "44: 21: 4"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Skrädd: Mr",
+    "head_name": "Gustav Söderberg",
+    "head_sex": "m",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gustav",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 36,
+   "answer": {
+    "head_title": "Swärmodr:",
+    "head_name": "Biberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Apban",
+      "name": "Jan: Er: Löfqvist",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jan: Eri Forssberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  16,
+  19,
+  26,
+  31
+ ]
+}

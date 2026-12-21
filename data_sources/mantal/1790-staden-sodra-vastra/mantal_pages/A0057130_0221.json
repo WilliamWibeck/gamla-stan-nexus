@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "n_lines": 40,
+ "model_heads": [
+  4,
+  17,
+  28,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 16,
+   "answer": {
+    "head_title": "Lutsken",
+    "head_name": "Joh: Åkerberg",
+    "head_sex": null,
+    "head_age": 68,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "men bedt:",
+     "sjelf 16: 32.",
+     "Istr: 11: 32",
+     "Kulla",
+     "14. dubb: senstl",
+     "jembde",
+     "4 under do"
+    ],
+    "rent": "88: 16"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 27,
+   "answer": {
+    "head_title": "Postillon hos Han¬\ntig Carl, C: L:\nBergqvist",
+    "head_name": "Carl A: Grevesmuhl",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       40
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Pihl",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "2 do",
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 30,
+   "answer": {
+    "head_title": "Ol: Svederus",
+    "head_name": "Ol: Svederus",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "532"
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 40,
+   "answer": {
+    "head_title": "Hyrkutsken",
+    "head_name": "L. Åkerberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dreng",
+      "name": "C Jac:",
+      "count": 3,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Hagman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "And: Lindqvist",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "vagnar"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  17,
+  28,
+  31
+ ]
+}

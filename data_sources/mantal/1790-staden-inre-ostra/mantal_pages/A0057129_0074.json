@@ -1,0 +1,209 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  8,
+  15,
+  24,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "dub. fenst"
+    ],
+    "rent": "90"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 14,
+   "answer": {
+    "head_title": "Uhr Fabriqueur",
+    "head_name": "And: Wickman",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "And: Hoberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       26,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 22,
+   "answer": {
+    "head_title": "Kongl: Secreter:",
+    "head_name": "Fr: Nestius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Sara Ekebom",
+      "count": 1,
+      "ages": [
+       9,
+       10,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 37,
+   "answer": {
+    "head_title": "Extrahofmundskjänken",
+    "head_name": "Pet: Berglind",
+    "head_sex": "m",
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Lisa",
+      "count": 2,
+      "ages": [
+       62,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "guldehr",
+     "dubl: fenstl:",
+     "nekl: do",
+     "2 små do",
+     "2 små"
+    ],
+    "rent": "Rp: 230."
+   }
+  }
+ ],
+ "heads": [
+  8,
+  15,
+  24
+ ]
+}

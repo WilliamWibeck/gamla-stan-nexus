@@ -1,0 +1,60 @@
+{
+ "image": "A0057129_0320_t3.jpg",
+ "width": 890,
+ "height": 1022,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    38,
+    643,
+    136
+   ],
+   "text": "Do hans Castedt",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    101,
+    631,
+    216
+   ],
+   "text": "hos Biverlon N: 797.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    223,
+    614,
+    400
+   ],
+   "text": "Jungfru Lisa",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    324,
+    626,
+    430
+   ],
+   "text": "Brinck",
+   "conf": 0.913
+  }
+ ]
+}

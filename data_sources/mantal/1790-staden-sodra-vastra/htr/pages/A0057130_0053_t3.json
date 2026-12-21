@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0053_t3.jpg",
+ "width": 905,
+ "height": 862,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    72,
+    706,
+    183
+   ],
+   "text": "86 Wärderingsman",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    118,
+    707,
+    209
+   ],
+   "text": "And: Kihlgren",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    173,
+    667,
+    252
+   ],
+   "text": "1: Sr uhr.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    466,
+    211,
+    671,
+    281
+   ],
+   "text": "hust.",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    248,
+    663,
+    347
+   ],
+   "text": "den Studiosus",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    303,
+    656,
+    383
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    361,
+    688,
+    439
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    385,
+    697,
+    517
+   ],
+   "text": "hålle i Klädstånd",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    467,
+    597,
+    561
+   ],
+   "text": "No 6.",
+   "conf": 0.969
+  }
+ ]
+}

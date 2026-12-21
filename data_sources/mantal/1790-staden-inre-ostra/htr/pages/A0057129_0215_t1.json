@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0215_t1.jpg",
+ "width": 875,
+ "height": 968,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    153,
+    623,
+    233
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    201,
+    604,
+    309
+   ],
+   "text": "Exl: S: D: Bn",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    273,
+    599,
+    375
+   ],
+   "text": "sökarne Joh: Er.",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    325,
+    610,
+    435
+   ],
+   "text": "Nordblad",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    391,
+    622,
+    502
+   ],
+   "text": "Hust.",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    456,
+    616,
+    546
+   ],
+   "text": "son",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    497,
+    612,
+    643
+   ],
+   "text": "Rystren Berst:",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    575,
+    606,
+    670
+   ],
+   "text": "Moström",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    635,
+    615,
+    715
+   ],
+   "text": "pigan",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    731,
+    607,
+    859
+   ],
+   "text": "Skrädd: Mr",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    814,
+    627,
+    929
+   ],
+   "text": "Jon: Norberg",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    879,
+    618,
+    966
+   ],
+   "text": "Hust.",
+   "conf": 0.845
+  }
+ ]
+}

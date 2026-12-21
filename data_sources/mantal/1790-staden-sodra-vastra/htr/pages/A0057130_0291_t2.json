@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0291_t2.jpg",
+ "width": 914,
+ "height": 1039,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    1,
+    653,
+    132
+   ],
+   "text": "Do dosforsselius",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    133,
+    691,
+    263
+   ],
+   "text": "Do do Nyström",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    309,
+    682,
+    437
+   ],
+   "text": "Ext: Stads Pådrif.",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    396,
+    684,
+    490
+   ],
+   "text": "Pet: Hornstrand",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    455,
+    642,
+    546
+   ],
+   "text": "son.",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    543,
+    664,
+    691
+   ],
+   "text": "2 Ext: Rustkam",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    631,
+    658,
+    754
+   ],
+   "text": "dreng. Lars Forss",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    488,
+    704,
+    647,
+    781
+   ],
+   "text": "berg.",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    758,
+    660,
+    847
+   ],
+   "text": "Hust.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    464,
+    820,
+    668,
+    897
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    850,
+    656,
+    983
+   ],
+   "text": "Håller Krog",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    930,
+    539,
+    1013
+   ],
+   "text": "No 670",
+   "conf": 0.796
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0196_t1.jpg",
+ "width": 915,
+ "height": 1265,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    362,
+    641,
+    461
+   ],
+   "text": "Transport",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    390,
+    631,
+    541
+   ],
+   "text": "Skrädd: Gesä.",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    499,
+    634,
+    603
+   ],
+   "text": "Joh: Lindblad",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    575,
+    516,
+    692
+   ],
+   "text": "föreg N: 530.",
+   "conf": 0.704
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    691,
+    643,
+    833
+   ],
+   "text": "Do And:r Hellstén",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    854,
+    637,
+    997
+   ],
+   "text": "Besökne Änkt",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    960,
+    602,
+    1072
+   ],
+   "text": "A.s Cath: Lilja",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    1036,
+    588,
+    1121
+   ],
+   "text": "son",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    1085,
+    641,
+    1189
+   ],
+   "text": "Modren Tjäruwräk",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    1141,
+    639,
+    1247
+   ],
+   "text": "ank. Brolin",
+   "conf": 0.947
+  }
+ ]
+}

@@ -1,0 +1,672 @@
+{
+ "image": "R0002232_0366.jpg",
+ "width": 3000,
+ "height": 2367,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    519,
+    198,
+    858,
+    319
+   ],
+   "text": "Den 4. Maji",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    276,
+    1336,
+    385
+   ],
+   "text": "fällig, utan grundade sig på",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    366,
+    1336,
+    459
+   ],
+   "text": "föregången underrättelse och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    423,
+    1345,
+    527
+   ],
+   "text": "föresatts, ansåg actor derige¬",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    503,
+    1366,
+    609
+   ],
+   "text": "nom wara styrkt, at Herr Cancel¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    582,
+    1373,
+    667
+   ],
+   "text": "lie rådet efter egit medgifwan¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    654,
+    1353,
+    736
+   ],
+   "text": "de, förut hemma hade för",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    728,
+    1378,
+    822
+   ],
+   "text": "fattat en promemonie derom:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    787,
+    1344,
+    898
+   ],
+   "text": "At Herr Cancellie Rådet med",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    871,
+    1369,
+    968
+   ],
+   "text": "den samma warit hos Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    944,
+    1342,
+    1038
+   ],
+   "text": "Öfwerste Lieutonanten Liljehom",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1014,
+    1356,
+    1121
+   ],
+   "text": "i öfwerläggning och försedd med",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1084,
+    1333,
+    1190
+   ],
+   "text": "förtekning på Ekeferne för de",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1149,
+    1386,
+    1264
+   ],
+   "text": "här i Staden förlagde Rege¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1210,
+    1387,
+    1313
+   ],
+   "text": "mänter samt derefter för¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1292,
+    1386,
+    1383
+   ],
+   "text": "fogat sig til Herr General Majo¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1350,
+    1376,
+    1460
+   ],
+   "text": "sen Baron Pechein, hwarest och",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1428,
+    1371,
+    1519
+   ],
+   "text": "sluteligen samma dag, då olyc¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1494,
+    1396,
+    1587
+   ],
+   "text": "kan skedde, conference och öfwer¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1562,
+    1392,
+    1678
+   ],
+   "text": "läggning om de efter Konun¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1638,
+    1382,
+    1751
+   ],
+   "text": "gens frånfälle nödige an¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1713,
+    1374,
+    1819
+   ],
+   "text": "ställer, blef hållen; Och at,",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1779,
+    1388,
+    1882
+   ],
+   "text": "efter öfwerste Lieutenanten",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1859,
+    1372,
+    1961
+   ],
+   "text": "Liljehorns berättelse, den af",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1920,
+    1395,
+    2041
+   ],
+   "text": "Herr Cancellie Rådet då upgifne",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1991,
+    1389,
+    2092
+   ],
+   "text": "plan synts ofullständig; Kunde",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2760,
+    118,
+    2814,
+    191
+   ],
+   "text": "24.",
+   "conf": 0.928
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1916,
+    188,
+    2306,
+    301
+   ],
+   "text": "Den 4 Maji.",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    259,
+    2627,
+    373
+   ],
+   "text": "aldeles intet wederläg¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2000,
+    276,
+    2091,
+    327
+   ],
+   "text": "icke",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    286,
+    1983,
+    373
+   ],
+   "text": "aldeles",
+   "conf": 0.925
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1615,
+    354,
+    2639,
+    478
+   ],
+   "text": "ga hwad Actor af Herr Con¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    402,
+    2639,
+    532
+   ],
+   "text": "cellie Rådets förehafwande ta¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    500,
+    2335,
+    614
+   ],
+   "text": "git honom tillast.",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1719,
+    578,
+    2615,
+    680
+   ],
+   "text": "ytterligare androg Actor,",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1612,
+    650,
+    2615,
+    755
+   ],
+   "text": "at hans påstående, det Herr",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    729,
+    2628,
+    834
+   ],
+   "text": "Cancellie Rådet hade umgåtts",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    797,
+    2636,
+    902
+   ],
+   "text": "med förrädiska stämplin¬",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    883,
+    2625,
+    1004
+   ],
+   "text": "gar emot Konungen och til",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    945,
+    2623,
+    1069
+   ],
+   "text": "grundlagarnes förändring,",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1626,
+    1016,
+    2655,
+    1114
+   ],
+   "text": "egenteligen grundade sig pr",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    1078,
+    2654,
+    1201
+   ],
+   "text": "Herr Cancellie Rådets förhål¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    1156,
+    2666,
+    1264
+   ],
+   "text": "lande efter den, af öfwer¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1615,
+    1237,
+    2653,
+    1340
+   ],
+   "text": "ste Lieutenanten Liljehorn honom",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    1282,
+    2664,
+    1394
+   ],
+   "text": "meddelte underrättelsen; Men",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    1367,
+    2660,
+    1455
+   ],
+   "text": "at actor, ehuru han icke an¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1621,
+    1410,
+    2673,
+    1544
+   ],
+   "text": "sett Herr Concellie Rådet öfwer¬",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1625,
+    1483,
+    2669,
+    1620
+   ],
+   "text": "tygad, at hafwa ägt kund¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    1548,
+    2637,
+    1699
+   ],
+   "text": "skap om det som före Riks¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1630,
+    2656,
+    1762
+   ],
+   "text": "dagen förelupit, likwäl icke",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1626,
+    1730,
+    2635,
+    1830
+   ],
+   "text": "kunnat undgå at an",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1792,
+    2641,
+    1909
+   ],
+   "text": "märka hwad öfwerste Lieuten",
+   "conf": 0.924
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1643,
+    1844,
+    2635,
+    1974
+   ],
+   "text": "nanten Liljehom derom be¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1933,
+    2625,
+    2042
+   ],
+   "text": "rättat, såsom en beswärande",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    1996,
+    2633,
+    2114
+   ],
+   "text": "omständighet, hwilken skulle",
+   "conf": 0.997
+  }
+ ]
+}

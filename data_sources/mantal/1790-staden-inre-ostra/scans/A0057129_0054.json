@@ -1,0 +1,612 @@
+{
+ "image": "A0057129_0054.jpg",
+ "width": 5000,
+ "height": 3786,
+ "crop": [
+  680,
+  229,
+  1578,
+  3450
+ ],
+ "columns": {
+  "numbers": [
+   680,
+   845
+  ],
+  "name": [
+   845,
+   1316
+  ],
+  "ages": [
+   1316,
+   1578
+  ]
+ },
+ "lines": [
+  {
+   "text": "Transport",
+   "conf": 0.998,
+   "bbox": [
+    1091,
+    624,
+    1330,
+    706
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 1
+  },
+  {
+   "text": "Jacob Enbom",
+   "conf": 0.984,
+   "bbox": [
+    843,
+    688,
+    1320,
+    804
+   ],
+   "numbers": "Ann 185",
+   "age": null,
+   "n": 2
+  },
+  {
+   "text": "185",
+   "conf": 0.911,
+   "bbox": [
+    778,
+    763,
+    839,
+    841
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 3
+  },
+  {
+   "text": "Boktryckaren Lörn¬",
+   "conf": 0.874,
+   "bbox": [
+    849,
+    778,
+    1316,
+    866
+   ],
+   "numbers": "185",
+   "age": null,
+   "n": 4
+  },
+  {
+   "text": "ståndare wid Hann¬",
+   "conf": 0.898,
+   "bbox": [
+    844,
+    840,
+    1315,
+    927
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 5
+  },
+  {
+   "text": "Lått: Direction med",
+   "conf": 0.985,
+   "bbox": [
+    852,
+    890,
+    1317,
+    973
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 6
+  },
+  {
+   "text": "125: Rßrs lön",
+   "conf": 0.884,
+   "bbox": [
+    850,
+    945,
+    1292,
+    1039
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 7
+  },
+  {
+   "text": "Peruque Mak.",
+   "conf": 0.867,
+   "bbox": [
+    850,
+    1157,
+    1317,
+    1248
+   ],
+   "numbers": "Anno 186",
+   "age": null,
+   "n": 8
+  },
+  {
+   "text": "Joh: Fr. Norman",
+   "conf": 0.93,
+   "bbox": [
+    849,
+    1221,
+    1318,
+    1328
+   ],
+   "numbers": "186",
+   "age": null,
+   "n": 9
+  },
+  {
+   "text": "1: silf. uhr",
+   "conf": 0.94,
+   "bbox": [
+    979,
+    1288,
+    1312,
+    1369
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 10
+  },
+  {
+   "text": "Hust.",
+   "conf": 0.875,
+   "bbox": [
+    1059,
+    1344,
+    1316,
+    1444
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 11
+  },
+  {
+   "text": "Son Gust: Extra Tyg¬",
+   "conf": 0.929,
+   "bbox": [
+    847,
+    1403,
+    1322,
+    1505
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 12
+  },
+  {
+   "text": "skrifware",
+   "conf": 0.995,
+   "bbox": [
+    951,
+    1467,
+    1282,
+    1549
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 13
+  },
+  {
+   "text": "Fattr. Lena Wa",
+   "conf": 0.748,
+   "bbox": [
+    849,
+    1514,
+    1302,
+    1605
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 14
+  },
+  {
+   "text": "Gesäl: Sv: Pot:",
+   "conf": 0.944,
+   "bbox": [
+    848,
+    1573,
+    1297,
+    1700
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 15
+  },
+  {
+   "text": "Lohm",
+   "conf": 0.96,
+   "bbox": [
+    1018,
+    1641,
+    1278,
+    1725
+   ],
+   "numbers": null,
+   "age": "24/25",
+   "n": 16
+  },
+  {
+   "text": "Agos en Pot: Törn¬",
+   "conf": 0.837,
+   "bbox": [
+    848,
+    1694,
+    1316,
+    1822
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 17
+  },
+  {
+   "text": "qvist",
+   "conf": 0.984,
+   "bbox": [
+    1090,
+    1764,
+    1299,
+    1840
+   ],
+   "numbers": null,
+   "age": "20",
+   "n": 18
+  },
+  {
+   "text": "pigan",
+   "conf": 0.97,
+   "bbox": [
+    1019,
+    1820,
+    1302,
+    1912
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 19
+  },
+  {
+   "text": "Kocken vid Kongl",
+   "conf": 0.938,
+   "bbox": [
+    851,
+    1932,
+    1318,
+    2063
+   ],
+   "numbers": "No 84",
+   "age": null,
+   "n": 20
+  },
+  {
+   "text": "Hofwet Chr. Fr.",
+   "conf": 0.979,
+   "bbox": [
+    859,
+    2032,
+    1307,
+    2143
+   ],
+   "numbers": "187",
+   "age": "26",
+   "n": 21
+  },
+  {
+   "text": "Plaisant",
+   "conf": 0.93,
+   "bbox": [
+    935,
+    2090,
+    1308,
+    2177
+   ],
+   "numbers": null,
+   "age": "26",
+   "n": 22
+  },
+  {
+   "text": "1: silfl uti",
+   "conf": 0.868,
+   "bbox": [
+    978,
+    2144,
+    1299,
+    2233
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 23
+  },
+  {
+   "text": "Käresten Anderson",
+   "conf": 0.861,
+   "bbox": [
+    847,
+    2184,
+    1302,
+    2302
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 24
+  },
+  {
+   "text": "Norman",
+   "conf": 0.996,
+   "bbox": [
+    975,
+    2272,
+    1293,
+    2355
+   ],
+   "numbers": null,
+   "age": "27",
+   "n": 25
+  },
+  {
+   "text": "pigan",
+   "conf": 0.988,
+   "bbox": [
+    1062,
+    2328,
+    1293,
+    2382
+   ],
+   "numbers": null,
+   "age": "27",
+   "n": 26
+  },
+  {
+   "text": "Skomak: Er. Lund¬",
+   "conf": 0.949,
+   "bbox": [
+    846,
+    2443,
+    1325,
+    2568
+   ],
+   "numbers": "Ahn 188",
+   "age": "4",
+   "n": 27
+  },
+  {
+   "text": "qvist",
+   "conf": 0.986,
+   "bbox": [
+    1110,
+    2522,
+    1297,
+    2591
+   ],
+   "numbers": "Smt 188",
+   "age": "29",
+   "n": 28
+  },
+  {
+   "text": "1: gulduhr",
+   "conf": 0.938,
+   "bbox": [
+    1039,
+    2568,
+    1302,
+    2651
+   ],
+   "numbers": "188.",
+   "age": null,
+   "n": 29
+  },
+  {
+   "text": "Hustr",
+   "conf": 0.79,
+   "bbox": [
+    1107,
+    2610,
+    1319,
+    2689
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 30
+  },
+  {
+   "text": "son",
+   "conf": 0.988,
+   "bbox": [
+    1123,
+    2652,
+    1296,
+    2717
+   ],
+   "numbers": null,
+   "age": "5/15",
+   "n": 31
+  },
+  {
+   "text": "Skomak: Mr Carl",
+   "conf": 0.979,
+   "bbox": [
+    841,
+    2670,
+    1311,
+    2788
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 32
+  },
+  {
+   "text": "Fagerlöf",
+   "conf": 0.984,
+   "bbox": [
+    1009,
+    2735,
+    1307,
+    2800
+   ],
+   "numbers": null,
+   "age": "41",
+   "n": 33
+  },
+  {
+   "text": "1: silf utan",
+   "conf": 0.781,
+   "bbox": [
+    1026,
+    2774,
+    1317,
+    2850
+   ],
+   "numbers": null,
+   "age": "25",
+   "n": 34
+  },
+  {
+   "text": "4 Gesälr Jon: Nyvall",
+   "conf": 0.953,
+   "bbox": [
+    839,
+    2809,
+    1330,
+    2928
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 35
+  },
+  {
+   "text": "1: silfverse",
+   "conf": 0.78,
+   "bbox": [
+    1044,
+    2871,
+    1291,
+    2929
+   ],
+   "numbers": null,
+   "age": "2",
+   "n": 36
+  },
+  {
+   "text": "Ol: Olofsson",
+   "conf": 0.989,
+   "bbox": [
+    929,
+    2908,
+    1290,
+    2975
+   ],
+   "numbers": null,
+   "age": "4",
+   "n": 37
+  },
+  {
+   "text": "1: silf. uhr",
+   "conf": 0.859,
+   "bbox": [
+    1033,
+    2947,
+    1308,
+    3011
+   ],
+   "numbers": null,
+   "age": "25",
+   "n": 38
+  },
+  {
+   "text": "Er: Lexell",
+   "conf": 0.967,
+   "bbox": [
+    946,
+    2992,
+    1256,
+    3054
+   ],
+   "numbers": null,
+   "age": "25",
+   "n": 39
+  },
+  {
+   "text": "Joh: Spennäre.",
+   "conf": 0.948,
+   "bbox": [
+    882,
+    3035,
+    1299,
+    3113
+   ],
+   "numbers": null,
+   "age": "27/4",
+   "n": 40
+  },
+  {
+   "text": "2 Gester A: Wennerlund",
+   "conf": 0.917,
+   "bbox": [
+    833,
+    3081,
+    1315,
+    3182
+   ],
+   "numbers": null,
+   "age": "27/17/4",
+   "n": 41
+  },
+  {
+   "text": "Carl Dahlin",
+   "conf": 0.908,
+   "bbox": [
+    892,
+    3134,
+    1320,
+    3206
+   ],
+   "numbers": null,
+   "age": "25/24",
+   "n": 42
+  },
+  {
+   "text": "2: pigor",
+   "conf": 0.929,
+   "bbox": [
+    1056,
+    3183,
+    1299,
+    3269
+   ],
+   "numbers": null,
+   "age": "20/4",
+   "n": 43
+  },
+  {
+   "text": "Gefvil: Joh: Bergström",
+   "conf": 0.911,
+   "bbox": [
+    840,
+    3247,
+    1346,
+    3361
+   ],
+   "numbers": null,
+   "age": "20",
+   "n": 44
+  },
+  {
+   "text": "1. Suhr",
+   "conf": 0.899,
+   "bbox": [
+    1137,
+    3323,
+    1344,
+    3403
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 45
+  }
+ ]
+}

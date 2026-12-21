@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0430_t2.jpg",
+ "width": 968,
+ "height": 1366,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    17,
+    914,
+    162
+   ],
+   "text": "Öfversten Baron Bror",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    172,
+    965,
+    333
+   ],
+   "text": "Wagtmästaren Sahlbo",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    302,
+    961,
+    453
+   ],
+   "text": "Jonveleraren Fribor",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    779,
+    401,
+    966,
+    541
+   ],
+   "text": "Röda",
+   "conf": 0.752
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    520,
+    964,
+    660
+   ],
+   "text": "Parmmätaren Elmste",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    644,
+    961,
+    777
+   ],
+   "text": "Herr Rådman Algre",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    763,
+    964,
+    898
+   ],
+   "text": "Herr Rådman Datgre",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    896,
+    960,
+    1019
+   ],
+   "text": "Herr Rådman Flodin",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    1004,
+    965,
+    1156
+   ],
+   "text": "Herr Rådman Beve",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    690,
+    1095,
+    966,
+    1217
+   ],
+   "text": "Packar 4.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    1171,
+    966,
+    1338
+   ],
+   "text": "Politie Gevaldigen Pa",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    711,
+    1290,
+    966,
+    1356
+   ],
+   "text": "nomm",
+   "conf": 0.714
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "image": "A0057130_0341_t2.jpg",
+ "width": 906,
+ "height": 1291,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    1,
+    684,
+    91
+   ],
+   "text": "Mags Griberg.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    481,
+    45,
+    656,
+    99
+   ],
+   "text": "1. Sr åhr",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    70,
+    684,
+    175
+   ],
+   "text": "Kutsken Kullberg",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    134,
+    650,
+    213
+   ],
+   "text": "1: Sr uhr.",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    184,
+    656,
+    274
+   ],
+   "text": "3: Arbs dreng.r",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    231,
+    788,
+    318
+   ],
+   "text": "N.s Lundgren — 33",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    297,
+    786,
+    373
+   ],
+   "text": "And: Johansson 22",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    349,
+    785,
+    428
+   ],
+   "text": "Joh: Arkström v 41",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    395,
+    659,
+    469
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    426,
+    665,
+    543
+   ],
+   "text": "Hus Jungfrun",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    496,
+    694,
+    600
+   ],
+   "text": "Lena H: Lindqvist",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    555,
+    650,
+    644
+   ],
+   "text": "2 Kamr pigor Br:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    609,
+    795,
+    685
+   ],
+   "text": "Åkermarck v 25",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    666,
+    790,
+    748
+   ],
+   "text": "Caisalisa Rosberg 29",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    721,
+    666,
+    810
+   ],
+   "text": "4 pigon",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    776,
+    655,
+    873
+   ],
+   "text": "1: rum med sida",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    847,
+    690,
+    926
+   ],
+   "text": "Tapeter. och Siden",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    898,
+    662,
+    981
+   ],
+   "text": "2: rum med sidan",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    960,
+    629,
+    1031
+   ],
+   "text": "Meubler.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    1001,
+    737,
+    1104
+   ],
+   "text": "2 pr wages hästar",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    1072,
+    718,
+    1188
+   ],
+   "text": "1 arbets häst",
+   "conf": 0.917
+  }
+ ]
+}

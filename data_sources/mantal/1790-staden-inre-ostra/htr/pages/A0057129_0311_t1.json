@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0311_t1.jpg",
+ "width": 869,
+ "height": 910,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    375,
+    615,
+    451
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    445,
+    604,
+    561
+   ],
+   "text": "Probs Handl: betn",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    525,
+    590,
+    627
+   ],
+   "text": "hos Carelius No 810",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    580,
+    590,
+    671
+   ],
+   "text": "Joh: H: Stohre",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    653,
+    590,
+    755
+   ],
+   "text": "Friscrerhar 1: silf. uhr",
+   "conf": 0.748
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    719,
+    600,
+    800
+   ],
+   "text": "tjeste",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    780,
+    597,
+    893
+   ],
+   "text": "tjenstfl: M: Soph:",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    841,
+    576,
+    908
+   ],
+   "text": "Rosman.",
+   "conf": 0.942
+  }
+ ]
+}

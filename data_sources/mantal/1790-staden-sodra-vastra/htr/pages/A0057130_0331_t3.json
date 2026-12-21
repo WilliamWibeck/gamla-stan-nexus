@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0331_t3.jpg",
+ "width": 1051,
+ "height": 832,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    74,
+    658,
+    148
+   ],
+   "text": "Bokbindaren",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    118,
+    679,
+    212
+   ],
+   "text": "J: A: Brusen",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    175,
+    652,
+    276
+   ],
+   "text": "hust:",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    496,
+    225,
+    649,
+    336
+   ],
+   "text": "2 Sr",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    450,
+    304,
+    662,
+    405
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0205_t3.jpg",
+ "width": 875,
+ "height": 784,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    67,
+    662,
+    157
+   ],
+   "text": "Stodbet: Hager",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    127,
+    669,
+    263
+   ],
+   "text": "skrift hos Direct: Fyrberg",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    304,
+    648,
+    421
+   ],
+   "text": "Notarien Pt",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    127,
+    340,
+    216,
+    512
+   ],
+   "text": "239",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    385,
+    582,
+    474
+   ],
+   "text": "Ruth.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    412,
+    682,
+    550
+   ],
+   "text": "1. silf. uhr¬",
+   "conf": 0.817
+  }
+ ]
+}

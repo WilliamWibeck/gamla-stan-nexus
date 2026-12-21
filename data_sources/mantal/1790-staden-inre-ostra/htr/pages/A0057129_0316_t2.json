@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0316_t2.jpg",
+ "width": 961,
+ "height": 1029,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    4,
+    527,
+    61
+   ],
+   "text": "No 790.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    34,
+    632,
+    146
+   ],
+   "text": "Linkrämn",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    78,
+    118,
+    645,
+    219
+   ],
+   "text": "1263 Schrangis arfs",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    190,
+    497,
+    297
+   ],
+   "text": "hus.",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    242,
+    618,
+    356
+   ],
+   "text": "arl Hyra",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    319,
+    631,
+    416
+   ],
+   "text": "Rdr 351:16",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    382,
+    640,
+    477
+   ],
+   "text": "22: dubl fenstl",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    447,
+    603,
+    548
+   ],
+   "text": "13 ankl: do",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    595,
+    653,
+    699
+   ],
+   "text": "Bne Referendomen",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    670,
+    651,
+    769
+   ],
+   "text": "1264. C: M: Scheve",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    732,
+    639,
+    818
+   ],
+   "text": "1: gulduss",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    781,
+    642,
+    863
+   ],
+   "text": "tjustl",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    846,
+    651,
+    928
+   ],
+   "text": "2 Sr 1 dr",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    919,
+    651,
+    1003
+   ],
+   "text": "2. pigar",
+   "conf": 0.842
+  }
+ ]
+}

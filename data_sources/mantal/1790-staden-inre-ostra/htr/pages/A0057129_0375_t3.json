@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0375_t3.jpg",
+ "width": 913,
+ "height": 1357,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    1,
+    625,
+    100
+   ],
+   "text": "Kutsken Ands",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    52,
+    618,
+    140
+   ],
+   "text": "Burén",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    113,
+    636,
+    198
+   ],
+   "text": "1 siltl uhr",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    146,
+    640,
+    277
+   ],
+   "text": "Laquayen Gabr:",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    229,
+    634,
+    311
+   ],
+   "text": "Nyman",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    268,
+    649,
+    351
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    316,
+    635,
+    435
+   ],
+   "text": "Hus och arbets",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    367,
+    680,
+    484
+   ],
+   "text": "dräng: Olof Berg",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    449,
+    649,
+    554
+   ],
+   "text": "Spigor,",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    585,
+    558,
+    673
+   ],
+   "text": "tagen Hyra",
+   "conf": 0.814
+  }
+ ]
+}

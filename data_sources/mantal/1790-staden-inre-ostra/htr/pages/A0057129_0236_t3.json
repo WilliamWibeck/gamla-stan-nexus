@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0236_t3.jpg",
+ "width": 945,
+ "height": 1101,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    26,
+    434,
+    89
+   ],
+   "text": ".",
+   "conf": 0.532
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    29,
+    683,
+    167
+   ],
+   "text": "Maden Catha",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    127,
+    669,
+    222
+   ],
+   "text": "Indelhetou",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    185,
+    666,
+    281
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    251,
+    676,
+    384
+   ],
+   "text": "2: Jungfr. Cath.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    324,
+    654,
+    407
+   ],
+   "text": "Toterus",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    386,
+    697,
+    485
+   ],
+   "text": "An: Caina Broström",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    465,
+    467,
+    670,
+    536
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  }
+ ]
+}

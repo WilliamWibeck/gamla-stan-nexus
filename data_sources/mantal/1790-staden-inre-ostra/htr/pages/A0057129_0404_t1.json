@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0404_t1.jpg",
+ "width": 928,
+ "height": 1035,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    365,
+    667,
+    474
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    407,
+    643,
+    569
+   ],
+   "text": "Ofwerste Kammar¬",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    532,
+    668,
+    627
+   ],
+   "text": "Junkaren Genetal",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    602,
+    650,
+    691
+   ],
+   "text": "Majoren Riddaren",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    670,
+    675,
+    773
+   ],
+   "text": "och Commendeuren",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    738,
+    664,
+    853
+   ],
+   "text": "Baron E: Taube 2 gd Uhr",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    809,
+    683,
+    933
+   ],
+   "text": "Laqueij Ekenberg Dr Ann",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    889,
+    691,
+    996
+   ],
+   "text": "Dahlgren",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    955,
+    614,
+    1033
+   ],
+   "text": "Pigan Stina",
+   "conf": 0.977
+  }
+ ]
+}

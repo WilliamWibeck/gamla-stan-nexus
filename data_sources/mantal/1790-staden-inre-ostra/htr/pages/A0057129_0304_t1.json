@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0304_t1.jpg",
+ "width": 832,
+ "height": 989,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    356,
+    586,
+    463
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    476,
+    573,
+    608
+   ],
+   "text": "vart: Orpheus",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    97,
+    595,
+    573,
+    762
+   ],
+   "text": "LerftsKrämr",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    105,
+    699,
+    571,
+    832
+   ],
+   "text": "Ank. An: Sara",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    781,
+    579,
+    902
+   ],
+   "text": "Wargentin",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    853,
+    545,
+    972
+   ],
+   "text": "upsagt burskap",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    924,
+    528,
+    987
+   ],
+   "text": "detr",
+   "conf": 0.642
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  8,
+  17,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Kongiholms Tun",
+     "Maij hol",
+     "Glan BruksBod"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 16,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Joh: Holmströms",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "42 dull: senstl.",
+     "3: mkl: do",
+     "vätsyrde rum."
+    ],
+    "rent": "Rsdr 105: 26: 8."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 29,
+   "answer": {
+    "head_title": "Fabriqueuren",
+    "head_name": "Joh: Granbom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "den Joh: G:",
+      "count": 1,
+      "ages": [
+       22,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "dottren",
+      "name": "Evart: Achilles",
+      "count": 1,
+      "ages": [
+       23,
+       17,
+       16
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1 gd uhr",
+     "1: Sr uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 36,
+   "answer": {
+    "head_title": "Victualie handl",
+    "head_name": "Ja Lunds Hus.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "75: dubl: fenst.",
+     "49 enkl: do"
+    ],
+    "rent": "Rsdr 1572:10:8."
+   }
+  }
+ ],
+ "heads": [
+  8,
+  17,
+  31
+ ]
+}

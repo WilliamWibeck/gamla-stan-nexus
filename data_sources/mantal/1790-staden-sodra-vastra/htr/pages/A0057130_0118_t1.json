@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0118_t1.jpg",
+ "width": 898,
+ "height": 1158,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    352,
+    639,
+    456
+   ],
+   "text": "Transport",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    410,
+    635,
+    527
+   ],
+   "text": "Skrädd. Gesäl",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    495,
+    532,
+    580
+   ],
+   "text": "Er: Ekberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    561,
+    517,
+    663
+   ],
+   "text": "sab. Enderberg",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    96,
+    669,
+    632,
+    797
+   ],
+   "text": "92 Skrädd: Nath:",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    763,
+    598,
+    851
+   ],
+   "text": "Cornelius",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    813,
+    613,
+    908
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    874,
+    630,
+    982
+   ],
+   "text": "Hust.",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    937,
+    618,
+    1016
+   ],
+   "text": "son",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    978,
+    587,
+    1054
+   ],
+   "text": "do",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    1029,
+    641,
+    1150
+   ],
+   "text": "Asosen Carl Moberg",
+   "conf": 0.861
+  }
+ ]
+}

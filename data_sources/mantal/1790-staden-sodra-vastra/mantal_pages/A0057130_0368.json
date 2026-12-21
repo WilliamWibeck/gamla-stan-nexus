@@ -1,0 +1,172 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  10,
+  13,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Jon",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "South",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Am",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Call",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "Kong. General",
+     "Assistance Contr",
+     "Hus."
+    ],
+    "rent": "94 1/3"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Directeuren vid",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "Assist: Cont:",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Bco Commissarien",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 24,
+   "answer": {
+    "head_title": "M: J: Horstedt",
+    "head_name": "M: J: Horstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cont:s skrif",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "i Banquen",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Marsells Eva",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Petrin",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: par vagns",
+     "hästar.",
+     "g. Vacktmäst:"
+    ],
+    "rent": "2 p 19 öre"
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 31,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Steph. Ekström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lina C:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Edel: Vacktmäst",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "vid Coll: Medico",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "No 1300"
+   }
+  }
+ ],
+ "heads": [
+  10,
+  13,
+  25
+ ]
+}

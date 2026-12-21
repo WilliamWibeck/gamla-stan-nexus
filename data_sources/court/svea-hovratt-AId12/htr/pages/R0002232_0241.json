@@ -1,0 +1,900 @@
+{
+ "image": "R0002232_0241.jpg",
+ "width": 3000,
+ "height": 2425,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    564,
+    63,
+    976,
+    192
+   ],
+   "text": "Den 27. April",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    146,
+    1343,
+    273
+   ],
+   "text": "med det öfriga kunde til afgöran¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    229,
+    1326,
+    339
+   ],
+   "text": "de företagas; I hwilket fall Actor",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    301,
+    1332,
+    400
+   ],
+   "text": "snart wore beredd, at emot Secrete¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    372,
+    1338,
+    464
+   ],
+   "text": "raren afgifwa det påstående Actors",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    435,
+    1342,
+    530
+   ],
+   "text": "Embete fordrade. I medlertid kun¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    502,
+    1326,
+    595
+   ],
+   "text": "de han ej annat än bestrida Se¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    568,
+    1327,
+    667
+   ],
+   "text": "creterarens ansökning om befri¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    630,
+    1331,
+    718
+   ],
+   "text": "else ifrån arresten, helst bewak¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    694,
+    868,
+    789
+   ],
+   "text": "nings sättet för",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    883,
+    700,
+    1334,
+    797
+   ],
+   "text": "närwarande",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    768,
+    1325,
+    870
+   ],
+   "text": "ej wore strängare, än at Secre¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    828,
+    1341,
+    928
+   ],
+   "text": "teraren, utom friheten, ägde alla",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    907,
+    1263,
+    1016
+   ],
+   "text": "de beqwämligheter, som uti",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    977,
+    1318,
+    1083
+   ],
+   "text": "hans ställning kunde wäntas",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    1041,
+    1318,
+    1147
+   ],
+   "text": "Uppå fråga förmälte Secrete¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1121,
+    1319,
+    1205
+   ],
+   "text": "raren von Engeström, det hans be¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1180,
+    1343,
+    1276
+   ],
+   "text": "wakning för närwarande utgjor¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    910,
+    1182,
+    1116,
+    1224
+   ],
+   "text": "nu mera",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1137,
+    1183,
+    1339,
+    1266
+   ],
+   "text": "utgjor¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1251,
+    1333,
+    1340
+   ],
+   "text": "des af en Officer inne uti Rum¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1305,
+    1335,
+    1407
+   ],
+   "text": "met, och twänne poster utan före",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1359,
+    1330,
+    1455
+   ],
+   "text": "samt at han nästledne dag kom¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1417,
+    1274,
+    1525
+   ],
+   "text": "mit i åtnjutande af någre",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1487,
+    1333,
+    1588
+   ],
+   "text": "smärre nödwändiga beqwäm¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1554,
+    1323,
+    1646
+   ],
+   "text": "ligheter i anseende til sin per¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1613,
+    1340,
+    1723
+   ],
+   "text": "son, dem han förrut skall sak¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1689,
+    1322,
+    1781
+   ],
+   "text": "nat; hwarjemte Secreteraren",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1759,
+    1344,
+    1856
+   ],
+   "text": "förklarade, at skjälen för hans",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1814,
+    1337,
+    1916
+   ],
+   "text": "anhållan om befrielse från",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1880,
+    1290,
+    1986
+   ],
+   "text": "Arresten wore förnämligast",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1948,
+    1317,
+    2047
+   ],
+   "text": "at få besörja, jemte enskilte",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    2012,
+    1339,
+    2119
+   ],
+   "text": "angelägenheter, flere honom",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    2077,
+    1311,
+    2195
+   ],
+   "text": "updragne Commissioner, af",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    2150,
+    1361,
+    2236
+   ],
+   "text": "hwilka en del skulle ankommo",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2008,
+    42,
+    2465,
+    156
+   ],
+   "text": "Den 27. April",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    141,
+    2685,
+    255
+   ],
+   "text": "på Fatalier, äfwensom Secretererarens",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    223,
+    2677,
+    322
+   ],
+   "text": "Landthushållning, genom brist på",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    281,
+    2696,
+    379
+   ],
+   "text": "nödig tilsyn, skulle mycket lida, och",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    345,
+    2484,
+    440
+   ],
+   "text": "han deraf sakna all fördel¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1727,
+    404,
+    2681,
+    499
+   ],
+   "text": "Actor hemställte, om icke alt",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    443,
+    2687,
+    552
+   ],
+   "text": "detta kunde bäst hjelpas, och Secrete¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    522,
+    2687,
+    613
+   ],
+   "text": "rarens förmente lidande förekom¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    583,
+    2681,
+    667
+   ],
+   "text": "mas derigenom, at han uti Arre¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    640,
+    2699,
+    726
+   ],
+   "text": "sten fingo tilgång til sine enskil¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    685,
+    2529,
+    779
+   ],
+   "text": "te skrifter och handlingar.",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1751,
+    742,
+    2688,
+    845
+   ],
+   "text": "Sedan Befålhafwande Offi¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    812,
+    2685,
+    900
+   ],
+   "text": "ceraren blifwit inkallad förstån¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    862,
+    2696,
+    954
+   ],
+   "text": "digades Secreteraren von Engeström",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    921,
+    2678,
+    1028
+   ],
+   "text": "det Kong. HofRätten så fort sig",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2125,
+    970,
+    2307,
+    1021
+   ],
+   "text": "framdeles",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    981,
+    2184,
+    1090
+   ],
+   "text": "göra låter, wille",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2188,
+    985,
+    2674,
+    1095
+   ],
+   "text": "yttra sig öfwer",
+   "conf": 0.923
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1055,
+    2679,
+    1166
+   ],
+   "text": "hwad Secreteraren här ofwanföre",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1120,
+    2450,
+    1228
+   ],
+   "text": "skrifteligen andragit.",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2409,
+    1129,
+    2512,
+    1167
+   ],
+   "text": "men",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2467,
+    1132,
+    2674,
+    1208
+   ],
+   "text": "Imed¬",
+   "conf": 0.822
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1187,
+    2667,
+    1280
+   ],
+   "text": "lertid kommo han at uti Arre¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1250,
+    2684,
+    1345
+   ],
+   "text": "sten förblifwa, under lika bewak¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1310,
+    2670,
+    1400
+   ],
+   "text": "ning, som för det närwarande.",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1378,
+    2633,
+    1466
+   ],
+   "text": "Dock wille Kong. HofRätten",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1434,
+    1727,
+    1497
+   ],
+   "text": "skulle",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1437,
+    2706,
+    1539
+   ],
+   "text": "genom Konungens Befallnings¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1491,
+    2674,
+    1595
+   ],
+   "text": "hafwande fogas den anstalt, at",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1559,
+    2671,
+    1653
+   ],
+   "text": "de Secreteraren tilhörige och un¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1630,
+    2646,
+    1721
+   ],
+   "text": "der förwar tagne skrifter och",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1704,
+    2663,
+    1799
+   ],
+   "text": "handlingar blefwo til Arresten",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1771,
+    2664,
+    1855
+   ],
+   "text": "uphämtade och honom tillställ¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1759,
+    1846,
+    2651,
+    1956
+   ],
+   "text": "Befälhafwande Officeraren",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1847,
+    1732,
+    1924
+   ],
+   "text": "te.",
+   "conf": 0.893
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1912,
+    2668,
+    2012
+   ],
+   "text": "tilsades, at Secreteraren von Enge¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1980,
+    2651,
+    2077
+   ],
+   "text": "ström kommo at qwarblifva",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    2036,
+    2660,
+    2141
+   ],
+   "text": "i förmaket; hwarefter Kongl:",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    2097,
+    2660,
+    2220
+   ],
+   "text": "HofRätten lät upkalla Secre¬",
+   "conf": 0.988
+  }
+ ]
+}

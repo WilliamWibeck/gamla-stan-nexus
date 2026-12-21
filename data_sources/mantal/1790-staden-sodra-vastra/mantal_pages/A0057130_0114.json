@@ -1,0 +1,152 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  13,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Cgros Handl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ebel",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Abr.",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Engelholm",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: g. uhr",
+     "1 gd uhr",
+     "1: rum med sidan",
+     "menblir."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 26,
+   "answer": {
+    "head_title": "Kramhandl:",
+    "head_name": "Er: Svedman",
+    "head_sex": null,
+    "head_age": 5,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Sr",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "dr",
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Gr",
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "jära",
+      "name": "Sara",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "bodgoss",
+      "name": "Pet: Gofeng",
+      "count": 1,
+      "ages": [
+       6,
+       25,
+       40,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: rum med sidan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 30,
+   "answer": {
+    "head_title": "Kammarskrifn",
+    "head_name": "Gust: Wibjörnsson",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: Sr uhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  27
+ ]
+}

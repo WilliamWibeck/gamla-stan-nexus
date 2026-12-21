@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0346_t3.jpg",
+ "width": 884,
+ "height": 980,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    53,
+    643,
+    131
+   ],
+   "text": "Förwaltaren",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    105,
+    661,
+    203
+   ],
+   "text": "wid Renskrifts",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    170,
+    622,
+    263
+   ],
+   "text": "Cont: Joh:",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    241,
+    627,
+    329
+   ],
+   "text": "Hillman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    300,
+    637,
+    409
+   ],
+   "text": "Cont: skrif: Carl",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    374,
+    632,
+    475
+   ],
+   "text": "Gust: Hallen",
+   "conf": 0.961
+  }
+ ]
+}

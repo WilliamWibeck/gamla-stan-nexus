@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0129_t2.jpg",
+ "width": 908,
+ "height": 1176,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    28,
+    652,
+    171
+   ],
+   "text": "Kongl: Secretern",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    127,
+    645,
+    256
+   ],
+   "text": "Ö: G: König",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    184,
+    645,
+    282
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    301,
+    669,
+    414
+   ],
+   "text": "Notarie änkln",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    380,
+    591,
+    467
+   ],
+   "text": "C: W: Vick¬",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    443,
+    599,
+    561
+   ],
+   "text": "Madne S: D:",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    503,
+    639,
+    603
+   ],
+   "text": "Viereck",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    570,
+    645,
+    653
+   ],
+   "text": "pigan",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    647,
+    658,
+    797
+   ],
+   "text": "Klädmäklare",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    750,
+    657,
+    841
+   ],
+   "text": "Joh: Eklund",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    812,
+    633,
+    898
+   ],
+   "text": "1 gd uhr.",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    869,
+    648,
+    976
+   ],
+   "text": "Jungfru An¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    919,
+    624,
+    1006
+   ],
+   "text": "Br. Wessell",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    974,
+    642,
+    1052
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.699
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    1009,
+    659,
+    1147
+   ],
+   "text": "Halle i Klädstånd",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1084,
+    538,
+    1158
+   ],
+   "text": "No 21.",
+   "conf": 0.945
+  }
+ ]
+}

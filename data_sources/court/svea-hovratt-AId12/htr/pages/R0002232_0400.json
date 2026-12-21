@@ -1,0 +1,744 @@
+{
+ "image": "R0002232_0400.jpg",
+ "width": 3000,
+ "height": 2422,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    671,
+    119,
+    1052,
+    222
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    184,
+    1333,
+    297
+   ],
+   "text": "och i närwaro af Öfwersta Lieu¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    267,
+    1359,
+    367
+   ],
+   "text": "tenanten Lilljehörn, utur en för¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    334,
+    1345,
+    436
+   ],
+   "text": "fattad promemoria upräknadt",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    400,
+    1352,
+    494
+   ],
+   "text": "Meferne wid de här i Staden för¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    468,
+    1362,
+    577
+   ],
+   "text": "lagde Regementer: at då warit",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    527,
+    1382,
+    625
+   ],
+   "text": "fråga på hwad sätt hennes Majt",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    600,
+    1385,
+    702
+   ],
+   "text": "Drottningen skulle underrättas",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    662,
+    1342,
+    766
+   ],
+   "text": "i fall konungen något skulle",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    733,
+    1333,
+    825
+   ],
+   "text": "hända: at det blifwit nämnt",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    807,
+    1349,
+    901
+   ],
+   "text": "om en Consciles formerande och",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    879,
+    1296,
+    975
+   ],
+   "text": "Rådkammarens uplifwande,",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    943,
+    1347,
+    1039
+   ],
+   "text": "samt at fråga skedt om icke",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1003,
+    1325,
+    1116
+   ],
+   "text": "Herr General Majoren Pahlin,",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1077,
+    1355,
+    1172
+   ],
+   "text": "i fall honom efter förmodan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1147,
+    1379,
+    1248
+   ],
+   "text": "tilbud deraf gjordes; wille det",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1213,
+    1359,
+    1318
+   ],
+   "text": "emottaga; Hwilket alt styrker",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1278,
+    1294,
+    1392
+   ],
+   "text": "hwad Öfwerste Lieutenanten",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1356,
+    1348,
+    1454
+   ],
+   "text": "Lilljehörns härom afgifne be¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1410,
+    1329,
+    1520
+   ],
+   "text": "rättelse innehåller. Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1494,
+    1331,
+    1598
+   ],
+   "text": "General Majoren har deremot",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1560,
+    1343,
+    1670
+   ],
+   "text": "påstått, at han med Herr Can¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1624,
+    1327,
+    1719
+   ],
+   "text": "cellie Rådet von Engeström icke",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1685,
+    1281,
+    1796
+   ],
+   "text": "haft annat tal än det han",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1750,
+    1363,
+    1862
+   ],
+   "text": "med Öfwerste Lieutenanten Lillje¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1829,
+    1300,
+    1931
+   ],
+   "text": "horn om politiske ämnen i",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1891,
+    1313,
+    1992
+   ],
+   "text": "allmänhet hållit, och af Herr",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1957,
+    1353,
+    2050
+   ],
+   "text": "General Majoren för Herr Cancel¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    2014,
+    1327,
+    2107
+   ],
+   "text": "lie Rådet omnämt hwad Thure",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    2088,
+    1295,
+    2190
+   ],
+   "text": "Stensson angående upror för",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1136,
+    2169,
+    1277,
+    2232
+   ],
+   "text": "Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1976,
+    107,
+    2357,
+    203
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    184,
+    2697,
+    304
+   ],
+   "text": "Herr General Majoren berättat.",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    262,
+    2659,
+    368
+   ],
+   "text": "I öfrigt har Herr General Ma¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    321,
+    2652,
+    432
+   ],
+   "text": "paren anfört, at den 16 Martii",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    391,
+    2655,
+    493
+   ],
+   "text": "innan middags måltiden bör",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    457,
+    2663,
+    561
+   ],
+   "text": "jades, hade Herr Cancellie Rå¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    523,
+    2693,
+    625
+   ],
+   "text": "det Engeström och Herr Öfverste",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    589,
+    2674,
+    693
+   ],
+   "text": "Lieutenanten Lilljehorn haft",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    660,
+    2683,
+    780
+   ],
+   "text": "enskilt samtal uti Herr Gun¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    737,
+    2700,
+    842
+   ],
+   "text": "ral Majorens sängkammare,",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    806,
+    2650,
+    907
+   ],
+   "text": "och därunder hållit et papper",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    874,
+    2679,
+    996
+   ],
+   "text": "för sig, men under confronta¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    942,
+    2702,
+    1058
+   ],
+   "text": "tion med Öfwerste Lieutenanten",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    1014,
+    2702,
+    1127
+   ],
+   "text": "Lilljehorn har Herr General Ma¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1084,
+    2697,
+    1202
+   ],
+   "text": "joren medgifwit, at detta sam¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1158,
+    2661,
+    1259
+   ],
+   "text": "tal kunnat hafwa passerat",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1222,
+    2696,
+    1332
+   ],
+   "text": "eftermiddagen, nan at Herr",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1294,
+    2697,
+    1420
+   ],
+   "text": "General Majoren det samma",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1367,
+    2719,
+    1474
+   ],
+   "text": "icke åhört utan derunder gådt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1434,
+    2687,
+    1531
+   ],
+   "text": "emellan sina rum. Eder",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1499,
+    2724,
+    1607
+   ],
+   "text": "Excellence och Höglofl Kongl Hof¬",
+   "conf": 0.91
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1571,
+    2687,
+    1682
+   ],
+   "text": "Rätten täcktes dock högrätt¬",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    1658,
+    2721,
+    1772
+   ],
+   "text": "vist finna, hurusom, genom",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1723,
+    2713,
+    1835
+   ],
+   "text": "Herr General Majorens egen be¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    1785,
+    2661,
+    1890
+   ],
+   "text": "rättelse, ehuru tilstäld den",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1860,
+    2732,
+    1980
+   ],
+   "text": "är, Öfwersta Lieutenanten Lillje¬",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1918,
+    2677,
+    2034
+   ],
+   "text": "horns och Herr Cancellie Rådet",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1993,
+    2712,
+    2102
+   ],
+   "text": "Engeströms berättelser til en stor",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    2067,
+    2200,
+    2175
+   ],
+   "text": "del besannas.",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2483,
+    2144,
+    2604,
+    2220
+   ],
+   "text": "Af",
+   "conf": 0.955
+  }
+ ]
+}

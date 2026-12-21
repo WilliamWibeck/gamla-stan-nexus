@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0269_t2.jpg",
+ "width": 897,
+ "height": 1254,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    49,
+    631,
+    159
+   ],
+   "text": "Pastor Prim: Dö¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    143,
+    631,
+    258
+   ],
+   "text": "ctor J: G: Flodin",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    201,
+    619,
+    284
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    253,
+    625,
+    327
+   ],
+   "text": "Frun",
+   "conf": 0.735
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    304,
+    628,
+    393
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    362,
+    611,
+    456
+   ],
+   "text": "dottren",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    413,
+    620,
+    505
+   ],
+   "text": "1: g: uhr",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    459,
+    625,
+    575
+   ],
+   "text": "1: rum undsedan",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    537,
+    567,
+    618
+   ],
+   "text": "Meublen.",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    594,
+    620,
+    697
+   ],
+   "text": "1: par wagas",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    659,
+    565,
+    781
+   ],
+   "text": "Hästar",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    734,
+    611,
+    860
+   ],
+   "text": "Kudskin Joh:",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    800,
+    624,
+    899
+   ],
+   "text": "Thelin",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    872,
+    624,
+    962
+   ],
+   "text": "1: Sn uhr.",
+   "conf": 0.775
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    911,
+    618,
+    1022
+   ],
+   "text": "Laquagen Er.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    993,
+    624,
+    1107
+   ],
+   "text": "Schylander",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1051,
+    601,
+    1133
+   ],
+   "text": "1: Sr åhr",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    1084,
+    628,
+    1226
+   ],
+   "text": "Hus Jungfrun",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1188,
+    493,
+    1252
+   ],
+   "text": "Ulo",
+   "conf": 0.724
+  }
+ ]
+}

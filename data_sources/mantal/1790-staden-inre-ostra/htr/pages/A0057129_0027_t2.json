@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0027_t2.jpg",
+ "width": 870,
+ "height": 1171,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    62,
+    632,
+    163
+   ],
+   "text": "Do wid Post¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    135,
+    626,
+    228
+   ],
+   "text": "wärket C: C:",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    191,
+    605,
+    290
+   ],
+   "text": "Furuträd",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    324,
+    633,
+    443
+   ],
+   "text": "Do wid do",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    411,
+    639,
+    522
+   ],
+   "text": "Ande Juruträd",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    612,
+    639,
+    746
+   ],
+   "text": "Kocks Gesälls",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    709,
+    621,
+    802
+   ],
+   "text": "Änkan Str",
+   "conf": 0.77
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    774,
+    586,
+    861
+   ],
+   "text": "Enberg",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    804,
+    639,
+    907
+   ],
+   "text": "är Barnmorska",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    880,
+    638,
+    981
+   ],
+   "text": "Skomak. ank.",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    949,
+    637,
+    1026
+   ],
+   "text": "St: Linding",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    1001,
+    622,
+    1094
+   ],
+   "text": "pigan",
+   "conf": 0.938
+  }
+ ]
+}

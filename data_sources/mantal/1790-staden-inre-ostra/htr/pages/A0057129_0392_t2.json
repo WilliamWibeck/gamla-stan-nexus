@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0392_t2.jpg",
+ "width": 945,
+ "height": 921,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    95,
+    696,
+    193
+   ],
+   "text": "Skomakaren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    146,
+    678,
+    238
+   ],
+   "text": "Lars Höök",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    211,
+    665,
+    305
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    269,
+    676,
+    357
+   ],
+   "text": "Hust.",
+   "conf": 0.723
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    334,
+    683,
+    420
+   ],
+   "text": "1: Sr 3 do",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    412,
+    665,
+    564
+   ],
+   "text": "2 Gesäl: A: H:",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    503,
+    667,
+    606
+   ],
+   "text": "Jonsström",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    566,
+    672,
+    661
+   ],
+   "text": "Hindr. Sindlius",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    633,
+    667,
+    772
+   ],
+   "text": "Gosen Anders",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    710,
+    674,
+    821
+   ],
+   "text": "Lundberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    796,
+    669,
+    873
+   ],
+   "text": "pigan",
+   "conf": 0.981
+  }
+ ]
+}

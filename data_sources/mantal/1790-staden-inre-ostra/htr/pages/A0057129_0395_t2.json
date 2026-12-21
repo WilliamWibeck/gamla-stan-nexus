@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0395_t2.jpg",
+ "width": 873,
+ "height": 1000,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    25,
+    447,
+    116
+   ],
+   "text": "N: 976.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    81,
+    631,
+    215
+   ],
+   "text": "Winskjänkan",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    171,
+    631,
+    287
+   ],
+   "text": "Joh: Hollinder",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    236,
+    626,
+    317
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    273,
+    646,
+    381
+   ],
+   "text": "årl: weckohyra",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    353,
+    601,
+    480
+   ],
+   "text": "RDr: 88: 42.8.",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    412,
+    628,
+    517
+   ],
+   "text": "Apban Gust¬",
+   "conf": 0.718
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    478,
+    645,
+    589
+   ],
+   "text": "3: Kr Gosan Gustaf",
+   "conf": 0.775
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    547,
+    632,
+    646
+   ],
+   "text": "Stafverin¬",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    608,
+    631,
+    689
+   ],
+   "text": "Lars Agrell",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    659,
+    659,
+    769
+   ],
+   "text": "Er: Sundström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    726,
+    663,
+    859
+   ],
+   "text": "Jungfru M: C:",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    800,
+    652,
+    898
+   ],
+   "text": "Schenling",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    856,
+    643,
+    963
+   ],
+   "text": "2 drung: Jon.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    928,
+    636,
+    998
+   ],
+   "text": "streling",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    981,
+    631,
+    998
+   ],
+   "text": "Stockholms",
+   "conf": 0.676
+  }
+ ]
+}

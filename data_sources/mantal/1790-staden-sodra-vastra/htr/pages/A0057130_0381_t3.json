@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0381_t3.jpg",
+ "width": 854,
+ "height": 928,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    0,
+    597,
+    35
+   ],
+   "text": "774",
+   "conf": 0.529
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    1,
+    613,
+    91
+   ],
+   "text": "Son. murare bärtinge",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    59,
+    559,
+    152
+   ],
+   "text": "3 dr",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    122,
+    568,
+    229
+   ],
+   "text": "dottr: Gr: Beata",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    179,
+    610,
+    250
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    219,
+    607,
+    349
+   ],
+   "text": "dreng. Er: Plamgren",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    289,
+    611,
+    394
+   ],
+   "text": "4 pigor",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    337,
+    335,
+    439
+   ],
+   "text": "C",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    396,
+    603,
+    485
+   ],
+   "text": "1: rum med sida",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    464,
+    516,
+    530
+   ],
+   "text": "Måler",
+   "conf": 0.547
+  }
+ ]
+}

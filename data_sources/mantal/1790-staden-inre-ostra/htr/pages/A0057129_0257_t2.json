@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0257_t2.jpg",
+ "width": 881,
+ "height": 1143,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    28,
+    636,
+    155
+   ],
+   "text": "Wacktmäst.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    106,
+    642,
+    210
+   ],
+   "text": "vid Dramat: Theat:",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    173,
+    659,
+    281
+   ],
+   "text": "Joh: Söderman",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    243,
+    553,
+    371
+   ],
+   "text": "66 2/3 Rsr lön",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    280,
+    653,
+    399
+   ],
+   "text": "hust.",
+   "conf": 0.714
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    471,
+    354,
+    651,
+    451
+   ],
+   "text": "son",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    466,
+    664,
+    615
+   ],
+   "text": "Hof Stalldreng",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    567,
+    638,
+    651
+   ],
+   "text": "Jon: Agren¬",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    611,
+    645,
+    722
+   ],
+   "text": "hos Hertig Carl",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    657,
+    653,
+    772
+   ],
+   "text": "Hust.",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    455,
+    729,
+    631,
+    802
+   ],
+   "text": "son",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    771,
+    653,
+    866
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    885,
+    662,
+    1021
+   ],
+   "text": "Sjömans änkl.",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    968,
+    648,
+    1079
+   ],
+   "text": "St. Wahlskog",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    1039,
+    658,
+    1119
+   ],
+   "text": "1: doter",
+   "conf": 0.921
+  }
+ ]
+}

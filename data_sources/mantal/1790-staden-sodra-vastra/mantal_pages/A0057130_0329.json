@@ -1,0 +1,215 @@
+{
+ "version": 2,
+ "n_lines": 42,
+ "model_heads": [
+  3,
+  14,
+  18,
+  24,
+  29,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 13,
+   "answer": {
+    "head_title": "Regements",
+    "head_name": "Fäldtschärshust.",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "man i finland",
+     "9: dubl: fenstl",
+     "9: anklad",
+     "6: mindre do"
+    ],
+    "rent": "Rßr 250."
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 17,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "inhyses",
+      "name": "Elsa Forssman",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": "Elsa Forssman",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Fru Majorskan",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "W: Gyllenrahm",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "född von Nolcken",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: 9d uhr",
+     "1: rum med sidan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 28,
+   "answer": {
+    "head_title": "Vinskjänksänk",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Victa Dor. Hauff.",
+      "count": 1,
+      "ages": [
+       5,
+       1,
+       24,
+       40
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "65"
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 42,
+   "answer": {
+    "head_title": "Couveleraren",
+    "head_name": "Carl Zetterström",
+    "head_sex": null,
+    "head_age": 46,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "C: A: Carls¬son",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl E: Näsman",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "lärgosse",
+      "name": "Jan Holmström",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Carl Fr Wickberg",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: g. uhr.",
+     "hust.",
+     "2 Dr",
+     "S: d: uhr",
+     "3 dr 5",
+     "2: Gesel: C: A: Carls¬son",
+     "son",
+     "Carl E: Näsman",
+     "2 Gosar Jan Holm¬ström",
+     "Carl Fr Wickberg",
+     "pigan 25"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  14,
+  18,
+  24,
+  29
+ ]
+}

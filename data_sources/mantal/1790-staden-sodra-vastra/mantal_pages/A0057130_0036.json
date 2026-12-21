@@ -1,0 +1,228 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  10,
+  17,
+  23,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Uhr",
+    "head_name": "Gabriquarnen",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lars",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Ihlström",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Jossen",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Catha",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhn",
+     "2 dr 5 st",
+     "1. Sr uhn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 16,
+   "answer": {
+    "head_title": "Ext: S: Ps Besökarenden Fr.",
+    "head_name": "Boman",
+    "head_sex": null,
+    "head_age": 31,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 22,
+   "answer": {
+    "head_title": "drengsHust",
+    "head_name": "An¬",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Cava Boman",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "man",
+      "name": "hos Kakelugas",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "matl.",
+      "name": "Öberg i Calm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Chlara församl.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Kryddkrämn",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl Gust: Lydeman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr",
+     "1: gd uhr",
+     "15: dubl femst",
+     "8. enklag do"
+    ],
+    "rent": "135."
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 35,
+   "answer": {
+    "head_title": "Bodbet",
+    "head_name": "C: F:",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gylling",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Bodgeson C: D:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Hagsten",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: Sn uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  17,
+  23,
+  30
+ ]
+}

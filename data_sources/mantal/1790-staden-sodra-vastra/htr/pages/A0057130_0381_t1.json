@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0381_t1.jpg",
+ "width": 854,
+ "height": 1134,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    361,
+    610,
+    447
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    403,
+    375,
+    477
+   ],
+   "text": "N: 846.",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    440,
+    605,
+    563
+   ],
+   "text": "Assessoren och mynt",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    512,
+    595,
+    638
+   ],
+   "text": "Inspectoren Samt",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    580,
+    590,
+    666
+   ],
+   "text": "Karström",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    635,
+    570,
+    712
+   ],
+   "text": "1: gd use",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    682,
+    592,
+    771
+   ],
+   "text": "Ajust.",
+   "conf": 0.718
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    736,
+    583,
+    814
+   ],
+   "text": "1: gd use",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    782,
+    593,
+    883
+   ],
+   "text": "2 Sr 5: do",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    894,
+    583,
+    1002
+   ],
+   "text": "Dottren An: Cath:",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    965,
+    588,
+    1042
+   ],
+   "text": "1: gd ähr.",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    1024,
+    601,
+    1102
+   ],
+   "text": "2 pgor",
+   "conf": 0.898
+  }
+ ]
+}

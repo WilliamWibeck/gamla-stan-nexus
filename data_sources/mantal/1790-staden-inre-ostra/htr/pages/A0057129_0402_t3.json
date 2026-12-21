@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0402_t3.jpg",
+ "width": 936,
+ "height": 1133,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    51,
+    13,
+    780,
+    193
+   ],
+   "text": "Ibm 1582 Dricke Fru De Brunck 30",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    139,
+    706,
+    244
+   ],
+   "text": "Man warit Dansk",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    213,
+    599,
+    329
+   ],
+   "text": "Commersse Råd",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    284,
+    679,
+    422
+   ],
+   "text": "Pigan Lovisa",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    48,
+    378,
+    629,
+    558
+   ],
+   "text": "Ibm 1588 Bibliothecarien",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    503,
+    569,
+    616
+   ],
+   "text": "Lapold.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    567,
+    664,
+    673
+   ],
+   "text": "1 gd Uhr",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    615,
+    715,
+    759
+   ],
+   "text": "Betjenten Björcklund",
+   "conf": 0.971
+  }
+ ]
+}

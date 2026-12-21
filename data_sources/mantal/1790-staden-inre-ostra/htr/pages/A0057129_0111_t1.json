@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0111_t1.jpg",
+ "width": 890,
+ "height": 963,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    352,
+    627,
+    436
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    409,
+    480,
+    484
+   ],
+   "text": "N: 283 & 284.",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    438,
+    610,
+    537
+   ],
+   "text": "Klensmeden Er.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    510,
+    593,
+    615
+   ],
+   "text": "Holmberg",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    573,
+    591,
+    669
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    616,
+    630,
+    709
+   ],
+   "text": "lynstl",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    689,
+    589,
+    792
+   ],
+   "text": "Fosterson",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    480,
+    750,
+    584,
+    813
+   ],
+   "text": "gren",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    752,
+    586,
+    828
+   ],
+   "text": "do den",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    809,
+    618,
+    902
+   ],
+   "text": "5: dub. fem st.",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    868,
+    581,
+    961
+   ],
+   "text": "6: enk: do",
+   "conf": 0.768
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    450,
+    937,
+    591,
+    961
+   ],
+   "text": "",
+   "conf": 0.065
+  }
+ ]
+}

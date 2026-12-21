@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0339_t3.jpg",
+ "width": 901,
+ "height": 1253,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    0,
+    582,
+    64
+   ],
+   "text": "Meubler.",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    25,
+    640,
+    117
+   ],
+   "text": "Laquagen Pet:",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    93,
+    667,
+    188
+   ],
+   "text": "Bergqvist",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    156,
+    633,
+    238
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    194,
+    651,
+    306
+   ],
+   "text": "Jungfru Fr: Lov:",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    266,
+    690,
+    359
+   ],
+   "text": "Landberg",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    328,
+    658,
+    432
+   ],
+   "text": "2 pigor,",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    376,
+    679,
+    501
+   ],
+   "text": "21: dubl samtl",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    464,
+    628,
+    547
+   ],
+   "text": "14: enkla do",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    520,
+    677,
+    621
+   ],
+   "text": "årl: Bodhyra",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    588,
+    637,
+    677
+   ],
+   "text": "Rsdr 33: 16.",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    662,
+    657,
+    763
+   ],
+   "text": "1. par wagas",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    723,
+    611,
+    811
+   ],
+   "text": "Hästar.",
+   "conf": 0.881
+  }
+ ]
+}

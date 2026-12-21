@@ -1,0 +1,648 @@
+{
+ "image": "R0002232_0356.jpg",
+ "width": 3000,
+ "height": 2391,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    627,
+    160,
+    919,
+    295
+   ],
+   "text": "Den 4 Maji",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    250,
+    1398,
+    355
+   ],
+   "text": "nanten haft, at utmärka actor",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    347,
+    1369,
+    439
+   ],
+   "text": "från andra, om ey den, at han",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    410,
+    1391,
+    496
+   ],
+   "text": "icke wille tro sig finna någon",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    493,
+    1391,
+    573
+   ],
+   "text": "ömhet hos en anklagare; Men",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    534,
+    1395,
+    630
+   ],
+   "text": "Actor försäkrade, det den före¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    622,
+    1381,
+    720
+   ],
+   "text": "bråelsen, at han hade gjordt",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    695,
+    1389,
+    789
+   ],
+   "text": "emot sin öfwertygelse, rörde",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    767,
+    1363,
+    877
+   ],
+   "text": "honom mindre, än at han",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    841,
+    1369,
+    947
+   ],
+   "text": "wore föranlåten weder¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    920,
+    1379,
+    1012
+   ],
+   "text": "lägga Öfwerste Lieutenantens",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    996,
+    1374,
+    1095
+   ],
+   "text": "anförande i anseende dertil,",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1063,
+    1374,
+    1166
+   ],
+   "text": "at den Högstsalige Konungens",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1153,
+    1373,
+    1239
+   ],
+   "text": "wördnads wärda minne så",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1231,
+    1373,
+    1320
+   ],
+   "text": "dant fordrade. Det hade wa¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1302,
+    1390,
+    1400
+   ],
+   "text": "rit Öfwerste Lieutenanten Liljehorn",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1381,
+    1406,
+    1491
+   ],
+   "text": "altförwäl bekant, at Konungen",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1464,
+    1398,
+    1583
+   ],
+   "text": "fått flere anonyma bref, som in¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1557,
+    1372,
+    1654
+   ],
+   "text": "nefattat hotelser emot deß",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1621,
+    1405,
+    1749
+   ],
+   "text": "dyra lif, men at sådane bil¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1688,
+    1400,
+    1802
+   ],
+   "text": "ligt wis blifwit föraktade.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1766,
+    1398,
+    1906
+   ],
+   "text": "Den kunskap Öfwerste Lieute¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1858,
+    1384,
+    1978
+   ],
+   "text": "nanten härom ägt hade han",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1936,
+    1380,
+    2058
+   ],
+   "text": "ärkändt wid förhören i Kongl",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    2008,
+    1321,
+    2118
+   ],
+   "text": "HofRätten, fastän han nu",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2786,
+    104,
+    2839,
+    178
+   ],
+   "text": "14.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1928,
+    183,
+    2280,
+    282
+   ],
+   "text": "Den 4 Maji",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1652,
+    262,
+    2655,
+    359
+   ],
+   "text": "sökte gjöra den mera in¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1642,
+    343,
+    2670,
+    442
+   ],
+   "text": "skränkt. Öfwerste Lieutenan¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1639,
+    421,
+    2653,
+    526
+   ],
+   "text": "ten, som ifrån barndomen",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1645,
+    491,
+    2656,
+    585
+   ],
+   "text": "af Konungen blifwit up¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    565,
+    2674,
+    661
+   ],
+   "text": "fostrad och under ständiga",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1624,
+    642,
+    2656,
+    736
+   ],
+   "text": "wälgjerningar updragen,",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    705,
+    2615,
+    805
+   ],
+   "text": "ägde at anse Högstsalig",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    771,
+    2644,
+    888
+   ],
+   "text": "Hans Kongl Mayst både",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1639,
+    856,
+    2622,
+    966
+   ],
+   "text": "som sin Konung och sin",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1644,
+    928,
+    2655,
+    1019
+   ],
+   "text": "Fader; Om sådane käns¬",
+   "conf": 0.935
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1648,
+    1013,
+    2650,
+    1088
+   ],
+   "text": "lar warit hos Öfwerste",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    1069,
+    2664,
+    1160
+   ],
+   "text": "Lieutenanten rådande, som",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1637,
+    1153,
+    2649,
+    1262
+   ],
+   "text": "han om nämner: Om",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1644,
+    1223,
+    2665,
+    1327
+   ],
+   "text": "hans skyldiga tack sam¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1642,
+    1294,
+    2664,
+    1388
+   ],
+   "text": "het emot Konungen wa¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1353,
+    2666,
+    1449
+   ],
+   "text": "rit upriktig, så tyckte A¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1644,
+    1412,
+    2652,
+    1513
+   ],
+   "text": "ctor, at Öfwerste Lieuten",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1621,
+    1498,
+    2658,
+    1592
+   ],
+   "text": "nanten icke bordt öfwer",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1572,
+    2656,
+    1662
+   ],
+   "text": "lemna något til Hazar¬",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    1649,
+    2678,
+    1751
+   ],
+   "text": "den, ty med den anstalt",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1641,
+    1725,
+    2629,
+    1824
+   ],
+   "text": "Öfwerste Lieutenanten",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1635,
+    1793,
+    2656,
+    1886
+   ],
+   "text": "widtagit, war det en",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2517,
+    1848,
+    2595,
+    1889
+   ],
+   "text": "icke",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1636,
+    1866,
+    2636,
+    1964
+   ],
+   "text": "dast probabelt, men intet",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1657,
+    1931,
+    2692,
+    2056
+   ],
+   "text": "säkert, at hans billet skulle",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1658,
+    2003,
+    2688,
+    2091
+   ],
+   "text": "komma i Konungens häm¬",
+   "conf": 0.928
+  }
+ ]
+}

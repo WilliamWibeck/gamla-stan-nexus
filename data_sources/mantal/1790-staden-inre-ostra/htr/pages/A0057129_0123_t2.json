@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0123_t2.jpg",
+ "width": 878,
+ "height": 1101,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1,
+    566,
+    62
+   ],
+   "text": "N:o 307.v 308.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    37,
+    654,
+    193
+   ],
+   "text": "Hofmundskjänk",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    120,
+    622,
+    238
+   ],
+   "text": "Fristedtshus.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    210,
+    648,
+    345
+   ],
+   "text": "årl: hyra Rs: 158: 16",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    295,
+    641,
+    442
+   ],
+   "text": "18: dub. fenst.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    430,
+    638,
+    584
+   ],
+   "text": "ExpendelsBetn",
+   "conf": 0.749
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    513,
+    579,
+    615
+   ],
+   "text": "C: Widell",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    582,
+    650,
+    711
+   ],
+   "text": "skrifshos vanningen",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    704,
+    648,
+    874
+   ],
+   "text": "Jungfru An¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    809,
+    644,
+    938
+   ],
+   "text": "Sta Alström",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    880,
+    625,
+    971
+   ],
+   "text": "2 pigor",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    943,
+    653,
+    1075
+   ],
+   "text": "Bakar Bakelse",
+   "conf": 0.938
+  }
+ ]
+}

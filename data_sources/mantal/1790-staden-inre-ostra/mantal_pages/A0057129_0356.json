@@ -1,0 +1,226 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  3,
+  16,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 15,
+   "answer": {
+    "head_title": "Skepparen",
+    "head_name": "Söderberg",
+    "head_sex": "m",
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Chr: Lang:",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hans",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Tl",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Foster",
+      "count": 2,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Pigan",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "Rdr 120.",
+     "10 dubl: hans tl",
+     "2 en Kl",
+     "Wacktmäst:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 22,
+   "answer": {
+    "head_title": "Swärdfäijare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Carl P: Lindgren",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "attest",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 36,
+   "answer": {
+    "head_title": "Skomak: Magr",
+    "head_name": "Öberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       3,
+       3,
+       3
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": [
+       2,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Er: Öberg",
+      "count": 1,
+      "ages": [
+       23,
+       22,
+       25
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Ol: Hemlin",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Hans Walström",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "And: Solmans",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Jan Fr: Leman",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Gosen Carl Lindqvist",
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1 silf. uhr",
+     "1 silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  17,
+  23
+ ]
+}

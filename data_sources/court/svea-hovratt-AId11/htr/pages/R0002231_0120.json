@@ -1,0 +1,552 @@
+{
+ "image": "R0002231_0120.jpg",
+ "width": 3000,
+ "height": 2402,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    669,
+    110,
+    1043,
+    176
+   ],
+   "text": "Den 24 Martii.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    164,
+    1352,
+    303
+   ],
+   "text": "Härwid upkom Herr Revisions Secreteraren,",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    267,
+    1344,
+    390
+   ],
+   "text": "General Auditeuren, Lagmannen, Ledamö¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    354,
+    1361,
+    478
+   ],
+   "text": "ten i Konungens Högsta Domstol och Ridda¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    451,
+    1376,
+    576
+   ],
+   "text": "ren af Låstbom å Justitiæ Cancellers Äm¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    979,
+    528,
+    1342,
+    598
+   ],
+   "text": "efter anmälan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    558,
+    1363,
+    677
+   ],
+   "text": "betets wägnar; Äfwen som Borgmästaren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    657,
+    1352,
+    793
+   ],
+   "text": "Fagerström lämnades företräde, hwilken",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    753,
+    1352,
+    907
+   ],
+   "text": "upwiste det honom den 21 i denne må¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    866,
+    1336,
+    986
+   ],
+   "text": "nad meddelte skrifteliga Förordnande,",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    981,
+    1347,
+    1099
+   ],
+   "text": "at i detta mål föra Ämbetes talan, efter",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1076,
+    1379,
+    1215
+   ],
+   "text": "upläsande hwaraf Herr Revisions Secretera¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1188,
+    1337,
+    1314
+   ],
+   "text": "ren af Låstbom anmälte, at då med",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1290,
+    1336,
+    1421
+   ],
+   "text": "Kongl: Regeringens tillstånd, han för",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1406,
+    1328,
+    1529
+   ],
+   "text": "några dagar sedan besökte i arresten",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1511,
+    1366,
+    1629
+   ],
+   "text": "Öfwerste Lieutenanten Liljehorn, hade bemäl¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1601,
+    1368,
+    1729
+   ],
+   "text": "te Öfwerste Lieutenant förklarat sin ön¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1704,
+    1327,
+    1844
+   ],
+   "text": "skan, at få tala med en af sina",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1796,
+    1356,
+    1925
+   ],
+   "text": "Bröder, hälst Herr Öfwersten Liljehorn,",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1894,
+    1349,
+    2030
+   ],
+   "text": "såsom långst wistande i Staden, för at",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1989,
+    1351,
+    2121
+   ],
+   "text": "öfwerlägga med honom om wården",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    2091,
+    1341,
+    2223
+   ],
+   "text": "af sine enskilte angelägenheter, hwilka",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    2176,
+    1346,
+    2283
+   ],
+   "text": "i hans nu warande olyckliga belägenhet",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2809,
+    82,
+    2852,
+    168
+   ],
+   "text": "B",
+   "conf": 0.517
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2070,
+    110,
+    2480,
+    183
+   ],
+   "text": "Den 24 Martii.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1652,
+    163,
+    2748,
+    301
+   ],
+   "text": "fordrade försorg och eftersyn. Herr Revi¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1639,
+    270,
+    2769,
+    413
+   ],
+   "text": "sions Secreteraren hade i underdånighet",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1639,
+    373,
+    2774,
+    514
+   ],
+   "text": "härom giort anmälan i Kongl: Regerin¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1637,
+    466,
+    2715,
+    606
+   ],
+   "text": "gen, som tillåtit, at Herr Öfwersten",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1646,
+    554,
+    2720,
+    700
+   ],
+   "text": "Liljehorn fingo i förenämde afseende",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1636,
+    676,
+    2714,
+    802
+   ],
+   "text": "i Herr Revisions Secreterarens närwaro",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    785,
+    2710,
+    930
+   ],
+   "text": "se sin Broder, men härmed hade icke",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1634,
+    891,
+    2685,
+    1024
+   ],
+   "text": "ännu kunnat komma till någon",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    1002,
+    2722,
+    1135
+   ],
+   "text": "wärkställighet: Emedlertid hade Herr",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1635,
+    1110,
+    2764,
+    1257
+   ],
+   "text": "General Lieutenanten m: m: Baron Kling¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    1220,
+    2745,
+    1353
+   ],
+   "text": "spor berättat Herr Revisions Secretera¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1318,
+    2708,
+    1467
+   ],
+   "text": "ren, det Öfwerste Lieutenanten Liljehorn",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1431,
+    2716,
+    1569
+   ],
+   "text": "blifwit underrättad, at hans Broder,",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    1526,
+    2706,
+    1669
+   ],
+   "text": "Herr Öfwersten ej tilltrodde sig, at e¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1623,
+    2740,
+    1772
+   ],
+   "text": "mottaga försorgen om sin Brors af¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1733,
+    2690,
+    1866
+   ],
+   "text": "fairer, hwilket föranlåtit Öfwerste¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1835,
+    2718,
+    1967
+   ],
+   "text": "Lieutenanten, at yttra den åstundan,",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1946,
+    2743,
+    2057
+   ],
+   "text": "det Herr Expeditions Secreteraren Hochschildt",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    2051,
+    2693,
+    2173
+   ],
+   "text": "måtte detta beswär sig, åtaga, det äfwen",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    2128,
+    2708,
+    2245
+   ],
+   "text": "Herr Öfwersten Liljehorn gifwit Herr Re¬",
+   "conf": 0.994
+  }
+ ]
+}

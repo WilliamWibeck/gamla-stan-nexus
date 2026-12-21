@@ -1,0 +1,192 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  4,
+  12,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 10,
+   "answer": {
+    "head_title": "Hindr. Techau",
+    "head_name": "Hindr. Techau",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lena Österman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Z — 3",
+     "håller Spisgr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 13,
+   "answer": {
+    "head_title": "Kalkmät: Sv:",
+    "head_name": "Nyström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 19,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       2,
+       3
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "krog",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "håller spisrop",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [
+     "siltl uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 32,
+   "answer": {
+    "head_title": "Bokbind:",
+    "head_name": "Carl Gust: Hasselgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "swågersk",
+      "name": "El: Gottnisch",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Carl Gel¬lerstedt",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "gosen",
+      "name": "Carl And: Ekström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: guldutz r",
+     "Hust."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  12,
+  14,
+  21
+ ]
+}

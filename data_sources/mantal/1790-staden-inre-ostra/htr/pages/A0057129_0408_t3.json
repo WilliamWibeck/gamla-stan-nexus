@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0408_t3.jpg",
+ "width": 917,
+ "height": 996,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    9,
+    680,
+    189
+   ],
+   "text": "Pigan Brita",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    57,
+    181,
+    710,
+    343
+   ],
+   "text": "Ibm 630 Extra Dito L: Malmgren v",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    503,
+    330,
+    633,
+    433
+   ],
+   "text": "2 Sr",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    519,
+    418,
+    636,
+    506
+   ],
+   "text": "1 do",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    56,
+    483,
+    660,
+    657
+   ],
+   "text": "Anno 1631 Hofmästaren Darbog",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    445,
+    587,
+    646,
+    677
+   ],
+   "text": "19d uhr",
+   "conf": 0.672
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    617,
+    642,
+    757
+   ],
+   "text": "Hustrun do",
+   "conf": 0.742
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    445,
+    713,
+    669,
+    850
+   ],
+   "text": "Pigan",
+   "conf": 0.883
+  }
+ ]
+}

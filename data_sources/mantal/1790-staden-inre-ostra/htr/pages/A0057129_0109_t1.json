@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0109_t1.jpg",
+ "width": 891,
+ "height": 1147,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    338,
+    626,
+    429
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    413,
+    619,
+    539
+   ],
+   "text": "Assessors Äntan",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    492,
+    615,
+    615
+   ],
+   "text": "Eva St: Forsberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    552,
+    611,
+    645
+   ],
+   "text": "el: Hultstedt.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    647,
+    623,
+    759
+   ],
+   "text": "Annids Ank:",
+   "conf": 0.782
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    731,
+    615,
+    856
+   ],
+   "text": "Gr. Mässcher",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    805,
+    530,
+    911
+   ],
+   "text": "warit tå.",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    917,
+    630,
+    1042
+   ],
+   "text": "Uhrmak. Gesäl.",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    1008,
+    629,
+    1102
+   ],
+   "text": "O: Mr Hultstedt",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1066,
+    626,
+    1145
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.954
+  }
+ ]
+}

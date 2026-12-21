@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0195_t1.jpg",
+ "width": 873,
+ "height": 858,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    376,
+    633,
+    458
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    127,
+    418,
+    586,
+    551
+   ],
+   "text": "Ext: Notarien",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    57,
+    513,
+    144,
+    597
+   ],
+   "text": "788",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    507,
+    650,
+    653
+   ],
+   "text": "Pehr Holmbom",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    52,
+    653,
+    619,
+    815
+   ],
+   "text": "En Jungfru Benda",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    743,
+    602,
+    841
+   ],
+   "text": "Scharvik",
+   "conf": 0.958
+  }
+ ]
+}

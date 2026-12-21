@@ -1,0 +1,144 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  11,
+  15,
+  18,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Sara Hellberg",
+    "head_sex": "f",
+    "head_age": 2,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "apbärlig",
+      "name": "Pet: Berg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "sten",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Apban And: Källström",
+     "1. sistl uhr.",
+     "sten"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 14,
+   "answer": {
+    "head_title": "Collega vid Trivial",
+    "head_name": "Gust: Wallmo",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "Guldehr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 17,
+   "answer": {
+    "head_title": "Bokhållare",
+    "head_name": "Carl Höijer",
+    "head_sex": null,
+    "head_age": 37,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. use"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": "Änk.",
+    "head_name": "H: Lena",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 32,
+   "answer": {
+    "head_title": "Victualie Handl",
+    "head_name": "J: Lidins Hus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: dubbel fenstl.",
+     "18: ank: do",
+     "5: mindre do"
+    ],
+    "rent": "Rsdr 283.16."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  15,
+  18,
+  21
+ ]
+}

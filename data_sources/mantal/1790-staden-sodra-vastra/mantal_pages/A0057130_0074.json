@@ -1,0 +1,160 @@
+{
+ "version": 2,
+ "n_lines": 19,
+ "model_heads": [
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Kjörsnärs",
+    "head_name": "Wollfrahms arfs",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "Hus.",
+     "årl: Hyna",
+     "Rißr 91:32",
+     "12 dubl: fenst.",
+     "7: enkla do"
+    ],
+    "rent": "91:32"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 10,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "Carl Wollfram",
+    "head_sex": null,
+    "head_age": 41,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": "Sn",
+    "head_name": "uhr",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 14,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Gust:",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "högwälborne",
+    "head_name": "Hans Stenberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 18,
+   "answer": {
+    "head_title": "Apban",
+    "head_name": "Jon. Holmberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 19,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       67
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  11,
+  13,
+  15,
+  17,
+  19
+ ]
+}

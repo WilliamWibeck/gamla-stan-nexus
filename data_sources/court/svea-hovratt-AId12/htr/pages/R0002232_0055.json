@@ -1,0 +1,648 @@
+{
+ "image": "R0002232_0055.jpg",
+ "width": 3000,
+ "height": 2358,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    622,
+    222,
+    1027,
+    295
+   ],
+   "text": "den 17. April",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    283,
+    1390,
+    381
+   ],
+   "text": "nen inkommit til Nordell och hans sällskap u¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    361,
+    684,
+    438
+   ],
+   "text": "ti Kammaren.",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    422,
+    1372,
+    533
+   ],
+   "text": "4o Gossen Gustaf Sander, äfven i tjenst på Wärds¬",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    497,
+    1379,
+    605
+   ],
+   "text": "huset Isork Tavern, berättade på tilfrågan sig",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    579,
+    1399,
+    673
+   ],
+   "text": "wara 17 år gammal och at han nyttjat Salighets",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    646,
+    1372,
+    740
+   ],
+   "text": "Medlen. Sander ärkände wäl i öfrigt sin wid",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    724,
+    1367,
+    822
+   ],
+   "text": "ÖfwerStåthållare Embetet afgifne och nu ho¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    797,
+    1363,
+    893
+   ],
+   "text": "nom föreläste berättelse: At 3ne Herrar den",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    865,
+    1380,
+    960
+   ],
+   "text": "omnämnde Fredags aftonen spisat i röda kam¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    941,
+    1372,
+    1024
+   ],
+   "text": "maren, utan at Sander kunnat minnas hu¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1019,
+    1393,
+    1106
+   ],
+   "text": "ru mycket de förtärt eller håga at de warit",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1098,
+    1389,
+    1183
+   ],
+   "text": "för mycket plägade, enär de, efter hwad San¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1162,
+    1382,
+    1248
+   ],
+   "text": "der troot, Klockan emellan 11 och 12 på natten",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1240,
+    1393,
+    1329
+   ],
+   "text": "bortgått; Dock gjorde Sander härwid nu den",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1319,
+    1396,
+    1407
+   ],
+   "text": "tilläggning: at han, som af desse Herrar e¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    1394,
+    1387,
+    1472
+   ],
+   "text": "mottagit betalningen, nu mera erindrade",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1469,
+    1356,
+    1555
+   ],
+   "text": "sig, det de ej förtärt mera drickswaror",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1536,
+    1388,
+    1626
+   ],
+   "text": "än en bouteille Mosel och 2ne bouteiller dricka;",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1616,
+    1392,
+    1697
+   ],
+   "text": "Äfwensom Sander, uppå honom gjorde frå¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1684,
+    1385,
+    1778
+   ],
+   "text": "gor, förmälte, at han wid ofwanberörde",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    1768,
+    1391,
+    1845
+   ],
+   "text": "tilfälle icke blifwit wanse at någon annan",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    1832,
+    1384,
+    1924
+   ],
+   "text": "inkommit til förenämnde 3:ne Herrar uti",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1899,
+    1390,
+    1991
+   ],
+   "text": "Kammaren: At han icke kunde påminna",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1970,
+    1389,
+    2061
+   ],
+   "text": "sig huru mycket Klockan warit när desse",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    2033,
+    1393,
+    2105
+   ],
+   "text": "gäster om aftonen gått sina fårde, men at",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1957,
+    212,
+    2277,
+    289
+   ],
+   "text": "den 17 April",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1585,
+    257,
+    2639,
+    356
+   ],
+   "text": "han tyckt det hafwa warit mycket hent, så at",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1580,
+    341,
+    2606,
+    419
+   ],
+   "text": "Sander, hwilken skulle afbida deras bortgång,",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1592,
+    416,
+    2633,
+    498
+   ],
+   "text": "warit ledhen öfwer deras långwariga wistande.",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    485,
+    1828,
+    562
+   ],
+   "text": "Afträdde",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    547,
+    2646,
+    646
+   ],
+   "text": "HäradsHöfdingen Nordell yttrade sig häruppå,",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    626,
+    2628,
+    713
+   ],
+   "text": "at som han trodde genom desse nu afhörde Ditt¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    691,
+    2579,
+    779
+   ],
+   "text": "nens berättelser wara ytterligare styrkt,",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    765,
+    2648,
+    853
+   ],
+   "text": "hwad han til sit urskuldande uti detta mål an¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1585,
+    825,
+    2643,
+    927
+   ],
+   "text": "dragit; så förmodade han at Kongl. HofRät¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    907,
+    2643,
+    995
+   ],
+   "text": "ten nu skulle tillåta honom utur arpesten ent¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    985,
+    2617,
+    1075
+   ],
+   "text": "ledigas, Äfwensom Nordell anhöll at emelertid,",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    1057,
+    2628,
+    1155
+   ],
+   "text": "eller i händelse Kongl. HofRätten härtil icke",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    1137,
+    2619,
+    1216
+   ],
+   "text": "skulle samtycka, få uti arresten complettera",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1195,
+    2518,
+    1283
+   ],
+   "text": "återstående Domböcker och Tings arbete.",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    1274,
+    2640,
+    1373
+   ],
+   "text": "Actor utlät sig, at så wäl uti Nordells egne",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1372,
+    2644,
+    1444
+   ],
+   "text": "berättelser, som af hwad, ej mindre hos Öfwer Ståt¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1422,
+    2656,
+    1517
+   ],
+   "text": "Hållare Embetet än wid nu warande undersökningz",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1498,
+    2638,
+    1599
+   ],
+   "text": "förekommit, sådane omständigheter emot honom",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    1574,
+    2659,
+    1666
+   ],
+   "text": "skulle finnas, at Nordell icke kunde ifrån Ar¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1647,
+    2609,
+    1735
+   ],
+   "text": "resten entledigas; Och hwad Nordells anhållan",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    1731,
+    2599,
+    1807
+   ],
+   "text": "angeck, at emelertid få afsluta återstående",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    1797,
+    2625,
+    1881
+   ],
+   "text": "Tingsarbete, ansåg Actor densamma nu mera",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1860,
+    2654,
+    1947
+   ],
+   "text": "förfalla, sedan Kongl. HofRätten förledne dag",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    1930,
+    2364,
+    2000
+   ],
+   "text": "derom nödig författning tagit.",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1742,
+    1980,
+    2714,
+    2058
+   ],
+   "text": "HäradsHöfdingen Nordell återfördes uti Arresten",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1982,
+    2149,
+    2037
+   ],
+   "text": "Secreteraren v: Engeström och",
+   "conf": 0.959
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0105_t2.jpg",
+ "width": 907,
+ "height": 1018,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1,
+    628,
+    63
+   ],
+   "text": "1: Sr uhr.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    36,
+    645,
+    141
+   ],
+   "text": "Magars bete",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    105,
+    648,
+    209
+   ],
+   "text": "Albr: Ulr. Holmqvist",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    164,
+    642,
+    237
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    209,
+    654,
+    313
+   ],
+   "text": "Magaz: Mäste",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    270,
+    685,
+    377
+   ],
+   "text": "Abr: Nordström.",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    326,
+    648,
+    413
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    390,
+    648,
+    494
+   ],
+   "text": "2 pigor",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    442,
+    660,
+    544
+   ],
+   "text": "1: rum med sedan",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    524,
+    578,
+    605
+   ],
+   "text": "Meubler:",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    106,
+    703,
+    648,
+    824
+   ],
+   "text": "62 Chirur Candidat:",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    782,
+    654,
+    876
+   ],
+   "text": "Carl Hoffman",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    834,
+    642,
+    910
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    878,
+    647,
+    992
+   ],
+   "text": "Systren Sopha",
+   "conf": 0.892
+  }
+ ]
+}

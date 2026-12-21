@@ -1,0 +1,36 @@
+{
+ "image": "A0057129_0337_t4.jpg",
+ "width": 873,
+ "height": 505,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    14,
+    648,
+    116
+   ],
+   "text": "såller Spisqwn",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    81,
+    533,
+    149
+   ],
+   "text": "No 36.",
+   "conf": 0.995
+  }
+ ]
+}

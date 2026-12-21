@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0303_t3.jpg",
+ "width": 920,
+ "height": 1230,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    16,
+    659,
+    153
+   ],
+   "text": "Kamar Laquaijen",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    120,
+    640,
+    240
+   ],
+   "text": "Magr Eklund",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    193,
+    626,
+    271
+   ],
+   "text": "1: guldahl",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    247,
+    621,
+    326
+   ],
+   "text": "hos Hertig bene.",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    299,
+    426,
+    392
+   ],
+   "text": "J: Ad:",
+   "conf": 0.768
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    414,
+    625,
+    543
+   ],
+   "text": "Skrädd: Er:",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    504,
+    659,
+    593
+   ],
+   "text": "Burman",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    563,
+    646,
+    662
+   ],
+   "text": "Gustl",
+   "conf": 0.692
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    615,
+    510,
+    743
+   ],
+   "text": "Gosum Fr:",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    687,
+    640,
+    749
+   ],
+   "text": "pigan",
+   "conf": 0.959
+  }
+ ]
+}

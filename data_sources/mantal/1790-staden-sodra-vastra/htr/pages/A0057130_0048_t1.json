@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0048_t1.jpg",
+ "width": 948,
+ "height": 923,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    561,
+    691,
+    664
+   ],
+   "text": "Qvart: Cadinus",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    642,
+    569,
+    729
+   ],
+   "text": "N: 104 d 105.",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    58,
+    682,
+    661,
+    839
+   ],
+   "text": "36. 169 Groshandl: C:",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    763,
+    559,
+    879
+   ],
+   "text": "M: Friis",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    823,
+    650,
+    897
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    873,
+    675,
+    920
+   ],
+   "text": "skrun",
+   "conf": 0.732
+  }
+ ]
+}

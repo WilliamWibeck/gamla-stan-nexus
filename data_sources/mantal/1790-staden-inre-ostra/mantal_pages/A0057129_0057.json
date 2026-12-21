@@ -1,0 +1,162 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  15,
+  17,
+  25,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Joh: Sundström",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Hallbom",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Susanna",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: siltl uhr.",
+     "hos Wärlund N: 125."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 13,
+   "answer": {
+    "head_title": "Tavan",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 16,
+   "answer": {
+    "head_title": "Tobakshandl",
+    "head_name": "Änkan Gr: Wigelia",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 24,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Aphul",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Anna Björckström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "lär",
+      "name": "skrifwas på",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Fru Norström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "126."
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 28,
+   "answer": {
+    "head_title": "Skrädd: Gesäl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Widgren",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "127"
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 31,
+   "answer": {
+    "head_title": "Mags",
+    "head_name": "Tidström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  14,
+  17,
+  25,
+  30
+ ]
+}

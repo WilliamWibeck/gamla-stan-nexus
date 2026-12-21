@@ -1,0 +1,202 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  4,
+  15,
+  30,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "v: 277",
+     "a 1/878",
+     "v. 877",
+     "a 878"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 14,
+   "answer": {
+    "head_title": "Guldsmeden",
+    "head_name": "Arvid Floberg",
+    "head_sex": null,
+    "head_age": 39,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: Sn uhr",
+     "8.",
+     "1: Sn åhr",
+     "årl. hyre d: 88: 42: 8.",
+     "1/2 års do 27: 37: 4.",
+     "RDr 116: 32.",
+     "14: dubl: fenst.",
+     "2 enkla do"
+    ],
+    "rent": "88: 42: 8"
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 29,
+   "answer": {
+    "head_title": "Guldsmeden",
+    "head_name": "Sv: Floberg",
+    "head_sex": null,
+    "head_age": 34,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Math: Engman",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And: Danarus",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Son Er¬ Lars Borin",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sal: Rönberg",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Påhlman",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "2 pigort",
+      "count": 2,
+      "ages": [
+       20,
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1: Sn uhr.",
+     "2 Gesäl:",
+     "Kammererare"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "änkefrun",
+    "head_name": "Hedv:",
+    "head_sex": "f",
+    "head_age": 27,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 8,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 36,
+   "answer": {
+    "head_title": "Styckmäst.",
+    "head_name": "Nordberg",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "Uhr",
+     "Foderalmak"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  15,
+  30,
+  34
+ ]
+}

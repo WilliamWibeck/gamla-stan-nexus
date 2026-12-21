@@ -1,0 +1,216 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  6,
+  10,
+  28,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Ledamöten i Högsta Rätten\nLagman och",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 9,
+   "answer": {
+    "head_title": "Borgmästaren i Åbo",
+    "head_name": "Carl Ullnér",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hindric",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 27,
+   "answer": {
+    "head_title": "HofRätt",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 14,
+    "widow": false,
+    "people": [
+     {
+      "role": "stjufdom",
+      "name": "Carl Gust. Fithie.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "stjufdr",
+      "name": "Cath: Lisa",
+      "count": 1,
+      "ages": [
+       19,
+       18
+      ]
+     },
+     {
+      "role": "do",
+      "name": "Gusta Lotta",
+      "count": 1,
+      "ages": [
+       3,
+       18
+      ]
+     },
+     {
+      "role": "do",
+      "name": "Fr Lov",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "do",
+      "name": "Albertma",
+      "count": 1,
+      "ages": [
+       14
+      ]
+     },
+     {
+      "role": "dottr",
+      "name": "Sus. Gr.n",
+      "count": 1,
+      "ages": [
+       28,
+       4
+      ]
+     },
+     {
+      "role": "swågerskan",
+      "name": "An Lotta Bergqvist",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "dreng.r",
+      "name": "Chr. Lundén",
+      "count": 2,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Palin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigor",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "tjenstf.",
+      "name": "Brn",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf: uhr.",
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 32,
+   "answer": {
+    "head_title": "ten i Kr: Coll.",
+    "head_name": "Joh: Wn Karström",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldust",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Wackmäst",
+      "name": "No",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Bjurling",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "guldust",
+     "Wackmäst",
+     "Bjurling"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 34,
+   "answer": {
+    "head_title": "Fortif: Cont:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "1: silf: uti"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  10,
+  28,
+  33
+ ]
+}

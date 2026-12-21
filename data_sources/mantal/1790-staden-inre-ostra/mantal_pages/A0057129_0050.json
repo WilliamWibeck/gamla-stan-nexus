@@ -1,0 +1,227 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  7,
+  10,
+  15,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Kramhand",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Eric Lundberg",
+    "head_sex": "m",
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Petsr",
+      "count": 1,
+      "ages": [
+       62
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "1: guldschr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 9,
+   "answer": {
+    "head_title": "KramHandl:",
+    "head_name": "Engel Gevalm",
+    "head_sex": null,
+    "head_age": 52,
+    "widow": false,
+    "people": [
+     {
+      "role": "som betjent.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Elsa Soph: Lang",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 20,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Christ:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Middag.",
+      "count": 1,
+      "ages": [
+       63
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Sara Lov",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: do 1 å — 2/5"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 33,
+   "answer": {
+    "head_title": "Badare",
+    "head_name": "Änkan",
+    "head_sex": "f",
+    "head_age": 83,
+    "widow": true,
+    "people": [
+     {
+      "role": "Schultz",
+      "name": null,
+      "count": 1,
+      "ages": [
+       83
+      ]
+     },
+     {
+      "role": "Gesäll",
+      "name": "Erents",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "And",
+      "name": "Middag",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "Joh",
+      "name": "Ad: Jericke",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "Gos",
+      "name": "en Joh: Jock",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16
+      ]
+     }
+    ],
+    "items": [
+     "12 enkl: fenstl",
+     "3 mindre do",
+     "Rßr 113: 16"
+    ],
+    "rent": "årl. Hyra af"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  10,
+  15,
+  21
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "image": "R0002231_0224.jpg",
+ "width": 3000,
+ "height": 2408,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    518,
+    94,
+    959,
+    172
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    157,
+    1332,
+    268
+   ],
+   "text": "hustru preparerat henne derpå, at jag",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    250,
+    1345,
+    344
+   ],
+   "text": "kanskje ej så tidigt som wanligen",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    321,
+    1366,
+    430
+   ],
+   "text": "skulle komma tillbaka från Sta¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    402,
+    1296,
+    516
+   ],
+   "text": "den ut på Landet, där wi bo;",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    479,
+    1319,
+    604
+   ],
+   "text": "Omsider skref jag henne till med",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    552,
+    1321,
+    674
+   ],
+   "text": "min betjent sent på aftonen,",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    645,
+    1339,
+    760
+   ],
+   "text": "hällsandes henne med vetbud, at",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    721,
+    1337,
+    846
+   ],
+   "text": "jag af Fruntimer wore öfwer¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    817,
+    1324,
+    928
+   ],
+   "text": "tald at gå på Masqueraden: Min",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    897,
+    1337,
+    1010
+   ],
+   "text": "hustru, som; Himlen ware ärad,",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    977,
+    1365,
+    1106
+   ],
+   "text": "för wår sälla sammanlefnad,",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1080,
+    1348,
+    1185
+   ],
+   "text": "ej warit wan, at jag hällre",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1151,
+    1343,
+    1261
+   ],
+   "text": "walt andras sällskap fram¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1230,
+    1334,
+    1339
+   ],
+   "text": "för hennes, under hela den",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1319,
+    1329,
+    1421
+   ],
+   "text": "tid wi känt hwarandra, och",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1388,
+    1333,
+    1505
+   ],
+   "text": "fann mitt förebärande så",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1482,
+    1347,
+    1591
+   ],
+   "text": "mycket underligare, som jag",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1554,
+    1345,
+    1673
+   ],
+   "text": "alldrig warit ällskare af Mas¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1654,
+    1359,
+    1749
+   ],
+   "text": "querader, wid hvilka altid min",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1724,
+    1313,
+    1833
+   ],
+   "text": "hällsa warit lidande, åter¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1808,
+    1361,
+    1922
+   ],
+   "text": "skref mig genast en billett, hvar¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1887,
+    1342,
+    2003
+   ],
+   "text": "uti hon wid min hällsas wård",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1974,
+    1370,
+    2099
+   ],
+   "text": "och den ömhet jag för den sam¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    2053,
+    1390,
+    2169
+   ],
+   "text": "ma wore henne skylldig, besvär",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    2132,
+    1337,
+    2259
+   ],
+   "text": "mig, at återkomma hem",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1920,
+    58,
+    2380,
+    140
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    124,
+    2667,
+    229
+   ],
+   "text": "innan natten. Jag lydde hen¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    204,
+    2672,
+    303
+   ],
+   "text": "ne. Älskade maka! Du wiste",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    289,
+    2677,
+    390
+   ],
+   "text": "ej hwad wäljärning du gjorde.",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    369,
+    2684,
+    489
+   ],
+   "text": "war jag wärd din omsorg? Och",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    445,
+    2683,
+    557
+   ],
+   "text": "wid din sida har jag anmunal¬",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    537,
+    2671,
+    650
+   ],
+   "text": "drig pröfwat ändra än rena",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    622,
+    2666,
+    739
+   ],
+   "text": "känster; Hwi har jag ett ögna¬",
+   "conf": 0.925
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    717,
+    2669,
+    814
+   ],
+   "text": "blick wikit ur din fann, dyg¬",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    796,
+    2640,
+    906
+   ],
+   "text": "dens fristad och en borgen för",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    883,
+    2665,
+    986
+   ],
+   "text": "min oskulld, för mitt wäl.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    959,
+    2665,
+    1068
+   ],
+   "text": "dag har ägt Hincken och bort¬",
+   "conf": 0.909
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1045,
+    2697,
+    1160
+   ],
+   "text": "bytt den mot afgrundens kän¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1135,
+    1867,
+    1217
+   ],
+   "text": "stor.",
+   "conf": 0.871
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1731,
+    1199,
+    2685,
+    1304
+   ],
+   "text": "Ankarström har sedan bevistat",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1293,
+    2695,
+    1397
+   ],
+   "text": "åtminstonen en Masquerade enligt",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1374,
+    2673,
+    1478
+   ],
+   "text": "hwad han sjelf sagt; dock förti¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1456,
+    2715,
+    1562
+   ],
+   "text": "gandes hwem som utgjort hans",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1529,
+    2679,
+    1637
+   ],
+   "text": "sällskap. Men at Grefwe Rib¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2068,
+    1590,
+    2158,
+    1641
+   ],
+   "text": "lär",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1616,
+    2086,
+    1713
+   ],
+   "text": "bing derom",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1618,
+    2674,
+    1712
+   ],
+   "text": "bing derom wara underrät¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1689,
+    2659,
+    1799
+   ],
+   "text": "tad, det har jag förstått af",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1774,
+    2666,
+    1878
+   ],
+   "text": "hans egen num, som tillika",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1849,
+    2675,
+    1966
+   ],
+   "text": "yttrade, at General Pechlin, wi",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1942,
+    2703,
+    2056
+   ],
+   "text": "ste utaf samma masquerade som",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    2026,
+    2677,
+    2124
+   ],
+   "text": "ock, at, då ingenting i den o¬",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    2105,
+    2735,
+    2201
+   ],
+   "text": "hyggeliga saken kunnat uträttas.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2291,
+    2182,
+    2445,
+    2201
+   ],
+   "text": "",
+   "conf": 0.238
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2795,
+    70,
+    2848,
+    144
+   ],
+   "text": "45",
+   "conf": 0.973
+  }
+ ]
+}

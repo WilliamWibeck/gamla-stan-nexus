@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0229_t3.jpg",
+ "width": 901,
+ "height": 1187,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    11,
+    646,
+    135
+   ],
+   "text": "Kammarskrift",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    96,
+    627,
+    211
+   ],
+   "text": "ankn A: C:",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    177,
+    633,
+    281
+   ],
+   "text": "Langberg",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    237,
+    645,
+    335
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    312,
+    636,
+    406
+   ],
+   "text": "årl hyra",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    368,
+    615,
+    483
+   ],
+   "text": "Rsdr 16: 32",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    440,
+    647,
+    567
+   ],
+   "text": "5: dubl: fenstl:",
+   "conf": 0.904
+  }
+ ]
+}

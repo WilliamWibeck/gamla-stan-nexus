@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0211_t2.jpg",
+ "width": 906,
+ "height": 1269,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    0,
+    668,
+    80
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    127,
+    645,
+    278
+   ],
+   "text": "49 Januel. änkan",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    216,
+    643,
+    305
+   ],
+   "text": "Lov: Kekonius",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    278,
+    636,
+    390
+   ],
+   "text": "2 dr 5",
+   "conf": 0.75
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    354,
+    629,
+    506
+   ],
+   "text": "2 Gesäle Pet:",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    441,
+    650,
+    538
+   ],
+   "text": "Tingman",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    495,
+    652,
+    570
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    538,
+    629,
+    668
+   ],
+   "text": "Gust: E: Åberg.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    603,
+    659,
+    686
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    677,
+    637,
+    761
+   ],
+   "text": "pigan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    111,
+    824,
+    673,
+    942
+   ],
+   "text": "50 Lieutenants hust.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    913,
+    665,
+    1015
+   ],
+   "text": "Fru M: C: Stiern¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    989,
+    601,
+    1076
+   ],
+   "text": "stolpe.",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    1046,
+    652,
+    1132
+   ],
+   "text": "man bör annor¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    1097,
+    443,
+    1181
+   ],
+   "text": "städes.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    1134,
+    623,
+    1252
+   ],
+   "text": "dottr: Inga¬",
+   "conf": 0.945
+  }
+ ]
+}

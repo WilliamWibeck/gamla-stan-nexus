@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0228_t1.jpg",
+ "width": 886,
+ "height": 932,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    376,
+    655,
+    470
+   ],
+   "text": "N: 453. Transport",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    86,
+    427,
+    644,
+    556
+   ],
+   "text": "818 Guldsmeden",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    502,
+    627,
+    611
+   ],
+   "text": "Lars Barvander",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    573,
+    619,
+    646
+   ],
+   "text": "1: Sr up",
+   "conf": 0.77
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    625,
+    638,
+    725
+   ],
+   "text": "upsagt burskap.",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    676,
+    615,
+    785
+   ],
+   "text": "årl. Högren",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    745,
+    600,
+    850
+   ],
+   "text": "Rßr 66: 32",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    803,
+    637,
+    926
+   ],
+   "text": "9 ankla förstl.",
+   "conf": 0.811
+  }
+ ]
+}

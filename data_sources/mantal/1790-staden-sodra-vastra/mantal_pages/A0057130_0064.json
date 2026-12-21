@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  13,
+  17,
+  21,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "22 stram Handl:",
+    "head_name": "Joh: Lävén",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: Sr uhr",
+     "1. guldehr",
+     "37: dubl: fenstl.",
+     "16 ankl do",
+     "2 rum med sedan",
+     "Meubler."
+    ],
+    "rent": "Rsdr 269:8"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Bodbetjenten",
+    "head_name": "Carl Jac: Kumblin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gulduse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       30
+      ]
+     }
+    ],
+    "items": [
+     "gulduse",
+     "pegor"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Madm",
+    "head_name": "Heinsch",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Stenbeck",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 27,
+   "answer": {
+    "head_title": "Glashandl:",
+    "head_name": "Jon: Palm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Phrifvas allen å",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Kongsholms glasbruk"
+    ],
+    "rent": "enl: Attest N: 145."
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 31,
+   "answer": {
+    "head_title": "Notar",
+    "head_name": "Dan Grevesmuhl",
+    "head_sex": null,
+    "head_age": 21,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  17,
+  21,
+  28
+ ]
+}

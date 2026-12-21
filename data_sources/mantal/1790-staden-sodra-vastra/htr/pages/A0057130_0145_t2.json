@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0145_t2.jpg",
+ "width": 906,
+ "height": 1064,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    2,
+    634,
+    113
+   ],
+   "text": "3: Apsäl: Magr",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    56,
+    787,
+    129
+   ],
+   "text": "Norberg — 38",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    109,
+    777,
+    192
+   ],
+   "text": "And: Chr. Holm v 20",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    167,
+    785,
+    253
+   ],
+   "text": "Er: Hallgren v. 24",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    221,
+    692,
+    354
+   ],
+   "text": "Goßen Fr: Fröberg",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    306,
+    677,
+    401
+   ],
+   "text": "pigan",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    345,
+    659,
+    458
+   ],
+   "text": "Skomak: ank:",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    423,
+    662,
+    533
+   ],
+   "text": "Ma Hartlin",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    481,
+    618,
+    550
+   ],
+   "text": "1 do",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    529,
+    664,
+    654
+   ],
+   "text": "Sjukwakterskan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    608,
+    650,
+    709
+   ],
+   "text": "Änk. Sara Ma",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    671,
+    584,
+    772
+   ],
+   "text": "Sellberg",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    800,
+    646,
+    933
+   ],
+   "text": "G. Poh.s Änkl.",
+   "conf": 0.756
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    891,
+    782,
+    995
+   ],
+   "text": "Br: Ullerström 61",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    961,
+    605,
+    1045
+   ],
+   "text": "brukar sidan.",
+   "conf": 0.987
+  }
+ ]
+}

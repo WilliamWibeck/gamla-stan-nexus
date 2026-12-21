@@ -1,0 +1,161 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  3,
+  9,
+  14,
+  16,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "rydtern",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "Commissarien",
+    "head_name": "Er. Nordbergsson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "nhol",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "diete",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "1274."
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 13,
+   "answer": {
+    "head_title": "Swarandren",
+    "head_name": "Hof Trompetare änkar Br: Ma Gillstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 15,
+   "answer": {
+    "head_title": "Adjuncten",
+    "head_name": "Dyna",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 23,
+   "answer": {
+    "head_title": "Klockaren",
+    "head_name": "And: Wiklöf",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": "Gust: Soph:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 28,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Gr.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Kongl: Mayts",
+     "och Kronans",
+     "Hus."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  14,
+  16,
+  24
+ ]
+}

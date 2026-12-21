@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0125_t1.jpg",
+ "width": 926,
+ "height": 1128,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    66,
+    624,
+    177
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    136,
+    609,
+    269
+   ],
+   "text": "Kramhandl:",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    85,
+    239,
+    646,
+    347
+   ],
+   "text": "666 Carl Fr: Arrhenius",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    302,
+    617,
+    393
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    359,
+    598,
+    470
+   ],
+   "text": "Hust.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    432,
+    626,
+    518
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    482,
+    572,
+    595
+   ],
+   "text": "3 dr 2 Sr",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    590,
+    625,
+    704
+   ],
+   "text": "2: Badgosar Joh:",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    660,
+    623,
+    744
+   ],
+   "text": "Sundbeck",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    722,
+    622,
+    796
+   ],
+   "text": "1. sietjusa.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    776,
+    631,
+    869
+   ],
+   "text": "39 Ar: D: Strebriert",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    820,
+    621,
+    912
+   ],
+   "text": "1. silf. uhr.",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    882,
+    642,
+    998
+   ],
+   "text": "Spigis",
+   "conf": 0.523
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    946,
+    638,
+    1072
+   ],
+   "text": "1: rum med sedan",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    1039,
+    578,
+    1111
+   ],
+   "text": "Meubler.",
+   "conf": 0.874
+  }
+ ]
+}

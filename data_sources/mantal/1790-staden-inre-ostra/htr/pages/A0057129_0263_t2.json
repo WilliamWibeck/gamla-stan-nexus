@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0263_t2.jpg",
+ "width": 915,
+ "height": 1308,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    2,
+    652,
+    111
+   ],
+   "text": "Snickare Gesäln",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    84,
+    636,
+    158
+   ],
+   "text": "And: Sedin",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    126,
+    613,
+    202
+   ],
+   "text": "ber utom hus.",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    167,
+    630,
+    294
+   ],
+   "text": "Gs Dolds ank.",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    249,
+    652,
+    368
+   ],
+   "text": "Ma Strömberg",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    381,
+    642,
+    522
+   ],
+   "text": "Fabriqueuren",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    496,
+    635,
+    616
+   ],
+   "text": "J: J: Hovings",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    545,
+    638,
+    685
+   ],
+   "text": "Magazins bod.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    671,
+    538,
+    746
+   ],
+   "text": "N:o 693.",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    713,
+    646,
+    850
+   ],
+   "text": "Gattstoffer",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    799,
+    649,
+    929
+   ],
+   "text": "Isac Dellviks",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    867,
+    647,
+    967
+   ],
+   "text": "hänkas hus.",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    926,
+    634,
+    1038
+   ],
+   "text": "årl: Hyra",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    1003,
+    652,
+    1112
+   ],
+   "text": "Rsdr 241:32.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    1080,
+    655,
+    1179
+   ],
+   "text": "12. dubl: fem tl",
+   "conf": 0.774
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    1147,
+    606,
+    1241
+   ],
+   "text": "6 enk. do",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1207,
+    599,
+    1296
+   ],
+   "text": "3 mandre do",
+   "conf": 0.888
+  }
+ ]
+}

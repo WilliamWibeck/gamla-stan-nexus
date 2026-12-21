@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  12,
+  22,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "KramHandl",
+    "head_name": "Alex: Sundin",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "Badgasen",
+      "name": "Lars",
+      "count": 1,
+      "ages": [
+       4,
+       7,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "aman",
+      "name": "Städerskan Stads",
+      "count": 1,
+      "ages": [
+       17,
+       4
+      ]
+     },
+     {
+      "role": "tjen: ank: Sta",
+      "name": "Holmqvist",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 21,
+   "answer": {
+    "head_title": "Kjörsnärs änkt",
+    "head_name": "Hedv: Soph: Barck",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "foster dotr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "J: F: Jordan",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "J: D: Hörnung",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gosa",
+      "name": "Jon: Tidberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr.",
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "Er",
+    "head_name": "Hedenström",
+    "head_sex": null,
+    "head_age": 55,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       5,
+       28,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Mr 200.",
+     "16: dubl: fenstl.",
+     "4 enkta do"
+    ],
+    "rent": "årl: Hyra   [age: 23]"
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 34,
+   "answer": {
+    "head_title": "Vinskjänken",
+    "head_name": "Ginds Hägv: Wahlberg",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ahrson Joh: Fr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Rydman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Adolph",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Refeldt",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  22,
+  28
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  3,
+  5,
+  6,
+  8,
+  11,
+  15,
+  20,
+  25,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 4,
+   "answer": {
+    "head_title": "Änkan",
+    "head_name": "Eva",
+    "head_sex": "f",
+    "head_age": 1,
+    "widow": true,
+    "people": [
+     {
+      "role": "ungren",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "Laqueijen",
+    "head_name": "Hagannen Carl",
+    "head_sex": "m",
+    "head_age": 33,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Renvall",
+      "count": 1,
+      "ages": [
+       33
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 10,
+   "answer": {
+    "head_title": "Hertig",
+    "head_name": "Fr: Ad.",
+    "head_sex": "m",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       1,
+       2,
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 14,
+   "answer": {
+    "head_title": "Betjenten",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "betjent",
+      "name": "Abrah: Undgren",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "649"
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": "Mundskjänks",
+    "head_name": "Pet: Alqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Carolina",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 24,
+   "answer": {
+    "head_title": "Skomakare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Joh: Fählström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "664."
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 27,
+   "answer": {
+    "head_title": "Guldsmedsgesel",
+    "head_name": "Andre Gabr. Wiggsten",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       4,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "218."
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 30,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Joh. Lov:",
+      "count": 1,
+      "ages": [
+       29,
+       2,
+       29,
+       4
+      ]
+     },
+     {
+      "role": "Berggren",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "665."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  5,
+  8,
+  11,
+  15,
+  20,
+  25,
+  28
+ ]
+}

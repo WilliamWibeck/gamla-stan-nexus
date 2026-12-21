@@ -1,0 +1,172 @@
+{
+ "version": 2,
+ "n_lines": 41,
+ "model_heads": [
+  2,
+  30,
+  40
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 29,
+   "answer": {
+    "head_title": "Järnkräm",
+    "head_name": "Herr: Rosenberg",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lotta",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Her: Joh:a",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Brorsdr Ma",
+      "count": 2,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Lena",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Scholægosen Hindr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Bodgesar And:r",
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "guldige",
+     "guldehr",
+     "guldschet",
+     "guldelse",
+     "gulduhr",
+     "bod och Magnz",
+     "Jerst: Ny 156: 32:",
+     "36: dubl: fenstl",
+     "15: enkl. do",
+     "1: rum med siden",
+     "Meubler",
+     "1: arbets Häst.",
+     "holm"
+    ],
+    "rent": "Rsdr 331: 32."
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 39,
+   "answer": {
+    "head_title": "Norlund",
+    "head_name": "And.s Beck",
+    "head_sex": null,
+    "head_age": 21,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Er. Rosen",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "gren",
+      "name": "Er. Rosen",
+      "count": 1,
+      "ages": [
+       26,
+       2,
+       3
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. silfverse"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 40,
+   "first": 40,
+   "last": 41,
+   "answer": {
+    "head_title": "Berger",
+    "head_name": "Dalslin",
+    "head_sex": null,
+    "head_age": 56,
+    "widow": false,
+    "people": [
+     {
+      "role": "Palm.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  30,
+  40
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "image": "A0057130_0277_t3.jpg",
+ "width": 931,
+ "height": 888,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    36,
+    667,
+    149
+   ],
+   "text": "Dimmer Apehåls",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    109,
+    665,
+    218
+   ],
+   "text": "änkan Cath:",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    166,
+    656,
+    268
+   ],
+   "text": "Nyström",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    220,
+    656,
+    319
+   ],
+   "text": "3dra",
+   "conf": 0.721
+  }
+ ]
+}

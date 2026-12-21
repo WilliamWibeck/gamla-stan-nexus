@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0141_t3.jpg",
+ "width": 886,
+ "height": 1270,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    2,
+    603,
+    61
+   ],
+   "text": "Marqueuren",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    38,
+    661,
+    117
+   ],
+   "text": "And: Cederström",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    80,
+    646,
+    191
+   ],
+   "text": "håller: Billard",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    151,
+    459,
+    206
+   ],
+   "text": "och",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    170,
+    657,
+    284
+   ],
+   "text": "Caffe Piskjänkeri",
+   "conf": 0.765
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    264,
+    605,
+    348
+   ],
+   "text": "Persionairer",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    316,
+    438,
+    377
+   ],
+   "text": "ZehrOtto",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    316,
+    647,
+    458
+   ],
+   "text": "Carl Gust: /Gedda",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    408,
+    653,
+    495
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    532,
+    654,
+    653
+   ],
+   "text": "Cancellist: B:",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    623,
+    666,
+    715
+   ],
+   "text": "Fr: Molin",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    686,
+    615,
+    774
+   ],
+   "text": "i kann: Coll.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    738,
+    457,
+    774
+   ],
+   "text": "Stockholms",
+   "conf": 0.642
+  }
+ ]
+}

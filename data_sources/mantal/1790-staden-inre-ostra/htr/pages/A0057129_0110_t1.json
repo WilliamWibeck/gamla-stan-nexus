@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0110_t1.jpg",
+ "width": 891,
+ "height": 1188,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    376,
+    646,
+    467
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    424,
+    629,
+    532
+   ],
+   "text": "Soldat Änk.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    508,
+    621,
+    619
+   ],
+   "text": "Lena Löfberg",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    646,
+    635,
+    776
+   ],
+   "text": "LifDrahens Änkt",
+   "conf": 0.743
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    738,
+    614,
+    863
+   ],
+   "text": "Ma St: Scheffer",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    815,
+    610,
+    907
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    883,
+    612,
+    961
+   ],
+   "text": "Soldat",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    939,
+    632,
+    1066
+   ],
+   "text": "Hjulphust. Ank.",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    998,
+    613,
+    1124
+   ],
+   "text": "St: Berglund",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    1069,
+    571,
+    1179
+   ],
+   "text": "son",
+   "conf": 0.917
+  }
+ ]
+}

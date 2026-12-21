@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0296_t2.jpg",
+ "width": 916,
+ "height": 1041,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    24,
+    625,
+    108
+   ],
+   "text": "Nots Publicus",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    80,
+    630,
+    170
+   ],
+   "text": "J: C: Osængius",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    127,
+    652,
+    226
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    196,
+    607,
+    276
+   ],
+   "text": "son",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    229,
+    653,
+    330
+   ],
+   "text": "Ext: Cancellisten",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    297,
+    620,
+    389
+   ],
+   "text": "i KrigsColl:",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    348,
+    639,
+    434
+   ],
+   "text": "Er: Forssberg",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    402,
+    652,
+    487
+   ],
+   "text": "1: sut uti",
+   "conf": 0.729
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    460,
+    652,
+    578
+   ],
+   "text": "Jungfru Br: Sta",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    533,
+    655,
+    636
+   ],
+   "text": "Lundström",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    588,
+    643,
+    681
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    708,
+    653,
+    849
+   ],
+   "text": "Groshandl: änk",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    790,
+    653,
+    882
+   ],
+   "text": "Ulr: H: Starbus",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    850,
+    640,
+    955
+   ],
+   "text": "upsagt burskap.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    903,
+    633,
+    986
+   ],
+   "text": "1: gulduse.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    964,
+    650,
+    1031
+   ],
+   "text": "2. rum med sidre",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1014,
+    648,
+    1031
+   ],
+   "text": "Stockholms",
+   "conf": 0.686
+  }
+ ]
+}

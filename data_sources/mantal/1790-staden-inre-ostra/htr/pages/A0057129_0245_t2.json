@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0245_t2.jpg",
+ "width": 945,
+ "height": 1224,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    0,
+    664,
+    80
+   ],
+   "text": "No 1022 til 1030. Dn 32",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    88,
+    624,
+    219
+   ],
+   "text": "Bco Revisoren",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    173,
+    630,
+    306
+   ],
+   "text": "Er: G: Stabeus",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    238,
+    617,
+    336
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    317,
+    551,
+    437
+   ],
+   "text": "half Systern",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    354,
+    623,
+    471
+   ],
+   "text": "Ulr. R: Schl:",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    431,
+    620,
+    532
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    507,
+    530,
+    621
+   ],
+   "text": "drängen Nils",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    535,
+    754,
+    636
+   ],
+   "text": "Melin 25.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    565,
+    586,
+    623
+   ],
+   "text": "Melin",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    604,
+    619,
+    698
+   ],
+   "text": "1. Sochn",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    667,
+    644,
+    769
+   ],
+   "text": "Pigan",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    730,
+    741,
+    838
+   ],
+   "text": "35. dublin fr luffter",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    807,
+    611,
+    887
+   ],
+   "text": "13. enklar",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    869,
+    597,
+    990
+   ],
+   "text": "Årlig Hyra",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    933,
+    643,
+    1044
+   ],
+   "text": "RD: 348: ib",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1001,
+    580,
+    1131
+   ],
+   "text": "hela ena huset",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    1080,
+    728,
+    1144
+   ],
+   "text": "står under repantion",
+   "conf": 0.94
+  }
+ ]
+}

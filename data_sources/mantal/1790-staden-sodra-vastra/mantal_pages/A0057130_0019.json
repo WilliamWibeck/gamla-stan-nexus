@@ -1,0 +1,47 @@
+{
+ "version": 2,
+ "n_lines": 7,
+ "model_heads": [
+  2,
+  5
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Consulen",
+    "head_name": "Jacob von Langenberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "gensts",
+    "head_name": "An¬Lina Hellström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "Latona"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5
+ ]
+}

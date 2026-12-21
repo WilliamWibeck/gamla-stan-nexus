@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0242_t3.jpg",
+ "width": 1007,
+ "height": 1026,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    0,
+    619,
+    127
+   ],
+   "text": "Gesäl: vander",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    61,
+    633,
+    139
+   ],
+   "text": "Hagen",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    104,
+    643,
+    182
+   ],
+   "text": "1 do uhr",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    157,
+    653,
+    290
+   ],
+   "text": "2 Gesar Sv: Lund¬",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    224,
+    590,
+    289
+   ],
+   "text": "gren",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    265,
+    637,
+    334
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    294,
+    622,
+    377
+   ],
+   "text": "And: Lund¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    357,
+    632,
+    489
+   ],
+   "text": "Swägersk: C: G:",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    423,
+    640,
+    522
+   ],
+   "text": "Burman",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    489,
+    650,
+    614
+   ],
+   "text": "3 pigor",
+   "conf": 0.911
+  }
+ ]
+}

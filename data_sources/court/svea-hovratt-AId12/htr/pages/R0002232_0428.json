@@ -1,0 +1,648 @@
+{
+ "image": "R0002232_0428.jpg",
+ "width": 3000,
+ "height": 2393,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    663,
+    216,
+    1045,
+    331
+   ],
+   "text": "Den 10 Maji",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    294,
+    1290,
+    378
+   ],
+   "text": "anmodat Nordell at til sig",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    374,
+    1302,
+    473
+   ],
+   "text": "återkomma Kl: 10. och emedler",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    435,
+    1300,
+    540
+   ],
+   "text": "tid hafwa hos sig någre wän¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    510,
+    1294,
+    606
+   ],
+   "text": "ner: at, enligt Herr Barons och",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    592,
+    1302,
+    687
+   ],
+   "text": "General Majorens egit erkännande",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    668,
+    1297,
+    772
+   ],
+   "text": "Thure Stensson ofta omtalt för ho¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    722,
+    1324,
+    834
+   ],
+   "text": "nom ändring i Regerings sättet,",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    810,
+    1291,
+    917
+   ],
+   "text": "upror och plundring från A¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    900,
+    1292,
+    992
+   ],
+   "text": "delen och Banqven och at den",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    973,
+    1304,
+    1080
+   ],
+   "text": "16 Martii hos Herr Baron och",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    1028,
+    1285,
+    1151
+   ],
+   "text": "General Majoren warit til",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    1104,
+    1324,
+    1204
+   ],
+   "text": "middags måltid, utom Thes¬",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1173,
+    1335,
+    1282
+   ],
+   "text": "re Stensson och Carl Fredric Carls¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1256,
+    1346,
+    1349
+   ],
+   "text": "son, jemwäl de samma per¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1316,
+    1282,
+    1427
+   ],
+   "text": "soner, nemligen Jacob",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1385,
+    1283,
+    1483
+   ],
+   "text": "Engeström, Carl Pontus",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1459,
+    1328,
+    1558
+   ],
+   "text": "Samuelsson och Adolph Lud¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1530,
+    1322,
+    1647
+   ],
+   "text": "vig Fredricsson, hwilka, en",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    1595,
+    1324,
+    1705
+   ],
+   "text": "ligt deras bekännel¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1687,
+    1321,
+    1814
+   ],
+   "text": "ser, samma dag talt",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1777,
+    1327,
+    1883
+   ],
+   "text": "med Herr Baron och Gene¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1859,
+    1339,
+    1951
+   ],
+   "text": "ral Majoren, dels om Mordet",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1931,
+    1315,
+    2031
+   ],
+   "text": "och dels om hwad efter",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1998,
+    1320,
+    2097
+   ],
+   "text": "Konungens död skulle hända",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1795,
+    171,
+    2151,
+    255
+   ],
+   "text": "d: 10. Maji",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    242,
+    2627,
+    347
+   ],
+   "text": "samt änteligen, at, jemlikt",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    314,
+    2637,
+    428
+   ],
+   "text": "afhörde witnens berättat",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    388,
+    2633,
+    500
+   ],
+   "text": "ser, flere personer hwar¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    471,
+    2643,
+    584
+   ],
+   "text": "efter annan natten emot",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    548,
+    2601,
+    627
+   ],
+   "text": "den 17 Martii welat i Herr",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    612,
+    2638,
+    721
+   ],
+   "text": "Baron och GeneralMajorens",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    683,
+    2633,
+    799
+   ],
+   "text": "husinkomma. Och ehu¬",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    763,
+    2605,
+    867
+   ],
+   "text": "ru deße bekännelser och",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    847,
+    2628,
+    958
+   ],
+   "text": "berättelser af de tiltalte,",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    917,
+    2640,
+    1035
+   ],
+   "text": "såsom af dem gjorde, då det",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    984,
+    2639,
+    1081
+   ],
+   "text": "i särskildte fängelse rum",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1057,
+    2625,
+    1171
+   ],
+   "text": "hållne warit, samman¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    1126,
+    2579,
+    1227
+   ],
+   "text": "tagne med de flere",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1203,
+    2591,
+    1315
+   ],
+   "text": "förekomne lägligen",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1270,
+    2625,
+    1379
+   ],
+   "text": "styrkte omständigheter,",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1338,
+    2612,
+    1442
+   ],
+   "text": "med förde bevisning af",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1403,
+    2611,
+    1506
+   ],
+   "text": "större kraft och werkan",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    1481,
+    2626,
+    1588
+   ],
+   "text": "än halfva skjäl, i syn¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    1561,
+    2603,
+    1656
+   ],
+   "text": "nerhet när deremot",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    1643,
+    2626,
+    1744
+   ],
+   "text": "ej eller Herr Baron och",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1717,
+    2650,
+    1829
+   ],
+   "text": "General Majoren förmått",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1791,
+    2631,
+    1902
+   ],
+   "text": "gjöra sannolik sin in¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1847,
+    2648,
+    1941
+   ],
+   "text": "wändning, som skulle alla",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1918,
+    2623,
+    2026
+   ],
+   "text": "de, hwilka honom med",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    1981,
+    2601,
+    2087
+   ],
+   "text": "sine utsagor beswärat,",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    2050,
+    2594,
+    2137
+   ],
+   "text": "hafwa samman satt",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2376,
+    2111,
+    2602,
+    2137
+   ],
+   "text": "",
+   "conf": 0.507
+  }
+ ]
+}

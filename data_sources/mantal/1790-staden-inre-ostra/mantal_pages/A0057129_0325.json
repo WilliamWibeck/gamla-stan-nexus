@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  12,
+  18,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "And.",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Björck",
+    "head_name": "Björck",
+    "head_sex": null,
+    "head_age": 46,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Jon Löfgren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gös",
+      "name": "Carl Gust:",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "gädd",
+      "name": "Carl Dalberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 do",
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Afsk: Handtln",
+    "head_name": "Carl Boberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Tistrand",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 22,
+   "answer": {
+    "head_title": "Gröshandl: och\nTobaks Fabriq",
+    "head_name": "Jungfru Sta\nMr. Källström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 33,
+   "answer": {
+    "head_title": "Dan:",
+    "head_name": "Rystedt",
+    "head_sex": null,
+    "head_age": 70,
+    "widow": false,
+    "people": [
+     {
+      "role": "siltl",
+      "name": null,
+      "count": 1,
+      "ages": [
+       61
+      ]
+     },
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       61
+      ]
+     },
+     {
+      "role": "guldrisa",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Ir: Lov",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "do",
+      "name": null,
+      "count": 17,
+      "ages": [
+       24,
+       24,
+       24,
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       24,
+       24
+      ]
+     }
+    ],
+    "items": [
+     "38 dubl: fenstl"
+    ],
+    "rent": "Rsdr 233:16."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  18,
+  23
+ ]
+}

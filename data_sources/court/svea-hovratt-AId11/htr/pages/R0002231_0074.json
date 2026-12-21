@@ -1,0 +1,600 @@
+{
+ "image": "R0002231_0074.jpg",
+ "width": 3000,
+ "height": 2406,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    566,
+    69,
+    994,
+    148
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    144,
+    1124,
+    270
+   ],
+   "text": "icke haft något samtat.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    241,
+    1305,
+    356
+   ],
+   "text": "Uppå tilspörjan förklarade",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    310,
+    1350,
+    433
+   ],
+   "text": "Örnberg, det han icke blifwit wär¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    406,
+    1357,
+    507
+   ],
+   "text": "se, när Ankarström utur fickan",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    485,
+    1296,
+    606
+   ],
+   "text": "framtagit pistolen; äfwen",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    571,
+    1330,
+    696
+   ],
+   "text": "som Örnberg med wisshet erin¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    640,
+    1343,
+    781
+   ],
+   "text": "rade sig, at när de wid sköt¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    735,
+    1322,
+    864
+   ],
+   "text": "tets afskjutande ropat: elden",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    808,
+    1356,
+    951
+   ],
+   "text": "är lös, hade först en af dem",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    905,
+    1336,
+    1035
+   ],
+   "text": "börjat ropa, och sedermera",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    985,
+    1288,
+    1139
+   ],
+   "text": "flere af de kringstående",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1070,
+    1346,
+    1219
+   ],
+   "text": "masquer deruti instämt. Til¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1157,
+    1308,
+    1317
+   ],
+   "text": "läggandes härjemte Örn¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1262,
+    1343,
+    1406
+   ],
+   "text": "berg, at då han, jemte flere",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    1355,
+    1345,
+    1495
+   ],
+   "text": "andre, ropat, at förräderi",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    1447,
+    1348,
+    1573
+   ],
+   "text": "wore å färde, hade han äf¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    1535,
+    1260,
+    1681
+   ],
+   "text": "wen af en i röd Domino¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    1632,
+    1366,
+    1782
+   ],
+   "text": "klädd masque blifwit föroläm¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1740,
+    1303,
+    1880
+   ],
+   "text": "pad, med utlåtelse, at han",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1820,
+    1321,
+    1989
+   ],
+   "text": "giorde sig mycken möda,",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1944,
+    1329,
+    2063
+   ],
+   "text": "förmodeligen i hopp om nå¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    2027,
+    1330,
+    2152
+   ],
+   "text": "gon god belöning; men at",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    2098,
+    1337,
+    2203
+   ],
+   "text": "den til äfwentyrs torde",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1963,
+    77,
+    2361,
+    155
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    156,
+    2658,
+    267
+   ],
+   "text": "blifwa Lagom, som orden fallit,",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    247,
+    2610,
+    353
+   ],
+   "text": "jemte flere dylika tidigheter,",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    331,
+    2680,
+    421
+   ],
+   "text": "hwarmed han af denna masque",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    415,
+    2660,
+    508
+   ],
+   "text": "så wäl uti masquerade — Salen,",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    481,
+    2663,
+    595
+   ],
+   "text": "som å Opera Källaren, der Örnberg",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    559,
+    2691,
+    668
+   ],
+   "text": "jämwäl honom en gång träffat,",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    652,
+    2698,
+    755
+   ],
+   "text": "blifwit bemött; dock förklara¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    736,
+    2705,
+    862
+   ],
+   "text": "de Örnberg på tilfrågan, at me¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    834,
+    2696,
+    925
+   ],
+   "text": "ranämde Masque, som sederme¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    923,
+    2705,
+    1008
+   ],
+   "text": "ra berättats wara en Fändrik",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    992,
+    2707,
+    1100
+   ],
+   "text": "wid namn Zethelij, icke funnits",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1076,
+    2688,
+    1174
+   ],
+   "text": "wara ibland de masquer, hwil¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1172,
+    2660,
+    1274
+   ],
+   "text": "ka wid skottets lossande varit",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1261,
+    2690,
+    1388
+   ],
+   "text": "ikring Konungen församlade.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1344,
+    2682,
+    1459
+   ],
+   "text": "Örnberg afträdde, men förständi¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1428,
+    2689,
+    1549
+   ],
+   "text": "gades, at til widare tilsägelse",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1517,
+    2534,
+    1629
+   ],
+   "text": "uti förmaket qvarblifva.",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    1600,
+    2730,
+    1710
+   ],
+   "text": "Wakthafwande Officeraren, Lieu¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1686,
+    2688,
+    1796
+   ],
+   "text": "tenanten Carlquist, blef härup¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1769,
+    2674,
+    1869
+   ],
+   "text": "på inkallad, och tilsades, at",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1856,
+    2712,
+    1960
+   ],
+   "text": "Capitainen Ankarström inför Kongl.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1939,
+    2606,
+    2061
+   ],
+   "text": "HofRätten inställa. Afträdde.",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    2028,
+    2722,
+    2136
+   ],
+   "text": "Emedlertid och som Kistol-Smeden",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2794,
+    110,
+    2847,
+    187
+   ],
+   "text": "45",
+   "conf": 0.929
+  }
+ ]
+}

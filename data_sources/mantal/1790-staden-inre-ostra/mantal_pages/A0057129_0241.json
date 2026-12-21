@@ -1,0 +1,177 @@
+{
+ "version": 2,
+ "n_lines": 24,
+ "model_heads": [
+  2,
+  14,
+  20,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 13,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Pet Hallgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Joh Bergqvist",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "lärgosse",
+      "name": "Carl Gillberg",
+      "count": 1,
+      "ages": [
+       9,
+       15
+      ]
+     },
+     {
+      "role": "lärgosse",
+      "name": "N: Palm",
+      "count": 1,
+      "ages": [
+       25,
+       46,
+       16
+      ]
+     },
+     {
+      "role": "lärgosse",
+      "name": "Carl",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [
+     "1: silf: uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 19,
+   "answer": {
+    "head_title": "Cornets änkan",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "No Liva",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "tjenstförlåten",
+      "name": "An: Cath",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Torbell",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "njuta fattigmedel"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": "LifDrab: Com:",
+    "head_name": "Hr Hierta",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 24,
+   "answer": {
+    "head_title": "Fabrig",
+    "head_name": "Änkan",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Laurins",
+      "count": 1,
+      "ages": [
+       25,
+       30,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  14,
+  20,
+  22
+ ]
+}

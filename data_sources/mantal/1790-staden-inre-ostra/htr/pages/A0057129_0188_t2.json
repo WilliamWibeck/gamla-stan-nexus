@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0188_t2.jpg",
+ "width": 940,
+ "height": 1316,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    15,
+    659,
+    121
+   ],
+   "text": "Skomak: Chr:",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    95,
+    663,
+    177
+   ],
+   "text": "Wahlman",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    146,
+    662,
+    239
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    209,
+    673,
+    319
+   ],
+   "text": "Hust.",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    270,
+    666,
+    390
+   ],
+   "text": "dat: Gr: Lov:",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    347,
+    683,
+    455
+   ],
+   "text": "foster Son Chr. Kin¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    415,
+    656,
+    527
+   ],
+   "text": "Foster dr",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    500,
+    680,
+    633
+   ],
+   "text": "3: Aprsul: Zachar",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    566,
+    669,
+    673
+   ],
+   "text": "Höglund",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    635,
+    689,
+    745
+   ],
+   "text": "Jon: Söderholm",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    699,
+    672,
+    809
+   ],
+   "text": "Joh: Lander¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    765,
+    662,
+    898
+   ],
+   "text": "Gossen And:",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    842,
+    669,
+    932
+   ],
+   "text": "Åkerlund",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    919,
+    671,
+    1019
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    1069,
+    666,
+    1187
+   ],
+   "text": "Skomak. Mr",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1149,
+    672,
+    1256
+   ],
+   "text": "Elias Österman",
+   "conf": 0.996
+  }
+ ]
+}

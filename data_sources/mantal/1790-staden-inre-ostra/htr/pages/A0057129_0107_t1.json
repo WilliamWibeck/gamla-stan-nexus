@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0107_t1.jpg",
+ "width": 847,
+ "height": 967,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    370,
+    585,
+    449
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    102,
+    409,
+    547,
+    534
+   ],
+   "text": "Afsked: Capit:",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    103,
+    484,
+    577,
+    606
+   ],
+   "text": "Baron Carl Frie¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    559,
+    490,
+    644
+   ],
+   "text": "sendorff",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    626,
+    570,
+    718
+   ],
+   "text": "dotr. Gustava",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    107,
+    682,
+    569,
+    798
+   ],
+   "text": "den Fr. Friesen¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    753,
+    451,
+    841
+   ],
+   "text": "dorff",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    811,
+    497,
+    902
+   ],
+   "text": "utan tjenst.",
+   "conf": 0.99
+  }
+ ]
+}

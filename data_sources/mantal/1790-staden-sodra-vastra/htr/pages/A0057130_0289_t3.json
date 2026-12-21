@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0289_t3.jpg",
+ "width": 916,
+ "height": 1052,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    74,
+    11,
+    651,
+    178
+   ],
+   "text": "Nr 50. Rättaren Lars",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    94,
+    611,
+    179
+   ],
+   "text": "Ekman",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    146,
+    661,
+    259
+   ],
+   "text": "Hust.",
+   "conf": 0.78
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    462,
+    199,
+    650,
+    282
+   ],
+   "text": "1 do",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    242,
+    666,
+    377
+   ],
+   "text": "Apehäl: Joh: Lindqvist",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    471,
+    319,
+    649,
+    418
+   ],
+   "text": "Hust.",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    494,
+    385,
+    664,
+    447
+   ],
+   "text": "1 dr",
+   "conf": 0.882
+  }
+ ]
+}

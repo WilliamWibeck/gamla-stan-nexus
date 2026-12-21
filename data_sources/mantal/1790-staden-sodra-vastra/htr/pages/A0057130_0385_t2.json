@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0385_t2.jpg",
+ "width": 912,
+ "height": 1306,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    11,
+    660,
+    124
+   ],
+   "text": "frinng: And: Malmör",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    52,
+    648,
+    129
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    105,
+    652,
+    199
+   ],
+   "text": "2 pigor,",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    320,
+    653,
+    418
+   ],
+   "text": "KramHandl:",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    392,
+    652,
+    493
+   ],
+   "text": "Er: Ek",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    436,
+    635,
+    517
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    445,
+    490,
+    676,
+    597
+   ],
+   "text": "Hust:",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    545,
+    651,
+    632
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    485,
+    605,
+    656,
+    690
+   ],
+   "text": "den",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    644,
+    663,
+    757
+   ],
+   "text": "2 Stjufdotr — 5",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    702,
+    671,
+    842
+   ],
+   "text": "Regems Fäldschärd",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    781,
+    692,
+    882
+   ],
+   "text": "ank. H: H: Brandt",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    857,
+    670,
+    969
+   ],
+   "text": "Ext: HofRätts No¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    921,
+    667,
+    1018
+   ],
+   "text": "tarien Johan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    980,
+    645,
+    1068
+   ],
+   "text": "Lundahl",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    1034,
+    645,
+    1122
+   ],
+   "text": "1. gd use.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    1091,
+    658,
+    1196
+   ],
+   "text": "Bodgessen C. Fr.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1160,
+    653,
+    1287
+   ],
+   "text": "Hasselqvist",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    464,
+    1230,
+    665,
+    1299
+   ],
+   "text": "2 pigor 8",
+   "conf": 0.801
+  }
+ ]
+}

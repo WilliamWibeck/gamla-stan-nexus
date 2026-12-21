@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0290_t2.jpg",
+ "width": 870,
+ "height": 1087,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    4,
+    591,
+    86
+   ],
+   "text": "1: silf: uhr.",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    39,
+    591,
+    148
+   ],
+   "text": "Stjufdom Carl",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    106,
+    571,
+    217
+   ],
+   "text": "Gust. Fithie.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    162,
+    576,
+    240
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    210,
+    610,
+    317
+   ],
+   "text": "Stjufdr Cath: Lisa",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    282,
+    603,
+    394
+   ],
+   "text": "Do Gusta Lotta",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    341,
+    542,
+    451
+   ],
+   "text": "Do Fr Lov",
+   "conf": 0.717
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    418,
+    604,
+    497
+   ],
+   "text": "do Albertma",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    483,
+    603,
+    587
+   ],
+   "text": "dottr: Sus. Gr.n",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    561,
+    608,
+    677
+   ],
+   "text": "Swågerskan An¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    633,
+    612,
+    724
+   ],
+   "text": "Lotta Bergqvist",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    690,
+    615,
+    802
+   ],
+   "text": "2 dreng.r Chr. Lundén",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    759,
+    603,
+    858
+   ],
+   "text": "son Palin",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    832,
+    602,
+    948
+   ],
+   "text": "2 pigor",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    910,
+    579,
+    1035
+   ],
+   "text": "tjenstf. Brn",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    980,
+    594,
+    1080
+   ],
+   "text": "Sjöholm",
+   "conf": 0.995
+  }
+ ]
+}

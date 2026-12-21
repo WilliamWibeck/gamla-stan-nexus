@@ -1,0 +1,237 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  4,
+  11,
+  15,
+  19,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Maija Gr. Lundberg",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 10,
+   "answer": {
+    "head_title": "man skrift hos Hofjung",
+    "head_name": "Cederström",
+    "head_sex": "m",
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Tracteurs ank",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Ma Milde",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "G: Sold:s Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 13,
+   "answer": {
+    "head_title": "Trumslagare",
+    "head_name": "An: Ma Elgström",
+    "head_sex": "f",
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "gift.",
+      "name": "Dahlm.",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 18,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Ahlgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "insanna",
+      "name": "Duhan",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "man",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Tobaksarb: Höst."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 24,
+   "answer": {
+    "head_title": "Boktryck",
+    "head_name": "G: Kalsenius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       12
+      ]
+     }
+    ],
+    "items": [
+     "Tapet",
+     "Måln",
+     "C: Fr."
+    ],
+    "rent": "637"
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 31,
+   "answer": {
+    "head_title": "Hust:",
+    "head_name": "Christophersson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Aprsul: Carl Fr:",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Helmer",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan Pet:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  11,
+  14,
+  19,
+  25
+ ]
+}

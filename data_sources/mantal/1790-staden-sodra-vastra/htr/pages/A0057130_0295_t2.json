@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0295_t2.jpg",
+ "width": 916,
+ "height": 1149,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    53,
+    666,
+    181
+   ],
+   "text": "Registratoren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    133,
+    659,
+    226
+   ],
+   "text": "Carl Pet: Mörck",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    188,
+    651,
+    266
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    245,
+    650,
+    365
+   ],
+   "text": "i utreds Commissn",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    374,
+    668,
+    518
+   ],
+   "text": "Handl: Juden",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    459,
+    662,
+    590
+   ],
+   "text": "Moses Larm Gott¬",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    531,
+    656,
+    632
+   ],
+   "text": "schalck",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    584,
+    649,
+    663
+   ],
+   "text": "1: Sr nsa",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    721,
+    662,
+    865
+   ],
+   "text": "74 Jungfru Ma",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    810,
+    647,
+    890
+   ],
+   "text": "Holm",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    871,
+    654,
+    959
+   ],
+   "text": "pigan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    922,
+    641,
+    1029
+   ],
+   "text": "håller Caff.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    973,
+    655,
+    1077
+   ],
+   "text": "skjänkerie på Sac¬",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    1031,
+    664,
+    1140
+   ],
+   "text": "Kerhjelmsk priviln",
+   "conf": 0.883
+  }
+ ]
+}

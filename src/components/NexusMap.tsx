@@ -16,6 +16,7 @@ import {
   type NexusGraph,
   type NexusHistoricalGraphController,
 } from '../lib/nexusHistoricalGraph'
+import { installNoticeStreetLayer, type NoticeLayerController } from '../lib/noticeStreetLayer'
 
 mapboxgl.workerClass = MapboxCspWorker as unknown as typeof mapboxgl.workerClass
 
@@ -57,6 +58,17 @@ export type NexusMapProps = {
   /** Ease to this node and open its popup (kept pending across map rebuilds, e.g. after a year jump). */
   focusRequest?: FocusRequest | null
   onMarkerHover?: (nodeId: string | null) => void
+  /** Newspaper notices tallied per street (see lib/noticeStreetLayer); null hides the layer. */
+  noticeLayer?: NoticeLayerProps | null
+}
+
+export type NoticeLayerProps = {
+  data: GeoJSON.FeatureCollection
+  /** "March 1792", "1792", … for the popup and the legend. */
+  periodLabel: string
+  /** Notices in the current filter, and how many of them have a street. */
+  total: number
+  placed: number
 }
 
 const mapFingerprint = (g: NexusGraph) =>
@@ -78,6 +90,7 @@ export function NexusMap({
   highlightTargetId,
   focusRequest,
   onMarkerHover,
+  noticeLayer = null,
 }: NexusMapProps) {
   const containerRef = useRef<HTMLDivElement>(null)
   const mapRef = useRef<mapboxgl.Map | null>(null)
@@ -89,6 +102,20 @@ export function NexusMap({
   const graphControllerRef = useRef<NexusHistoricalGraphController | null>(null)
   /** Focus not yet satisfied (its node may only exist after the next graph rebuild). */
   const pendingFocusRef = useRef<FocusRequest | null>(null)
+  const noticeLayerRef = useRef<NoticeLayerProps | null>(noticeLayer)
+  const noticeControllerRef = useRef<NoticeLayerController | null>(null)
+  const [noticesVisible, setNoticesVisible] = useState(true)
+  const noticesVisibleRef = useRef(noticesVisible)
+
+  // The map is rebuilt on graph changes; between rebuilds the street layer is updated in place.
+  useLayoutEffect(() => {
+    noticeLayerRef.current = noticeLayer
+    noticesVisibleRef.current = noticesVisible
+    const c = noticeControllerRef.current
+    if (!c) return
+    c.setData(noticeLayer?.data ?? { type: 'FeatureCollection', features: [] })
+    c.setVisible(noticesVisible)
+  }, [noticeLayer, noticesVisible])
 
   const token = (import.meta.env.VITE_MAPBOX_ACCESS_TOKEN ?? '').trim()
   const graphKey = mapFingerprint(mapGraph)
@@ -155,6 +182,7 @@ export function NexusMap({
     let windowResizeRaf: number | null = null
     let map: mapboxgl.Map | undefined
     let teardownHistorical: (() => void) | undefined
+    let teardownNotices: (() => void) | undefined
 
     const resizeIfLive = () => {
       if (disposed || !map) return
@@ -267,6 +295,20 @@ export function NexusMap({
         }
 
         try {
+          // Before the graph's layers, so links and markers draw on top of the streets.
+          const notices = installNoticeStreetLayer(
+            map,
+            noticeLayerRef.current?.data ?? { type: 'FeatureCollection', features: [] },
+            () => noticeLayerRef.current?.periodLabel ?? '',
+          )
+          notices.setVisible(noticesVisibleRef.current)
+          noticeControllerRef.current = notices
+          teardownNotices = notices.dispose
+        } catch (noticeErr) {
+          console.error('[NexusMap] failed to add notice street layer', noticeErr)
+        }
+
+        try {
           const controller = installNexusHistoricalGraph(map, mapGraph, () => disposed, {
             getMarkerHighlightId: () => highlightTargetRef.current,
             onMarkerHover: (nodeId) => onMarkerHoverRef.current?.(nodeId),
@@ -363,6 +405,9 @@ export function NexusMap({
       popupRef.current?.remove()
       popupRef.current = null
       graphControllerRef.current = null
+      noticeControllerRef.current = null
+      teardownNotices?.()
+      teardownNotices = undefined
       teardownHistorical?.()
       teardownHistorical = undefined
       try {
@@ -405,6 +450,24 @@ export function NexusMap({
               </li>
             ))}
           </ul>
+        </div>
+      )}
+
+      {noticeLayer && noticeLayer.total > 0 && (
+        <div className="absolute bottom-3 left-3 z-10 max-w-[240px] rounded border border-stone-800/60 bg-[#070608]/85 px-2.5 py-2 backdrop-blur-sm">
+          <label className="flex cursor-pointer items-center gap-2 font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider text-stone-300">
+            <input
+              type="checkbox"
+              checked={noticesVisible}
+              onChange={(e) => setNoticesVisible(e.target.checked)}
+              className="accent-amber-400"
+            />
+            Notices by street · {noticeLayer.periodLabel}
+          </label>
+          <p className="mt-1 font-[family-name:var(--font-nexus-mono)] text-[9px] leading-snug text-stone-500">
+            {noticeLayer.placed.toLocaleString('sv-SE')} of {noticeLayer.total.toLocaleString('sv-SE')} notices
+            name a street or place. Thicker = more notices; colour = most common kind.
+          </p>
         </div>
       )}
 

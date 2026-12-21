@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0184_t2.jpg",
+ "width": 921,
+ "height": 1299,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    56,
+    691,
+    199
+   ],
+   "text": "Hof Lönvelenman",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    150,
+    675,
+    245
+   ],
+   "text": "J: Damsberg",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    214,
+    657,
+    311
+   ],
+   "text": "hust.",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    276,
+    646,
+    395
+   ],
+   "text": "tjenstl: Sara",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    343,
+    652,
+    423
+   ],
+   "text": "Turin.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    475,
+    689,
+    626
+   ],
+   "text": "Figuranten G: A:",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    582,
+    699,
+    670
+   ],
+   "text": "Bergström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    689,
+    650,
+    849
+   ],
+   "text": "Kjörsnären",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    799,
+    678,
+    913
+   ],
+   "text": "Joh: Fr. Cunitz",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    861,
+    665,
+    961
+   ],
+   "text": "1: Sr uhr.",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    1044,
+    698,
+    1139
+   ],
+   "text": "Instrumenhwakt",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1105,
+    706,
+    1195
+   ],
+   "text": "Nils Linds",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    467,
+    1162,
+    632,
+    1238
+   ],
+   "text": "1 dr",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    1207,
+    703,
+    1297
+   ],
+   "text": "den Carl Gustru",
+   "conf": 0.869
+  }
+ ]
+}

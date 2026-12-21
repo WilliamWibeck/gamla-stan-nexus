@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0085_t2.jpg",
+ "width": 900,
+ "height": 1169,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    16,
+    651,
+    131
+   ],
+   "text": "Laquayen Pet:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    98,
+    645,
+    191
+   ],
+   "text": "Blomberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    165,
+    658,
+    285
+   ],
+   "text": "på Hertigins Hat¬",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    214,
+    665,
+    323
+   ],
+   "text": "tynstl:",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    285,
+    572,
+    394
+   ],
+   "text": "3 Sr",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    427,
+    689,
+    571
+   ],
+   "text": "Skrädd Gesäl:",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    543,
+    688,
+    655
+   ],
+   "text": "Adam Lundström",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    605,
+    670,
+    688
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    674,
+    672,
+    781
+   ],
+   "text": "hos Burman N: 221.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    785,
+    693,
+    930
+   ],
+   "text": "Do Gröndahl",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    888,
+    679,
+    1030
+   ],
+   "text": "hos Fogelgren N: 222.",
+   "conf": 0.953
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  3,
+  12,
+  17
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "kamar",
+      "name": "Kong",
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 11,
+   "answer": {
+    "head_title": "tjänaren",
+    "head_name": "Blondell",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1de",
+     "1: rum med siten",
+     "Menber."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 15,
+   "answer": {
+    "head_title": "Ryttmästaren",
+    "head_name": "wid LisDrab: Rudenschöld",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Tyschon",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 30,
+   "answer": {
+    "head_title": "Thenn Jutaren",
+    "head_name": "C: P: Kreitz",
+    "head_sex": null,
+    "head_age": 57,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan Peter Ap¬säll",
+      "count": 1,
+      "ages": [
+       34
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Hyra",
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       6
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Flyth",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr.",
+     "1: Sn 2 do",
+     "1. do uhr",
+     "Rsdr 55: 26: 8.",
+     "16: dubl: fenstl:"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  12,
+  17
+ ]
+}

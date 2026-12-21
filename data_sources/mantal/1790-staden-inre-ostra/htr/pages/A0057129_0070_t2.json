@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0070_t2.jpg",
+ "width": 1010,
+ "height": 1063,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    69,
+    693,
+    193
+   ],
+   "text": "Pastoren Doctor",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    159,
+    705,
+    263
+   ],
+   "text": "Chr: Wm Lydecke",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    219,
+    678,
+    300
+   ],
+   "text": "Frun",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    281,
+    685,
+    390
+   ],
+   "text": "2ne gulduhr, att för",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    340,
+    633,
+    407
+   ],
+   "text": "hvardera",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    378,
+    689,
+    481
+   ],
+   "text": "Don Joh: Aug. Upsala",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    444,
+    678,
+    519
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    498,
+    670,
+    588
+   ],
+   "text": "dotr: Joha",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    550,
+    677,
+    644
+   ],
+   "text": "1: rum med siden",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    623,
+    582,
+    687
+   ],
+   "text": "Mubler.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    653,
+    666,
+    777
+   ],
+   "text": "400: RDrs Lön.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    739,
+    691,
+    847
+   ],
+   "text": "Swågerskan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    802,
+    698,
+    902
+   ],
+   "text": "Mariana Holleisen",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    878,
+    670,
+    981
+   ],
+   "text": "2 pigor",
+   "conf": 0.818
+  }
+ ]
+}

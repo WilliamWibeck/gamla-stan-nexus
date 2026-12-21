@@ -1,0 +1,174 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  4,
+  7,
+  11,
+  16,
+  23,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ma Lisa Hedberg",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 6,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Calls Norman",
+    "head_sex": "f",
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 9,
+   "answer": {
+    "head_title": "Boctoms änk",
+    "head_name": "Sara Asp",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 15,
+   "answer": {
+    "head_title": "Ext: Kammar",
+    "head_name": "skrifn And: Dahl:",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 22,
+   "answer": {
+    "head_title": "Myntarbetr",
+    "head_name": "Brolander",
+    "head_sex": null,
+    "head_age": 88,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Pet: Holm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Järnbär: ank",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 Sr uhr"
+    ],
+    "rent": "hos Enroth No 446"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Svanstedt",
+    "head_name": "Svanstedt",
+    "head_sex": null,
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "Ext:",
+      "name": "Upsynings",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "man",
+      "name": "Lars",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Malmqvist",
+      "name": "Malmqvist",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1. do uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  7,
+  11,
+  16,
+  23
+ ]
+}

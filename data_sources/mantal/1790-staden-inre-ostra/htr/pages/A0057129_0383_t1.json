@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0383_t1.jpg",
+ "width": 940,
+ "height": 1110,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    436,
+    692,
+    526
+   ],
+   "text": "Transport",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    502,
+    681,
+    619
+   ],
+   "text": "Mignatur Mål",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    581,
+    679,
+    720
+   ],
+   "text": "Lars Hen: Boman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    648,
+    669,
+    762
+   ],
+   "text": "Hust.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    501,
+    712,
+    669,
+    804
+   ],
+   "text": "son",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    792,
+    680,
+    919
+   ],
+   "text": "Skomak: Apehåll",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    889,
+    694,
+    1017
+   ],
+   "text": "Änk. St: Tunström",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    454,
+    961,
+    623,
+    1045
+   ],
+   "text": "son",
+   "conf": 0.951
+  }
+ ]
+}

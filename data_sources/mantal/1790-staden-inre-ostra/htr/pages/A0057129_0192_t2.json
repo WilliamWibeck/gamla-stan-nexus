@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0192_t2.jpg",
+ "width": 908,
+ "height": 897,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    13,
+    645,
+    78
+   ],
+   "text": "pigall",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    25,
+    633,
+    166
+   ],
+   "text": "håller Krog",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    106,
+    573,
+    229
+   ],
+   "text": "No 441.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    263,
+    658,
+    418
+   ],
+   "text": "Hof Stalldreng",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    365,
+    685,
+    487
+   ],
+   "text": "Carl Ludv: Folcken V",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    448,
+    603,
+    536
+   ],
+   "text": "på Kronstat.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    554,
+    648,
+    703
+   ],
+   "text": "Stadshandtl:",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    666,
+    624,
+    769
+   ],
+   "text": "Änk. Greta",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    739,
+    650,
+    854
+   ],
+   "text": "Wetterlund",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    818,
+    629,
+    854
+   ],
+   "text": "hafft",
+   "conf": 0.367
+  }
+ ]
+}

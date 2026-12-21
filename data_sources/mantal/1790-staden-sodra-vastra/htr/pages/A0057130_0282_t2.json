@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0282_t2.jpg",
+ "width": 909,
+ "height": 892,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    16,
+    496,
+    40
+   ],
+   "text": "1765",
+   "conf": 0.29
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    16,
+    646,
+    117
+   ],
+   "text": "Hushål: An:",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    53,
+    643,
+    133
+   ],
+   "text": "Lundin",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    118,
+    631,
+    213
+   ],
+   "text": "son",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    121,
+    233,
+    656,
+    389
+   ],
+   "text": "19 Ext: Stund Drab:",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    328,
+    607,
+    429
+   ],
+   "text": "Joh: Öhrn",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    387,
+    691,
+    493
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    114,
+    499,
+    651,
+    639
+   ],
+   "text": "20 Ext: Mynterb:",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    594,
+    695,
+    693
+   ],
+   "text": "And: Wahlbom",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    653,
+    618,
+    738
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    700,
+    659,
+    804
+   ],
+   "text": "hust.",
+   "conf": 0.754
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    466,
+    765,
+    647,
+    831
+   ],
+   "text": "son",
+   "conf": 0.961
+  }
+ ]
+}

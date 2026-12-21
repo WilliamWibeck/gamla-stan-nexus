@@ -1,0 +1,232 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  5,
+  7,
+  9,
+  13,
+  19,
+  21,
+  29,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "HofContretteuren",
+    "head_name": "Lars Östedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 6,
+   "answer": {
+    "head_title": "Volontairs",
+    "head_name": "Cath: Wennerlöf",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 8,
+   "answer": {
+    "head_title": "Filthugg",
+    "head_name": "Ingrid Nyberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 11,
+   "answer": {
+    "head_title": "Sjömans Hust.",
+    "head_name": "Mr Tornberg",
+    "head_sex": "m",
+    "head_age": 58,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "utrikes",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Attest"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 18,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "And. Bremer",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Hedvig Weckberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "255"
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 20,
+   "answer": {
+    "head_title": "Hofmästaren",
+    "head_name": "Ibodman",
+    "head_sex": null,
+    "head_age": 256,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 28,
+   "answer": {
+    "head_title": "Knappmak: A:",
+    "head_name": "Fr. Krook",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Swärmode: Lotta",
+      "count": 2,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Soph = Brodin",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 33,
+   "answer": {
+    "head_title": "Rabbi",
+    "head_name": "Th: Hofström",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. uhn.",
+     "1 silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 35,
+   "answer": {
+    "head_title": "Chosen C",
+    "head_name": "Kellström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  7,
+  9,
+  13,
+  19,
+  21,
+  29,
+  34
+ ]
+}

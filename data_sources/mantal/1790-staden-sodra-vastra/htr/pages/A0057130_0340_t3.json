@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0340_t3.jpg",
+ "width": 890,
+ "height": 1269,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    20,
+    651,
+    159
+   ],
+   "text": "Sprutlagare än",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    120,
+    628,
+    221
+   ],
+   "text": "An: St: Ivitz",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    178,
+    635,
+    278
+   ],
+   "text": "dotr: Ma Sta",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    233,
+    622,
+    348
+   ],
+   "text": "håller Krog",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    296,
+    551,
+    401
+   ],
+   "text": "No 99.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    436,
+    615,
+    543
+   ],
+   "text": "Ext: Brander:",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    508,
+    649,
+    611
+   ],
+   "text": "Rotmäst: Håkan",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    561,
+    633,
+    657
+   ],
+   "text": "Nystrand",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    620,
+    628,
+    700
+   ],
+   "text": "1: Sr och",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    663,
+    635,
+    728
+   ],
+   "text": "hust.",
+   "conf": 0.744
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    706,
+    641,
+    793
+   ],
+   "text": "1 Sn 1 dr 7 öre",
+   "conf": 0.701
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    755,
+    636,
+    877
+   ],
+   "text": "håller Kongl.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    832,
+    575,
+    923
+   ],
+   "text": "No 438.",
+   "conf": 0.993
+  }
+ ]
+}

@@ -1,0 +1,696 @@
+{
+ "image": "R0002232_0389.jpg",
+ "width": 3000,
+ "height": 2369,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    647,
+    135,
+    966,
+    230
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    201,
+    1313,
+    325
+   ],
+   "text": "ömt samwete. Dessutom lärer",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    281,
+    1298,
+    401
+   ],
+   "text": "det wäl wara mig obetagit",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    346,
+    1341,
+    425
+   ],
+   "text": "at ännu i dag kunna återkal¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    428,
+    1344,
+    525
+   ],
+   "text": "la denna bekännelse, författad",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    492,
+    1305,
+    610
+   ],
+   "text": "och äfwen sedermera utaf mig",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    564,
+    1314,
+    677
+   ],
+   "text": "afhörd med lika uprörda sin",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    644,
+    1325,
+    755
+   ],
+   "text": "nen, i de delar, där jag möje¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    715,
+    1323,
+    810
+   ],
+   "text": "ligen kunnat wika från rät¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    792,
+    1338,
+    913
+   ],
+   "text": "ta sammanhanget och förblan¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    865,
+    1300,
+    980
+   ],
+   "text": "da hvad som wärkeligen bör¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    945,
+    1288,
+    1049
+   ],
+   "text": "och hwad som icke kan ligga",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1015,
+    1343,
+    1129
+   ],
+   "text": "mig til last. Sålunda härjag,",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1079,
+    1305,
+    1183
+   ],
+   "text": "til exempel, uti denna nim¬",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1155,
+    1350,
+    1255
+   ],
+   "text": "bekännelse owilkorligen gjordt",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1225,
+    1309,
+    1339
+   ],
+   "text": "mig answarig till et af Actor",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1294,
+    1338,
+    1406
+   ],
+   "text": "uptagit genomwandrande af",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1370,
+    1314,
+    1476
+   ],
+   "text": "Haga Parker, i sällskap med",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1434,
+    1309,
+    1534
+   ],
+   "text": "Ankarström, under förewänd¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1513,
+    1324,
+    1620
+   ],
+   "text": "ning at forska belägenhetens",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1576,
+    1332,
+    1693
+   ],
+   "text": "lämpelighet til en Enlev emot;",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1649,
+    1317,
+    1764
+   ],
+   "text": "men kan aldrig wid gå eller",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1719,
+    1352,
+    1825
+   ],
+   "text": "öfwertygas, at det samma skedt",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1798,
+    1314,
+    1906
+   ],
+   "text": "i annan afsigt, än at dyme¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1859,
+    1336,
+    1964
+   ],
+   "text": "delst leda Ankarström från Mor¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1928,
+    1301,
+    2043
+   ],
+   "text": "diska tankar. Antagen för",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    2012,
+    1306,
+    2125
+   ],
+   "text": "öfrigit min gjorde bekännelse:",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1087,
+    2113,
+    1248,
+    2183
+   ],
+   "text": "Hwad",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1934,
+    105,
+    2288,
+    235
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    197,
+    2634,
+    317
+   ],
+   "text": "Hwad bindande sammanhang",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    291,
+    2657,
+    391
+   ],
+   "text": "äga wäl de laglige wittnesmål",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    361,
+    2640,
+    463
+   ],
+   "text": "mot mig blifwit åberopade, med",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    423,
+    2610,
+    535
+   ],
+   "text": "det som utgör kärnan af sam¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    490,
+    2597,
+    593
+   ],
+   "text": "ma bekännelse. Tagen bort",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    555,
+    2598,
+    665
+   ],
+   "text": "denna bekännelse: Hwarföre",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    633,
+    2655,
+    731
+   ],
+   "text": "är jag ännu i dag sluten innom",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    688,
+    2282,
+    788
+   ],
+   "text": "galler och bommar?",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    761,
+    2648,
+    877
+   ],
+   "text": "Eder Excellence och Höglofl. Kongl.",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    817,
+    2628,
+    934
+   ],
+   "text": "HofRätten torde således ynnest",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    881,
+    2619,
+    989
+   ],
+   "text": "fullt se och finna, at det är ut",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    953,
+    2602,
+    1054
+   ],
+   "text": "med wetande, icke at med wär¬",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    1022,
+    2606,
+    1132
+   ],
+   "text": "kande, at försummat angif¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1102,
+    2599,
+    1209
+   ],
+   "text": "wande, icke et tilstyrkande,",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1172,
+    2594,
+    1264
+   ],
+   "text": "et mindre wållande, icke ut¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1242,
+    2614,
+    1355
+   ],
+   "text": "befrämjande, som utgör rätta",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    1329,
+    2603,
+    1452
+   ],
+   "text": "syne puncten af min brottslig",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1595,
+    1385,
+    1754,
+    1477
+   ],
+   "text": "het.",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1428,
+    2627,
+    1555
+   ],
+   "text": "Icke et bjuda, icke et lega, icke",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1600,
+    1509,
+    2599,
+    1629
+   ],
+   "text": "et råda, så at ogjerningen",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1592,
+    1591,
+    2606,
+    1703
+   ],
+   "text": "therigenom skedt, finnes uti",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    1648,
+    2602,
+    1768
+   ],
+   "text": "mitt deltagande. Förthylä¬",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    1733,
+    2601,
+    1839
+   ],
+   "text": "rer mitt ej hafwa uptäckt, för¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1592,
+    1797,
+    2548,
+    1908
+   ],
+   "text": "thy, säger jag, lärer denna",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    1872,
+    2608,
+    1992
+   ],
+   "text": "min underlåtenhets gjerning,",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1592,
+    1943,
+    2612,
+    2047
+   ],
+   "text": "icke böra, efter Actors swåra bek¬",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1586,
+    2018,
+    2581,
+    2137
+   ],
+   "text": "ning, undfå sin stempel. Och",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2381,
+    2132,
+    2515,
+    2176
+   ],
+   "text": "ond",
+   "conf": 0.803
+  }
+ ]
+}

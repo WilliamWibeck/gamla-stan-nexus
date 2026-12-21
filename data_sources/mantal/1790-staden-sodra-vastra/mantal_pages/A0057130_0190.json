@@ -1,0 +1,191 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  4,
+  11,
+  14,
+  16,
+  24,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 4,
+   "first": 4,
+   "last": 9,
+   "answer": {
+    "head_title": "Majoren",
+    "head_name": "Wellerqvists Gud.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "5: dubl: fenstl.",
+     "4: enklande"
+    ],
+    "rent": "Rs: 50."
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "C: Cancellisten.",
+    "head_name": "Er: Coll: B: C: Berger",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 15,
+   "answer": {
+    "head_title": "Systaren, Kungl:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 23,
+   "answer": {
+    "head_title": "Kammartjen: ank",
+    "head_name": "Mr P: Grönberg",
+    "head_sex": null,
+    "head_age": 39,
+    "widow": false,
+    "people": [
+     {
+      "role": "tjenstl.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Studiosus",
+      "name": "Samt Almarck",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Sjöman",
+      "name": "Samt ström",
+      "count": 1,
+      "ages": [
+       1,
+       9,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 26,
+   "answer": {
+    "head_title": "Sjöms",
+    "head_name": "Ma",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lisa Ström",
+      "count": 1,
+      "ages": [
+       28,
+       18,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 32,
+   "answer": {
+    "head_title": "Sjöms",
+    "head_name": "Änkan",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ing: Lindström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Madma Ulr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Ekengren",
+      "count": 1,
+      "ages": [
+       2,
+       20,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "piquen"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  10,
+  14,
+  16,
+  24,
+  27
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0198_t2.jpg",
+ "width": 888,
+ "height": 870,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    33,
+    530,
+    55
+   ],
+   "text": "1477",
+   "conf": 0.65
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    33,
+    619,
+    140
+   ],
+   "text": "Jungfru An¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    87,
+    638,
+    168
+   ],
+   "text": "Mo Åman",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    143,
+    537,
+    236
+   ],
+   "text": "ofärdig",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    250,
+    616,
+    330
+   ],
+   "text": "N: 480 ex 181.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    123,
+    304,
+    628,
+    447
+   ],
+   "text": "92 6 Past Controllener",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    388,
+    640,
+    485
+   ],
+   "text": "ankl: An: Segerberg.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    453,
+    616,
+    533
+   ],
+   "text": "dotter",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    504,
+    634,
+    583
+   ],
+   "text": "den Ad:",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    555,
+    638,
+    637
+   ],
+   "text": "1: Melall resa.",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    615,
+    641,
+    708
+   ],
+   "text": "Den Carl Dav:, Ext:",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    680,
+    656,
+    759
+   ],
+   "text": "Cancellist i Cancell",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    751,
+    626,
+    824
+   ],
+   "text": "Coll:",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    792,
+    609,
+    856
+   ],
+   "text": "1: gd use",
+   "conf": 0.863
+  }
+ ]
+}

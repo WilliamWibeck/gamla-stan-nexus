@@ -1,0 +1,170 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  3,
+  6,
+  17,
+  20,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Revisoren i Spt",
+    "head_name": "Hans Krook",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 gr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 16,
+   "answer": {
+    "head_title": "Hof Laquaijen",
+    "head_name": "Carl Behn",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Kammarskrifn",
+      "name": "Ol: Lönnberg",
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Ext: Kamar.",
+     "schrifn i S: D:",
+     "Allm: Brand För¬",
+     "säkr: Direction"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 19,
+   "answer": {
+    "head_title": "Cancellisten",
+    "head_name": "Joh: Wexvik",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 dr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "HofRätten",
+    "head_name": "Carl P: Mallm",
+    "head_sex": "m",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "An¬",
+      "count": 1,
+      "ages": [
+       4,
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Cath: Sjöblom",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "ext:",
+      "name": "Kammarskrif",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "i Karin Call:",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Wm Fr. Hedenschöld.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  17,
+  20,
+  23
+ ]
+}

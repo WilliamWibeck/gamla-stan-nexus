@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0339_t2.jpg",
+ "width": 901,
+ "height": 899,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1,
+    490,
+    56
+   ],
+   "text": "N: 758.",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    37,
+    677,
+    162
+   ],
+   "text": "200 Chros Handl.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    112,
+    694,
+    242
+   ],
+   "text": "G: G: Stegeman",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    170,
+    649,
+    250
+   ],
+   "text": "1. g. uhr",
+   "conf": 0.75
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    236,
+    659,
+    336
+   ],
+   "text": "Hust.",
+   "conf": 0.726
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    290,
+    652,
+    389
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    355,
+    605,
+    435
+   ],
+   "text": "son.",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    398,
+    651,
+    520
+   ],
+   "text": "Swägersk: C: A:",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    466,
+    589,
+    566
+   ],
+   "text": "Wigert",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    520,
+    645,
+    612
+   ],
+   "text": "1: qv uhr.",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    587,
+    643,
+    693
+   ],
+   "text": "2. Contr betr",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    655,
+    647,
+    755
+   ],
+   "text": "P: Wallén",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    710,
+    657,
+    785
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    765,
+    605,
+    861
+   ],
+   "text": "Smidt",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    813,
+    655,
+    897
+   ],
+   "text": "3: rum med sidan",
+   "conf": 0.96
+  }
+ ]
+}

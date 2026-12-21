@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0060_t1.jpg",
+ "width": 943,
+ "height": 1235,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    438,
+    695,
+    538
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    510,
+    680,
+    612
+   ],
+   "text": "Boktryckare",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    586,
+    675,
+    717
+   ],
+   "text": "Apehul: Jac. Qvä¬",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    664,
+    626,
+    743
+   ],
+   "text": "derlöf",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    717,
+    676,
+    815
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    794,
+    683,
+    907
+   ],
+   "text": "hos Zetterberg N: 156",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    943,
+    681,
+    1071
+   ],
+   "text": "Sjöms Hust:",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    1027,
+    683,
+    1129
+   ],
+   "text": "An: Cath: Lund¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1094,
+    681,
+    1181
+   ],
+   "text": "ström.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1142,
+    663,
+    1220
+   ],
+   "text": "man rymd.",
+   "conf": 0.983
+  }
+ ]
+}

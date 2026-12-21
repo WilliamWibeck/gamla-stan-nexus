@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0027_t2.jpg",
+ "width": 1014,
+ "height": 1278,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    1,
+    672,
+    102
+   ],
+   "text": "1/2 års hyra Rs: 36.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    61,
+    664,
+    168
+   ],
+   "text": "till wåhren nyttja",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    514,
+    119,
+    665,
+    210
+   ],
+   "text": "helm",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    132,
+    510,
+    212
+   ],
+   "text": "wärden sjelf",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    187,
+    415,
+    289
+   ],
+   "text": "huset.",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    213,
+    672,
+    329
+   ],
+   "text": "12: dubl: fenst.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    290,
+    574,
+    389
+   ],
+   "text": "1: enk. do",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    428,
+    671,
+    579
+   ],
+   "text": "Kjörsnären",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    531,
+    679,
+    650
+   ],
+   "text": "Gust: Cederman",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    591,
+    644,
+    674
+   ],
+   "text": "1: Sr njo.",
+   "conf": 0.682
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    635,
+    672,
+    731
+   ],
+   "text": "Hust.",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    463,
+    685,
+    655,
+    771
+   ],
+   "text": "1: do",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    733,
+    679,
+    865
+   ],
+   "text": "Gosen Jan Pet:",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    809,
+    654,
+    900
+   ],
+   "text": "Ernberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    858,
+    687,
+    984
+   ],
+   "text": "Jungfru Magd:",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    930,
+    688,
+    1029
+   ],
+   "text": "H: Kalbrecht",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    992,
+    687,
+    1132
+   ],
+   "text": "Gesäl: C: J: Ce¬",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    1062,
+    681,
+    1167
+   ],
+   "text": "derstedt",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    449,
+    1126,
+    692,
+    1208
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  }
+ ]
+}

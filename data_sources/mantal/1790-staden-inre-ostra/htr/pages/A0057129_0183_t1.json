@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0183_t1.jpg",
+ "width": 888,
+ "height": 1268,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    148,
+    622,
+    240
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    212,
+    637,
+    328
+   ],
+   "text": "Skrufd: Aphul:n",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    297,
+    651,
+    410
+   ],
+   "text": "Gust: Björckquist",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    355,
+    615,
+    461
+   ],
+   "text": "1 silf. uhr",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    439,
+    573,
+    533
+   ],
+   "text": "hos Wedberg N. 487.",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    561,
+    639,
+    687
+   ],
+   "text": "Do Joh: Alander",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    656,
+    537,
+    760
+   ],
+   "text": "fing No 488.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    793,
+    582,
+    918
+   ],
+   "text": "Do Carl Fr:",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    877,
+    638,
+    976
+   ],
+   "text": "Hallström",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    952,
+    537,
+    1039
+   ],
+   "text": "hos Enderberg N:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    985,
+    654,
+    1078
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    1055,
+    628,
+    1148
+   ],
+   "text": "Modren Laquais",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    1103,
+    668,
+    1206
+   ],
+   "text": "ank. Gr: Hallström",
+   "conf": 0.962
+  }
+ ]
+}

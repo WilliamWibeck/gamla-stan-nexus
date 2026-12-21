@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  4,
+  12,
+  18,
+  22,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Cupido",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 11,
+   "answer": {
+    "head_title": "Skrädde",
+    "head_name": "Joh: Carl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "den Carl Zachs",
+      "count": 1,
+      "ages": [
+       7,
+       1,
+       2,
+       16
+      ]
+     }
+    ],
+    "items": [
+     "1: silft",
+     "hust.",
+     "1: gulduhr"
+    ],
+    "rent": "årl: hyra"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "An",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Meubler",
+     "28: dubl: fenstl",
+     "18: inbl: do",
+     "2 Gr: Rus Pet:"
+    ],
+    "rent": "322:10:8"
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Dalström",
+    "head_name": "Engstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "Wacktmäst:",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Änkl:",
+    "head_name": "St: Lisa",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "söderqvist",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "PastContors"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 28,
+   "answer": {
+    "head_title": "Skrifn",
+    "head_name": "Gabr. Ekman",
+    "head_sex": null,
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "silf.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "silf.",
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  12,
+  18,
+  22,
+  26
+ ]
+}

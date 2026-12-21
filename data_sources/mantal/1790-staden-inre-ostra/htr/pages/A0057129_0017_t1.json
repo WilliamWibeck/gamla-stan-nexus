@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0017_t1.jpg",
+ "width": 872,
+ "height": 1072,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    376,
+    622,
+    451
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    411,
+    594,
+    538
+   ],
+   "text": "Madnes Gust: L:",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    510,
+    533,
+    582
+   ],
+   "text": "Slotsberg",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    557,
+    607,
+    652
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    630,
+    589,
+    743
+   ],
+   "text": "200: Rß: pension.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    692,
+    619,
+    806
+   ],
+   "text": "3: rum med Siden",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    766,
+    523,
+    834
+   ],
+   "text": "Menbler:",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    790,
+    621,
+    892
+   ],
+   "text": "2 pigor",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    860,
+    608,
+    964
+   ],
+   "text": "fadren Peruque",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    927,
+    613,
+    1022
+   ],
+   "text": "mak: Slottsberg",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    974,
+    621,
+    1065
+   ],
+   "text": "Hust:",
+   "conf": 0.886
+  }
+ ]
+}

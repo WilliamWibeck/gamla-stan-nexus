@@ -1,0 +1,67 @@
+{
+ "version": 2,
+ "n_lines": 9,
+ "model_heads": [
+  7,
+  8,
+  9
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "stol",
+     "gardiner",
+     "gärdemin"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 8,
+   "answer": {
+    "head_title": "Hof Tapetsenren",
+    "head_name": "Dan: Stanström",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Sr uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  7,
+  9
+ ]
+}

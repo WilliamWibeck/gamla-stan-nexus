@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0102_t2.jpg",
+ "width": 1065,
+ "height": 1301,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    1,
+    638,
+    103
+   ],
+   "text": "drängen Nils",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    34,
+    652,
+    138
+   ],
+   "text": "Norstedt",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    108,
+    646,
+    214
+   ],
+   "text": "2 pigor",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    174,
+    636,
+    286
+   ],
+   "text": "1: Vinn med sidan",
+   "conf": 0.759
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    259,
+    644,
+    338
+   ],
+   "text": "Tapeter och Man¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    313,
+    389,
+    376
+   ],
+   "text": "bler.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    339,
+    405,
+    390
+   ],
+   "text": "wägas",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    341,
+    609,
+    452
+   ],
+   "text": "1. par Hästar.",
+   "conf": 0.938
+  }
+ ]
+}

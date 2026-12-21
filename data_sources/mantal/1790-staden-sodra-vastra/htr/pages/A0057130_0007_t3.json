@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0007_t3.jpg",
+ "width": 913,
+ "height": 1212,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    1,
+    619,
+    97
+   ],
+   "text": "sos Enroth N: 5.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    168,
+    719,
+    308
+   ],
+   "text": "Lif Fouriers anke",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    251,
+    717,
+    380
+   ],
+   "text": "Cath: Gerfström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    398,
+    717,
+    554
+   ],
+   "text": "7 Laqray änkl An¬",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    511,
+    700,
+    610
+   ],
+   "text": "ste Ägander",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    458,
+    562,
+    673,
+    648
+   ],
+   "text": "1de",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    683,
+    719,
+    867
+   ],
+   "text": "Hof Stalldreng",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    797,
+    748,
+    908
+   ],
+   "text": "Joh: Aström",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    865,
+    673,
+    975
+   ],
+   "text": "hos Hertig Carl.",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    947,
+    712,
+    1073
+   ],
+   "text": "Guldsmeds Gesäl: Ns",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1028,
+    637,
+    1097
+   ],
+   "text": "Limnelius",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    488,
+    1060,
+    691,
+    1164
+   ],
+   "text": "1 Ruse",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    1099,
+    612,
+    1191
+   ],
+   "text": "frå Larolh No 597.",
+   "conf": 0.627
+  }
+ ]
+}

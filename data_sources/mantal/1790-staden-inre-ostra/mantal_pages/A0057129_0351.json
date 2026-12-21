@@ -1,0 +1,193 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  3,
+  17,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Pfjandl",
+      "name": "Ol.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 16,
+   "answer": {
+    "head_title": "Bredell",
+    "head_name": "Bredell",
+    "head_sex": null,
+    "head_age": 68,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Gust",
+      "count": 1,
+      "ages": [
+       25,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "gulduse",
+      "name": "Contoris",
+      "count": 1,
+      "ages": [
+       25,
+       25
+      ]
+     },
+     {
+      "role": "gälduse",
+      "name": "Jan Dav:",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: guldusen",
+     "1. gulduse",
+     "1 gälduse",
+     "1: silfl uhr",
+     "1: rum med siden",
+     "säng",
+     "1: do med sedan",
+     "menbl:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Br. H.",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       30,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "Kryddkräm"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 25,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Carl Lundberg",
+    "head_sex": "m",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. up"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 36,
+   "answer": {
+    "head_title": "Wacktmäst. Ol:",
+    "head_name": "Ol: shoman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [
+     "17: enkl: fenstl"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  17,
+  21,
+  27
+ ]
+}

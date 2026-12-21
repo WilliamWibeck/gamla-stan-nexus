@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0352_t2.jpg",
+ "width": 925,
+ "height": 1099,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    29,
+    646,
+    137
+   ],
+   "text": "S: D: Besökan",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    107,
+    653,
+    208
+   ],
+   "text": "Els Hultman",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    157,
+    623,
+    254
+   ],
+   "text": "1 dr",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    261,
+    638,
+    399
+   ],
+   "text": "Besökare än",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    355,
+    636,
+    441
+   ],
+   "text": "Lekander",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    400,
+    624,
+    497
+   ],
+   "text": "1 do",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    496,
+    660,
+    654
+   ],
+   "text": "Styckjunk: ank:",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    588,
+    651,
+    708
+   ],
+   "text": "Ma Ruth",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    714,
+    658,
+    864
+   ],
+   "text": "Guldsmeds Gesäl",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    806,
+    642,
+    897
+   ],
+   "text": "Pet: Ekengren",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    860,
+    640,
+    963
+   ],
+   "text": "hust.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    916,
+    658,
+    996
+   ],
+   "text": "1. Sr 1 dr",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    978,
+    594,
+    1073
+   ],
+   "text": "hos Aström N: 891.",
+   "conf": 0.972
+  }
+ ]
+}

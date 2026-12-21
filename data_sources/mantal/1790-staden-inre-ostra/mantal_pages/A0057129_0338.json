@@ -1,0 +1,212 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  13,
+  20,
+  26,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Skrädd: Gesäl:",
+    "head_name": "Joh: Edström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Nyström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "N.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "15. dubl: senstl",
+     "3: will. do",
+     "årl. Hyra"
+    ],
+    "rent": "Rsr 116: 32"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 18,
+   "answer": {
+    "head_title": "Kammartjenare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Caisa Lotta",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "guldup",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Ank. P: Martii",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "guldup",
+     "pigor",
+     "Spisgiern"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Corporalen",
+    "head_name": "Stor Anne: Rogm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Fr",
+      "name": "Rathman",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "Wedbär",
+      "name": "hust.",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "Woltegarn",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "lefver ifmedmän"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 28,
+   "answer": {
+    "head_title": "Styrms",
+    "head_name": "Änkt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jan Ir",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 33,
+   "answer": {
+    "head_title": "Bolontairen",
+    "head_name": "Sam¬Reinert",
+    "head_sex": null,
+    "head_age": 39,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Jouvel",
+      "count": 1,
+      "ages": [
+       23,
+       31,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  20,
+  26,
+  29
+ ]
+}

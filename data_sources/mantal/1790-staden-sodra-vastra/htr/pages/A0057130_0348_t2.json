@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0348_t2.jpg",
+ "width": 885,
+ "height": 979,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    13,
+    663,
+    152
+   ],
+   "text": "Kongl: Maijts",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    121,
+    643,
+    231
+   ],
+   "text": "och Kronans",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    171,
+    530,
+    272
+   ],
+   "text": "hus.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    261,
+    640,
+    415
+   ],
+   "text": "1 Kamerdreng",
+   "conf": 0.775
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    367,
+    639,
+    461
+   ],
+   "text": "Pet: Klefberg",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    431,
+    601,
+    511
+   ],
+   "text": "1: do uti",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    483,
+    610,
+    554
+   ],
+   "text": "den Er¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    535,
+    537,
+    621
+   ],
+   "text": "2dra Ulr",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    586,
+    621,
+    674
+   ],
+   "text": "Mo Lov:",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    115,
+    734,
+    673,
+    865
+   ],
+   "text": "32 Bryggare ankl",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    811,
+    678,
+    959
+   ],
+   "text": "Nymans Hus.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    920,
+    531,
+    977
+   ],
+   "text": "N: 778 til 787.",
+   "conf": 0.951
+  }
+ ]
+}

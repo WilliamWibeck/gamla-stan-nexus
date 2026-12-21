@@ -1,0 +1,636 @@
+{
+ "image": "R0002232_0016.jpg",
+ "width": 3000,
+ "height": 2410,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    610,
+    118,
+    1039,
+    247
+   ],
+   "text": "den 16. April.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    204,
+    1343,
+    347
+   ],
+   "text": "Grefwinnan Ribbing, noga kände",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    297,
+    1360,
+    425
+   ],
+   "text": "Fru Grefvinnans son Capitainen",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    368,
+    1364,
+    521
+   ],
+   "text": "Grefwe Adolph Ludvig Ribbing; och",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    463,
+    1373,
+    571
+   ],
+   "text": "at witnet warit Herr Baron och",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    548,
+    1409,
+    682
+   ],
+   "text": "General Majoren följaktig til Riks¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    630,
+    1344,
+    753
+   ],
+   "text": "dagen i Gefle, samt under",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    705,
+    1345,
+    819
+   ],
+   "text": "wistandet derstädes sedt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    783,
+    1392,
+    935
+   ],
+   "text": "Grefve Ribbing gjöra Herr Baron",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    862,
+    1360,
+    1002
+   ],
+   "text": "och General Majoren flere besök.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    928,
+    1384,
+    1071
+   ],
+   "text": "men huru ofta sådant skedt,",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1032,
+    1381,
+    1163
+   ],
+   "text": "hade witnet sig icke bekant:",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1116,
+    1379,
+    1262
+   ],
+   "text": "Äfven som witnet icke eller",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1188,
+    1390,
+    1317
+   ],
+   "text": "wiste, om wid Grefwe Rib¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1278,
+    1381,
+    1413
+   ],
+   "text": "bings besök hos Herr Baron",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1359,
+    1364,
+    1500
+   ],
+   "text": "och General Majoren de sig",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1453,
+    1380,
+    1564
+   ],
+   "text": "emellan haft någre ser¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1515,
+    1325,
+    1665
+   ],
+   "text": "skildte samtal eller med",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1619,
+    1402,
+    1744
+   ],
+   "text": "hwarannan warit i enrum",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1707,
+    1405,
+    1850
+   ],
+   "text": "förklarandes witnet det Herr Ba¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1785,
+    1350,
+    1916
+   ],
+   "text": "ron och General Majoren under",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1870,
+    1379,
+    1984
+   ],
+   "text": "berörde tid aldrig warit",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1961,
+    1094,
+    2065
+   ],
+   "text": "utan främmande.",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    2032,
+    1391,
+    2156
+   ],
+   "text": "Om Thure Stensson för detta Baron",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    2128,
+    1406,
+    2218
+   ],
+   "text": "Bjelke under Riksdagen någon",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    803,
+    2193,
+    1344,
+    2218
+   ],
+   "text": "",
+   "conf": 0.56
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1954,
+    125,
+    2356,
+    210
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    189,
+    2670,
+    309
+   ],
+   "text": "gång gjort Herr Baron och Gene¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    275,
+    2656,
+    365
+   ],
+   "text": "ral Majoren besök, kunde witnet",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    345,
+    2640,
+    454
+   ],
+   "text": "icke uplysa; men witnet, som",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    426,
+    2644,
+    530
+   ],
+   "text": "väl kändt Baron Bjelke, hade",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    501,
+    2615,
+    608
+   ],
+   "text": "aldrig hos Herr Baron och",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    586,
+    2626,
+    693
+   ],
+   "text": "General Majoren blifvit honom",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    672,
+    1904,
+    779
+   ],
+   "text": "warse.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    738,
+    2602,
+    858
+   ],
+   "text": "Efter återkomsten från Gefle",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    822,
+    2643,
+    945
+   ],
+   "text": "hit til staden hade witnet",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    907,
+    2610,
+    1020
+   ],
+   "text": "anmärkt, at Grefve Ribbing",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    991,
+    2658,
+    1112
+   ],
+   "text": "oftare än förrut besökt Herr",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1071,
+    2608,
+    1191
+   ],
+   "text": "Baron och General Majoren;",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1167,
+    2626,
+    1273
+   ],
+   "text": "på tilfrågan påminte sig",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1245,
+    2628,
+    1361
+   ],
+   "text": "vitnet äfwen at Grefwen",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1321,
+    2643,
+    1443
+   ],
+   "text": "samma dag Högstsalig Hans",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1397,
+    2647,
+    1528
+   ],
+   "text": "Kongl. Majst blifwit blisserad",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1480,
+    2645,
+    1597
+   ],
+   "text": "eller fredagen den 16. sistl.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1578,
+    2620,
+    1703
+   ],
+   "text": "Martii förr klockan XI på",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1649,
+    2623,
+    1807
+   ],
+   "text": "föremiddagen kommit til",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1748,
+    2657,
+    1882
+   ],
+   "text": "Herr Baron och General Ma¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1826,
+    2645,
+    1960
+   ],
+   "text": "joren, hwilken då warit",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1933,
+    2619,
+    2051
+   ],
+   "text": "ensam; men om Grefwen",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    2031,
+    2620,
+    2142
+   ],
+   "text": "blifwit qvar til middagen",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    2102,
+    2651,
+    2200
+   ],
+   "text": "eller när han bortgått",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1513,
+    2297,
+    1571,
+    2374
+   ],
+   "text": "2.",
+   "conf": 0.996
+  }
+ ]
+}

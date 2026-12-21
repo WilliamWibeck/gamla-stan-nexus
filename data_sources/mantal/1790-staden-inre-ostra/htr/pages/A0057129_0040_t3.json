@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0040_t3.jpg",
+ "width": 933,
+ "height": 1071,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    1,
+    665,
+    98
+   ],
+   "text": "årl: Hyra R: 33:16",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    52,
+    666,
+    132
+   ],
+   "text": "Do — 33:16",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    112,
+    665,
+    249
+   ],
+   "text": "Sa Rßr 66: 32",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    247,
+    652,
+    325
+   ],
+   "text": "N: 81: 111 84.",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    320,
+    683,
+    442
+   ],
+   "text": "Kornwacktare",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    401,
+    675,
+    498
+   ],
+   "text": "Änkan An: Ma",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    465,
+    673,
+    580
+   ],
+   "text": "Björckman",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    522,
+    614,
+    605
+   ],
+   "text": "son",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    568,
+    628,
+    661
+   ],
+   "text": "dotr.",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    620,
+    667,
+    738
+   ],
+   "text": "håller Krog N: 189.",
+   "conf": 0.935
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0013_t1.jpg",
+ "width": 908,
+ "height": 1233,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    375,
+    642,
+    473
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    449,
+    625,
+    591
+   ],
+   "text": "Fabrig: Apehol",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    554,
+    636,
+    665
+   ],
+   "text": "Sigfr. Enström",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    618,
+    578,
+    710
+   ],
+   "text": "sas Becklinck",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    668,
+    640,
+    789
+   ],
+   "text": "Hust:",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    724,
+    628,
+    838
+   ],
+   "text": "2 dr",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    853,
+    644,
+    980
+   ],
+   "text": "Sjötulls Vackt¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    927,
+    640,
+    1031
+   ],
+   "text": "mäst. A: M:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    990,
+    643,
+    1106
+   ],
+   "text": "Hasselqvist",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1049,
+    634,
+    1133
+   ],
+   "text": "Hust.",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    1123,
+    637,
+    1226
+   ],
+   "text": "tjenstfl. M: H:",
+   "conf": 0.875
+  }
+ ]
+}

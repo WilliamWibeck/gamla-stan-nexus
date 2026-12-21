@@ -1,0 +1,145 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  13,
+  22,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "KammarRådet och Directeuren",
+    "head_name": "Ande af Botin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "And: Wal¬gren",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       35
+      ]
+     }
+    ],
+    "items": [
+     "wunn med sidan",
+     "Meubler"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 20,
+   "answer": {
+    "head_title": "Stads Actuarien",
+    "head_name": "P: Norberg",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Skrif.n Lars",
+      "count": 1,
+      "ages": [
+       80
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Askerqvist",
+      "count": 1,
+      "ages": [
+       80
+      ]
+     }
+    ],
+    "items": [
+     "1: do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 26,
+   "answer": {
+    "head_title": "Stahlmakare",
+    "head_name": "C: P: Godberg",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 31,
+   "answer": {
+    "head_title": "Bod Betjenten",
+    "head_name": "Birger Dalgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Badgas Lor",
+      "count": 1,
+      "ages": [
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "do uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  22,
+  27
+ ]
+}

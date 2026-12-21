@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0320_t1.jpg",
+ "width": 890,
+ "height": 1274,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    363,
+    632,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    442,
+    616,
+    555
+   ],
+   "text": "Extra Bußkamn",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    522,
+    614,
+    654
+   ],
+   "text": "dreng: Er: Palm¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    604,
+    565,
+    680
+   ],
+   "text": "gren",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    656,
+    576,
+    751
+   ],
+   "text": "1: sistl uhr",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    708,
+    616,
+    827
+   ],
+   "text": "Hust.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    786,
+    610,
+    871
+   ],
+   "text": "son.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    846,
+    600,
+    962
+   ],
+   "text": "tjenstl: Esten",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    906,
+    607,
+    1025
+   ],
+   "text": "Österberg",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    1050,
+    634,
+    1174
+   ],
+   "text": "Lif Drabanten",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    1150,
+    627,
+    1245
+   ],
+   "text": "Ståhlhamar",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1205,
+    623,
+    1272
+   ],
+   "text": "1: silfl up",
+   "conf": 0.78
+  }
+ ]
+}

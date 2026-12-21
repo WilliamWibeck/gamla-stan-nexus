@@ -1,0 +1,142 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  17,
+  24,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 16,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Rådstufvan",
+     "Stadens Beurse",
+     "Brand- och Försäks Contoiret",
+     "Sjö Assecurand Contoiret"
+    ],
+    "rent": "RDr 716 2/3"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Carl Ryberg",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 33,
+   "answer": {
+    "head_title": "Gust.",
+    "head_name": "Gust. And. Wallman",
+    "head_sex": null,
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Er: Lundström",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And: Lindblad",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 8,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "guldehr",
+     "Dr",
+     "Kr",
+     "Gebar",
+     "Er:",
+     "Thylin",
+     "Lypar:",
+     "Hans Hallström",
+     "sittl uti",
+     "dreng:",
+     "Er: Lundström",
+     "And: Lindblad",
+     "8: pegor",
+     "25"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 37,
+   "answer": {
+    "head_title": "Ljushåln",
+    "head_name": "Jac:a Håsberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "2: arbets hästa.",
+     "för rörelsen."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  17,
+  24,
+  34
+ ]
+}

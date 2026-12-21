@@ -1,0 +1,167 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  8,
+  21,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Öfwer Inspect",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       6,
+       1,
+       7
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       25,
+       4,
+       40
+      ]
+     }
+    ],
+    "items": [
+     "15: dubl: fenstl:",
+     "6: mk: do"
+    ],
+    "rent": "rD: 165 26 2/7"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 20,
+   "answer": {
+    "head_title": "Peruque Mak.",
+    "head_name": "Lars Rundqvist",
+    "head_sex": null,
+    "head_age": 5,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": "Foderal Matl",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "Hust:",
+      "name": "Ahrson Carl Fr.",
+      "count": 1,
+      "ages": [
+       31
+      ]
+     },
+     {
+      "role": "Hust:",
+      "name": "Lundholm",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": "216."
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 30,
+   "answer": {
+    "head_title": "Skrädd Gesäl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Flodin",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "1: silf. uhr."
+    ],
+    "rent": "217"
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 34,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "C: A: Österling",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "And:",
+      "name": "Winberg",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  21,
+  31
+ ]
+}

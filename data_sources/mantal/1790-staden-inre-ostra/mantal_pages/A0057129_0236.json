@@ -1,0 +1,245 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  9,
+  11,
+  18,
+  20,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Uhr Fabriquer"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "No Berg",
+    "head_name": "Gustaf Borg",
+    "head_sex": null,
+    "head_age": 63,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Isr: Sälström",
+      "count": 2,
+      "ages": [
+       37
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Sälström",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 10,
+   "answer": {
+    "head_title": "Magn:",
+    "head_name": "Zellberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: siltl uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Gosar",
+    "head_name": "Chr: Sjöstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ol: Tidblad",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "hushållsmagd",
+      "name": "Rising",
+      "count": 1,
+      "ages": [
+       63,
+       1,
+       2,
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": "Berg",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 24,
+   "answer": {
+    "head_title": "Sv: Cällerstedt",
+    "head_name": "Cällerstedt",
+    "head_sex": null,
+    "head_age": 65,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldehr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       65
+      ]
+     },
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "Sr",
+      "name": "Sven",
+      "count": 2,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "guldehr",
+     "silf."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 35,
+   "answer": {
+    "head_title": "Jan Gust",
+    "head_name": "Jan Gust",
+    "head_sex": null,
+    "head_age": 18,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Maden Catha",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "indelhetou",
+      "name": "Indelhetou",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "jungfru",
+      "name": "Cath.",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "An: Caina Broström",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [
+     "1. silfuhr",
+     "2 pigor",
+     "1: gulduhr",
+     "2: Jungfr. Cath."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  11,
+  18,
+  20,
+  25
+ ]
+}

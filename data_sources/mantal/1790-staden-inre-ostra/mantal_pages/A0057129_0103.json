@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  16,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "H. Jon",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 14,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Ekdahl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Pet: Molander",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Pet: Gallun",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan Jac: Kurtz",
+      "count": 1,
+      "ages": [
+       39,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gobar Nils",
+      "count": 2,
+      "ages": [
+       1,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Olofsson",
+      "count": 1,
+      "ages": [
+       12,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Bergström",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "1: silf. uhr.",
+     "2 pgor §"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 31,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "G: D: Wännaf",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gustl",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "sister",
+      "name": "An: Gr:",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gustul: Lars Lind",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "Joh: Tenberg",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Malma An¬ Cath:",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "2: Systrar St: Doc:",
+     "1. silf. uhr",
+     "1: metall uhr.",
+     "7: dubl senstl",
+     "5: mkl do"
+    ],
+    "rent": "Rßr 60:32."
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 35,
+   "answer": {
+    "head_title": "Tåström",
+    "head_name": "Tåström",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       37
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": "380"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  16,
+  32
+ ]
+}

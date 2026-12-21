@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0237_t1.jpg",
+ "width": 861,
+ "height": 986,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    678,
+    62,
+    858,
+    107
+   ],
+   "text": "får — 1",
+   "conf": 0.747
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    80,
+    627,
+    202
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    190,
+    615,
+    305
+   ],
+   "text": "Finska Kyrkans",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    280,
+    457,
+    389
+   ],
+   "text": "lijns.",
+   "conf": 0.765
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    339,
+    623,
+    451
+   ],
+   "text": "5: enk: fenstl:",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    461,
+    547,
+    525
+   ],
+   "text": "N: 647",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    501,
+    608,
+    606
+   ],
+   "text": "Communistern",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    577,
+    617,
+    660
+   ],
+   "text": "Israel Wåhlberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    64,
+    576,
+    154,
+    696
+   ],
+   "text": "969.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    629,
+    624,
+    723
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    698,
+    591,
+    807
+   ],
+   "text": "Lön af SlottsCancell",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    678,
+    636,
+    859,
+    882
+   ],
+   "text": "efter 30",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    759,
+    538,
+    831
+   ],
+   "text": "50: Rhn",
+   "conf": 0.738
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    796,
+    489,
+    899
+   ],
+   "text": "afsärsaml 30",
+   "conf": 0.734
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    495,
+    793,
+    640,
+    914
+   ],
+   "text": "1000 D",
+   "conf": 0.692
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    868,
+    462,
+    954
+   ],
+   "text": "Collector 20",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    914,
+    626,
+    984
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  }
+ ]
+}

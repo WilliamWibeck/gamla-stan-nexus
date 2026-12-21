@@ -1,0 +1,264 @@
+{
+ "image": "A0057130_0036_t2.jpg",
+ "width": 950,
+ "height": 1352,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    15,
+    678,
+    94
+   ],
+   "text": "Ext: S: Ps Besö¬",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    65,
+    671,
+    160
+   ],
+   "text": "karenden Fr.",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    131,
+    660,
+    209
+   ],
+   "text": "Boman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    176,
+    675,
+    267
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    236,
+    674,
+    335
+   ],
+   "text": "Hust:",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    295,
+    681,
+    402
+   ],
+   "text": "håller Krog",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    363,
+    567,
+    440
+   ],
+   "text": "N1 308.",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    402,
+    688,
+    511
+   ],
+   "text": "Swägerskan Hus",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    477,
+    691,
+    579
+   ],
+   "text": "drengsHust: An¬",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    536,
+    691,
+    627
+   ],
+   "text": "Cava Boman",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    602,
+    682,
+    681
+   ],
+   "text": "man hos Kakelugas",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    658,
+    664,
+    733
+   ],
+   "text": "matl. Öberg i Calm",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    710,
+    630,
+    793
+   ],
+   "text": "Chlara församl.",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    841,
+    673,
+    969
+   ],
+   "text": "Kryddkrämn",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    946,
+    697,
+    1060
+   ],
+   "text": "Carl Gust: Lydeman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    1009,
+    657,
+    1115
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    1066,
+    681,
+    1154
+   ],
+   "text": "hust.",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    1114,
+    668,
+    1198
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    1170,
+    664,
+    1274
+   ],
+   "text": "årl: hyra d. 135.",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    1229,
+    664,
+    1333
+   ],
+   "text": "15: dubl femst",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    1293,
+    602,
+    1339
+   ],
+   "text": "8. enklag do",
+   "conf": 0.733
+  }
+ ]
+}

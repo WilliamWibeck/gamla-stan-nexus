@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0323_t2.jpg",
+ "width": 925,
+ "height": 1232,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    12,
+    655,
+    100
+   ],
+   "text": "2 pigor",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    54,
+    642,
+    162
+   ],
+   "text": "Corporals Hust.",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    137,
+    622,
+    236
+   ],
+   "text": "Ulr: Sjögren",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    259,
+    663,
+    421
+   ],
+   "text": "Skrädd: Gesäl",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    374,
+    621,
+    490
+   ],
+   "text": "Hans Tyskling",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    426,
+    633,
+    507
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    490,
+    635,
+    569
+   ],
+   "text": "hust.",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    537,
+    600,
+    616
+   ],
+   "text": "1 dr",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    607,
+    574,
+    712
+   ],
+   "text": "hos Aspland No 815.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    739,
+    628,
+    809
+   ],
+   "text": "No 816 til 820.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    795,
+    629,
+    923
+   ],
+   "text": "Brygg: C: J:",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    885,
+    577,
+    994
+   ],
+   "text": "Wiers hus.",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    960,
+    618,
+    1065
+   ],
+   "text": "årl. hyra",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    1028,
+    638,
+    1112
+   ],
+   "text": "RDr 17: 37:4.",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    1081,
+    655,
+    1198
+   ],
+   "text": "10: dule fenstl",
+   "conf": 0.751
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "version": 2,
+ "n_lines": 15,
+ "model_heads": [
+  10,
+  14
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "B: Rd",
+      "count": 1,
+      "ages": [
+       5,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "3 1/2 ör",
+     "n. 876. Transport",
+     "Anno Austitiarien M.",
+     "Toffén",
+     "1. gd upvid Drab: Carpian",
+     "Wibom",
+     "Expeditions"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "Afl. 2 Lang. Secreter",
+    "head_name": "Lagerbring",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Tr",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1: gd åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 15,
+   "answer": {
+    "head_title": "Sjögren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Eqvipage Häst"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  14
+ ]
+}

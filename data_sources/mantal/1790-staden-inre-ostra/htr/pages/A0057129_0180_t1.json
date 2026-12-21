@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0180_t1.jpg",
+ "width": 959,
+ "height": 1087,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    373,
+    623,
+    466
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    427,
+    611,
+    571
+   ],
+   "text": "Skrädd Änk",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    521,
+    606,
+    650
+   ],
+   "text": "Sara Hellberg",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    576,
+    558,
+    682
+   ],
+   "text": "2 Sr",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    640,
+    623,
+    811
+   ],
+   "text": "Apsäl: Pet: Berg",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    737,
+    592,
+    820
+   ],
+   "text": "sten",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    788,
+    603,
+    893
+   ],
+   "text": "1. sistl uhr.",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    845,
+    618,
+    994
+   ],
+   "text": "Apban And: Käll¬",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    920,
+    621,
+    1022
+   ],
+   "text": "ström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    976,
+    601,
+    1067
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  }
+ ]
+}

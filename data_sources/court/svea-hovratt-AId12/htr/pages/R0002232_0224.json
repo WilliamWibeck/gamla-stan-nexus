@@ -1,0 +1,624 @@
+{
+ "image": "R0002232_0224.jpg",
+ "width": 3000,
+ "height": 2384,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    619,
+    103,
+    1064,
+    194
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    141,
+    1371,
+    272
+   ],
+   "text": "och vidgått, at han redan före",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    233,
+    1418,
+    347
+   ],
+   "text": "Riksdagen af Herr General Majoren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    309,
+    1424,
+    406
+   ],
+   "text": "Baron Pechlin och Herr Öfwerste",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    382,
+    1433,
+    500
+   ],
+   "text": "Lieutenanten Liljehorn fådt förtroende",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    464,
+    1356,
+    598
+   ],
+   "text": "och underrättelse om deras före¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    549,
+    1408,
+    672
+   ],
+   "text": "hafvande, at i händelse något af",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    630,
+    1407,
+    747
+   ],
+   "text": "Konungen skulle företagas, som",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    721,
+    1414,
+    831
+   ],
+   "text": "deras tycke wore wåldsamt, sätta",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    801,
+    1385,
+    929
+   ],
+   "text": "sig up emot sin Lagkrönta Ko¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    884,
+    1366,
+    1014
+   ],
+   "text": "ning och honom med våld be¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    972,
+    541,
+    1051
+   ],
+   "text": "möta.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    506,
+    1007,
+    1335,
+    1135
+   ],
+   "text": "Dessutom innefattar ock",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1095,
+    1356,
+    1187
+   ],
+   "text": "Herr Majorens berättelse, at",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1175,
+    1330,
+    1283
+   ],
+   "text": "Herr Majoren ej allenast af",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1249,
+    1363,
+    1381
+   ],
+   "text": "Herr Baron Ehrensvärd den 2.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1333,
+    1375,
+    1458
+   ],
+   "text": "sistledne Martii erhållit under¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1405,
+    1419,
+    1527
+   ],
+   "text": "rättelse, at något emot Konungars",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1502,
+    1364,
+    1630
+   ],
+   "text": "dyra Person vid den då anstälte",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1582,
+    1343,
+    1696
+   ],
+   "text": "Masquerade warit för händer",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1652,
+    1347,
+    1776
+   ],
+   "text": "hwilken underrättelse, och at så¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1761,
+    1378,
+    1884
+   ],
+   "text": "dant af Herr Grefve Ribbings",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1839,
+    1398,
+    1976
+   ],
+   "text": "förehades, Herr Majoren af Herr",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1921,
+    1405,
+    2062
+   ],
+   "text": "Iwerste Lieutenanten Lilljehorn deß¬",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    2003,
+    1400,
+    2120
+   ],
+   "text": "utom erhållit. Likaledes har Herr",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    2089,
+    1381,
+    2177
+   ],
+   "text": "Majoren äfwen erkänt, at han",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1888,
+    123,
+    2337,
+    201
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    169,
+    2617,
+    288
+   ],
+   "text": "den 16. Martii på förmiddagen,",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    248,
+    2614,
+    367
+   ],
+   "text": "på frågan til Herr Öfwerste",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    326,
+    2696,
+    436
+   ],
+   "text": "Lieutenant Lilljehorn, om det skulle",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    400,
+    2679,
+    529
+   ],
+   "text": "hända, som brefwe Ribbing hade",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    498,
+    2629,
+    609
+   ],
+   "text": "om händer, fått det swar, at",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    567,
+    2626,
+    691
+   ],
+   "text": "Herr Öfwerste Lieutenanten hos",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    665,
+    2685,
+    792
+   ],
+   "text": "Herr General Majoren Baron Peh¬",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    743,
+    2617,
+    868
+   ],
+   "text": "lin om middagen samma dag",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    820,
+    2660,
+    945
+   ],
+   "text": "derom skulle få närmare un¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    911,
+    2619,
+    1030
+   ],
+   "text": "derrättelse, då Herr Majoren",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    997,
+    2624,
+    1110
+   ],
+   "text": "önskat, at det wore så klokt",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    1095,
+    2682,
+    1206
+   ],
+   "text": "folk, at de ej giorde något widare",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1172,
+    2663,
+    1309
+   ],
+   "text": "försök, hwarefter Herr Baron",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    1269,
+    2652,
+    1390
+   ],
+   "text": "Ehrensvärd samma dag eftermid¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1346,
+    2633,
+    1476
+   ],
+   "text": "dagen kommit hem til Herr",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1449,
+    2663,
+    1565
+   ],
+   "text": "Majoren och omtalt det anslag,",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1519,
+    2626,
+    1650
+   ],
+   "text": "som varit emot Konungen",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1613,
+    2690,
+    1733
+   ],
+   "text": "hvilket Ehrensvärd förment skola",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1691,
+    2705,
+    1815
+   ],
+   "text": "ste följande natt på Masqueraden.",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1748,
+    1777,
+    2646,
+    1903
+   ],
+   "text": "Nu emedan häraf finnes",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1862,
+    2660,
+    1970
+   ],
+   "text": "at Herr Majoren redan förr",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1933,
+    2670,
+    2054
+   ],
+   "text": "Riksdagen haft underrättelse om",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    2023,
+    2698,
+    2151
+   ],
+   "text": "Herr General Majoren Baron",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    2092,
+    2711,
+    2186
+   ],
+   "text": "Pahlins och Öfwerste Lieutenan¬",
+   "conf": 0.993
+  }
+ ]
+}

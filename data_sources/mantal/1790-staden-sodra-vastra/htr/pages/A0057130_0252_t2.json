@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0252_t2.jpg",
+ "width": 902,
+ "height": 1008,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    10,
+    662,
+    164
+   ],
+   "text": "12 Kardmakare",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    122,
+    645,
+    226
+   ],
+   "text": "änkan Sara",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    189,
+    617,
+    298
+   ],
+   "text": "Tyden¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    269,
+    605,
+    381
+   ],
+   "text": "den, Mn Olof",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    347,
+    614,
+    432
+   ],
+   "text": "Tyden¬",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    393,
+    640,
+    480
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    451,
+    655,
+    554
+   ],
+   "text": "do Mr Mag: Tyden",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    511,
+    646,
+    598
+   ],
+   "text": "1: Sr uti",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    570,
+    656,
+    677
+   ],
+   "text": "Fabriquen drifvas",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    636,
+    671,
+    737
+   ],
+   "text": "af änken i Comp",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    694,
+    656,
+    783
+   ],
+   "text": "med Sönerne och",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    744,
+    645,
+    871
+   ],
+   "text": "Assessor Urlander.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    818,
+    642,
+    898
+   ],
+   "text": "pigan.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    861,
+    680,
+    973
+   ],
+   "text": "Gosen And: Axberg",
+   "conf": 0.907
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  3,
+  19,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 13,
+   "answer": {
+    "head_title": "Ungbrodren",
+    "head_name": "wid Krögare",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Nils",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "jufC åhrs",
+      "name": "Lovisa Kkoman",
+      "count": 1,
+      "ages": [
+       38,
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "role": "man å Flottare",
+      "name": "Sjömans Hust.",
+      "count": 1,
+      "ages": [
+       88
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 15,
+   "answer": {
+    "head_title": "Krog",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 17,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 24,
+   "answer": {
+    "head_title": "Extra Härbarn",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Math:",
+      "name": "Lindgren",
+      "count": 1,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 37,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Christ",
+    "head_sex": null,
+    "head_age": 52,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldelse",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Compagnonen",
+      "name": "J: O:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Möller",
+      "name": "P: W:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "guldsche",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Bokhål:",
+      "name": "P: W:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Engelhardt",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "guldes",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Cont",
+      "name": "bet: G: L:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Jöransson",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [
+     "guldelse",
+     "guldsche",
+     "guldes",
+     "bet: G: L:"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  15,
+  17,
+  19,
+  27
+ ]
+}

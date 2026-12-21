@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0182_t2.jpg",
+ "width": 912,
+ "height": 1285,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    84,
+    628,
+    195
+   ],
+   "text": "Amanuensen",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    149,
+    662,
+    242
+   ],
+   "text": "wid Witterhs Acad",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    216,
+    647,
+    311
+   ],
+   "text": "med Kong. Scret:",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    278,
+    633,
+    373
+   ],
+   "text": "Caracter. C: Fr:",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    346,
+    640,
+    446
+   ],
+   "text": "Broman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    401,
+    644,
+    488
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    434,
+    640,
+    574
+   ],
+   "text": "tjenstgösen Fr:",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    516,
+    633,
+    599
+   ],
+   "text": "H: Renstedt",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    574,
+    620,
+    658
+   ],
+   "text": "1: Sa uti",
+   "conf": 0.775
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    620,
+    626,
+    758
+   ],
+   "text": "Hushål: St:",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    700,
+    657,
+    793
+   ],
+   "text": "Jernström",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    757,
+    663,
+    879
+   ],
+   "text": "tjenstf. St: Caisu",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    819,
+    663,
+    930
+   ],
+   "text": "Liman",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    955,
+    661,
+    1097
+   ],
+   "text": "16 Pigan Ma Sta",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1060,
+    653,
+    1143
+   ],
+   "text": "Sundbom",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    1121,
+    654,
+    1236
+   ],
+   "text": "hos Fabriqn Laurin",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1198,
+    475,
+    1270
+   ],
+   "text": "N: 401.",
+   "conf": 0.814
+  }
+ ]
+}

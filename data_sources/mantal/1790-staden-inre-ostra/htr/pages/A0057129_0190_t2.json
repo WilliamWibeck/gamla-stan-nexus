@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0190_t2.jpg",
+ "width": 931,
+ "height": 974,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    109,
+    668,
+    257
+   ],
+   "text": "Laquäyhust.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    218,
+    628,
+    335
+   ],
+   "text": "St: Gerding",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    285,
+    663,
+    378
+   ],
+   "text": "man i fält med",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    345,
+    656,
+    452
+   ],
+   "text": "Capit. von Kapelman",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    486,
+    658,
+    613
+   ],
+   "text": "Snickaren",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    580,
+    646,
+    684
+   ],
+   "text": "Joh: M: Theil",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    648,
+    664,
+    742
+   ],
+   "text": "Hust.",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    711,
+    669,
+    826
+   ],
+   "text": "Son Ajesul: Jan",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    770,
+    623,
+    858
+   ],
+   "text": "hinde",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    820,
+    638,
+    928
+   ],
+   "text": "dotv: St: Jul:",
+   "conf": 0.868
+  }
+ ]
+}

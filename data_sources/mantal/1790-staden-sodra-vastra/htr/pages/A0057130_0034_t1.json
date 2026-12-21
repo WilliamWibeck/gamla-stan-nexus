@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0034_t1.jpg",
+ "width": 946,
+ "height": 1221,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    386,
+    692,
+    477
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    438,
+    688,
+    569
+   ],
+   "text": "Coopv: Skepp",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    538,
+    678,
+    639
+   ],
+   "text": "ank. Ulr: Soph:",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    596,
+    642,
+    688
+   ],
+   "text": "Forssell",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    665,
+    666,
+    783
+   ],
+   "text": "doto: Catha",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    744,
+    677,
+    838
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    838,
+    685,
+    1006
+   ],
+   "text": "Laquay Hust:",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    974,
+    657,
+    1071
+   ],
+   "text": "Ana Lengberg",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    1028,
+    694,
+    1122
+   ],
+   "text": "Man för Groshandl",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1097,
+    585,
+    1169
+   ],
+   "text": "Engström.",
+   "conf": 0.963
+  }
+ ]
+}

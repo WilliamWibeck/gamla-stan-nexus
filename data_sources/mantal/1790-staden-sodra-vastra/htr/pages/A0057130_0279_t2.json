@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0279_t2.jpg",
+ "width": 925,
+ "height": 957,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    25,
+    689,
+    135
+   ],
+   "text": "Trumslagare",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    107,
+    673,
+    201
+   ],
+   "text": "Dahlm. gift.",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    199,
+    712,
+    314
+   ],
+   "text": "Do Ahlgren",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    344,
+    698,
+    457
+   ],
+   "text": "Tobaksarb: Höst.",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    430,
+    704,
+    524
+   ],
+   "text": "Insanna Duhan",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    499,
+    662,
+    588
+   ],
+   "text": "man på dårhuset.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    555,
+    650,
+    658
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    649,
+    693,
+    775
+   ],
+   "text": "Boktryck: gesäl.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    746,
+    644,
+    860
+   ],
+   "text": "G: Kalsenius",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    796,
+    643,
+    911
+   ],
+   "text": "Hust:",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    857,
+    672,
+    950
+   ],
+   "text": "1: Sn 1 dr",
+   "conf": 0.83
+  }
+ ]
+}

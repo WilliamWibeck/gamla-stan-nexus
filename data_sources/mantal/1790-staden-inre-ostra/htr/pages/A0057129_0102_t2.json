@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0102_t2.jpg",
+ "width": 906,
+ "height": 1233,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    5,
+    627,
+    150
+   ],
+   "text": "Brygg: Drengs",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    105,
+    625,
+    230
+   ],
+   "text": "Hust. Lisa",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    170,
+    624,
+    275
+   ],
+   "text": "Carl Ström",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    243,
+    620,
+    337
+   ],
+   "text": "man hos Wissmans",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    297,
+    408,
+    382
+   ],
+   "text": "änka",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    398,
+    626,
+    541
+   ],
+   "text": "Bokbind: Pet:",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    498,
+    652,
+    604
+   ],
+   "text": "Björnström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    560,
+    622,
+    657
+   ],
+   "text": "tjustl",
+   "conf": 0.705
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    630,
+    642,
+    749
+   ],
+   "text": "tjenstf. Soph",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    695,
+    642,
+    802
+   ],
+   "text": "Lindmarck",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    856,
+    643,
+    988
+   ],
+   "text": "Ext: Kam: Dreng",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    955,
+    646,
+    1064
+   ],
+   "text": "Joh: Chr. Reiman",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    1018,
+    632,
+    1108
+   ],
+   "text": "Hust.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    1083,
+    596,
+    1179
+   ],
+   "text": "i perssons Cassan.",
+   "conf": 0.949
+  }
+ ]
+}

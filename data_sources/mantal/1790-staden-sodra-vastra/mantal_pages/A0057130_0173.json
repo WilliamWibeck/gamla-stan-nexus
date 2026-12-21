@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  2,
+  10,
+  13,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Wagnmakaren",
+    "head_name": "Styckmäst: Pet: Schönstedt",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Wessman",
+      "count": 1,
+      "ages": [
+       33
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Er: Sillgren",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Ajasen",
+    "head_name": "Ms",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       57,
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 21,
+   "answer": {
+    "head_title": "Tunnbindaren",
+    "head_name": "Ol: Löfgren",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "gustel",
+      "name": "Jac: Enberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "and: söderstedt",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gossen",
+      "name": "Jon: Enberg",
+      "count": 1,
+      "ages": [
+       28,
+       28,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 29,
+   "answer": {
+    "head_title": "Skräddaren",
+    "head_name": "Sv: Wetterbrun",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Peter Lindström",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  13,
+  22
+ ]
+}

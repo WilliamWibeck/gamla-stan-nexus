@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0330_t3.jpg",
+ "width": 912,
+ "height": 782,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    69,
+    726,
+    160
+   ],
+   "text": "Boktryckare",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    121,
+    238,
+    206
+   ],
+   "text": "325",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    134,
+    684,
+    285
+   ],
+   "text": "Grisäl: Läns¬",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    209,
+    713,
+    305
+   ],
+   "text": "Norling",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    287,
+    694,
+    390
+   ],
+   "text": "1: Sn 1 Dr 2/3",
+   "conf": 0.698
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    377,
+    698,
+    501
+   ],
+   "text": "hos Pfeiffer N: 827.",
+   "conf": 0.969
+  }
+ ]
+}

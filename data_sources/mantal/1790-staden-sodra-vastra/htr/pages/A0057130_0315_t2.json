@@ -1,0 +1,264 @@
+{
+ "image": "A0057130_0315_t2.jpg",
+ "width": 883,
+ "height": 1252,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    7,
+    621,
+    42
+   ],
+   "text": "Stockholms",
+   "conf": 0.701
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    7,
+    627,
+    109
+   ],
+   "text": "Gesäl: Er: Ytter¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    62,
+    622,
+    120
+   ],
+   "text": "bom",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    110,
+    624,
+    183
+   ],
+   "text": "1: Do uhr",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    160,
+    582,
+    285
+   ],
+   "text": "Gosen J: G:",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    214,
+    619,
+    310
+   ],
+   "text": "Björck¬",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    284,
+    614,
+    409
+   ],
+   "text": "Hushål: Br:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    356,
+    627,
+    456
+   ],
+   "text": "Lotta Falck",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    421,
+    618,
+    517
+   ],
+   "text": "1: gd usa",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    499,
+    628,
+    615
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    637,
+    635,
+    763
+   ],
+   "text": "Aprildsmeden",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    708,
+    636,
+    843
+   ],
+   "text": "Hans Hindr. Will¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    778,
+    582,
+    851
+   ],
+   "text": "borg",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    825,
+    589,
+    894
+   ],
+   "text": "1 Sr uhr",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    861,
+    622,
+    944
+   ],
+   "text": "Hust.",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    911,
+    627,
+    994
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    962,
+    632,
+    1079
+   ],
+   "text": "Cynsel: Jon: Mo¬",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    1029,
+    577,
+    1098
+   ],
+   "text": "berg.",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    1068,
+    630,
+    1191
+   ],
+   "text": "2 Gosar Pet: R.",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1130,
+    633,
+    1220
+   ],
+   "text": "Malmstedt",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    1186,
+    628,
+    1248
+   ],
+   "text": "Er: Winblad",
+   "conf": 0.981
+  }
+ ]
+}

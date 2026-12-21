@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0317_t2.jpg",
+ "width": 880,
+ "height": 1199,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    6,
+    357,
+    66
+   ],
+   "text": "Do",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    29,
+    635,
+    139
+   ],
+   "text": "weckohynen up¬",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    99,
+    657,
+    204
+   ],
+   "text": "gifvas i Kg: H: Concus.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    159,
+    632,
+    267
+   ],
+   "text": "18: dubl: fenst",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    237,
+    583,
+    313
+   ],
+   "text": "7: enkta do",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    283,
+    627,
+    399
+   ],
+   "text": "Bokhål: Lars",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    351,
+    629,
+    447
+   ],
+   "text": "Kellström",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    412,
+    621,
+    482
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    456,
+    625,
+    552
+   ],
+   "text": "drängen Jan",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    511,
+    599,
+    607
+   ],
+   "text": "Ericsson",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    572,
+    603,
+    695
+   ],
+   "text": "2 Gosar Pet:",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    635,
+    624,
+    709
+   ],
+   "text": "Petersson",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    686,
+    626,
+    783
+   ],
+   "text": "Chr: Ad: Forss",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    762,
+    646,
+    862
+   ],
+   "text": "3 pigor",
+   "conf": 0.895
+  }
+ ]
+}

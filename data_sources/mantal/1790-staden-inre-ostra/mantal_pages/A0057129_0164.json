@@ -1,0 +1,225 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  6,
+  12,
+  22,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Victualishandl.",
+    "head_name": "Er. Bodander",
+    "head_sex": null,
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "Bod Betjenten",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 11,
+   "answer": {
+    "head_title": "Directeuren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Breskrifs",
+      "count": 1,
+      "ages": [
+       35,
+       4
+      ]
+     },
+     {
+      "role": "Cont",
+      "name": "Hans Moberg",
+      "count": 1,
+      "ages": [
+       38,
+       6
+      ]
+     },
+     {
+      "role": "hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       15,
+       16
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 20,
+   "answer": {
+    "head_title": "Ext:",
+    "head_name": "Karin Skrif",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "wid",
+      "name": "Armens Pers",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "sinas",
+      "name": "Cassa och Orgams",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Församl",
+      "name": "med 50: Rs",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "lön",
+      "name": "Dan: Bayard",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "Contz",
+      "name": "betjende",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Gust",
+      "name": "Calvander",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "skrifs",
+      "name": "hos Arfvidson",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 28,
+   "answer": {
+    "head_title": "Bokbindare",
+    "head_name": "J: Schneidlers",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "omyndige",
+      "name": "Bann",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Hus",
+     "6: dubel fenst",
+     "1: en Z: do"
+    ],
+    "rent": "Rp: 59: a"
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 33,
+   "answer": {
+    "head_title": "Nipper Arbet:",
+    "head_name": "Mr Jon: Dillberg",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: silf: uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  12,
+  22,
+  29
+ ]
+}

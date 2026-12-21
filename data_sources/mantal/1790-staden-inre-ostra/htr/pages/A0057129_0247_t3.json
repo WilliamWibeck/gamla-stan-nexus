@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0247_t3.jpg",
+ "width": 974,
+ "height": 761,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    3,
+    658,
+    113
+   ],
+   "text": "fing No 1018.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    51,
+    80,
+    699,
+    236
+   ],
+   "text": "Hr 1024 Do Joh: Jerdin",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    180,
+    664,
+    285
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    248,
+    664,
+    372
+   ],
+   "text": "hos Hedberg No 1019",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    48,
+    306,
+    752,
+    470
+   ],
+   "text": "Hr 102 5 Do Ns Bergmäns",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    413,
+    656,
+    513
+   ],
+   "text": "1: So åhr",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    470,
+    667,
+    612
+   ],
+   "text": "hos Wifoss Wo 1020",
+   "conf": 0.862
+  }
+ ]
+}

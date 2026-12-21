@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0338_t3.jpg",
+ "width": 885,
+ "height": 1252,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    19,
+    620,
+    138
+   ],
+   "text": "Wedbär: hust.",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    107,
+    626,
+    191
+   ],
+   "text": "Woltegarn",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    161,
+    620,
+    255
+   ],
+   "text": "lefver ifmedmän",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    242,
+    615,
+    372
+   ],
+   "text": "Styrms Änkt",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    332,
+    533,
+    420
+   ],
+   "text": "Assr. Åsberg",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    387,
+    575,
+    500
+   ],
+   "text": "son, Jan Ir¬",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    489,
+    626,
+    614
+   ],
+   "text": "Bolontairen Sam¬",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    575,
+    591,
+    649
+   ],
+   "text": "Reinert",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    614,
+    582,
+    724
+   ],
+   "text": "är Jouvel. gesäll;",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    662,
+    624,
+    764
+   ],
+   "text": "Hust.",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    718,
+    604,
+    786
+   ],
+   "text": "1 do",
+   "conf": 0.906
+  }
+ ]
+}

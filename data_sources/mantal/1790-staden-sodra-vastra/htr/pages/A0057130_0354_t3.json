@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0354_t3.jpg",
+ "width": 808,
+ "height": 925,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    23,
+    650,
+    143
+   ],
+   "text": "Kramhandl",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    87,
+    656,
+    187
+   ],
+   "text": "Pet: Lundegren",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    137,
+    643,
+    233
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    196,
+    657,
+    280
+   ],
+   "text": "Hust.",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    242,
+    404,
+    359
+   ],
+   "text": "Bodgasten",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    257,
+    699,
+    345
+   ],
+   "text": "Er: Torget",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    248,
+    691,
+    361
+   ],
+   "text": "Bodgasten Er: Torger",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    312,
+    660,
+    431
+   ],
+   "text": "2 pigor",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    454,
+    691,
+    584
+   ],
+   "text": "53 Jungfrunna",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    547,
+    415,
+    622
+   ],
+   "text": "Agata",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    607,
+    397,
+    670
+   ],
+   "text": "Agnetus",
+   "conf": 0.742
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    568,
+    653,
+    717
+   ],
+   "text": "dyneten Fischer",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    649,
+    388,
+    737
+   ],
+   "text": "Gustr",
+   "conf": 0.642
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    695,
+    663,
+    817
+   ],
+   "text": "Jungfru An: Cath.",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    757,
+    662,
+    870
+   ],
+   "text": "Forssberg",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    827,
+    680,
+    915
+   ],
+   "text": "pigan",
+   "conf": 0.875
+  }
+ ]
+}

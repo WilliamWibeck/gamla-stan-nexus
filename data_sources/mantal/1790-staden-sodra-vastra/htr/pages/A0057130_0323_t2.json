@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0323_t2.jpg",
+ "width": 881,
+ "height": 889,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    37,
+    647,
+    139
+   ],
+   "text": "Com: Råds änke",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    107,
+    614,
+    218
+   ],
+   "text": "Frun H: af Fors¬",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    162,
+    581,
+    240
+   ],
+   "text": "selles",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    204,
+    638,
+    290
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    254,
+    631,
+    377
+   ],
+   "text": "Jungfru Gr: Caisa",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    313,
+    595,
+    405
+   ],
+   "text": "Bördan",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    367,
+    656,
+    475
+   ],
+   "text": "Förken Wattrang v.",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    441,
+    608,
+    518
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    476,
+    608,
+    594
+   ],
+   "text": "Madsen Gr: Sus:",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    550,
+    593,
+    662
+   ],
+   "text": "Stenfeldt",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    614,
+    626,
+    721
+   ],
+   "text": "Spigord",
+   "conf": 0.691
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    687,
+    607,
+    795
+   ],
+   "text": "2 Dreng: Abr:",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    749,
+    665,
+    831
+   ],
+   "text": "Sundberg",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    812,
+    671,
+    887
+   ],
+   "text": "And: Söderström",
+   "conf": 0.992
+  }
+ ]
+}

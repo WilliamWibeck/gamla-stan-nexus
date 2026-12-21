@@ -1,0 +1,264 @@
+{
+ "image": "A0057130_0212_t1.jpg",
+ "width": 1128,
+ "height": 1150,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1048,
+    166,
+    1126,
+    211
+   ],
+   "text": "vnder",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    384,
+    351,
+    633,
+    468
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    354,
+    636,
+    466
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    395,
+    633,
+    555
+   ],
+   "text": "Kopparslagaren",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    113,
+    407,
+    630,
+    570
+   ],
+   "text": "Ropparslagaren",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    941,
+    448,
+    1126,
+    589
+   ],
+   "text": "fost",
+   "conf": 0.58
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    62,
+    482,
+    152,
+    583
+   ],
+   "text": "751",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    149,
+    510,
+    626,
+    616
+   ],
+   "text": "Mr And: Roloff",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    510,
+    626,
+    621
+   ],
+   "text": "Mr And: Roloff",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    372,
+    581,
+    616,
+    690
+   ],
+   "text": "Hust.",
+   "conf": 0.782
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    581,
+    613,
+    693
+   ],
+   "text": "Hust.",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    323,
+    648,
+    626,
+    771
+   ],
+   "text": "2 dr S",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    663,
+    540,
+    763
+   ],
+   "text": "2 dr",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    159,
+    813,
+    633,
+    945
+   ],
+   "text": "Gros Handl.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    814,
+    637,
+    950
+   ],
+   "text": "Gros Handl.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    134,
+    897,
+    627,
+    1011
+   ],
+   "text": "Nyströms",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    903,
+    625,
+    1011
+   ],
+   "text": "Nyströms",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    284,
+    961,
+    518,
+    1057
+   ],
+   "text": "Hus.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    962,
+    517,
+    1066
+   ],
+   "text": "Hus.",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    147,
+    1023,
+    651,
+    1146
+   ],
+   "text": "nyttjar til egis behof",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    1023,
+    653,
+    1148
+   ],
+   "text": "nyttjar til egit behof",
+   "conf": 0.919
+  }
+ ]
+}

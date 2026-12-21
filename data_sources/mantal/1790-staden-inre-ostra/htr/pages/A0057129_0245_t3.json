@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0245_t3.jpg",
+ "width": 945,
+ "height": 917,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    101,
+    102,
+    175,
+    176
+   ],
+   "text": "1011.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    103,
+    664,
+    185
+   ],
+   "text": "Läderhandl. ank",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    156,
+    634,
+    271
+   ],
+   "text": "An: C: Lundvall",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    226,
+    645,
+    334
+   ],
+   "text": "dotterdotren",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    315,
+    637,
+    416
+   ],
+   "text": "pigan",
+   "conf": 0.965
+  }
+ ]
+}

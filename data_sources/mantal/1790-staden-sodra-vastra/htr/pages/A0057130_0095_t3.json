@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0095_t3.jpg",
+ "width": 904,
+ "height": 1280,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    20,
+    649,
+    156
+   ],
+   "text": "Krydskräm.",
+   "conf": 0.77
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    117,
+    657,
+    197
+   ],
+   "text": "And: Löstbom",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    175,
+    642,
+    255
+   ],
+   "text": "lärer vara skrifven",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    228,
+    642,
+    316
+   ],
+   "text": "i Cath: församling",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    278,
+    638,
+    388
+   ],
+   "text": "der han har boden.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    400,
+    646,
+    527
+   ],
+   "text": "Not: i Com: Coll¬",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    490,
+    648,
+    633
+   ],
+   "text": "Carl J: Rasch",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    648,
+    661,
+    801
+   ],
+   "text": "Afsked: Hofmäst",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    753,
+    656,
+    861
+   ],
+   "text": "Joh: Mörck",
+   "conf": 0.971
+  }
+ ]
+}

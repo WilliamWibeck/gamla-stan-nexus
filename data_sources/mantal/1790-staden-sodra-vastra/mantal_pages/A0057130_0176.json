@@ -1,0 +1,170 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  3,
+  12,
+  28,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Hållaren",
+    "head_name": "Nils Runström",
+    "head_sex": "m",
+    "head_age": 56,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jan Olsson",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Sophia Lisa",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 27,
+   "answer": {
+    "head_title": "Rslr Lagman och Adv.",
+    "head_name": "Th: Krook",
+    "head_sex": "m",
+    "head_age": 55,
+    "widow": false,
+    "people": [
+     {
+      "role": "faster dottren",
+      "name": "Jöran Österman",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": "Jöran Österman",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr v 189",
+     "1: gd uhr",
+     "1: gd uhr",
+     "1: do uhr",
+     "2 rum med sidan",
+     "Meubler.",
+     "1. Eqvipage Häst.",
+     "1: tjenst häst."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 33,
+   "answer": {
+    "head_title": "Besökaren",
+    "head_name": "Carlén",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "S: C: Franck",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: do uhr.",
+     "600 Expedit: Secret:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 38,
+   "answer": {
+    "head_title": "Packhuskarlen",
+    "head_name": "Söderström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Suhr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "tjenare",
+      "name": "Harak",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Kutß"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  12,
+  28,
+  34
+ ]
+}

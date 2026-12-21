@@ -1,0 +1,816 @@
+{
+ "image": "R0002231_0419.jpg",
+ "width": 3000,
+ "height": 2421,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    657,
+    93,
+    1049,
+    174
+   ],
+   "text": "Den 14 April",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    138,
+    1329,
+    250
+   ],
+   "text": "Hwilken berättelse nu för Crantz",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    223,
+    1302,
+    322
+   ],
+   "text": "uplästes och af honom til alla delar",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    288,
+    1344,
+    369
+   ],
+   "text": "erkändes, endast med den anmärk¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    342,
+    1326,
+    429
+   ],
+   "text": "ning, at han ej med wißhet kunde",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    397,
+    1333,
+    487
+   ],
+   "text": "minnas om det öfwerplagg, hwar¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    452,
+    1322,
+    556
+   ],
+   "text": "med Öfwerste Lieutenanten försedt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    504,
+    1320,
+    610
+   ],
+   "text": "sig wid borrtgåendet ifrån sina",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    572,
+    1334,
+    678
+   ],
+   "text": "rum Klockan half til Ellofwa Fre¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    627,
+    1322,
+    745
+   ],
+   "text": "dags aftonen, warit en Surtoat",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    707,
+    1331,
+    806
+   ],
+   "text": "eller Wargskins Påls; men wille",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    756,
+    1227,
+    870
+   ],
+   "text": "påminna sig, at det war Påls¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    822,
+    1321,
+    934
+   ],
+   "text": "Öfwerste Lieutenanten medgaf",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    893,
+    1329,
+    983
+   ],
+   "text": "riktigheten af detta witnesmål",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    950,
+    1312,
+    1058
+   ],
+   "text": "i alt öfrigit utom hwad angingo",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1018,
+    1327,
+    1108
+   ],
+   "text": "den omständighet, at han efter",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    1077,
+    1328,
+    1177
+   ],
+   "text": "samtalet med Baron Silfverhjelm",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1148,
+    1331,
+    1239
+   ],
+   "text": "skall synts muntrare än förut",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1214,
+    1331,
+    1318
+   ],
+   "text": "och yttrade sig Öfwerste Lieutenan¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1266,
+    1327,
+    1383
+   ],
+   "text": "ten, det han ej kunde begripa, hu¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1336,
+    1330,
+    1445
+   ],
+   "text": "rin Crantz kunde säga sådant el¬",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1398,
+    1336,
+    1505
+   ],
+   "text": "ler hwad anledning han dertil ha¬",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1470,
+    1311,
+    1561
+   ],
+   "text": "de; men Crantz förblef wid sin",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1536,
+    1335,
+    1645
+   ],
+   "text": "utsago, den han sålunda förkla¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1590,
+    1309,
+    1695
+   ],
+   "text": "rade at ÖfwersteLieutenanten ta¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1653,
+    1317,
+    1755
+   ],
+   "text": "lat mera råskt, med mera häf¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1727,
+    1291,
+    1830
+   ],
+   "text": "tighet och ifwer, som orden föllo.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1791,
+    1310,
+    1896
+   ],
+   "text": "Hwarjemte witnet uppå Öfwerste",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1857,
+    1307,
+    1971
+   ],
+   "text": "Lieutenantens erindran, tillade, at",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1926,
+    1307,
+    2025
+   ],
+   "text": "Öfwerste Lieutenanten, då han af",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1995,
+    1315,
+    2089
+   ],
+   "text": "Baron Silfverhjelm fick under¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    2054,
+    1325,
+    2150
+   ],
+   "text": "rättelse om hwad uppå masqueraden",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    2114,
+    1332,
+    2235
+   ],
+   "text": "sig tildragit, sagt at det wore en",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2058,
+    54,
+    2448,
+    138
+   ],
+   "text": "Den 14 April",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    114,
+    2726,
+    235
+   ],
+   "text": "faselig händelse, och yttrat sin för¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    200,
+    2717,
+    286
+   ],
+   "text": "undran at människor kunde finnas,",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    252,
+    2682,
+    339
+   ],
+   "text": "som woro så utan all känsla af",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    313,
+    2702,
+    417
+   ],
+   "text": "Religion och samwete. Til uplys¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    369,
+    2736,
+    474
+   ],
+   "text": "ning, huru den af Crantz i Kakel¬",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    428,
+    2708,
+    532
+   ],
+   "text": "ugnen sedde och omförmälte fall-vo¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    488,
+    2712,
+    584
+   ],
+   "text": "ska efter Papper tilkommit, för¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    549,
+    2713,
+    651
+   ],
+   "text": "mälte öfwerste Lieutenanten det han",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    611,
+    2713,
+    699
+   ],
+   "text": "wid berörde tilfälle upbränt Con¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    685,
+    2702,
+    779
+   ],
+   "text": "ceptet af det till Högstsalige Hans",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    743,
+    2711,
+    848
+   ],
+   "text": "Kongl: Maijt aftonen förut af",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    817,
+    2396,
+    922
+   ],
+   "text": "sande warnings bref.",
+   "conf": 0.935
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1839,
+    870,
+    2694,
+    977
+   ],
+   "text": "Uppå Actors fråga, swarade",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    925,
+    2699,
+    1038
+   ],
+   "text": "witnet, at ingen, utom Baron Silf¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1003,
+    2688,
+    1092
+   ],
+   "text": "verhjelm, berörde natt bultat på",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1058,
+    2681,
+    1160
+   ],
+   "text": "Öfwerste Lieutenantens dörr eller",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1126,
+    2699,
+    1242
+   ],
+   "text": "begärt slippa in til honom. Afträdde.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    1190,
+    2705,
+    1323
+   ],
+   "text": "2do Soldaten Smith, hwilken sedan",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1287,
+    2714,
+    1379
+   ],
+   "text": "han hört sig föreläsas den af honom",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1339,
+    2698,
+    1443
+   ],
+   "text": "inför ÖfwerStåthållare Embetet",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1398,
+    2711,
+    1487
+   ],
+   "text": "gjorde berättelse, utan förändring",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1445,
+    2649,
+    1544
+   ],
+   "text": "eller tilläggning erkände deß",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1509,
+    2672,
+    1602
+   ],
+   "text": "innehåll, nemligen: At han",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1564,
+    2690,
+    1649
+   ],
+   "text": "Klockan Tio om aftonen den 16.",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1624,
+    2694,
+    1721
+   ],
+   "text": "sistledne Martii kommit på post",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1679,
+    2743,
+    1778
+   ],
+   "text": "utan före det Hus wid Norrmalms",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1737,
+    2672,
+    1828
+   ],
+   "text": "torg, der Öfwerste Lieutenanten",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1805,
+    2689,
+    1885
+   ],
+   "text": "Liljehorn bodt, samt ifrån berörde",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1877,
+    2702,
+    1964
+   ],
+   "text": "tid ända til klockan Ellofwa bestån¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1929,
+    2689,
+    2034
+   ],
+   "text": "digt sedt Liljehorn gå uppå Torget",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1993,
+    2691,
+    2097
+   ],
+   "text": "fram och åter långs Opera Huset ne¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    2056,
+    2695,
+    2160
+   ],
+   "text": "der åt Slagtarhusbron. På til¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    2121,
+    2676,
+    2226
+   ],
+   "text": "frågan om han derunder mårkt",
+   "conf": 0.982
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0158_t2.jpg",
+ "width": 935,
+ "height": 1321,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    11,
+    618,
+    142
+   ],
+   "text": "Kortarbetaren",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    98,
+    609,
+    232
+   ],
+   "text": "Gabr: Snack",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    168,
+    601,
+    269
+   ],
+   "text": "Hust.",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    243,
+    592,
+    353
+   ],
+   "text": "hos Hedman N: 407.",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    385,
+    631,
+    517
+   ],
+   "text": "Sjötulls Besök",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    465,
+    597,
+    568
+   ],
+   "text": "Ol: Berggren",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    532,
+    613,
+    633
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    584,
+    621,
+    692
+   ],
+   "text": "Hust.",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    656,
+    590,
+    741
+   ],
+   "text": "1 dr",
+   "conf": 0.907
+  }
+ ]
+}

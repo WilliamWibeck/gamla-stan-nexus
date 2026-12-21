@@ -1,0 +1,264 @@
+{
+ "image": "A0057129_0384_t3.jpg",
+ "width": 840,
+ "height": 1216,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    4,
+    532,
+    82
+   ],
+   "text": "J: Nitzell",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    37,
+    584,
+    106
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    72,
+    623,
+    151
+   ],
+   "text": "Joach: Ternberg",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    118,
+    606,
+    205
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    153,
+    628,
+    270
+   ],
+   "text": "2: Jungfr: L: Trosanden",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    212,
+    623,
+    301
+   ],
+   "text": "Magd: Branting",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    263,
+    616,
+    368
+   ],
+   "text": "Rutskan Er. Rosen¬",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    315,
+    588,
+    381
+   ],
+   "text": "qvist",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    358,
+    592,
+    427
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    405,
+    622,
+    500
+   ],
+   "text": "2 Laquayn J: Lindgren",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    439,
+    611,
+    513
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.735
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    484,
+    578,
+    548
+   ],
+   "text": "Zetterberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    508,
+    618,
+    581
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    556,
+    628,
+    654
+   ],
+   "text": "thus och arbedräng",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    599,
+    628,
+    671
+   ],
+   "text": "Jan Byström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    636,
+    602,
+    703
+   ],
+   "text": "1: silfe uhr",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    672,
+    630,
+    752
+   ],
+   "text": "/: rum med siden Tape¬",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    711,
+    628,
+    799
+   ],
+   "text": "ter och sidan Meubl",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    760,
+    638,
+    838
+   ],
+   "text": "2: rum med sidan Mans",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    804,
+    634,
+    889
+   ],
+   "text": "5: pigor",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    860,
+    632,
+    987
+   ],
+   "text": "1: par Vagas hästar",
+   "conf": 0.916
+  }
+ ]
+}

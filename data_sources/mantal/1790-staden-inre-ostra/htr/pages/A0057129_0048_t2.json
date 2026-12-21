@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0048_t2.jpg",
+ "width": 939,
+ "height": 1142,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    8,
+    668,
+    148
+   ],
+   "text": "Handskmakt",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    108,
+    586,
+    184
+   ],
+   "text": "Åman",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    149,
+    662,
+    241
+   ],
+   "text": "hust:",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    195,
+    664,
+    325
+   ],
+   "text": "Son, Gesällen",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    278,
+    642,
+    363
+   ],
+   "text": "den Jac:",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    342,
+    662,
+    436
+   ],
+   "text": "2 dotr An: Cath¬",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    410,
+    559,
+    476
+   ],
+   "text": "Lov: Alb.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    447,
+    684,
+    591
+   ],
+   "text": "Gesäl: Gust: Lind",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    721,
+    664,
+    840
+   ],
+   "text": "Ord: Slotts Köks¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    802,
+    658,
+    890
+   ],
+   "text": "vacktmäst:",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    869,
+    683,
+    958
+   ],
+   "text": "And: Wennerberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    922,
+    648,
+    1024
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    994,
+    665,
+    1103
+   ],
+   "text": "Hust.",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    1052,
+    676,
+    1122
+   ],
+   "text": "1: Sr 1 dr",
+   "conf": 0.864
+  }
+ ]
+}

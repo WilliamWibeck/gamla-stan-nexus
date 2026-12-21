@@ -1,0 +1,612 @@
+{
+ "image": "R0002231_0309.jpg",
+ "width": 3000,
+ "height": 2396,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    651,
+    101,
+    977,
+    201
+   ],
+   "text": "Den 7 April.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    164,
+    1331,
+    292
+   ],
+   "text": "därtill ingafs, som äfwen blef med",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    250,
+    1350,
+    389
+   ],
+   "text": "en Ledamots Assessoren Lönnrots Sigill",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    337,
+    1325,
+    480
+   ],
+   "text": "försedd, hwarefter fogades anstalt, at",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    435,
+    1360,
+    571
+   ],
+   "text": "någon från ÖfwerStåthållare Ämbe¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    546,
+    1355,
+    668
+   ],
+   "text": "tets Cancellie skulle upkallas och tillsä¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    639,
+    1356,
+    770
+   ],
+   "text": "gas, at berörde skrin kommo tillsvi¬",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    735,
+    1331,
+    862
+   ],
+   "text": "dare i Öfwer Ståthållare Ämbetets",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    837,
+    1335,
+    970
+   ],
+   "text": "Cancellie at förwaras. Och inställte sig",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    936,
+    1345,
+    1054
+   ],
+   "text": "om någon stund, Secreteraren därstä¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1036,
+    1368,
+    1166
+   ],
+   "text": "des, Högacktad Isac Dellvik, då han om",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1139,
+    1349,
+    1268
+   ],
+   "text": "Kong. HofRättens föregående beslut",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1247,
+    1359,
+    1371
+   ],
+   "text": "underrättades, och tillsades at det för¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1362,
+    1363,
+    1476
+   ],
+   "text": "seglade skrinet och nyckelen, som äf¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1448,
+    1367,
+    1568
+   ],
+   "text": "men nu till honom öfwerlämna¬",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1557,
+    1400,
+    1680
+   ],
+   "text": "des, emottaga, med förständigande där¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1651,
+    1365,
+    1784
+   ],
+   "text": "jämte, at Herr ÖfwerStåthållaren",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1752,
+    1384,
+    1886
+   ],
+   "text": "skulle ärhålla Kong. HofRättens skrif¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1848,
+    1360,
+    1974
+   ],
+   "text": "welse och Resolution, huru med den¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    1953,
+    1353,
+    2071
+   ],
+   "text": "ne och Ankarströms annan egendom",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    2042,
+    1362,
+    2167
+   ],
+   "text": "kommo at förfaras, samt at Assesso¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    2141,
+    1326,
+    2254
+   ],
+   "text": "rerne Ziervogel, Lönnrot och Lindbom",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2042,
+    86,
+    2353,
+    185
+   ],
+   "text": "Den 7 April.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    179,
+    2732,
+    299
+   ],
+   "text": "wille i Öfwer Ståthållare Ämbetets Can¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    287,
+    2712,
+    406
+   ],
+   "text": "cellie sig infinna, då förseglingen åskri¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    376,
+    2726,
+    508
+   ],
+   "text": "net och nyckelen därtill kommo at öpnas",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    473,
+    2712,
+    596
+   ],
+   "text": "I anledning af Actors, Borgmästaren Fa¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    567,
+    2699,
+    684
+   ],
+   "text": "gerströms anmälan, det han nu wore",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    657,
+    2702,
+    776
+   ],
+   "text": "beredd afgifwa sitt sluteliga påstående",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    753,
+    2697,
+    856
+   ],
+   "text": "emot Capitainen Ankarsköm, blef An¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    832,
+    2707,
+    957
+   ],
+   "text": "Karström utaf markthafwande Befäl¬",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1839,
+    912,
+    2036,
+    983
+   ],
+   "text": "Officeraren",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1964,
+    916,
+    2721,
+    1038
+   ],
+   "text": "på tillsägelse inställd, då An¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    948,
+    1959,
+    1068
+   ],
+   "text": "hafwande",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1020,
+    2715,
+    1146
+   ],
+   "text": "Karström på tillfrågan ytterligare vid¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1097,
+    2714,
+    1232
+   ],
+   "text": "gick den af honom författade skrifteli¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1179,
+    2709,
+    1323
+   ],
+   "text": "ge bekännelse och försäkrade, det han",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1292,
+    2703,
+    1402
+   ],
+   "text": "med den upricktighet upgifwit och be¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1386,
+    2712,
+    1497
+   ],
+   "text": "känt sit brott, och hwad han om an¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1461,
+    2695,
+    1585
+   ],
+   "text": "dras delacktighet däruti hade sig be¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1562,
+    2676,
+    1672
+   ],
+   "text": "kant, at han ej det ringaste hade",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1652,
+    2673,
+    1774
+   ],
+   "text": "at tillägga; Hwarefter Actor upläste",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1737,
+    2701,
+    1861
+   ],
+   "text": "följande så lydande slutpåstående: Då",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1825,
+    2743,
+    1958
+   ],
+   "text": "Swenska Allmänheten äger Högsta rätt",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1921,
+    2733,
+    2046
+   ],
+   "text": "at fordra och med en billig otålighet",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    2004,
+    2710,
+    2138
+   ],
+   "text": "kan wänta at snart se händen och",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    2092,
+    2704,
+    2222
+   ],
+   "text": "straffet på det Konungamord, som",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    2196,
+    2720,
+    2298
+   ],
+   "text": "förordsakat en allmän sorg, och bestört¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1908,
+    2289,
+    1974,
+    2298
+   ],
+   "text": "",
+   "conf": 0.177
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2825,
+    108,
+    2861,
+    187
+   ],
+   "text": "3.",
+   "conf": 0.795
+  }
+ ]
+}

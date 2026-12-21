@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0239_t3.jpg",
+ "width": 884,
+ "height": 981,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    26,
+    674,
+    141
+   ],
+   "text": "Vacktmäst",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    105,
+    694,
+    194
+   ],
+   "text": "Joh: Algren",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    158,
+    660,
+    255
+   ],
+   "text": "1: silfuhr",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    211,
+    662,
+    318
+   ],
+   "text": "gust.",
+   "conf": 0.688
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    278,
+    709,
+    373
+   ],
+   "text": "son",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    436,
+    349,
+    673,
+    425
+   ],
+   "text": "pigall",
+   "conf": 0.925
+  }
+ ]
+}

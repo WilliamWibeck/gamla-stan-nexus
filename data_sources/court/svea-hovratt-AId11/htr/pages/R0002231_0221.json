@@ -1,0 +1,672 @@
+{
+ "image": "R0002231_0221.jpg",
+ "width": 3000,
+ "height": 2413,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    562,
+    64,
+    993,
+    165
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    154,
+    1361,
+    259
+   ],
+   "text": "nen borde i det ögnablicket gje¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    252,
+    1377,
+    356
+   ],
+   "text": "nast samla sig kring et enda ögna",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    315,
+    1365,
+    437
+   ],
+   "text": "märke, jag menar Hans Kongl.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    406,
+    1376,
+    523
+   ],
+   "text": "Höghet Kronskrintsen.- All annan",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    490,
+    1372,
+    604
+   ],
+   "text": "widlöftig plan genom flere Perso¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    564,
+    1358,
+    676
+   ],
+   "text": "ners medarbetande, trodde jag",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    643,
+    1370,
+    760
+   ],
+   "text": "altid wara äfwentyrlig. Det",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    716,
+    1369,
+    825
+   ],
+   "text": "war i deße öfwerläggningar",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    802,
+    1359,
+    921
+   ],
+   "text": "som jag en eftermiddag klåc¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    887,
+    1371,
+    998
+   ],
+   "text": "kan sex med Ankarström genom",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    966,
+    1379,
+    1059
+   ],
+   "text": "wandrade hela Haga tract, hwar¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1034,
+    1325,
+    1149
+   ],
+   "text": "wid wi hade tillfälle, at ut¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1114,
+    1372,
+    1230
+   ],
+   "text": "ifrån genom fenstret bese Ko¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1191,
+    1373,
+    1304
+   ],
+   "text": "nungens rum och äfwen Hans",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1274,
+    1373,
+    1381
+   ],
+   "text": "Maijt sjelf. Detta förelopp in¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1350,
+    1248,
+    1442
+   ],
+   "text": "nan Riksdagens början.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    1430,
+    1378,
+    1538
+   ],
+   "text": "Under tiden infant sig Gref",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1504,
+    1355,
+    1615
+   ],
+   "text": "we Ribbing i Stockholm och up¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1588,
+    1396,
+    1689
+   ],
+   "text": "sökte i mig en 20 års gammal",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1653,
+    1359,
+    1773
+   ],
+   "text": "bekantskap, samt instälte sig",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1740,
+    1360,
+    1851
+   ],
+   "text": "på min invitation vid Hufvud",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1815,
+    1369,
+    1933
+   ],
+   "text": "stad där jag wistats nu i 2 år.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    1899,
+    1377,
+    2033
+   ],
+   "text": "Såsom Officer wid Kong. Lif¬",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1984,
+    1354,
+    2095
+   ],
+   "text": "Gardiet har han förmodeligen",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    2073,
+    1373,
+    2181
+   ],
+   "text": "långt förr än jag warit be¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    2138,
+    1349,
+    2239
+   ],
+   "text": "kant med Ankarström, men",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1941,
+    49,
+    2447,
+    144
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    136,
+    2747,
+    241
+   ],
+   "text": "jag will påminna mig, at denna",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    199,
+    2708,
+    315
+   ],
+   "text": "bekantskapen förnyades nu i",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    284,
+    2755,
+    396
+   ],
+   "text": "mitt sällskap. Det dröjde ej län¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    383,
+    2735,
+    485
+   ],
+   "text": "ge förr än emellan Grefve Rib¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    459,
+    2719,
+    570
+   ],
+   "text": "bing, Ankarström och mig en full¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    547,
+    2746,
+    656
+   ],
+   "text": "komlig förtrolighet stadfäste sig;",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    624,
+    2762,
+    724
+   ],
+   "text": "Och wi kommo deruti öfwerens,",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    699,
+    2738,
+    808
+   ],
+   "text": "at allmänna ställningen borde",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    787,
+    2753,
+    888
+   ],
+   "text": "ändras a quil prix, que ce fut, ja,",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    860,
+    2746,
+    967
+   ],
+   "text": "om äfwen et Lif derwid skulle sa¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    940,
+    2709,
+    1040
+   ],
+   "text": "crifieras; dock kände hwarken",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1023,
+    2747,
+    1135
+   ],
+   "text": "Ribbing eller jag hos oß den fana",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1696,
+    1099,
+    2714,
+    1211
+   ],
+   "text": "tiska ifwer, som fordrades för",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    1177,
+    2717,
+    1287
+   ],
+   "text": "at fullsträcka sjelfva mord gjär¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1268,
+    2718,
+    1377
+   ],
+   "text": "ningen, det vi ock båda tillsto¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    1349,
+    2712,
+    1463
+   ],
+   "text": "do inför wår olyckeliga för¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1421,
+    2720,
+    1532
+   ],
+   "text": "trogna Ankarström. Denne å¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1508,
+    2702,
+    1623
+   ],
+   "text": "ter hade ingen betänkelighet,",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1590,
+    2771,
+    1704
+   ],
+   "text": "endast sin hustrus och sine barns",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    1669,
+    2698,
+    1777
+   ],
+   "text": "öde.- Frågan blef om wärk¬",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1751,
+    2717,
+    1855
+   ],
+   "text": "ställigheten. Därwid före¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    1827,
+    2712,
+    1948
+   ],
+   "text": "kom Spectadet såsom et läg¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    1906,
+    2746,
+    2024
+   ],
+   "text": "ligt tillfälle i öfwerwägande.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1696,
+    1997,
+    2745,
+    2116
+   ],
+   "text": "Wid denna tiden upfördes Ope¬",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    2082,
+    2735,
+    2195
+   ],
+   "text": "ran Orphé, till hwars åskådan¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    2167,
+    2708,
+    2277
+   ],
+   "text": "dande jag inviterades af Fri¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2865,
+    124,
+    2932,
+    196
+   ],
+   "text": "42",
+   "conf": 0.956
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0350_t1.jpg",
+ "width": 929,
+ "height": 1016,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    413,
+    668,
+    509
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    474,
+    656,
+    587
+   ],
+   "text": "Soldat Hust:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    557,
+    650,
+    646
+   ],
+   "text": "St: Rundqvist",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    615,
+    558,
+    708
+   ],
+   "text": "man i sålt.",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    466,
+    633,
+    659,
+    756
+   ],
+   "text": "2 Sr 2",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    756,
+    661,
+    883
+   ],
+   "text": "Besök: änkl",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    838,
+    655,
+    969
+   ],
+   "text": "Mo Joha Holm",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    904,
+    610,
+    978
+   ],
+   "text": "1de",
+   "conf": 0.918
+  }
+ ]
+}

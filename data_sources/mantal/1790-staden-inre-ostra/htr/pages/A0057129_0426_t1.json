@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0426_t1.jpg",
+ "width": 946,
+ "height": 1057,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    642,
+    168,
+    731,
+    261
+   ],
+   "text": "Ober.",
+   "conf": 0.63
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    239,
+    676,
+    350
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    323,
+    871,
+    544
+   ],
+   "text": "Bryggaren Loren 2 W:",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    581,
+    469,
+    854,
+    605
+   ],
+   "text": "Wästra",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    560,
+    934,
+    726
+   ],
+   "text": "Winskänken Carl Mego",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    665,
+    932,
+    839
+   ],
+   "text": "Lars Asträmaren Reuhl",
+   "conf": 0.739
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    798,
+    846,
+    949
+   ],
+   "text": "Mussmästaren Olofs",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    922,
+    806,
+    1055
+   ],
+   "text": "Spanmålshandlaren",
+   "conf": 0.992
+  }
+ ]
+}

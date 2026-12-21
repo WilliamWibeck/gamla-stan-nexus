@@ -1,0 +1,48 @@
+{
+ "image": "A0057130_0281_t3.jpg",
+ "width": 929,
+ "height": 724,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    0,
+    710,
+    72
+   ],
+   "text": "Carl Fr: Wickenberg",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    46,
+    711,
+    183
+   ],
+   "text": "Apber Gust: Dalberg",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    112,
+    702,
+    206
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  }
+ ]
+}

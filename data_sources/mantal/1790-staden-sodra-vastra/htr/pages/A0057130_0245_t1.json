@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0245_t1.jpg",
+ "width": 905,
+ "height": 1023,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    365,
+    664,
+    461
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    427,
+    654,
+    569
+   ],
+   "text": "Fröken Lena",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    526,
+    634,
+    622
+   ],
+   "text": "Wendla Preutz",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    608,
+    639,
+    721
+   ],
+   "text": "års: hyra",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    688,
+    616,
+    802
+   ],
+   "text": "Rßr 83:16",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    750,
+    650,
+    874
+   ],
+   "text": "9. dubl: Jan st.",
+   "conf": 0.78
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    833,
+    640,
+    974
+   ],
+   "text": "Jungfru Br.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    908,
+    627,
+    1002
+   ],
+   "text": "Heroth",
+   "conf": 0.991
+  }
+ ]
+}

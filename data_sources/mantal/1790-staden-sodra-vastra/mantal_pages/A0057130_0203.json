@@ -1,0 +1,233 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  6,
+  10,
+  17,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 5,
+   "answer": {
+    "head_title": "Joh: Norström",
+    "head_name": "Joh: Norström",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "T",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "son",
+      "name": "N:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Hust."
+    ],
+    "rent": "293."
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 9,
+   "answer": {
+    "head_title": "Windragaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "Sv: Linman",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27,
+       3,
+       3,
+       25
+      ]
+     },
+     {
+      "role": "r",
+      "name": null,
+      "count": 28,
+      "ages": [
+       6,
+       2,
+       3,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 do",
+     "1"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 16,
+   "answer": {
+    "head_title": "Windragn",
+    "head_name": "Änkan",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Pet: Nordqvist",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Lena Lundstedt",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Strumpväf.n",
+     "BruksPatron"
+    ],
+    "rent": "N: 494."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 21,
+   "answer": {
+    "head_title": "Mstr",
+    "head_name": "J: Wegelins",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "tjus.",
+     "årl. hyra",
+     "188: 42: 8.",
+     "33. dubl: fenst."
+    ],
+    "rent": "188: 42: 8."
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 34,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "Georg Wegelin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "St: Lisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Apsal: Joh: Pet:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Wiberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Joh: Gabr. Holm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "2 Gosa sjuds"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  6,
+  10,
+  17,
+  23
+ ]
+}

@@ -1,0 +1,756 @@
+{
+ "image": "R0002232_0067.jpg",
+ "width": 3000,
+ "height": 2397,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    616,
+    162,
+    1056,
+    229
+   ],
+   "text": "Den 18. April",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    200,
+    1363,
+    314
+   ],
+   "text": "sedan et sådant renskrifwit",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    256,
+    1413,
+    370
+   ],
+   "text": "exemplair blifwit af Ankarströms",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    342,
+    1366,
+    446
+   ],
+   "text": "egenhändigt underteknadt, det",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    405,
+    1391,
+    508
+   ],
+   "text": "samma ej mindre än conceptet",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    466,
+    1389,
+    565
+   ],
+   "text": "och förrberörde til Kongl: Hof¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    513,
+    1358,
+    615
+   ],
+   "text": "Rätten stälde skrift, kom¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    575,
+    1303,
+    683
+   ],
+   "text": "mer at til Kongl. Majt i",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    643,
+    1372,
+    749
+   ],
+   "text": "underdånighet upsändas.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    721,
+    1291,
+    828
+   ],
+   "text": "Actor Borgmästaren",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    785,
+    1329,
+    896
+   ],
+   "text": "Fagerström androg, at som",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    837,
+    1356,
+    951
+   ],
+   "text": "Secreteraren von Engeström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    931,
+    1362,
+    1032
+   ],
+   "text": "wid förhöret den 12. i denne",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    981,
+    1354,
+    1084
+   ],
+   "text": "månad icke allenast upgif¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    1055,
+    1360,
+    1170
+   ],
+   "text": "wit, som skulle det samtal",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    1120,
+    1361,
+    1232
+   ],
+   "text": "han haft med Thure Hensson",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    1184,
+    1348,
+    1298
+   ],
+   "text": "för detta Baronen Bjelke,",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    1249,
+    1309,
+    1364
+   ],
+   "text": "förelupit hos Secreterarens",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    1312,
+    1382,
+    1408
+   ],
+   "text": "Broder Herr BergsRådet",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    1376,
+    1382,
+    1471
+   ],
+   "text": "von Engeström eftermidda¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    1439,
+    1333,
+    1544
+   ],
+   "text": "gen Söndagen den 18 nästl",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    1516,
+    1382,
+    1613
+   ],
+   "text": "martii, utan ock, enär frå¬",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    1579,
+    1367,
+    1682
+   ],
+   "text": "ga blifwit wäkt, om The¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    1651,
+    1267,
+    1739
+   ],
+   "text": "re Hensson den daga",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    1702,
+    1355,
+    1787
+   ],
+   "text": "wärkeligen warit ute",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    1769,
+    1363,
+    1862
+   ],
+   "text": "förklarat sig kunna så¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    1829,
+    1326,
+    1927
+   ],
+   "text": "dant igenom Banco Com¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    1899,
+    1330,
+    1996
+   ],
+   "text": "missarien Wälborne Pehr",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    1960,
+    1388,
+    2060
+   ],
+   "text": "Georg Wennerstiernas hörande",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    2016,
+    1321,
+    2121
+   ],
+   "text": "i bewis leda; Så woro, til",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    2083,
+    1377,
+    2187
+   ],
+   "text": "uplysning huru härmed rät¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1167,
+    2157,
+    1346,
+    2232
+   ],
+   "text": "teligen",
+   "conf": 0.933
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1913,
+    126,
+    2344,
+    214
+   ],
+   "text": "Den 18 April",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    172,
+    2664,
+    302
+   ],
+   "text": "teligen sig förhöllo och hwad",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    268,
+    2687,
+    393
+   ],
+   "text": "enskilt samtal emellan Secre¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    347,
+    2638,
+    466
+   ],
+   "text": "teraren von Engeström och",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    420,
+    2672,
+    515
+   ],
+   "text": "Thure Stensson wid berörde",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    491,
+    2678,
+    622
+   ],
+   "text": "tilfälle förelupit, Borgmä¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    573,
+    2684,
+    677
+   ],
+   "text": "staren föranlåten anhål¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    646,
+    2674,
+    756
+   ],
+   "text": "la, at bemälte Banco Com¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    715,
+    2672,
+    821
+   ],
+   "text": "missarie, som Borgmästa¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    784,
+    2669,
+    900
+   ],
+   "text": "ren i sådant afseende två",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    860,
+    2664,
+    961
+   ],
+   "text": "til upkalla, kunde så¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    926,
+    2589,
+    1030
+   ],
+   "text": "som wittne warda",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1697,
+    990,
+    2670,
+    1102
+   ],
+   "text": "hörd; äfwensom i öfrigt,",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    1062,
+    2636,
+    1179
+   ],
+   "text": "angående Secreteraren",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    1129,
+    2682,
+    1234
+   ],
+   "text": "von Engeströms wistan",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1697,
+    1196,
+    2688,
+    1294
+   ],
+   "text": "de den natt, då ifråga wa¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    1252,
+    2660,
+    1370
+   ],
+   "text": "rande illgjerning föröf¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1702,
+    1335,
+    2690,
+    1436
+   ],
+   "text": "wades, samt om med nå¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1701,
+    1403,
+    2643,
+    1510
+   ],
+   "text": "gen eller hwilka af de",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1702,
+    1467,
+    2621,
+    1558
+   ],
+   "text": "brottslige, Secreteraren",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1711,
+    1519,
+    2660,
+    1628
+   ],
+   "text": "kunde hafwa umgåts,",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1708,
+    1593,
+    2670,
+    1704
+   ],
+   "text": "Borgmästaren åbero",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1711,
+    1649,
+    2663,
+    1756
+   ],
+   "text": "pade til wittnen Secrete¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1713,
+    1717,
+    2597,
+    1812
+   ],
+   "text": "rarens Betjent Johan",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1715,
+    1773,
+    2680,
+    1883
+   ],
+   "text": "Gustaf Lindbom och Executions",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1721,
+    1828,
+    2692,
+    1942
+   ],
+   "text": "Betjenten Lindstams Hustru",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1719,
+    1904,
+    2673,
+    2011
+   ],
+   "text": "Anna Lisa Falk, hwilka äf¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1718,
+    1970,
+    2634,
+    2065
+   ],
+   "text": "wen anmältes wara på",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1709,
+    2038,
+    2415,
+    2132
+   ],
+   "text": "kallelse tilstädes.",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1810,
+    2115,
+    2616,
+    2191
+   ],
+   "text": "I anledning häraf blef",
+   "conf": 0.999
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0073_t1.jpg",
+ "width": 843,
+ "height": 1083,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    345,
+    592,
+    485
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    79,
+    449,
+    559,
+    579
+   ],
+   "text": "Jungfru",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    118,
+    529,
+    566,
+    625
+   ],
+   "text": "A.a Kruus",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    13,
+    539,
+    103,
+    626
+   ],
+   "text": "257",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    587,
+    564,
+    684
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    659,
+    562,
+    768
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    776,
+    611,
+    911
+   ],
+   "text": "Gros Handle",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    34,
+    869,
+    607,
+    984
+   ],
+   "text": "258 S Wm Leijon",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    30,
+    882,
+    121,
+    976
+   ],
+   "text": "258.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    933,
+    583,
+    1036
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.821
+  }
+ ]
+}

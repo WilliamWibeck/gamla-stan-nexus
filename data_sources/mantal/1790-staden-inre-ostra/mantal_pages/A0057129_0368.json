@@ -1,0 +1,201 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  15,
+  23,
+  28,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Guldsmedsgaf",
+    "head_name": "Carl Joh: Oxelgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "Sahtbetter",
+      "name": null,
+      "count": 7,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "H: Kyrberg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "håller krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 22,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "J: M: Korth",
+    "head_sex": "m",
+    "head_age": 63,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lotta",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Cath: Thålsten",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "8. dubl fenstl",
+     "3 en kl do"
+    ],
+    "rent": "An 45: 42: 8."
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Wacktmäst.",
+    "head_name": "Nils Grubb",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Gustl",
+      "count": 1,
+      "ages": [
+       44
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 31,
+   "answer": {
+    "head_title": "Sergeantihust",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Sta Palmström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "1/4"
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 34,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Susarma",
+      "count": 1,
+      "ages": [
+       57
+      ]
+     },
+     {
+      "role": "adolf",
+      "name": "Adolph",
+      "count": 1,
+      "ages": [
+       59
+      ]
+     },
+     {
+      "role": "1472",
+      "name": null,
+      "count": 1,
+      "ages": [
+       59,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  15,
+  23,
+  28,
+  32
+ ]
+}

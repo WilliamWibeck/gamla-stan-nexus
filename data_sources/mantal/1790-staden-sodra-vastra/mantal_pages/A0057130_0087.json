@@ -1,0 +1,207 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  3,
+  8,
+  12,
+  21,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Chr: Malmberg",
+    "head_name": "Chr: Malmberg",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Assessoren",
+    "head_name": "Johan Ludv: von Ehrenheim",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 20,
+   "answer": {
+    "head_title": "Stämpelmäst.",
+    "head_name": "Ankefrun Ulr. Woxell",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Elis: Högström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: g. uhr",
+     "1: rum med sidan",
+     "menbar.",
+     "Corpvandie Skepp"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 22,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl A: Grevesmuhl",
+    "head_sex": "m",
+    "head_age": 45,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Anna Maria Hallberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Johan Fredrik Hallberg",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Maria Elisabeth Hallberg",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "Menbler",
+     "fenst"
+    ],
+    "rent": "120 riksdaler"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Martij",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Madre Catha",
+      "count": 5,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Mr Barck",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  12,
+  21,
+  23
+ ]
+}

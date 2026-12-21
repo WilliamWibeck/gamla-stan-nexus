@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0238_t1.jpg",
+ "width": 948,
+ "height": 1109,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    445,
+    421,
+    691,
+    514
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    486,
+    691,
+    613
+   ],
+   "text": "Wacktmäst:",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    576,
+    641,
+    679
+   ],
+   "text": "Änkan Eva",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    644,
+    670,
+    750
+   ],
+   "text": "Ungren",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    728,
+    502,
+    824
+   ],
+   "text": "Laqueijen",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    768,
+    684,
+    885
+   ],
+   "text": "Hagannen Carl",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    847,
+    675,
+    925
+   ],
+   "text": "Renvall",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    905,
+    671,
+    1012
+   ],
+   "text": "hos Hertig Fr: Ad.",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    962,
+    679,
+    1073
+   ],
+   "text": "Hust:",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    450,
+    1022,
+    637,
+    1107
+   ],
+   "text": "1 dr",
+   "conf": 0.956
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  7,
+  13,
+  16,
+  20,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Bokhålln",
+     "i 2 v"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "Bn",
+    "head_name": "Hessler",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "Jungfru",
+      "name": "Mr Lena",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Dyk",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sn uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 12,
+   "answer": {
+    "head_title": "Groshandln",
+    "head_name": "J: J:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "systren",
+      "name": "Hendrica",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Luhr.",
+     "gulduse."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "Kjörsnär",
+    "head_name": "St: Lorentsson",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Gust",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Cont:n skrif",
+    "head_name": "Assist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Mo Soph",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Axel Hornberg",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Lisa",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "gös",
+      "name": "Jac: Eberhardt",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "ProtoNotarien",
+    "head_name": "Call. C: J:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Muller",
+      "count": 1,
+      "ages": [
+       2,
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Madren Gr: Soph",
+      "count": 10,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Eva Ma Preijers",
+      "count": 1,
+      "ages": [
+       25,
+       4,
+       16
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Lov:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  13,
+  16,
+  20,
+  26,
+  30
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0248_t2.jpg",
+ "width": 903,
+ "height": 989,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    27,
+    669,
+    145
+   ],
+   "text": "Slotts Stenhugg:",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    120,
+    639,
+    226
+   ],
+   "text": "Lars Hjortsberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    190,
+    637,
+    315
+   ],
+   "text": "Hust. eger 83 1/3",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    248,
+    647,
+    350
+   ],
+   "text": "R.e penninen vid Oper¬",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    315,
+    657,
+    418
+   ],
+   "text": "den Lars, Actur",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    372,
+    641,
+    456
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    428,
+    644,
+    514
+   ],
+   "text": "son Magr",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    478,
+    643,
+    571
+   ],
+   "text": "dotter Hedvig",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    528,
+    615,
+    609
+   ],
+   "text": "vid Operan¬",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    597,
+    675,
+    710
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    755,
+    657,
+    902
+   ],
+   "text": "900 Besökare",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    844,
+    641,
+    974
+   ],
+   "text": "Hust: Johan",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    912,
+    703,
+    982
+   ],
+   "text": "Korckelm",
+   "conf": 0.865
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  2,
+  9,
+  14
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Afskad. Sergeanten",
+    "head_name": "Mengel",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Fru Berg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 13,
+   "answer": {
+    "head_title": "Hof Stall",
+    "head_name": "Joh: Tege",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 23,
+   "answer": {
+    "head_title": "Professoren",
+    "head_name": "C: Pasdo",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Pag:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Hedv:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Krongl:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Wester",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  14
+ ]
+}

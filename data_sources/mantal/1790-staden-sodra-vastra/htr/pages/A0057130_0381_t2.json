@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0381_t2.jpg",
+ "width": 854,
+ "height": 1069,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    20,
+    604,
+    181
+   ],
+   "text": "Stadens Hus¬",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    101,
+    313,
+    619,
+    447
+   ],
+   "text": "Qvart: Wulcanus",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    417,
+    535,
+    502
+   ],
+   "text": "N: 847. til 851.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    478,
+    612,
+    597
+   ],
+   "text": "Kungl: Maijts och",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    554,
+    578,
+    658
+   ],
+   "text": "Kronans Hus",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    684,
+    600,
+    803
+   ],
+   "text": "62 BergsRådet",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    764,
+    618,
+    887
+   ],
+   "text": "G: von Engström",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    835,
+    609,
+    930
+   ],
+   "text": "njuter lön som",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    884,
+    605,
+    966
+   ],
+   "text": "Directeur vid Labor:",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    941,
+    615,
+    1024
+   ],
+   "text": "Chynn och som mynt",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    1001,
+    409,
+    1067
+   ],
+   "text": "Wärdier.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    1007,
+    623,
+    1067
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.91
+  }
+ ]
+}

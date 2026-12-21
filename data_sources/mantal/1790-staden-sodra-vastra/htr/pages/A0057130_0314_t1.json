@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0314_t1.jpg",
+ "width": 885,
+ "height": 1197,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    354,
+    648,
+    448
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    423,
+    645,
+    527
+   ],
+   "text": "Afsked: Sergeanten",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    494,
+    630,
+    591
+   ],
+   "text": "C: M: Mengel",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    552,
+    626,
+    629
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    606,
+    636,
+    704
+   ],
+   "text": "Hust.",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    664,
+    634,
+    774
+   ],
+   "text": "2 dr kr",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    733,
+    625,
+    817
+   ],
+   "text": "dotter",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    800,
+    638,
+    894
+   ],
+   "text": "2 pegor",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    871,
+    637,
+    987
+   ],
+   "text": "tjenstgosne Gust:",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    947,
+    642,
+    1071
+   ],
+   "text": "håller Billand",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    1023,
+    624,
+    1112
+   ],
+   "text": "på Fru Bengtes",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    1083,
+    490,
+    1165
+   ],
+   "text": "priviln.",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    1144,
+    321,
+    1165
+   ],
+   "text": "",
+   "conf": 0.178
+  }
+ ]
+}

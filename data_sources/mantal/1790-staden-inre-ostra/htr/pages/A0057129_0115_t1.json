@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0115_t1.jpg",
+ "width": 887,
+ "height": 902,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    96,
+    627,
+    200
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    180,
+    632,
+    317
+   ],
+   "text": "Hofmundskjänk",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    55,
+    268,
+    132,
+    365
+   ],
+   "text": "425",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    268,
+    644,
+    366
+   ],
+   "text": "Christ: Ehrengren",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    331,
+    592,
+    457
+   ],
+   "text": "på Hertig Fr. Bal¬",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    378,
+    613,
+    488
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    452,
+    616,
+    563
+   ],
+   "text": "Hust.",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    615,
+    624,
+    729
+   ],
+   "text": "Kramhandl",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    60,
+    706,
+    150,
+    809
+   ],
+   "text": "426.",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    695,
+    651,
+    831
+   ],
+   "text": "Carl Gust: Ihrmarck.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    760,
+    611,
+    865
+   ],
+   "text": "1: siltl uhr.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    830,
+    627,
+    900
+   ],
+   "text": "Hust.",
+   "conf": 0.899
+  }
+ ]
+}

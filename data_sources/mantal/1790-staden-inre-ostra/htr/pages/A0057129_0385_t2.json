@@ -1,0 +1,240 @@
+{
+ "image": "A0057129_0385_t2.jpg",
+ "width": 932,
+ "height": 1302,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    3,
+    646,
+    23
+   ],
+   "text": "Stockholms",
+   "conf": 0.701
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    3,
+    661,
+    108
+   ],
+   "text": "årl: hyra Rs: 50.",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    59,
+    647,
+    183
+   ],
+   "text": "för att vägas hus",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    135,
+    533,
+    219
+   ],
+   "text": "och ställ.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    166,
+    641,
+    282
+   ],
+   "text": "Cont: bet: Joh:",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    249,
+    619,
+    347
+   ],
+   "text": "Wm Stroth",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    303,
+    650,
+    391
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    371,
+    653,
+    460
+   ],
+   "text": "Reimers",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    424,
+    631,
+    507
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    486,
+    644,
+    601
+   ],
+   "text": "Jungfru Hedv:",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    547,
+    649,
+    660
+   ],
+   "text": "Magd: Holst",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    616,
+    651,
+    720
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    734,
+    571,
+    834
+   ],
+   "text": "N: 958 til 963.",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    800,
+    663,
+    934
+   ],
+   "text": "Prim: Kämnär¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    890,
+    657,
+    993
+   ],
+   "text": "Særenstens hus",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    966,
+    652,
+    1067
+   ],
+   "text": "årlig hyra",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    1010,
+    650,
+    1123
+   ],
+   "text": "för des andel",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1081,
+    635,
+    1176
+   ],
+   "text": "Rsdr 47: 37. 4.",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    1129,
+    667,
+    1247
+   ],
+   "text": "18: enkla fenstl",
+   "conf": 0.91
+  }
+ ]
+}

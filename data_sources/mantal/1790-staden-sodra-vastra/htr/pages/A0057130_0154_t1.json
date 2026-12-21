@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0154_t1.jpg",
+ "width": 1024,
+ "height": 1285,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    367,
+    649,
+    468
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    431,
+    638,
+    543
+   ],
+   "text": "Secreteraren vid",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    514,
+    633,
+    650
+   ],
+   "text": "Poster? Samt",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    583,
+    598,
+    684
+   ],
+   "text": "Enander",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    654,
+    608,
+    740
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    721,
+    599,
+    784
+   ],
+   "text": "kom",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    757,
+    614,
+    832
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    814,
+    621,
+    907
+   ],
+   "text": "1: Sr 2 do",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    884,
+    621,
+    996
+   ],
+   "text": "Dreng. Pet:",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    963,
+    620,
+    1065
+   ],
+   "text": "Sundberg",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    1042,
+    627,
+    1151
+   ],
+   "text": "2 pigor",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    1118,
+    640,
+    1245
+   ],
+   "text": "2: rum med sedan",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1200,
+    557,
+    1281
+   ],
+   "text": "Menblin.",
+   "conf": 0.827
+  }
+ ]
+}

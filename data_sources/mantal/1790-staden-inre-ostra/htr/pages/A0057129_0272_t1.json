@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0272_t1.jpg",
+ "width": 948,
+ "height": 1312,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    240,
+    647,
+    324
+   ],
+   "text": "Stadens",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    307,
+    666,
+    417
+   ],
+   "text": "Östra Del",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    476,
+    694,
+    584
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    579,
+    691,
+    725
+   ],
+   "text": "Qvart: Acteon",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    690,
+    644,
+    779
+   ],
+   "text": "N: 709: til 713.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    754,
+    682,
+    876
+   ],
+   "text": "Kyrkoherden",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    837,
+    675,
+    946
+   ],
+   "text": "Nensons arfs",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    905,
+    670,
+    1025
+   ],
+   "text": "och HrosHandln",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    969,
+    670,
+    1083
+   ],
+   "text": "Sjöbergs hus.",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    1045,
+    631,
+    1138
+   ],
+   "text": "årl: Hyra",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    1107,
+    665,
+    1217
+   ],
+   "text": "RDr 236:5:1.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    1172,
+    690,
+    1284
+   ],
+   "text": "35: dulel: fenst",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    1261,
+    444,
+    1302
+   ],
+   "text": "Stockholms",
+   "conf": 0.682
+  }
+ ]
+}

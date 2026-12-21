@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0117_t3.jpg",
+ "width": 883,
+ "height": 631,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    1,
+    621,
+    81
+   ],
+   "text": "2 dalr An: Magd",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    47,
+    568,
+    120
+   ],
+   "text": "Ihr: Ma",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    92,
+    595,
+    214
+   ],
+   "text": "upbs skrifn Pet:",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    152,
+    626,
+    229
+   ],
+   "text": "Thoman",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    205,
+    581,
+    294
+   ],
+   "text": "1: siltl uhr.",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    239,
+    611,
+    368
+   ],
+   "text": "dreng: A: Eklund",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    310,
+    624,
+    387
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    367,
+    590,
+    459
+   ],
+   "text": "4 pigor",
+   "conf": 0.984
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0133_t1.jpg",
+ "width": 908,
+ "height": 1099,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    362,
+    675,
+    468
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    423,
+    656,
+    543
+   ],
+   "text": "Caffe Rökaren",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    500,
+    640,
+    604
+   ],
+   "text": "wid Hofwet,",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    565,
+    648,
+    644
+   ],
+   "text": "Ol: Lundin",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    624,
+    607,
+    696
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    661,
+    668,
+    743
+   ],
+   "text": "Hust.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    716,
+    627,
+    789
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    767,
+    676,
+    847
+   ],
+   "text": "pigan",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    864,
+    645,
+    1005
+   ],
+   "text": "Kyrkoherde",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    956,
+    648,
+    1049
+   ],
+   "text": "änkefrun An¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    1015,
+    638,
+    1096
+   ],
+   "text": "Cath: Stenbeck",
+   "conf": 0.996
+  }
+ ]
+}

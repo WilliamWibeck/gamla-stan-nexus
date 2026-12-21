@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0075_t2.jpg",
+ "width": 814,
+ "height": 877,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    19,
+    599,
+    133
+   ],
+   "text": "Schattell mak",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    86,
+    566,
+    193
+   ],
+   "text": "Hultstén",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    149,
+    577,
+    269
+   ],
+   "text": "Hust.",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    214,
+    548,
+    307
+   ],
+   "text": "son",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    271,
+    598,
+    410
+   ],
+   "text": "3: Apehäl: Ol: Pet:",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    357,
+    492,
+    440
+   ],
+   "text": "Brose",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    396,
+    600,
+    498
+   ],
+   "text": "Do Wahlström",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    461,
+    589,
+    559
+   ],
+   "text": "Chr: Mangel",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    519,
+    602,
+    609
+   ],
+   "text": "1: sutl uhr",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    589,
+    603,
+    727
+   ],
+   "text": "2 Gosar Samt",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    647,
+    600,
+    732
+   ],
+   "text": "Rehn",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    701,
+    605,
+    810
+   ],
+   "text": "Lars Jansson",
+   "conf": 0.994
+  }
+ ]
+}

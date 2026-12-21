@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0352_t3.jpg",
+ "width": 914,
+ "height": 979,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    1,
+    664,
+    88
+   ],
+   "text": "stohlar och gardiner.",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    41,
+    638,
+    143
+   ],
+   "text": "1: do med sidan",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    106,
+    558,
+    208
+   ],
+   "text": "gärdenin¬",
+   "conf": 0.754
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    256,
+    683,
+    434
+   ],
+   "text": "45 Hof Tapetsenren",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    368,
+    671,
+    493
+   ],
+   "text": "Dan: Stanström",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    436,
+    664,
+    508
+   ],
+   "text": "1. Sr uhr.",
+   "conf": 0.93
+  }
+ ]
+}

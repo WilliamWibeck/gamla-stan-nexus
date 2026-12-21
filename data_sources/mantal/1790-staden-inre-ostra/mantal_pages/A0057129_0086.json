@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  6,
+  12,
+  18,
+  22,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Skofle Joh: And:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Heidman",
+      "count": 1,
+      "ages": [
+       32,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 10,
+   "answer": {
+    "head_title": "Uhrmak",
+    "head_name": "Israel Dahlström",
+    "head_sex": "m",
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": "196"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "Bagare",
+    "head_name": "Änk Wahlbergs arfs hus.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "4: dubl: fem tl:",
+     "2 enkla do"
+    ],
+    "rent": "Rp: 80:"
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Notarien vid",
+    "head_name": "No Leonh: Algren",
+    "head_sex": null,
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "sist.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Hushål. Skrädd",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Gesäll",
+      "name": "Br. H: Holm",
+      "count": 1,
+      "ages": [
+       33,
+       4
+      ]
+     },
+     {
+      "role": "Änkan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Lundrichs Änke",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lov: Chri¬stie¬rnin",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  5,
+  12,
+  18,
+  22,
+  26
+ ]
+}

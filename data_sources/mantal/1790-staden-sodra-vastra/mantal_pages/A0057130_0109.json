@@ -1,0 +1,135 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  2,
+  7,
+  15
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Secreteraren",
+    "head_name": "Pehr Hallqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Hallengren",
+      "count": 1,
+      "ages": [
+       25,
+       4,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1 gr uhr",
+     "1 dr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 13,
+   "answer": {
+    "head_title": "Kramhandlare",
+    "head_name": "St: M: Kiellberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       36
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: rum med sidan",
+     "menblin."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 26,
+   "answer": {
+    "head_title": "Stads Fäldtschären",
+    "head_name": "Chr: Wm Stutzer",
+    "head_sex": null,
+    "head_age": 60,
+    "widow": false,
+    "people": [
+     {
+      "role": "dottren",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Carl Wm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Hustjul: Rosma",
+      "count": 1,
+      "ages": [
+       1,
+       29,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Cath: Lindman",
+      "count": 1,
+      "ages": [
+       29,
+       38
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: do uhr.",
+     "12 dubl: fenstl.",
+     "årl Hyra RDr — 50"
+    ],
+    "rent": "RDr — 50"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  15
+ ]
+}

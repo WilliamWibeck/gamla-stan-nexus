@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0275_t1.jpg",
+ "width": 889,
+ "height": 1091,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    360,
+    648,
+    442
+   ],
+   "text": "Transport",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    420,
+    632,
+    546
+   ],
+   "text": "Gs Sold: Joh: Fal¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    492,
+    597,
+    602
+   ],
+   "text": "forss",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    613,
+    630,
+    737
+   ],
+   "text": "Afsk: Bränwin",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    689,
+    585,
+    779
+   ],
+   "text": "Er: Loberg",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    747,
+    629,
+    843
+   ],
+   "text": "Hust:",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    858,
+    636,
+    991
+   ],
+   "text": "Hof Stalldreng",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    939,
+    631,
+    1027
+   ],
+   "text": "Pet: Sjöholm",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    1000,
+    571,
+    1089
+   ],
+   "text": "på Kronottal.",
+   "conf": 0.808
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0030_t2.jpg",
+ "width": 954,
+ "height": 1056,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    21,
+    680,
+    149
+   ],
+   "text": "Kjörsnären",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    119,
+    691,
+    223
+   ],
+   "text": "Joh: C: Wolfram",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    198,
+    657,
+    317
+   ],
+   "text": "Gesäl: Gabr:",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    256,
+    670,
+    338
+   ],
+   "text": "Lind",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    339,
+    668,
+    430
+   ],
+   "text": "pigan",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    444,
+    685,
+    567
+   ],
+   "text": "Skrädd: And:",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    541,
+    681,
+    634
+   ],
+   "text": "Hjerpe",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    606,
+    683,
+    706
+   ],
+   "text": "Hust.",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    659,
+    676,
+    767
+   ],
+   "text": "dotr: Clara Lisa",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    734,
+    658,
+    820
+   ],
+   "text": "do Lena Hn",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    808,
+    667,
+    899
+   ],
+   "text": "wärkgesäl doch:",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    862,
+    664,
+    950
+   ],
+   "text": "Lindberg",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    925,
+    675,
+    1022
+   ],
+   "text": "Gossen Carl Goss¬",
+   "conf": 0.879
+  }
+ ]
+}

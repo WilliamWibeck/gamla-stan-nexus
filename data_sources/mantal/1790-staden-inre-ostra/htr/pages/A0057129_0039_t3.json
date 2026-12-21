@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0039_t3.jpg",
+ "width": 878,
+ "height": 739,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    47,
+    585,
+    111
+   ],
+   "text": "N: 243.",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    80,
+    667,
+    214
+   ],
+   "text": "Skrädd Sund¬",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    173,
+    619,
+    274
+   ],
+   "text": "mans hus.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    230,
+    654,
+    344
+   ],
+   "text": "årl: hyra R: 116: 32",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    318,
+    648,
+    406
+   ],
+   "text": "12 dubl: fenstl:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    377,
+    603,
+    452
+   ],
+   "text": "9: en kl: do",
+   "conf": 0.946
+  }
+ ]
+}

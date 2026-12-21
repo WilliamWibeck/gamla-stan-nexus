@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0188_t3.jpg",
+ "width": 940,
+ "height": 928,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    16,
+    676,
+    134
+   ],
+   "text": "Sprutlag.",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    91,
+    670,
+    212
+   ],
+   "text": "Joh: Sälberg",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    253,
+    675,
+    393
+   ],
+   "text": "Skomak: gess",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    358,
+    563,
+    446
+   ],
+   "text": "änk: Lisa",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    430,
+    669,
+    538
+   ],
+   "text": "Westerberg",
+   "conf": 0.987
+  }
+ ]
+}

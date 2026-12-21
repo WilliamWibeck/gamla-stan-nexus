@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0083_t2.jpg",
+ "width": 882,
+ "height": 889,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    17,
+    643,
+    166
+   ],
+   "text": "Guldsmeden",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    107,
+    637,
+    228
+   ],
+   "text": "Isac Apelqvist",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    173,
+    633,
+    280
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    253,
+    640,
+    368
+   ],
+   "text": "Hust.",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    320,
+    623,
+    459
+   ],
+   "text": "2: Ajnsäl: And:",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    405,
+    642,
+    487
+   ],
+   "text": "Beckman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    455,
+    609,
+    556
+   ],
+   "text": "Sim: Böök",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    534,
+    622,
+    679
+   ],
+   "text": "2 Gosar Joh:",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    607,
+    600,
+    682
+   ],
+   "text": "Moberg.",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    657,
+    646,
+    771
+   ],
+   "text": "And: Ytterberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    722,
+    637,
+    841
+   ],
+   "text": "pigan",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    770,
+    360,
+    878
+   ],
+   "text": "3.",
+   "conf": 0.48
+  }
+ ]
+}

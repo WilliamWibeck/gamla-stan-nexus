@@ -1,0 +1,756 @@
+{
+ "image": "R0002231_0328.jpg",
+ "width": 3000,
+ "height": 2379,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    647,
+    58,
+    1021,
+    165
+   ],
+   "text": "Den 12 April",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    155,
+    1311,
+    260
+   ],
+   "text": "Med Friherre Thure Bjilke i",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    241,
+    1351,
+    336
+   ],
+   "text": "lifstiden var jag föga bekant, in¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    310,
+    1345,
+    400
+   ],
+   "text": "nan han återkom ifrån Riks¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    368,
+    1352,
+    466
+   ],
+   "text": "dagen i Gefle En gång hörde",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    432,
+    1327,
+    527
+   ],
+   "text": "jag honom omtala, huru stor",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    501,
+    1368,
+    591
+   ],
+   "text": "wådan blefvo för Fadernes lan¬",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    564,
+    1265,
+    663
+   ],
+   "text": "det och friheten, i fall wår",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    628,
+    1337,
+    734
+   ],
+   "text": "kron Prins skulle bli förmält",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    698,
+    1346,
+    812
+   ],
+   "text": "med en Prinsessa ifrån Kyß¬",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    774,
+    1313,
+    854
+   ],
+   "text": "land, där et enewalda utan",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    838,
+    1370,
+    949
+   ],
+   "text": "Lag, eller ren Despotifme, styrde",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    903,
+    1323,
+    989
+   ],
+   "text": "alt. Detta borde man i tid",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    978,
+    1351,
+    1065
+   ],
+   "text": "besinna och söka bot innan",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1038,
+    1345,
+    1147
+   ],
+   "text": "det blefwo för samt. Jag swa¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1106,
+    1365,
+    1197
+   ],
+   "text": "rade honom, at det wäl kunde",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1171,
+    1295,
+    1267
+   ],
+   "text": "blifwa bättre, och at många",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1237,
+    1375,
+    1345
+   ],
+   "text": "händelser kunde inträffa, innan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1305,
+    1368,
+    1400
+   ],
+   "text": "keon Prinsen blefwo förmält; han",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1380,
+    1351,
+    1468
+   ],
+   "text": "kunde så snart få en Prinses¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1446,
+    1275,
+    1536
+   ],
+   "text": "sa från annat håll, då den",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1509,
+    1353,
+    1598
+   ],
+   "text": "fruktan woro onödig; Och dermed",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1578,
+    1364,
+    1685
+   ],
+   "text": "afbröt jag det talat, just at und¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1639,
+    1322,
+    1750
+   ],
+   "text": "wika öfwerläggning om äfwen¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1716,
+    1337,
+    1805
+   ],
+   "text": "tyrliga förslag: Efter den olyck¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1774,
+    1372,
+    1876
+   ],
+   "text": "liga Fredagen råkade jag honom",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1840,
+    1344,
+    1938
+   ],
+   "text": "en gång, då han sade sig wara",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1902,
+    1348,
+    1985
+   ],
+   "text": "willrådig, huru han skulle förkla¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1966,
+    1355,
+    2068
+   ],
+   "text": "ra ett bref, han berörde fredag",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    2024,
+    1294,
+    2118
+   ],
+   "text": "skrifvit til sin måg Capitainen",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1046,
+    2106,
+    1300,
+    2195
+   ],
+   "text": "Baum",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    127,
+    872,
+    294,
+    973
+   ],
+   "text": "fryckes om",
+   "conf": 0.93
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1940,
+    61,
+    2320,
+    174
+   ],
+   "text": "Den 12 April",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1614,
+    178,
+    2637,
+    265
+   ],
+   "text": "Baningarten och hwilket ofelbart",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1614,
+    247,
+    2635,
+    352
+   ],
+   "text": "blifwit öpnadt. Deruti hade han",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1614,
+    321,
+    2624,
+    413
+   ],
+   "text": "berättat, at han måst upskjuta",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    385,
+    2642,
+    482
+   ],
+   "text": "sin utlofwade hemresa, emedan",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    458,
+    2643,
+    545
+   ],
+   "text": "han blifwit buden på Spansk Kor¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1613,
+    514,
+    2632,
+    611
+   ],
+   "text": "ta. Om Capitainen wille känna",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1621,
+    589,
+    2654,
+    698
+   ],
+   "text": "oset af Calaset, kunde han frände¬",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1613,
+    653,
+    2659,
+    764
+   ],
+   "text": "les resa hit in. Ehvad förklaring",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1620,
+    727,
+    2640,
+    827
+   ],
+   "text": "han kunde påfinna, war honom",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    798,
+    2637,
+    890
+   ],
+   "text": "måst om hjertat, at Capitainen",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1631,
+    857,
+    2617,
+    944
+   ],
+   "text": "icke måtte yttra ett annat be¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    938,
+    2651,
+    1033
+   ],
+   "text": "grepp om brefvet, om han blefvo",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1626,
+    995,
+    2651,
+    1095
+   ],
+   "text": "hörd. Detta sökte jag at blanda",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    1063,
+    2632,
+    1183
+   ],
+   "text": "bort med skämt, men han yt¬",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1620,
+    1136,
+    2648,
+    1240
+   ],
+   "text": "trade sig något mißlynt, at det",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1621,
+    1213,
+    2621,
+    1319
+   ],
+   "text": "woro lätt för mig at så prata,",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1626,
+    1298,
+    2639,
+    1396
+   ],
+   "text": "emedan jag woro uti okunnig¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    1359,
+    2647,
+    1452
+   ],
+   "text": "het om säkerne; han deremot",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1624,
+    1421,
+    2649,
+    1529
+   ],
+   "text": "kände hela tilställningen med",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1620,
+    1490,
+    2647,
+    1580
+   ],
+   "text": "Konunga-Mordet, den han ville",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1613,
+    1563,
+    2656,
+    1664
+   ],
+   "text": "berätta mig til uplysning i fram",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    1623,
+    2616,
+    1740
+   ],
+   "text": "tida Historien. Wäl kände jag,",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    1700,
+    2591,
+    1791
+   ],
+   "text": "at Baron Bjelkes berättelser i",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    1770,
+    2622,
+    1867
+   ],
+   "text": "almänhet icke woro så aldeles",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    1837,
+    2637,
+    1935
+   ],
+   "text": "rigtiga, men i alla fall vardt",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    1898,
+    2622,
+    2004
+   ],
+   "text": "jag rådd för at emottaga den",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1621,
+    1965,
+    2624,
+    2055
+   ],
+   "text": "underrättelse, han erböd ning",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    2037,
+    2622,
+    2144
+   ],
+   "text": "och jag wägrade rent af at höra",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2371,
+    2132,
+    2582,
+    2190
+   ],
+   "text": "något",
+   "conf": 0.995
+  }
+ ]
+}

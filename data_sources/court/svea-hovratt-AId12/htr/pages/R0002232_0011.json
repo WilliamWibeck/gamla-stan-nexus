@@ -1,0 +1,612 @@
+{
+ "image": "R0002232_0011.jpg",
+ "width": 3000,
+ "height": 2436,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    633,
+    88,
+    1048,
+    187
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    137,
+    1397,
+    281
+   ],
+   "text": "HäradsHöfdingen Nordell anförtrodde",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    227,
+    1392,
+    343
+   ],
+   "text": "domsaga nu förestår, aflefvere¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    306,
+    754,
+    393
+   ],
+   "text": "ras. Afträdde.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    380,
+    1369,
+    511
+   ],
+   "text": "I anledning af Jacob Johan Ankar¬",
+   "conf": 1.0
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    464,
+    1376,
+    580
+   ],
+   "text": "ströms föremiddagen gjorde an¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    543,
+    1360,
+    650
+   ],
+   "text": "hållan, at, med Kyrkoherden",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    615,
+    1346,
+    741
+   ],
+   "text": "Ärewördige och Höglärde Doctor",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    698,
+    1360,
+    820
+   ],
+   "text": "Joel Jacob Petrejus, få i fängelse",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    779,
+    1368,
+    894
+   ],
+   "text": "rummet wara ensam, utan",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    866,
+    1379,
+    950
+   ],
+   "text": "wakts närwaro, å de stunder",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    934,
+    1369,
+    1036
+   ],
+   "text": "då Doctoren och Kyrkoherden",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1009,
+    1369,
+    1112
+   ],
+   "text": "hos Ankarström sig infunno, lät",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1091,
+    1360,
+    1207
+   ],
+   "text": "Kongl: HofRätten förekalla",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1160,
+    1305,
+    1284
+   ],
+   "text": "Kyrkoherden Doctor Petrejus,",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1247,
+    1350,
+    1357
+   ],
+   "text": "hvilken anmältes wara",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1316,
+    1345,
+    1447
+   ],
+   "text": "tilstädes och underrättades",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1390,
+    1338,
+    1523
+   ],
+   "text": "om Ankarströms i ofwanbe¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1486,
+    1385,
+    1598
+   ],
+   "text": "rörde måtto gjorde begäran",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1570,
+    1338,
+    1687
+   ],
+   "text": "då Doctoren och Kyrkoherden",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1664,
+    1344,
+    1792
+   ],
+   "text": "förklarade, det han wid",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1749,
+    1330,
+    1862
+   ],
+   "text": "et hos Ankarström nu gjordt",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1837,
+    1333,
+    1954
+   ],
+   "text": "besök funnit honom mycket",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1917,
+    1374,
+    2047
+   ],
+   "text": "rörd och bevekt, så at Doctoren",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    2010,
+    1338,
+    2157
+   ],
+   "text": "fått anledning at fägna",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    2113,
+    1288,
+    2225
+   ],
+   "text": "sig öfwer den upriktiga",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1990,
+    131,
+    2397,
+    229
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    202,
+    2752,
+    330
+   ],
+   "text": "ånger och botfärdighet Ankar¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    279,
+    2715,
+    424
+   ],
+   "text": "ström synts wisa; men för",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    367,
+    2769,
+    504
+   ],
+   "text": "at än närmare kunna pröf¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    449,
+    2708,
+    572
+   ],
+   "text": "wa och lära känna Ankar¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    529,
+    2726,
+    648
+   ],
+   "text": "ströms själa tilstånd önskade",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    607,
+    2720,
+    717
+   ],
+   "text": "Doctoren och Kyrkoherden at",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    690,
+    2726,
+    830
+   ],
+   "text": "Kongl. HofRätten biföllo An¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    774,
+    2684,
+    904
+   ],
+   "text": "Karströms anhållan, hälst",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    872,
+    2724,
+    1001
+   ],
+   "text": "Doctoren ansåg hinder wid",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    944,
+    2712,
+    1086
+   ],
+   "text": "Ankarströms beredelse kunna",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1043,
+    2714,
+    1186
+   ],
+   "text": "deraf upkomma at flere",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1127,
+    2719,
+    1258
+   ],
+   "text": "personer, hwilka hos An¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1214,
+    2691,
+    1354
+   ],
+   "text": "Karström wanligen hålla",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1319,
+    2675,
+    1444
+   ],
+   "text": "wagt, äro tilstädes wid",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1386,
+    2683,
+    1530
+   ],
+   "text": "en sådan förrättning",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1480,
+    2711,
+    1608
+   ],
+   "text": "där enslighet och stillhet så",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1567,
+    2690,
+    1710
+   ],
+   "text": "wäl för Ankarström, som för",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1662,
+    2706,
+    1782
+   ],
+   "text": "Läraren wore både nödig",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1734,
+    2732,
+    1872
+   ],
+   "text": "och gagnande. Doctoren trodde",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1824,
+    2740,
+    1957
+   ],
+   "text": "sig ock kunna försäkra at An¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1892,
+    2690,
+    2049
+   ],
+   "text": "karström i enrum med Doctoren",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1994,
+    2674,
+    2121
+   ],
+   "text": "ej skulle försöka at sig sjelf skada",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    2080,
+    2677,
+    2181
+   ],
+   "text": "eller Doctoren någon wåld¬",
+   "conf": 0.997
+  }
+ ]
+}

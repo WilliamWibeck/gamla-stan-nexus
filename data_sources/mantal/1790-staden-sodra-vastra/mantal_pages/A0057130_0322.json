@@ -1,0 +1,235 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  5,
+  11,
+  15,
+  19,
+  25,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 10,
+   "answer": {
+    "head_title": "Gros Handl.",
+    "head_name": "Björckman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       26
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       20,
+       20
+      ]
+     },
+     {
+      "role": "rum",
+      "name": "medsiden",
+      "count": 1,
+      "ages": [
+       20,
+       20,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Meubler"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 14,
+   "answer": {
+    "head_title": "Copisten i Just.",
+    "head_name": "Rev: Sv: Björck",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd usan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 18,
+   "answer": {
+    "head_title": "Cancellisten i",
+    "head_name": "Am: Coll: Axel",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "Sr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "ehr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 24,
+   "answer": {
+    "head_title": "Supenargeuren",
+    "head_name": "P: Schenling",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Hans Thorin",
+      "count": 1,
+      "ages": [
+       5,
+       59,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 29,
+   "answer": {
+    "head_title": "Do G: Palm",
+    "head_name": "Do G: Palm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Joh: Holm",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "gren",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 38,
+   "answer": {
+    "head_title": "Arméns Pensions",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "18: dubl: fenstl",
+     "do",
+     "2 enkl do",
+     "do",
+     "4 mindre do"
+    ],
+    "rent": "Rs: 322."
+   }
+  }
+ ],
+ "heads": [
+  5,
+  11,
+  15,
+  19,
+  25,
+  30
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0081_t3.jpg",
+ "width": 827,
+ "height": 1225,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    13,
+    648,
+    129
+   ],
+   "text": "Skrädd: Änkl",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    96,
+    635,
+    195
+   ],
+   "text": "Ulr. L: Jern¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    163,
+    609,
+    254
+   ],
+   "text": "marks hus.",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    211,
+    640,
+    310
+   ],
+   "text": "årlig Hyrin rD: 86",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    286,
+    631,
+    373
+   ],
+   "text": "5: dubl: fenstl:",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    344,
+    558,
+    459
+   ],
+   "text": "6 enk. do",
+   "conf": 0.771
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    458,
+    529,
+    538
+   ],
+   "text": "N: 186 & 187.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    500,
+    644,
+    632
+   ],
+   "text": "SjömansHust.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    595,
+    613,
+    706
+   ],
+   "text": "Lov: Svartz",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    675,
+    640,
+    806
+   ],
+   "text": "tjenstf. Lena",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    758,
+    453,
+    828
+   ],
+   "text": "Nils dr",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    774,
+    500,
+    850
+   ],
+   "text": "man til Sjöß¬",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    819,
+    581,
+    913
+   ],
+   "text": "Attest No 888.",
+   "conf": 0.763
+  }
+ ]
+}

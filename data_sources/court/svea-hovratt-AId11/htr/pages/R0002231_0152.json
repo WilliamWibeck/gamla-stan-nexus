@@ -1,0 +1,696 @@
+{
+ "image": "R0002231_0152.jpg",
+ "width": 3000,
+ "height": 2406,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    560,
+    67,
+    1007,
+    199
+   ],
+   "text": "Den 26. Martii.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    184,
+    1362,
+    295
+   ],
+   "text": "sparre förledne Lördag den 24 i den¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    253,
+    1335,
+    349
+   ],
+   "text": "ne månad Klockan 3/4 til 9. om af¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    315,
+    1346,
+    427
+   ],
+   "text": "tonen hit upskickat et ifrån Anckar¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    386,
+    1343,
+    496
+   ],
+   "text": "ströms hemwist afhämtadt och med",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    446,
+    1366,
+    574
+   ],
+   "text": "Herr Lagmannens samt Linner¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    532,
+    1347,
+    641
+   ],
+   "text": "hielmske wapnet försegladt; jern¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    637,
+    594,
+    782,
+    652
+   ],
+   "text": "Skrin",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    809,
+    612,
+    1313,
+    699
+   ],
+   "text": "det Secreteraren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    613,
+    1313,
+    726
+   ],
+   "text": "beslagit Chritull, det Secreteraren",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    614,
+    554,
+    727
+   ],
+   "text": "beslagit,",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    691,
+    1347,
+    800
+   ],
+   "text": "låtit uti sitt Contoir tils widare",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    773,
+    615,
+    891
+   ],
+   "text": "insätta.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    842,
+    1337,
+    983
+   ],
+   "text": "I anledning af Protocollet för",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    932,
+    1343,
+    1038
+   ],
+   "text": "den 24. i denne månad, lät Kongl.",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1010,
+    1310,
+    1135
+   ],
+   "text": "HofRätten häruppå Kong. Hof¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1084,
+    1312,
+    1216
+   ],
+   "text": "Predikanten och Kyrkoherden",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1172,
+    1331,
+    1311
+   ],
+   "text": "Lehnberg förekomma, samt med",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1268,
+    1343,
+    1378
+   ],
+   "text": "hand å bok den wanlige vitt¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1353,
+    1338,
+    1473
+   ],
+   "text": "nes Eden aflägga; hwarefter",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1432,
+    1335,
+    1547
+   ],
+   "text": "Kong. HofPredikanten upläste",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1511,
+    1322,
+    1631
+   ],
+   "text": "sit wittnesmål skrifteligen",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1596,
+    1305,
+    1722
+   ],
+   "text": "författadt, ord ifrån ord så",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1692,
+    651,
+    1798
+   ],
+   "text": "lydande:",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1746,
+    1356,
+    1871
+   ],
+   "text": "Den 22. innewarande Martii klockan",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1849,
+    1302,
+    1952
+   ],
+   "text": "emellan 9. och 10. förmiddagen blef",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1929,
+    1319,
+    2030
+   ],
+   "text": "jag, genom en man, som sade sig",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1981,
+    1316,
+    2081
+   ],
+   "text": "wara Betjent wid Rådhus Rätten",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    2068,
+    1314,
+    2175
+   ],
+   "text": "här i Staden, anmodad at besöka",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1115,
+    2181,
+    1259,
+    2279
+   ],
+   "text": "Fri¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1936,
+    109,
+    2458,
+    241
+   ],
+   "text": "Den 26. Martii.",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    194,
+    2700,
+    321
+   ],
+   "text": "Friherre Thura Bjelke, för at med",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    297,
+    2707,
+    401
+   ],
+   "text": "dela honom Herrans hel: nattvard.",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    365,
+    2687,
+    459
+   ],
+   "text": "Den utskickade berättade, det Baro¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    431,
+    2648,
+    530
+   ],
+   "text": "nen wore illa sjuk och önskat jag",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    505,
+    2705,
+    596
+   ],
+   "text": "wille snart komma. Jag lofwade",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    570,
+    2671,
+    675
+   ],
+   "text": "gjöra det; sedan jag af budet fått",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    633,
+    2679,
+    737
+   ],
+   "text": "weta hwar Baronen bodde.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    709,
+    2690,
+    820
+   ],
+   "text": "Klockan emellan 11. och 12. samma",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    775,
+    2646,
+    892
+   ],
+   "text": "förmiddag instälte jag mig uti",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    855,
+    2670,
+    966
+   ],
+   "text": "Friherre Bjelkes rum, där jag",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    948,
+    2660,
+    1044
+   ],
+   "text": "fann honom liggande på sängen,",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1009,
+    2674,
+    1116
+   ],
+   "text": "sjuk, men efter utseende, med",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1083,
+    2676,
+    1186
+   ],
+   "text": "drägeliga plågor. Uppå",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1154,
+    2669,
+    1255
+   ],
+   "text": "wanliga frågor, dem jag i början",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1223,
+    2644,
+    1340
+   ],
+   "text": "framstälde, hwaruti sjukdomen",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1300,
+    2640,
+    1406
+   ],
+   "text": "bestod, huru länge den warat",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1372,
+    2666,
+    1484
+   ],
+   "text": "och hwilken Läkare nyttjades,",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1447,
+    2641,
+    1558
+   ],
+   "text": "swarade Baronen, at det war",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1519,
+    2624,
+    1621
+   ],
+   "text": "Inflammation, at han warit",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1601,
+    2647,
+    1710
+   ],
+   "text": "sjuk 2 á 3. dagar, at han welat",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1686,
+    2614,
+    1787
+   ],
+   "text": "wara sin egen Medicus, och",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1753,
+    2626,
+    1868
+   ],
+   "text": "tagit in Cremor Partari med",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1842,
+    2664,
+    1962
+   ],
+   "text": "watten. Då jag, wid detta",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1920,
+    2639,
+    2044
+   ],
+   "text": "sista uttryck, anmärkte, at det",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    2009,
+    2695,
+    2126
+   ],
+   "text": "tycktes wara at nog legert handte¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    2096,
+    2585,
+    2182
+   ],
+   "text": "ra en inflammation, och at",
+   "conf": 0.998
+  }
+ ]
+}

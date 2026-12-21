@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0434_t3.jpg",
+ "width": 1023,
+ "height": 704,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    25,
+    1021,
+    130
+   ],
+   "text": "Parmmätaren Gröns",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    89,
+    1021,
+    185
+   ],
+   "text": "Stenbodar vid Soll",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    144,
+    1021,
+    277
+   ],
+   "text": "Grosshandlaren Nent",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    284,
+    1021,
+    421
+   ],
+   "text": "Hattmakaren Jonas Sun",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    432,
+    1016,
+    570
+   ],
+   "text": "Repstagaren Wahle",
+   "conf": 0.942
+  }
+ ]
+}

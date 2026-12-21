@@ -1,0 +1,840 @@
+{
+ "image": "R0002231_0412.jpg",
+ "width": 3000,
+ "height": 2414,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    633,
+    80,
+    1007,
+    190
+   ],
+   "text": "Den 14 April",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    155,
+    1318,
+    254
+   ],
+   "text": "sig någre wänner den aftonen,",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    223,
+    1327,
+    325
+   ],
+   "text": "til dess de skulle råkas; At Nordell",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1008,
+    286,
+    1325,
+    347
+   ],
+   "text": "General Majoren",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    296,
+    1227,
+    403
+   ],
+   "text": "blifwit något brydd öfwer hwad",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1236,
+    320,
+    1349,
+    382
+   ],
+   "text": "Pech¬",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    366,
+    1338,
+    470
+   ],
+   "text": "lin sagt, honom, gått sin wäg och",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    430,
+    1338,
+    530
+   ],
+   "text": "med halfbrutna ord lofwat ut¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    495,
+    1346,
+    601
+   ],
+   "text": "rätta Comissionen: At Nordell, se¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    567,
+    1341,
+    651
+   ],
+   "text": "dan han kom ut, blifwit will rå¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    627,
+    1351,
+    738
+   ],
+   "text": "dig och besinnat sig på det ansvar",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    689,
+    1352,
+    808
+   ],
+   "text": "som kunde följa, om han befatta¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    765,
+    1326,
+    899
+   ],
+   "text": "de sig med så twetydiga affairer.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    445,
+    838,
+    1349,
+    970
+   ],
+   "text": "I anledning häraf fråga¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    904,
+    1349,
+    1025
+   ],
+   "text": "de Actor: Om ej Herr General Ma¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    985,
+    1344,
+    1076
+   ],
+   "text": "joren Baron Pechlin antalt or¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1050,
+    1349,
+    1144
+   ],
+   "text": "saken eller afsikten med ofwan¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1115,
+    1325,
+    1221
+   ],
+   "text": "berörde tilsägelse; om det ej",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1191,
+    1334,
+    1272
+   ],
+   "text": "nämndes, hwilka wänner Nor¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1264,
+    1356,
+    1361
+   ],
+   "text": "dell skulle kalla till sig och hvar¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1317,
+    1235,
+    1423
+   ],
+   "text": "före sådant skulle ske:",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1392,
+    898,
+    1484
+   ],
+   "text": "Swarades: Nej.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1465,
+    1366,
+    1571
+   ],
+   "text": "Om ej Herr GeneralMajoren Baron",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1540,
+    1350,
+    1646
+   ],
+   "text": "Pechlin sökt förmå Nordell at gå",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1605,
+    1328,
+    1718
+   ],
+   "text": "på masqueraden den aftonen eller",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1678,
+    1343,
+    1785
+   ],
+   "text": "skaffa dit folk? Swarades: Nej.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    1743,
+    1352,
+    1851
+   ],
+   "text": "Actor förmente denna omstän¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1823,
+    1348,
+    1911
+   ],
+   "text": "dighet ej wara nog utredd, eller af",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1889,
+    1336,
+    1987
+   ],
+   "text": "Nordell nöjaktigt förklarad, och",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1952,
+    1347,
+    2056
+   ],
+   "text": "ansåg det wara utom alt twif¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    2023,
+    1295,
+    2114
+   ],
+   "text": "welsmål, at ju Nordell warit",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    2083,
+    1345,
+    2190
+   ],
+   "text": "närmare underrättad om de fö¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    2152,
+    1356,
+    2252
+   ],
+   "text": "rehafde stämplingar emot Konun¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2025,
+    75,
+    2449,
+    175
+   ],
+   "text": "Den 14 April",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    174,
+    2706,
+    269
+   ],
+   "text": "gen och Riket, hälst Herr General Ma¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    232,
+    2709,
+    327
+   ],
+   "text": "joren Baron Pechlins förenämnde",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    295,
+    2709,
+    394
+   ],
+   "text": "utlåtelser, om de ej warit annor¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    360,
+    2696,
+    451
+   ],
+   "text": "lunda beskaffade, än Nordell up¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    418,
+    2675,
+    507
+   ],
+   "text": "gifwit, icke innefattade något",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    478,
+    2689,
+    578
+   ],
+   "text": "hwaröfwer han kunnat blifwa",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    532,
+    2344,
+    642
+   ],
+   "text": "brydd och willrådig",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1797,
+    599,
+    2680,
+    704
+   ],
+   "text": "Nordell förklarade, at den",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    673,
+    2720,
+    767
+   ],
+   "text": "owanliga tiden, då Baron Pechlin",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    742,
+    2706,
+    834
+   ],
+   "text": "bedt honom återkomma, gifwit an¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    799,
+    2713,
+    903
+   ],
+   "text": "ledning dertil, och wäckt hans för¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    867,
+    2691,
+    957
+   ],
+   "text": "undran öfwer afsikten dermed;",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    927,
+    2701,
+    1011
+   ],
+   "text": "tilläggandes, at om samtalet e¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    983,
+    2712,
+    1072
+   ],
+   "text": "mellan Herr GeneralMajoren Ba¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1047,
+    2695,
+    1126
+   ],
+   "text": "ron Pechlin och honom warit an¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1116,
+    2713,
+    1218
+   ],
+   "text": "norlunda, hade han det längese¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1178,
+    2100,
+    1263
+   ],
+   "text": "dan bekant.",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1884,
+    1234,
+    2677,
+    1345
+   ],
+   "text": "Actor uprepade widare",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1294,
+    2560,
+    1410
+   ],
+   "text": "utaf Nordells förklaring:",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1373,
+    2689,
+    1474
+   ],
+   "text": "4to At Nordell wäl beslutat",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1439,
+    2713,
+    1536
+   ],
+   "text": "ga til Secreteraren von Engeström",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1503,
+    2697,
+    1602
+   ],
+   "text": "men icke uträtta något mera",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1567,
+    2709,
+    1669
+   ],
+   "text": "förr än han af hon Engeström kunde",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1627,
+    2699,
+    1727
+   ],
+   "text": "få weta hwad det skulle betyda;",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1696,
+    2710,
+    1806
+   ],
+   "text": "At han derefter gått in på ett",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1766,
+    2697,
+    1880
+   ],
+   "text": "Caffé Hus wid Riddarhus torget",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1829,
+    2695,
+    1953
+   ],
+   "text": "i afsikt at råka Secreteraren",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1900,
+    2700,
+    2013
+   ],
+   "text": "Netzel, men ej träffat honom",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2130,
+    1964,
+    2220,
+    2024
+   ],
+   "text": "vice",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1966,
+    2722,
+    2078
+   ],
+   "text": "utan Vice StadsFiscalen Nystedt,",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2230,
+    1966,
+    2724,
+    2076
+   ],
+   "text": "Fiscalen Nystedt;",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1979,
+    2222,
+    2068
+   ],
+   "text": "utan vice Stads",
+   "conf": 0.925
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    2038,
+    2705,
+    2166
+   ],
+   "text": "At han, i sällskap med Nystedt",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    2112,
+    2719,
+    2240
+   ],
+   "text": "under hemwägen gått til Secre¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2807,
+    121,
+    2866,
+    207
+   ],
+   "text": "60",
+   "conf": 0.85
+  }
+ ]
+}

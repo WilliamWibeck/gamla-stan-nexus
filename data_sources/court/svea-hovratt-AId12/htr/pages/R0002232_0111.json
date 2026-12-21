@@ -1,0 +1,816 @@
+{
+ "image": "R0002232_0111.jpg",
+ "width": 3000,
+ "height": 2399,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    661,
+    76,
+    1073,
+    177
+   ],
+   "text": "Den 20 April",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    504,
+    96,
+    637,
+    200
+   ],
+   "text": "hos /3",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    152,
+    1315,
+    276
+   ],
+   "text": "Funck Öfwerståthållare Embe¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    236,
+    1324,
+    335
+   ],
+   "text": "tet, uppå der gjorde frågor, afgif¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    299,
+    1317,
+    395
+   ],
+   "text": "wit och nu för honom uprepa¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    353,
+    1312,
+    438
+   ],
+   "text": "des, förklarade Baron widare:",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    408,
+    1300,
+    506
+   ],
+   "text": "at, då Grefwe Horn, wid pass",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    470,
+    1309,
+    557
+   ],
+   "text": "Klockan Tio Fredags aftonen",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    526,
+    1306,
+    628
+   ],
+   "text": "den 16. Martii, under det Pa¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    581,
+    1303,
+    680
+   ],
+   "text": "ron Funck war hos Concert Må¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    653,
+    1312,
+    735
+   ],
+   "text": "staren Müller, låtit utkal¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    702,
+    1317,
+    797
+   ],
+   "text": "la Baron i Förstufwan och be¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    769,
+    1303,
+    867
+   ],
+   "text": "gårt låna hans Sabel, hade",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    826,
+    1254,
+    920
+   ],
+   "text": "Baron, som käntet Grefwe",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    896,
+    1309,
+    1000
+   ],
+   "text": "Horns häftiga sinnelag, un¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    962,
+    1314,
+    1061
+   ],
+   "text": "drat på orsaken til Grefwens fö¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1031,
+    1313,
+    1126
+   ],
+   "text": "renämnde begäran, och frå¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1092,
+    1308,
+    1186
+   ],
+   "text": "gat, i hwad ändamål Grefwen",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1153,
+    1330,
+    1256
+   ],
+   "text": "wille låna Sabeln, hwartil Gref¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1219,
+    1312,
+    1321
+   ],
+   "text": "wen swarat, det han skulle resa",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1277,
+    1295,
+    1370
+   ],
+   "text": "til sin gård, emedan hans Fru",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1338,
+    1301,
+    1439
+   ],
+   "text": "blefwe orolig, om han ej kommo",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1402,
+    1316,
+    1501
+   ],
+   "text": "hem den aftonen; Och som han",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1467,
+    1305,
+    1570
+   ],
+   "text": "ofta blifwit öfwerfallen på wå¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1532,
+    1309,
+    1644
+   ],
+   "text": "gen, behöfde han Sabeln at för¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1593,
+    1308,
+    1701
+   ],
+   "text": "swara sig med, hwartil han för¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1668,
+    1323,
+    1747
+   ],
+   "text": "ut ej hade annat än en smäll¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1728,
+    1317,
+    1829
+   ],
+   "text": "piska. Baron, som funnis Gref¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1791,
+    1315,
+    1879
+   ],
+   "text": "wen mycket uprörd til sinnes, ha¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1852,
+    1278,
+    1935
+   ],
+   "text": "de då bedt Grefwen gå in och",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1904,
+    1318,
+    1996
+   ],
+   "text": "äfwen förmått Müller, hwil¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1966,
+    1332,
+    2064
+   ],
+   "text": "ken Baron wißte hafwa mycken",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    2027,
+    1321,
+    2120
+   ],
+   "text": "pouroir öfwer Grefwen, såsom ålska¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    2078,
+    1320,
+    2188
+   ],
+   "text": "re af musique, deruti han af Müller",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1955,
+    71,
+    2376,
+    188
+   ],
+   "text": "Den 20 April",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    152,
+    2654,
+    261
+   ],
+   "text": "blifwit informerad, at söka öfwer¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    220,
+    2622,
+    307
+   ],
+   "text": "tala Grefwen dertil; Men då så¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    273,
+    2644,
+    358
+   ],
+   "text": "dant warit förgäfwes och Grefwen",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    327,
+    2629,
+    418
+   ],
+   "text": "endast påmint om Sabeln, hade",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    380,
+    2643,
+    476
+   ],
+   "text": "Baron gått in efter densamma",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    436,
+    2629,
+    524
+   ],
+   "text": "som stått i Müllers kammare",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    503,
+    2640,
+    582
+   ],
+   "text": "och wid utgåendet burit den ige¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    560,
+    2653,
+    645
+   ],
+   "text": "nom rummet, der Tolfá Fem¬",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    611,
+    2649,
+    725
+   ],
+   "text": "ton personer warit församla¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    685,
+    2587,
+    787
+   ],
+   "text": "de, hwilket förmodeligen",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    742,
+    2612,
+    840
+   ],
+   "text": "wäckt upmärksamhet; At",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1700,
+    809,
+    2650,
+    893
+   ],
+   "text": "At Baron ej försedt sig med",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    866,
+    2660,
+    964
+   ],
+   "text": "ofwanberörde Pistoler och puf¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    932,
+    2652,
+    1028
+   ],
+   "text": "fertar i annan afsigt i an¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    996,
+    2626,
+    1072
+   ],
+   "text": "man afsigt, än för at der¬",
+   "conf": 0.933
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    1056,
+    2642,
+    1155
+   ],
+   "text": "med freda sig för Bönderne",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1111,
+    2643,
+    1213
+   ],
+   "text": "som hotat öfwerfalla Baron på",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1171,
+    2645,
+    1287
+   ],
+   "text": "hans Landtegendom; At ej nå¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1243,
+    2646,
+    1356
+   ],
+   "text": "got af deße Gewär warit lad¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1310,
+    2625,
+    1425
+   ],
+   "text": "dadt, Fredags aftonen den 16.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1376,
+    2653,
+    1480
+   ],
+   "text": "Martii, eller något skott med",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1452,
+    2647,
+    1523
+   ],
+   "text": "dem då blifwit låssadt, och ha¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1515,
+    2639,
+    1617
+   ],
+   "text": "de Baron sig icke bekant, huru",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1572,
+    2649,
+    1679
+   ],
+   "text": "wida Damb efter krutrök",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1638,
+    2667,
+    1738
+   ],
+   "text": "kunnat finnas på pistol-pipan,",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1707,
+    2663,
+    1802
+   ],
+   "text": "At, då Pistol Smeden Wahlberg",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1773,
+    2650,
+    1877
+   ],
+   "text": "haft pistolerne hos sig til ren¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1836,
+    2646,
+    1942
+   ],
+   "text": "gjörning, hade han äfwen stöpt",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1896,
+    2677,
+    1991
+   ],
+   "text": "kulorna; förmälandes dock här¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1966,
+    2645,
+    2053
+   ],
+   "text": "wid Baron Funck, det icke han",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    2023,
+    2652,
+    2132
+   ],
+   "text": "såsom ÖfwerStåthållare Embe¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    2090,
+    2658,
+    2201
+   ],
+   "text": "tets Protocoll innehåller, gjort",
+   "conf": 0.996
+  }
+ ]
+}

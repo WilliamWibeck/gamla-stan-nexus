@@ -1,0 +1,744 @@
+{
+ "image": "R0002231_0332.jpg",
+ "width": 3000,
+ "height": 2372,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    672,
+    78,
+    1054,
+    176
+   ],
+   "text": "Den 12 April",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    167,
+    1333,
+    275
+   ],
+   "text": "var jag just i begrep at gå hem",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    238,
+    1302,
+    349
+   ],
+   "text": "när HäradsHöfdingen Nordell",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    312,
+    1335,
+    430
+   ],
+   "text": "mötte mig och kände igen mig.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    381,
+    1351,
+    488
+   ],
+   "text": "Jag fölgde då någon stund med",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    458,
+    1310,
+    555
+   ],
+   "text": "honom; Och sedan wi hade hört,",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    530,
+    1363,
+    622
+   ],
+   "text": "at Konungen mådde illa, yrkade",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    595,
+    1334,
+    689
+   ],
+   "text": "han, at jag såsom måst känd",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    661,
+    1350,
+    744
+   ],
+   "text": "af Generalm Baron Pechlin borde",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    738,
+    1371,
+    831
+   ],
+   "text": "gå up och omtala det för honom.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    789,
+    1358,
+    894
+   ],
+   "text": "Detta behagade mig icke i anseen¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    860,
+    1315,
+    949
+   ],
+   "text": "de til nättetiden och så wida",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    935,
+    1324,
+    1031
+   ],
+   "text": "jag icke fått eller åtagit mig",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    998,
+    1365,
+    1101
+   ],
+   "text": "en sådan commission, men jag",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    1073,
+    1349,
+    1171
+   ],
+   "text": "lät öfwertala mig at göra et",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1137,
+    1352,
+    1240
+   ],
+   "text": "försök. Porten war läst och Betjen¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1204,
+    1361,
+    1288
+   ],
+   "text": "ten, som waknade, wille, at jag",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    1272,
+    1310,
+    1365
+   ],
+   "text": "skulle säga mitt namn; Då",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    1336,
+    1334,
+    1425
+   ],
+   "text": "geck jag derifrån. Man wille",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    1403,
+    1331,
+    1500
+   ],
+   "text": "åter förmå mig at göra alf¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    1471,
+    1326,
+    1577
+   ],
+   "text": "wara däraf, jag lofvade det",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1536,
+    1315,
+    1642
+   ],
+   "text": "omsider med förbehåll, at jag",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1605,
+    1326,
+    1708
+   ],
+   "text": "måtte bli ensam, och när jag",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    1672,
+    1366,
+    1772
+   ],
+   "text": "trodde mig icke nära wara sedd,",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1738,
+    1327,
+    1837
+   ],
+   "text": "nyttjade jag tilfället at endast",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1802,
+    1294,
+    1913
+   ],
+   "text": "skynda mig hem til min säng.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    1869,
+    1290,
+    1987
+   ],
+   "text": "Icke har jag hört, at något",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    1941,
+    1343,
+    2055
+   ],
+   "text": "anfall på Konungens Person wa¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    2029,
+    1316,
+    2136
+   ],
+   "text": "rit tilärnadt wid någon Kort",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1108,
+    2109,
+    1311,
+    2207
+   ],
+   "text": "förut",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1960,
+    55,
+    2341,
+    170
+   ],
+   "text": "Den 12 April",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    142,
+    2631,
+    279
+   ],
+   "text": "förut hållen Masierade; Jag min",
+   "conf": 0.93
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    226,
+    2623,
+    340
+   ],
+   "text": "nes icke ens, at jag hört den Mas¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    307,
+    2595,
+    409
+   ],
+   "text": "queraden omtalas. Men under",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    369,
+    2643,
+    485
+   ],
+   "text": "det Riksdagen hölls i Gefle, beräd¬",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    437,
+    2623,
+    543
+   ],
+   "text": "tade HäradsHöfdingen Nordell,",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    508,
+    2648,
+    612
+   ],
+   "text": "at anledning woro, det Hans Kongl.",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    590,
+    2631,
+    700
+   ],
+   "text": "Majt wid en då anstäld Masque",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    635,
+    2633,
+    766
+   ],
+   "text": "rade wille göra en ny Revolution,",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    714,
+    2646,
+    819
+   ],
+   "text": "för at ej behöfwa rådfråga Stän¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    794,
+    2637,
+    892
+   ],
+   "text": "derne, hwilke sades icke wara wil¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    855,
+    2611,
+    973
+   ],
+   "text": "lige at ingå uti wissa pennin¬",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    935,
+    2615,
+    1029
+   ],
+   "text": "ge ärender. På hans begäran",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    979,
+    2638,
+    1111
+   ],
+   "text": "gen jag då någon stund af nat¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1061,
+    2600,
+    1171
+   ],
+   "text": "ten med honom at se om nå¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1126,
+    2631,
+    1234
+   ],
+   "text": "get skulle förefalla. Men att",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1203,
+    2567,
+    1310
+   ],
+   "text": "wår stilla, och wi gingo hem¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1266,
+    2600,
+    1367
+   ],
+   "text": "Alt störekte mig i den tankan,",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1349,
+    2603,
+    1447
+   ],
+   "text": "at sedan 1772 och 1789 års Revolu¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1412,
+    2619,
+    1523
+   ],
+   "text": "timer gått fram, ingen Revolu¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1481,
+    2566,
+    1586
+   ],
+   "text": "tion i detta Land på längre",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1532,
+    2284,
+    1641
+   ],
+   "text": "tid kunde förefalla.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    1624,
+    2641,
+    1712
+   ],
+   "text": "Men jag lämnar detta min¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1693,
+    2630,
+    1797
+   ],
+   "text": "dre, för at i renaste wälmening",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1772,
+    2583,
+    1858
+   ],
+   "text": "nämna något större, som jag",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1826,
+    2579,
+    1913
+   ],
+   "text": "här i min enslighet kommit",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1870,
+    2604,
+    1970
+   ],
+   "text": "at eftersinna. At niorda är",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1952,
+    2588,
+    2057
+   ],
+   "text": "faseligit, och at öfverfalla en",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    2017,
+    2584,
+    2143
+   ],
+   "text": "konning öfwergår alt annat. Ju",
+   "conf": 0.906
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2365,
+    2145,
+    2579,
+    2221
+   ],
+   "text": "mera",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2805,
+    77,
+    2855,
+    162
+   ],
+   "text": "9",
+   "conf": 0.865
+  }
+ ]
+}

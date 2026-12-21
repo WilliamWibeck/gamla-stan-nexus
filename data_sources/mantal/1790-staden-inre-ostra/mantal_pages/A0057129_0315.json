@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  11,
+  14,
+  23,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Skepparen",
+    "head_name": "Fr: Sede",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Beata",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gåsare",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28,
+       6,
+       3,
+       4
+      ]
+     },
+     {
+      "role": "laquay",
+      "name": "Hust:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "An: Cath: Sjöberg",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "man för Direct: Wickman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 13,
+   "answer": {
+    "head_title": "Fischer",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 39,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 21,
+   "answer": {
+    "head_title": "Zumstocksmak.n",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Pet: Wickström",
+      "count": 1,
+      "ages": [
+       22,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Abr. Blomberg",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       36,
+       1,
+       36
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Wågskrifn",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Gerh: von Brink v.",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uti."
+    ],
+    "rent": "1258"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 31,
+   "answer": {
+    "head_title": "Kryddkranden",
+    "head_name": "Hinds Dittmer",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Dittmer",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Joh: G:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: siltl uhr",
+     "1. gulduse",
+     "37: dubl: fenstl:"
+    ],
+    "rent": "213: 42:8"
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 34,
+   "answer": {
+    "head_title": "Fahlsten",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Jan Broberg",
+      "count": 1,
+      "ages": [
+       6,
+       33,
+       30,
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  14,
+  22,
+  32
+ ]
+}

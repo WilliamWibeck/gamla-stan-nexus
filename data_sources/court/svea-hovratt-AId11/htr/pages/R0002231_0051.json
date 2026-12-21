@@ -1,0 +1,588 @@
+{
+ "image": "R0002231_0051.jpg",
+ "width": 3000,
+ "height": 2374,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    719,
+    86,
+    1135,
+    150
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    129,
+    1384,
+    252
+   ],
+   "text": "genu ansågo hwad han til äf¬",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    206,
+    1399,
+    334
+   ],
+   "text": "wentyrs kunde fela uti sät¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    294,
+    1345,
+    405
+   ],
+   "text": "tet at uttrycka sina tan¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    368,
+    1377,
+    486
+   ],
+   "text": "Par. Förloppet af denne för",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    449,
+    1336,
+    564
+   ],
+   "text": "Öfwerste Lieutenanten Lika så",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    521,
+    1379,
+    646
+   ],
+   "text": "owäntade som besynnerlige",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    614,
+    1376,
+    747
+   ],
+   "text": "händelser, förklarade Öfver¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    700,
+    1336,
+    827
+   ],
+   "text": "ste Lieutenanten wara ifrån",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    771,
+    1329,
+    920
+   ],
+   "text": "förjan följande: nästledne",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    866,
+    1361,
+    1017
+   ],
+   "text": "fredag helt tidigt om mor¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    945,
+    1361,
+    1108
+   ],
+   "text": "gonen, hade Öfwerste Lieute¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1037,
+    1409,
+    1169
+   ],
+   "text": "nanten under det hans betjent",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1133,
+    1360,
+    1284
+   ],
+   "text": "i något ärende warit ut¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1246,
+    1380,
+    1394
+   ],
+   "text": "gången, hört något klappan¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1319,
+    1353,
+    1440
+   ],
+   "text": "de å Sals-dörren. Öfwerste",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1404,
+    1360,
+    1543
+   ],
+   "text": "Lieutenanten hade sjelf gått at",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1517,
+    1384,
+    1654
+   ],
+   "text": "efterse hwem det woro, och ha¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1601,
+    1370,
+    1742
+   ],
+   "text": "de han wid dörrens uplåtan¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1694,
+    1370,
+    1826
+   ],
+   "text": "de blifwit warse en til utse¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1804,
+    1406,
+    1913
+   ],
+   "text": "endet Tio á Ellofva är gammal",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1902,
+    1407,
+    2028
+   ],
+   "text": "goße, hwilken öfwerlämnat",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1999,
+    1362,
+    2101
+   ],
+   "text": "honom en billette, den han ock",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2034,
+    106,
+    2426,
+    178
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    132,
+    2697,
+    248
+   ],
+   "text": "i tanka at det warit et tig¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    222,
+    2718,
+    330
+   ],
+   "text": "gare-bref emottagit, samt emed¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    286,
+    2676,
+    394
+   ],
+   "text": "lertid igenläst dörren; men",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    380,
+    2672,
+    482
+   ],
+   "text": "wid billettens öpnande hade",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    450,
+    2696,
+    569
+   ],
+   "text": "Öfwerste Lieutenanten til sin sto¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    531,
+    2734,
+    662
+   ],
+   "text": "ra förundran funnit den sam¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    646,
+    2718,
+    729
+   ],
+   "text": "ma wara af detta ungefär¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    725,
+    2663,
+    828
+   ],
+   "text": "liga innehåll: at det war",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    792,
+    2665,
+    925
+   ],
+   "text": "skada, Masqueraden ej blef af",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    901,
+    2691,
+    1007
+   ],
+   "text": "sista fredagen, det hade då",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    971,
+    2705,
+    1083
+   ],
+   "text": "warit en god coup at göra",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1063,
+    2683,
+    1182
+   ],
+   "text": "\" på Haga med den der oroli¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1145,
+    2658,
+    1268
+   ],
+   "text": "\"ga Höga Herrn; men i dag",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1243,
+    2655,
+    1344
+   ],
+   "text": "\"är ock Masquerade, hwarwid",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1317,
+    2675,
+    1431
+   ],
+   "text": "något hufwudsakeligt tor¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1411,
+    2667,
+    1504
+   ],
+   "text": "\"de uträttas. Skulle Ni Kun¬",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    1497,
+    2688,
+    1606
+   ],
+   "text": "\"na förmås, at sedermera",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1580,
+    2703,
+    1700
+   ],
+   "text": "i någon mon söka at bidra¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    1662,
+    2295,
+    1789
+   ],
+   "text": "\"ga til denna but¬",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1745,
+    2654,
+    1875
+   ],
+   "text": "Efter billettens genomlä¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1839,
+    2670,
+    1959
+   ],
+   "text": "sande, hade Öfwerste Lieute¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1932,
+    2612,
+    2039
+   ],
+   "text": "nanten genast åter öpnat",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    2012,
+    2628,
+    2108
+   ],
+   "text": "dörren i den förmodan, at",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2782,
+    128,
+    2839,
+    208
+   ],
+   "text": "22",
+   "conf": 0.945
+  }
+ ]
+}

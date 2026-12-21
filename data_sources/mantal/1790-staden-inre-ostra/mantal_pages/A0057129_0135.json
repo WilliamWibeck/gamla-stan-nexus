@@ -1,0 +1,223 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  3,
+  9,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 4,
+   "answer": {
+    "head_title": "Rectoren",
+    "head_name": "Joach",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Plageman"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 8,
+   "answer": {
+    "head_title": "Saakl:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Cr",
+      "name": null,
+      "count": 3,
+      "ages": [
+       10,
+       4
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "silf",
+     "uhr"
+    ],
+    "rent": "200 rdrs lön."
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 17,
+   "answer": {
+    "head_title": "Madren",
+    "head_name": "An: Sta¬rumstedt",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "pensionair",
+      "name": "Er.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "man",
+      "name": "Mn Westerberg",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Aug: Pjeiffer",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Con Rectorn",
+      "count": 1,
+      "ages": [
+       2,
+       33,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Chr: Ludv: Eschen",
+      "count": 1,
+      "ages": [
+       33,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 24,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "100 rsdr lön",
+     "1 do",
+     "1: rum med sidan",
+     "Meubler"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 38,
+   "answer": {
+    "head_title": "Collega och Cantorn",
+    "head_name": "August Cleve",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Carolina",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Benedicta",
+      "count": 1,
+      "ages": [
+       17
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Ludv: Augusta",
+      "count": 1,
+      "ages": [
+       10
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "upphindragn Carl",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: silfl uhr",
+     "50: Rss lön.",
+     "1. Suhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  5,
+  9,
+  18,
+  25
+ ]
+}

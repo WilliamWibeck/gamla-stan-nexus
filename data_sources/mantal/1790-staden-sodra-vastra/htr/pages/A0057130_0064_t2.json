@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0064_t2.jpg",
+ "width": 929,
+ "height": 1234,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    6,
+    652,
+    90
+   ],
+   "text": "Bodbetjenten",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    53,
+    667,
+    157
+   ],
+   "text": "Carl Jac: Kumblin",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    114,
+    621,
+    207
+   ],
+   "text": "1: gulduse",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    175,
+    651,
+    299
+   ],
+   "text": "2 pegor",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    309,
+    644,
+    457
+   ],
+   "text": "Madm Heinsch",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    427,
+    630,
+    522
+   ],
+   "text": "håller personninen.",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    490,
+    654,
+    589
+   ],
+   "text": "Madren Stenbeck",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    564,
+    646,
+    646
+   ],
+   "text": "pigan",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    681,
+    668,
+    821
+   ],
+   "text": "Glashandl:",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    774,
+    648,
+    868
+   ],
+   "text": "Jon: Palm",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    834,
+    649,
+    940
+   ],
+   "text": "Hust.",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    436,
+    911,
+    654,
+    984
+   ],
+   "text": "pigan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    940,
+    645,
+    1060
+   ],
+   "text": "Phrifvas allen å",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    1011,
+    666,
+    1106
+   ],
+   "text": "Kongsholms glasbruk",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    1081,
+    574,
+    1183
+   ],
+   "text": "enl: Attest N: 145.",
+   "conf": 0.877
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0377_t2.jpg",
+ "width": 914,
+ "height": 893,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    6,
+    641,
+    97
+   ],
+   "text": "foster dotr: M: Gr.",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    48,
+    632,
+    127
+   ],
+   "text": "Lidström",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    104,
+    621,
+    200
+   ],
+   "text": "Cont:n bet: S: C:",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    168,
+    644,
+    260
+   ],
+   "text": "Hedendahl",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    225,
+    636,
+    303
+   ],
+   "text": "1. silf. åhr",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    270,
+    652,
+    366
+   ],
+   "text": "Adjuncten vid Spen¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    327,
+    645,
+    435
+   ],
+   "text": "huskyrkan And:",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    387,
+    636,
+    480
+   ],
+   "text": "Billdahl",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    439,
+    650,
+    523
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    495,
+    650,
+    606
+   ],
+   "text": "2 pigor",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    601,
+    653,
+    759
+   ],
+   "text": "Pigan St: Hal¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    691,
+    630,
+    769
+   ],
+   "text": "din",
+   "conf": 0.962
+  }
+ ]
+}

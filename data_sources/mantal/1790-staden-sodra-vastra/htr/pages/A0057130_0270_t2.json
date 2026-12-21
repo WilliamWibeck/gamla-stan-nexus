@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0270_t2.jpg",
+ "width": 896,
+ "height": 1104,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    100,
+    31,
+    656,
+    172
+   ],
+   "text": "40 Vacktmäst: an¬",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    113,
+    636,
+    210
+   ],
+   "text": "Lena Broberg",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    109,
+    223,
+    648,
+    352
+   ],
+   "text": "70 Handelsbetn",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    304,
+    658,
+    408
+   ],
+   "text": "Pehr Stenhoff",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    395,
+    514,
+    476
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    430,
+    652,
+    525
+   ],
+   "text": "hos Fabriqv. Jungqvist",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    498,
+    639,
+    627
+   ],
+   "text": "Madmn An: St:",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    591,
+    591,
+    672
+   ],
+   "text": "Lindberg",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    648,
+    650,
+    745
+   ],
+   "text": "vid Comisten Thentro",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    707,
+    620,
+    813
+   ],
+   "text": "pigan",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    819,
+    641,
+    958
+   ],
+   "text": "Tapet Fabriqn",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    929,
+    651,
+    1027
+   ],
+   "text": "Christopherssons",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    998,
+    511,
+    1092
+   ],
+   "text": "Bod.",
+   "conf": 0.896
+  }
+ ]
+}

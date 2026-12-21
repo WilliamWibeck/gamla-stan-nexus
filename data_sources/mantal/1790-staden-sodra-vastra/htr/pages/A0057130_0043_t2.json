@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0043_t2.jpg",
+ "width": 889,
+ "height": 896,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    95,
+    656,
+    215
+   ],
+   "text": "Directeuren",
+   "conf": 1.0
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    191,
+    633,
+    304
+   ],
+   "text": "Küsells Hus",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    281,
+    473,
+    349
+   ],
+   "text": "ade",
+   "conf": 0.669
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    293,
+    668,
+    419
+   ],
+   "text": "fensterlufterne",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    359,
+    658,
+    464
+   ],
+   "text": "äro uptagne midt",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    418,
+    635,
+    519
+   ],
+   "text": "mot uti huset",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    486,
+    644,
+    584
+   ],
+   "text": "N: 134: qv: Argus.",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    624,
+    682,
+    747
+   ],
+   "text": "Riksens höglofl",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    713,
+    670,
+    813
+   ],
+   "text": "Ständers Banquit",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    779,
+    527,
+    883
+   ],
+   "text": "hus.",
+   "conf": 0.857
+  }
+ ]
+}

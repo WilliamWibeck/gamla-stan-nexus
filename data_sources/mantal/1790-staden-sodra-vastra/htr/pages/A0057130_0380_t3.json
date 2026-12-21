@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0380_t3.jpg",
+ "width": 876,
+ "height": 797,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    3,
+    625,
+    84
+   ],
+   "text": "3 Sr 1 dr",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    33,
+    635,
+    170
+   ],
+   "text": "Lärlingen Joh Gustaf",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    121,
+    625,
+    222
+   ],
+   "text": "Sylvest",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    176,
+    632,
+    280
+   ],
+   "text": "4 pigor",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    244,
+    618,
+    369
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    330,
+    514,
+    398
+   ],
+   "text": "gardinen",
+   "conf": 0.959
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0256_t1.jpg",
+ "width": 921,
+ "height": 1077,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    415,
+    667,
+    529
+   ],
+   "text": "N: 676 til Fransport",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    503,
+    649,
+    631
+   ],
+   "text": "Hallstofferare",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    574,
+    651,
+    694
+   ],
+   "text": "Antl: Dellviks",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    655,
+    523,
+    758
+   ],
+   "text": "Hus.",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    725,
+    647,
+    822
+   ],
+   "text": "arl. Hyra",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    782,
+    637,
+    908
+   ],
+   "text": "Rdr 188: 42:8.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    859,
+    657,
+    979
+   ],
+   "text": "14 dubl: fenstl:",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    940,
+    608,
+    1047
+   ],
+   "text": "9: en kl: do",
+   "conf": 0.885
+  }
+ ]
+}

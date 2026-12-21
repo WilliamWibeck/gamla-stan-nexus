@@ -1,0 +1,612 @@
+{
+ "image": "R0002232_0017.jpg",
+ "width": 3000,
+ "height": 2424,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    643,
+    87,
+    1026,
+    214
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    190,
+    1359,
+    297
+   ],
+   "text": "hade witnet sig icke bekant.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    256,
+    1338,
+    373
+   ],
+   "text": "Huruwida Herr Cancellie",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    334,
+    1377,
+    440
+   ],
+   "text": "Rådet von Engeström, Öfwerste Lieute¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    420,
+    1341,
+    514
+   ],
+   "text": "nanten Lilljehorn, Majoren von",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    492,
+    1354,
+    608
+   ],
+   "text": "Hartmansdorff, Lieutenanten Ba¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    561,
+    1334,
+    679
+   ],
+   "text": "ron Ehrensvärd och Secreteraren",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    658,
+    1338,
+    792
+   ],
+   "text": "von Engeström sällan eller ofta",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    734,
+    1333,
+    856
+   ],
+   "text": "warit hos Herr Baron och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    828,
+    1339,
+    954
+   ],
+   "text": "General Majoren kunde witnet",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    913,
+    1324,
+    1036
+   ],
+   "text": "ej utreda, emedan hon ej",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1003,
+    1291,
+    1111
+   ],
+   "text": "kande någon af desse",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1086,
+    1359,
+    1218
+   ],
+   "text": "Herrar. Men Herr Can¬",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1181,
+    1309,
+    1291
+   ],
+   "text": "cellie Rådet Engeström hade",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1267,
+    1294,
+    1395
+   ],
+   "text": "witnet hört sägas, hafwa",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1364,
+    1328,
+    1487
+   ],
+   "text": "den 16. sistl. Martii hos Herr",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1460,
+    1332,
+    1584
+   ],
+   "text": "Baron och General Majoren spisat",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1577,
+    667,
+    1684
+   ],
+   "text": "middag.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1631,
+    1348,
+    1770
+   ],
+   "text": "HäradsHöfdingen Nordells deremot",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1733,
+    1315,
+    1840
+   ],
+   "text": "kände witnet med fullkomlig",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1825,
+    1342,
+    1942
+   ],
+   "text": "visshet och trodde at sällan nå¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1905,
+    1336,
+    2034
+   ],
+   "text": "gon wecka gått förbi, då han",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1994,
+    1363,
+    2106
+   ],
+   "text": "icke gjort Herr Baron och General",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    2077,
+    795,
+    2179
+   ],
+   "text": "Majoren besök.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2003,
+    78,
+    2392,
+    215
+   ],
+   "text": "den 16. April.",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    155,
+    2687,
+    295
+   ],
+   "text": "Under witnets tjenstetid sedan Michaeli",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2382,
+    180,
+    2457,
+    239
+   ],
+   "text": "sistl:",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2446,
+    188,
+    2689,
+    280
+   ],
+   "text": "Michaëli",
+   "conf": 0.933
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    271,
+    2689,
+    398
+   ],
+   "text": "hade Jungfru Petterson ej biwistat",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    352,
+    2703,
+    472
+   ],
+   "text": "någon Masqverade förr än den",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    447,
+    2670,
+    559
+   ],
+   "text": "16. nästl. Martii. witnet hade",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    532,
+    2694,
+    651
+   ],
+   "text": "sig icke bekant af hwad anled¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    620,
+    2671,
+    752
+   ],
+   "text": "ning Jungfru Petterson då begif¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    710,
+    2695,
+    821
+   ],
+   "text": "wit sig på Masqveraden; men trod¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    780,
+    2689,
+    915
+   ],
+   "text": "de at hon af Fändrick v: Plom¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    872,
+    2651,
+    991
+   ],
+   "text": "gren warit buden; hwilket wit¬",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    968,
+    2651,
+    1063
+   ],
+   "text": "net likwäl ej kunde med",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1062,
+    2024,
+    1173
+   ],
+   "text": "visshet säga.",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1145,
+    2644,
+    1239
+   ],
+   "text": "Natten emellan den 16de och",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1225,
+    2669,
+    1331
+   ],
+   "text": "17de sistledne Martii, hade wit¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1304,
+    2671,
+    1434
+   ],
+   "text": "net straxt efter det Jungfru",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1389,
+    2684,
+    1500
+   ],
+   "text": "Petterson rest til Masqveraden, lagt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1487,
+    2718,
+    1610
+   ],
+   "text": "sig at sofwa, men klockan un¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1577,
+    2700,
+    1722
+   ],
+   "text": "gefär 1. blifvit upwäkt af drän¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1651,
+    2692,
+    1800
+   ],
+   "text": "gen Lönngren, som sagt det mycket",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1769,
+    2642,
+    1905
+   ],
+   "text": "folk ringt på porten och at i¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1845,
+    2646,
+    1962
+   ],
+   "text": "bland dem en til wäxten",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1928,
+    2661,
+    2069
+   ],
+   "text": "lång och smal karl, klädd",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    2045,
+    2691,
+    2162
+   ],
+   "text": "i blå surtout, den han i afsigt",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    2118,
+    2640,
+    2218
+   ],
+   "text": "at wara okänd, updragit.",
+   "conf": 0.962
+  }
+ ]
+}

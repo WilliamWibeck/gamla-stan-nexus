@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0412_t2.jpg",
+ "width": 930,
+ "height": 1251,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    9,
+    659,
+    147
+   ],
+   "text": "Tracteuren C: F:",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    109,
+    665,
+    265
+   ],
+   "text": "Cederman Bn Uhr",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    574,
+    217,
+    670,
+    395
+   ],
+   "text": "Hn",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    351,
+    663,
+    519
+   ],
+   "text": "Piqvin Lena Sophia",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    555,
+    685,
+    686
+   ],
+   "text": "Munskjänks Betjen¬",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    651,
+    601,
+    707
+   ],
+   "text": "Stander",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    658,
+    573,
+    747
+   ],
+   "text": "ten Ahlqvist",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    727,
+    620,
+    838
+   ],
+   "text": "Hustru",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    866,
+    656,
+    1022
+   ],
+   "text": "1672 Silfverkneckten",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    976,
+    577,
+    1102
+   ],
+   "text": "Joh: Wessman",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    580,
+    1070,
+    650,
+    1143
+   ],
+   "text": "3:",
+   "conf": 0.743
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    1083,
+    586,
+    1232
+   ],
+   "text": "Pigan",
+   "conf": 0.964
+  }
+ ]
+}

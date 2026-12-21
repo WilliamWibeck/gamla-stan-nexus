@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0010_t2.jpg",
+ "width": 907,
+ "height": 960,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    51,
+    688,
+    178
+   ],
+   "text": "Afskedade Stads",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    131,
+    674,
+    248
+   ],
+   "text": "Båtsman Algoth",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    202,
+    539,
+    282
+   ],
+   "text": "Roos",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    251,
+    639,
+    371
+   ],
+   "text": "Hust.",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    362,
+    652,
+    483
+   ],
+   "text": "Soldat Hust",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    451,
+    657,
+    563
+   ],
+   "text": "Mr Zetterberg",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    529,
+    559,
+    622
+   ],
+   "text": "man i fält;",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    577,
+    611,
+    657
+   ],
+   "text": "1 do",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    640,
+    631,
+    736
+   ],
+   "text": "pigan",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    747,
+    636,
+    887
+   ],
+   "text": "Sjömans änkt",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    829,
+    674,
+    918
+   ],
+   "text": "An: Lotta Norberg",
+   "conf": 0.985
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0063_t1.jpg",
+ "width": 932,
+ "height": 1159,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    342,
+    619,
+    443
+   ],
+   "text": "Transport",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    415,
+    590,
+    539
+   ],
+   "text": "Skrädd: Lor:",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    495,
+    597,
+    594
+   ],
+   "text": "Fogelgren",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    551,
+    602,
+    640
+   ],
+   "text": "1. Sr uhr.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    613,
+    637,
+    741
+   ],
+   "text": "Appen Sv: Hultgren",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    751,
+    642,
+    876
+   ],
+   "text": "Rumstocksmak.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    832,
+    614,
+    955
+   ],
+   "text": "Mr Schönstedt",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    899,
+    592,
+    993
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    948,
+    612,
+    1058
+   ],
+   "text": "Hust.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    1008,
+    609,
+    1083
+   ],
+   "text": "son",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    1050,
+    517,
+    1152
+   ],
+   "text": "Systre hon",
+   "conf": 0.75
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0280_t2.jpg",
+ "width": 902,
+ "height": 1291,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    2,
+    639,
+    116
+   ],
+   "text": "LifRutsken",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    80,
+    592,
+    183
+   ],
+   "text": "Jon: Höök.",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    146,
+    608,
+    258
+   ],
+   "text": "Hustru",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    209,
+    598,
+    283
+   ],
+   "text": "son",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    391,
+    674,
+    537
+   ],
+   "text": "vårt: Lychaor",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    518,
+    514,
+    593
+   ],
+   "text": "N: 650 til 654.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    603,
+    666,
+    712
+   ],
+   "text": "för detta Hyr¬",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    679,
+    646,
+    801
+   ],
+   "text": "Kutsten Joh: Pet:",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    750,
+    585,
+    838
+   ],
+   "text": "Åberg",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    805,
+    644,
+    902
+   ],
+   "text": "hust:",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    860,
+    627,
+    945
+   ],
+   "text": "1 do",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    937,
+    647,
+    1018
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    992,
+    637,
+    1079
+   ],
+   "text": "arl: hyra",
+   "conf": 0.763
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    1046,
+    609,
+    1145
+   ],
+   "text": "Rsr 425.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    1115,
+    663,
+    1226
+   ],
+   "text": "30: dubl: fenst.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    1179,
+    599,
+    1282
+   ],
+   "text": "10: små do",
+   "conf": 0.987
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  13,
+  16,
+  23,
+  27,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "J: Rimmnis",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "silf. uhn.",
+     "gust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 14,
+   "answer": {
+    "head_title": "Dir: And: P: Evers",
+    "head_name": "And: P: Evers",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 21,
+   "answer": {
+    "head_title": "Vacktmäst.",
+    "head_name": "Nils Kock",
+    "head_sex": null,
+    "head_age": 58,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 26,
+   "answer": {
+    "head_title": "Afsked: vedbärd",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 56,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Pet: Stråberg",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Hust.",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 30,
+   "answer": {
+    "head_title": "Af Guldsmeden",
+    "head_name": "Birger Loikander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "sr",
+      "name": null,
+      "count": 4,
+      "ages": [
+       6,
+       3,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 33,
+   "answer": {
+    "head_title": "Adjuncten",
+    "head_name": "Pet: Wer¬nander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  13,
+  15,
+  23,
+  27,
+  31
+ ]
+}

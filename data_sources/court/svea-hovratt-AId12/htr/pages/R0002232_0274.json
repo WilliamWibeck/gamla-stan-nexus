@@ -1,0 +1,600 @@
+{
+ "image": "R0002232_0274.jpg",
+ "width": 3000,
+ "height": 2374,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    614,
+    89,
+    912,
+    179
+   ],
+   "text": "Den 1. Maji",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    141,
+    1326,
+    269
+   ],
+   "text": "Majoren Puhlin om eftermidda¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    237,
+    1336,
+    368
+   ],
+   "text": "gen den 16 sist. Martii efter dehr",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    327,
+    1331,
+    436
+   ],
+   "text": "egit widgående blifwit anmo¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    404,
+    1328,
+    532
+   ],
+   "text": "dad, at komma til Herr Gene¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    505,
+    1358,
+    617
+   ],
+   "text": "ralMajoren sent på aftonen och",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    576,
+    1353,
+    702
+   ],
+   "text": "emedlertid kalla til sig några",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    672,
+    1327,
+    779
+   ],
+   "text": "wänner, samt af sitt samtal",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    755,
+    1351,
+    870
+   ],
+   "text": "med bemälte Herr Generalmajor",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    837,
+    1316,
+    948
+   ],
+   "text": "fått anledning at sluta, det",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    919,
+    1324,
+    1040
+   ],
+   "text": "enligt hwad Herr HäradsHöf¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    989,
+    1271,
+    1131
+   ],
+   "text": "dingen sjelf berättat för",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    1088,
+    1328,
+    1193
+   ],
+   "text": "Herr Secreteraren Engeström, då",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1160,
+    1325,
+    1279
+   ],
+   "text": "denne af honom straxt der¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    1243,
+    1269,
+    1359
+   ],
+   "text": "efter blifwit anmodad att",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    1332,
+    1276,
+    1466
+   ],
+   "text": "sig hos Puhlin infinna, en",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    1426,
+    1335,
+    1545
+   ],
+   "text": "Revolution torde förestå; så",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    1514,
+    1339,
+    1649
+   ],
+   "text": "har Herr Häradshöfdingen",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    1616,
+    1291,
+    1743
+   ],
+   "text": "ej allenast deruti efter¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1702,
+    1316,
+    1826
+   ],
+   "text": "kommit Herr GeneralMajo¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    1788,
+    1326,
+    1918
+   ],
+   "text": "ren Puhlins åstundan, at Hä¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    1863,
+    1307,
+    2004
+   ],
+   "text": "radshöfdingen i sällskap med",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    1982,
+    1313,
+    2081
+   ],
+   "text": "några dess wänner uppe¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    2052,
+    1352,
+    2133
+   ],
+   "text": "hållit sig intil halfwa nat¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1957,
+    86,
+    2295,
+    188
+   ],
+   "text": "Den 1. Maji.",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1582,
+    135,
+    2686,
+    271
+   ],
+   "text": "ter på en källare här i Staden;",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1531,
+    242,
+    2697,
+    364
+   ],
+   "text": "utan ock, efter det Häradshöfdingen",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1575,
+    327,
+    2676,
+    438
+   ],
+   "text": "af Engeström, då han från Herr Ge¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1581,
+    406,
+    2659,
+    529
+   ],
+   "text": "neralMajoren Puhlin återkommit,",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2715,
+    435,
+    2843,
+    517
+   ],
+   "text": "15.",
+   "conf": 0.754
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2745,
+    506,
+    2843,
+    613
+   ],
+   "text": "24.) 1.",
+   "conf": 0.748
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1576,
+    508,
+    2677,
+    634
+   ],
+   "text": "fått höra at något skulle förestå",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1569,
+    580,
+    2652,
+    699
+   ],
+   "text": "och at Engeström blifwit anmodad",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1577,
+    662,
+    2668,
+    804
+   ],
+   "text": "sådant efterse, nattetiden begif¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1569,
+    750,
+    2622,
+    882
+   ],
+   "text": "wit sig til Norr Malms Torg",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1582,
+    849,
+    2660,
+    963
+   ],
+   "text": "och stämt samt hållit möte med",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1573,
+    931,
+    2646,
+    1053
+   ],
+   "text": "Engeström, som då war stadd uti",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1575,
+    1020,
+    2649,
+    1139
+   ],
+   "text": "det af Puhlin honom uplåtne",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1573,
+    1118,
+    2664,
+    1229
+   ],
+   "text": "ärende, samt sedermera jemte",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1571,
+    1189,
+    2659,
+    1316
+   ],
+   "text": "Engeström sökt at om det som",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1569,
+    1287,
+    2676,
+    1413
+   ],
+   "text": "med Konungen sig tildra¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1559,
+    1368,
+    2639,
+    1498
+   ],
+   "text": "git efter midnatten och på",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1568,
+    1465,
+    2671,
+    1598
+   ],
+   "text": "en tid samt på et sätt, som",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1572,
+    1545,
+    2665,
+    1690
+   ],
+   "text": "är i Högsta måtto misstänkt",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1567,
+    1619,
+    2616,
+    1769
+   ],
+   "text": "Lämna Herr GeneralMajoren",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1567,
+    1711,
+    2630,
+    1884
+   ],
+   "text": "Puhlin underrättelse, derige¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1554,
+    1832,
+    2606,
+    1955
+   ],
+   "text": "nom han ådagalagt sin",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1560,
+    1926,
+    2669,
+    2031
+   ],
+   "text": "hug at till alla delar efter¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1554,
+    2014,
+    2692,
+    2107
+   ],
+   "text": "komma hwad honom af Puhlin",
+   "conf": 0.995
+  }
+ ]
+}

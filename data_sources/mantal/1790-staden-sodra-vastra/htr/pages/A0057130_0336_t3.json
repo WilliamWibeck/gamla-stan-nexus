@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0336_t3.jpg",
+ "width": 896,
+ "height": 859,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    86,
+    628,
+    167
+   ],
+   "text": "Supercargeurs",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    121,
+    654,
+    211
+   ],
+   "text": "änkefrun Johan",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    184,
+    648,
+    287
+   ],
+   "text": "Sophe Brath",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    235,
+    647,
+    320
+   ],
+   "text": "1: gd uti",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    300,
+    659,
+    357
+   ],
+   "text": "pigan",
+   "conf": 0.981
+  }
+ ]
+}

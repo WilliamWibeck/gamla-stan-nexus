@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0252_t1.jpg",
+ "width": 923,
+ "height": 948,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    377,
+    653,
+    471
+   ],
+   "text": "No 660. Transport",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    79,
+    438,
+    652,
+    559
+   ],
+   "text": "Afledne Lerfts¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    65,
+    521,
+    639,
+    641
+   ],
+   "text": "1033 Krämaren Wendts",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    593,
+    608,
+    706
+   ],
+   "text": "Arf.s Hus.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    663,
+    614,
+    759
+   ],
+   "text": "är hyra",
+   "conf": 0.771
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    738,
+    599,
+    832
+   ],
+   "text": "Rsdr 138: 16.",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    786,
+    665,
+    899
+   ],
+   "text": "14: dubl: fem tl",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    861,
+    566,
+    946
+   ],
+   "text": "13: en kl: do",
+   "conf": 0.917
+  }
+ ]
+}

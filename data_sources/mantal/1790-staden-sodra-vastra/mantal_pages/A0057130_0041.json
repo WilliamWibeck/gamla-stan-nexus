@@ -1,0 +1,199 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  2,
+  5,
+  8,
+  9,
+  12,
+  15,
+  22,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Wicturen Handl.",
+    "head_name": "Sr 147",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ms Ryberg",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "Bodbetjenten",
+    "head_name": "Jon: Tunberg",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Gossne",
+    "head_name": "Abr. Björckström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh: Hallarm",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "Pet: Lundahl",
+    "head_name": "Pet: Lundahl",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "husgål:n",
+      "name": "Sta",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Bergström",
+      "name": "Bergström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 21,
+   "answer": {
+    "head_title": "Styrms",
+    "head_name": "An: Cath. Kuhlman",
+    "head_sex": null,
+    "head_age": 47,
+    "widow": true,
+    "people": [
+     {
+      "role": "systen",
+      "name": "do",
+      "count": 1,
+      "ages": [
+       9,
+       15
+      ]
+     },
+     {
+      "role": "gos",
+      "name": "Rätts Anscultanten A: J:",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 23,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Pet: Rundgren",
+    "head_sex": null,
+    "head_age": 54,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 28,
+   "answer": {
+    "head_title": "vänkgehäf",
+    "head_name": "Kjellström",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Baltzar Knolcke",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  8,
+  12,
+  15,
+  22,
+  24
+ ]
+}

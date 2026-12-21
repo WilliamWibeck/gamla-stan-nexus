@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0355_t2.jpg",
+ "width": 886,
+ "height": 899,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    30,
+    614,
+    143
+   ],
+   "text": "Skrädd: Mn",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    107,
+    668,
+    201
+   ],
+   "text": "Ol: Långman",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    160,
+    617,
+    242
+   ],
+   "text": "1. Utcup.",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    205,
+    618,
+    330
+   ],
+   "text": "Lönedr: Lars",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    242,
+    671,
+    338
+   ],
+   "text": "Hellstrand",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    311,
+    620,
+    390
+   ],
+   "text": "1. silf. uti",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    350,
+    677,
+    475
+   ],
+   "text": "Gossen And. Lundgren",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    451,
+    547,
+    543
+   ],
+   "text": "No 904 et gos.",
+   "conf": 0.759
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    513,
+    646,
+    629
+   ],
+   "text": "Groshandl:",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    592,
+    649,
+    691
+   ],
+   "text": "J: F: Julia Hns",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    655,
+    644,
+    740
+   ],
+   "text": "årl: Hyra R: 306.",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    703,
+    673,
+    777
+   ],
+   "text": "mensbot sielf — 269. 21",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    741,
+    635,
+    824
+   ],
+   "text": "18 dubl. fenst.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    783,
+    585,
+    874
+   ],
+   "text": "12 mkl do",
+   "conf": 0.879
+  }
+ ]
+}

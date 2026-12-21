@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0142_t3.jpg",
+ "width": 894,
+ "height": 1364,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    14,
+    648,
+    137
+   ],
+   "text": "Borgmästare",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    89,
+    641,
+    188
+   ],
+   "text": "ankefrun Mo",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    156,
+    642,
+    248
+   ],
+   "text": "Hr Ekerman",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    199,
+    614,
+    286
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    244,
+    644,
+    335
+   ],
+   "text": "Son Paul Sams, v:",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    312,
+    538,
+    380
+   ],
+   "text": "Notarie",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    352,
+    617,
+    440
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    391,
+    626,
+    516
+   ],
+   "text": "Jungfru An Hn",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    453,
+    631,
+    529
+   ],
+   "text": "Dalberg",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    509,
+    628,
+    631
+   ],
+   "text": "dreng. Carl C:",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    563,
+    637,
+    655
+   ],
+   "text": "Wassbom",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    614,
+    637,
+    694
+   ],
+   "text": "1: Sn uhr",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    677,
+    643,
+    761
+   ],
+   "text": "2 pigor",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    723,
+    652,
+    840
+   ],
+   "text": "1: rem med siten",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    806,
+    556,
+    871
+   ],
+   "text": "Meubler.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    830,
+    652,
+    942
+   ],
+   "text": "1: do med siden säng",
+   "conf": 0.93
+  }
+ ]
+}

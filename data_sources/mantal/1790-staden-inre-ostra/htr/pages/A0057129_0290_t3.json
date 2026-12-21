@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0290_t3.jpg",
+ "width": 870,
+ "height": 1102,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    80,
+    601,
+    197
+   ],
+   "text": "Kamar Förwan¬",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    168,
+    601,
+    259
+   ],
+   "text": "ten i Kr: Coll.",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    229,
+    605,
+    363
+   ],
+   "text": "Joh: Wn Karström",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    306,
+    570,
+    427
+   ],
+   "text": "1 guldust",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    445,
+    602,
+    565
+   ],
+   "text": "Wackmäst No",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    536,
+    554,
+    644
+   ],
+   "text": "Bjurling",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    603,
+    590,
+    711
+   ],
+   "text": "wid Fortif: Cont:",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    663,
+    599,
+    761
+   ],
+   "text": "1: silf: uti",
+   "conf": 0.893
+  }
+ ]
+}

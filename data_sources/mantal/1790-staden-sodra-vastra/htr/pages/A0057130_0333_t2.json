@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0333_t2.jpg",
+ "width": 1042,
+ "height": 1255,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    80,
+    639,
+    204
+   ],
+   "text": "Supercargeuren",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    160,
+    619,
+    255
+   ],
+   "text": "S: Fr: Koschell",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    216,
+    615,
+    297
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    272,
+    625,
+    343
+   ],
+   "text": "Frun",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    318,
+    624,
+    397
+   ],
+   "text": "1: gl uhr",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    377,
+    626,
+    468
+   ],
+   "text": "Brodren Wm",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    425,
+    550,
+    495
+   ],
+   "text": "blind",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    470,
+    595,
+    537
+   ],
+   "text": "1: Sr ehr.",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    520,
+    636,
+    620
+   ],
+   "text": "Jungfru An: Mn",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    578,
+    571,
+    657
+   ],
+   "text": "Åberg",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    632,
+    631,
+    736
+   ],
+   "text": "4. pigor",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    715,
+    622,
+    816
+   ],
+   "text": "2 rum med sida",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    798,
+    558,
+    861
+   ],
+   "text": "mentelen.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    836,
+    599,
+    945
+   ],
+   "text": "1: pr Hästar",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    911,
+    624,
+    1034
+   ],
+   "text": "Lagnuijen J:",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    990,
+    638,
+    1084
+   ],
+   "text": "Junggren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    1018,
+    626,
+    1149
+   ],
+   "text": "Kutsken Joh:",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1113,
+    624,
+    1201
+   ],
+   "text": "Wallin.",
+   "conf": 0.941
+  }
+ ]
+}

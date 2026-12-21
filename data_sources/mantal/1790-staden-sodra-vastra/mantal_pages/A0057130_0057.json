@@ -1,0 +1,356 @@
+{
+ "version": 2,
+ "n_lines": 46,
+ "model_heads": [
+  2,
+  8,
+  11,
+  17,
+  20,
+  23,
+  26,
+  32,
+  34,
+  37
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Gros Handl.",
+    "head_name": "Horsing",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1 gr uhr",
+     "2: rum med sedan"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 10,
+   "answer": {
+    "head_title": "Målar.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: do med sidan",
+     "och förgyld Dång."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 16,
+   "answer": {
+    "head_title": "Cont:",
+    "head_name": "Gust: Spolander",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "C: G: Ekholm",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: silfpuhr",
+     "1: par wagns"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 19,
+   "answer": {
+    "head_title": "Laquaijen",
+    "head_name": "Don Setterberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "Kutskan",
+    "head_name": "Jon",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Cath Dahl",
+      "count": 1,
+      "ages": [
+       5,
+       23,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       22,
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Groshandlare",
+    "head_name": "Langenberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Fru",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "man",
+      "name": "skrift i Comp.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "med",
+      "name": "Tottie Arfvidson",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rgd uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 33,
+   "answer": {
+    "head_title": "Laquaijen",
+    "head_name": "Almgren",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 36,
+   "answer": {
+    "head_title": "Kutsk:",
+    "head_name": "Catofski",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Åkerlund",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 37,
+   "first": 37,
+   "last": 46,
+   "answer": {
+    "head_title": "Kokarskan",
+    "head_name": "Lisa Abelman",
+    "head_sex": "f",
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": [
+       43,
+       23,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       22,
+       24
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "menbler",
+     "1: do med do och säng med förgyl och Eqvipaga",
+     "hästar",
+     "3. st. wagnsgästar",
+     "1. tjenst häst."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  11,
+  17,
+  20,
+  23,
+  26,
+  32,
+  34,
+  37
+ ]
+}

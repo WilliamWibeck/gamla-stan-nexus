@@ -1,0 +1,166 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "heads": [
+  2,
+  8,
+  11,
+  18
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Sprullägaren",
+    "head_name": "Pet: Eklund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       64
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "hust.",
+     "Schola mäste",
+     "70"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 10,
+   "answer": {
+    "head_title": "Änkan",
+    "head_name": "Cath: Lisa Björck",
+    "head_sex": "f",
+    "head_age": 18,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Öfver Ståth",
+    "head_name": "Ma Lisa Scherbeck",
+    "head_sex": "f",
+    "head_age": 33,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Wänänen",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "Ämb: förswar.",
+     "utan tjenst"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 32,
+   "answer": {
+    "head_title": "Bildhuggar.",
+    "head_name": "Jan Pet: Hyckert",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Sv: Åman",
+      "count": 1,
+      "ages": [
+       1,
+       32,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Håller Kong N:",
+      "count": 1,
+      "ages": [
+       22,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "systren",
+      "name": "Engelhamdn",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piquen",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "Hust.",
+     "lierer bli skrefwen.",
+     "Kr: Lager Källare",
+     "1: gulduse",
+     "Hust."
+    ],
+    "rent": null
+   }
+  }
+ ]
+}

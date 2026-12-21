@@ -1,0 +1,378 @@
+{
+ "image": "A0057129_0270.jpg",
+ "width": 5000,
+ "height": 3764,
+ "crop": [
+  575,
+  218,
+  1539,
+  3402
+ ],
+ "columns": {
+  "numbers": [
+   575,
+   765
+  ],
+  "name": [
+   765,
+   1308
+  ],
+  "ages": [
+   1308,
+   1539
+  ]
+ },
+ "lines": [
+  {
+   "text": "Transport",
+   "conf": 0.997,
+   "bbox": [
+    975,
+    577,
+    1216,
+    680
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 1
+  },
+  {
+   "text": "Skrädd. Matts",
+   "conf": 0.877,
+   "bbox": [
+    749,
+    627,
+    1217,
+    782
+   ],
+   "numbers": "Ibm — 4",
+   "age": null,
+   "n": 2
+  },
+  {
+   "text": "Backman",
+   "conf": 0.982,
+   "bbox": [
+    826,
+    732,
+    1236,
+    842
+   ],
+   "numbers": "S: 2098",
+   "age": null,
+   "n": 3
+  },
+  {
+   "text": "1: silf. uhr",
+   "conf": 0.914,
+   "bbox": [
+    878,
+    810,
+    1201,
+    892
+   ],
+   "numbers": null,
+   "age": "28",
+   "n": 4
+  },
+  {
+   "text": "ljust.",
+   "conf": 0.7,
+   "bbox": [
+    938,
+    860,
+    1203,
+    957
+   ],
+   "numbers": null,
+   "age": "28/25",
+   "n": 5
+  },
+  {
+   "text": "1: gulduss",
+   "conf": 0.842,
+   "bbox": [
+    876,
+    917,
+    1189,
+    1004
+   ],
+   "numbers": null,
+   "age": "12",
+   "n": 6
+  },
+  {
+   "text": "1 Sr 3 Dr",
+   "conf": 0.884,
+   "bbox": [
+    869,
+    977,
+    1200,
+    1097
+   ],
+   "numbers": null,
+   "age": "3/13",
+   "n": 7
+  },
+  {
+   "text": "Gesäl: Joh: G:",
+   "conf": 0.952,
+   "bbox": [
+    746,
+    1094,
+    1216,
+    1238
+   ],
+   "numbers": null,
+   "age": "2/2/2/26",
+   "n": 8
+  },
+  {
+   "text": "Brandt",
+   "conf": 0.97,
+   "bbox": [
+    895,
+    1187,
+    1232,
+    1276
+   ],
+   "numbers": null,
+   "age": "21",
+   "n": 9
+  },
+  {
+   "text": "1: silf. uhr",
+   "conf": 0.964,
+   "bbox": [
+    898,
+    1237,
+    1222,
+    1334
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 10
+  },
+  {
+   "text": "Goben Jan:",
+   "conf": 0.832,
+   "bbox": [
+    747,
+    1300,
+    1214,
+    1438
+   ],
+   "numbers": null,
+   "age": "15/4",
+   "n": 11
+  },
+  {
+   "text": "Lindgren",
+   "conf": 0.999,
+   "bbox": [
+    897,
+    1389,
+    1221,
+    1458
+   ],
+   "numbers": null,
+   "age": "15",
+   "n": 12
+  },
+  {
+   "text": "hjelphustrun",
+   "conf": 0.942,
+   "bbox": [
+    771,
+    1460,
+    1248,
+    1568
+   ],
+   "numbers": null,
+   "age": "62",
+   "n": 13
+  },
+  {
+   "text": "Cath: Brobeck",
+   "conf": 0.95,
+   "bbox": [
+    774,
+    1516,
+    1248,
+    1634
+   ],
+   "numbers": null,
+   "age": "4",
+   "n": 14
+  },
+  {
+   "text": "Klädståendes",
+   "conf": 0.897,
+   "bbox": [
+    772,
+    1662,
+    1235,
+    1840
+   ],
+   "numbers": "A:o 1099",
+   "age": null,
+   "n": 15
+  },
+  {
+   "text": "No 43.",
+   "conf": 0.991,
+   "bbox": [
+    826,
+    1790,
+    1105,
+    1886
+   ],
+   "numbers": "No 1093",
+   "age": null,
+   "n": 16
+  },
+  {
+   "text": "N:o 707 8 708.",
+   "conf": 0.845,
+   "bbox": [
+    871,
+    1902,
+    1139,
+    1991
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 17
+  },
+  {
+   "text": "Finska Kyrkans",
+   "conf": 0.968,
+   "bbox": [
+    774,
+    1978,
+    1243,
+    2116
+   ],
+   "numbers": "181 1100.",
+   "age": null,
+   "n": 18
+  },
+  {
+   "text": "hus",
+   "conf": 0.809,
+   "bbox": [
+    876,
+    2071,
+    1074,
+    2187
+   ],
+   "numbers": "181 Nov:",
+   "age": null,
+   "n": 19
+  },
+  {
+   "text": "19: dubl: senstl",
+   "conf": 0.88,
+   "bbox": [
+    783,
+    2130,
+    1223,
+    2261
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 20
+  },
+  {
+   "text": "9 enkl do",
+   "conf": 0.753,
+   "bbox": [
+    785,
+    2208,
+    1137,
+    2316
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 21
+  },
+  {
+   "text": "116 Rp 32 ß hyra",
+   "conf": 0.955,
+   "bbox": [
+    778,
+    2270,
+    1164,
+    2393
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 22
+  },
+  {
+   "text": "Axl. Hyra Riks¬",
+   "conf": 0.831,
+   "bbox": [
+    774,
+    2341,
+    1237,
+    2476
+   ],
+   "numbers": "str — 1",
+   "age": null,
+   "n": 23
+  },
+  {
+   "text": "dalr 116: 32.",
+   "conf": 0.914,
+   "bbox": [
+    811,
+    2428,
+    1202,
+    2549
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 24
+  },
+  {
+   "text": "hwarföre Kyr¬",
+   "conf": 0.96,
+   "bbox": [
+    775,
+    2474,
+    1229,
+    2621
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 25
+  },
+  {
+   "text": "Koherden Vale¬",
+   "conf": 0.968,
+   "bbox": [
+    774,
+    2566,
+    1227,
+    2680
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 26
+  },
+  {
+   "text": "nius Debiteras.",
+   "conf": 0.955,
+   "bbox": [
+    780,
+    2636,
+    1211,
+    2737
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 27
+  }
+ ]
+}

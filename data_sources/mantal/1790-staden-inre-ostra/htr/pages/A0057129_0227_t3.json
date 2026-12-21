@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0227_t3.jpg",
+ "width": 875,
+ "height": 1231,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    96,
+    651,
+    205
+   ],
+   "text": "Ullkammaren",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    166,
+    639,
+    255
+   ],
+   "text": "Pet: Sjöberg",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    231,
+    635,
+    309
+   ],
+   "text": "1. silf. uhr",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    289,
+    595,
+    380
+   ],
+   "text": "hos Obbarina N: 631.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    327,
+    641,
+    420
+   ],
+   "text": "Gust.",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    477,
+    371,
+    640,
+    450
+   ],
+   "text": "2 Sr",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    414,
+    562,
+    522
+   ],
+   "text": "B: ur Skrädd: Gesälle",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    592,
+    661,
+    706
+   ],
+   "text": "Peruquemak.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    672,
+    658,
+    795
+   ],
+   "text": "Gesäls Ank:",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    735,
+    650,
+    858
+   ],
+   "text": "An: Cath: Geutz",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    445,
+    796,
+    619,
+    876
+   ],
+   "text": "1 dr",
+   "conf": 0.791
+  }
+ ]
+}

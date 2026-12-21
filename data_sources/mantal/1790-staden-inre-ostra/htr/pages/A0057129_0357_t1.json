@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0357_t1.jpg",
+ "width": 881,
+ "height": 884,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    360,
+    632,
+    456
+   ],
+   "text": "18910 Transport",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    373,
+    374,
+    465
+   ],
+   "text": "N: 910",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    424,
+    589,
+    541
+   ],
+   "text": "Sillpack. Joh:",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    83,
+    492,
+    141,
+    583
+   ],
+   "text": "435",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    487,
+    618,
+    623
+   ],
+   "text": "Björckmans hus",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    575,
+    645,
+    675
+   ],
+   "text": "årl hyra",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    649,
+    536,
+    743
+   ],
+   "text": "Rsdr: 116: 32.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    700,
+    640,
+    825
+   ],
+   "text": "8: dubl: fenstl",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    779,
+    566,
+    882
+   ],
+   "text": "3 mkl do",
+   "conf": 0.868
+  }
+ ]
+}

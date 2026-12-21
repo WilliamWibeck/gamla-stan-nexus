@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0144_t2.jpg",
+ "width": 937,
+ "height": 966,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    76,
+    669,
+    201
+   ],
+   "text": "Guldsmeds Ap¬",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    154,
+    671,
+    264
+   ],
+   "text": "säls Änk: M:t",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    216,
+    623,
+    311
+   ],
+   "text": "Cath: Stoltz",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    292,
+    645,
+    393
+   ],
+   "text": "är Barnmorska¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    353,
+    670,
+    438
+   ],
+   "text": "pigan",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    494,
+    676,
+    642
+   ],
+   "text": "Juda Betjent:",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    603,
+    673,
+    697
+   ],
+   "text": "Levin. Sam: Meijer",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    660,
+    671,
+    773
+   ],
+   "text": "tynstl",
+   "conf": 0.731
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    727,
+    652,
+    809
+   ],
+   "text": "3 Sr.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    779,
+    671,
+    892
+   ],
+   "text": "man skrift hos Jac.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    865,
+    579,
+    951
+   ],
+   "text": "Isac N: 383.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    479,
+    896,
+    672,
+    964
+   ],
+   "text": "pigan",
+   "conf": 0.952
+  }
+ ]
+}

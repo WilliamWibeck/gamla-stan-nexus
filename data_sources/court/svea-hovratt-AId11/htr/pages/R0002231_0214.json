@@ -1,0 +1,672 @@
+{
+ "image": "R0002231_0214.jpg",
+ "width": 3000,
+ "height": 2396,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    550,
+    60,
+    1007,
+    148
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    138,
+    1347,
+    256
+   ],
+   "text": "got som angeck detta. Sjelf Sy¬",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    217,
+    1299,
+    334
+   ],
+   "text": "slosatt för och eftermiddagar,",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    300,
+    1304,
+    409
+   ],
+   "text": "tänkte jag hwarken på honom",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    381,
+    1300,
+    482
+   ],
+   "text": "eller hans plan, som jag att",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    449,
+    1345,
+    558
+   ],
+   "text": "mer och mer trodde omöjelig.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    535,
+    1364,
+    643
+   ],
+   "text": "När jag åter kom till Stockholm",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    621,
+    1352,
+    724
+   ],
+   "text": "sade han mig, at på nästa Masque",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    692,
+    1347,
+    809
+   ],
+   "text": "rade skulle saken wißerligen skje,",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    767,
+    1341,
+    884
+   ],
+   "text": "bad mig gå dit, hvilket jag ock",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    864,
+    1337,
+    969
+   ],
+   "text": "gjorde, men jag förblef ej där",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    937,
+    1342,
+    1052
+   ],
+   "text": "mycket länge, sedan jag hwar¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1010,
+    1364,
+    1124
+   ],
+   "text": "ken sökt, råkat eller igenkänt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1087,
+    1353,
+    1200
+   ],
+   "text": "Ankarström. Fredagen därpå",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1169,
+    1296,
+    1284
+   ],
+   "text": "fördes åter af Ankarström",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1259,
+    1333,
+    1364
+   ],
+   "text": "samma tal. Händelsen gjor¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1339,
+    1334,
+    1440
+   ],
+   "text": "de, at jag den dagen på et",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1408,
+    1324,
+    1520
+   ],
+   "text": "Spisqwarter råkte Öfwerste",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1484,
+    1349,
+    1597
+   ],
+   "text": "Lieutenant Lilljehorn.- Jag fölg¬",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1565,
+    1309,
+    1676
+   ],
+   "text": "de hem till honom om efter¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1645,
+    1363,
+    1748
+   ],
+   "text": "middagen, berättade honom",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1720,
+    1344,
+    1831
+   ],
+   "text": "at en man som jag ej namn",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1797,
+    1335,
+    1904
+   ],
+   "text": "de, sade sig jemt trakta efter",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1862,
+    1307,
+    1984
+   ],
+   "text": "Konungens Lif, berättade ho¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1944,
+    1300,
+    2053
+   ],
+   "text": "nom hwad som nöjeligen",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    2012,
+    1345,
+    2139
+   ],
+   "text": "på en Masquerade kunde hän¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    2100,
+    1329,
+    2212
+   ],
+   "text": "da, hwad som redan på en",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1928,
+    66,
+    2414,
+    149
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    145,
+    2720,
+    238
+   ],
+   "text": "Opera warit ämnat, detta alt,",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    221,
+    2754,
+    331
+   ],
+   "text": "utan at gå in i någon detaille",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    314,
+    2639,
+    410
+   ],
+   "text": "om personer eller nämna",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    368,
+    2716,
+    483
+   ],
+   "text": "Ankarström. Jag bad honom, in",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    455,
+    2736,
+    567
+   ],
+   "text": "fall någon sådan händelse skulle",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    532,
+    2710,
+    655
+   ],
+   "text": "inträffa, gjemast ärbjuda sin",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    616,
+    2735,
+    726
+   ],
+   "text": "person och Gardets tjenst, åt Hans",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    685,
+    2694,
+    801
+   ],
+   "text": "Kongl: Höghet KronPrintsen och",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    785,
+    2707,
+    892
+   ],
+   "text": "Drottningen. Detta lofwade",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    868,
+    2719,
+    969
+   ],
+   "text": "han i fall något skulle hända",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    938,
+    2701,
+    1059
+   ],
+   "text": "Konungen. Emellan Öfwer¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1027,
+    2695,
+    1141
+   ],
+   "text": "stalieutenanten Lilljehorn och",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1105,
+    2721,
+    1213
+   ],
+   "text": "mig är hwarken förr eller",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1180,
+    2691,
+    1287
+   ],
+   "text": "sedan något mera passerat.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    1254,
+    2704,
+    1367
+   ],
+   "text": "hans öde ömar mig hjerteli¬",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1341,
+    2688,
+    1452
+   ],
+   "text": "gen, wida bör det dock skill¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    1412,
+    2687,
+    1529
+   ],
+   "text": "jas ifrån mitt. Han har ej",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1491,
+    2713,
+    1622
+   ],
+   "text": "welat blifwa min angifvare",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1584,
+    2704,
+    1697
+   ],
+   "text": "det är sant, men har nyttjat",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    1659,
+    2693,
+    1775
+   ],
+   "text": "mitt förtroende för at fräl¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    1735,
+    2728,
+    1858
+   ],
+   "text": "sa Konungen från det försåt,",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    1827,
+    2694,
+    1952
+   ],
+   "text": "som lagts emot deß Person,",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1912,
+    2698,
+    2046
+   ],
+   "text": "då jag, nu min egen angifwa",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1996,
+    2694,
+    2105
+   ],
+   "text": "re, ej kan framte en enda",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    2072,
+    2700,
+    2208
+   ],
+   "text": "ursäkt för mitt upförande.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1701,
+    2153,
+    2703,
+    2286
+   ],
+   "text": "Den fredagen blef Masqueraden",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2813,
+    111,
+    2871,
+    193
+   ],
+   "text": "35",
+   "conf": 0.935
+  }
+ ]
+}

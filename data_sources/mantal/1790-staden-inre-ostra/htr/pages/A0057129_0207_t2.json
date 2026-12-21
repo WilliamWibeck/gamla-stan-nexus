@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0207_t2.jpg",
+ "width": 879,
+ "height": 1030,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    26,
+    637,
+    166
+   ],
+   "text": "Lagnay änkt",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    121,
+    589,
+    231
+   ],
+   "text": "Mo Lena",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    175,
+    674,
+    271
+   ],
+   "text": "Bergström",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    241,
+    672,
+    349
+   ],
+   "text": "dan, Claes, ofärdigt",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    313,
+    640,
+    428
+   ],
+   "text": "spelne för Ekorne Ja¬",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    392,
+    407,
+    460
+   ],
+   "text": "brique.",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    412,
+    683,
+    531
+   ],
+   "text": "datr: Mr Sta i",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    616,
+    688,
+    747
+   ],
+   "text": "Skrädd: Gesäln",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    721,
+    658,
+    816
+   ],
+   "text": "Lars Arnell.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    878,
+    624,
+    998
+   ],
+   "text": "både hos Rosander",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    944,
+    482,
+    1012
+   ],
+   "text": "N: 566.",
+   "conf": 0.924
+  }
+ ]
+}

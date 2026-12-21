@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0227_t1.jpg",
+ "width": 900,
+ "height": 1076,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    366,
+    659,
+    459
+   ],
+   "text": "N: 551. Transport",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    81,
+    442,
+    645,
+    565
+   ],
+   "text": "Sm 801 För detta Lank¬",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    513,
+    649,
+    635
+   ],
+   "text": "Mak. J: G: Wexell",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    574,
+    638,
+    699
+   ],
+   "text": "1 gd uhr.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    694,
+    652,
+    830
+   ],
+   "text": "Magazis änkt",
+   "conf": 0.601
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    796,
+    641,
+    909
+   ],
+   "text": "Sigrid Kempe",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    882,
+    640,
+    953
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    920,
+    647,
+    1048
+   ],
+   "text": "håller Krog",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    993,
+    536,
+    1072
+   ],
+   "text": "No 139.",
+   "conf": 0.998
+  }
+ ]
+}

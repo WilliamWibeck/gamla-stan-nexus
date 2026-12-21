@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0201_t1.jpg",
+ "width": 1027,
+ "height": 1337,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    344,
+    645,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    415,
+    641,
+    552
+   ],
+   "text": "Städerskan Lisa",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    519,
+    639,
+    618
+   ],
+   "text": "Ulr. Wallema¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    589,
+    633,
+    715
+   ],
+   "text": "hos Not: i Kr: Coll:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    649,
+    645,
+    762
+   ],
+   "text": "S: D: Lundmarck N: 489.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    763,
+    638,
+    900
+   ],
+   "text": "Dragon hust.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    865,
+    641,
+    982
+   ],
+   "text": "Lina Zetterberg",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    939,
+    583,
+    1030
+   ],
+   "text": "1 do",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    998,
+    641,
+    1098
+   ],
+   "text": "lefver grund mån",
+   "conf": 0.763
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    1059,
+    638,
+    1201
+   ],
+   "text": "tjenstf. An: Lov:",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1133,
+    634,
+    1220
+   ],
+   "text": "Lagander",
+   "conf": 0.979
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0134_t3.jpg",
+ "width": 942,
+ "height": 1349,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    68,
+    670,
+    243
+   ],
+   "text": "Tyske Kyrkans",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    172,
+    563,
+    270
+   ],
+   "text": "hus.",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    276,
+    659,
+    394
+   ],
+   "text": "41: dubl: fenstl",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    349,
+    625,
+    437
+   ],
+   "text": "43: mk. do",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    410,
+    620,
+    524
+   ],
+   "text": "2 mindre do",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    504,
+    581,
+    636
+   ],
+   "text": "härlig Hyra",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    601,
+    600,
+    711
+   ],
+   "text": "RD: 265. 26 2/3",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    688,
+    657,
+    805
+   ],
+   "text": "1. waning outsynd.",
+   "conf": 0.86
+  }
+ ]
+}

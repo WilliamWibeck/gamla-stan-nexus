@@ -1,0 +1,152 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  16,
+  18,
+  22,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 15,
+   "answer": {
+    "head_title": "Änke Fru",
+    "head_name": "A: C: Hofling",
+    "head_sex": "f",
+    "head_age": 65,
+    "widow": true,
+    "people": [
+     {
+      "role": "syster",
+      "name": "Dr",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Wilde",
+      "count": 1,
+      "ages": [
+       63
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Berents",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rdr 22:10:8.",
+     "10: dubl. fenst.",
+     "wenkla do"
+    ],
+    "rent": "22:10:8."
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 17,
+   "answer": {
+    "head_title": "Cancellisten i Kr: Colle",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Contoren och Chor",
+    "head_name": "Joh: Fr: Hedeberg",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": "14"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "Songaren",
+    "head_name": "Fr: Schultz",
+    "head_sex": null,
+    "head_age": 52,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "ljust.",
+     "83 1/3 Rh: lön vid Operan"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 34,
+   "answer": {
+    "head_title": "För Söken",
+    "head_name": "Ma Wildet",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "g: dubl: fenst.",
+     "15: mela do"
+    ],
+    "rent": "93: 16"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  16,
+  18,
+  22,
+  28
+ ]
+}

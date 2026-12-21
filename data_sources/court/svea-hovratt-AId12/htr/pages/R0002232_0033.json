@@ -1,0 +1,612 @@
+{
+ "image": "R0002232_0033.jpg",
+ "width": 3000,
+ "height": 2443,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    640,
+    93,
+    1074,
+    220
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    159,
+    1349,
+    293
+   ],
+   "text": "Pechlin woro, om jag rätt min¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    259,
+    1368,
+    364
+   ],
+   "text": "nes, Grefwe Ribbing, Baron Bjelke,",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    329,
+    1359,
+    412
+   ],
+   "text": "Baron Hermelin, Cancellie Rådet",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    416,
+    1364,
+    523
+   ],
+   "text": "von Engeström, Öfwerste Lieutenant",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    478,
+    1389,
+    602
+   ],
+   "text": "Lilljehorn, Baron Ehrensvärd, tvän¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    584,
+    1332,
+    689
+   ],
+   "text": "ne unge officerare, dem jag",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    655,
+    1338,
+    756
+   ],
+   "text": "ej kände, men en af dem",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    729,
+    1378,
+    859
+   ],
+   "text": "sades mig heta Strutsenfeldt,",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    813,
+    1338,
+    931
+   ],
+   "text": "samt et Fruentimmer.",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    880,
+    1363,
+    990
+   ],
+   "text": "Under mitt wistande där, hörde",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    958,
+    1350,
+    1093
+   ],
+   "text": "jag ingen discours eller kan",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1044,
+    1296,
+    1191
+   ],
+   "text": "påminna mig något, som",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1125,
+    1280,
+    1281
+   ],
+   "text": "föreföll mig misstänkt;",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1233,
+    1370,
+    1338
+   ],
+   "text": "icke eller talade jag många",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1325,
+    1330,
+    1426
+   ],
+   "text": "ord vid någon annan än",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1403,
+    1320,
+    1519
+   ],
+   "text": "en af de unge officerarne,",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1487,
+    1333,
+    1598
+   ],
+   "text": "i anledning af någon",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1572,
+    1305,
+    1684
+   ],
+   "text": "poime, som war införd i",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1649,
+    1368,
+    1769
+   ],
+   "text": "dagbladen, och med Baron",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1737,
+    1330,
+    1863
+   ],
+   "text": "Bjelke, med hwilken jag",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1809,
+    1329,
+    1925
+   ],
+   "text": "under ett samtal åtföljde",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1903,
+    1360,
+    2018
+   ],
+   "text": "i ett af rummen, där han",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1984,
+    1340,
+    2096
+   ],
+   "text": "ibland annat beklagade",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    2079,
+    1365,
+    2181
+   ],
+   "text": "vart rikes swåra tilstånd.",
+   "conf": 0.934
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1927,
+    110,
+    2292,
+    214
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    165,
+    2662,
+    294
+   ],
+   "text": "och försäkrade mig at vi in¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    254,
+    2638,
+    373
+   ],
+   "text": "gen minut woro säkra för",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    333,
+    2597,
+    431
+   ],
+   "text": "olycklige cathastropher, till",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    413,
+    2627,
+    528
+   ],
+   "text": "ock med denne dagen; jag",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    493,
+    2639,
+    610
+   ],
+   "text": "frågade då med inqvietude,",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    569,
+    2619,
+    683
+   ],
+   "text": "hwad som nu egenteligen",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    643,
+    2649,
+    773
+   ],
+   "text": "kunde fruktas, han sva¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    709,
+    2676,
+    831
+   ],
+   "text": "rade: Kanhända en atten¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    809,
+    2659,
+    912
+   ],
+   "text": "tat emot Banqven; och då",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    892,
+    2616,
+    1033
+   ],
+   "text": "jag frågade: af hvilken?",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    980,
+    2616,
+    1117
+   ],
+   "text": "swarade han, at jag det",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    1064,
+    2613,
+    1220
+   ],
+   "text": "wäl finge se, och bad",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    1172,
+    2617,
+    1298
+   ],
+   "text": "mig säga sig i fall jag",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    1267,
+    2639,
+    1406
+   ],
+   "text": "något finge höra derom.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1595,
+    1339,
+    2649,
+    1505
+   ],
+   "text": "Jag blef bestört at al¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    1441,
+    2667,
+    1588
+   ],
+   "text": "tid höra omtalas men.",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    1538,
+    2628,
+    1684
+   ],
+   "text": "niskor, syslosatte med för¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1631,
+    2662,
+    1777
+   ],
+   "text": "störandet af det allmänna",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    1718,
+    2647,
+    1858
+   ],
+   "text": "lugnet, och allestädes träf¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    1794,
+    2652,
+    1966
+   ],
+   "text": "fa andre, som med rygten",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1600,
+    1894,
+    2611,
+    2005
+   ],
+   "text": "derom, merendels o¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    1984,
+    2597,
+    2123
+   ],
+   "text": "grundade, i sin mohn",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    2058,
+    2461,
+    2202
+   ],
+   "text": "göra det samma.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    2139,
+    2661,
+    2243
+   ],
+   "text": "Jag geck kort derefter",
+   "conf": 0.998
+  }
+ ]
+}

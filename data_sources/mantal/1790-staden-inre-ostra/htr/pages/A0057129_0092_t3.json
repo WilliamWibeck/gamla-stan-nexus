@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0092_t3.jpg",
+ "width": 934,
+ "height": 1409,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    28,
+    648,
+    150
+   ],
+   "text": "Öfwersten på",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    111,
+    650,
+    194
+   ],
+   "text": "CarlsCrona Stat¬",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    158,
+    655,
+    245
+   ],
+   "text": "von Fracken",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    219,
+    657,
+    291
+   ],
+   "text": "1: gulduse.",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    273,
+    670,
+    374
+   ],
+   "text": "dreng: Holmgren",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    325,
+    657,
+    408
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    385,
+    659,
+    484
+   ],
+   "text": "1: Rum med sidan",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    451,
+    590,
+    534
+   ],
+   "text": "Meulder.",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    578,
+    505,
+    649
+   ],
+   "text": "N: 212.",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    592,
+    660,
+    733
+   ],
+   "text": "Directeur. Hell¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    690,
+    643,
+    781
+   ],
+   "text": "mans ljus.",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    749,
+    662,
+    860
+   ],
+   "text": "url: hyra d: 200.",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    822,
+    659,
+    914
+   ],
+   "text": "8 dubl. femstl",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    885,
+    563,
+    967
+   ],
+   "text": "12: en kl: do",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    944,
+    560,
+    1049
+   ],
+   "text": "2 små do",
+   "conf": 0.978
+  }
+ ]
+}

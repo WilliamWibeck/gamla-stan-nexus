@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0330_t2.jpg",
+ "width": 882,
+ "height": 1147,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    1,
+    538,
+    67
+   ],
+   "text": "No 735 til 742.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    121,
+    59,
+    626,
+    190
+   ],
+   "text": "74 Coopv: Skepp",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    139,
+    622,
+    249
+   ],
+   "text": "I: Nystedt",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    192,
+    622,
+    278
+   ],
+   "text": "1. gd uhr.",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    257,
+    629,
+    333
+   ],
+   "text": "dottren",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    303,
+    640,
+    427
+   ],
+   "text": "Jungfru Mo Lin",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    369,
+    664,
+    463
+   ],
+   "text": "Rubenius",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    434,
+    653,
+    530
+   ],
+   "text": "arle Hyra",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    493,
+    639,
+    581
+   ],
+   "text": "Rdr 589: 21: 4.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    552,
+    636,
+    651
+   ],
+   "text": "outhyrde rum.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    608,
+    662,
+    703
+   ],
+   "text": "49: dubl: fenst.",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    672,
+    618,
+    792
+   ],
+   "text": "3. enklado",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    856,
+    650,
+    986
+   ],
+   "text": "75 Winskjänken",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    939,
+    666,
+    1051
+   ],
+   "text": "S: D: Holtzheit.",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    1006,
+    656,
+    1107
+   ],
+   "text": "Hust:",
+   "conf": 0.815
+  }
+ ]
+}

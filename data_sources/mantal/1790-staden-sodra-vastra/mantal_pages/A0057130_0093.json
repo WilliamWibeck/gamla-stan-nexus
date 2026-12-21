@@ -1,0 +1,158 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  3,
+  12,
+  18
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "språkmäst",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 11,
+   "answer": {
+    "head_title": "Mn von Grenech",
+    "head_name": "Madren An: Lotta",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "kopman",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gardes rustmäste",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "An: Cath:",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Eklund",
+      "count": 1,
+      "ages": [
+       31
+      ]
+     }
+    ],
+    "items": [
+     "man i fält."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 16,
+   "answer": {
+    "head_title": "Actuarien i SS: D:",
+    "head_name": "And: Rosander",
+    "head_sex": null,
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "Kamarskrifn",
+      "name": "i Kam: Coll.",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Arnqvist",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 25,
+   "answer": {
+    "head_title": "Snörmak",
+    "head_name": "Ulr: Diederich",
+    "head_sex": "m",
+    "head_age": 15,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "21 dubl: fenstl",
+     "4 enkt do"
+    ],
+    "rent": "RDr 147: 10: 8."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  12,
+  18
+ ]
+}

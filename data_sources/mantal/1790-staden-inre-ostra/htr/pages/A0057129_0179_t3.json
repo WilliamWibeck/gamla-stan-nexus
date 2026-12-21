@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0179_t3.jpg",
+ "width": 836,
+ "height": 1267,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    13,
+    631,
+    148
+   ],
+   "text": "Slotts Inspectn",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    99,
+    608,
+    216
+   ],
+   "text": "Er. Ström",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    173,
+    593,
+    284
+   ],
+   "text": "1: gulduhr:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    317,
+    622,
+    458
+   ],
+   "text": "LifDrabanten",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    423,
+    615,
+    518
+   ],
+   "text": "J: B: Sverin",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    484,
+    609,
+    628
+   ],
+   "text": "Hushål: An: St:",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    558,
+    629,
+    660
+   ],
+   "text": "Malmgren",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    618,
+    617,
+    707
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  }
+ ]
+}

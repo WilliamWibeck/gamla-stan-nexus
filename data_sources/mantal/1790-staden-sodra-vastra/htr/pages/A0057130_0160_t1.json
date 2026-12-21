@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0160_t1.jpg",
+ "width": 1074,
+ "height": 1345,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    368,
+    670,
+    473
+   ],
+   "text": "Transport",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    447,
+    656,
+    580
+   ],
+   "text": "Laquayhust.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    553,
+    635,
+    637
+   ],
+   "text": "Br: Engberg",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    611,
+    656,
+    716
+   ],
+   "text": "man sor Capit: Zachaus.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    670,
+    655,
+    769
+   ],
+   "text": "tjenstfl: Jul: Berg¬",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    817,
+    622,
+    960
+   ],
+   "text": "Lagman C: 9:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    915,
+    611,
+    993
+   ],
+   "text": "Ahnger",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    964,
+    644,
+    1034
+   ],
+   "text": "1: do uti",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    1016,
+    653,
+    1105
+   ],
+   "text": "dreng. Er. Lindberg",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    1070,
+    632,
+    1171
+   ],
+   "text": "1: rum med sådan",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1129,
+    588,
+    1194
+   ],
+   "text": "Meubler.",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    1153,
+    650,
+    1278
+   ],
+   "text": "1: par wagnshä¬",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1235,
+    481,
+    1313
+   ],
+   "text": "står",
+   "conf": 0.957
+  }
+ ]
+}

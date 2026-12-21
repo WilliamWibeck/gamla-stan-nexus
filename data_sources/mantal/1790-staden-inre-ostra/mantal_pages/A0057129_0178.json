@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  10,
+  14,
+  17,
+  23,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "G: Ramertz",
+    "head_sex": null,
+    "head_age": 56,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       9,
+       2
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       6
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Hindr: Silfverberg",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": true,
+    "people": [
+     {
+      "role": "ges",
+      "name": "Opora",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 15,
+   "answer": {
+    "head_title": "Friseurs",
+    "head_name": "Magd",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "magd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 22,
+   "answer": {
+    "head_title": "Mademn",
+    "head_name": "Cath:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lisa Sellbeck",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gulduhr",
+     "2 dubl: fenstl.",
+     "34 unk: do"
+    ],
+    "rent": "enl: Hejen Rp. 514: 37: 4."
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 26,
+   "answer": {
+    "head_title": "Slotts Timmer",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Ma",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Lina Högberg",
+      "count": 1,
+      "ages": [
+       27,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 30,
+   "answer": {
+    "head_title": "man",
+    "head_name": "Ands Forsberg",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  14,
+  17,
+  23,
+  27
+ ]
+}

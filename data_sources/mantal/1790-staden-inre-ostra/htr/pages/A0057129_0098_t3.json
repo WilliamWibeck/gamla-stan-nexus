@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0098_t3.jpg",
+ "width": 949,
+ "height": 1098,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    37,
+    673,
+    172
+   ],
+   "text": "Knappmak: A:",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    133,
+    641,
+    237
+   ],
+   "text": "Fr. Krook",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    202,
+    641,
+    291
+   ],
+   "text": "1. silf. uhr",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    250,
+    655,
+    335
+   ],
+   "text": "Hußt.",
+   "conf": 0.64
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    312,
+    625,
+    417
+   ],
+   "text": "2 Sr 1 do",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    367,
+    673,
+    489
+   ],
+   "text": "Swärmode: Lotta",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    458,
+    669,
+    549
+   ],
+   "text": "Soph = Brodin",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    516,
+    684,
+    655
+   ],
+   "text": "2 lynsäl: Gott: Christ",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    582,
+    647,
+    663
+   ],
+   "text": "Rabbi",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    643,
+    660,
+    714
+   ],
+   "text": "1: silf. uhn.",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    679,
+    675,
+    784
+   ],
+   "text": "Th: Hofström",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    678,
+    357,
+    786
+   ],
+   "text": "Th:",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    742,
+    646,
+    812
+   ],
+   "text": "1 silf. uhr",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    780,
+    680,
+    901
+   ],
+   "text": "Chosen C: Kellström",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    848,
+    662,
+    922
+   ],
+   "text": "pigan",
+   "conf": 0.98
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0036_t3.jpg",
+ "width": 949,
+ "height": 1008,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    8,
+    679,
+    158
+   ],
+   "text": "Kramhandln",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    120,
+    670,
+    243
+   ],
+   "text": "Hustrun Ulr.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    184,
+    664,
+    281
+   ],
+   "text": "Ström",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    243,
+    648,
+    350
+   ],
+   "text": "man utrikes",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    304,
+    644,
+    407
+   ],
+   "text": "2: dotr",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    416,
+    681,
+    505
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  }
+ ]
+}

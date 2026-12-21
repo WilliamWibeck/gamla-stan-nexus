@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0037_t2.jpg",
+ "width": 917,
+ "height": 1073,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    5,
+    640,
+    39
+   ],
+   "text": "SS: 34.",
+   "conf": 0.386
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    6,
+    662,
+    94
+   ],
+   "text": "Swärmodren",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    55,
+    651,
+    161
+   ],
+   "text": "Capelldrengs",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    115,
+    668,
+    259
+   ],
+   "text": "Änk: Ma Hasselgren",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    271,
+    516,
+    355
+   ],
+   "text": "1792.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    316,
+    678,
+    429
+   ],
+   "text": "RevisionsSecreten",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    403,
+    674,
+    498
+   ],
+   "text": "Nils Wm Marks von",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    458,
+    680,
+    551
+   ],
+   "text": "Wurtenberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    517,
+    616,
+    590
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    557,
+    672,
+    666
+   ],
+   "text": "dreng. Ludv: Dytz",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    630,
+    655,
+    718
+   ],
+   "text": "Hust.",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    472,
+    680,
+    655,
+    789
+   ],
+   "text": "1 dr",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    792,
+    684,
+    924
+   ],
+   "text": "Cancellisten",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    894,
+    666,
+    996
+   ],
+   "text": "i Sjötulla Höök",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    960,
+    650,
+    1050
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.983
+  }
+ ]
+}

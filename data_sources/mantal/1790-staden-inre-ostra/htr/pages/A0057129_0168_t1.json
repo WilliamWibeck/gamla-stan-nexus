@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0168_t1.jpg",
+ "width": 898,
+ "height": 1009,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    377,
+    628,
+    468
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    428,
+    616,
+    563
+   ],
+   "text": "Upbe Skrifn",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    516,
+    617,
+    622
+   ],
+   "text": "Ande Wessman",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    582,
+    622,
+    683
+   ],
+   "text": "hust:",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    643,
+    582,
+    733
+   ],
+   "text": "1 do",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    714,
+    611,
+    823
+   ],
+   "text": "håller Risqv:",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    773,
+    492,
+    870
+   ],
+   "text": "N: 157.",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    822,
+    622,
+    916
+   ],
+   "text": "2 peger",
+   "conf": 0.847
+  }
+ ]
+}

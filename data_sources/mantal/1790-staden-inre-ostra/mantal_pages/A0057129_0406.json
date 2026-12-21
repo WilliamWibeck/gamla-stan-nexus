@@ -1,0 +1,337 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  6,
+  10,
+  13,
+  17,
+  20,
+  23,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hoßen",
+      "name": "i Conditeriet",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 5,
+   "answer": {
+    "head_title": "Dett:",
+    "head_name": "Lundberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gd",
+      "name": "Mademoiselle A: St:",
+      "count": 1,
+      "ages": [
+       31,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Anna",
+      "count": 1,
+      "ages": [
+       33,
+       36,
+       3
+      ]
+     },
+     {
+      "role": "lärgosse",
+      "name": "Laqueij Almberg",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1 Sr Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Städerskan",
+    "head_name": "Ehric Weber",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Elsa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Maija",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Hof Secreterare",
+    "head_name": "Enke Strum Dahlin",
+    "head_sex": "f",
+    "head_age": 42,
+    "widow": true,
+    "people": [
+     {
+      "role": "Städerska",
+      "name": "hos Lungen",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Pigan",
+      "name": "Anna",
+      "count": 1,
+      "ages": [
+       8,
+       47,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "1610"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 19,
+   "answer": {
+    "head_title": "Städerskan",
+    "head_name": "Fru Nordström",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Stina",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Anna",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gd Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "Hr",
+    "head_name": "Mademois: Ebba Pihls",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "ibm",
+      "name": null,
+      "count": 1,
+      "ages": [
+       64,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Dito",
+    "head_name": "Madame Forssberg",
+    "head_sex": "f",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "Wacktmästar",
+      "count": 1,
+      "ages": [
+       4,
+       18,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Uller: Ch:",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Anna S:",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "1 gr åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 32,
+   "answer": {
+    "head_title": "Hofmästaren",
+    "head_name": "Jouffroy",
+    "head_sex": "m",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Anna",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Maja",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1gd Uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  6,
+  10,
+  13,
+  17,
+  20,
+  23,
+  28
+ ]
+}

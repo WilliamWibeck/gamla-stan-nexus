@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0215_t3.jpg",
+ "width": 875,
+ "height": 1164,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    4,
+    534,
+    105
+   ],
+   "text": "fing N: 591.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    110,
+    540,
+    206
+   ],
+   "text": "N: 592.",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    152,
+    704,
+    317
+   ],
+   "text": "Glasmäst:",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    250,
+    802,
+    353
+   ],
+   "text": "And: Leufqvist v 53",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    322,
+    790,
+    422
+   ],
+   "text": "Fosterson — 14",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    394,
+    788,
+    529
+   ],
+   "text": "2: Gostav Er. Moren 18",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    455,
+    705,
+    566
+   ],
+   "text": "Er: Lundberg",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    527,
+    687,
+    648
+   ],
+   "text": "10: dub. fenstl.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    598,
+    608,
+    710
+   ],
+   "text": "2: mk. do",
+   "conf": 0.911
+  }
+ ]
+}

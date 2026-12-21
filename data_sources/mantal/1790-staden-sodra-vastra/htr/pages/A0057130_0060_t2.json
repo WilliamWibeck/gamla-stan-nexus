@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0060_t2.jpg",
+ "width": 930,
+ "height": 990,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    25,
+    669,
+    135
+   ],
+   "text": "Boktryckare",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    100,
+    643,
+    232
+   ],
+   "text": "Gesäl: C: F:",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    173,
+    661,
+    253
+   ],
+   "text": "Kullberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    222,
+    641,
+    303
+   ],
+   "text": "1 dr uhr",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    255,
+    586,
+    372
+   ],
+   "text": "hos Pfessor N: 136.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    325,
+    663,
+    440
+   ],
+   "text": "Hust.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    453,
+    680,
+    569
+   ],
+   "text": "Windrag: ank",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    540,
+    652,
+    654
+   ],
+   "text": "Ingrid Kullberg",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    663,
+    663,
+    771
+   ],
+   "text": "Margesällen",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    739,
+    651,
+    831
+   ],
+   "text": "L. Hultberg",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    799,
+    671,
+    907
+   ],
+   "text": "Hust:",
+   "conf": 0.766
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    850,
+    642,
+    965
+   ],
+   "text": "ses Högman N: 137.",
+   "conf": 0.902
+  }
+ ]
+}

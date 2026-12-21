@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0134_t1.jpg",
+ "width": 898,
+ "height": 1084,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    373,
+    654,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    120,
+    425,
+    636,
+    567
+   ],
+   "text": "Ahroshandterne",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    501,
+    608,
+    611
+   ],
+   "text": "ändan A: S:",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    557,
+    622,
+    652
+   ],
+   "text": "Dassau",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    621,
+    626,
+    729
+   ],
+   "text": "2dr Mo Lotta",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    681,
+    586,
+    749
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    732,
+    511,
+    802
+   ],
+   "text": "Ulre",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    774,
+    613,
+    847
+   ],
+   "text": "1. gd uti",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    810,
+    647,
+    937
+   ],
+   "text": "dreng: Carl Olsson",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    892,
+    625,
+    1020
+   ],
+   "text": "3 pigor,",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1005,
+    542,
+    1082
+   ],
+   "text": "N: 316 til 320.",
+   "conf": 0.975
+  }
+ ]
+}

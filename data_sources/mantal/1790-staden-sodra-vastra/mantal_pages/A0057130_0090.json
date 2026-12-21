@@ -1,0 +1,204 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  10,
+  13,
+  20,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Madren Ulr: Burgman",
+      "count": 1,
+      "ages": [
+       60
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Ann",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Fr: Kreij",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Sn uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 18,
+   "answer": {
+    "head_title": "Den Fr.",
+    "head_name": "Georg",
+    "head_sex": "m",
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Fre Beata",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "Rßr 333:16",
+     "33. tubl: fenstl",
+     "11. ankta do"
+    ],
+    "rent": "333:16"
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 30,
+   "answer": {
+    "head_title": "Swärmodren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ålenning",
+      "count": 1,
+      "ages": [
+       73
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Wadgren",
+      "count": 1,
+      "ages": [
+       17
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Brodin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Carl Gust: Elffert",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Carl Fr: Löfgren",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jos. Bendeler",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "under officer",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "5: Diciplar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 34,
+   "answer": {
+    "head_title": "P: M: Lyckman",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18,
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  13,
+  19,
+  31
+ ]
+}

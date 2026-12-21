@@ -1,0 +1,249 @@
+{
+ "version": 2,
+ "n_lines": 46,
+ "heads": [
+  3,
+  17,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 16,
+   "answer": {
+    "head_title": "Förstel: HofPredi¬",
+    "head_name": "N: E: Notzell",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1 guldust",
+     "5 dubbla fönster",
+     "3 fella"
+    ],
+    "rent": "111: 5: v"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 27,
+   "answer": {
+    "head_title": "Klockaren",
+    "head_name": "Er: Hedberg",
+    "head_sex": "m",
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Guldehr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lön",
+      "count": 1,
+      "ages": [
+       2,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "Dön",
+      "count": 1,
+      "ages": [
+       2,
+       1,
+       2,
+       1
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "Fostardn",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Gossen h: Höglind",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sistl uti",
+      "count": 1,
+      "ages": [
+       49
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Pegor",
+      "count": 2,
+      "ages": [
+       5
+      ]
+     }
+    ],
+    "items": [
+     "6 kalla fönster"
+    ],
+    "rent": "Rs: 50"
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 46,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "M: P: Breitfeldt",
+    "head_sex": "m",
+    "head_age": 48,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Jungfrid Lotta Cath:",
+      "count": 1,
+      "ages": [
+       9,
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Kinberg",
+      "count": 1,
+      "ages": [
+       2,
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "gossen Lars Jansson",
+      "count": 1,
+      "ages": [
+       25,
+       22
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "J: Lagerbom",
+      "count": 2,
+      "ages": [
+       28,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "2 pigor",
+      "count": 2,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "5: enkl do",
+      "count": 5,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "2 mindre do",
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. silf. uhr.",
+     "1: guldehr",
+     "1: silf. uhr",
+     "1: silf. uhr",
+     "12 dubl: Junst.",
+     "årl: hyra Rp: 100"
+    ],
+    "rent": "Rp: 100"
+   }
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "image": "R0002232_0434.jpg",
+ "width": 3000,
+ "height": 2400,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1778,
+    106,
+    2334,
+    218
+   ],
+   "text": "År 1792 den 19 Maji",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1627,
+    168,
+    2623,
+    265
+   ],
+   "text": "Närwarande Hans Excellence, Herr",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1623,
+    237,
+    2656,
+    363
+   ],
+   "text": "RiksDrotset, Presidenten, Acaiennae Can¬",
+   "conf": 0.929
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1624,
+    296,
+    2605,
+    398
+   ],
+   "text": "celleren, Riddaren och Commendeuren",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1629,
+    373,
+    2631,
+    482
+   ],
+   "text": "af Kongl: Mayts Orden Högwälborne",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1644,
+    448,
+    2500,
+    560
+   ],
+   "text": "Grefwe Carl Axel Wachtmeister.",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1662,
+    507,
+    2697,
+    625
+   ],
+   "text": "Herr vice Presidenten Adam Fredenstierna",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1703,
+    578,
+    2610,
+    685
+   ],
+   "text": "Baron Fredric Cronstedt, Riddare af",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1740,
+    637,
+    2627,
+    747
+   ],
+   "text": "Kongl: Mayts Nordstjerne Orden.",
+   "conf": 0.919
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1872,
+    704,
+    2235,
+    788
+   ],
+   "text": "Nils Zellén",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1872,
+    762,
+    2414,
+    844
+   ],
+   "text": "Carl Johan Norell",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1878,
+    813,
+    2500,
+    906
+   ],
+   "text": "Isac Johan Hellmansson",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1874,
+    864,
+    2588,
+    981
+   ],
+   "text": "Johan Ludvig von Ehreutseim",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1868,
+    931,
+    2507,
+    1027
+   ],
+   "text": "Magnus Peter Rosbeck",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1884,
+    1003,
+    2326,
+    1079
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1869,
+    1065,
+    2320,
+    1145
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1882,
+    1099,
+    2448,
+    1208
+   ],
+   "text": "Johan Wilh. Herlin",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1659,
+    1162,
+    2580,
+    1283
+   ],
+   "text": "Herr Larsman Jörans Schröderheim",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1897,
+    1221,
+    2470,
+    1309
+   ],
+   "text": "Carl Peter Sebenius",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1894,
+    1282,
+    2477,
+    1367
+   ],
+   "text": "Eric Magnus Lönnrot",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1897,
+    1348,
+    2511,
+    1438
+   ],
+   "text": "Carl Gustaf Gråstein",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1894,
+    1428,
+    2517,
+    1518
+   ],
+   "text": "Johan Adam Widman",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1903,
+    1490,
+    2557,
+    1570
+   ],
+   "text": "Carl Gustaf Lindbom och",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1906,
+    1552,
+    2274,
+    1632
+   ],
+   "text": "Erik Levin.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1635,
+    1578,
+    2645,
+    1717
+   ],
+   "text": "Att Lars Rortsattes och fulländades",
+   "conf": 0.76
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1647,
+    1679,
+    2683,
+    1786
+   ],
+   "text": "justeringen af Kongl: HofRättens ytter¬",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1637,
+    1740,
+    2671,
+    1857
+   ],
+   "text": "ligare Utslag, angående det å Högst",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1647,
+    1798,
+    2655,
+    1920
+   ],
+   "text": "salig Hans Maijts Konung Gustaf den",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1637,
+    1881,
+    2659,
+    1994
+   ],
+   "text": "111dje Ahlorwyrdigst i Åminnelse för",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1640,
+    1930,
+    2635,
+    2073
+   ],
+   "text": "öfwade grufweliga mord och hvad",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1648,
+    2014,
+    2420,
+    2130
+   ],
+   "text": "dermed gemenskap haft.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2199,
+    2080,
+    2590,
+    2167
+   ],
+   "text": "E: P: Laurin.",
+   "conf": 0.959
+  }
+ ]
+}

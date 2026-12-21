@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0314_t1.jpg",
+ "width": 926,
+ "height": 1209,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    356,
+    658,
+    465
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    417,
+    500,
+    497
+   ],
+   "text": "N: 781 til 786.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    456,
+    643,
+    602
+   ],
+   "text": "Tracteurs änkl:",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    546,
+    668,
+    642
+   ],
+   "text": "Dahling",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    616,
+    608,
+    714
+   ],
+   "text": "årl. Hyra",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    674,
+    643,
+    788
+   ],
+   "text": "Rdr 105: 26: 8.",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    748,
+    661,
+    859
+   ],
+   "text": "12: dubl: fenstl.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    815,
+    573,
+    933
+   ],
+   "text": "g: en kl do",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    873,
+    644,
+    989
+   ],
+   "text": "Victualis handl:",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    947,
+    658,
+    1081
+   ],
+   "text": "hust. N. O: Bolin",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1015,
+    597,
+    1104
+   ],
+   "text": "1: SS: 1 do",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    1096,
+    658,
+    1187
+   ],
+   "text": "2 pigor",
+   "conf": 0.874
+  }
+ ]
+}

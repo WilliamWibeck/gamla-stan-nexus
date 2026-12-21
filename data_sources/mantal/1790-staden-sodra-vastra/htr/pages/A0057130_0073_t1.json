@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0073_t1.jpg",
+ "width": 851,
+ "height": 851,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    369,
+    622,
+    450
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    38,
+    386,
+    610,
+    541
+   ],
+   "text": "26 Kopparsbagaren",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    480,
+    605,
+    584
+   ],
+   "text": "Dav: Lindskog",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    562,
+    567,
+    656
+   ],
+   "text": "1 Do uhr",
+   "conf": 0.731
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    133,
+    611,
+    611,
+    742
+   ],
+   "text": "2 Cynsal: Er: Run¬",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    669,
+    594,
+    746
+   ],
+   "text": "dahl",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    728,
+    615,
+    833
+   ],
+   "text": "And: Svedelius",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    786,
+    616,
+    849
+   ],
+   "text": "1 do åhr",
+   "conf": 0.933
+  }
+ ]
+}

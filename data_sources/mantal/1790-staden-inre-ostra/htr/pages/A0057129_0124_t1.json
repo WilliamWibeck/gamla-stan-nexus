@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0124_t1.jpg",
+ "width": 911,
+ "height": 1252,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    365,
+    664,
+    474
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    407,
+    659,
+    552
+   ],
+   "text": "Kamr Musicus",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    520,
+    645,
+    603
+   ],
+   "text": "Carl Salomoni",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    571,
+    653,
+    696
+   ],
+   "text": "Jungfru An: Lisa",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    653,
+    635,
+    742
+   ],
+   "text": "Nordqvist",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    791,
+    642,
+    882
+   ],
+   "text": "N: 309 til 320.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    837,
+    687,
+    982
+   ],
+   "text": "Handelsmans",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    928,
+    668,
+    1055
+   ],
+   "text": "Gottl: Gustlers",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    987,
+    637,
+    1089
+   ],
+   "text": "Änkas Hus",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    1047,
+    770,
+    1147
+   ],
+   "text": "Årlig Hyra rD: 440. 40",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    1122,
+    670,
+    1222
+   ],
+   "text": "33. dubl: som el.",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    1182,
+    573,
+    1250
+   ],
+   "text": "24 en kl: do",
+   "conf": 0.937
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  2,
+  12,
+  18,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Snörmakaren",
+    "head_name": "Magn: Beckström",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Cynsäl: Klempke",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "tjustl",
+      "name": "Agos Er: Ström",
+      "count": 1,
+      "ages": [
+       2,
+       15
+      ]
+     },
+     {
+      "role": "tjenstf. Sta",
+      "name": "Örberg.",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "Arbs Karlen",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "Laquay",
+    "head_name": "M: G: Krosonski",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Pet: Lundberg",
+      "count": 1,
+      "ages": [
+       25,
+       38,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": "hos Widman."
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 22,
+   "answer": {
+    "head_title": "Kongl. Secreterare",
+    "head_name": "Friedrichsson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       26,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Rättaren",
+    "head_name": "Lars Ekman",
+    "head_sex": "m",
+    "head_age": 60,
+    "widow": false,
+    "people": [
+     {
+      "role": "apehäl",
+      "name": "Joh: Lindqvist",
+      "count": 1,
+      "ages": [
+       24,
+       4,
+       16
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  18,
+  23
+ ]
+}

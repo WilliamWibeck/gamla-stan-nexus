@@ -1,0 +1,199 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  2,
+  11,
+  26,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Notarien",
+    "head_name": "Carl P: Lennegrens",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Syster dottre",
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Chr. Malmstedt",
+      "count": 1,
+      "ages": [
+       28,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1: gt uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 25,
+   "answer": {
+    "head_title": "Chros Handl.",
+    "head_name": "G: G: Stegeman",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Swägersk",
+      "name": "C: A: Wigert",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Sr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. g. uhr",
+     "1: gd uhr",
+     "1: qv uhr.",
+     "2. Contr betr",
+     "1: Sr uhr",
+     "3: rum med sidan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 28,
+   "answer": {
+    "head_title": "Laquagen",
+    "head_name": "Pet:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 37,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Fr: Lov: Landberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       14
+      ]
+     }
+    ],
+    "items": [
+     "dubl samtl",
+     "enkla do",
+     "årl: Bodhyra",
+     "Rsdr 33: 16.",
+     "1. par wagas",
+     "Hästar."
+    ],
+    "rent": "Bodhyra"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  26,
+  29
+ ]
+}

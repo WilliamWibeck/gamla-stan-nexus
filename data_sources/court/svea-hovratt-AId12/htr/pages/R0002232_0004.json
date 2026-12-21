@@ -1,0 +1,552 @@
+{
+ "image": "R0002232_0004.jpg",
+ "width": 3000,
+ "height": 2408,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    646,
+    83,
+    992,
+    176
+   ],
+   "text": "Den 16 April.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    152,
+    1362,
+    281
+   ],
+   "text": "Herr Grefwen och RiksDrotset utaf andre",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    250,
+    1339,
+    374
+   ],
+   "text": "Embetes förrättningar woro hindrad, at",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    325,
+    1449,
+    478
+   ],
+   "text": "på någonstund till Kongl: HofRätten up¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    420,
+    1366,
+    550
+   ],
+   "text": "komma, företog sig Kongl: HofRätten e¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    525,
+    1341,
+    645
+   ],
+   "text": "medlertid justering af Protocollerne för",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    630,
+    1349,
+    740
+   ],
+   "text": "den 12 och 13 i denne månad, hwarunder",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    713,
+    1359,
+    853
+   ],
+   "text": "Hans Excellence Herr Grefwen och Riks¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    806,
+    1358,
+    937
+   ],
+   "text": "Drotset och därpå äfwen Herr Vice Præ¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    908,
+    1363,
+    1035
+   ],
+   "text": "sidenten Fredenstierna upkommo, då Hans",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1003,
+    1358,
+    1144
+   ],
+   "text": "Excellence Herr Grefwen och Riksdrotset",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1103,
+    1368,
+    1223
+   ],
+   "text": "aflämnade Kongl: Mayts Nådiga Skrif¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1211,
+    1394,
+    1326
+   ],
+   "text": "welse af den 14 i denne månad, hwilken",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1296,
+    1345,
+    1424
+   ],
+   "text": "nästledne dag, som wår Söndag, kom¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1413,
+    1339,
+    1539
+   ],
+   "text": "mit Hans Excellence tillhanda och nu",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1519,
+    1339,
+    1643
+   ],
+   "text": "uplästes af innehåll, at wid pröfningen",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1613,
+    1332,
+    1739
+   ],
+   "text": "af detta grufweliga mord, hwarföre",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1702,
+    1336,
+    1838
+   ],
+   "text": "för detta Capitainen Jacob Johan An¬",
+   "conf": 1.0
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1801,
+    1311,
+    1927
+   ],
+   "text": "Karström blifwit under ransakning",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1906,
+    1344,
+    2032
+   ],
+   "text": "ställd, Kongl: Maijt i Nåder funnit, at",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1997,
+    1358,
+    2120
+   ],
+   "text": "då den af Ankarström föröfwade ohör¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    2099,
+    1367,
+    2225
+   ],
+   "text": "da mißgärning wore at anse för den",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    2187,
+    1348,
+    2291
+   ],
+   "text": "gröfsta af alla möjeliga, så skulle den",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2010,
+    99,
+    2372,
+    189
+   ],
+   "text": "Den 16 April.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    166,
+    2693,
+    302
+   ],
+   "text": "äfwen förtjena åtminstone det högsta",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    270,
+    2705,
+    392
+   ],
+   "text": "straff Sweriges Lag för et brott, icke",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    362,
+    2697,
+    485
+   ],
+   "text": "så groft, uti XXI Cap: 3§ Mißgärnings¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    465,
+    2718,
+    587
+   ],
+   "text": "Balken innehölle; Men af särskilte före¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    534,
+    2705,
+    684
+   ],
+   "text": "komne omständigheter, wille dock Kongl:",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    647,
+    2701,
+    790
+   ],
+   "text": "Mayt i Nåder låta Ankarström undslip¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    742,
+    2702,
+    875
+   ],
+   "text": "på detta bestraffningssätt och bifalla, på",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    836,
+    2657,
+    980
+   ],
+   "text": "de af Kong. HofRätten anförde skäl,",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    947,
+    2672,
+    1086
+   ],
+   "text": "styrkte af 2 Cap: 21 § i 1687 års HofArti¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1029,
+    2664,
+    1176
+   ],
+   "text": "dar, det Kong. HofRätten sit hem¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1138,
+    2670,
+    1281
+   ],
+   "text": "stäldte Utslag öfwer Ankarström hade",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1600,
+    1247,
+    2672,
+    1380
+   ],
+   "text": "at utfärda; Dock med den ändring, at",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    1348,
+    2721,
+    1486
+   ],
+   "text": "Ankarström icke förändrade namn, utan",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    1448,
+    2709,
+    1572
+   ],
+   "text": "at det till denne nissdådares ewärde¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    1567,
+    2702,
+    1697
+   ],
+   "text": "liga igenkännande bibehållas så i Kong.",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1652,
+    2663,
+    1809
+   ],
+   "text": "HofRättens Utslag, som å de ställen,",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    1760,
+    2697,
+    1897
+   ],
+   "text": "där han, såsom Konungamördare skön¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1594,
+    1869,
+    2716,
+    1995
+   ],
+   "text": "jas och synas skulle; Ankarströmska Famis¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    1962,
+    2699,
+    2084
+   ],
+   "text": "len dock obetaget, at hos Kongl: Mayt",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    2067,
+    2692,
+    2193
+   ],
+   "text": "om Famillenamnets och wapnets förän¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1587,
+    2176,
+    2652,
+    2274
+   ],
+   "text": "drande, underdånig ansökning giöra;",
+   "conf": 0.996
+  }
+ ]
+}

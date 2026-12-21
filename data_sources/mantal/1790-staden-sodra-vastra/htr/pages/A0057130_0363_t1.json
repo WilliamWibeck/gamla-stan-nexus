@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0363_t1.jpg",
+ "width": 873,
+ "height": 1239,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    377,
+    601,
+    473
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    453,
+    601,
+    504
+   ],
+   "text": "rydtern",
+   "conf": 0.765
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    445,
+    596,
+    553
+   ],
+   "text": "Commissarien",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    529,
+    594,
+    632
+   ],
+   "text": "Er. Nordbergsson",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    78,
+    535,
+    153,
+    627
+   ],
+   "text": "1274.",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    589,
+    587,
+    673
+   ],
+   "text": "1: Sr nhol",
+   "conf": 0.62
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    645,
+    595,
+    739
+   ],
+   "text": "Hust.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    691,
+    575,
+    767
+   ],
+   "text": "diete",
+   "conf": 0.649
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    743,
+    599,
+    830
+   ],
+   "text": "Swarandren",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    798,
+    596,
+    909
+   ],
+   "text": "Hof Trompetare",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    845,
+    601,
+    944
+   ],
+   "text": "änkar Br: Ma",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    905,
+    593,
+    1017
+   ],
+   "text": "Gillstedt",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    969,
+    601,
+    1066
+   ],
+   "text": "pigan",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    74,
+    1073,
+    613,
+    1235
+   ],
+   "text": "75 Adjuncten Dyna",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    1167,
+    586,
+    1237
+   ],
+   "text": "sius",
+   "conf": 0.911
+  }
+ ]
+}

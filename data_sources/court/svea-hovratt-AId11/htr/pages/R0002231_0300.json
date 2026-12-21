@@ -1,0 +1,864 @@
+{
+ "image": "R0002231_0300.jpg",
+ "width": 3000,
+ "height": 2381,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    607,
+    65,
+    995,
+    138
+   ],
+   "text": "Den 5 April",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    124,
+    1316,
+    229
+   ],
+   "text": "mått deremot blefwo möjelige.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    197,
+    1373,
+    298
+   ],
+   "text": "Grefwen betygade, at han i detta",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    266,
+    1351,
+    360
+   ],
+   "text": "ämne icke Kände något mera, än",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    341,
+    1377,
+    426
+   ],
+   "text": "hwad han redan upgifwit och bekänt,",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    395,
+    1375,
+    499
+   ],
+   "text": "tilläggandes ytterligare, at då han",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    464,
+    1357,
+    552
+   ],
+   "text": "så friwilligt och utan förbehåll",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1027,
+    521,
+    1109,
+    568
+   ],
+   "text": "sielf",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    529,
+    1062,
+    618
+   ],
+   "text": "yppat alt hwad honom",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1074,
+    531,
+    1363,
+    640
+   ],
+   "text": "rörde, hy¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    589,
+    1351,
+    690
+   ],
+   "text": "ste han den förhoppning, at han",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    655,
+    1368,
+    750
+   ],
+   "text": "ock förtjente trowärdighet i frå¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    712,
+    1329,
+    806
+   ],
+   "text": "gan om hans ringa kunskap i",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    774,
+    680,
+    873
+   ],
+   "text": "det öfriga.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    485,
+    845,
+    1298,
+    931
+   ],
+   "text": "Grefwen tilspordes widare:",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    908,
+    1387,
+    1000
+   ],
+   "text": "4o Hwad anledning Grefwen haft",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    973,
+    1383,
+    1060
+   ],
+   "text": "at påskynda brottets werkställan¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1035,
+    1369,
+    1126
+   ],
+   "text": "de, af fräktan at eljest blifwa",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1085,
+    1349,
+    1185
+   ],
+   "text": "uptäckt? Grefwen anmärkte",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1153,
+    1360,
+    1243
+   ],
+   "text": "at han ej påskyndat brottet, u¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1213,
+    1350,
+    1310
+   ],
+   "text": "tan endast sagt, at om det då ej",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1270,
+    1346,
+    1369
+   ],
+   "text": "skedde, kunde man löpa fara",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1336,
+    1372,
+    1428
+   ],
+   "text": "at blifwa yppad, efter han fruk¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1387,
+    1360,
+    1498
+   ],
+   "text": "tat det de GeneralMajoren Pech¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1456,
+    1382,
+    1543
+   ],
+   "text": "lin, som blifwit om tillställnin¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1513,
+    1371,
+    1606
+   ],
+   "text": "gen underrättad, skulle deruti",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1581,
+    1344,
+    1669
+   ],
+   "text": "emploijera så mycket folk, at",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1649,
+    1359,
+    1748
+   ],
+   "text": "det ej längre kunde blifwa en",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1715,
+    708,
+    1818
+   ],
+   "text": "hemlighet.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1786,
+    1375,
+    1892
+   ],
+   "text": "5o Om Grefwen ej haft sig bekant",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1854,
+    1366,
+    1961
+   ],
+   "text": "at före detta Baron Bjelke wa¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1913,
+    1365,
+    2016
+   ],
+   "text": "rit om förråderiet underrättad",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1988,
+    1368,
+    2064
+   ],
+   "text": "och deruti delaktig? Swarades.",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    2052,
+    1371,
+    2152
+   ],
+   "text": "At Grefwen icke haft något för¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    2104,
+    1314,
+    2215
+   ],
+   "text": "troende härom af Bjelke, ej",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1976,
+    85,
+    2334,
+    160
+   ],
+   "text": "Den 5 April",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    134,
+    2720,
+    244
+   ],
+   "text": "eller för honom omtalt hwad Grefwen",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    202,
+    1970,
+    298
+   ],
+   "text": "sjelf wiste.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1799,
+    251,
+    2709,
+    352
+   ],
+   "text": "Grefwe Ribbing återfördes uti",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    323,
+    2556,
+    421
+   ],
+   "text": "arresten; hwarefter förekom",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    384,
+    2698,
+    469
+   ],
+   "text": "Grefwe Claes Horn; då Actor til",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    450,
+    2706,
+    542
+   ],
+   "text": "witnen emot honom åberopade Gref¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    499,
+    2121,
+    566
+   ],
+   "text": "wens Betjent.",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    500,
+    2674,
+    584
+   ],
+   "text": "wens Betjent. Norberg och",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    561,
+    2716,
+    643
+   ],
+   "text": "Kusk Olof Engzell, af hwilka dock",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    614,
+    2701,
+    704
+   ],
+   "text": "endast Engzell förmältes wara i",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    667,
+    2317,
+    764
+   ],
+   "text": "förmaket tilstädes.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1741,
+    714,
+    2687,
+    821
+   ],
+   "text": "Wid efterfrågan om jäf, yt¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    779,
+    2691,
+    876
+   ],
+   "text": "trade sig Grefwen, det han trodde,",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    840,
+    2705,
+    937
+   ],
+   "text": "at Norbergs physionomie ensam",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    901,
+    2695,
+    1002
+   ],
+   "text": "skulle wara tilräckelig at jäf¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    953,
+    2690,
+    1043
+   ],
+   "text": "wa honom: Han wore så utom",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1010,
+    2698,
+    1103
+   ],
+   "text": "ordenteligt begifwen på star¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1066,
+    2690,
+    1162
+   ],
+   "text": "ka drycker, at Grefwen knapt",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1127,
+    2714,
+    1220
+   ],
+   "text": "någon enda gång sedt honom nyck¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1197,
+    2702,
+    1305
+   ],
+   "text": "ter, under sin tjenstetid hos Gref¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1256,
+    2684,
+    1369
+   ],
+   "text": "wen; hwarföre ock Norberg fle¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1326,
+    2706,
+    1424
+   ],
+   "text": "re gånger skall blifwit ifrån tjen¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1391,
+    2713,
+    1475
+   ],
+   "text": "sten upsagd; men genom förböner",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1452,
+    2601,
+    1545
+   ],
+   "text": "alt hittils derwid bibehållen.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1515,
+    2691,
+    1615
+   ],
+   "text": "Emot Engzell hade Grefwen ej",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1577,
+    2719,
+    1676
+   ],
+   "text": "något jäf; hwarföre Engzell före¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1633,
+    2701,
+    1745
+   ],
+   "text": "kallades, och, efter aflagd witnes",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1708,
+    2714,
+    1800
+   ],
+   "text": "Ed samt erhållen påminnelse om",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1774,
+    2689,
+    1856
+   ],
+   "text": "dess wigt och wärde, berättade:",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1832,
+    2682,
+    1920
+   ],
+   "text": "at han sistledne höst kommit i",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1895,
+    2714,
+    1990
+   ],
+   "text": "tjenst, såsom Stalldräng, på Gref¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1960,
+    2702,
+    2058
+   ],
+   "text": "we Horns gård Hufvudstad. Wit¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    2024,
+    2655,
+    2127
+   ],
+   "text": "net hade någon gång följt med",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    2095,
+    2691,
+    2188
+   ],
+   "text": "Grefwen hit til Staden; men me¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2798,
+    92,
+    2867,
+    171
+   ],
+   "text": "121.",
+   "conf": 0.925
+  }
+ ]
+}

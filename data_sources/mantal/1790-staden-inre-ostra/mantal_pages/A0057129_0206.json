@@ -1,0 +1,160 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  8,
+  9,
+  15,
+  21,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Celin Karin Skrifn",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ernst Ström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Wacktmästare",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Bt Dillman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 14,
+   "answer": {
+    "head_title": "Wacktmäst.",
+    "head_name": "Joh: Sjösand",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "hållne Spidop:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "TobaksFabrig",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Hörd",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "3: dubl: fenst",
+     "12: en kl: do"
+    ],
+    "rent": "R: 93"
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 26,
+   "answer": {
+    "head_title": "Bokhållare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Antl. Lisa Ma",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Syster dottrn",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Mr St: Albom",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Foster de",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  8,
+  15,
+  21
+ ]
+}

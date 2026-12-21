@@ -1,0 +1,192 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  4,
+  14,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 13,
+   "answer": {
+    "head_title": "Mansmeden",
+    "head_name": "Chri Fr: Scheffman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Susanna",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rsdr 372: 10: 8",
+     "53: ank: fenstl",
+     "uthyrde orm."
+    ],
+    "rent": "372: 10: 8"
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 24,
+   "answer": {
+    "head_title": "Cierre Paulij",
+    "head_name": "Cierre Paulij",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "frun",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "drs",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "goss",
+      "name": "Corp: och Ryttmäst",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "N. Hindr.",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "Åketseldt",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "gd uhr",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "gd resa",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "moder",
+      "name": "Modren Fabriq",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: gd resa"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 29,
+   "answer": {
+    "head_title": "änk.",
+    "head_name": "Åkerfeldt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Maden Reuter",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "gd uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  14,
+  25
+ ]
+}

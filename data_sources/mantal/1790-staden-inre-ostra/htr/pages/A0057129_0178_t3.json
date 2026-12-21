@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0178_t3.jpg",
+ "width": 843,
+ "height": 1279,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    0,
+    605,
+    108
+   ],
+   "text": "Jungfru Ma",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    48,
+    571,
+    156
+   ],
+   "text": "Lina Högberg",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    120,
+    613,
+    206
+   ],
+   "text": "pigan",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    274,
+    623,
+    409
+   ],
+   "text": "Slotts Timmer",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    92,
+    372,
+    585,
+    490
+   ],
+   "text": "707. man Ands",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    439,
+    601,
+    549
+   ],
+   "text": "Forsberg",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    501,
+    623,
+    622
+   ],
+   "text": "hust.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    585,
+    562,
+    696
+   ],
+   "text": "1: Sn 1 do",
+   "conf": 0.918
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0252_t1.jpg",
+ "width": 902,
+ "height": 892,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    379,
+    663,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    426,
+    672,
+    543
+   ],
+   "text": "Winskjänks änkt",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    506,
+    658,
+    598
+   ],
+   "text": "L: L: Jederblom",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    580,
+    648,
+    687
+   ],
+   "text": "Cont:n skrif.",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    648,
+    649,
+    761
+   ],
+   "text": "änk. M: Cath:",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    716,
+    633,
+    824
+   ],
+   "text": "Sundella",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    797,
+    629,
+    864
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  }
+ ]
+}

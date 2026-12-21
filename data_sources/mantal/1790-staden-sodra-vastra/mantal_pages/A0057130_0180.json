@@ -1,0 +1,189 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  14,
+  24,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 13,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ivart",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ulysses",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "Fröken Agnell",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Ridr 651",
+     "5:4",
+     "54: dubel: fenstl.",
+     "38: mindre Do"
+    ],
+    "rent": "årl. Hyra"
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 23,
+   "answer": {
+    "head_title": "Guldsmeden",
+    "head_name": "Pet: Ström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Pet: Ström",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Joh: Pet:",
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 30,
+   "answer": {
+    "head_title": "Sn",
+    "head_name": "And: Sundell",
+    "head_sex": "m",
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "goss",
+      "name": "Carl G:",
+      "count": 2,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "Westman",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh. Er: Wallin",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 34,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Andr",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Catharina",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  14,
+  24,
+  31
+ ]
+}

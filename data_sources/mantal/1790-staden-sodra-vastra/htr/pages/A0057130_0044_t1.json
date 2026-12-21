@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0044_t1.jpg",
+ "width": 932,
+ "height": 1280,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    398,
+    665,
+    502
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    127,
+    521,
+    665,
+    661
+   ],
+   "text": "Qvart: Narcissus",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    628,
+    456,
+    692
+   ],
+   "text": "N: 96.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    666,
+    652,
+    795
+   ],
+   "text": "Gros Handl: A: T:",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    748,
+    647,
+    844
+   ],
+   "text": "Westerberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    795,
+    645,
+    865
+   ],
+   "text": "1: guldehr",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    843,
+    641,
+    902
+   ],
+   "text": "Frun",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    885,
+    635,
+    949
+   ],
+   "text": "1: gulduse",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    922,
+    590,
+    978
+   ],
+   "text": "den",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    960,
+    612,
+    1035
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    992,
+    654,
+    1073
+   ],
+   "text": "1 Sr 1 dr",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    1031,
+    643,
+    1147
+   ],
+   "text": "Compagnonen G:",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    1107,
+    621,
+    1192
+   ],
+   "text": "Wickman",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    1166,
+    611,
+    1236
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    1206,
+    656,
+    1278
+   ],
+   "text": "i Handels Compel",
+   "conf": 0.675
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  2,
+  6,
+  9,
+  16,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Båtsmans änkt",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Stads Soldats",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 8,
+   "answer": {
+    "head_title": "änkan",
+    "head_name": "Gr: Wahl",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "man",
+      "name": null,
+      "count": 1,
+      "ages": [
+       55
+      ]
+     },
+     {
+      "role": "soldat",
+      "name": null,
+      "count": 7,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 15,
+   "answer": {
+    "head_title": "Skeps Piens Hust",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Sara Ekman",
+      "count": 1,
+      "ages": [
+       2,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "man på flottan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "foster dr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 20,
+   "answer": {
+    "head_title": "Skomak: gess",
+    "head_name": "An: Ma\nBroberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Caisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "tjenstl.",
+      "name": "B: Klint",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 28,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Lönqvists",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "enk",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rßr 40",
+     "11: enkla fenstln"
+    ],
+    "rent": "73:16"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  9,
+  16,
+  22
+ ]
+}

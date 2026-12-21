@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0356_t3.jpg",
+ "width": 1023,
+ "height": 527,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    35,
+    823,
+    123
+   ],
+   "text": "spr wagnshästar",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    69,
+    726,
+    149
+   ],
+   "text": "ps wagns wägars",
+   "conf": 0.595
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    120,
+    731,
+    194
+   ],
+   "text": "sp belöshustru",
+   "conf": 0.65
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    174,
+    688,
+    262
+   ],
+   "text": "til resor emel.",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    232,
+    686,
+    308
+   ],
+   "text": "Staden at landet",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    283,
+    691,
+    360
+   ],
+   "text": "det ena paret Taxeras",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    331,
+    600,
+    403
+   ],
+   "text": "äfwen för förl: år.",
+   "conf": 0.891
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0260_t2.jpg",
+ "width": 890,
+ "height": 1088,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    1,
+    567,
+    67
+   ],
+   "text": "mender",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    9,
+    644,
+    134
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    91,
+    542,
+    190
+   ],
+   "text": "gardinen",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    128,
+    644,
+    276
+   ],
+   "text": "3 agrs",
+   "conf": 0.553
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    301,
+    661,
+    454
+   ],
+   "text": "Kramhandl",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    426,
+    665,
+    515
+   ],
+   "text": "Pet: Wiberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    489,
+    638,
+    589
+   ],
+   "text": "1 do 17 ö",
+   "conf": 0.688
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    552,
+    659,
+    675
+   ],
+   "text": "Hust:",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    622,
+    636,
+    703
+   ],
+   "text": "han",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    684,
+    639,
+    767
+   ],
+   "text": "dottren",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    729,
+    660,
+    855
+   ],
+   "text": "Bodbetjente",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    821,
+    677,
+    955
+   ],
+   "text": "Mag. Herlin",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    892,
+    639,
+    1020
+   ],
+   "text": "2 pagor",
+   "conf": 0.752
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    690,
+    947,
+    776,
+    1020
+   ],
+   "text": "25.",
+   "conf": 0.88
+  }
+ ]
+}

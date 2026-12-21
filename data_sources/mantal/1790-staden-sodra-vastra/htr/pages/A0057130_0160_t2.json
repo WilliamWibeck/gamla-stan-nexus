@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0160_t2.jpg",
+ "width": 1074,
+ "height": 1182,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    25,
+    656,
+    149
+   ],
+   "text": "Stadsmäktaren",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    109,
+    649,
+    208
+   ],
+   "text": "Joh: D: Bähr",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    171,
+    611,
+    253
+   ],
+   "text": "1. gd visa",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    218,
+    626,
+    295
+   ],
+   "text": "Hust.",
+   "conf": 0.755
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    256,
+    610,
+    336
+   ],
+   "text": "1. ge uhr",
+   "conf": 0.75
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    301,
+    622,
+    368
+   ],
+   "text": "dotr",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    347,
+    619,
+    424
+   ],
+   "text": "1. gd usa",
+   "conf": 0.78
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    398,
+    627,
+    474
+   ],
+   "text": "4 dottr",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    449,
+    621,
+    530
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    495,
+    639,
+    621
+   ],
+   "text": "Husgäl Bro",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    558,
+    659,
+    646
+   ],
+   "text": "Hillerström",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    620,
+    648,
+    718
+   ],
+   "text": "Contr betjenten",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    667,
+    647,
+    761
+   ],
+   "text": "Pehr Hansson",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    729,
+    625,
+    808
+   ],
+   "text": "1: Do uhr",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    771,
+    622,
+    866
+   ],
+   "text": "drängen Lars",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    831,
+    653,
+    920
+   ],
+   "text": "Björckholm",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    880,
+    649,
+    975
+   ],
+   "text": "3 pegor",
+   "conf": 0.782
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    942,
+    658,
+    1062
+   ],
+   "text": "1: men med sidan",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    1028,
+    567,
+    1107
+   ],
+   "text": "Meubler.",
+   "conf": 0.96
+  }
+ ]
+}

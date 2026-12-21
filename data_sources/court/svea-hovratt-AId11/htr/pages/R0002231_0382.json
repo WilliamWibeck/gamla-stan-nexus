@@ -1,0 +1,660 @@
+{
+ "image": "R0002231_0382.jpg",
+ "width": 3000,
+ "height": 2387,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    620,
+    113,
+    999,
+    174
+   ],
+   "text": "Den 14. April",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    138,
+    1392,
+    277
+   ],
+   "text": "Uppå föreställning hwarföre",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    252,
+    1286,
+    360
+   ],
+   "text": "Öfwerste Lieutenanten, då han",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    326,
+    1339,
+    441
+   ],
+   "text": "haft upsåt at samma afton",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    406,
+    1362,
+    509
+   ],
+   "text": "lämna Konungen underrättelse",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    489,
+    1370,
+    593
+   ],
+   "text": "om den förestående olyckan u¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    555,
+    1359,
+    660
+   ],
+   "text": "ke widtagit den utwäg til ändamå¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    626,
+    1372,
+    726
+   ],
+   "text": "tets winnande, at om middagen hos",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    709,
+    1350,
+    807
+   ],
+   "text": "Herr General Majoren Baron Pechlin",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    780,
+    1378,
+    885
+   ],
+   "text": "söka afråda de i brottet med¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    864,
+    1358,
+    971
+   ],
+   "text": "wetande personer, som han der",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    934,
+    1388,
+    1064
+   ],
+   "text": "träffat och låta förstå sin före¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1033,
+    1380,
+    1144
+   ],
+   "text": "sats at yppa och afwärja sådant.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1113,
+    1391,
+    1221
+   ],
+   "text": "samt at detta hans förhållande",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1194,
+    1387,
+    1295
+   ],
+   "text": "gåfwo anledning at tro, det bref¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1271,
+    1351,
+    1379
+   ],
+   "text": "wet til Konungen då ännu",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1362,
+    1354,
+    1480
+   ],
+   "text": "ej warit författadt eller på¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1434,
+    1369,
+    1559
+   ],
+   "text": "tänkt, utlät sig Öfwerste Lieute¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1544,
+    1390,
+    1644
+   ],
+   "text": "nanten, at redan om Thorsdags af¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1630,
+    1374,
+    1727
+   ],
+   "text": "tonen hade han begynt skrifwa",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1714,
+    1364,
+    1816
+   ],
+   "text": "brefwet samt sedermera om",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1783,
+    1370,
+    1895
+   ],
+   "text": "fredags morgonen det samma",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1861,
+    1385,
+    1988
+   ],
+   "text": "fullbordat. Han hade det då på",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1966,
+    1369,
+    2080
+   ],
+   "text": "fickan och olyckligt wis gjort sig",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    2043,
+    1361,
+    2149
+   ],
+   "text": "så säker om dess wärkan,",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    2121,
+    1391,
+    2206
+   ],
+   "text": "at han icke fallit på den tan¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1983,
+    105,
+    2313,
+    180
+   ],
+   "text": "Den 14 April:",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    160,
+    2711,
+    250
+   ],
+   "text": "kan at underrätta de andre om",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    248,
+    2701,
+    356
+   ],
+   "text": "sitt beslut, hwilket likwäl, efter",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    322,
+    2742,
+    423
+   ],
+   "text": "hwad Öfwerste Lieutenanten nu fun¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    400,
+    2739,
+    498
+   ],
+   "text": "no otwifwelagtigt warit det sä¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    465,
+    2663,
+    588
+   ],
+   "text": "Kraste medlet at afböja den",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    548,
+    2699,
+    655
+   ],
+   "text": "högstbeklagans wärda händelse,",
+   "conf": 0.932
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    630,
+    2562,
+    752
+   ],
+   "text": "som sedermera inträffat.",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1701,
+    706,
+    2759,
+    832
+   ],
+   "text": "Hans Excellence Herr Grefwen",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    791,
+    2734,
+    894
+   ],
+   "text": "och Riks Drotset förestälte här¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    859,
+    2724,
+    974
+   ],
+   "text": "wid Öfwerste Lieutenanten Lilje¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    939,
+    2702,
+    1043
+   ],
+   "text": "horn, at han, som wanligen",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1000,
+    2692,
+    1127
+   ],
+   "text": "haft tilträde hos Högst-Salig",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1081,
+    2742,
+    1201
+   ],
+   "text": "Hans Majs Konungen och såle¬",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1162,
+    2752,
+    1286
+   ],
+   "text": "des ägt tilfälle at erfara hu¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1252,
+    2739,
+    1372
+   ],
+   "text": "ru litet afseende Konungen plä¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1342,
+    2791,
+    1444
+   ],
+   "text": "gade hafwa å sådane anonyma",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1398,
+    2747,
+    1522
+   ],
+   "text": "bref, som ej sällan i flerehan¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1487,
+    2754,
+    1594
+   ],
+   "text": "da ämnen blifwit honom til¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1566,
+    2739,
+    1672
+   ],
+   "text": "stälte, hade altså mera än",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1646,
+    2739,
+    1765
+   ],
+   "text": "någon annan bordt finna o¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1732,
+    2773,
+    1849
+   ],
+   "text": "tjenligheten af et sådant sätt",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1813,
+    2767,
+    1918
+   ],
+   "text": "at meddela en underrättelse",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1910,
+    2765,
+    2016
+   ],
+   "text": "den der angingo ej mindre än",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1981,
+    2742,
+    2098
+   ],
+   "text": "Konungens egit dyra Lif och",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    2055,
+    2790,
+    2158
+   ],
+   "text": "hela Rikets dermed förknippa¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    2130,
+    2766,
+    2200
+   ],
+   "text": "de wälfärd; Hwarå Öfwerste",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2843,
+    118,
+    2898,
+    196
+   ],
+   "text": "20.",
+   "conf": 0.962
+  }
+ ]
+}

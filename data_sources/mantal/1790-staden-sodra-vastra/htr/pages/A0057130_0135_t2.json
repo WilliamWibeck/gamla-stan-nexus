@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0135_t2.jpg",
+ "width": 908,
+ "height": 1217,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    33,
+    659,
+    169
+   ],
+   "text": "Robakshandl.",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    130,
+    631,
+    249
+   ],
+   "text": "Joh: Hallberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    187,
+    628,
+    276
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    247,
+    642,
+    335
+   ],
+   "text": "Hust.",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    309,
+    658,
+    415
+   ],
+   "text": "datr. A: H: Bergman",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    483,
+    367,
+    644,
+    457
+   ],
+   "text": "Son",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    432,
+    626,
+    556
+   ],
+   "text": "2 pigor",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    590,
+    646,
+    722
+   ],
+   "text": "Ehroshandlare",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    676,
+    643,
+    774
+   ],
+   "text": "Änkefrun A: D:",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    738,
+    643,
+    853
+   ],
+   "text": "Grooth",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    806,
+    637,
+    881
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    848,
+    605,
+    933
+   ],
+   "text": "det v: Ule¬",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    904,
+    638,
+    985
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    934,
+    642,
+    1046
+   ],
+   "text": "Madra Denom",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1017,
+    595,
+    1106
+   ],
+   "text": "som Sällskap.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    1056,
+    648,
+    1155
+   ],
+   "text": "3 pigor",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    1120,
+    648,
+    1213
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.975
+  }
+ ]
+}

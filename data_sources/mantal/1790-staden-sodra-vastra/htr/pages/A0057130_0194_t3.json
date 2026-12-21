@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0194_t3.jpg",
+ "width": 1053,
+ "height": 868,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    18,
+    632,
+    130
+   ],
+   "text": "Notarie Änke",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    78,
+    618,
+    197
+   ],
+   "text": "frun Lov:",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    147,
+    598,
+    258
+   ],
+   "text": "Nisser",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    198,
+    636,
+    298
+   ],
+   "text": "1. gd up.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    274,
+    650,
+    363
+   ],
+   "text": "Riksgälds i",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    295,
+    645,
+    449
+   ],
+   "text": "73 Kamerer i Rps",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    389,
+    639,
+    484
+   ],
+   "text": "Direct: Pehr Grist:",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    446,
+    650,
+    537
+   ],
+   "text": "Pernegån¬",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    488,
+    645,
+    575
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.898
+  }
+ ]
+}

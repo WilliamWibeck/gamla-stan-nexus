@@ -1,0 +1,176 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  4,
+  14,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "bruk",
+      "name": "Björcknär",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Bod.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 13,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Herbst",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": [
+       65
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Petersson",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       30,
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1 gd uhr.",
+     "Cont: bet: O: W:",
+     "2 pigor",
+     "/: rum med sida",
+     "mentelin."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 24,
+   "answer": {
+    "head_title": "Änkefru Major",
+    "head_name": "Ulr. Melin",
+    "head_sex": "f",
+    "head_age": 50,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [
+     "säng.",
+     "Kokhus",
+     "Stadens Bodar",
+     "och",
+     "Notsiskaren",
+     "hus."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 26,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 29,
+   "answer": {
+    "head_title": "krogen",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 90,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 85,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "28"
+   }
+  }
+ ],
+ "heads": [
+  4,
+  14,
+  25,
+  28
+ ]
+}

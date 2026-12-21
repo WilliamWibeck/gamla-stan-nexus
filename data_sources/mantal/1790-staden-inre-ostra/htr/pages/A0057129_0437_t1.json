@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0437_t1.jpg",
+ "width": 932,
+ "height": 1329,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    233,
+    682,
+    368
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    431,
+    886,
+    611
+   ],
+   "text": "Grosseuren Jacob de",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    581,
+    617,
+    722
+   ],
+   "text": "Dito Dito",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    704,
+    897,
+    862
+   ],
+   "text": "Kaml: Hans Excells",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    828,
+    786,
+    928
+   ],
+   "text": "Sterbhus",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    940,
+    928,
+    1110
+   ],
+   "text": "Grosshandl: Pottje An",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    1052,
+    826,
+    1223
+   ],
+   "text": "Groshandl. Schkr",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1170,
+    652,
+    1319
+   ],
+   "text": "dito Pauli",
+   "conf": 0.983
+  }
+ ]
+}

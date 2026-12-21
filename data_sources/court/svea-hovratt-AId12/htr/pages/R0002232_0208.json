@@ -1,0 +1,624 @@
+{
+ "image": "R0002232_0208.jpg",
+ "width": 3000,
+ "height": 2383,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    643,
+    89,
+    1092,
+    185
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    159,
+    1369,
+    271
+   ],
+   "text": "är så ljuf, at vid en förestå¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    237,
+    1375,
+    351
+   ],
+   "text": "ende öfrig skilgsmäßa, känna¬",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    321,
+    1376,
+    426
+   ],
+   "text": "Jag tillägger, at huruledes mitt",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    403,
+    1332,
+    512
+   ],
+   "text": "öde må blifva, har jag under",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    489,
+    1387,
+    610
+   ],
+   "text": "min arrest- tid, lärt mig at för¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    570,
+    1374,
+    684
+   ],
+   "text": "låta, och jag förlåter den, som",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    576,
+    648,
+    756,
+    716
+   ],
+   "text": "mig ett",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    663,
+    568,
+    776
+   ],
+   "text": "orsakat",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    665,
+    1367,
+    776
+   ],
+   "text": "orsakat natt lidande, hvilket al¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    748,
+    1344,
+    873
+   ],
+   "text": "drig kan ersättas. Jag bewis",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    849,
+    1381,
+    956
+   ],
+   "text": "sluteligen Enhorning på det öma¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    928,
+    1351,
+    1056
+   ],
+   "text": "ste, at han, som bragt mig",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1006,
+    1383,
+    1130
+   ],
+   "text": "i den bekymmersamma belägenhet,",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1097,
+    1316,
+    1236
+   ],
+   "text": "i hvilken jag nu är, må gå",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1194,
+    1369,
+    1317
+   ],
+   "text": "åter til sig sjelf, rådfråga sitt",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1277,
+    1335,
+    1402
+   ],
+   "text": "sannonte, och medgifwa, at en",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1367,
+    1400,
+    1477
+   ],
+   "text": "under förwirring upkommen miß¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1448,
+    1360,
+    1561
+   ],
+   "text": "tanka emot ung om kännedom",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1535,
+    1382,
+    1655
+   ],
+   "text": "af en så försträckelig och gruf¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1610,
+    1337,
+    1744
+   ],
+   "text": "welig sak, som den, hwarföre",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1707,
+    1387,
+    1821
+   ],
+   "text": "han mig angifwit, torde, jämte",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1799,
+    1325,
+    1905
+   ],
+   "text": "mißnöje emot mig, wara or¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1888,
+    1321,
+    2003
+   ],
+   "text": "saken til hela hans angif¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1974,
+    1387,
+    2092
+   ],
+   "text": "welse. Stockholm den 26. April 1792.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    805,
+    2062,
+    1268,
+    2156
+   ],
+   "text": "Joh: Alegren.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1841,
+    82,
+    2353,
+    191
+   ],
+   "text": "Den 20. April.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1783,
+    167,
+    2633,
+    286
+   ],
+   "text": "Enhörning förklarade, det",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    252,
+    2618,
+    362
+   ],
+   "text": "han icke kunde återkalla det",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    335,
+    2633,
+    457
+   ],
+   "text": "minsta af hvad han emot Råd¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    424,
+    2619,
+    530
+   ],
+   "text": "mannen Alegren angifwit; men",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    517,
+    2622,
+    623
+   ],
+   "text": "han wore nog olycklig, at til",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    595,
+    2635,
+    708
+   ],
+   "text": "bevisande deraf, icke äga någre",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    671,
+    2653,
+    802
+   ],
+   "text": "witnen; Dock erinrade sig Enhör¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1600,
+    758,
+    2661,
+    878
+   ],
+   "text": "ning, at, då han om Lördags mor¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1600,
+    841,
+    2611,
+    959
+   ],
+   "text": "gonen, den 17. nästledne Martii,",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1600,
+    935,
+    2627,
+    1040
+   ],
+   "text": "hemkommit til Rådmannen, hade",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2487,
+    1009,
+    2733,
+    1072
+   ],
+   "text": "Rådmannen",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    1020,
+    2628,
+    1141
+   ],
+   "text": "han af en piga blifwit til Alt¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1106,
+    2642,
+    1225
+   ],
+   "text": "gren insläpt, hwarföre Enhörning",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1201,
+    2600,
+    1332
+   ],
+   "text": "anhöll, at samma piga måtte",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1305,
+    2656,
+    1420
+   ],
+   "text": "til uplysning härutinnan warda",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1376,
+    2638,
+    1511
+   ],
+   "text": "hörd; Och sedan Rådmannen Ale¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1463,
+    2639,
+    1591
+   ],
+   "text": "gren på tilfrågan upgifvit, at",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    1557,
+    2616,
+    1690
+   ],
+   "text": "at utom förenämda piga äst¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1650,
+    2551,
+    1756
+   ],
+   "text": "wen då warit i huset en",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1723,
+    2641,
+    1869
+   ],
+   "text": "hjelphustru, hvars namn Råd¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1830,
+    2634,
+    1952
+   ],
+   "text": "mannen dock icke hade sig be¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    1924,
+    2607,
+    2045
+   ],
+   "text": "kant; så blef, uppå Actors",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    2027,
+    2607,
+    2154
+   ],
+   "text": "begäran, anstalt fogad om be¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    2111,
+    2576,
+    2210
+   ],
+   "text": "mälte personers upkallande til",
+   "conf": 0.997
+  }
+ ]
+}

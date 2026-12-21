@@ -1,0 +1,131 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  2,
+  9,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Ilan 6 SkeppsClarinnan",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 33,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust: Elfström",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "etc: 1: Do usa",
+     "Ma 27 Kjnttstoffer"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 20,
+   "answer": {
+    "head_title": "Snickare",
+    "head_name": "Carl J: Welin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Bodgeson Carl",
+      "count": 1,
+      "ages": [
+       23,
+       15
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "B: Widbom",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Hans Åkersten",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 28,
+   "answer": {
+    "head_title": "Glasmäst:",
+    "head_name": "An: Gr: Kruus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Gesäll",
+      "name": "den Ad: Malmstedt",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Chrosar",
+      "name": "And: Engstedt",
+      "count": 2,
+      "ages": [
+       2,
+       8,
+       15,
+       16
+      ]
+     },
+     {
+      "role": "Carl Fr: Boberg",
+      "name": "Carl Fr: Boberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  21
+ ]
+}

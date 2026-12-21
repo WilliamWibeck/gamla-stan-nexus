@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0297_t3.jpg",
+ "width": 952,
+ "height": 1197,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    49,
+    663,
+    197
+   ],
+   "text": "Groshandl:",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    133,
+    681,
+    244
+   ],
+   "text": "Joh: M: Heideman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    207,
+    590,
+    308
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    275,
+    641,
+    363
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    335,
+    562,
+    412
+   ],
+   "text": "Meubler",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    387,
+    604,
+    492
+   ],
+   "text": "2: Cont: betr",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    458,
+    675,
+    573
+   ],
+   "text": "And: Pet: Söderberg",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    527,
+    593,
+    608
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    581,
+    618,
+    681
+   ],
+   "text": "Gr: Cleve",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    644,
+    608,
+    734
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.93
+  }
+ ]
+}

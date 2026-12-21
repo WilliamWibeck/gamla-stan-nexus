@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0287_t2.jpg",
+ "width": 916,
+ "height": 995,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    1,
+    700,
+    71
+   ],
+   "text": "Jan Bergman",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    32,
+    660,
+    110
+   ],
+   "text": "1: Do uhr",
+   "conf": 0.746
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    83,
+    686,
+    199
+   ],
+   "text": "3 Gosar Carl Dum¬",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    491,
+    146,
+    590,
+    205
+   ],
+   "text": "ki",
+   "conf": 0.78
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    161,
+    702,
+    273
+   ],
+   "text": "Nils Grundin J",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    240,
+    700,
+    357
+   ],
+   "text": "Jan Gust: Palm",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    305,
+    708,
+    433
+   ],
+   "text": "Läkersk: Gr: Kåhrer",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    381,
+    671,
+    507
+   ],
+   "text": "6: pigor L",
+   "conf": 0.78
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    479,
+    684,
+    588
+   ],
+   "text": "håller näring för",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    534,
+    686,
+    641
+   ],
+   "text": "Tractn ank. Bickman",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    78,
+    700,
+    659,
+    841
+   ],
+   "text": "No 42 Band Fabriqu:",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    778,
+    643,
+    905
+   ],
+   "text": "Kruses bod.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    920,
+    498,
+    993
+   ],
+   "text": "No 667.",
+   "conf": 0.954
+  }
+ ]
+}

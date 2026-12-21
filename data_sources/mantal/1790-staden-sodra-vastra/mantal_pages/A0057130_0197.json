@@ -1,0 +1,258 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  11,
+  13,
+  22,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Trånsport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Sn",
+    "head_name": "Schattull mak.",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "St: Gust:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hultman",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "lefvan gendman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "No 85 Wacktmäst: vid",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Assist: Cont: Pehr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Lennberg",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Hust.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "2 drs",
+      "count": 2,
+      "ages": [
+       2,
+       1,
+       2,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Ann 86",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Gesä",
+      "name": "N. Ullberg",
+      "count": 1,
+      "ages": [
+       23,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 21,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Wenfahl",
+    "head_sex": "m",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Kanner",
+      "count": 8,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Slotts Skaffan",
+     "Skrif"
+    ],
+    "rent": "476"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 29,
+   "answer": {
+    "head_title": "Dan:",
+    "head_name": "Edström",
+    "head_sex": null,
+    "head_age": 6,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       49
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "stjufbrud",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "8: enkla fenstl:",
+     "Af 33: 16."
+    ],
+    "rent": "33: 16."
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 34,
+   "answer": {
+    "head_title": "Mur Gesäln",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lars Lundström",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hust",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "C: C: Frisa",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "478."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  13,
+  22,
+  30
+ ]
+}

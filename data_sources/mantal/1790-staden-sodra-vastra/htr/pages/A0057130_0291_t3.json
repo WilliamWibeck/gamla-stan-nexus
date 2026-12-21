@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0291_t3.jpg",
+ "width": 914,
+ "height": 1130,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    13,
+    654,
+    124
+   ],
+   "text": "Stads Zimarin:",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    88,
+    703,
+    199
+   ],
+   "text": "Er: Lindström",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    151,
+    660,
+    265
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    487,
+    260,
+    538,
+    326
+   ],
+   "text": "C",
+   "conf": 0.722
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    289,
+    697,
+    411
+   ],
+   "text": "Tornwacktaren",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    388,
+    650,
+    508
+   ],
+   "text": "Carl Granberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    466,
+    468,
+    665,
+    550
+   ],
+   "text": "tjustl",
+   "conf": 0.74
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0377_t1.jpg",
+ "width": 875,
+ "height": 887,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    383,
+    395,
+    629,
+    492
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    153,
+    534,
+    622,
+    740
+   ],
+   "text": "vart: Hercules",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    602,
+    619,
+    737
+   ],
+   "text": "vari: Hercules",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    715,
+    615,
+    857
+   ],
+   "text": "Riddare Huset",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    157,
+    723,
+    618,
+    862
+   ],
+   "text": "Riddare Guset",
+   "conf": 0.921
+  }
+ ]
+}

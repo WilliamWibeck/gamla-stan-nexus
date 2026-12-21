@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0246_t1.jpg",
+ "width": 907,
+ "height": 1115,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    358,
+    664,
+    451
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    437,
+    662,
+    555
+   ],
+   "text": "Afsk: HofJung¬",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    512,
+    689,
+    628
+   ],
+   "text": "karen Lostierna",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    584,
+    536,
+    683
+   ],
+   "text": "sattig.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    702,
+    567,
+    792
+   ],
+   "text": "N: 584 et 585.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    11,
+    754,
+    628,
+    918
+   ],
+   "text": "67. 892 Hof Conditors",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    846,
+    664,
+    946
+   ],
+   "text": "Hankan Keiser¬",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    906,
+    628,
+    998
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    970,
+    650,
+    1108
+   ],
+   "text": "årl. högre A: 105: 26: 8.",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    479,
+    1037,
+    651,
+    1106
+   ],
+   "text": "2: 37: 4.",
+   "conf": 0.906
+  }
+ ]
+}

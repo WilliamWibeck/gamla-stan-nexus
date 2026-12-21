@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0310_t3.jpg",
+ "width": 904,
+ "height": 1338,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    0,
+    639,
+    138
+   ],
+   "text": "Jungfru Ulr:",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    69,
+    659,
+    175
+   ],
+   "text": "Gothendahl",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    133,
+    654,
+    249
+   ],
+   "text": "arl. Hyra Rs: 66: 32",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    204,
+    651,
+    308
+   ],
+   "text": "6: dubl. fenstl",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    275,
+    552,
+    384
+   ],
+   "text": "9: en kl: do",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    354,
+    678,
+    494
+   ],
+   "text": "Skrädd: M: änk:",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    437,
+    680,
+    559
+   ],
+   "text": "1236 M: S: Hasselbarth",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    500,
+    646,
+    578
+   ],
+   "text": "Fosterson",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    550,
+    631,
+    622
+   ],
+   "text": "pigan",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    593,
+    628,
+    712
+   ],
+   "text": "håller Spisqvr",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    656,
+    529,
+    749
+   ],
+   "text": "No 62.",
+   "conf": 0.997
+  }
+ ]
+}

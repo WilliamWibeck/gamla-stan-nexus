@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0136_t1.jpg",
+ "width": 897,
+ "height": 1076,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    366,
+    655,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    420,
+    644,
+    573
+   ],
+   "text": "Gof Laquaijen",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    517,
+    673,
+    650
+   ],
+   "text": "Pet: Nyström",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    585,
+    632,
+    677
+   ],
+   "text": "1 do uhr",
+   "conf": 0.749
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    641,
+    645,
+    746
+   ],
+   "text": "Hust.",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    714,
+    653,
+    833
+   ],
+   "text": "2 Sr 1 drs",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    808,
+    646,
+    961
+   ],
+   "text": "6: Pigor",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    896,
+    614,
+    1008
+   ],
+   "text": "Swärmodren",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    949,
+    519,
+    1037
+   ],
+   "text": "böter nästan",
+   "conf": 0.664
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    1004,
+    629,
+    1074
+   ],
+   "text": "Br: Almgren",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    1046,
+    634,
+    1074
+   ],
+   "text": "Stockholms",
+   "conf": 0.692
+  }
+ ]
+}

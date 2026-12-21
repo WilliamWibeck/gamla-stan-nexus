@@ -1,0 +1,253 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  2,
+  8,
+  10,
+  12,
+  14,
+  18,
+  20,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Com: Rådet Direkteuren vid Dje Assecurance Cont:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "122."
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": "Gros Handl.",
+    "head_name": "J: A: Kantzau",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "Frun",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": 60,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf.",
+     "åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 13,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Anna",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 17,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Lisa",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "guldstuhr",
+      "name": "Joh å Ma",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "gulduse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Ambjörn",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "försänder",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": "Kutsten",
+    "head_name": "Lars",
+    "head_sex": "m",
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "siltl",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       15,
+       16
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 28,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pef.nhe",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "rum",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "par wagns",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "hästan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Meubler"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  10,
+  12,
+  14,
+  18,
+  20,
+  22
+ ]
+}

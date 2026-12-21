@@ -1,0 +1,239 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  5,
+  14,
+  19,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "A",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Cath: Lua Eklund",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 13,
+   "answer": {
+    "head_title": "Bokbindaren",
+    "head_name": "Jac: Stadtlander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jat: Ulr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Ulr: Soph:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": "Cath: Lov:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": "An: Lisa",
+      "count": 1,
+      "ages": [
+       12,
+       1,
+       2,
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ahrson Nils",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Molander",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 18,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Adam Enderberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gulduse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       4,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "hust.",
+     "1: gulduse"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 28,
+   "answer": {
+    "head_title": "Jungföre Gr:",
+    "head_name": "Bergman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gosar",
+      "name": "Jan Bergqvist",
+      "count": 2,
+      "ages": [
+       17,
+       4
+      ]
+     },
+     {
+      "role": "pet",
+      "name": "Nyström",
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "kläderskan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "wid",
+      "name": "Aperan",
+      "count": 1,
+      "ages": [
+       35,
+       2
+      ]
+     },
+     {
+      "role": "an",
+      "name": "Ma Brunberg",
+      "count": 1,
+      "ages": [
+       25,
+       2
+      ]
+     },
+     {
+      "role": "ogift.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 32,
+   "answer": {
+    "head_title": "Mynt arbet:",
+    "head_name": "Jon: Wickström",
+    "head_sex": null,
+    "head_age": 61,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Mo Lov:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  5,
+  14,
+  19,
+  29
+ ]
+}

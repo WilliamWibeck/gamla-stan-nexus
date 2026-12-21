@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0082_t3.jpg",
+ "width": 904,
+ "height": 1139,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    82,
+    637,
+    224
+   ],
+   "text": "Jungfruarne",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    194,
+    622,
+    291
+   ],
+   "text": "Lotta och An: Gr:",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    257,
+    609,
+    360
+   ],
+   "text": "Glinsing",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    323,
+    616,
+    443
+   ],
+   "text": "Brordon Jan Fr¬",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    476,
+    448,
+    542
+   ],
+   "text": "No 188.",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    485,
+    637,
+    625
+   ],
+   "text": "Skomak: Änk:",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    581,
+    619,
+    705
+   ],
+   "text": "Apelqvists hus",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    673,
+    620,
+    802
+   ],
+   "text": "årl: hyra R: 62: 24",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    746,
+    608,
+    884
+   ],
+   "text": "10: enkl: fenstl",
+   "conf": 0.876
+  }
+ ]
+}

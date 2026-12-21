@@ -1,0 +1,150 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  6,
+  17,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Hercules",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "riddare",
+      "name": "Guset",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "riddare",
+      "name": "Hus",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 15,
+   "answer": {
+    "head_title": "Secreteraren",
+    "head_name": "Carl Gust: Bungmanna",
+    "head_sex": "m",
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Pet: Björckholm",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Malln",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     }
+    ],
+    "items": [
+     "1: g. uhr",
+     "1: do 1sa",
+     "1: rum med siden",
+     "11. dela fr Lüffter"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 22,
+   "answer": {
+    "head_title": "Vacktmäst.",
+    "head_name": "And: Hedman",
+    "head_sex": null,
+    "head_age": 6,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       14
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Wacktmäst.",
+    "head_name": "And: Hedman",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dr",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       40
+      ]
+     }
+    ],
+    "items": [
+     "2. enklan fr lufte",
+     "2. mindre",
+     "vart Mars.",
+     "Stadens Rådhus"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  6,
+  17,
+  23
+ ]
+}

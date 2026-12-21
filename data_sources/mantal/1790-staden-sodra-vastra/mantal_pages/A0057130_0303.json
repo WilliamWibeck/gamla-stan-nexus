@@ -1,0 +1,227 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  5,
+  8,
+  13,
+  20,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Winskjänk",
+    "head_name": "An: Lov: Hoffsten",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "Köpmans",
+    "head_name": "A: E: Wittig",
+    "head_sex": null,
+    "head_age": 37,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 6,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 12,
+   "answer": {
+    "head_title": "Kokerskan",
+    "head_name": "Ma Stenqvist",
+    "head_sex": "f",
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Lars Wegström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Stads upsyning"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 19,
+   "answer": {
+    "head_title": "Man",
+    "head_name": "Carl Thun",
+    "head_sex": "m",
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": [
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Notarien",
+    "head_name": "Håkan Carl Ekebom",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Håkan",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Håkan",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 34,
+   "answer": {
+    "head_title": "Præses i CollMe¬\ndico och LifMedicus",
+    "head_name": "Erinss von Hei¬\ndenstap.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lagnay Andr",
+      "count": 1,
+      "ages": [
+       22,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "hinell",
+      "count": 1,
+      "ages": [
+       22,
+       2,
+       32
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: gd usa",
+     "1. Eqv. Häst."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  8,
+  13,
+  20,
+  26
+ ]
+}

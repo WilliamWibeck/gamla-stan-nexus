@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0276_t3.jpg",
+ "width": 923,
+ "height": 1376,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    17,
+    659,
+    170
+   ],
+   "text": "Hof Tromper",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    117,
+    635,
+    218
+   ],
+   "text": "J: E: Jæger",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    124,
+    193,
+    219
+   ],
+   "text": "1122",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    179,
+    655,
+    291
+   ],
+   "text": "gust.",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    257,
+    659,
+    345
+   ],
+   "text": "pigan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    318,
+    611,
+    452
+   ],
+   "text": "Assessoren och",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    401,
+    659,
+    502
+   ],
+   "text": "Stads Fiscalen",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    468,
+    653,
+    595
+   ],
+   "text": "Gust: Ad: Folcker",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    523,
+    646,
+    617
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    571,
+    652,
+    703
+   ],
+   "text": "Gustjerl: Ana",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    642,
+    659,
+    732
+   ],
+   "text": "Call: Björkman",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    709,
+    655,
+    792
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0115_t2.jpg",
+ "width": 887,
+ "height": 1159,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    3,
+    626,
+    102
+   ],
+   "text": "3 Sr 1 dr kr",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    81,
+    637,
+    198
+   ],
+   "text": "Bodbet: Magr",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    151,
+    631,
+    269
+   ],
+   "text": "Björckdahl",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    212,
+    629,
+    298
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    263,
+    638,
+    369
+   ],
+   "text": "Borgeson L: G:",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    326,
+    635,
+    417
+   ],
+   "text": "Lundgren",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    399,
+    653,
+    511
+   ],
+   "text": "Jungfru Magi",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    454,
+    675,
+    575
+   ],
+   "text": "Törnbergz",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    524,
+    528,
+    620
+   ],
+   "text": "el: Ihrmarck.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    589,
+    626,
+    712
+   ],
+   "text": "2 pigor",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    763,
+    652,
+    885
+   ],
+   "text": "Kranhandl:",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    847,
+    672,
+    971
+   ],
+   "text": "Jan Abr. Wedenberg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    911,
+    623,
+    1005
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    957,
+    648,
+    1037
+   ],
+   "text": "lynstl",
+   "conf": 0.659
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1014,
+    650,
+    1083
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1042,
+    636,
+    1139
+   ],
+   "text": "dottren",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1105,
+    637,
+    1151
+   ],
+   "text": "stäldiga",
+   "conf": 0.669
+  }
+ ]
+}

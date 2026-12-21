@@ -1,0 +1,230 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  8,
+  12,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Aphul:n",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Gust:",
+    "head_name": "Gust: Björckquist",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "Joh:",
+      "name": "Joh: Alander",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 silf. uhr",
+     "hos Wedberg N. 487.",
+     "Do Joh: Alander",
+     "fing No 488."
+    ],
+    "rent": "487."
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Carl Fr: Hallström",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Enderberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "silf."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 18,
+   "answer": {
+    "head_title": "Modren Laquais",
+    "head_name": "Ank. Gr. Hallström",
+    "head_sex": null,
+    "head_age": 59,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Sandstens Hugg",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl E: Gulin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Stenhugg: Carl",
+      "count": 1,
+      "ages": [
+       22,
+       28,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 21,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Göthe",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "489."
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 24,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Joh: Höggert",
+    "head_sex": "m",
+    "head_age": 31,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "490"
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 28,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Pet: Syrén",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Chros Anderberg",
+      "count": 1,
+      "ages": [
+       191
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 31,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Math: Euren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "492"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  12,
+  19,
+  22,
+  25,
+  29
+ ]
+}

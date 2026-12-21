@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0281_t2.jpg",
+ "width": 929,
+ "height": 1264,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    8,
+    681,
+    103
+   ],
+   "text": "Slottswacktmäst",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    71,
+    641,
+    170
+   ],
+   "text": "J: Kypert",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    125,
+    662,
+    208
+   ],
+   "text": "1: do åhr",
+   "conf": 0.775
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    176,
+    650,
+    292
+   ],
+   "text": "Jungfru Ma",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    239,
+    618,
+    349
+   ],
+   "text": "Köhler",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    303,
+    670,
+    390
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    344,
+    644,
+    473
+   ],
+   "text": "tjenstl. An: St:",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    420,
+    648,
+    512
+   ],
+   "text": "Holm",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    492,
+    683,
+    601
+   ],
+   "text": "håller närma",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    544,
+    680,
+    661
+   ],
+   "text": "för Tractor Bergstedt",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    722,
+    666,
+    859
+   ],
+   "text": "Gof Swärdfäyn",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    816,
+    675,
+    909
+   ],
+   "text": "C: F: Heman",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    874,
+    639,
+    954
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    921,
+    667,
+    1022
+   ],
+   "text": "Hust:",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    987,
+    664,
+    1102
+   ],
+   "text": "4: Sr 2 dr 5",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    1072,
+    653,
+    1221
+   ],
+   "text": "2 Aprsälr Joh:",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1162,
+    666,
+    1250
+   ],
+   "text": "Beckman",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    1211,
+    660,
+    1261
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.855
+  }
+ ]
+}

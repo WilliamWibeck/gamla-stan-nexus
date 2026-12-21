@@ -1,0 +1,167 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  9,
+  20,
+  29,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Skrädd: Gesälr",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: do 1 do"
+    ],
+    "rent": "666"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 19,
+   "answer": {
+    "head_title": "Ansul:",
+    "head_name": "Carl Je Hallenqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Östmarck",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Volontn Hust.",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "SS 29."
+    ],
+    "rent": "444."
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 28,
+   "answer": {
+    "head_title": "Besökaren",
+    "head_name": "Er: Hultström",
+    "head_sex": null,
+    "head_age": 58,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Ebba",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Boström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "667."
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 32,
+   "answer": {
+    "head_title": "Pjömannen",
+    "head_name": "Carlström",
+    "head_sex": "m",
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "soldat",
+      "name": "Er. Lindberg",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 35,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Marie",
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "fattig"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  20,
+  29,
+  33
+ ]
+}

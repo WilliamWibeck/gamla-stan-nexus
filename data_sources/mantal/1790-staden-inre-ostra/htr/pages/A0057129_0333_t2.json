@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0333_t2.jpg",
+ "width": 927,
+ "height": 1143,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    64,
+    577,
+    183
+   ],
+   "text": "Ands Tottie",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    474,
+    107,
+    664,
+    220
+   ],
+   "text": "1. gdich",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    192,
+    650,
+    303
+   ],
+   "text": "Carl Arfvidsson",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    257,
+    641,
+    361
+   ],
+   "text": "1. gr uhr.",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    323,
+    655,
+    440
+   ],
+   "text": "Els v: Langenberg",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    384,
+    656,
+    492
+   ],
+   "text": "tgd uhr",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    475,
+    662,
+    597
+   ],
+   "text": "handelsComp.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    445,
+    539,
+    532,
+    625
+   ],
+   "text": "6.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    601,
+    655,
+    706
+   ],
+   "text": "7. Contr betjente",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    676,
+    659,
+    784
+   ],
+   "text": "J: A: Grove.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    743,
+    637,
+    838
+   ],
+   "text": "1. gduhr",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    804,
+    661,
+    894
+   ],
+   "text": "M: M: Calvande",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    868,
+    635,
+    941
+   ],
+   "text": "1. Suhr.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    911,
+    664,
+    1004
+   ],
+   "text": "J: G: Calvander",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    979,
+    665,
+    1092
+   ],
+   "text": "Pet. H. Sylvän",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    506,
+    1032,
+    670,
+    1120
+   ],
+   "text": "1. Srist",
+   "conf": 0.759
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1066,
+    678,
+    1135
+   ],
+   "text": "P. Lindroth",
+   "conf": 0.861
+  }
+ ]
+}

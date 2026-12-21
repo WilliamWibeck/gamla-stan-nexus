@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0407_t2.jpg",
+ "width": 886,
+ "height": 1252,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    29,
+    0,
+    575,
+    111
+   ],
+   "text": "1616 Bokhållaren Anders",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    79,
+    564,
+    215
+   ],
+   "text": "Vingberg 1dr Uhr.",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    31,
+    160,
+    566,
+    309
+   ],
+   "text": "1617 Kjöks Goßen Carl",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    251,
+    616,
+    394
+   ],
+   "text": "Iboberg 1dr Do",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    38,
+    356,
+    576,
+    496
+   ],
+   "text": "1618 Dito H: Brun",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    2,
+    477,
+    529,
+    642
+   ],
+   "text": "SS: 1619 kjöksdrengen",
+   "conf": 0.754
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    574,
+    596,
+    704
+   ],
+   "text": "Kåhlberg",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    19,
+    658,
+    606,
+    820
+   ],
+   "text": "Anno 16 kjöks Pigan Anna",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    759,
+    633,
+    907
+   ],
+   "text": "Sandström",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    858,
+    617,
+    1004
+   ],
+   "text": "Anders Anders Laqueijen Petter",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    955,
+    617,
+    1101
+   ],
+   "text": "Friberg 1 gd Uhr",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    1042,
+    638,
+    1191
+   ],
+   "text": "Aon 1622 i elp karlen i Silfw",
+   "conf": 0.771
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    1150,
+    644,
+    1245
+   ],
+   "text": "Käm: P: Boman 1do",
+   "conf": 0.909
+  }
+ ]
+}

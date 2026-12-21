@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0378_t3.jpg",
+ "width": 840,
+ "height": 1206,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    0,
+    595,
+    75
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    59,
+    575,
+    170
+   ],
+   "text": "Madren Lov:",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    123,
+    555,
+    224
+   ],
+   "text": "Wigia",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    179,
+    613,
+    301
+   ],
+   "text": "dreng. Carl Rosen¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    247,
+    606,
+    337
+   ],
+   "text": "qvist",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    309,
+    614,
+    395
+   ],
+   "text": "1. silfl up¬",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    362,
+    603,
+    475
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    425,
+    550,
+    497
+   ],
+   "text": "menbler.",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    465,
+    614,
+    562
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    524,
+    598,
+    629
+   ],
+   "text": "säng och äkta",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    584,
+    620,
+    686
+   ],
+   "text": "förgyllning.",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    644,
+    622,
+    763
+   ],
+   "text": "2 pigor",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    524,
+    734,
+    597,
+    804
+   ],
+   "text": "i",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    764,
+    651,
+    880
+   ],
+   "text": "11. dubbla för lufle",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    854,
+    632,
+    953
+   ],
+   "text": "i deß Embets Rum",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    908,
+    638,
+    1013
+   ],
+   "text": "för detta och för. år",
+   "conf": 0.946
+  }
+ ]
+}

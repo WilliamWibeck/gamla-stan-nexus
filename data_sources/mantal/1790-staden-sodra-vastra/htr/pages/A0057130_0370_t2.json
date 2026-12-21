@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0370_t2.jpg",
+ "width": 1043,
+ "height": 1460,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    18,
+    612,
+    157
+   ],
+   "text": "Jägaren hos",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    107,
+    610,
+    218
+   ],
+   "text": "Hertig Carl",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    162,
+    629,
+    285
+   ],
+   "text": "Gust: Enström",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    219,
+    612,
+    307
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    269,
+    620,
+    374
+   ],
+   "text": "Hust.",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    341,
+    624,
+    457
+   ],
+   "text": "2 pigor",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    421,
+    624,
+    544
+   ],
+   "text": "håller Spisqvir¬",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    490,
+    525,
+    601
+   ],
+   "text": "N:o 133.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    630,
+    605,
+    764
+   ],
+   "text": "Laquaijen hos",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    723,
+    622,
+    836
+   ],
+   "text": "Härtig Carl",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    791,
+    624,
+    875
+   ],
+   "text": "ägman",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    833,
+    618,
+    907
+   ],
+   "text": "Öymer",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    890,
+    628,
+    1026
+   ],
+   "text": "Kammardreng.",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    998,
+    632,
+    1089
+   ],
+   "text": "vid Assist: Cont:",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    1049,
+    643,
+    1143
+   ],
+   "text": "Pet: Lindstedt",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1113,
+    634,
+    1205
+   ],
+   "text": "1: Sr och",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    1171,
+    634,
+    1272
+   ],
+   "text": "tjuste",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    1224,
+    634,
+    1322
+   ],
+   "text": "1 do",
+   "conf": 0.87
+  }
+ ]
+}

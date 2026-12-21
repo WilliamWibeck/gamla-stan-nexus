@@ -1,0 +1,540 @@
+{
+ "image": "R0002231_0115.jpg",
+ "width": 3000,
+ "height": 2413,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    686,
+    111,
+    1093,
+    183
+   ],
+   "text": "Den 23 Martii.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    157,
+    1366,
+    298
+   ],
+   "text": "nen, Baron Stiernblad, Hof Trumpetaren Ru¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    260,
+    1318,
+    394
+   ],
+   "text": "berg, Skepparen Fernström, Pistolsmeden",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    352,
+    1344,
+    501
+   ],
+   "text": "Kauffman, Betjenten Fagerberg, Drängen",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    449,
+    1352,
+    592
+   ],
+   "text": "Bark, samt Pigorne Tijberg och Norberget",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    554,
+    1347,
+    677
+   ],
+   "text": "höra sig föreläsas de af dem i målet af¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    648,
+    1368,
+    768
+   ],
+   "text": "lagde berättelser, så ock Lieutenanten Hein¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    747,
+    1323,
+    865
+   ],
+   "text": "Hattstofferaren Hartin, Bodbetjenten",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    848,
+    1360,
+    973
+   ],
+   "text": "Wahlgren, Betjenten Brovall och Jungfru",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    948,
+    1365,
+    1077
+   ],
+   "text": "Wanselius, för at till uplysning i målet",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1061,
+    471,
+    1175
+   ],
+   "text": "höras.",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    790,
+    1097,
+    1302,
+    1197
+   ],
+   "text": "Carl: Joh: Orbom",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2776,
+    130,
+    2820,
+    204
+   ],
+   "text": "3.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1975,
+    137,
+    2572,
+    206
+   ],
+   "text": "År 1792, den 24 Martii.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1634,
+    160,
+    2692,
+    313
+   ],
+   "text": "Närwarande, Hans Excellence, Herr Riks¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    257,
+    2702,
+    413
+   ],
+   "text": "Drotset, Presidenten, Academia Cancelleren,",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    369,
+    2685,
+    519
+   ],
+   "text": "Riddaren och Commendeuren af Kongl:",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1635,
+    464,
+    2715,
+    625
+   ],
+   "text": "Mayts Orden, Högwälborne Grefwe Carl",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    548,
+    2169,
+    672
+   ],
+   "text": "Axel. Wachtmeister.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    645,
+    2725,
+    801
+   ],
+   "text": "Herr Vice Præsidenten Adam Fredenstierna.",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    722,
+    2626,
+    889
+   ],
+   "text": "Herrar Hof Rätts Nåder och Assessorer,",
+   "conf": 0.925
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2017,
+    828,
+    2727,
+    947
+   ],
+   "text": "Baron Fredric Cronstedt Riddare",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2009,
+    904,
+    2684,
+    986
+   ],
+   "text": "af Kongl: Maijts Nordstierne Orden.",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2015,
+    923,
+    2296,
+    988
+   ],
+   "text": "Nils Zellén.",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2011,
+    969,
+    2460,
+    1062
+   ],
+   "text": "Carl Johan Norell.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2007,
+    1035,
+    2637,
+    1134
+   ],
+   "text": "Isaac Johan Hellmansson.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2005,
+    1105,
+    2699,
+    1212
+   ],
+   "text": "Johan Ludvig von Ehrenheim.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1995,
+    1169,
+    2547,
+    1278
+   ],
+   "text": "Magnus Peter Rosbeck.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1995,
+    1242,
+    2367,
+    1349
+   ],
+   "text": "Carl Estenberg.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2006,
+    1320,
+    2546,
+    1427
+   ],
+   "text": "Johan Carl Stillman.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1993,
+    1377,
+    2350,
+    1470
+   ],
+   "text": "Carl Ziervogel.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1998,
+    1450,
+    2577,
+    1550
+   ],
+   "text": "Johan Wilhelm Herlin.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1654,
+    1521,
+    2531,
+    1646
+   ],
+   "text": "Herr Lagman Jöran Schräderheim.",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1986,
+    1597,
+    2470,
+    1683
+   ],
+   "text": "Carl Peter Sebenius.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1993,
+    1660,
+    2531,
+    1758
+   ],
+   "text": "Eric Magnus Lönnrot.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1985,
+    1724,
+    2477,
+    1817
+   ],
+   "text": "Carl Gustaf Gråstéen.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2001,
+    1784,
+    2582,
+    1895
+   ],
+   "text": "Johan Adam Widman.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1993,
+    1849,
+    2639,
+    1962
+   ],
+   "text": "Carl Gustaf Lindbom och",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1979,
+    1904,
+    2281,
+    1986
+   ],
+   "text": "Eric Levin.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1959,
+    2716,
+    2094
+   ],
+   "text": "S: D: Klockan 9 för middagen upkom Hans",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    2061,
+    2679,
+    2186
+   ],
+   "text": "Excellence, Herr Grefwen och RiksDrotset, då",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2297,
+    2144,
+    2560,
+    2215
+   ],
+   "text": "Ledamöter",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    2146,
+    2661,
+    2260
+   ],
+   "text": "Kongl: HofRättens Herrar woro samlade,",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2303,
+    2189,
+    2663,
+    2260
+   ],
+   "text": "woro samlade,",
+   "conf": 0.982
+  }
+ ]
+}

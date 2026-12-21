@@ -1,0 +1,828 @@
+{
+ "image": "R0002232_0255.jpg",
+ "width": 3000,
+ "height": 2421,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    569,
+    65,
+    1002,
+    145
+   ],
+   "text": "den 30. April.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    94,
+    1393,
+    191
+   ],
+   "text": "14o Om wittnet under den tiden eldat",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    168,
+    1387,
+    269
+   ],
+   "text": "uti Häradshöfdingens Skrifkammare",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    225,
+    1403,
+    340
+   ],
+   "text": "som uti då påstående stränga köld",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    285,
+    1410,
+    388
+   ],
+   "text": "warit så skall, at någon därstädes",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    354,
+    1369,
+    457
+   ],
+   "text": "icke kunnat wistas, och om icke",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    406,
+    1357,
+    533
+   ],
+   "text": "Häradshöfdingen hela den tiden",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    472,
+    1364,
+    591
+   ],
+   "text": "sedan Tingsarbetet war börjat",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    530,
+    1395,
+    664
+   ],
+   "text": "wistats uti Fruns Sal och därstä¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    589,
+    1389,
+    725
+   ],
+   "text": "des haft sine papper och emottagit",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    663,
+    1402,
+    786
+   ],
+   "text": "främmande? Wittnet beswärade",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    731,
+    1384,
+    866
+   ],
+   "text": "detta således, at då Häradshöfdin¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    801,
+    1374,
+    939
+   ],
+   "text": "gen wistats uti sin kammare",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    868,
+    1383,
+    1017
+   ],
+   "text": "hade hon därstädes eldat, men",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    940,
+    1306,
+    1062
+   ],
+   "text": "påminte sig äfwen, at enär",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1002,
+    1422,
+    1121
+   ],
+   "text": "någon strängare köld inträffat",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1088,
+    1394,
+    1216
+   ],
+   "text": "hade Häradshöfdingen haft sitt",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1152,
+    1374,
+    1286
+   ],
+   "text": "tillhåll uti Salen och därstädes",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1317,
+    1211,
+    1418,
+    1266
+   ],
+   "text": "skrif¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1227,
+    1390,
+    1362
+   ],
+   "text": "jämwäl syßelsatt sig med sitt här¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1310,
+    1252,
+    1403,
+    1312
+   ],
+   "text": "ar¬",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1309,
+    500,
+    1409
+   ],
+   "text": "bete.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1337,
+    1397,
+    1456
+   ],
+   "text": "15o Om wittnet Lördags morgonen",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1434,
+    1366,
+    1548
+   ],
+   "text": "den 17de nästlidne Martii, eller",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1493,
+    1399,
+    1609
+   ],
+   "text": "dagen efter, sedan olyckan nat¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1552,
+    1353,
+    1667
+   ],
+   "text": "ten förut med Högstsalig Hans",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1619,
+    1388,
+    1739
+   ],
+   "text": "Kongl Majt timade, ej blifwit",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1682,
+    1419,
+    1800
+   ],
+   "text": "warse en tjock man med Peruque",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1758,
+    1409,
+    1879
+   ],
+   "text": "eller en annan gammal med",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1833,
+    1413,
+    1956
+   ],
+   "text": "egit hår, wara i Salen hos Nor¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1898,
+    1427,
+    2004
+   ],
+   "text": "dell, af hwilka, efter hwad Nordell",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1963,
+    1412,
+    2080
+   ],
+   "text": "upgifwit, den förre hade warit",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    2037,
+    1392,
+    2133
+   ],
+   "text": "Åldermannen Roselius och den",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    2113,
+    1394,
+    2225
+   ],
+   "text": "sednare Cornetten Liden? dertill",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    2184,
+    1370,
+    2278
+   ],
+   "text": "wittnet förmälte, at hon icke",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1910,
+    62,
+    2318,
+    150
+   ],
+   "text": "den 30. April",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    88,
+    2739,
+    228
+   ],
+   "text": "kunde sig sådant ärindra: hon hade",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    179,
+    2721,
+    301
+   ],
+   "text": "wäl sitt flere gå upp til Häradshöf¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    254,
+    2723,
+    368
+   ],
+   "text": "dingen berörde morgon, men ej",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    301,
+    2733,
+    442
+   ],
+   "text": "gifwit ackt uppå, hwilka de wa¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    356,
+    2755,
+    503
+   ],
+   "text": "rit, och sade för öfrigt sig icke känna",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    429,
+    2746,
+    551
+   ],
+   "text": "Cornetten Ziden, eller Åldermannen",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    498,
+    2534,
+    621
+   ],
+   "text": "Roselius. Och ändteligen",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    578,
+    2763,
+    732
+   ],
+   "text": "16o Som wittnet berättat sig hafwa",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    661,
+    2723,
+    805
+   ],
+   "text": "slutat, det Häradshöfdingen wa",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    732,
+    2721,
+    866
+   ],
+   "text": "rit utgången Kln 8. förenämde",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    803,
+    2738,
+    936
+   ],
+   "text": "Lördagsmorgon deraf, at wittnet",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    871,
+    2711,
+    1016
+   ],
+   "text": "då ej blifwit häradshöfdingen",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    931,
+    2763,
+    1083
+   ],
+   "text": "warse; så frågades om wittnet",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1043,
+    2740,
+    1147
+   ],
+   "text": "warit inne i alla rummen",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1113,
+    2749,
+    1209
+   ],
+   "text": "och saknat Häradshöfdingen?",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1163,
+    2706,
+    1301
+   ],
+   "text": "hwarå wittnet lämnade det",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1243,
+    2714,
+    1367
+   ],
+   "text": "swar, at hon icke gått i alla",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1307,
+    2740,
+    1432
+   ],
+   "text": "rummen, men där hon warit",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1376,
+    2734,
+    1496
+   ],
+   "text": "inne, ej blifwit Häradshöfdingen",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1714,
+    1465,
+    2716,
+    1631
+   ],
+   "text": "Kong. HofRätten lät Häradshöf¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1470,
+    1944,
+    1582
+   ],
+   "text": "warse.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1580,
+    2728,
+    1708
+   ],
+   "text": "dingen Nordell härefter förekom¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1638,
+    2736,
+    1772
+   ],
+   "text": "ma och utur Protocollet för honom",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1703,
+    2729,
+    1844
+   ],
+   "text": "uprega de swar wittnet i ofwan¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1763,
+    2702,
+    1889
+   ],
+   "text": "berörde måtto, på de henne före¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1842,
+    2725,
+    1974
+   ],
+   "text": "stäldte frågor afgifwit; hwarwid",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1888,
+    2719,
+    2037
+   ],
+   "text": "Nordell anhöll at wittnet äfwen",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1959,
+    2704,
+    2086
+   ],
+   "text": "kunde tillspörjas, om Ankarström",
+   "conf": 0.92
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2026,
+    1967,
+    2184,
+    2020
+   ],
+   "text": "frågas",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    2025,
+    2712,
+    2147
+   ],
+   "text": "warit hos Nordell hwarje dag",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    2097,
+    2765,
+    2225
+   ],
+   "text": "efter sistledne Riksdag; Och då denna",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    2159,
+    2729,
+    2287
+   ],
+   "text": "fråga wittnet gjordes, swarade",
+   "conf": 0.988
+  }
+ ]
+}

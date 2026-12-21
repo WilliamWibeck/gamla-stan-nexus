@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0415_t1.jpg",
+ "width": 933,
+ "height": 1207,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    351,
+    623,
+    482
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    27,
+    477,
+    923,
+    660
+   ],
+   "text": "1709. Spisquarteret No 77. Kohro",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    480,
+    622,
+    683,
+    716
+   ],
+   "text": "Lind",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    485,
+    605,
+    892,
+    742
+   ],
+   "text": "Lind — fol.",
+   "conf": 0.756
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    57,
+    752,
+    925,
+    887
+   ],
+   "text": "3 dito N: 78. Waktmäst. 1",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    69,
+    950,
+    929,
+    1084
+   ],
+   "text": "H. Dito No 79. Kokmast. Ant",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    91,
+    1076,
+    929,
+    1203
+   ],
+   "text": "Tillkommer ifrån Long",
+   "conf": 0.904
+  }
+ ]
+}

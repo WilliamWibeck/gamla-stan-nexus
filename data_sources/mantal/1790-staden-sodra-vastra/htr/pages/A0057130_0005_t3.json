@@ -1,0 +1,264 @@
+{
+ "image": "A0057130_0005_t3.jpg",
+ "width": 798,
+ "height": 786,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    700,
+    37,
+    782,
+    95
+   ],
+   "text": "62.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    33,
+    764,
+    108
+   ],
+   "text": "Körnhamn 62.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    133,
+    80,
+    764,
+    178
+   ],
+   "text": "Deucation 63",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    700,
+    94,
+    783,
+    176
+   ],
+   "text": "63.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    706,
+    168,
+    783,
+    250
+   ],
+   "text": "74.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    158,
+    764,
+    264
+   ],
+   "text": "Typhon 74",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    237,
+    764,
+    321
+   ],
+   "text": "Cybele. — 100",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    693,
+    243,
+    788,
+    326
+   ],
+   "text": "100.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    693,
+    317,
+    789,
+    397
+   ],
+   "text": "115.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    318,
+    764,
+    424
+   ],
+   "text": "Pandora 115",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    392,
+    764,
+    485
+   ],
+   "text": "Parcas. — 118",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    695,
+    400,
+    789,
+    492
+   ],
+   "text": "118.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    694,
+    479,
+    793,
+    558
+   ],
+   "text": "120.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    475,
+    764,
+    565
+   ],
+   "text": "Cerberus 121",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    547,
+    764,
+    644
+   ],
+   "text": "Pan. — 12",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    694,
+    551,
+    790,
+    645
+   ],
+   "text": "126.",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    693,
+    629,
+    793,
+    729
+   ],
+   "text": "129.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    627,
+    764,
+    738
+   ],
+   "text": "Pyramus 12.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    699,
+    764,
+    784
+   ],
+   "text": "Tisbe — 14",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    699,
+    710,
+    795,
+    773
+   ],
+   "text": "141.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    708,
+    348,
+    784
+   ],
+   "text": "Tisbe.",
+   "conf": 0.96
+  }
+ ]
+}

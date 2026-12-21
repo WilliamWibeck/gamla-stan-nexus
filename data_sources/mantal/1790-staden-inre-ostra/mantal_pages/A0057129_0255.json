@@ -1,0 +1,150 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  9,
+  15,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Notarien",
+    "head_name": "Dani Grevesmuhls",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "nel: Hyndst: 300.",
+     "outhgoda rum",
+     "18. dubl senstl",
+     "14: mk. do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 14,
+   "answer": {
+    "head_title": "Kongl: Secreter:",
+    "head_name": "E: L: Liebeth",
+    "head_sex": null,
+    "head_age": 89,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Siögren",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Pagen",
+      "name": "hos Hertig",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduse"
+    ],
+    "rent": "1047."
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 22,
+   "answer": {
+    "head_title": "S:r",
+    "head_name": "Ad: Svinbromsen",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ad: Svinbromsen",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr",
+     "Do hos do von",
+     "1: silf. åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 33,
+   "answer": {
+    "head_title": "Dispascheuren",
+    "head_name": "Lars von Breda",
+    "head_sex": null,
+    "head_age": 60,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Johan Lisa",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Swåge iskan Eva",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "ogift",
+      "name": "Mr Piper",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: rum med sedan",
+     "1: do med gårdnar",
+     "1: gulduse"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  15,
+  23
+ ]
+}

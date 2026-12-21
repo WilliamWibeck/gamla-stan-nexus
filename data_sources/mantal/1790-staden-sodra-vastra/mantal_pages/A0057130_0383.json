@@ -1,0 +1,135 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  1,
+  12,
+  18,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 1,
+   "first": 1,
+   "last": 10,
+   "answer": {
+    "head_title": "Afficers Hust.",
+    "head_name": "St: Cath: Spetz",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [
+     "håller Caffehus",
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "Goss Stalldrängen",
+    "head_name": "Abr: Sundberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Abr: Sundberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 24,
+   "answer": {
+    "head_title": "HofLaquaijen",
+    "head_name": "And: Westin",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 11,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Tapet Fabriqu"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 26,
+   "answer": {
+    "head_title": "Normans Bod",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  1,
+  12,
+  18,
+  25
+ ]
+}

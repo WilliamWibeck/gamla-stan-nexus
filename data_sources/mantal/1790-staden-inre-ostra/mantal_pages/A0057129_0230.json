@@ -1,0 +1,192 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  1,
+  13,
+  20,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 1,
+   "first": 1,
+   "last": 12,
+   "answer": {
+    "head_title": "N: Ar, tils 27. Transport",
+    "head_name": "Hust: Hellström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Hof",
+      "name": "Paffeltäck",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Nils Hellström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Taffeltäckare",
+     "1: silf. uti",
+     "13: rickl: fenstl:",
+     "årl: Hyra d: 83: 16"
+    ],
+    "rent": "83: 16"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 19,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Apsal",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Pet",
+      "name": "Malmgren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Afsked",
+      "name": "Brandes",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Rotmäst",
+      "name": "P:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Hasselgren",
+      "name": "Hasselgren",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "L: Ps",
+      "name": "Besökar",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Carl Pet:",
+      "name": "Malmgren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 23,
+   "answer": {
+    "head_title": "HofLaquaijen",
+    "head_name": "Carl Jahlgren",
+    "head_sex": "m",
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: guldehr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 35,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "An: Lisa Lihlberg",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "R: S: Bartz",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf: uhr",
+     "1: gulduhr",
+     "tjustl"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  1,
+  13,
+  20,
+  24
+ ]
+}

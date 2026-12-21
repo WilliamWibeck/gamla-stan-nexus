@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0089_t2.jpg",
+ "width": 879,
+ "height": 1263,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1,
+    589,
+    36
+   ],
+   "text": "1747",
+   "conf": 0.284
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    0,
+    638,
+    79
+   ],
+   "text": "1: silfversv.",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    62,
+    659,
+    184
+   ],
+   "text": "Gotan Er. Edbom",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    132,
+    639,
+    256
+   ],
+   "text": "2 pigor Tr",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    346,
+    647,
+    458
+   ],
+   "text": "Skomakaren",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    412,
+    655,
+    524
+   ],
+   "text": "Pet: Werlander",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    493,
+    650,
+    628
+   ],
+   "text": "4 gesäl: Magr A:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    557,
+    648,
+    649
+   ],
+   "text": "Nordin",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    620,
+    660,
+    709
+   ],
+   "text": "Er: Sundström",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    678,
+    654,
+    781
+   ],
+   "text": "Mart: Simonson",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    749,
+    657,
+    885
+   ],
+   "text": "Hindr. Wickberg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    807,
+    647,
+    915
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    878,
+    633,
+    1021
+   ],
+   "text": "2 Gosar Lars",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    948,
+    654,
+    1039
+   ],
+   "text": "Liljegren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    1024,
+    662,
+    1109
+   ],
+   "text": "Joh: Nyman",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    1073,
+    366,
+    1147
+   ],
+   "text": "Pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    1083,
+    662,
+    1212
+   ],
+   "text": "Hjelphustl: Cath:",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1156,
+    661,
+    1252
+   ],
+   "text": "Skarstedt",
+   "conf": 0.979
+  }
+ ]
+}

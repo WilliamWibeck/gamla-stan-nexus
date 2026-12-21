@@ -1,0 +1,300 @@
+{
+ "image": "A0057130_0302_t2.jpg",
+ "width": 896,
+ "height": 1246,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    2,
+    690,
+    87
+   ],
+   "text": "3. dreng Carl Kyttrens",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    46,
+    685,
+    135
+   ],
+   "text": "Er: Lundvall",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    707,
+    49,
+    775,
+    134
+   ],
+   "text": "27",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    104,
+    647,
+    168
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    690,
+    141,
+    777,
+    219
+   ],
+   "text": "36",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    131,
+    657,
+    233
+   ],
+   "text": "Lars Valberg",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    465,
+    200,
+    783,
+    309
+   ],
+   "text": "pigan 26.",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    282,
+    652,
+    425
+   ],
+   "text": "Tracteuren Wm",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    391,
+    571,
+    470
+   ],
+   "text": "Wear",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    445,
+    638,
+    529
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    493,
+    643,
+    595
+   ],
+   "text": "Hust.",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    549,
+    655,
+    639
+   ],
+   "text": "1: do uhr",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    610,
+    635,
+    684
+   ],
+   "text": "dotte",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    639,
+    641,
+    784
+   ],
+   "text": "Jungfru Ma",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    731,
+    672,
+    838
+   ],
+   "text": "Bergström",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    798,
+    644,
+    938
+   ],
+   "text": "2 Gosar Gust:",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    699,
+    859,
+    773,
+    938
+   ],
+   "text": "14",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    866,
+    647,
+    943
+   ],
+   "text": "Sålander",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    699,
+    927,
+    772,
+    997
+   ],
+   "text": "14",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    929,
+    661,
+    1029
+   ],
+   "text": "Pet: Ekenberg",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    1003,
+    658,
+    1122
+   ],
+   "text": "3 pigor",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    702,
+    1063,
+    776,
+    1165
+   ],
+   "text": "26",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1076,
+    644,
+    1190
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1152,
+    583,
+    1227
+   ],
+   "text": "meubler.",
+   "conf": 0.868
+  }
+ ]
+}

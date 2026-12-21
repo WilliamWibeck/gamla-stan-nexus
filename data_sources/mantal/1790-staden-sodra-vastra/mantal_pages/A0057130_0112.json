@@ -1,0 +1,127 @@
+{
+ "version": 2,
+ "n_lines": 22,
+ "model_heads": [
+  3,
+  8,
+  11,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Winskjänken",
+    "head_name": "Hindr. Husser",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 10,
+   "answer": {
+    "head_title": "Kyparen",
+    "head_name": "Henning Mohrman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 da uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 18,
+   "answer": {
+    "head_title": "Aholm",
+    "head_name": "Claes Er.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Hultman",
+      "count": 1,
+      "ages": [
+       28,
+       25
+      ]
+     },
+     {
+      "role": "Malmström",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "pigor",
+      "name": null,
+      "count": 3,
+      "ages": [
+       68,
+       28,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "17. dubl fenst.",
+     "2 enkla do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 22,
+   "answer": {
+    "head_title": "Coupvaerdie",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Skepp: Ands",
+     "Fächs",
+     "1. Sr uhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  11,
+  19
+ ]
+}

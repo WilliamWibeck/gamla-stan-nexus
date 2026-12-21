@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0095_t2.jpg",
+ "width": 845,
+ "height": 831,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    45,
+    426,
+    122
+   ],
+   "text": "H.",
+   "conf": 0.519
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    126,
+    55,
+    591,
+    215
+   ],
+   "text": "Tysla Kyrkans",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    152,
+    470,
+    260
+   ],
+   "text": "hus.",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    122,
+    212,
+    609,
+    316
+   ],
+   "text": "15: dubl: fenstl:",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    279,
+    530,
+    371
+   ],
+   "text": "4: enk: do",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    325,
+    624,
+    450
+   ],
+   "text": "Årlig Hyra RD. 17",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    434,
+    536,
+    509
+   ],
+   "text": "N: 214.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    483,
+    624,
+    606
+   ],
+   "text": "Socken Bagare",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    569,
+    608,
+    682
+   ],
+   "text": "Antan Cathr",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    630,
+    604,
+    739
+   ],
+   "text": "Gollmsch",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    690,
+    587,
+    773
+   ],
+   "text": "1: gulduse.",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    744,
+    596,
+    828
+   ],
+   "text": "Modren Peruque",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    798,
+    587,
+    828
+   ],
+   "text": "All",
+   "conf": 0.155
+  }
+ ]
+}

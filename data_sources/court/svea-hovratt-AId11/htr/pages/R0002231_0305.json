@@ -1,0 +1,36 @@
+{
+ "image": "R0002231_0305.jpg",
+ "width": 3000,
+ "height": 2419,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    578,
+    1000,
+    985,
+    1068
+   ],
+   "text": "",
+   "conf": 0.578
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2831,
+    87,
+    2901,
+    160
+   ],
+   "text": "126",
+   "conf": 0.958
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0243_t2.jpg",
+ "width": 883,
+ "height": 1106,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    0,
+    604,
+    78
+   ],
+   "text": "årl hyra",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    50,
+    590,
+    158
+   ],
+   "text": "RDr 128: 16.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    116,
+    633,
+    253
+   ],
+   "text": "19: dubl: fenstl.",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    195,
+    550,
+    318
+   ],
+   "text": "9: en 2: do",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    299,
+    487,
+    399
+   ],
+   "text": "No 656 til 659.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    384,
+    673,
+    528
+   ],
+   "text": "BruksInspector",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    462,
+    632,
+    602
+   ],
+   "text": "Änk: M: E:",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    538,
+    654,
+    628
+   ],
+   "text": "Dahlström",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    597,
+    615,
+    724
+   ],
+   "text": "född Gyllenbo",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    759,
+    667,
+    897
+   ],
+   "text": "Koppartwätterskor",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    857,
+    444,
+    959
+   ],
+   "text": "nu Lisa",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    863,
+    660,
+    1000
+   ],
+   "text": "Cath Istafverman",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    977,
+    662,
+    1087
+   ],
+   "text": "tjenstf. Lena Justrin",
+   "conf": 0.895
+  }
+ ]
+}

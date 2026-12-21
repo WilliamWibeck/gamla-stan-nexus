@@ -1,0 +1,246 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  7,
+  12,
+  20,
+  23,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "apehol",
+      "name": "Fabrig",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "Sigfr. Enström",
+    "head_name": "Sigfr. Enström",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "sas",
+      "name": "Becklinck",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       38,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       5
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 11,
+   "answer": {
+    "head_title": "Sjötulls Vacktmäst.",
+    "head_name": "A: M: Hasselqvist",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 19,
+   "answer": {
+    "head_title": "Ebenisten",
+    "head_name": "C: P: Dalström",
+    "head_sex": null,
+    "head_age": 8,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Bokbind",
+      "count": 1,
+      "ages": [
+       2,
+       32,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Hust. St: Astroni",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "man skrift ser",
+      "count": 1,
+      "ages": [
+       20,
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "Tractum nåring enl: Kongl: Resol:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Alb: Malmberg",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "kammarskrifne",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 24,
+   "answer": {
+    "head_title": "Änk.",
+    "head_name": "Br: Rydman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 32,
+   "answer": {
+    "head_title": "Peruque Mak",
+    "head_name": "Joh: W: Duhn",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 Da uhr.",
+     "7: dubl: fem",
+     "5: mkl."
+    ],
+    "rent": "Rs: 50."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  12,
+  20,
+  23,
+  26
+ ]
+}

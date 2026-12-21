@@ -1,0 +1,262 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  7,
+  10,
+  18,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "S",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": "D",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "barn",
+      "name": "Bn",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "Sökarne",
+    "head_name": "Joh: Er. Nordblad",
+    "head_sex": null,
+    "head_age": 34,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 9,
+   "answer": {
+    "head_title": "Rystren",
+    "head_name": "Berst:",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 17,
+   "answer": {
+    "head_title": "Skrädd: Mr",
+    "head_name": "Jon: Norberg",
+    "head_sex": null,
+    "head_age": 61,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Lars Ung",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 20,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "Gehml.",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "Pet:",
+      "name": "Zetterling",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 24,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Hans Liljeblad",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hans Liljeblad",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "N: 591."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 32,
+   "answer": {
+    "head_title": "Glasmäst:",
+    "head_name": "And: Leufqvist",
+    "head_sex": null,
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "Fosterson",
+      "name": null,
+      "count": 1,
+      "ages": [
+       14
+      ]
+     },
+     {
+      "role": "Gostav",
+      "name": "Er. Moren",
+      "count": 1,
+      "ages": [
+       18,
+       4,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "Er",
+      "name": "Lundberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "10: dub. fenstl.",
+     "2: mk. do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  10,
+  18,
+  22,
+  26
+ ]
+}

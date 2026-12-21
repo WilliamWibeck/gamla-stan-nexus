@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0093_t1.jpg",
+ "width": 899,
+ "height": 1291,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    381,
+    632,
+    463
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    426,
+    622,
+    563
+   ],
+   "text": "Januel A: Hall¬",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    523,
+    433,
+    592
+   ],
+   "text": "man",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    567,
+    594,
+    666
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    624,
+    610,
+    724
+   ],
+   "text": "hust.",
+   "conf": 0.808
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    686,
+    609,
+    781
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    754,
+    621,
+    877
+   ],
+   "text": "Apsäl: Isac Sjöberg",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    834,
+    607,
+    972
+   ],
+   "text": "2. Apbur Carl Gust:",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    898,
+    608,
+    988
+   ],
+   "text": "Hagbeck",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    959,
+    635,
+    1081
+   ],
+   "text": "M: Gust: Fröman",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1030,
+    609,
+    1140
+   ],
+   "text": "2 pigor",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    1112,
+    603,
+    1241
+   ],
+   "text": "håller, Spisqu:",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    1184,
+    492,
+    1266
+   ],
+   "text": "No 154.",
+   "conf": 0.993
+  }
+ ]
+}

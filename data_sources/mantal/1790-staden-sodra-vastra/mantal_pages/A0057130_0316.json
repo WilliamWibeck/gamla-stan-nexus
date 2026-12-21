@@ -1,0 +1,134 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  2,
+  13,
+  15,
+  23,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Jouveler:",
+    "head_name": "Zach:",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "systren",
+      "name": "Hofmundskjänks änk",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jacob",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "syster",
+      "name": "dr An: Ma",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 14,
+   "answer": {
+    "head_title": "Hegglund",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 35,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 22,
+   "answer": {
+    "head_title": "Aprisal",
+    "head_name": "Esaias Sylvest And: Lindqvin",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "And: Per:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gosse",
+      "name": "Zachaum",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1: Sr åhr",
+     "3: Gosar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Ol: Fanst",
+    "head_name": "Ol: Fanst",
+    "head_sex": null,
+    "head_age": 21,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Lars Johansson",
+      "count": 1,
+      "ages": [
+       3,
+       32,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  15,
+  23
+ ]
+}

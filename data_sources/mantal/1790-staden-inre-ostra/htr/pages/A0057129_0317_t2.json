@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0317_t2.jpg",
+ "width": 876,
+ "height": 894,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    28,
+    653,
+    159
+   ],
+   "text": "Groshandl",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    108,
+    652,
+    211
+   ],
+   "text": "J: C: Waltman",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    170,
+    612,
+    252
+   ],
+   "text": "1: silf. uti",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    232,
+    615,
+    359
+   ],
+   "text": "drängs: Arrold",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    279,
+    635,
+    383
+   ],
+   "text": "Asplund",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    351,
+    611,
+    432
+   ],
+   "text": "pigan",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    465,
+    623,
+    605
+   ],
+   "text": "Hof Auditeuren",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    102,
+    549,
+    159,
+    643
+   ],
+   "text": "268",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    552,
+    598,
+    644
+   ],
+   "text": "Jean Hof¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    621,
+    596,
+    704
+   ],
+   "text": "1: sistlnhe",
+   "conf": 0.628
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    669,
+    605,
+    748
+   ],
+   "text": "frud",
+   "conf": 0.72
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    715,
+    653,
+    820
+   ],
+   "text": "2 dr Tro — 1/",
+   "conf": 0.676
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    788,
+    653,
+    868
+   ],
+   "text": "Magd",
+   "conf": 0.889
+  }
+ ]
+}

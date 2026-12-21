@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0213_t2.jpg",
+ "width": 899,
+ "height": 1044,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    18,
+    652,
+    121
+   ],
+   "text": "Kjöksdrengen",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    84,
+    658,
+    188
+   ],
+   "text": "Lars Ad: Redderdahl",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    155,
+    633,
+    244
+   ],
+   "text": "1: siltl utan",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    195,
+    655,
+    326
+   ],
+   "text": "Käresten Maija",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    275,
+    656,
+    359
+   ],
+   "text": "Hedendahl",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    410,
+    642,
+    545
+   ],
+   "text": "Tracteuren",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    514,
+    655,
+    614
+   ],
+   "text": "Lars Boberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    580,
+    659,
+    704
+   ],
+   "text": "Hust.",
+   "conf": 0.749
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    653,
+    658,
+    767
+   ],
+   "text": "2 pigor",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    765,
+    672,
+    937
+   ],
+   "text": "Skrädd: Dahlin",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    887,
+    667,
+    993
+   ],
+   "text": "hust.",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    962,
+    653,
+    1042
+   ],
+   "text": "2 dr",
+   "conf": 0.884
+  }
+ ]
+}

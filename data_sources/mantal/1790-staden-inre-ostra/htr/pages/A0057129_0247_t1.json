@@ -1,0 +1,24 @@
+{
+ "image": "A0057129_0247_t1.jpg",
+ "width": 974,
+ "height": 1204,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    369,
+    645,
+    450
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  }
+ ]
+}

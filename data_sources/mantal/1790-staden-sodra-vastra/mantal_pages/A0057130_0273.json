@@ -1,0 +1,151 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  3,
+  15,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "drengen",
+      "name": "Bco",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "Nils Risholm",
+    "head_name": "Nils Risholm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "ljust.",
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 14,
+   "answer": {
+    "head_title": "Ibm 80 Hustrengs Hust.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Ryholm",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "son",
+      "name": "hos Stallmäst: von Essen",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Hof Stalldreng"
+    ],
+    "rent": "80"
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": "And. Grandelius",
+    "head_name": "And. Grandelius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Er. Bergström",
+      "count": 1,
+      "ages": [
+       82
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gust:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 29,
+   "answer": {
+    "head_title": "Gros Handl: Hust.",
+    "head_name": "Engströms F och Rådman Reimers",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Rßr 65",
+     "9: dubl: fenstl:",
+     "3: enkla do"
+    ],
+    "rent": "65"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  15,
+  21
+ ]
+}

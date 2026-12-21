@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0122_t3.jpg",
+ "width": 1017,
+ "height": 1065,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    1,
+    651,
+    83
+   ],
+   "text": "num med sedan",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    47,
+    652,
+    143
+   ],
+   "text": "Meubler och äkta",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    115,
+    561,
+    205
+   ],
+   "text": "forgyllning",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    151,
+    611,
+    271
+   ],
+   "text": "drängen J:",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    231,
+    650,
+    297
+   ],
+   "text": "Dannerus",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    267,
+    633,
+    394
+   ],
+   "text": "Hushåln Eva",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    348,
+    637,
+    446
+   ],
+   "text": "Stenberg",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    408,
+    630,
+    520
+   ],
+   "text": "3 pigor",
+   "conf": 0.962
+  }
+ ]
+}

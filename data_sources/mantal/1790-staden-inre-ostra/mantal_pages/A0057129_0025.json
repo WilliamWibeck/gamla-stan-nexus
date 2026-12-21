@@ -1,0 +1,189 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  2,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 21,
+   "answer": {
+    "head_title": "Cgroshandl.",
+    "head_name": "Badaren Carl",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Gots: Lehman",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Joh: Soph:",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Mar. Lotta Meisner",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Gr: Lisa",
+      "count": 1,
+      "ages": [
+       82
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Joh: Hellerstedt",
+      "count": 1,
+      "ages": [
+       4,
+       53,
+       40
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Hust.",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Hust.",
+      "count": 1,
+      "ages": [
+       53
+      ]
+     },
+     {
+      "role": "lärling",
+      "name": "Joh",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Gust: Bildman",
+      "count": 1,
+      "ages": [
+       25,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "jungfrunna",
+      "name": "Jungfrunna",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dödgräfvare",
+      "name": "Dödgräfwar:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "5: dubl: samtl",
+     "3 mkl: do"
+    ],
+    "rent": "43 a 44."
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 28,
+   "answer": {
+    "head_title": "Gros Handl:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Robsahms Hus",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 6,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     }
+    ],
+    "items": [
+     "5: dubl fenstl",
+     "4: nekl: do",
+     "1 mindre do"
+    ],
+    "rent": "årl: Hejan"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  22
+ ]
+}

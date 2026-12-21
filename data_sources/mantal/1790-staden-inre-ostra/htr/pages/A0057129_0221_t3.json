@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0221_t3.jpg",
+ "width": 869,
+ "height": 1325,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    38,
+    644,
+    178
+   ],
+   "text": "Skomak: Lynsä",
+   "conf": 0.768
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    142,
+    628,
+    250
+   ],
+   "text": "Ol: Hansson.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    222,
+    645,
+    312
+   ],
+   "text": "1: Metall uhr",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    272,
+    650,
+    382
+   ],
+   "text": "Hust.",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    347,
+    646,
+    457
+   ],
+   "text": "hos Romberg N. 607.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    451,
+    639,
+    598
+   ],
+   "text": "Kort arbete",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    558,
+    640,
+    659
+   ],
+   "text": "Ol: Hudell",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    620,
+    650,
+    720
+   ],
+   "text": "1: silfl uti",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    686,
+    652,
+    775
+   ],
+   "text": "Hust.",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    694,
+    618,
+    863
+   ],
+   "text": "hos Hedman N: 608.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    799,
+    659,
+    877
+   ],
+   "text": "pigan",
+   "conf": 0.946
+  }
+ ]
+}

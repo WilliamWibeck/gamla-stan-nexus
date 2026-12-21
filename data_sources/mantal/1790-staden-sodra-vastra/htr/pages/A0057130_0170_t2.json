@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0170_t2.jpg",
+ "width": 904,
+ "height": 1299,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    0,
+    648,
+    115
+   ],
+   "text": "Parmmataren",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    72,
+    603,
+    183
+   ],
+   "text": "Er: Zetterberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    112,
+    631,
+    191
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    166,
+    636,
+    274
+   ],
+   "text": "hust.",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    228,
+    638,
+    355
+   ],
+   "text": "Pupillen Gr: Lov:",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    288,
+    657,
+    386
+   ],
+   "text": "Ullström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    349,
+    647,
+    464
+   ],
+   "text": "20: enklafenstl:",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    446,
+    635,
+    523
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    484,
+    642,
+    613
+   ],
+   "text": "håller Krog",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    554,
+    524,
+    624
+   ],
+   "text": "N: 205.",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    730,
+    657,
+    854
+   ],
+   "text": "Fäldt och Expe¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    808,
+    661,
+    902
+   ],
+   "text": "ditions Chirurgus",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    870,
+    644,
+    979
+   ],
+   "text": "G: E: Bylan.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    934,
+    637,
+    1021
+   ],
+   "text": "1: Do uhr",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    989,
+    640,
+    1090
+   ],
+   "text": "Hust.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    1036,
+    658,
+    1152
+   ],
+   "text": "Swägerskan Frö¬",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    1115,
+    661,
+    1256
+   ],
+   "text": "ken Joh: Silfverfvärd",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    1196,
+    659,
+    1275
+   ],
+   "text": "pigan",
+   "conf": 0.914
+  }
+ ]
+}

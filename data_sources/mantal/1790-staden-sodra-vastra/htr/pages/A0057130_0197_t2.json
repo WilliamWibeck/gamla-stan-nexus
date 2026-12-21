@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0197_t2.jpg",
+ "width": 913,
+ "height": 1249,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    59,
+    1,
+    651,
+    158
+   ],
+   "text": "Ann 86 Skrädd: Gesä",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    105,
+    668,
+    202
+   ],
+   "text": "N. Ullberg",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    182,
+    661,
+    272
+   ],
+   "text": "hos Lundqvins änka N: 476.",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    234,
+    641,
+    342
+   ],
+   "text": "Hust.",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    458,
+    291,
+    632,
+    366
+   ],
+   "text": "1 dr",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    374,
+    653,
+    488
+   ],
+   "text": "Slotts Skaffan¬",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    460,
+    650,
+    572
+   ],
+   "text": "Skrif: Hust:",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    526,
+    633,
+    632
+   ],
+   "text": "Wenfahl",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    593,
+    652,
+    689
+   ],
+   "text": "man på Danviken",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    713,
+    487,
+    817
+   ],
+   "text": "N. 477.",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    115,
+    769,
+    670,
+    927
+   ],
+   "text": "88 Kanner Dreng",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    880,
+    654,
+    990
+   ],
+   "text": "Dan: Edström",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    943,
+    650,
+    1022
+   ],
+   "text": "1: Sr uti",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    990,
+    640,
+    1087
+   ],
+   "text": "Hust.",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1042,
+    652,
+    1144
+   ],
+   "text": "Stjufbru¬",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1106,
+    639,
+    1214
+   ],
+   "text": "årl: Hyra",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    1177,
+    613,
+    1236
+   ],
+   "text": "Af 33: 16.",
+   "conf": 0.613
+  }
+ ]
+}

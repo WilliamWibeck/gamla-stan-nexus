@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0055_t3.jpg",
+ "width": 886,
+ "height": 1119,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1,
+    695,
+    91
+   ],
+   "text": "Hybeneth",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    55,
+    712,
+    142
+   ],
+   "text": "And: Stenman",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    120,
+    695,
+    218
+   ],
+   "text": "L: Westerberg",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    178,
+    687,
+    284
+   ],
+   "text": "Eklund",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    244,
+    644,
+    352
+   ],
+   "text": "1: Do uhr",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    360,
+    688,
+    505
+   ],
+   "text": "94 Bokhål. Carl",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    455,
+    627,
+    561
+   ],
+   "text": "J: Frisk",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    509,
+    627,
+    589
+   ],
+   "text": "1: Sn uhr.",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    548,
+    698,
+    642
+   ],
+   "text": "modren niurgafs",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    613,
+    707,
+    717
+   ],
+   "text": "änk: Soph: Montan",
+   "conf": 0.925
+  }
+ ]
+}

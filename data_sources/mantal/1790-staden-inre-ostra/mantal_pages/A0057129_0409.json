@@ -1,0 +1,277 @@
+{
+ "version": 2,
+ "n_lines": 20,
+ "model_heads": [
+  5,
+  8,
+  10,
+  13,
+  15,
+  17,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Maga",
+      "count": 1,
+      "ages": [
+       3,
+       85
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Ibm",
+      "count": 1,
+      "ages": [
+       22,
+       4,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "E. J: Hassellgren",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 7,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "Ryberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Pigan",
+      "name": "C: Hallen",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [
+     "Do"
+    ],
+    "rent": "18"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": "Ibm",
+    "head_name": "Anna Berggren",
+    "head_sex": "f",
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "twätterskan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "Silfwer"
+    ],
+    "rent": "1630"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Silfwer Kammarbetjen",
+    "head_name": "F: Hagerblom",
+    "head_sex": "f",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "F: Hagerblom",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "19: Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 14,
+   "answer": {
+    "head_title": "Kock",
+    "head_name": "L. Österling",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "C: F: Palmholms",
+      "count": 1,
+      "ages": [
+       13
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "Conditerie",
+    "head_name": "D. Hammarberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "drengen",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23,
+       4,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "idr Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 18,
+   "answer": {
+    "head_title": "Kjöksdrengen",
+    "head_name": "J: J:",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Uhr"
+    ],
+    "rent": "18e"
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 20,
+   "answer": {
+    "head_title": "Ibm",
+    "head_name": "Er: Malmberg",
+    "head_sex": "m",
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "rdr",
+      "name": "skjelp karlen",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  5,
+  8,
+  10,
+  13,
+  15,
+  17,
+  19
+ ]
+}

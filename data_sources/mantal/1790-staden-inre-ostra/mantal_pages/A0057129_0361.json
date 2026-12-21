@@ -1,0 +1,220 @@
+{
+ "version": 2,
+ "n_lines": 41,
+ "model_heads": [
+  8,
+  25,
+  32,
+  36
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Greshandl:",
+    "head_name": "J: C: Paulishus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Almskjänken"
+    ],
+    "rent": "1447"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 23,
+   "answer": {
+    "head_title": "Gulduhn",
+    "head_name": "Carl G: Norberg",
+    "head_sex": "m",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "systran",
+      "name": "Lisa Cathar",
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "gös",
+      "name": "N: T: Rinman",
+      "count": 2,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "silf. uhn",
+      "name": "O: M: Dalman",
+      "count": 1,
+      "ages": [
+       9,
+       25,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "kokerskan",
+      "name": "Ste Lund",
+      "count": 1,
+      "ages": [
+       30,
+       4,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1655.",
+     "23 dubl: fenstl",
+     "2: nekta do",
+     "weckohyran upgifvas. K. Ol: Cancell"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 31,
+   "answer": {
+    "head_title": "Kopparslagaren",
+    "head_name": "Joh: Johansson",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Pet: Rixdorff",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silfl åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 35,
+   "answer": {
+    "head_title": "Jon: Hytter",
+    "head_name": "Jon Hytter",
+    "head_sex": "m",
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "fru",
+      "name": "Alander",
+      "count": 1,
+      "ages": [
+       14
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "No Durin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 36,
+   "first": 36,
+   "last": 41,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "enk",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "mel",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "mindre",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "dubl: fenstl",
+     "mel.",
+     "mindre do"
+    ],
+    "rent": "Rßr 38. 42. 8."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  25,
+  32,
+  36
+ ]
+}

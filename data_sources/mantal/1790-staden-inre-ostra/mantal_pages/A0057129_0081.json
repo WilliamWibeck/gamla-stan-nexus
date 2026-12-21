@@ -1,0 +1,187 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  6,
+  11,
+  14,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma Cath:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Ahlberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "soldat",
+      "name": "Stads Sold:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 10,
+   "answer": {
+    "head_title": "Ol:",
+    "head_name": "Lundman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Aff"
+    ],
+    "rent": "2."
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 13,
+   "answer": {
+    "head_title": "Winskjärks Änk",
+    "head_name": "Cath: Elis: Dentter",
+    "head_sex": "f",
+    "head_age": 57,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Mo Greta",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 24,
+   "answer": {
+    "head_title": "Borstbindare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Isach",
+      "count": 1,
+      "ages": [
+       7,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Dintler",
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf: uhr.",
+     "5: dubl: fenstl:",
+     "6 enk. do"
+    ],
+    "rent": "86"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "SjömansHust.",
+    "head_name": "Lov: Svartz",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "tjenstf.",
+      "name": "Lena",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Nils",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "man",
+      "name": "til Sjöß",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  6,
+  11,
+  14,
+  26
+ ]
+}

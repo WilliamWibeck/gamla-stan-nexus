@@ -1,0 +1,125 @@
+{
+ "version": 2,
+ "n_lines": 19,
+ "model_heads": [
+  16
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 15,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Apphust.",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "son",
+      "name": "An: Gr. Björckström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Tectonius",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Måra Carlstedt",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Ma Nordgren",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Lars",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lundberg",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "4 pigor",
+      "count": 4,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "Melall uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Cancellisten",
+    "head_name": "Zachr Hallman",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  16
+ ]
+}

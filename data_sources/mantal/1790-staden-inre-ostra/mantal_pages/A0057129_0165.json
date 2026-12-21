@@ -1,0 +1,245 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  11,
+  18,
+  27,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Styrmans",
+    "head_name": "Änkl",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Herman",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Jac: Numm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Kryddkrämn"
+    ],
+    "rent": "för Tract: Lindqvist"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Jöns",
+    "head_name": "Flintenberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [
+     "1: sistl uhr.",
+     "13 dubl: senstl",
+     "5 nekta do",
+     "Carl: Hyra"
+    ],
+    "rent": "166: 32."
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 26,
+   "answer": {
+    "head_title": "Berger",
+    "head_name": "L: W: Berger",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "slägting",
+      "name": "Ao",
+      "count": 1,
+      "ages": [
+       2,
+       50,
+       4
+      ]
+     },
+     {
+      "role": "grå",
+      "name": "Höglind",
+      "count": 1,
+      "ages": [
+       2,
+       32,
+       2,
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "guldus.",
+     "silf: uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 30,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "And: Grundberg",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan P: Louseth",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan H: Heide",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ol: Beckström",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 33,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Sara Winberg",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  18,
+  27,
+  31
+ ]
+}

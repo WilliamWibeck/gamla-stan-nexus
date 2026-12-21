@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0034_t2.jpg",
+ "width": 946,
+ "height": 1338,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    19,
+    664,
+    150
+   ],
+   "text": "Kopparslagaren",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    113,
+    658,
+    234
+   ],
+   "text": "J: G: Lindskog",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    458,
+    180,
+    673,
+    288
+   ],
+   "text": "Hust.",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    252,
+    674,
+    350
+   ],
+   "text": "1: Sr 1 dr 2/3",
+   "conf": 0.78
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    331,
+    674,
+    475
+   ],
+   "text": "2: Gesäl: Pet: Berg¬",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    415,
+    675,
+    499
+   ],
+   "text": "ström",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    461,
+    667,
+    561
+   ],
+   "text": "Pet: Wetter¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    559,
+    680,
+    696
+   ],
+   "text": "2 Gosar Ad: Carlberg",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    630,
+    680,
+    774
+   ],
+   "text": "Pet: Hellström",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    478,
+    724,
+    678,
+    822
+   ],
+   "text": "2 pagor",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    864,
+    677,
+    979
+   ],
+   "text": "Ext: Bco dreng",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    949,
+    674,
+    1041
+   ],
+   "text": "And: Lindberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1012,
+    631,
+    1118
+   ],
+   "text": "1. gd uhr",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    1065,
+    662,
+    1177
+   ],
+   "text": "Hust.",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    449,
+    1143,
+    673,
+    1225
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    1199,
+    674,
+    1309
+   ],
+   "text": "håller Krog",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1258,
+    556,
+    1324
+   ],
+   "text": "N: 459.",
+   "conf": 0.969
+  }
+ ]
+}

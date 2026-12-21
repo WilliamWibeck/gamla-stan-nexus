@@ -1,0 +1,134 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  3,
+  11,
+  13,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Gros Handtare",
+    "head_name": "Lotta Pettersson",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "gr ehr.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "mel",
+      "name": null,
+      "count": 15,
+      "ages": []
+     }
+    ],
+    "items": [
+     "RDr 244: 21: 1.",
+     "34. dubl. fenstl."
+    ],
+    "rent": "årl Hyra"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": "Madren Magd Klinth",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Magd Klinth",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 18,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Mo La Arndts Ketskan Jac. Enström",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 27,
+   "answer": {
+    "head_title": "drängen",
+    "head_name": "Nils Norstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "vinn",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Tapeter och Menbler.",
+     "wägas",
+     "1. par Hästar."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  13,
+  19
+ ]
+}

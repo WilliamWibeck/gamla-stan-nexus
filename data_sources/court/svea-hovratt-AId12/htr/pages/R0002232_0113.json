@@ -1,0 +1,804 @@
+{
+ "image": "R0002232_0113.jpg",
+ "width": 3000,
+ "height": 2393,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    626,
+    78,
+    1098,
+    216
+   ],
+   "text": "Den 20 April",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    182,
+    1312,
+    300
+   ],
+   "text": "men aldeles intet kunde miß¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    266,
+    1310,
+    368
+   ],
+   "text": "tänka för någon delaktighet i Ko¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    348,
+    1310,
+    432
+   ],
+   "text": "nunga mordet, då de sins emel¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    404,
+    1306,
+    509
+   ],
+   "text": "lan talt om denna grufwe¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    463,
+    1289,
+    564
+   ],
+   "text": "liga händelse den de å ömse",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    530,
+    1297,
+    635
+   ],
+   "text": "sidor beklagat, derwid Grefwe",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    582,
+    1302,
+    691
+   ],
+   "text": "Ribbing utlåtit sig: jag var",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    645,
+    1306,
+    742
+   ],
+   "text": "nog olycklig, at wara på Mat¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    707,
+    1289,
+    796
+   ],
+   "text": "queraden; men Baron kunde",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    773,
+    1320,
+    871
+   ],
+   "text": "ej påminna sig, at Grefwen",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    838,
+    1306,
+    927
+   ],
+   "text": "fällt den uti Öfwer Ståthål¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    901,
+    1304,
+    994
+   ],
+   "text": "lare Embetets Protocoll in¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    966,
+    1273,
+    1045
+   ],
+   "text": "flutne utlåtelse: det ser illa ut.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    1035,
+    1291,
+    1130
+   ],
+   "text": "Närmare middagen hade de",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1092,
+    1262,
+    1192
+   ],
+   "text": "bägge gått ut, för at hämta",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1153,
+    1298,
+    1246
+   ],
+   "text": "frisk luft, och gått omkring",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1218,
+    1262,
+    1314
+   ],
+   "text": "på Norrmalm, men icke",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1275,
+    1277,
+    1377
+   ],
+   "text": "åtföljts til Fru Hoffsten til",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1349,
+    1297,
+    1445
+   ],
+   "text": "middagen, såsom Protocollet",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1403,
+    1302,
+    1497
+   ],
+   "text": "innehåller. Wäl hade Grefve",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1469,
+    1294,
+    1574
+   ],
+   "text": "Ribbing budit Baron at åta",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1522,
+    1293,
+    1644
+   ],
+   "text": "middag med sig hos Fru Hoff¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1601,
+    1286,
+    1690
+   ],
+   "text": "stén; men Baron, som redan",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1666,
+    1290,
+    1751
+   ],
+   "text": "warit bortbuden annorstä¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1721,
+    1219,
+    1830
+   ],
+   "text": "des, hade ej kunnat åtfölja",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1784,
+    1281,
+    1900
+   ],
+   "text": "Grefwen, utan skiljts wid",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1842,
+    1297,
+    1972
+   ],
+   "text": "honom; Och erkände Baron",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1932,
+    1325,
+    2052
+   ],
+   "text": "hwad Öfwerståthållare Embetets",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    2006,
+    1269,
+    2112
+   ],
+   "text": "Protocoll widare innehåller,",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    2073,
+    1276,
+    2167
+   ],
+   "text": "nemligen, at Baron, Månda¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2032,
+    51,
+    2474,
+    175
+   ],
+   "text": "Den 20 April",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    154,
+    2658,
+    272
+   ],
+   "text": "gen den 19. Martii, haft Pistoler",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    238,
+    2648,
+    328
+   ],
+   "text": "ne i sin hand och sedt på dem, äf¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    301,
+    2640,
+    395
+   ],
+   "text": "wen som at, eftermiddagen be¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    360,
+    2623,
+    448
+   ],
+   "text": "rörde dag, under samtal med",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    416,
+    2626,
+    511
+   ],
+   "text": "Herr Öfwerste Kammar junka",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    462,
+    2626,
+    572
+   ],
+   "text": "ren, m: m: Baron Wrede,",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    534,
+    2642,
+    638
+   ],
+   "text": "som bor en trappa upp i samma",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    598,
+    2594,
+    698
+   ],
+   "text": "Hus, angående det owäsende",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    639,
+    2623,
+    763
+   ],
+   "text": "som skedt utanföre Herr Ge¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    705,
+    2611,
+    816
+   ],
+   "text": "neralen Grefwe Horns hus,",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    783,
+    2641,
+    914
+   ],
+   "text": "Baron Junck utlåtit sig: efter",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    842,
+    2648,
+    960
+   ],
+   "text": "pöbeln så rustar skall jag för¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    922,
+    2650,
+    1032
+   ],
+   "text": "swåra mig; jag skall ladda mi¬",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    981,
+    2638,
+    1092
+   ],
+   "text": "na pistoler; hwartil Baron",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1060,
+    2633,
+    1169
+   ],
+   "text": "Wrede swarat: Jag skall mö¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1121,
+    2628,
+    1237
+   ],
+   "text": "ta dem först i trappan; Til¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1194,
+    2647,
+    1309
+   ],
+   "text": "läggandes Baron Funck der¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1256,
+    2643,
+    1371
+   ],
+   "text": "jemte, at då han kommit upp¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    1314,
+    2636,
+    1417
+   ],
+   "text": "i sina rum, för at ladda pi¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1386,
+    2640,
+    1486
+   ],
+   "text": "stolerne, hade han funnit kå¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1441,
+    2609,
+    1556
+   ],
+   "text": "lorna kringspridde i fenstret,",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1509,
+    2644,
+    1619
+   ],
+   "text": "och då Baron sedermera be¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1583,
+    2644,
+    1693
+   ],
+   "text": "slutat låta anstå med ladd",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    1632,
+    2651,
+    1752
+   ],
+   "text": "ningen, hade han insprept Kil¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1692,
+    2646,
+    1800
+   ],
+   "text": "lorna i ett stycke grått papper",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2216,
+    1757,
+    2272,
+    1793
+   ],
+   "text": "ett",
+   "conf": 0.864
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2256,
+    1758,
+    2641,
+    1864
+   ],
+   "text": "Viol-foueralet.",
+   "conf": 0.853
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1759,
+    2643,
+    1863
+   ],
+   "text": "och nedlagt dem i Viol-fouiralet.",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1784,
+    2242,
+    1862
+   ],
+   "text": "och nedlagt dem.",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1756,
+    1820,
+    2657,
+    1945
+   ],
+   "text": "I öfrigt anförde Baron Funck",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1885,
+    2664,
+    1990
+   ],
+   "text": "at, när ofwanbemälte Kruus, korrt",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1962,
+    2639,
+    2060
+   ],
+   "text": "före Riksdagen kommit i tjenst hos",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    2030,
+    2648,
+    2114
+   ],
+   "text": "Baron, hade Kruus, som då föregif¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    2080,
+    2642,
+    2190
+   ],
+   "text": "wit sig hafwa under Kriget gjort",
+   "conf": 0.989
+  }
+ ]
+}

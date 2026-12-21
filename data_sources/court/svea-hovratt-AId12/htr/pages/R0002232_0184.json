@@ -1,0 +1,936 @@
+{
+ "image": "R0002232_0184.jpg",
+ "width": 3000,
+ "height": 2373,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    506,
+    59,
+    921,
+    134
+   ],
+   "text": "Den 23. April",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    685,
+    122,
+    781,
+    176
+   ],
+   "text": "von",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    736,
+    126,
+    1248,
+    224
+   ],
+   "text": "Engeström hemma",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    134,
+    730,
+    228
+   ],
+   "text": "sta samtal med",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    185,
+    1289,
+    292
+   ],
+   "text": "uti hans rum, en skriftelig berättel¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    274,
+    708,
+    370
+   ],
+   "text": "se, så lydande:",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    325,
+    1268,
+    427
+   ],
+   "text": "Jag sade: Herr Generalen Pechlin",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    397,
+    1320,
+    488
+   ],
+   "text": "wil tala wid Herr Kongl: Secreteraren",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    461,
+    1272,
+    562
+   ],
+   "text": "och ber Herr Kongl: Secreteraren kom¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    525,
+    861,
+    627
+   ],
+   "text": "ma til sig i afton.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    592,
+    1287,
+    688
+   ],
+   "text": "Herr Kongl: Secreteraren swarade:",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    668,
+    798,
+    768
+   ],
+   "text": "Hwad will han?",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    709,
+    1302,
+    819
+   ],
+   "text": "Jag åter yttrade mig; det wet",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    583,
+    773,
+    1275,
+    866
+   ],
+   "text": "Men han har också bedt",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    473,
+    783,
+    601,
+    832
+   ],
+   "text": "intet",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    813,
+    578,
+    895
+   ],
+   "text": "jag icke;",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    849,
+    1287,
+    958
+   ],
+   "text": "mig komma til sig klockan 10 i",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    923,
+    1310,
+    1021
+   ],
+   "text": "afton, och det förefaller ung under¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    987,
+    1291,
+    1093
+   ],
+   "text": "ligt: Menar Herr Kongl: Secrete¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1053,
+    1290,
+    1152
+   ],
+   "text": "raren at någon Revolution kan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1134,
+    823,
+    1225
+   ],
+   "text": "wara å färde?",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    1189,
+    1329,
+    1297
+   ],
+   "text": "Herr Kongl: Secreteraren swarade:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1265,
+    1319,
+    1365
+   ],
+   "text": "lej: därom har jag ingen kunskap.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    1325,
+    1308,
+    1432
+   ],
+   "text": "Jag fortfor: wår därföre god och",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1390,
+    1317,
+    1477
+   ],
+   "text": "kom tilbaka til Söder och lät mig",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1451,
+    1279,
+    1550
+   ],
+   "text": "weta hwad Herr Generalen will",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1533,
+    641,
+    1627
+   ],
+   "text": "och säger.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    1569,
+    1284,
+    1682
+   ],
+   "text": "Herr Kongl: Secreteraren swara¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1639,
+    1255,
+    1739
+   ],
+   "text": "de: jag wil komma igen; Men",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    1707,
+    1165,
+    1814
+   ],
+   "text": "hwar skal jag råka Eder?",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    1765,
+    1262,
+    1868
+   ],
+   "text": "Jag yttrade mig: Wi kunde",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    1838,
+    1276,
+    1922
+   ],
+   "text": "råkas antingen hemma eller",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    1897,
+    1249,
+    2008
+   ],
+   "text": "på Källaren Yorks Tavern",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    1968,
+    1013,
+    2048
+   ],
+   "text": "wid Måltids timan.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    2010,
+    1277,
+    2114
+   ],
+   "text": "Herr Kongl: Secreteraren Lofwa¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    2069,
+    1219,
+    2167
+   ],
+   "text": "de at komma til Källaren.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    515,
+    2131,
+    1271,
+    2228
+   ],
+   "text": "Secreteraren von Engeström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1111,
+    2189,
+    1276,
+    2268
+   ],
+   "text": "swa¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1936,
+    62,
+    2376,
+    138
+   ],
+   "text": "Den 23. April",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1943,
+    84,
+    2372,
+    142
+   ],
+   "text": "Den 23. April",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1709,
+    137,
+    2639,
+    218
+   ],
+   "text": "swarade: at han wäl igenkände, en",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1709,
+    200,
+    2655,
+    287
+   ],
+   "text": "del däraf, såsom at Nordell sagt, det",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1713,
+    260,
+    2657,
+    370
+   ],
+   "text": "Herr General Majoren Baron Pechlin",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1714,
+    326,
+    2632,
+    424
+   ],
+   "text": "wille tala med von Engeström och",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1792,
+    405,
+    1858,
+    454
+   ],
+   "text": "han",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    408,
+    2665,
+    503
+   ],
+   "text": "at frågat: Hwad wit Generalen? Men",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1714,
+    413,
+    1795,
+    489
+   ],
+   "text": "at",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1712,
+    479,
+    2651,
+    581
+   ],
+   "text": "det öfriga kunde han ej påminna sig",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1711,
+    538,
+    2641,
+    628
+   ],
+   "text": "utan åberopade sin skrifteliga för¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1712,
+    611,
+    2663,
+    716
+   ],
+   "text": "klaring; Ullende Nordell åter uprepa¬",
+   "conf": 0.896
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1936,
+    613,
+    2119,
+    655
+   ],
+   "text": "dock anågre",
+   "conf": 0.787
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2555,
+    668,
+    2633,
+    709
+   ],
+   "text": "von",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1714,
+    678,
+    2637,
+    773
+   ],
+   "text": "de berörde samtal och sökte förasko",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    753,
+    2688,
+    861
+   ],
+   "text": "geström til minnes hwarje omstän¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1722,
+    824,
+    2673,
+    929
+   ],
+   "text": "dighet deraf, medgaf denne sidstnäm¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1718,
+    881,
+    2618,
+    985
+   ],
+   "text": "de, at til äfwentyrs så förelupit",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1716,
+    946,
+    2627,
+    1063
+   ],
+   "text": "utom hwad angingo Norrdells",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1721,
+    1023,
+    2674,
+    1131
+   ],
+   "text": "yttrande om den befarade Revola¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1728,
+    1093,
+    2633,
+    1188
+   ],
+   "text": "tionen, hwilket Secreteraren ej",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1731,
+    1155,
+    2598,
+    1259
+   ],
+   "text": "fattat såsom någon fråga",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1721,
+    1224,
+    2648,
+    1322
+   ],
+   "text": "utan endast som en berättelse.",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    1311,
+    2651,
+    1399
+   ],
+   "text": "Nordell åter förblef derwid, at",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1728,
+    1360,
+    2648,
+    1475
+   ],
+   "text": "hans tal warit stält fråge¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1730,
+    1448,
+    2651,
+    1550
+   ],
+   "text": "wis och at Secreteraren von Enge¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1732,
+    1510,
+    2654,
+    1620
+   ],
+   "text": "ström därå swarat, på sätt ofwan¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1738,
+    1594,
+    2153,
+    1703
+   ],
+   "text": "förmäldt är.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1849,
+    1646,
+    2641,
+    1746
+   ],
+   "text": "Nordell uprepade det andra",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1740,
+    1720,
+    2651,
+    1820
+   ],
+   "text": "samtalet som berörde afton fö¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1735,
+    1794,
+    2601,
+    1880
+   ],
+   "text": "refallit emellan honom och",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1736,
+    1861,
+    2629,
+    1964
+   ],
+   "text": "Secreteraren von Engeström på",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2426,
+    1924,
+    2530,
+    1966
+   ],
+   "text": "fwin",
+   "conf": 0.758
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1735,
+    1927,
+    2639,
+    2015
+   ],
+   "text": "Tavern Isork i Förstugan, då",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1734,
+    1993,
+    2618,
+    2098
+   ],
+   "text": "Nordell följt Secreteraren ut",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1741,
+    2059,
+    2493,
+    2146
+   ],
+   "text": "och det i följande ordalag:",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1832,
+    2119,
+    2657,
+    2215
+   ],
+   "text": "Jag frågade: Hwad wille och",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2474,
+    2175,
+    2621,
+    2239
+   ],
+   "text": "hwad",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1362,
+    192,
+    1655,
+    272
+   ],
+   "text": "",
+   "conf": 0.598
+  }
+ ]
+}

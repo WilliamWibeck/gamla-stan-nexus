@@ -1,0 +1,248 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  2,
+  17,
+  21,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 14,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "An. Lind Weller",
+    "head_sex": "f",
+    "head_age": 63,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Comp. Fäldtschans",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "husband",
+      "name": "Hust. A: Hoppe",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "man wid Lif Gardet",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "i Finland.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "mother",
+      "name": "Modren Segelduks",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Hedenholm",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Styckjunk: änk.",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Holmberg",
+      "count": 1,
+      "ages": [
+       60
+      ]
+     }
+    ],
+    "items": [
+     "wäfw: ank: St: Lisa",
+     "håller Spisyn:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 19,
+   "answer": {
+    "head_title": "HofKällare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 60,
+    "widow": false,
+    "people": [
+     {
+      "role": "Cont:",
+      "name": "Pet: Törnqvist",
+      "count": 1,
+      "ages": [
+       50,
+       15,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 27,
+   "answer": {
+    "head_title": "Vict: Handl. ank.",
+    "head_name": "Sara Jerner",
+    "head_sex": null,
+    "head_age": 76,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Swärmodren",
+      "count": 1,
+      "ages": [
+       7
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 15,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "dubl: fenst",
+     "enkel do",
+     "mindre do"
+    ],
+    "rent": "R: 33: 16"
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 37,
+   "answer": {
+    "head_title": "Wict: Handl: Pet:",
+    "head_name": "Svedman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "bodgöster",
+      "name": "Ol: Norsten",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "jul",
+      "name": "uhr",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "f",
+      "name": "Bartus",
+      "count": 9,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "And: Persson",
+      "count": 1,
+      "ages": [
+       29,
+       1,
+       24,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "arbrodshöst",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silbl uhr",
+     "2. Bodgöster Ol:",
+     "1: Jul: uhr",
+     "9: F: Bartus",
+     "drengs And: Persson",
+     "pigan",
+     "1. arbrodshöst."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  17,
+  20,
+  28
+ ]
+}

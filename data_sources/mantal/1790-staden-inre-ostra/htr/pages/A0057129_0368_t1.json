@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0368_t1.jpg",
+ "width": 961,
+ "height": 1245,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    348,
+    635,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    425,
+    618,
+    563
+   ],
+   "text": "Guldsmedsgaf:",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    528,
+    620,
+    615
+   ],
+   "text": "Carl Joh: Oxelgren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    583,
+    614,
+    689
+   ],
+   "text": "hos Zimmannen N. 928.",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    637,
+    626,
+    734
+   ],
+   "text": "Hust.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    706,
+    625,
+    782
+   ],
+   "text": "son.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    758,
+    626,
+    834
+   ],
+   "text": "pigan.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    794,
+    632,
+    902
+   ],
+   "text": "Sahtbetter sju¬",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    857,
+    630,
+    944
+   ],
+   "text": "dare Hust.",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    912,
+    627,
+    1013
+   ],
+   "text": "H: Kyrberg",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    961,
+    571,
+    1046
+   ],
+   "text": "1de",
+   "conf": 0.732
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    1028,
+    628,
+    1144
+   ],
+   "text": "håller krog",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    1087,
+    539,
+    1169
+   ],
+   "text": "No 544.",
+   "conf": 0.985
+  }
+ ]
+}

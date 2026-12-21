@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0433_t2.jpg",
+ "width": 922,
+ "height": 1118,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    4,
+    920,
+    196
+   ],
+   "text": "Hustru Johanna d",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    195,
+    886,
+    357
+   ],
+   "text": "Brygare Ålderman",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    299,
+    854,
+    474
+   ],
+   "text": "Kecklungsmak. Botari",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    454,
+    816,
+    591
+   ],
+   "text": "Bokbindaren Abr.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    573,
+    851,
+    728
+   ],
+   "text": "Borstbind: Aldeman",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    672,
+    919,
+    851
+   ],
+   "text": "Krydkrämaren Lönbor",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    811,
+    919,
+    959
+   ],
+   "text": "Entian Cath: Carlbor",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    584,
+    905,
+    920,
+    1004
+   ],
+   "text": "Blaheholm",
+   "conf": 0.744
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    951,
+    920,
+    1090
+   ],
+   "text": "Handskmakaren Be",
+   "conf": 0.954
+  }
+ ]
+}

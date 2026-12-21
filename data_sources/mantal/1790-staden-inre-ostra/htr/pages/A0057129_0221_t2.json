@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0221_t2.jpg",
+ "width": 869,
+ "height": 940,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    11,
+    619,
+    117
+   ],
+   "text": "Skomakaren",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    80,
+    583,
+    192
+   ],
+   "text": "Åke Kruse¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    146,
+    623,
+    251
+   ],
+   "text": "Hust.",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    214,
+    608,
+    326
+   ],
+   "text": "dotter Sara Lisa",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    288,
+    632,
+    434
+   ],
+   "text": "4: Gesä. Joh: C:",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    360,
+    661,
+    459
+   ],
+   "text": "Bernström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    433,
+    637,
+    528
+   ],
+   "text": "Ol: Norling",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    503,
+    644,
+    588
+   ],
+   "text": "No Wennerling",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    560,
+    591,
+    681
+   ],
+   "text": "Joh: Fr: Dovs",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    648,
+    637,
+    760
+   ],
+   "text": "2 Gosar Gust.",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    718,
+    642,
+    800
+   ],
+   "text": "Blom",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    773,
+    635,
+    856
+   ],
+   "text": "1: sistl reso",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    830,
+    630,
+    923
+   ],
+   "text": "Lars Eklund",
+   "conf": 0.988
+  }
+ ]
+}

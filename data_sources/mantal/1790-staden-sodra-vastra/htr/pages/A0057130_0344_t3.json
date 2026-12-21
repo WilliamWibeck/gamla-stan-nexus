@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0344_t3.jpg",
+ "width": 871,
+ "height": 763,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    18,
+    610,
+    101
+   ],
+   "text": "drängen Lars",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    184,
+    29,
+    616,
+    101
+   ],
+   "text": "drängen Lars",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    306,
+    51,
+    632,
+    139
+   ],
+   "text": "Björkman",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    50,
+    631,
+    141
+   ],
+   "text": "Björkman",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    406,
+    107,
+    635,
+    181
+   ],
+   "text": "pigan",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    107,
+    634,
+    182
+   ],
+   "text": "pigan",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    140,
+    620,
+    253
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    187,
+    137,
+    629,
+    260
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    222,
+    528,
+    302
+   ],
+   "text": "mentel:",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    268,
+    221,
+    523,
+    331
+   ],
+   "text": "menbl:",
+   "conf": 0.815
+  }
+ ]
+}

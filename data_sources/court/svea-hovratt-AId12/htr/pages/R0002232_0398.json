@@ -1,0 +1,744 @@
+{
+ "image": "R0002232_0398.jpg",
+ "width": 3000,
+ "height": 2422,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    689,
+    120,
+    1043,
+    224
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    194,
+    1361,
+    307
+   ],
+   "text": "sta Lieutenanten Lilljehorn, at",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    285,
+    1340,
+    382
+   ],
+   "text": "i samma ämne sondera nå¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    363,
+    1361,
+    474
+   ],
+   "text": "gon af Eicke Drottningens Ra¬",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    440,
+    1336,
+    543
+   ],
+   "text": "gemente; Äfwen som Lieu¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    517,
+    1339,
+    629
+   ],
+   "text": "tenanten Baron Ehrensvärd",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    588,
+    1373,
+    684
+   ],
+   "text": "samt Herr Cancellie Rådet Jacob",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    662,
+    1355,
+    778
+   ],
+   "text": "von Engeström och Herr Secrete¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    729,
+    1353,
+    848
+   ],
+   "text": "raren Johan von Engeström här¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    802,
+    1357,
+    918
+   ],
+   "text": "om af Herr General Major en",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    887,
+    1347,
+    987
+   ],
+   "text": "hade blifwit averterade. Den",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    957,
+    1337,
+    1056
+   ],
+   "text": "14 sidstl Martii har Öfwerste",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    1029,
+    1343,
+    1135
+   ],
+   "text": "Lieutenanten Lilljehörn berät¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1101,
+    1337,
+    1218
+   ],
+   "text": "tat för Herr General Majoren",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1175,
+    1381,
+    1288
+   ],
+   "text": "hwad Grefve Ribbing och Hurro",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1249,
+    1382,
+    1351
+   ],
+   "text": "stensson för detta Baron Bjelke",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1318,
+    1376,
+    1419
+   ],
+   "text": "om det tilämnade Konunga",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1397,
+    1378,
+    1501
+   ],
+   "text": "mordet åt Öfwersta Lieutenan¬",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1471,
+    1354,
+    1582
+   ],
+   "text": "ten anförtrott, då Herr Gene¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1540,
+    1355,
+    1662
+   ],
+   "text": "ral Majoren sagt sig redan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    517,
+    1612,
+    689,
+    1679
+   ],
+   "text": "derom",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    554,
+    1616,
+    1391,
+    1739
+   ],
+   "text": "af Thure Hensson wara",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1632,
+    540,
+    1737
+   ],
+   "text": "förut",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1696,
+    1332,
+    1786
+   ],
+   "text": "underrättad, och tillika be¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1783,
+    1353,
+    1879
+   ],
+   "text": "rättat det wara för Herr Ge¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1853,
+    1362,
+    1942
+   ],
+   "text": "neral Majoren omnämnt, at",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    1905,
+    614,
+    1957
+   ],
+   "text": "trackten",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    594,
+    1925,
+    1356,
+    2010
+   ],
+   "text": "wid Haga i sådant än¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1939,
+    586,
+    1998
+   ],
+   "text": "träden",
+   "conf": 0.765
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1992,
+    1356,
+    2090
+   ],
+   "text": "damål blifwit undersökt. Herr",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    2077,
+    1351,
+    2185
+   ],
+   "text": "General Majoren har då äfwen",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1120,
+    2170,
+    1309,
+    2241
+   ],
+   "text": "frå¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1951,
+    111,
+    2345,
+    231
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    205,
+    2665,
+    312
+   ],
+   "text": "frågat Lilljehorn, om man",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    278,
+    2692,
+    382
+   ],
+   "text": "kunde lita på Gardiet, och tillika",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    356,
+    2689,
+    463
+   ],
+   "text": "beklagat sig det Baron Gyllen¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    432,
+    2667,
+    534
+   ],
+   "text": "granat ej mera än en gång",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    503,
+    2683,
+    602
+   ],
+   "text": "welat besöka Herr General Ma¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    565,
+    2648,
+    679
+   ],
+   "text": "joren, samt yttrat sig, at i",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    634,
+    2668,
+    746
+   ],
+   "text": "händelse af behof några fri¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    711,
+    2680,
+    818
+   ],
+   "text": "willige wore at tilgå. Sam¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    786,
+    2650,
+    900
+   ],
+   "text": "ma dag då det grufweliga",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    853,
+    2697,
+    972
+   ],
+   "text": "Konunga mordet på Masyn¬",
+   "conf": 0.891
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    937,
+    2720,
+    1050
+   ],
+   "text": "raden utöfwades och då de brotts",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1020,
+    2682,
+    1120
+   ],
+   "text": "liga, Öfwerste Lieutenanten Lillje¬",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1085,
+    2684,
+    1179
+   ],
+   "text": "horn, Grefve Ribbing, Herr Can¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1149,
+    2684,
+    1253
+   ],
+   "text": "cellie Rådet von Engeström, Lieu¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1223,
+    2670,
+    1327
+   ],
+   "text": "tenenten Baron Ehrensvärd och.",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1285,
+    2679,
+    1393
+   ],
+   "text": "Herre Stensson warit hos Herr",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1358,
+    2674,
+    1461
+   ],
+   "text": "General Majoren til middagen,",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1428,
+    2690,
+    1551
+   ],
+   "text": "hade Herr General Majoren i Tyst¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1497,
+    2654,
+    1607
+   ],
+   "text": "het talt med Grefwe Ribbing",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1575,
+    2693,
+    1677
+   ],
+   "text": "Thure Hensson och Cancellie kade",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1642,
+    2695,
+    1757
+   ],
+   "text": "von Engeström särskilt med hwar¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1716,
+    2674,
+    1810
+   ],
+   "text": "dera, och sedan då öfrige bort¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1790,
+    2670,
+    1896
+   ],
+   "text": "gått, haft samtal med Öfwer¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1859,
+    2704,
+    1961
+   ],
+   "text": "ste Lieutenanten och Herr Cancel¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1932,
+    2675,
+    2026
+   ],
+   "text": "lie Rådet Engeström, då i an¬",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1999,
+    2674,
+    2097
+   ],
+   "text": "ledning af en utaf den sidst¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    2067,
+    2653,
+    2180
+   ],
+   "text": "nämnde upläst promemoria",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2412,
+    2155,
+    2597,
+    2236
+   ],
+   "text": "öfwer",
+   "conf": 0.916
+  }
+ ]
+}

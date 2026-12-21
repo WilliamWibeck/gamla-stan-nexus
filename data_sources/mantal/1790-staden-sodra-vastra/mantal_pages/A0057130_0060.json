@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  12,
+  14,
+  17,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 5,
+   "answer": {
+    "head_title": "Menström",
+    "head_name": "Menström",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 11,
+   "answer": {
+    "head_title": "Skrädd: Gesäl:",
+    "head_name": "Joh: Halling",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh: Arnell",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": "135"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 13,
+   "answer": {
+    "head_title": "Boktryckare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "C: F:",
+      "count": 1,
+      "ages": [
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 16,
+   "answer": {
+    "head_title": "Kullberg",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 35,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 dr uhr"
+    ],
+    "rent": "136."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "Windrag: ank",
+    "head_name": "Ingrid Kullberg",
+    "head_sex": "f",
+    "head_age": 38,
+    "widow": true,
+    "people": [
+     {
+      "role": "margesäll",
+      "name": "L. Hultberg",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "137"
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 33,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Joh: Wahlbom",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "And:",
+      "count": 1,
+      "ages": [
+       24,
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Pet: Stenberg",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Goßen Nils",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Åman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       34
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "Hust.",
+     "foster det",
+     "Lönedreng."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  12,
+  14,
+  17,
+  24
+ ]
+}

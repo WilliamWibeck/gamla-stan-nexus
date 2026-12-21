@@ -1,0 +1,151 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  4,
+  18
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Boktryck"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 17,
+   "answer": {
+    "head_title": "Bokhandl:",
+    "head_name": "Chr. Holmberg",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 3,
+      "ages": [
+       15,
+       16
+      ]
+     },
+     {
+      "role": "foster dotter",
+      "name": "Maga Lisa",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "dottre",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1 gd uhr",
+     "18: dubl: fenst",
+     "7: enkta do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 26,
+   "answer": {
+    "head_title": "Bokhål:",
+    "head_name": "Lars Kellström",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Jan Ericsson",
+      "count": 1,
+      "ages": [
+       1,
+       20,
+       4
+      ]
+     },
+     {
+      "role": "gosse",
+      "name": "Pet: Petersson",
+      "count": 2,
+      "ages": [
+       26,
+       1,
+       3
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Chr: Ad: Forss",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       3,
+       1,
+       33,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  18
+ ]
+}

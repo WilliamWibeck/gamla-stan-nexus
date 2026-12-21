@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0074_t3.jpg",
+ "width": 970,
+ "height": 1080,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    0,
+    600,
+    65
+   ],
+   "text": "N: 166: til 174.",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    35,
+    692,
+    166
+   ],
+   "text": "Extrahofmund¬",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    128,
+    675,
+    246
+   ],
+   "text": "skjänken Pet:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    195,
+    658,
+    276
+   ],
+   "text": "Berglind",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    243,
+    648,
+    331
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    454,
+    288,
+    683,
+    364
+   ],
+   "text": "Hust:",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    337,
+    670,
+    404
+   ],
+   "text": "1: guldehr",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    326,
+    632,
+    441
+   ],
+   "text": "dotr: II: Lisa",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    420,
+    672,
+    526
+   ],
+   "text": "årl: Hyra Rp: 230.",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    489,
+    662,
+    579
+   ],
+   "text": "afslag i hyran.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    543,
+    680,
+    631
+   ],
+   "text": "19: dubl: fenstl:",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    594,
+    591,
+    672
+   ],
+   "text": "7: nekl: do",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    641,
+    593,
+    742
+   ],
+   "text": "2 små do",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    656,
+    431,
+    743
+   ],
+   "text": "2 små",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    674,
+    679,
+    789
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  }
+ ]
+}

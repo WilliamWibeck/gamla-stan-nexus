@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0301_t3.jpg",
+ "width": 914,
+ "height": 969,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    0,
+    659,
+    127
+   ],
+   "text": "Jungfru Ste M.a",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    61,
+    593,
+    166
+   ],
+   "text": "Trybom",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    122,
+    647,
+    252
+   ],
+   "text": "HusHål Bn Mo",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    194,
+    635,
+    286
+   ],
+   "text": "Erlandi¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    268,
+    644,
+    357
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

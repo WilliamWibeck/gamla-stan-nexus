@@ -1,0 +1,96 @@
+{
+ "image": "R0002231_0001.jpg",
+ "width": 3000,
+ "height": 2117,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    95,
+    384,
+    1086,
+    531
+   ],
+   "text": "SvEA HovRÄTT",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    84,
+    535,
+    1118,
+    676
+   ],
+   "text": "HovißARKIvET",
+   "conf": 0.752
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    84,
+    691,
+    1460,
+    839
+   ],
+   "text": "Protokoll i särskilda mål",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    89,
+    973,
+    843,
+    1139
+   ],
+   "text": "1792 1713 — 1414",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    73,
+    1141,
+    375,
+    1264
+   ],
+   "text": "A 1 d: 11",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    93,
+    1776,
+    608,
+    1903
+   ],
+   "text": "Riksarkivet",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2334,
+    1871,
+    2869,
+    2014
+   ],
+   "text": "2014-03-18",
+   "conf": 0.951
+  }
+ ]
+}

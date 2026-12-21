@@ -1,0 +1,60 @@
+{
+ "image": "A0057130_0179_t3.jpg",
+ "width": 902,
+ "height": 1285,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    28,
+    645,
+    173
+   ],
+   "text": "Nygatans Sockn",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    133,
+    633,
+    255
+   ],
+   "text": "BruksInte¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    211,
+    638,
+    352
+   ],
+   "text": "ressenten hus.",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    300,
+    440,
+    379
+   ],
+   "text": "öde.",
+   "conf": 0.992
+  }
+ ]
+}

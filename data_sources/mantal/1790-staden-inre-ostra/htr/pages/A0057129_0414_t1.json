@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0414_t1.jpg",
+ "width": 965,
+ "height": 1293,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    473,
+    351,
+    728,
+    473
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    466,
+    773,
+    591
+   ],
+   "text": "Stagbergs",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    553,
+    748,
+    690
+   ],
+   "text": "Olof Hugberg",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    689,
+    952,
+    837
+   ],
+   "text": "Skräddaren Carl Pett",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    824,
+    954,
+    969
+   ],
+   "text": "Graveuren H: Sjöberg",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    959,
+    955,
+    1087
+   ],
+   "text": "Borstbrisdaren Joach",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1082,
+    963,
+    1235
+   ],
+   "text": "Corpv: Skepparen Potr",
+   "conf": 0.874
+  }
+ ]
+}

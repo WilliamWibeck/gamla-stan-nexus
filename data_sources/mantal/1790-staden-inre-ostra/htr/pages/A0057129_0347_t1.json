@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0347_t1.jpg",
+ "width": 957,
+ "height": 1304,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    358,
+    640,
+    479
+   ],
+   "text": "N. 869v 870. Transport",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    443,
+    636,
+    544
+   ],
+   "text": "Viotualie Handl:",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    514,
+    623,
+    624
+   ],
+   "text": "Er: Ljusberg",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    572,
+    620,
+    660
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    629,
+    623,
+    767
+   ],
+   "text": "Systren Cath:a",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    708,
+    637,
+    832
+   ],
+   "text": "årl: Hyra Rs: 56: 32.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    792,
+    633,
+    889
+   ],
+   "text": "10: dubl: samstl:",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    852,
+    540,
+    944
+   ],
+   "text": "1: enkel do",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    923,
+    599,
+    1029
+   ],
+   "text": "2 Bodgosar",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    984,
+    638,
+    1085
+   ],
+   "text": "Jon: Schyberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1050,
+    625,
+    1151
+   ],
+   "text": "E: P: Scholdberg",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1124,
+    605,
+    1212
+   ],
+   "text": "1. silf. uhr.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    1186,
+    616,
+    1265
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  }
+ ]
+}

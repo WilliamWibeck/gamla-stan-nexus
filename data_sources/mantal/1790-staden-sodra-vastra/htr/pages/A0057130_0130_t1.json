@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0130_t1.jpg",
+ "width": 900,
+ "height": 1265,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    370,
+    657,
+    465
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    79,
+    444,
+    654,
+    583
+   ],
+   "text": "429 Bokhållinen",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    530,
+    658,
+    626
+   ],
+   "text": "wid Riksgälds",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    592,
+    635,
+    717
+   ],
+   "text": "Contoiret C: T:",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    651,
+    643,
+    735
+   ],
+   "text": "Kemner¬",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    711,
+    643,
+    808
+   ],
+   "text": "1 dr uhr",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    19,
+    819,
+    647,
+    958
+   ],
+   "text": "Madell An: Lov:",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    923,
+    649,
+    1011
+   ],
+   "text": "Kastholm",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    25,
+    1123,
+    668,
+    1263
+   ],
+   "text": "Qvart: Cerberus",
+   "conf": 0.955
+  }
+ ]
+}

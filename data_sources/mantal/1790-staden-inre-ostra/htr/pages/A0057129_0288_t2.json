@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0288_t2.jpg",
+ "width": 897,
+ "height": 910,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    4,
+    633,
+    102
+   ],
+   "text": "2. Cont: betr: O: M:",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    48,
+    632,
+    137
+   ],
+   "text": "Rohdin",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    96,
+    623,
+    166
+   ],
+   "text": "1. gulduhr",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    139,
+    672,
+    236
+   ],
+   "text": "Georg Grahm",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    185,
+    630,
+    258
+   ],
+   "text": "1: guldrisa",
+   "conf": 0.763
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    232,
+    626,
+    334
+   ],
+   "text": "Bokhål Joh:",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    291,
+    623,
+    366
+   ],
+   "text": "Wegelin",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    336,
+    626,
+    408
+   ],
+   "text": "1: siltl utan",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    354,
+    595,
+    494
+   ],
+   "text": "Kyparen N: F:",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    421,
+    625,
+    508
+   ],
+   "text": "Bueck",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    488,
+    629,
+    563
+   ],
+   "text": "1: gulduss.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    518,
+    633,
+    630
+   ],
+   "text": "5: Kåhlr Christer, E: W:",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    597,
+    604,
+    675
+   ],
+   "text": "Stegell",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    639,
+    635,
+    718
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    684,
+    668,
+    767
+   ],
+   "text": "Jac: Preijer",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    753,
+    668,
+    834
+   ],
+   "text": "Joh: Strömberg",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    806,
+    632,
+    878
+   ],
+   "text": "1: gulduse",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    846,
+    664,
+    897
+   ],
+   "text": "And: Aström",
+   "conf": 0.876
+  }
+ ]
+}

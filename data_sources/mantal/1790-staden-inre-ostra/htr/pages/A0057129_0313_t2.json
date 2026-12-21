@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0313_t2.jpg",
+ "width": 874,
+ "height": 994,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    16,
+    596,
+    131
+   ],
+   "text": "Skrädd: Gehul",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    97,
+    607,
+    190
+   ],
+   "text": "Pet: Sundstrun",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    148,
+    602,
+    266
+   ],
+   "text": "vid opera värkstad.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    217,
+    586,
+    309
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    310,
+    601,
+    432
+   ],
+   "text": "Do vid do Jöns",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    407,
+    565,
+    491
+   ],
+   "text": "Kruse.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    467,
+    590,
+    562
+   ],
+   "text": "Hust.",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    529,
+    607,
+    626
+   ],
+   "text": "da Ur An: Ged",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    719,
+    607,
+    851
+   ],
+   "text": "Wedbär: Ers Nor¬",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    803,
+    601,
+    891
+   ],
+   "text": "ström",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    854,
+    593,
+    947
+   ],
+   "text": "tjustl",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    890,
+    600,
+    952
+   ],
+   "text": "1 dr",
+   "conf": 0.924
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  11,
+  16,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Pastoren",
+    "head_name": "Herm. Wm Hackenberg",
+    "head_sex": "m",
+    "head_age": 7,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "A:o Cath:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "1: gulduse",
+     "2 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 14,
+   "answer": {
+    "head_title": "Groshandl.",
+    "head_name": "C: Olbers Stallbyggnad.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "nyttjas til wist behof"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 26,
+   "answer": {
+    "head_title": "Assistens Anka",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 48,
+    "widow": true,
+    "people": [
+     {
+      "role": "gulduhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Joh:",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "18: dubl: fenstl",
+     "4. enk. do",
+     "3. mindre do"
+    ],
+    "rent": "150."
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 31,
+   "answer": {
+    "head_title": "Hof Wacktmäst.",
+    "head_name": "Nils Malmström",
+    "head_sex": null,
+    "head_age": 49,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": "fr: Stat."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  16,
+  27
+ ]
+}

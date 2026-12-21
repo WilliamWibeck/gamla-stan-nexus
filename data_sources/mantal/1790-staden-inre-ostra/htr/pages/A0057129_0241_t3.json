@@ -1,0 +1,48 @@
+{
+ "image": "A0057129_0241_t3.jpg",
+ "width": 879,
+ "height": 908,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    63,
+    683,
+    177
+   ],
+   "text": "Fabrig änkan",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    123,
+    677,
+    272
+   ],
+   "text": "93 Laurins salu",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    195,
+    566,
+    290
+   ],
+   "text": "Bod.",
+   "conf": 0.933
+  }
+ ]
+}

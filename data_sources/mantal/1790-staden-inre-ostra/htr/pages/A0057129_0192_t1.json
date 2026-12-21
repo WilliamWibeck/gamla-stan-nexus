@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0192_t1.jpg",
+ "width": 908,
+ "height": 1128,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    356,
+    659,
+    462
+   ],
+   "text": "N: 528. Transport",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    428,
+    641,
+    543
+   ],
+   "text": "Afsted: Hof¬",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    512,
+    635,
+    615
+   ],
+   "text": "Laquayen Gabr:",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    559,
+    652,
+    667
+   ],
+   "text": "Molander",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    629,
+    646,
+    738
+   ],
+   "text": "1: siltl åhr",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    714,
+    644,
+    816
+   ],
+   "text": "Hust.",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    764,
+    646,
+    898
+   ],
+   "text": "Mägtingen Jan Ir¬",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    864,
+    646,
+    996
+   ],
+   "text": "enl: Hyro Rp: 60",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    951,
+    679,
+    1070
+   ],
+   "text": "17: dubl: fenstl",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    1031,
+    579,
+    1125
+   ],
+   "text": "3 enk. do",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    1095,
+    673,
+    1125
+   ],
+   "text": "",
+   "conf": 0.406
+  }
+ ]
+}

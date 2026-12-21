@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0380_t1.jpg",
+ "width": 842,
+ "height": 1064,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    367,
+    584,
+    473
+   ],
+   "text": "Transport",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    423,
+    583,
+    543
+   ],
+   "text": "Wacktmäst.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    100,
+    512,
+    569,
+    632
+   ],
+   "text": "Nils Eklund",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    575,
+    558,
+    661
+   ],
+   "text": "1. silf. uti",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    641,
+    572,
+    758
+   ],
+   "text": "Hust.",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    724,
+    558,
+    798
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    109,
+    736,
+    654,
+    868
+   ],
+   "text": "1. fönster luft detta",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    814,
+    578,
+    910
+   ],
+   "text": "för detta och föl.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    93,
+    876,
+    597,
+    1009
+   ],
+   "text": "Evart: Phæbus",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    984,
+    521,
+    1062
+   ],
+   "text": "N: 946 til 954.",
+   "conf": 0.957
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0021_t3.jpg",
+ "width": 808,
+ "height": 957,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    171,
+    11,
+    462,
+    41
+   ],
+   "text": "F",
+   "conf": 0.325
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    2,
+    605,
+    115
+   ],
+   "text": "8: dubl: fenstl:",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    168,
+    12,
+    612,
+    118
+   ],
+   "text": "8: dubl: fenstl:",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    170,
+    66,
+    537,
+    172
+   ],
+   "text": "4 mkl: do",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    66,
+    532,
+    177
+   ],
+   "text": "4 mk: do",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    180,
+    141,
+    616,
+    269
+   ],
+   "text": "Gossen Ande",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    140,
+    604,
+    272
+   ],
+   "text": "Gossen Ande",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    345,
+    215,
+    622,
+    316
+   ],
+   "text": "pique",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    217,
+    621,
+    316
+   ],
+   "text": "pique",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    532,
+    459,
+    632,
+    571
+   ],
+   "text": "44",
+   "conf": 0.478
+  }
+ ]
+}

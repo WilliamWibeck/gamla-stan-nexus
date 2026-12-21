@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0013_t2.jpg",
+ "width": 1001,
+ "height": 1287,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    5,
+    490,
+    66
+   ],
+   "text": "ges.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    5,
+    674,
+    131
+   ],
+   "text": "årl: Hyra R: 316: 32",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    89,
+    519,
+    184
+   ],
+   "text": "afgårdentz grå",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    144,
+    529,
+    218
+   ],
+   "text": "ena arfvingen",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    190,
+    531,
+    271
+   ],
+   "text": "Secreter. Borg¬",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    235,
+    549,
+    324
+   ],
+   "text": "ström sjelf be¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    550,
+    275,
+    691,
+    367
+   ],
+   "text": "80",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    282,
+    541,
+    368
+   ],
+   "text": "talar der han",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    296,
+    694,
+    415
+   ],
+   "text": "bör — 80",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    347,
+    346,
+    423
+   ],
+   "text": "bör",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    361,
+    680,
+    496
+   ],
+   "text": "rester R: 236: 32",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    448,
+    661,
+    566
+   ],
+   "text": "24 dubl. fastl:",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    526,
+    602,
+    661
+   ],
+   "text": "19. nek. do",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    795,
+    692,
+    967
+   ],
+   "text": "Kryddkrämare",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    905,
+    687,
+    1019
+   ],
+   "text": "Änkan Cars¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    981,
+    615,
+    1091
+   ],
+   "text": "bergsson",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    1036,
+    695,
+    1174
+   ],
+   "text": "3 Söner",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    1171,
+    664,
+    1276
+   ],
+   "text": "2: pigor",
+   "conf": 0.902
+  }
+ ]
+}

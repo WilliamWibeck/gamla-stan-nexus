@@ -1,0 +1,828 @@
+{
+ "image": "R0002232_0299.jpg",
+ "width": 3000,
+ "height": 2451,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    569,
+    61,
+    985,
+    193
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    166,
+    1252,
+    291
+   ],
+   "text": "bygdens skygd har, under loppet af fle¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    249,
+    1255,
+    362
+   ],
+   "text": "re år wi tilsammans tilbragt längre",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    335,
+    465,
+    406
+   ],
+   "text": "tider.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    384,
+    1238,
+    480
+   ],
+   "text": "3:o Ulin bekantskap med Major Hart¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    455,
+    1269,
+    565
+   ],
+   "text": "mansdorff lärer icke kunna blifwa mig",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    529,
+    1248,
+    628
+   ],
+   "text": "til last beräknad, ty det lärer icke",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    599,
+    1262,
+    698
+   ],
+   "text": "wara owanligt, at officerare um¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    668,
+    983,
+    770
+   ],
+   "text": "gås med sine Förmän.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    733,
+    1236,
+    831
+   ],
+   "text": "4:o At jag åt middag den olyckliga",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    808,
+    1239,
+    901
+   ],
+   "text": "Fredagen hos GeneralMajoren Baron",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    880,
+    1225,
+    959
+   ],
+   "text": "Pechlin, lärer icke kunna wara",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    950,
+    1249,
+    1035
+   ],
+   "text": "minsta bindande omständighet.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1016,
+    1263,
+    1105
+   ],
+   "text": "Det war en sak jag ofta gjordt och",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1083,
+    1251,
+    1179
+   ],
+   "text": "som jag äfwen denna gången gjor¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1148,
+    1238,
+    1248
+   ],
+   "text": "de, utan at förut känna det be¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1222,
+    1232,
+    1313
+   ],
+   "text": "mälte Herr General Major hade",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1284,
+    1247,
+    1380
+   ],
+   "text": "minsta kunskap om det olyckeli¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1351,
+    1250,
+    1449
+   ],
+   "text": "ga tilämnade. Deßutom lärer",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1418,
+    1217,
+    1504
+   ],
+   "text": "icke denna middagsmåltid, som",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1490,
+    1263,
+    1591
+   ],
+   "text": "brottslig kunna anses, emedan jag",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1560,
+    1236,
+    1653
+   ],
+   "text": "wid de olyckligas sammantwäde",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1624,
+    1263,
+    1732
+   ],
+   "text": "inför Eder Excellence och Höglofl: Kongl:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1699,
+    1233,
+    1806
+   ],
+   "text": "HofRätten den 26. sidstledne April",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1769,
+    1251,
+    1875
+   ],
+   "text": "icke fann B: Hermelin, Herrarne",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1839,
+    1267,
+    1949
+   ],
+   "text": "Plomgren och Strutzenfelt, hwilka äf¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1916,
+    1251,
+    2013
+   ],
+   "text": "wen samma middag wore gå¬",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1980,
+    1262,
+    2082
+   ],
+   "text": "ster hos nämnde Herr General Ma¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    2062,
+    1250,
+    2173
+   ],
+   "text": "jor. Och än ytterligare har Actor",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    2122,
+    1237,
+    2231
+   ],
+   "text": "aldeles icke funnit Herr Baron",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1135,
+    2200,
+    1231,
+    2256
+   ],
+   "text": "eds",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1947,
+    70,
+    2335,
+    170
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1715,
+    154,
+    2669,
+    246
+   ],
+   "text": "och General Majoren Pechlin förwunnen",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1712,
+    237,
+    2669,
+    333
+   ],
+   "text": "at sjelf hafwa deltagit uti något",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2276,
+    295,
+    2361,
+    350
+   ],
+   "text": "den",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2288,
+    302,
+    2686,
+    416
+   ],
+   "text": "olyckan blifva",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1709,
+    307,
+    2284,
+    416
+   ],
+   "text": "hwarföre jag hafwit.",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1713,
+    397,
+    2022,
+    492
+   ],
+   "text": "anklagad.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1741,
+    452,
+    2706,
+    551
+   ],
+   "text": "5:o At jag war på masqueraden — Skulle",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1713,
+    520,
+    2693,
+    617
+   ],
+   "text": "det wara en bindande omständig¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1714,
+    570,
+    2701,
+    689
+   ],
+   "text": "het, huru många skulle icke då sakna sin",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1716,
+    648,
+    2689,
+    777
+   ],
+   "text": "frihet och wara så olyckliga som jag:",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1719,
+    724,
+    2643,
+    834
+   ],
+   "text": "Jag bar den afton inga waxen och",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1718,
+    788,
+    2669,
+    884
+   ],
+   "text": "war deßutom där icke i några af",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1714,
+    857,
+    2409,
+    958
+   ],
+   "text": "de brottsligas fullskap.",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1813,
+    911,
+    2679,
+    1011
+   ],
+   "text": "Således om min egen bekännelse",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1715,
+    976,
+    2696,
+    1088
+   ],
+   "text": "borttages, jag anses nekande, och al¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1715,
+    1061,
+    2677,
+    1160
+   ],
+   "text": "lenast mot mig åberopas de skiut",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1717,
+    1128,
+    2653,
+    1235
+   ],
+   "text": "och omständigheter som kunna",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2643,
+    1189,
+    2751,
+    1234
+   ],
+   "text": "wara",
+   "conf": 0.934
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1725,
+    1192,
+    2680,
+    1307
+   ],
+   "text": "finnas, så lärer icke det minsta",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1720,
+    1263,
+    2674,
+    1380
+   ],
+   "text": "gifwas, som kan billiga Actors på",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2325,
+    1324,
+    2599,
+    1385
+   ],
+   "text": "några andra",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1735,
+    1340,
+    2410,
+    1449
+   ],
+   "text": "stående; om ej kan hända",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2435,
+    1359,
+    2640,
+    1431
+   ],
+   "text": "Lagens",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1721,
+    1418,
+    2686,
+    1519
+   ],
+   "text": "rum, som icke stå åberopade och som",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1719,
+    1491,
+    2224,
+    1589
+   ],
+   "text": "jag icke Känner.",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1784,
+    1540,
+    2682,
+    1671
+   ],
+   "text": "Månne Lagens röst qväfwer bil¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1719,
+    1627,
+    2684,
+    1719
+   ],
+   "text": "lighetens? görer den icke det, huru kan",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1718,
+    1689,
+    2610,
+    1802
+   ],
+   "text": "då Actor påstå för mig samma",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1710,
+    1763,
+    2645,
+    1861
+   ],
+   "text": "straff, som för Grefwe Horn? Ty",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1710,
+    1831,
+    2659,
+    1933
+   ],
+   "text": "om hela min med wetenhet tages",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1716,
+    1904,
+    2669,
+    2014
+   ],
+   "text": "ifrån denna olyckshändelsen, an¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1714,
+    1977,
+    2659,
+    2081
+   ],
+   "text": "dras den det minsta? Förloras",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1715,
+    2039,
+    2668,
+    2146
+   ],
+   "text": "den minsta länk af denna ohyg¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1713,
+    2108,
+    2657,
+    2214
+   ],
+   "text": "geliga och olyckeliga kedja? Jag",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1718,
+    2174,
+    2662,
+    2276
+   ],
+   "text": "toor icke det. Derföre då Eder",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2535,
+    2260,
+    2638,
+    2321
+   ],
+   "text": "Ett¬",
+   "conf": 0.954
+  }
+ ]
+}

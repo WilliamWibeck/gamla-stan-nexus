@@ -1,0 +1,215 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  6,
+  12,
+  15,
+  17,
+  20,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 5,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "wetare",
+     "Järn",
+     "Contoiret",
+     "årl. Hyra",
+     "Mkr 5: 26: 8.",
+     "17: dubla fenstl"
+    ],
+    "rent": "Mkr 5: 26: 8."
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 11,
+   "answer": {
+    "head_title": "Kammereraren",
+    "head_name": "G: M: Smedberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 5,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "Kammarskrif:",
+    "head_name": "J: A: Willberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Soph Norström",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 19,
+   "answer": {
+    "head_title": "Laquayen",
+    "head_name": "Sv: Tunnerdahl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 27,
+   "answer": {
+    "head_title": "Kutsken",
+    "head_name": "Berglund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "2 rum med sedan",
+     "menblen",
+     "1: par wagns hästår"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 34,
+   "answer": {
+    "head_title": "Bokhållaren",
+    "head_name": "Joh: Christiernin Haraldsson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "usa",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hust.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "up.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gd",
+     "usa",
+     "hust.",
+     "up.",
+     "pigor"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  6,
+  12,
+  15,
+  17,
+  20,
+  28
+ ]
+}

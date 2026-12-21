@@ -1,0 +1,876 @@
+{
+ "image": "R0002231_0134.jpg",
+ "width": 3000,
+ "height": 2398,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    583,
+    58,
+    1021,
+    132
+   ],
+   "text": "Den 24 Martii",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    770,
+    133,
+    878,
+    203
+   ],
+   "text": "alle",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    167,
+    781,
+    276
+   ],
+   "text": "maltes nu, at",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    174,
+    1339,
+    274
+   ],
+   "text": "måltes nu, at ofwannämde per¬",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    799,
+    181,
+    1339,
+    273
+   ],
+   "text": "ofwannämde per¬",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    246,
+    1321,
+    346
+   ],
+   "text": "soner utom Majoren von Rosen¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    326,
+    1327,
+    427
+   ],
+   "text": "woro i förmälet tilstädes; Hwar¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    393,
+    1296,
+    493
+   ],
+   "text": "före Kong. HofRätten lät uppå",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    495,
+    464,
+    1314,
+    575
+   ],
+   "text": "begäran förekalla 1mo As¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    471,
+    476,
+    552
+   ],
+   "text": "Actors",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    487,
+    301,
+    564
+   ],
+   "text": "ströms",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    497,
+    537,
+    569,
+    583
+   ],
+   "text": "von",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    550,
+    544,
+    1323,
+    645
+   ],
+   "text": "Schulzenheim, som, af¬",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    546,
+    537,
+    645
+   ],
+   "text": "sessoren",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    621,
+    1290,
+    716
+   ],
+   "text": "tre erhållen underrättadja",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    680,
+    1326,
+    784
+   ],
+   "text": "om orsaken til hans kallande",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    748,
+    516,
+    803
+   ],
+   "text": "intygade",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    454,
+    754,
+    1339,
+    855
+   ],
+   "text": "blade: at han nästledne",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    779,
+    446,
+    836
+   ],
+   "text": "berätte",
+   "conf": 0.754
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    832,
+    1334,
+    937
+   ],
+   "text": "Thorsdag den 22dra i denne må",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    904,
+    1337,
+    983
+   ],
+   "text": "nad klockan emellan 12 och 1 på",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1116,
+    966,
+    1324,
+    1017
+   ],
+   "text": "befallning",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    983,
+    1318,
+    1080
+   ],
+   "text": "dagen efter ärhållen tilsägelse",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1048,
+    1346,
+    1161
+   ],
+   "text": "af Kongl Regeringen infunnit",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1120,
+    1325,
+    1236
+   ],
+   "text": "sig hos Baron Bjelke, och wid",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1185,
+    1340,
+    1302
+   ],
+   "text": "undersökning om hans tilstånd",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1282,
+    1358,
+    1372
+   ],
+   "text": "funnit puljarne på armarne",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1335,
+    1339,
+    1427
+   ],
+   "text": "redan wara okänbara, som or¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1411,
+    1345,
+    1510
+   ],
+   "text": "den lydde, mågen i swållande,",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1477,
+    1296,
+    1575
+   ],
+   "text": "kall swett öfver hela kroppen",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1540,
+    1351,
+    1648
+   ],
+   "text": "och kråkningen, som wänligen",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1619,
+    1344,
+    1721
+   ],
+   "text": "wore en fölgd hos dem, som inta¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1685,
+    1352,
+    1793
+   ],
+   "text": "git förgift, aldeles afstadnade",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1765,
+    1326,
+    1870
+   ],
+   "text": "Af desse omständigheter, som",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1832,
+    1323,
+    1931
+   ],
+   "text": "äfven föranledt til den slut",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1900,
+    1356,
+    2001
+   ],
+   "text": "sats at giftet flera timmar lagat",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1972,
+    1342,
+    2069
+   ],
+   "text": "i kroppen, hade Assessoren nog¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    2037,
+    1352,
+    2126
+   ],
+   "text": "samt insett, det alla försök til",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    2104,
+    1368,
+    2206
+   ],
+   "text": "lifvets räddande warit förgäfves,",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1047,
+    2214,
+    1243,
+    2257
+   ],
+   "text": "men",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    52,
+    415,
+    293,
+    509
+   ],
+   "text": "Borgmästa¬",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    49,
+    487,
+    299,
+    552
+   ],
+   "text": "ren Fagerströms",
+   "conf": 0.896
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1930,
+    67,
+    2347,
+    139
+   ],
+   "text": "Den 24 Martii",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1651,
+    122,
+    2675,
+    268
+   ],
+   "text": "men icke desto mindre och för at",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1643,
+    234,
+    2657,
+    340
+   ],
+   "text": "likwäl göra något, som orden",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1644,
+    304,
+    2671,
+    408
+   ],
+   "text": "föllo, hade Assessoren låtit Baron",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1642,
+    378,
+    2615,
+    490
+   ],
+   "text": "Bjelke intaga något pulfwer",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1644,
+    445,
+    2685,
+    547
+   ],
+   "text": "olja och flere til kråkning retan",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    511,
+    2624,
+    607
+   ],
+   "text": "de medel, hvilket dock warit",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    585,
+    2656,
+    682
+   ],
+   "text": "utan all slags werkan. Wid",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    659,
+    2659,
+    760
+   ],
+   "text": "detta tilfälle hade Baron Bjel¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    734,
+    2636,
+    833
+   ],
+   "text": "ke ännu ägt full sansning",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    804,
+    2661,
+    898
+   ],
+   "text": "och synts aldeles tranquite. Herr",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1625,
+    877,
+    2641,
+    976
+   ],
+   "text": "Lägmannen Lilljensparre och",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    947,
+    2645,
+    1049
+   ],
+   "text": "Kongl. HofPredikanten Lehnberg,",
+   "conf": 0.929
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    1011,
+    2657,
+    1119
+   ],
+   "text": "hvilka jemte Provincial Medicus",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    1086,
+    2657,
+    1180
+   ],
+   "text": "Doctor Anarius och Medicina Docto¬",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    1169,
+    2667,
+    1262
+   ],
+   "text": "ren Wadsberg warit inne i rum¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1611,
+    1226,
+    2632,
+    1344
+   ],
+   "text": "met hos Baron Bjelke, hade",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1612,
+    1301,
+    2664,
+    1405
+   ],
+   "text": "gjort Baronen åtskillige frågar",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1612,
+    1374,
+    2664,
+    1471
+   ],
+   "text": "dem han besvarat, och deribland",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    1462,
+    2638,
+    1558
+   ],
+   "text": "äfwen, at han af ledsnad till",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1602,
+    1528,
+    2656,
+    1639
+   ],
+   "text": "lifvet intagit förgift, som han",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1606,
+    1589,
+    2642,
+    1702
+   ],
+   "text": "ifrån handet medfört. Anteli¬",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1603,
+    1662,
+    2650,
+    1767
+   ],
+   "text": "gen hade och Baronen frågat As¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1602,
+    1735,
+    2652,
+    1847
+   ],
+   "text": "sessoren, om icke det snart skulle",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1609,
+    1799,
+    2607,
+    1903
+   ],
+   "text": "lida eller blifva slut med ho¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    1877,
+    2659,
+    1978
+   ],
+   "text": "nom, hwarå Assessoren ej welat",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1603,
+    1932,
+    2629,
+    2025
+   ],
+   "text": "swara, på det Baronen måtte",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1606,
+    2004,
+    2655,
+    2104
+   ],
+   "text": "wara i owisshet, om han icke än",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1604,
+    2063,
+    2601,
+    2166
+   ],
+   "text": "nu kunde lefwa och således",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2846,
+    99,
+    2898,
+    174
+   ],
+   "text": "22",
+   "conf": 0.809
+  }
+ ]
+}

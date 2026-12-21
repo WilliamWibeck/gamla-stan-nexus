@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0240_t3.jpg",
+ "width": 898,
+ "height": 1299,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    27,
+    643,
+    167
+   ],
+   "text": "Skofl: Joh: Fr:",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    125,
+    664,
+    220
+   ],
+   "text": "Blomberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    181,
+    634,
+    310
+   ],
+   "text": "Hust.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    250,
+    646,
+    331
+   ],
+   "text": "2 dr 5 / öre",
+   "conf": 0.594
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    302,
+    662,
+    415
+   ],
+   "text": "Apbur Jan Åman",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    384,
+    628,
+    523
+   ],
+   "text": "Ahnsäl: Pet:",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    462,
+    666,
+    596
+   ],
+   "text": "Risenberg",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    590,
+    651,
+    740
+   ],
+   "text": "v: Häradshöfdn",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    685,
+    657,
+    799
+   ],
+   "text": "C: M: Scherping",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    738,
+    664,
+    829
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.914
+  }
+ ]
+}

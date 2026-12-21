@@ -1,0 +1,660 @@
+{
+ "image": "R0002232_0232.jpg",
+ "width": 3000,
+ "height": 2379,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    652,
+    99,
+    1049,
+    173
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    159,
+    1344,
+    261
+   ],
+   "text": "gifwa; Äfwensom Majoren von",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    231,
+    1384,
+    352
+   ],
+   "text": "Hartmans dorff anhöll, at, såsom uti",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    322,
+    1408,
+    422
+   ],
+   "text": "Lag och Författningar oförfaren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    403,
+    1407,
+    517
+   ],
+   "text": "erhålla biträde wid förklaringens",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    470,
+    740,
+    584
+   ],
+   "text": "författande.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    588,
+    533,
+    1383,
+    663
+   ],
+   "text": "Borgmästaren Fagerström",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    612,
+    1408,
+    739
+   ],
+   "text": "yttrade sig, det han emot Majoren",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    699,
+    1366,
+    827
+   ],
+   "text": "von Hartmansdorffs anhållan icke hade",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    780,
+    1353,
+    896
+   ],
+   "text": "något at påminna; men hvad",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    860,
+    1371,
+    989
+   ],
+   "text": "Herr Cancellie Rådet von Enge¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    943,
+    1395,
+    1066
+   ],
+   "text": "ström beträffade, ansåg Borg¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    1027,
+    1400,
+    1148
+   ],
+   "text": "mästaren honom icke behöfwa den",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1111,
+    1328,
+    1235
+   ],
+   "text": "hielp, han i omförmälte måtto",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1204,
+    515,
+    1317
+   ],
+   "text": "sökt.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    571,
+    1229,
+    1388,
+    1391
+   ],
+   "text": "Sedan Borgmästaren Ja¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    1334,
+    1393,
+    1468
+   ],
+   "text": "gerström afträdt, samt ofvannämde",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1415,
+    1409,
+    1552
+   ],
+   "text": "personer blifwit utförde, tog Kongl:",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1499,
+    1354,
+    1645
+   ],
+   "text": "Hof Rätten detta i öfwerwä¬",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1603,
+    1374,
+    1725
+   ],
+   "text": "gande; och fann skäligt bevilja",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    1674,
+    1384,
+    1818
+   ],
+   "text": "det begärdte råderum af Åtta",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1784,
+    1354,
+    1908
+   ],
+   "text": "dagar til förklaringarnes af,",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1875,
+    1399,
+    1996
+   ],
+   "text": "gifwande, hvilka således borde den",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1960,
+    1397,
+    2076
+   ],
+   "text": "3. nästkommande Maji til Kongl.",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    2039,
+    1372,
+    2143
+   ],
+   "text": "Hof Rätten inlämnas; hvarjämte",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1868,
+    94,
+    2307,
+    187
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2205,
+    131,
+    2668,
+    207
+   ],
+   "text": "icke, ansåg hinder, med",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    154,
+    2194,
+    286
+   ],
+   "text": "Kong. HofRätten",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2216,
+    197,
+    2611,
+    272
+   ],
+   "text": "pröfwade, det",
+   "conf": 0.832
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    241,
+    2662,
+    348
+   ],
+   "text": "Majoren von Hartmansdorff fingo njuta",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    243,
+    1793,
+    282
+   ],
+   "text": "mindre",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    325,
+    2634,
+    432
+   ],
+   "text": "biträde til sin förklarings up¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    396,
+    2631,
+    509
+   ],
+   "text": "sättande; Men som hvad Herr",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    477,
+    2664,
+    599
+   ],
+   "text": "Cancellie Rådet von Engeströms an¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1832,
+    559,
+    1977,
+    611
+   ],
+   "text": "widkom",
+   "conf": 0.898
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1869,
+    565,
+    2673,
+    700
+   ],
+   "text": "beträffade, Kong. HofRät¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    578,
+    1844,
+    684
+   ],
+   "text": "hållan",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    655,
+    2628,
+    759
+   ],
+   "text": "tens Herrar Ledamöter woro",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    743,
+    2629,
+    874
+   ],
+   "text": "af skiljagtige tankar, så omrö¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    844,
+    2425,
+    958
+   ],
+   "text": "städes; Och yttrade sig:",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1708,
+    909,
+    2645,
+    1043
+   ],
+   "text": "Assessoren Levin, det Herr Can¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    995,
+    2629,
+    1139
+   ],
+   "text": "cellie Rådet von Engeström icke",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1084,
+    2634,
+    1211
+   ],
+   "text": "kunde betagas, at, efter hvad",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1176,
+    2643,
+    1304
+   ],
+   "text": "han begärt, få betjena sig",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1268,
+    2678,
+    1385
+   ],
+   "text": "af någon, som han i sådant af¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1345,
+    2685,
+    1482
+   ],
+   "text": "seende upgåfwo, för at uti stilen",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1434,
+    2698,
+    1571
+   ],
+   "text": "rätta och i ordning fätta ställa",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1523,
+    2611,
+    1652
+   ],
+   "text": "hvad Herr Cancellie Sådet till",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1622,
+    2624,
+    1745
+   ],
+   "text": "förklaring å Actors påstående",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1697,
+    2213,
+    1840
+   ],
+   "text": "hade at andraga.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1765,
+    1781,
+    2686,
+    1924
+   ],
+   "text": "Assessoren Lindbom: eftrade sig,",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1872,
+    2666,
+    2016
+   ],
+   "text": "at som Herr Cancellie Rådet",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1970,
+    2677,
+    2095
+   ],
+   "text": "under denna ransakning förfat¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    2059,
+    2660,
+    2166
+   ],
+   "text": "tat och skrifwit sine bekän¬",
+   "conf": 0.993
+  }
+ ]
+}

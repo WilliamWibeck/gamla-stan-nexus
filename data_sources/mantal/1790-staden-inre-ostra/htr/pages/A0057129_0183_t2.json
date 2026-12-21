@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0183_t2.jpg",
+ "width": 888,
+ "height": 1248,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    1,
+    646,
+    97
+   ],
+   "text": "Sandstens Hugg",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    57,
+    628,
+    183
+   ],
+   "text": "Carl E: Gulin",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    118,
+    581,
+    182
+   ],
+   "text": "enkt",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    211,
+    644,
+    334
+   ],
+   "text": "Stenhugg: Carl",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    295,
+    639,
+    384
+   ],
+   "text": "Lindholtz",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    353,
+    648,
+    446
+   ],
+   "text": "1: sist. up",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    409,
+    653,
+    511
+   ],
+   "text": "Hust.",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    484,
+    610,
+    592
+   ],
+   "text": "ses Göthe 489.",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    613,
+    657,
+    742
+   ],
+   "text": "Skrädd Gesäl.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    696,
+    662,
+    809
+   ],
+   "text": "Joh: Höggert",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    769,
+    624,
+    880
+   ],
+   "text": "hos Fogelqvin N: 490.",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    893,
+    684,
+    1047
+   ],
+   "text": "Do Pet: Syrén",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    492,
+    988,
+    684,
+    1094
+   ],
+   "text": "Hustru",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    534,
+    1057,
+    684,
+    1136
+   ],
+   "text": "son",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    1067,
+    642,
+    1225
+   ],
+   "text": "Chros Anderberg N. 191.",
+   "conf": 0.889
+  }
+ ]
+}

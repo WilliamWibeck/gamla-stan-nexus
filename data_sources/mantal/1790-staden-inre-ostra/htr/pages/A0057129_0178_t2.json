@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0178_t2.jpg",
+ "width": 843,
+ "height": 1182,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    1,
+    448,
+    120
+   ],
+   "text": "2 pigor",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    80,
+    614,
+    200
+   ],
+   "text": "Skrädd: ges: wid Opora",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    172,
+    501,
+    258
+   ],
+   "text": "wärkstaden",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    198,
+    643,
+    307
+   ],
+   "text": "Hindr: Silfverberg",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    488,
+    253,
+    643,
+    344
+   ],
+   "text": "1. Sr",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    316,
+    643,
+    448
+   ],
+   "text": "Friseurs änk. Magd",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    406,
+    643,
+    497
+   ],
+   "text": "Labat",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    608,
+    519,
+    709
+   ],
+   "text": "N: 465 til 470.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    692,
+    600,
+    815
+   ],
+   "text": "Mademn Cath:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    780,
+    564,
+    906
+   ],
+   "text": "Lisa Sellbeck",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    863,
+    542,
+    955
+   ],
+   "text": "1 gulduhr",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    920,
+    612,
+    1057
+   ],
+   "text": "enl: Hejen Rp. 514: 37: 4.",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    1002,
+    609,
+    1128
+   ],
+   "text": "2 dubl: fenstl.",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    1085,
+    553,
+    1175
+   ],
+   "text": "34 unk: do",
+   "conf": 0.87
+  }
+ ]
+}

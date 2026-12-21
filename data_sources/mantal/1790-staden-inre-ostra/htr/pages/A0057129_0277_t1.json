@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0277_t1.jpg",
+ "width": 869,
+ "height": 962,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    380,
+    630,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    426,
+    626,
+    526
+   ],
+   "text": "Victualie handl",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    490,
+    606,
+    627
+   ],
+   "text": "B: Joh: Cneiff",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    563,
+    623,
+    663
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    624,
+    606,
+    746
+   ],
+   "text": "Hushål Gunila",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    681,
+    605,
+    777
+   ],
+   "text": "Kartseldt",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    745,
+    615,
+    856
+   ],
+   "text": "Bodgossen Gust:",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    805,
+    613,
+    897
+   ],
+   "text": "Boucht",
+   "conf": 0.908
+  }
+ ]
+}

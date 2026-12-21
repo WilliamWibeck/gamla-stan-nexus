@@ -1,0 +1,187 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  7,
+  13,
+  17,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Skomak. Gesäl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "891."
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 12,
+   "answer": {
+    "head_title": "Sprutlagaren",
+    "head_name": "Joh: Wiberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Joh: Ma",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "S: D: Besökan",
+      "name": "Els Hultman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "besökare",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       3,
+       4
+      ]
+     },
+     {
+      "role": "Lekander",
+      "name": null,
+      "count": 1,
+      "ages": [
+       47
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "Styckjunk: ank:",
+    "head_name": "Ma Ruth",
+    "head_sex": null,
+    "head_age": 65,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Pet: Ekengren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "891"
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 32,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "Cathr Nyberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       3
+      ]
+     }
+    ],
+    "items": [
+     "1413.",
+     "Anno 1414 Stads Besökare"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  13,
+  17,
+  24
+ ]
+}

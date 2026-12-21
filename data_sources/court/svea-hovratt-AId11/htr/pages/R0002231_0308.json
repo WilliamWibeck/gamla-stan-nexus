@@ -1,0 +1,648 @@
+{
+ "image": "R0002231_0308.jpg",
+ "width": 3000,
+ "height": 2385,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    696,
+    81,
+    1024,
+    166
+   ],
+   "text": "Den 7 Aprill.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    127,
+    1332,
+    264
+   ],
+   "text": "Justitiæ Cancellers Ämbetets wägnar",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    242,
+    685,
+    316
+   ],
+   "text": "närwarande.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    309,
+    1339,
+    451
+   ],
+   "text": "S: D: Justerades 1o Resolution uppå Actors,",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    405,
+    1367,
+    544
+   ],
+   "text": "Borgmästaren Fagerströms påstående om",
+   "conf": 1.0
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    518,
+    1323,
+    639
+   ],
+   "text": "qwarstad å Capitainen Ankarströms,",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    613,
+    1306,
+    744
+   ],
+   "text": "Kammar Junkaren Grefwe Horns,",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    716,
+    1322,
+    844
+   ],
+   "text": "Herr Cancellie Nådet och Riddaren von",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    818,
+    1331,
+    938
+   ],
+   "text": "Engeströms och afledne Thure Stenssons",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    913,
+    1334,
+    1039
+   ],
+   "text": "enskilte, så ock Öfwerste Lieutenanten",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1010,
+    1316,
+    1123
+   ],
+   "text": "Liljehorns, Majoren och Riddaren von",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1112,
+    1380,
+    1237
+   ],
+   "text": "Hartmansdorffs, Capitainen Grefwe Rib¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1200,
+    1363,
+    1316
+   ],
+   "text": "bings och Lieutenanten, Baron Ehrensvärds",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1293,
+    1324,
+    1427
+   ],
+   "text": "lösa och fasta egendom, och 2o Bref om",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1389,
+    1346,
+    1518
+   ],
+   "text": "wärkställigheten af denna Resolution",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1490,
+    1321,
+    1609
+   ],
+   "text": "till Öfwer Ståthållare Ämbetet och",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1580,
+    1352,
+    1719
+   ],
+   "text": "Kongl: Maijts wederbörande Befall¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1678,
+    1368,
+    1812
+   ],
+   "text": "nings Hafwande; Hwarefter i anledning",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    1757,
+    1341,
+    1900
+   ],
+   "text": "af Actors, Borgmästaren Fagerströms",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1870,
+    1350,
+    1992
+   ],
+   "text": "anhållan, Assessorerne Ziervogel och Lind¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1977,
+    1311,
+    2063
+   ],
+   "text": "bom anmodades, at i närwaro af",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    2050,
+    444,
+    2115
+   ],
+   "text": "Actor och",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    2062,
+    1329,
+    2183
+   ],
+   "text": "Capitainen Ankarströms Broder, Rytt¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    2165,
+    1334,
+    2254
+   ],
+   "text": "mästaren Ankarström, öpna det Capi¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2080,
+    104,
+    2390,
+    188
+   ],
+   "text": "Den 7 April.",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    143,
+    2736,
+    277
+   ],
+   "text": "tainen Ankarström tillhörige och af Politie¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    237,
+    2703,
+    354
+   ],
+   "text": "Mästaren, Herr Lagmannen och Rid¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2079,
+    321,
+    2553,
+    402
+   ],
+   "text": "til Kongl. HofRätten",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    350,
+    2182,
+    456
+   ],
+   "text": "daren Liljensparre",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    351,
+    2690,
+    466
+   ],
+   "text": "daren Liljensparre inlämnade, järn¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2196,
+    369,
+    2695,
+    466
+   ],
+   "text": "inlämnade, järn¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    418,
+    2708,
+    574
+   ],
+   "text": "beslagne och förseglade skrin, för at ef¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    524,
+    2699,
+    655
+   ],
+   "text": "terse och upteckna hwad däruti wore",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    633,
+    2719,
+    746
+   ],
+   "text": "förwaradt, hwarom Ryttmästaren An¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    721,
+    2699,
+    857
+   ],
+   "text": "Karström, som, efter ärhållen tillfä¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    821,
+    2699,
+    947
+   ],
+   "text": "gelse, sig inställt och nu fick företräde,",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    922,
+    2722,
+    1039
+   ],
+   "text": "underrättades, därpå han åter afträd¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1014,
+    2681,
+    1142
+   ],
+   "text": "de; Och blef förrberörde skrin från Se¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2519,
+    1113,
+    2665,
+    1175
+   ],
+   "text": "insatt",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1119,
+    2680,
+    1254
+   ],
+   "text": "creterarens Contovi utlämnadt och på",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1204,
+    2717,
+    1341
+   ],
+   "text": "et af Kong. HofRättens Sessionsrum,",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1315,
+    2738,
+    1463
+   ],
+   "text": "dit bemälte Assessoren, jämte Actor Borg¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1401,
+    2713,
+    1551
+   ],
+   "text": "mästaren Fagerström sig äfwen begåf¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1743,
+    1482,
+    1862,
+    1557
+   ],
+   "text": "samt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1495,
+    2680,
+    1647
+   ],
+   "text": "wo; Att återkommo efter någon stund,",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1619,
+    2679,
+    1750
+   ],
+   "text": "då Assessorerne anmälte, at de på alt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1713,
+    2698,
+    1838
+   ],
+   "text": "hwad i skrinet funnits liggande, låtit",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1802,
+    2718,
+    1947
+   ],
+   "text": "författa förteckning, hwilken nu up¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1897,
+    2704,
+    2024
+   ],
+   "text": "wistes och skulle läggas till handlin¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    2012,
+    2690,
+    2144
+   ],
+   "text": "garne. Och hade Assessorerne med sine",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    2093,
+    2666,
+    2213
+   ],
+   "text": "Sigill förseglat skrinet, hwilket nu",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    2184,
+    2673,
+    2275
+   ],
+   "text": "åter inhämtades, jämte det nyckelen",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2843,
+    157,
+    2873,
+    236
+   ],
+   "text": "21.",
+   "conf": 0.579
+  }
+ ]
+}

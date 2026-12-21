@@ -1,0 +1,252 @@
+{
+ "image": "R0002231_0360.jpg",
+ "width": 3000,
+ "height": 2489,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1703,
+    114,
+    2622,
+    310
+   ],
+   "text": "ang. Konungamordet",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1600,
+    278,
+    2929,
+    514
+   ],
+   "text": "Kongl. Hof Rättens Protokoll för",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1795,
+    465,
+    2459,
+    623
+   ],
+   "text": "d. 13 April 1792.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1706,
+    117,
+    2623,
+    315
+   ],
+   "text": "ang. Konungamordet",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1589,
+    279,
+    2921,
+    509
+   ],
+   "text": "Kongl. Hof Rättens Protokoll för",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1797,
+    465,
+    2452,
+    636
+   ],
+   "text": "d. 13 April 1792",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2150,
+    647,
+    2271,
+    721
+   ],
+   "text": "sid.",
+   "conf": 0.903
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2047,
+    685,
+    2852,
+    845
+   ],
+   "text": "se fol. 2: tryckes ej innehåller:",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    797,
+    2941,
+    929
+   ],
+   "text": "K. H. Rs beslut om af tryckningen af",
+   "conf": 0.947
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1592,
+    874,
+    2938,
+    998
+   ],
+   "text": "prot. och utslag skulle uppdragas at de",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1592,
+    935,
+    2941,
+    1061
+   ],
+   "text": "natarier, som fört de förra och åt",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    1010,
+    2960,
+    1155
+   ],
+   "text": "Fiscalen Steenman, som författan de",
+   "conf": 0.906
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1586,
+    1101,
+    1950,
+    1214
+   ],
+   "text": "sednare.",
+   "conf": 0.935
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2150,
+    654,
+    2269,
+    721
+   ],
+   "text": "sid",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2041,
+    686,
+    2852,
+    841
+   ],
+   "text": "se fol. 2: tryckes ej innehåller:",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1593,
+    799,
+    2938,
+    929
+   ],
+   "text": "k. H. Rs beslut om att bryckningen af",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1591,
+    872,
+    2945,
+    1003
+   ],
+   "text": "prot. och utslag skulle uppdragas at de",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1592,
+    934,
+    2945,
+    1061
+   ],
+   "text": "natarier, som fört de förra och åt",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1592,
+    1010,
+    2955,
+    1155
+   ],
+   "text": "Fiscalen Steenman, som förfatrar de",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1588,
+    1103,
+    1945,
+    1206
+   ],
+   "text": "sednare.",
+   "conf": 0.973
+  }
+ ]
+}

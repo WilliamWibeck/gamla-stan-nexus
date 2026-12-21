@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0052_t1.jpg",
+ "width": 950,
+ "height": 1151,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    401,
+    693,
+    496
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    427,
+    681,
+    565
+   ],
+   "text": "Kryddkrumme",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    532,
+    679,
+    644
+   ],
+   "text": "Änk. Lotta Cars¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    457,
+    588,
+    621,
+    657
+   ],
+   "text": "berg",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    636,
+    666,
+    738
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    452,
+    691,
+    664,
+    784
+   ],
+   "text": "2 dr L",
+   "conf": 0.657
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    746,
+    677,
+    845
+   ],
+   "text": "2 Brorddr Cath Soph",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    821,
+    573,
+    888
+   ],
+   "text": "Olle",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    866,
+    679,
+    983
+   ],
+   "text": "Bodbetjenten",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    938,
+    676,
+    1017
+   ],
+   "text": "And: Wenroth",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    991,
+    671,
+    1069
+   ],
+   "text": "1 do uhr",
+   "conf": 0.766
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    1045,
+    682,
+    1113
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  }
+ ]
+}

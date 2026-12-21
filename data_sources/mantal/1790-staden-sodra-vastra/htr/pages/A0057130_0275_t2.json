@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0275_t2.jpg",
+ "width": 889,
+ "height": 1076,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    30,
+    605,
+    150
+   ],
+   "text": "Do på do Sv:",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    99,
+    617,
+    185
+   ],
+   "text": "Sandahl",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    217,
+    641,
+    338
+   ],
+   "text": "Soldat hust",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    311,
+    645,
+    393
+   ],
+   "text": "Öman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    372,
+    558,
+    444
+   ],
+   "text": "man i fält.",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    473,
+    634,
+    597
+   ],
+   "text": "Skrädd. Ajnsål",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    576,
+    673,
+    674
+   ],
+   "text": "Jon: Kindbland",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    635,
+    613,
+    723
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    692,
+    521,
+    803
+   ],
+   "text": "sirig N: 631.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    793,
+    666,
+    918
+   ],
+   "text": "Do C: J: Dahlin",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    901,
+    621,
+    1011
+   ],
+   "text": "ses Hallboms änka",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    958,
+    490,
+    1026
+   ],
+   "text": "N. 632.",
+   "conf": 0.871
+  }
+ ]
+}

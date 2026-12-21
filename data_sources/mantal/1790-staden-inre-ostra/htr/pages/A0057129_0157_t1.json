@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0157_t1.jpg",
+ "width": 873,
+ "height": 934,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    161,
+    624,
+    263
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    243,
+    621,
+    363
+   ],
+   "text": "Skrädd: Gehuln",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    338,
+    624,
+    432
+   ],
+   "text": "Er: Holmdahl",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    399,
+    567,
+    496
+   ],
+   "text": "hos Åman N: 408.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    501,
+    659,
+    628
+   ],
+   "text": "D:o Gust: Backman",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    591,
+    614,
+    694
+   ],
+   "text": "hos Zettergren N: 419.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    691,
+    614,
+    812
+   ],
+   "text": "Do Ol: Lindberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    773,
+    614,
+    856
+   ],
+   "text": "1: silf. resa.",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    836,
+    576,
+    932
+   ],
+   "text": "hos Hamar N: 412.",
+   "conf": 0.948
+  }
+ ]
+}

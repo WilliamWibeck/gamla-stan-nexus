@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0006_t1.jpg",
+ "width": 758,
+ "height": 755,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    1,
+    752,
+    54
+   ],
+   "text": "21 decembr börjades denne",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    130,
+    120,
+    435,
+    218
+   ],
+   "text": "Stadens",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    7,
+    172,
+    476,
+    291
+   ],
+   "text": "Solra Del",
+   "conf": 0.759
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    245,
+    375,
+    497,
+    472
+   ],
+   "text": "Transport",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    27,
+    464,
+    531,
+    600
+   ],
+   "text": "Evert: Morphaus",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 2,
+   "bbox": [
+    44,
+    496,
+    517,
+    611
+   ],
+   "text": "Evart: Morphaus",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 2,
+   "bbox": [
+    262,
+    569,
+    472,
+    630
+   ],
+   "text": "N: 1. 1113.",
+   "conf": 0.739
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    261,
+    572,
+    472,
+    631
+   ],
+   "text": "N: 1. 111 3.",
+   "conf": 0.736
+  },
+  {
+   "side": "left",
+   "region": 2,
+   "bbox": [
+    38,
+    612,
+    455,
+    732
+   ],
+   "text": "Skräddelön",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    19,
+    614,
+    450,
+    742
+   ],
+   "text": "Skräddt Jon:",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    146,
+    685,
+    517,
+    742
+   ],
+   "text": "Björnstedt",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 2,
+   "bbox": [
+    141,
+    677,
+    512,
+    753
+   ],
+   "text": "Björnstedt",
+   "conf": 0.932
+  }
+ ]
+}

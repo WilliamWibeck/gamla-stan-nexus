@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0161_t1.jpg",
+ "width": 961,
+ "height": 1193,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    150,
+    628,
+    244
+   ],
+   "text": "Transport",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    177,
+    617,
+    337
+   ],
+   "text": "Klädståndet",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    311,
+    489,
+    452
+   ],
+   "text": "Sr 680.",
+   "conf": 0.722
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    483,
+    657,
+    631
+   ],
+   "text": "Evart: Medeå",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    635,
+    661,
+    770
+   ],
+   "text": "Stadens Bodar",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    773,
+    642,
+    908
+   ],
+   "text": "Klädståndet",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    875,
+    509,
+    971
+   ],
+   "text": "No 5.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    966,
+    643,
+    1109
+   ],
+   "text": "Klädstånden",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    1084,
+    493,
+    1178
+   ],
+   "text": "No 23.",
+   "conf": 0.991
+  }
+ ]
+}

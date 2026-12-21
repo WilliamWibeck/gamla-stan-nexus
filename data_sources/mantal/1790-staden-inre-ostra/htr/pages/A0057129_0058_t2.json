@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0058_t2.jpg",
+ "width": 948,
+ "height": 1259,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    12,
+    686,
+    139
+   ],
+   "text": "Skofl: Pet: Sund¬",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    86,
+    580,
+    182
+   ],
+   "text": "berg",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    138,
+    677,
+    221
+   ],
+   "text": "1: doter",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    196,
+    693,
+    326
+   ],
+   "text": "Gossen Joh: Jansson",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    289,
+    680,
+    391
+   ],
+   "text": "pigan",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    446,
+    681,
+    584
+   ],
+   "text": "Timmerdrängs",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    552,
+    676,
+    647
+   ],
+   "text": "Ank: Mr Sisa",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    622,
+    635,
+    719
+   ],
+   "text": "Elfström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    674,
+    684,
+    786
+   ],
+   "text": "2 Sr 1 do",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    844,
+    690,
+    982
+   ],
+   "text": "Kammarhusaren",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    950,
+    661,
+    1061
+   ],
+   "text": "Wessman",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    1004,
+    670,
+    1087
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    1068,
+    673,
+    1157
+   ],
+   "text": "Hust.",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    1129,
+    560,
+    1240
+   ],
+   "text": "hos Hertig Carl.",
+   "conf": 0.969
+  }
+ ]
+}

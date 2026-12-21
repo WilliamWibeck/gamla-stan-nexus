@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0372_t3.jpg",
+ "width": 1047,
+ "height": 1062,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    121,
+    44,
+    639,
+    164
+   ],
+   "text": "18 Under Stall.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    114,
+    655,
+    224
+   ],
+   "text": "mäst: hos Hertig",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    184,
+    643,
+    279
+   ],
+   "text": "Carl, och Kongl: Lif",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    246,
+    641,
+    342
+   ],
+   "text": "Drab: N. Mal¬",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    300,
+    637,
+    383
+   ],
+   "text": "menfeldt",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    359,
+    615,
+    452
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    404,
+    641,
+    530
+   ],
+   "text": "drängs Joen Hed¬",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    471,
+    639,
+    543
+   ],
+   "text": "Anders",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    515,
+    639,
+    626
+   ],
+   "text": "Spigor — 8",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    691,
+    594,
+    846
+   ],
+   "text": "19 Laqväyen Jan",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    784,
+    576,
+    878
+   ],
+   "text": "Medlund",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    846,
+    652,
+    955
+   ],
+   "text": "ses Madelle Hagman",
+   "conf": 0.942
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0359_t1.jpg",
+ "width": 887,
+ "height": 1085,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    354,
+    626,
+    470
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    106,
+    451,
+    615,
+    599
+   ],
+   "text": "Qvart: Apollo.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    574,
+    511,
+    657
+   ],
+   "text": "N: 918 til 920.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    636,
+    621,
+    750
+   ],
+   "text": "BruksPatron",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    702,
+    624,
+    826
+   ],
+   "text": "och Groshandlr",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    767,
+    621,
+    884
+   ],
+   "text": "Joh: Chr: Pauli",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    838,
+    613,
+    938
+   ],
+   "text": "1: gulduhn",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    893,
+    610,
+    972
+   ],
+   "text": "Frun",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    940,
+    600,
+    1023
+   ],
+   "text": "1. gulduhr",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    984,
+    612,
+    1083
+   ],
+   "text": "750: Sklb Sunde",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    1049,
+    618,
+    1083
+   ],
+   "text": "16",
+   "conf": 0.131
+  }
+ ]
+}

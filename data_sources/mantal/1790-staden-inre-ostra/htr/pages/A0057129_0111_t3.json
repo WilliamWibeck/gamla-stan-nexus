@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0111_t3.jpg",
+ "width": 890,
+ "height": 1261,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    2,
+    665,
+    127
+   ],
+   "text": "Skrädd: Mr Gust¬",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    88,
+    662,
+    188
+   ],
+   "text": "Söderberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    149,
+    640,
+    242
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    222,
+    654,
+    325
+   ],
+   "text": "Gust.",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    277,
+    577,
+    369
+   ],
+   "text": "son",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    317,
+    671,
+    431
+   ],
+   "text": "Swärmodr: Skrädd",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    394,
+    660,
+    481
+   ],
+   "text": "änk. Biberg",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    450,
+    661,
+    585
+   ],
+   "text": "2: Apban Jan:",
+   "conf": 0.708
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    522,
+    663,
+    610
+   ],
+   "text": "Er: Löfqvist",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    579,
+    671,
+    678
+   ],
+   "text": "Jan: Eri Forssberg",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    657,
+    673,
+    733
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

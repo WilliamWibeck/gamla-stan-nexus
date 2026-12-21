@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0393_t2.jpg",
+ "width": 915,
+ "height": 1179,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    2,
+    598,
+    96
+   ],
+   "text": "årl. hyre d: 88: 42: 8.",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    56,
+    598,
+    151
+   ],
+   "text": "1/2 års do 27: 37: 4.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    105,
+    589,
+    200
+   ],
+   "text": "RDr 116: 32.",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    183,
+    599,
+    282
+   ],
+   "text": "14: dubl: fenst.",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    250,
+    529,
+    334
+   ],
+   "text": "2 enkla do",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    303,
+    595,
+    433
+   ],
+   "text": "Guldsmeden Sv:",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    377,
+    582,
+    468
+   ],
+   "text": "Floberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    427,
+    594,
+    523
+   ],
+   "text": "arb: som gesäll",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    473,
+    584,
+    559
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    518,
+    598,
+    659
+   ],
+   "text": "2 Gesäl: Math:",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    596,
+    600,
+    665
+   ],
+   "text": "Engman",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    635,
+    594,
+    721
+   ],
+   "text": "1: Sn uhr.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    670,
+    600,
+    755
+   ],
+   "text": "And: Danarus",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    731,
+    597,
+    851
+   ],
+   "text": "3 Gosar Son Er¬",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    794,
+    600,
+    874
+   ],
+   "text": "Lars Borin",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    851,
+    597,
+    936
+   ],
+   "text": "Sal: Rönberg",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    911,
+    597,
+    1036
+   ],
+   "text": "Hushåln M: S:",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    972,
+    625,
+    1072
+   ],
+   "text": "Påhlman",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    1051,
+    614,
+    1131
+   ],
+   "text": "2 pigort",
+   "conf": 0.936
+  }
+ ]
+}

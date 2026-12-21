@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0253_t2.jpg",
+ "width": 872,
+ "height": 1193,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    29,
+    520,
+    133
+   ],
+   "text": "Skrifwaren",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    68,
+    640,
+    205
+   ],
+   "text": "Secrehmren Bengt",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    170,
+    616,
+    236
+   ],
+   "text": "Liednér",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    212,
+    625,
+    303
+   ],
+   "text": "utan engagoment",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    259,
+    637,
+    369
+   ],
+   "text": "och Lön, och för detta",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    316,
+    640,
+    420
+   ],
+   "text": "Konungens Persiö¬",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    412,
+    380,
+    468
+   ],
+   "text": "naire.",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    389,
+    650,
+    508
+   ],
+   "text": "Frun",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    484,
+    640,
+    587
+   ],
+   "text": "pigan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    623,
+    634,
+    755
+   ],
+   "text": "Skrädd: Ns",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    713,
+    645,
+    808
+   ],
+   "text": "Hamarin",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    771,
+    643,
+    867
+   ],
+   "text": "1: silf. åhr",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    818,
+    643,
+    935
+   ],
+   "text": "Hust:",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    884,
+    638,
+    997
+   ],
+   "text": "1. Sr 2 dr",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    970,
+    632,
+    1117
+   ],
+   "text": "2 Gostar Hindr.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1045,
+    639,
+    1134
+   ],
+   "text": "Telander",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    1109,
+    650,
+    1191
+   ],
+   "text": "Eric Lörander",
+   "conf": 0.861
+  }
+ ]
+}

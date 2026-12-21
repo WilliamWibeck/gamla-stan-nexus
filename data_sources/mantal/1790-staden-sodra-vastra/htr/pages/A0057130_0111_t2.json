@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0111_t2.jpg",
+ "width": 907,
+ "height": 1015,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    6,
+    635,
+    85
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    60,
+    629,
+    143
+   ],
+   "text": "årl. hyra",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    116,
+    555,
+    209
+   ],
+   "text": "Rsr 360.",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    176,
+    653,
+    280
+   ],
+   "text": "31: dubl: fenstl.",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    239,
+    536,
+    335
+   ],
+   "text": "18: mk. do",
+   "conf": 0.769
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    298,
+    567,
+    395
+   ],
+   "text": "2 mindre do",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    354,
+    653,
+    469
+   ],
+   "text": "1: par Vägeshästar",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    421,
+    637,
+    544
+   ],
+   "text": "Madrne Lina Dal¬",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    502,
+    636,
+    584
+   ],
+   "text": "Månsson",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    548,
+    646,
+    648
+   ],
+   "text": "För detta Contr",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    612,
+    623,
+    707
+   ],
+   "text": "B 2n Arfvid",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    668,
+    651,
+    760
+   ],
+   "text": "Arfvidsson",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    721,
+    638,
+    801
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    771,
+    656,
+    873
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    836,
+    640,
+    914
+   ],
+   "text": "Tapeter och sidan",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    890,
+    566,
+    973
+   ],
+   "text": "meubler.",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    935,
+    656,
+    1007
+   ],
+   "text": "/: rum med sidan",
+   "conf": 0.963
+  }
+ ]
+}

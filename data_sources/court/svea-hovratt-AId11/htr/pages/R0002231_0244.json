@@ -1,0 +1,648 @@
+{
+ "image": "R0002231_0244.jpg",
+ "width": 3000,
+ "height": 2409,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    541,
+    103,
+    974,
+    218
+   ],
+   "text": "Den 4. April.",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    214,
+    1318,
+    314
+   ],
+   "text": "minnes, som jag dagel. plägade up¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    263,
+    1322,
+    365
+   ],
+   "text": "sätta. Om kundgjörelse war ingen",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    335,
+    1325,
+    440
+   ],
+   "text": "fråga. Jag wet icke någon sådan",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    395,
+    1329,
+    501
+   ],
+   "text": "Darit påtänkt eller til hvad än¬",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    468,
+    1275,
+    566
+   ],
+   "text": "da. Huru Riksstyrelsen kunde",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    545,
+    1321,
+    657
+   ],
+   "text": "blifwa, i den fatale händelse, at",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    617,
+    1323,
+    723
+   ],
+   "text": "någon olycka skulle träffa Ko¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    697,
+    1278,
+    808
+   ],
+   "text": "nungen sattes i fråga. Jag",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    764,
+    1263,
+    870
+   ],
+   "text": "lämnar huru Complimenten",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    855,
+    1314,
+    962
+   ],
+   "text": "gjordes, som säges hafwa skedt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    922,
+    1265,
+    1047
+   ],
+   "text": "General Pechlin; men man",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1016,
+    1296,
+    1124
+   ],
+   "text": "förestäldte sig at förra Råd¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1099,
+    1231,
+    1210
+   ],
+   "text": "kamaren åter torde up¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1165,
+    1310,
+    1294
+   ],
+   "text": "lifwas. Huru Hennes Majst",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1270,
+    1286,
+    1377
+   ],
+   "text": "Drottningen lämpel. kunde få",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1352,
+    1317,
+    1449
+   ],
+   "text": "tidningen i fall någon olycka",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1432,
+    1317,
+    1537
+   ],
+   "text": "beklagel. skulle träffa Konun¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1524,
+    1287,
+    1625
+   ],
+   "text": "gen, war man lika snart",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1613,
+    1243,
+    1719
+   ],
+   "text": "ifrån, såsom en sak, som",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1685,
+    1240,
+    1799
+   ],
+   "text": "hörde Hennes HofStat til¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1780,
+    1290,
+    1893
+   ],
+   "text": "Alt detta taltes ganska fort,",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1861,
+    1300,
+    1967
+   ],
+   "text": "såsom wänl. sker i samqväm",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1934,
+    1228,
+    2034
+   ],
+   "text": "om socken, hwaruti man",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    2014,
+    1249,
+    2119
+   ],
+   "text": "är oförmögen at någon",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    2096,
+    1258,
+    2193
+   ],
+   "text": "del taga. Discoursen war",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1144,
+    2170,
+    1303,
+    2241
+   ],
+   "text": "kort",
+   "conf": 0.892
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1912,
+    106,
+    2339,
+    236
+   ],
+   "text": "den 4. April.",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    214,
+    2668,
+    323
+   ],
+   "text": "kort under ledsnad och oro öfwer¬",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    293,
+    2641,
+    404
+   ],
+   "text": "anledningen, blandad med hopp",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    366,
+    2659,
+    481
+   ],
+   "text": "at Casus icke måtte existera, hvar¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    443,
+    2656,
+    546
+   ],
+   "text": "om Herr Öfwerste Lieutenanten",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    512,
+    2665,
+    626
+   ],
+   "text": "Lilljehorn gaf mig någon för¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    601,
+    2661,
+    713
+   ],
+   "text": "tröstning, under det wi fölgdes",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    668,
+    2608,
+    799
+   ],
+   "text": "bort, såsom förut är nämndt.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    756,
+    2616,
+    887
+   ],
+   "text": "4o Jag torde kanske något böra",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    873,
+    2636,
+    962
+   ],
+   "text": "nämna om middagsmåltiden hos",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    938,
+    2659,
+    1044
+   ],
+   "text": "Herr General Pechlin. där taltes",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1029,
+    2615,
+    1131
+   ],
+   "text": "blott om indifferente ämnen, och",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1115,
+    2641,
+    1210
+   ],
+   "text": "jag talte icke särskilt med nå¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1194,
+    2644,
+    1285
+   ],
+   "text": "gon, hwaruti Herr Öfwerste",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1264,
+    2637,
+    1365
+   ],
+   "text": "Lieutenanten Lilljehorn visserli¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1354,
+    2621,
+    1452
+   ],
+   "text": "gen irrar sig, lika såsom när",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1416,
+    2580,
+    1529
+   ],
+   "text": "han icke erindrar sig at wi",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1497,
+    2216,
+    1621
+   ],
+   "text": "fölgdes åt bort.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1585,
+    2595,
+    1719
+   ],
+   "text": "5o Jag förnimmer at Herr",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1675,
+    2619,
+    1798
+   ],
+   "text": "Öfverste Lieutenanten Lilljehorn,",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1766,
+    2635,
+    1871
+   ],
+   "text": "då fråga warit om dess första",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1852,
+    2611,
+    1957
+   ],
+   "text": "visité hos mig, welat förmo¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1915,
+    2631,
+    2035
+   ],
+   "text": "da, mig hafwa haft kunskap",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    2015,
+    2601,
+    2134
+   ],
+   "text": "af Baron Bjelke om den afsky¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    2082,
+    2608,
+    2182
+   ],
+   "text": "wärde dessein på Konungens",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2770,
+    178,
+    2821,
+    255
+   ],
+   "text": "25",
+   "conf": 0.457
+  }
+ ]
+}

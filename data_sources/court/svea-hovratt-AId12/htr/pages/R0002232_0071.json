@@ -1,0 +1,816 @@
+{
+ "image": "R0002232_0071.jpg",
+ "width": 3000,
+ "height": 2407,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    552,
+    116,
+    948,
+    177
+   ],
+   "text": "Den 18. April",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    157,
+    1279,
+    286
+   ],
+   "text": "sagt sig hafwa drögt länge",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    238,
+    1320,
+    343
+   ],
+   "text": "och at sådant härrört der¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    313,
+    1318,
+    409
+   ],
+   "text": "af, at han hade blifwit up¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    368,
+    1308,
+    475
+   ],
+   "text": "pehållen med spel, utan at",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    432,
+    1320,
+    523
+   ],
+   "text": "likwäl nämna i hwad säll¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    489,
+    1333,
+    591
+   ],
+   "text": "skap, men olyckan med högst¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    557,
+    1312,
+    664
+   ],
+   "text": "salig Hans Kongl: Majt ha¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    640,
+    1323,
+    714
+   ],
+   "text": "de Secreteraren ej oinnamnt.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    696,
+    1296,
+    792
+   ],
+   "text": "Sluteligen tillade wittnet,",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    758,
+    1293,
+    855
+   ],
+   "text": "at han en gång warit af",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    817,
+    1319,
+    915
+   ],
+   "text": "Secreheraren skickad til Härads",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    891,
+    1317,
+    989
+   ],
+   "text": "Höfdingen Nordell med hand¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    952,
+    1305,
+    1044
+   ],
+   "text": "lingar som skola angått att",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    1011,
+    1284,
+    1109
+   ],
+   "text": "en Rättegång. Afträdde.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    1078,
+    1301,
+    1181
+   ],
+   "text": "Secreteraren von Engeström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1153,
+    1301,
+    1254
+   ],
+   "text": "ärkände, at på sätt wittnet",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1222,
+    1291,
+    1338
+   ],
+   "text": "intygat, Secreteraren wid",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1295,
+    1317,
+    1401
+   ],
+   "text": "sin hemkomst natten emot",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1359,
+    1272,
+    1457
+   ],
+   "text": "Lördagen eller den 17de",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1425,
+    1301,
+    1521
+   ],
+   "text": "nästledne Martii, yttrat",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1485,
+    1290,
+    1601
+   ],
+   "text": "sig för drängen, det Sare¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1550,
+    1289,
+    1651
+   ],
+   "text": "teraren kommit i spel och",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1619,
+    1298,
+    1724
+   ],
+   "text": "deraf blifwit så länge uppe",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1675,
+    1298,
+    1800
+   ],
+   "text": "hållen, hwilket Secreteraren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1745,
+    1298,
+    1848
+   ],
+   "text": "som ej welat för drängen",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1815,
+    1289,
+    1909
+   ],
+   "text": "yppa rätta orsaken til drögd¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1875,
+    1263,
+    1980
+   ],
+   "text": "målet, således updiktat.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1942,
+    998,
+    2031
+   ],
+   "text": "Härpå inkallades",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1998,
+    1302,
+    2096
+   ],
+   "text": "3o Hustru Linstam eller Falk",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    2065,
+    1325,
+    2176
+   ],
+   "text": "som berättade, det hon, hwil¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    2141,
+    1313,
+    2238
+   ],
+   "text": "ken jemte sin man bodde i sam¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1158,
+    2223,
+    1285,
+    2269
+   ],
+   "text": "ma",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1886,
+    123,
+    2363,
+    205
+   ],
+   "text": "Den 18. April",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    180,
+    2606,
+    282
+   ],
+   "text": "ma Hus där Secreteraren",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    249,
+    2603,
+    347
+   ],
+   "text": "von Engeström haft rum",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    318,
+    2612,
+    413
+   ],
+   "text": "ej blifwit warse någon",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    377,
+    2651,
+    482
+   ],
+   "text": "annan utaf de anklagade",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    455,
+    2646,
+    544
+   ],
+   "text": "som för wittnet namngåf¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    510,
+    2611,
+    602
+   ],
+   "text": "wes och af hwilke hon sade sig",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    563,
+    2644,
+    661
+   ],
+   "text": "icke känna de flästa af den",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    639,
+    2650,
+    730
+   ],
+   "text": "besöka Secreteraren, än Härads",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    689,
+    2590,
+    802
+   ],
+   "text": "Höfdingen Nordell, hwilken",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    750,
+    2594,
+    860
+   ],
+   "text": "wittnet någon gång sedt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    836,
+    2640,
+    926
+   ],
+   "text": "ga up til Secreteraren, men om",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    874,
+    2645,
+    976
+   ],
+   "text": "Härads Höfdingen warit där",
+   "conf": 0.935
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    938,
+    2650,
+    1043
+   ],
+   "text": "Fredagen den 16 nästledne Mar¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    995,
+    2618,
+    1095
+   ],
+   "text": "tii, då Högstsalig Hans Kongl:",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1051,
+    2620,
+    1159
+   ],
+   "text": "Majt påföljande natten blef",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1112,
+    2686,
+    1218
+   ],
+   "text": "skjuten, wiste wittnet icke; dock",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1169,
+    2618,
+    1277
+   ],
+   "text": "påminte hon sig, at Nordell",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1233,
+    2640,
+    1344
+   ],
+   "text": "morgonen derefter eller",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1295,
+    2643,
+    1406
+   ],
+   "text": "Lördagen kommit til Secre¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1358,
+    2673,
+    1461
+   ],
+   "text": "teraren straxt efter det witt¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1418,
+    2662,
+    1519
+   ],
+   "text": "net Klockan Sju til Secretera¬",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1472,
+    2660,
+    1579
+   ],
+   "text": "ren inburit Caffé. Wittnet",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    1532,
+    2647,
+    1663
+   ],
+   "text": "hade af sin piga, återkom¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1603,
+    2644,
+    1724
+   ],
+   "text": "min ifrån en Bagarebod",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    1662,
+    2603,
+    1793
+   ],
+   "text": "först fått underrättelse",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    1729,
+    2622,
+    1840
+   ],
+   "text": "angående förrberörde",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    1800,
+    2662,
+    1896
+   ],
+   "text": "olyckshändelse, men hwar¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1863,
+    2598,
+    1976
+   ],
+   "text": "ken hade wittnet nämnt",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1928,
+    2655,
+    2038
+   ],
+   "text": "derom för Secreteraren el¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1993,
+    2641,
+    2102
+   ],
+   "text": "ler han för wittnet. I öf¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    2059,
+    2620,
+    2165
+   ],
+   "text": "rigt ägde wittnet ej kund¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    2134,
+    2628,
+    2250
+   ],
+   "text": "skap när och hwad tid Secre¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2467,
+    2199,
+    2673,
+    2259
+   ],
+   "text": "teraren",
+   "conf": 0.958
+  }
+ ]
+}

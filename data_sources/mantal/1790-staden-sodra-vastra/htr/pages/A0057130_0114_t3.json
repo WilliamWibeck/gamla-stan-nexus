@@ -1,0 +1,60 @@
+{
+ "image": "A0057130_0114_t3.jpg",
+ "width": 896,
+ "height": 1245,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    165,
+    653,
+    256
+   ],
+   "text": "Kammarskrifn",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    212,
+    655,
+    347
+   ],
+   "text": "Gust: Wibjörnsson",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    292,
+    549,
+    372
+   ],
+   "text": "i Kr: Coll:",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    328,
+    646,
+    434
+   ],
+   "text": "1: Sr uhr.",
+   "conf": 0.911
+  }
+ ]
+}

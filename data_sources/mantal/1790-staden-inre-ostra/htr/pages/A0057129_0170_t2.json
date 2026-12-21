@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0170_t2.jpg",
+ "width": 920,
+ "height": 1036,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    3,
+    639,
+    70
+   ],
+   "text": "pigan",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    39,
+    647,
+    148
+   ],
+   "text": "Volontn Hust.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    121,
+    678,
+    214
+   ],
+   "text": "Cath: Östmarck",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    183,
+    656,
+    311
+   ],
+   "text": "håller Krog",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    253,
+    516,
+    356
+   ],
+   "text": "SS 29.",
+   "conf": 0.738
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    418,
+    707,
+    566
+   ],
+   "text": "Besökaren",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    489,
+    192,
+    618
+   ],
+   "text": "667.",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    510,
+    696,
+    631
+   ],
+   "text": "Er: Hultström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    580,
+    601,
+    681
+   ],
+   "text": "i Sjö Pull.",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    623,
+    677,
+    744
+   ],
+   "text": "hust.",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    748,
+    644,
+    905
+   ],
+   "text": "Pigan Ebba",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    839,
+    208,
+    946
+   ],
+   "text": "668",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    844,
+    695,
+    980
+   ],
+   "text": "Boström",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    918,
+    639,
+    1002
+   ],
+   "text": "son",
+   "conf": 0.977
+  }
+ ]
+}

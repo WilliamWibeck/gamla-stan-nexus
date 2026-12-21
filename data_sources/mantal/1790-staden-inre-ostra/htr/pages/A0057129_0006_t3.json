@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0006_t3.jpg",
+ "width": 872,
+ "height": 1256,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    3,
+    632,
+    111
+   ],
+   "text": "2 Kr Gebar Er: Thylin",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    83,
+    611,
+    167
+   ],
+   "text": "And. Wallman",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    133,
+    144,
+    632,
+    268
+   ],
+   "text": "Lypar: Hans Hallström",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    191,
+    625,
+    287
+   ],
+   "text": "S: sittl uti",
+   "conf": 0.717
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    262,
+    620,
+    388
+   ],
+   "text": "dreng: Er: Lundström",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    327,
+    621,
+    426
+   ],
+   "text": "And: Lindblad",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    423,
+    602,
+    545
+   ],
+   "text": "8: pegor",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    525,
+    618,
+    683
+   ],
+   "text": "Ljushåln Änk:",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    610,
+    628,
+    729
+   ],
+   "text": "Jac:a Håsberg",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    128,
+    700,
+    625,
+    813
+   ],
+   "text": "2: arbets hästa.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    765,
+    610,
+    890
+   ],
+   "text": "för rörelsen.",
+   "conf": 0.945
+  }
+ ]
+}

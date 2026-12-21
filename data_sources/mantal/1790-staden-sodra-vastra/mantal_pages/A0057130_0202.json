@@ -1,0 +1,185 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  10,
+  14,
+  19,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "ank.",
+      "name": "Östlander",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "Kryddkräm",
+     "Hus.",
+     "Rßr 91.32.",
+     "2: dubl: hanstl:",
+     "8: mela do",
+     "6: mindre do"
+    ],
+    "rent": "91.32"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Jon Seréen",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       15
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 3,
+      "ages": [
+       5,
+       15
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       15
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 5,
+      "ages": [
+       5,
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 18,
+   "answer": {
+    "head_title": "Gassen",
+    "head_name": "Carl Gustaf",
+    "head_sex": null,
+    "head_age": 65,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Johanna Eklund",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1 Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 22,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Lena Greta Bergholm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "boktryck: gess",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 24,
+   "answer": {
+    "head_title": "jänk.",
+    "head_name": "Cat: Åberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  14,
+  19,
+  23
+ ]
+}

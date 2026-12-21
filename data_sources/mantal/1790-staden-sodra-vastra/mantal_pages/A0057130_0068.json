@@ -1,0 +1,225 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  4,
+  24,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Qvart Deucation"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 23,
+   "answer": {
+    "head_title": "Hof Apothecaren",
+    "head_name": "L: Collin",
+    "head_sex": null,
+    "head_age": 58,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Sara",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "And: Burman",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "And: Floberg",
+      "count": 1,
+      "ages": [
+       20,
+       25
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Pehr Werlander",
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Sv: Levin",
+      "count": 1,
+      "ages": [
+       23,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": [
+       23,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "lärgosse",
+      "name": "Er: Hjelm",
+      "count": 3,
+      "ages": [
+       25,
+       20,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: gd uhr",
+     "Rsdr 33:16.",
+     "36. dubl: fenst",
+     "15: ankt do",
+     "1: rum med sidan",
+     "Mentar."
+    ],
+    "rent": "Rsdr 33:16."
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 25,
+   "answer": {
+    "head_title": "Assessoren och\nSecreter: i Knogs",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 36,
+   "answer": {
+    "head_title": "Coll:",
+    "head_name": "Ol: Kumblin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "ynhr.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23,
+       25
+      ]
+     },
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23,
+       25
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Pet: Hill",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "bom",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "rum",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25,
+       3,
+       4
+      ]
+     },
+     {
+      "role": "menbler",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "rum med sidan",
+     "meubler",
+     "ynpgifne förförl"
+    ],
+    "rent": "år"
+   }
+  }
+ ],
+ "heads": [
+  4,
+  24,
+  26
+ ]
+}

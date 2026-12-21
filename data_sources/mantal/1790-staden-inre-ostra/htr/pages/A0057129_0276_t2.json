@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0276_t2.jpg",
+ "width": 923,
+ "height": 899,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    17,
+    612,
+    76
+   ],
+   "text": "N: 722 til 724.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    75,
+    646,
+    225
+   ],
+   "text": "HofMusicus",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    166,
+    632,
+    290
+   ],
+   "text": "J: G: Iæger¬",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    219,
+    675,
+    320
+   ],
+   "text": "1: silfs uhr",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    290,
+    655,
+    377
+   ],
+   "text": "Hust.",
+   "conf": 0.686
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    338,
+    620,
+    445
+   ],
+   "text": "33 1/3 Rsr lön vid",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    400,
+    547,
+    463
+   ],
+   "text": "Cappnan.",
+   "conf": 0.682
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    419,
+    656,
+    541
+   ],
+   "text": "i Sn 1 dr",
+   "conf": 0.724
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    526,
+    664,
+    605
+   ],
+   "text": "pigan",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    581,
+    626,
+    700
+   ],
+   "text": "arl: Hyra",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    653,
+    643,
+    766
+   ],
+   "text": "Rsr 203: 16.",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    725,
+    667,
+    827
+   ],
+   "text": "13: dubl. femst",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    794,
+    603,
+    880
+   ],
+   "text": "7: enkl do",
+   "conf": 0.834
+  }
+ ]
+}

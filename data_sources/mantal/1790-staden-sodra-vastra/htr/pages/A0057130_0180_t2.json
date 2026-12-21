@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0180_t2.jpg",
+ "width": 918,
+ "height": 1278,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    104,
+    659,
+    263
+   ],
+   "text": "Guldsmeden",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    184,
+    666,
+    305
+   ],
+   "text": "Pet: Ström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    270,
+    640,
+    357
+   ],
+   "text": "1. Sr use",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    325,
+    653,
+    419
+   ],
+   "text": "Hust.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    390,
+    644,
+    477
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    439,
+    651,
+    534
+   ],
+   "text": "2 Sr 4",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    505,
+    657,
+    614
+   ],
+   "text": "2 dr 5",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    588,
+    647,
+    683
+   ],
+   "text": "dottren",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    655,
+    665,
+    800
+   ],
+   "text": "3: Aprsäl: Joh: Pet:",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    730,
+    619,
+    838
+   ],
+   "text": "Gadd",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    789,
+    662,
+    879
+   ],
+   "text": "1. Sn uhr",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    844,
+    669,
+    939
+   ],
+   "text": "And: Sundell",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    911,
+    675,
+    998
+   ],
+   "text": "And: Dunderberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    981,
+    659,
+    1118
+   ],
+   "text": "2 Gossar Carl G:",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1052,
+    664,
+    1126
+   ],
+   "text": "Westman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    1097,
+    679,
+    1203
+   ],
+   "text": "Joh. Er: Wallin",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1182,
+    453,
+    1247
+   ],
+   "text": "Pigan",
+   "conf": 0.782
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    1196,
+    673,
+    1276
+   ],
+   "text": "Ankten Catharina",
+   "conf": 0.894
+  }
+ ]
+}

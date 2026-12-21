@@ -1,0 +1,211 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  17,
+  20,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 16,
+   "answer": {
+    "head_title": "Rådmannen",
+    "head_name": "And: Reimors",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "don Pet Ulr",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "39 dubl femst:",
+     "22: enkter do",
+     "1: rum med sida",
+     "mublen.",
+     "1: Do med Do",
+     "gardiner."
+    ],
+    "rent": "R: 288."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 19,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Lena A: Falck",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "drenge",
+      "name": "Tråg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Gust:",
+    "head_name": "Gust: Björkman",
+    "head_sex": null,
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Sottr: AmLa:",
+      "count": 1,
+      "ages": [
+       5,
+       20
+      ]
+     },
+     {
+      "role": "drengen",
+      "name": "Joh:",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "Hagström",
+    "head_name": "Hagström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "tjenare",
+      "name": null,
+      "count": 20,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "Pet: Dalström",
+    "head_name": "Pet: Dalström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Do Ol: Norling",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Nor",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "Do Ol: Norling",
+     "1: Sr nor"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  17,
+  20,
+  26,
+  30
+ ]
+}

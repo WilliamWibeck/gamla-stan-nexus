@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0013_t2.jpg",
+ "width": 908,
+ "height": 1139,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    29,
+    639,
+    165
+   ],
+   "text": "Ebenisten C: P:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    111,
+    676,
+    212
+   ],
+   "text": "Dalström",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    182,
+    657,
+    285
+   ],
+   "text": "håller Tractum nå¬",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    237,
+    683,
+    351
+   ],
+   "text": "ring enl: Kongl: Resol:",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    317,
+    657,
+    432
+   ],
+   "text": "Bokbind: gess",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    389,
+    683,
+    504
+   ],
+   "text": "Hust. St: Astroni",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    450,
+    669,
+    572
+   ],
+   "text": "man skrift ser Hustru",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    458,
+    530,
+    678,
+    613
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    570,
+    663,
+    680
+   ],
+   "text": "Jungfru Alb:",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    629,
+    664,
+    725
+   ],
+   "text": "Malmberg",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    757,
+    679,
+    896
+   ],
+   "text": "Kammarskrifne",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    858,
+    662,
+    966
+   ],
+   "text": "Änk. Br: H:",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    949,
+    636,
+    1038
+   ],
+   "text": "Rydman",
+   "conf": 0.978
+  }
+ ]
+}

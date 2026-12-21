@@ -1,0 +1,158 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  8,
+  21,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 5,
+   "answer": {
+    "head_title": "i Banquen",
+    "head_name": "Joh.",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "Ad: Jerlin",
+      "name": null,
+      "count": 1,
+      "ages": [
+       36
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 20,
+   "answer": {
+    "head_title": "Afsk: Hofkamma",
+    "head_name": "N: G: Lundberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: gulduhr",
+     "me. Hyrä R: 176: 37: 4.",
+     "2 års do 6: 26: 88",
+     "RDr 183: 16",
+     "25 dubl: fenstl:",
+     "5: mk: do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 23,
+   "answer": {
+    "head_title": "LifDrabanten",
+    "head_name": "C: W: Gripenstierna",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 33,
+   "answer": {
+    "head_title": "Fendrichen utan lön och indelning",
+    "head_name": "Joh: Hindr. Möller",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Joh: Magd",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "magd",
+      "name": "Madall Ma Magd.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gemell",
+      "name": null,
+      "count": 1,
+      "ages": [
+       38,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": "66 2/3 Rd:"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  21,
+  24
+ ]
+}

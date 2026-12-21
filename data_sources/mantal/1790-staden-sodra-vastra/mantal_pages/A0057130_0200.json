@@ -1,0 +1,214 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  11,
+  16,
+  22,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "vid Jäger Corpsin",
+    "head_name": "Joh: Salberg",
+    "head_sex": "m",
+    "head_age": 29,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hust",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Lang",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr",
+     "håller Tobaksbod"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 15,
+   "answer": {
+    "head_title": "HofKnappmak",
+    "head_name": "Abr: Paulen",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Mellössa",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 21,
+   "answer": {
+    "head_title": "Hesses hus.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Msdr 66: 32.",
+     "1 enklan Sr lufter",
+     "2. mindre",
+     "2. mindre O"
+    ],
+    "rent": "årl: Hyra"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 31,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Wernlund",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "dottren",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "Gesel",
+      "name": "Pet: Holmberg",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "Erics",
+      "name": "Winberg",
+      "count": 1,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "Gosur",
+      "name": "Carl Nis",
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "Er",
+      "name": "Ägren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Wolter",
+      "name": "Julius",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Sn uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 33,
+   "answer": {
+    "head_title": "Skrädd. Gess",
+    "head_name": "H: Eklund",
+    "head_sex": null,
+    "head_age": 68,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  16,
+  22,
+  32
+ ]
+}

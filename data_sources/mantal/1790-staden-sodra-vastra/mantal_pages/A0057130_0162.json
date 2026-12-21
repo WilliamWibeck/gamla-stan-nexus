@@ -1,0 +1,165 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  13,
+  17,
+  23,
+  28,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "An: St",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Jan Gust: Pilgren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Hs Bokhåll:",
+     "Sigd uti hos Geyer."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Auscultanten i",
+    "head_name": "Krom: Coll: L: M: Bonnedahl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "usa",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 22,
+   "answer": {
+    "head_title": "Cancellisten",
+    "head_name": "v: Fiscalen hans Ring",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frunt",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Skrädd: gesn",
+    "head_name": "Ol: Lundberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "411."
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 36,
+   "answer": {
+    "head_title": "Myntsmeds",
+    "head_name": "Änkan Magd: Sellberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Mo Lisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Cath: Forss",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "man i Fiäland",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "fäldtschärs Apf"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  13,
+  17,
+  23,
+  28
+ ]
+}

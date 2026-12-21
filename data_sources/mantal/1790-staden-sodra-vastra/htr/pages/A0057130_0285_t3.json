@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0285_t3.jpg",
+ "width": 917,
+ "height": 1058,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    4,
+    660,
+    97
+   ],
+   "text": "N: 661 til 666. a 913.",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    80,
+    699,
+    230
+   ],
+   "text": "Guldsmeds änke",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    164,
+    662,
+    275
+   ],
+   "text": "Gr: Sehl",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    224,
+    653,
+    312
+   ],
+   "text": "1: gd use",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    282,
+    696,
+    404
+   ],
+   "text": "årl: hyra RDr 286.32",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    356,
+    657,
+    474
+   ],
+   "text": "13: dubl: fenst",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    439,
+    600,
+    518
+   ],
+   "text": "6 makta do",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    490,
+    577,
+    586
+   ],
+   "text": "1: mindre do",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    567,
+    665,
+    638
+   ],
+   "text": "pigan",
+   "conf": 0.997
+  }
+ ]
+}

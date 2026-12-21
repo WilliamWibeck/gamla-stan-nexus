@@ -1,0 +1,220 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  16,
+  23,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 15,
+   "answer": {
+    "head_title": "Hyrkutsken",
+    "head_name": "Nyman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       3
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Lundberg",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Hammarlund",
+      "count": 1,
+      "ages": [
+       25,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Peh: Rosengren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Bd Wissberg",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Er: Lundström",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And: Insulunder",
+      "count": 1,
+      "ages": [
+       33,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "vägna",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 22,
+   "answer": {
+    "head_title": "Victualii handl",
+    "head_name": "Er: Walström",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Mtz 28 Myntsmeds",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jon: Broman",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "1: Sn uhr",
+      "count": 1,
+      "ages": [
+       26,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Mr",
+    "head_name": "29 Kutskhust",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "man skrift hos",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 33,
+   "answer": {
+    "head_title": "Ahuldsmeden",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "RG: Sauers",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "hus.",
+     "årl. Hyra Rs: 50.",
+     "12: enkla fenstl:"
+    ],
+    "rent": "50"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  16,
+  23,
+  29
+ ]
+}

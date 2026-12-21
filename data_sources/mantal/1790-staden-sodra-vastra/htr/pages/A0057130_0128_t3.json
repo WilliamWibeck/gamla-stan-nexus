@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0128_t3.jpg",
+ "width": 895,
+ "height": 865,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    0,
+    499,
+    71
+   ],
+   "text": "säng",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    25,
+    643,
+    123
+   ],
+   "text": "do med do stoh¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    99,
+    500,
+    163
+   ],
+   "text": "lar.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    125,
+    637,
+    255
+   ],
+   "text": "Laquaijen Carl",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    184,
+    614,
+    264
+   ],
+   "text": "Nordlöf¬",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    227,
+    637,
+    316
+   ],
+   "text": "1 dr uti",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    256,
+    617,
+    370
+   ],
+   "text": "Rökersk:n Sta",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    335,
+    651,
+    399
+   ],
+   "text": "Malmgren",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    376,
+    609,
+    469
+   ],
+   "text": "Mannan inge",
+   "conf": 0.538
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    408,
+    651,
+    491
+   ],
+   "text": "Upgort",
+   "conf": 0.691
+  }
+ ]
+}

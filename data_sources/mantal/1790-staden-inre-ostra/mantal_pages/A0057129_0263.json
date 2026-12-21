@@ -1,0 +1,145 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  4,
+  14,
+  19,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Uhr",
+     "Fabriquen"
+    ],
+    "rent": "1080"
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 13,
+   "answer": {
+    "head_title": "Cons",
+    "head_name": "Sven Pet: Hörning",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Don: Björc¬ Kedahl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Apsten No An¬ dersson",
+      "count": 1,
+      "ages": [
+       6,
+       26,
+       15,
+       26
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 18,
+   "answer": {
+    "head_title": "Snickare",
+    "head_name": "And: Sedin",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Gs Dolds ank.",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Ma Strömberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 23,
+   "answer": {
+    "head_title": "Fabriqueuren",
+    "head_name": "J: J: Hovings",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Magazins bod.",
+     "Gattstoffer"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 30,
+   "answer": {
+    "head_title": "Isac Dellviks",
+    "head_name": "Isac Dellviks",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "12. dubl: fem tl",
+     "6 enk. do",
+     "3 mandre do"
+    ],
+    "rent": "Rsdr 241:32."
+   }
+  }
+ ],
+ "heads": [
+  4,
+  14,
+  19,
+  24
+ ]
+}

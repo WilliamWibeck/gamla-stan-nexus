@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0240_t1.jpg",
+ "width": 898,
+ "height": 1000,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    373,
+    660,
+    455
+   ],
+   "text": "Transport",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    61,
+    403,
+    680,
+    560
+   ],
+   "text": "SS 889 Hustrengshust.",
+   "conf": 0.723
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    507,
+    652,
+    588
+   ],
+   "text": "An: Sundell",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    562,
+    655,
+    654
+   ],
+   "text": "man skrift hos Fru",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    635,
+    475,
+    710
+   ],
+   "text": "Ziden.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    656,
+    633,
+    740
+   ],
+   "text": "pigan",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    713,
+    641,
+    829
+   ],
+   "text": "håller Spisqv:",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    781,
+    481,
+    848
+   ],
+   "text": "N: 17.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    820,
+    667,
+    929
+   ],
+   "text": "Stjufson, Murare",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    890,
+    676,
+    993
+   ],
+   "text": "Lärln No Öman",
+   "conf": 0.847
+  }
+ ]
+}

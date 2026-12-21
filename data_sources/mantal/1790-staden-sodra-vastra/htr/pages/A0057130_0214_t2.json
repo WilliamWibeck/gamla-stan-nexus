@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0214_t2.jpg",
+ "width": 810,
+ "height": 1031,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    6,
+    612,
+    109
+   ],
+   "text": "Mstr 66: 5: 4.",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    62,
+    649,
+    163
+   ],
+   "text": "14: dubl: senstl",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    139,
+    605,
+    232
+   ],
+   "text": "7: enkla do",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    282,
+    651,
+    411
+   ],
+   "text": "59 Casseuren Joh",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    350,
+    635,
+    442
+   ],
+   "text": "De Rouveray",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    404,
+    628,
+    481
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    462,
+    637,
+    591
+   ],
+   "text": "Hushål: Br: R:",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    529,
+    681,
+    647
+   ],
+   "text": "Hykert",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    663,
+    656,
+    779
+   ],
+   "text": "60 Lagnay hust.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    757,
+    685,
+    851
+   ],
+   "text": "Söderlund",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    819,
+    671,
+    911
+   ],
+   "text": "man skrift på Slot¬",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    872,
+    657,
+    955
+   ],
+   "text": "tet hos Grefve Sten¬",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    938,
+    382,
+    1016
+   ],
+   "text": "bock.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    949,
+    648,
+    1016
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  }
+ ]
+}

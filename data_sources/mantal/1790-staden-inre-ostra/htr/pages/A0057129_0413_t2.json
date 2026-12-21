@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0413_t2.jpg",
+ "width": 874,
+ "height": 1134,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    57,
+    16,
+    806,
+    160
+   ],
+   "text": "79 Enkan Pontin för",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    60,
+    165,
+    865,
+    344
+   ],
+   "text": "20 Bergmarks Strum Ibod",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    62,
+    308,
+    844,
+    454
+   ],
+   "text": "81 Plors hinne Fabriques",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    62,
+    456,
+    775,
+    613
+   ],
+   "text": "22 Kellefors Gjuteri",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    70,
+    563,
+    870,
+    727
+   ],
+   "text": "83 Skeps Clareraren Hagbo",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    546,
+    696,
+    770,
+    816
+   ],
+   "text": "A. Son",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    78,
+    817,
+    736,
+    997
+   ],
+   "text": "84 Bokhandl: Cleve",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    81,
+    951,
+    865,
+    1124
+   ],
+   "text": "25 Winskänker L: Sundval",
+   "conf": 0.921
+  }
+ ]
+}

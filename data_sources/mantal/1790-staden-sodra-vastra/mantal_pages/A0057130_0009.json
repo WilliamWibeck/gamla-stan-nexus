@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  6,
+  9,
+  14,
+  15,
+  18,
+  22,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Bn Commissarie",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Ankeföre",
+      "name": "An: Br.",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Gottsman",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "Regem.s Pastors"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 8,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Sara",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 13,
+   "answer": {
+    "head_title": "Cancellisten",
+    "head_name": "Joh Billmarck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1. gulduse"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 17,
+   "answer": {
+    "head_title": "Magr",
+    "head_name": "Finarus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Peruque",
+      "name": "Mackar",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Apehåls Häst.",
+    "head_name": "Lov: Öhrn",
+    "head_sex": "m",
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9
+      ]
+     }
+    ],
+    "items": [
+     "do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "Friherar",
+    "head_name": "Mynderbetare",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "St: Wägström",
+      "count": 1,
+      "ages": [
+       49
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "beswär ej med man",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 35,
+   "answer": {
+    "head_title": "Öfw: Lieut: och Pram: Adjut: vid Corpsen C: G:",
+    "head_name": "Danckvardt",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldesse",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "C"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  9,
+  14,
+  18,
+  22,
+  28
+ ]
+}

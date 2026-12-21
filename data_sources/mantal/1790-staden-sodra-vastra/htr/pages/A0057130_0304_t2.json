@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0304_t2.jpg",
+ "width": 899,
+ "height": 1285,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    16,
+    651,
+    139
+   ],
+   "text": "Tracteuren Lars",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    104,
+    642,
+    204
+   ],
+   "text": "Hanberg",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    171,
+    643,
+    265
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    226,
+    646,
+    341
+   ],
+   "text": "Hust.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    293,
+    647,
+    375
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    349,
+    598,
+    437
+   ],
+   "text": "son.",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    387,
+    662,
+    503
+   ],
+   "text": "Swågerskan An¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    462,
+    630,
+    562
+   ],
+   "text": "Gr: Dalstedt",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    529,
+    649,
+    636
+   ],
+   "text": "Marqueuren Erl:",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    598,
+    678,
+    696
+   ],
+   "text": "Simson Tolander",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    662,
+    635,
+    765
+   ],
+   "text": "tjenstgosen.",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    728,
+    656,
+    838
+   ],
+   "text": "drengen Jan",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    797,
+    682,
+    890
+   ],
+   "text": "Broman",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    857,
+    659,
+    975
+   ],
+   "text": "5: pigor",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    970,
+    661,
+    1081
+   ],
+   "text": "håller Caffehus",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1055,
+    461,
+    1118
+   ],
+   "text": "och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    1091,
+    634,
+    1191
+   ],
+   "text": "Billard på",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    1174,
+    674,
+    1279
+   ],
+   "text": "Klingenbergs privil",
+   "conf": 0.928
+  }
+ ]
+}

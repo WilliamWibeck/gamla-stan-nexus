@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0251_t1.jpg",
+ "width": 1118,
+ "height": 1396,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    360,
+    634,
+    465
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    455,
+    623,
+    598
+   ],
+   "text": "Jungfru Gr: St:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    555,
+    616,
+    649
+   ],
+   "text": "Forssman",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    630,
+    627,
+    730
+   ],
+   "text": "Marqueuren",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    692,
+    635,
+    791
+   ],
+   "text": "Carl Brunström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    768,
+    615,
+    900
+   ],
+   "text": "4 pigor",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    865,
+    632,
+    980
+   ],
+   "text": "hos Acteuren",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    936,
+    634,
+    1027
+   ],
+   "text": "De Broen, hvars",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    982,
+    634,
+    1095
+   ],
+   "text": "Caffe skjänkerin¬",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    1055,
+    616,
+    1177
+   ],
+   "text": "Billand och",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1127,
+    636,
+    1223
+   ],
+   "text": "Spisqvartares",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1173,
+    636,
+    1307
+   ],
+   "text": "privil: hållas hä¬",
+   "conf": 0.926
+  }
+ ]
+}

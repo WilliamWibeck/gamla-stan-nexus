@@ -1,0 +1,156 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  3,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 18,
+   "answer": {
+    "head_title": "Chros Handl Boll",
+    "head_name": "Hål: wid Sjö Asse",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "g.",
+      "name": "uhr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gr",
+      "name": "uhr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Dr",
+      "name": null,
+      "count": 12,
+      "ages": []
+     },
+     {
+      "role": "senstl",
+      "name": null,
+      "count": 39,
+      "ages": []
+     },
+     {
+      "role": "ankla",
+      "name": null,
+      "count": 15,
+      "ages": []
+     },
+     {
+      "role": "rum",
+      "name": "med sida",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "rum",
+      "name": "med sidan",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "gardinen",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "agrs",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "uhr",
+     "Dr",
+     "senstl",
+     "ankla",
+     "rum med sida",
+     "rum med sidan",
+     "gardinen",
+     "agrs"
+    ],
+    "rent": "12 Dr 397: 10. 8."
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 28,
+   "answer": {
+    "head_title": "Kramhandl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Pet: Wiberg",
+      "count": 1,
+      "ages": [
+       2,
+       25
+      ]
+     },
+     {
+      "role": "dottren",
+      "name": null,
+      "count": 1,
+      "ages": [
+       17
+      ]
+     },
+     {
+      "role": "Bodbetjente",
+      "name": "Mag. Herlin",
+      "count": 1,
+      "ages": [
+       3,
+       96
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1 do 17 ö"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  19
+ ]
+}

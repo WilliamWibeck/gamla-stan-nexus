@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0344_t1.jpg",
+ "width": 926,
+ "height": 1213,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    356,
+    662,
+    458
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    465,
+    657,
+    553
+   ],
+   "text": "Artill: Constapel",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    526,
+    611,
+    613
+   ],
+   "text": "Pet: Östberg",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    580,
+    627,
+    655
+   ],
+   "text": "1: silf. resan",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    630,
+    641,
+    715
+   ],
+   "text": "tijuste",
+   "conf": 0.657
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    679,
+    571,
+    742
+   ],
+   "text": "döden.",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    469,
+    715,
+    650,
+    798
+   ],
+   "text": "pigan",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    789,
+    472,
+    864
+   ],
+   "text": "N: 866.",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    839,
+    651,
+    962
+   ],
+   "text": "Fattigs Änkan",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    915,
+    647,
+    1026
+   ],
+   "text": "Eichorns hus.",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    989,
+    642,
+    1076
+   ],
+   "text": "årl hyra",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    1049,
+    649,
+    1146
+   ],
+   "text": "Rsdr 155: 26: 8.",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    1101,
+    646,
+    1208
+   ],
+   "text": "17: enkl. senstl.",
+   "conf": 0.881
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  2,
+  18,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "munnin",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 17,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "An: St: Grintzvieg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Magr Skager",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Mr Soph",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Stina",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Stina Brehm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Greta",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Ulr: Madin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Lotta Madin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Lotta",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Clason",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: g.s uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 20,
+   "answer": {
+    "head_title": "Fröken",
+    "head_name": "L: C: Celsing",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 23,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Salsvärd",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  18,
+  21
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0084_t1.jpg",
+ "width": 907,
+ "height": 1272,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    366,
+    655,
+    467
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    436,
+    521,
+    526
+   ],
+   "text": "N: 167 til 171.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    513,
+    648,
+    626
+   ],
+   "text": "Bläckstagaren",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    586,
+    629,
+    688
+   ],
+   "text": "J: J: Lange",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    639,
+    640,
+    727
+   ],
+   "text": "1. Sr uti",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    695,
+    650,
+    797
+   ],
+   "text": "Hust.",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    756,
+    641,
+    839
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    817,
+    615,
+    899
+   ],
+   "text": "2 do",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    875,
+    645,
+    980
+   ],
+   "text": "den Jan Dav: sinnes",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    951,
+    495,
+    1026
+   ],
+   "text": "swag:",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    991,
+    628,
+    1087
+   ],
+   "text": "arle Hyra",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    1058,
+    645,
+    1148
+   ],
+   "text": "Rsdr 362: 10: 8.",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    1121,
+    648,
+    1211
+   ],
+   "text": "36: dubl: fenstl:",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    1188,
+    605,
+    1270
+   ],
+   "text": "14. enkla do",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    1235,
+    556,
+    1270
+   ],
+   "text": "90",
+   "conf": 0.716
+  }
+ ]
+}

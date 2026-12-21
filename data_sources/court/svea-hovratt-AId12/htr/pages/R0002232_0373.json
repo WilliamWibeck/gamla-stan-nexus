@@ -1,0 +1,672 @@
+{
+ "image": "R0002232_0373.jpg",
+ "width": 3000,
+ "height": 2399,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    569,
+    197,
+    968,
+    291
+   ],
+   "text": "Den 4 Maji",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    244,
+    1374,
+    358
+   ],
+   "text": "wara rimmelig och således",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    324,
+    1386,
+    450
+   ],
+   "text": "gör det otvifwelaktigt, at Hä¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    402,
+    1421,
+    494
+   ],
+   "text": "rads Höfdingen förut antingen",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    480,
+    1370,
+    597
+   ],
+   "text": "af Herr General Majoren Pechlin,",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    547,
+    1362,
+    677
+   ],
+   "text": "hwars ord, sådane som Härads¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    632,
+    1376,
+    746
+   ],
+   "text": "Höfdingen dem uprepat, icke",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    699,
+    1376,
+    804
+   ],
+   "text": "rimmeligen kunnat wacka den",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    785,
+    1369,
+    871
+   ],
+   "text": "Attention och åstadkomma den",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    856,
+    1336,
+    983
+   ],
+   "text": "åt gjärd, HäradsHöfdingen",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    939,
+    1345,
+    1058
+   ],
+   "text": "låtit förmärka, eller ock",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    1002,
+    1348,
+    1107
+   ],
+   "text": "annorstädes fått dertil",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    1078,
+    1351,
+    1200
+   ],
+   "text": "anledning. längre inpå",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    1141,
+    1384,
+    1265
+   ],
+   "text": "Aftonen har HäradsHöfdin¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    1213,
+    1369,
+    1337
+   ],
+   "text": "gen försedt sig med sällskap",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    1295,
+    1373,
+    1400
+   ],
+   "text": "och begifwit sig på en Kalla¬",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    1355,
+    1364,
+    1460
+   ],
+   "text": "re i Staden, hwarest han",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1429,
+    1365,
+    1545
+   ],
+   "text": "ej allenast förnött half¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1494,
+    1364,
+    1593
+   ],
+   "text": "we natten med Kort¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1581,
+    1380,
+    1687
+   ],
+   "text": "spel, utan ock, efter mid¬",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1654,
+    1382,
+    1755
+   ],
+   "text": "natten, sedan Engeström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1732,
+    1344,
+    1847
+   ],
+   "text": "för honom berättat at",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1794,
+    1382,
+    1922
+   ],
+   "text": "han af Herr GeneralMa¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1868,
+    1338,
+    1973
+   ],
+   "text": "joren Pechlin fått höra",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1921,
+    1401,
+    2053
+   ],
+   "text": "det något den natten skul¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    2025,
+    1353,
+    2146
+   ],
+   "text": "le hända, begifwit sig på",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1168,
+    2087,
+    1364,
+    2162
+   ],
+   "text": "Norr¬",
+   "conf": 0.921
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2799,
+    130,
+    2844,
+    213
+   ],
+   "text": "31.",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1806,
+    214,
+    2194,
+    316
+   ],
+   "text": "Den 4 Maji.",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    267,
+    2613,
+    383
+   ],
+   "text": "Norrmalms Torg samt mot",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    352,
+    2608,
+    457
+   ],
+   "text": "morgonen sökt lemna Herr",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    434,
+    2631,
+    532
+   ],
+   "text": "General Majoren Pechlin under¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1639,
+    501,
+    2633,
+    597
+   ],
+   "text": "rättelse om den timade olyc¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1631,
+    571,
+    2622,
+    662
+   ],
+   "text": "kan med Konungen. Hä¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1650,
+    648,
+    2617,
+    746
+   ],
+   "text": "rads Höfdingen Nordell hade",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1642,
+    718,
+    2617,
+    823
+   ],
+   "text": "således sökt fullgjöra hwad ho¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1608,
+    809,
+    2612,
+    885
+   ],
+   "text": "nom af Herr GeneralMajoren Pechlin",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1609,
+    880,
+    2614,
+    977
+   ],
+   "text": "war anförtrodt, och Secreteraren",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    956,
+    2610,
+    1063
+   ],
+   "text": "von Engeströms berättelse, at han",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1602,
+    1036,
+    2615,
+    1119
+   ],
+   "text": "underrättat Nordell om Herr Ge¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1613,
+    1099,
+    2615,
+    1176
+   ],
+   "text": "neral Majoren Pechlins yttrande,",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    1167,
+    2626,
+    1249
+   ],
+   "text": "at en Revolution wore at befa¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1609,
+    1248,
+    2591,
+    1332
+   ],
+   "text": "ra, styrkes af Nordells förut",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2247,
+    1314,
+    2622,
+    1408
+   ],
+   "text": "Engeström och",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1603,
+    1318,
+    2619,
+    1406
+   ],
+   "text": "hållne samtal med bör Engeström och",
+   "conf": 0.913
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1603,
+    1375,
+    2643,
+    1470
+   ],
+   "text": "Nordells egit förhållande samt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1600,
+    1450,
+    2632,
+    1542
+   ],
+   "text": "det enskilta samtal de bäg¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1605,
+    1518,
+    2635,
+    1618
+   ],
+   "text": "ge hållit. När därtil kom¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1601,
+    1596,
+    2634,
+    1688
+   ],
+   "text": "mer, at Secreteraren von En¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1603,
+    1673,
+    2641,
+    1770
+   ],
+   "text": "geström förut ägt närma¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1607,
+    1738,
+    2632,
+    1853
+   ],
+   "text": "re Kundskap af Öfwerste Lieuten",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1607,
+    1816,
+    2596,
+    1921
+   ],
+   "text": "nant Liljehorn om en före¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1624,
+    1884,
+    2614,
+    1994
+   ],
+   "text": "stående stor olycka, och Hä¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1599,
+    1960,
+    2627,
+    2068
+   ],
+   "text": "sradsHöfdingen Nordell, efter",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1602,
+    2029,
+    2626,
+    2131
+   ],
+   "text": "det med Engeström håldne för",
+   "conf": 0.87
+  }
+ ]
+}

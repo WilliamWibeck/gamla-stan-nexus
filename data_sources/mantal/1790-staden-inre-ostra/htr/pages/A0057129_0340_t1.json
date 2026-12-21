@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0340_t1.jpg",
+ "width": 914,
+ "height": 1199,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    356,
+    648,
+    465
+   ],
+   "text": "w. 848. Transport",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    443,
+    643,
+    560
+   ],
+   "text": "Corp: Skepp äntel",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    518,
+    630,
+    620
+   ],
+   "text": "A: M: Söderberg",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    578,
+    581,
+    676
+   ],
+   "text": "el. Holm¬",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    633,
+    619,
+    722
+   ],
+   "text": "1: gulduse.",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    680,
+    638,
+    767
+   ],
+   "text": "2 pigor 2",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    745,
+    646,
+    856
+   ],
+   "text": "tjenstf. An:o Carl",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    823,
+    629,
+    922
+   ],
+   "text": "1: mun med sidan",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    884,
+    579,
+    955
+   ],
+   "text": "menber.",
+   "conf": 0.677
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    931,
+    451,
+    1018
+   ],
+   "text": "tt",
+   "conf": 0.31
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    1061,
+    645,
+    1197
+   ],
+   "text": "vart: Pollux",
+   "conf": 0.974
+  }
+ ]
+}

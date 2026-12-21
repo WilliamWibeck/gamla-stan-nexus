@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0009_t3.jpg",
+ "width": 947,
+ "height": 886,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    70,
+    683,
+    166
+   ],
+   "text": "Öfw: Lieut: och",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    117,
+    676,
+    212
+   ],
+   "text": "Pram: Adjut: vid",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    177,
+    634,
+    267
+   ],
+   "text": "Corpsen C: G:",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    232,
+    684,
+    329
+   ],
+   "text": "Danckvardt",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    292,
+    678,
+    389
+   ],
+   "text": "1: guldesse",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    321,
+    402,
+    422
+   ],
+   "text": "C",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    366,
+    656,
+    492
+   ],
+   "text": "2ne Ämbets hu¬",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    545,
+    438,
+    680,
+    509
+   ],
+   "text": "tan.",
+   "conf": 0.664
+  }
+ ]
+}

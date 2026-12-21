@@ -1,0 +1,45 @@
+{
+ "version": 2,
+ "n_lines": 3,
+ "model_heads": [
+  1
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 1,
+   "first": 1,
+   "last": 3,
+   "answer": {
+    "head_title": "Hustru",
+    "head_name": "Erling",
+    "head_sex": "f",
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Södra Vict: Wäges",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Ekman",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  1
+ ]
+}

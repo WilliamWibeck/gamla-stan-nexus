@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0378_t3.jpg",
+ "width": 874,
+ "height": 1274,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    40,
+    623,
+    144
+   ],
+   "text": "Stads Sold:",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    106,
+    603,
+    215
+   ],
+   "text": "Gillberg",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    159,
+    631,
+    274
+   ],
+   "text": "Hust:",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    291,
+    629,
+    404
+   ],
+   "text": "Städerskan An¬",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    354,
+    593,
+    452
+   ],
+   "text": "Johansdr",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    475,
+    634,
+    596
+   ],
+   "text": "Timmerdr: änkl",
+   "conf": 0.763
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    570,
+    641,
+    686
+   ],
+   "text": "Magd: Granlund",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    621,
+    583,
+    703
+   ],
+   "text": "1de",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    686,
+    634,
+    775
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    734,
+    627,
+    856
+   ],
+   "text": "håller Spisap:",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    803,
+    513,
+    899
+   ],
+   "text": "No 48.",
+   "conf": 0.974
+  }
+ ]
+}

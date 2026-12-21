@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0069_t1.jpg",
+ "width": 962,
+ "height": 1376,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    360,
+    631,
+    456
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    448,
+    549,
+    509
+   ],
+   "text": "No 38.",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    480,
+    618,
+    583
+   ],
+   "text": "Apothecaren",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    541,
+    602,
+    655
+   ],
+   "text": "Fr. Dav. Görges",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    603,
+    603,
+    692
+   ],
+   "text": "1. silf. uti",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    659,
+    612,
+    734
+   ],
+   "text": "Frun",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    708,
+    615,
+    799
+   ],
+   "text": "1: guldets",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    759,
+    606,
+    827
+   ],
+   "text": "den",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    813,
+    621,
+    904
+   ],
+   "text": "Ar. Hyra",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    881,
+    609,
+    978
+   ],
+   "text": "Rßr 55: 26: 8.",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    939,
+    627,
+    1042
+   ],
+   "text": "20: ank. fem tl.",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    1018,
+    608,
+    1117
+   ],
+   "text": "1: arbets Häst",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    1080,
+    635,
+    1182
+   ],
+   "text": "för rörelsen",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    1131,
+    643,
+    1237
+   ],
+   "text": "och Trägårdssköt¬",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    1211,
+    384,
+    1295
+   ],
+   "text": "salu.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    1247,
+    652,
+    1354
+   ],
+   "text": "2: Canditaler Ph: And:",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1313,
+    591,
+    1374
+   ],
+   "text": "Schneider",
+   "conf": 0.894
+  }
+ ]
+}

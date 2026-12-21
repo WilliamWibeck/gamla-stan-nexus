@@ -1,0 +1,180 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  14,
+  21,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "Fr: Lycka",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       36,
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Fligill",
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Apton Fr: Hedblad",
+      "count": 1,
+      "ages": [
+       27,
+       3,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       30,
+       38,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Not: i Utreda",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "Commiss",
+      "name": "Wollm",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: Sn uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 20,
+   "answer": {
+    "head_title": "Skomakare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath:a",
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Apelman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rßr 138: 16",
+     "42: dub. men",
+     "laga bly fenstln"
+    ],
+    "rent": "årl. hyra"
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 28,
+   "answer": {
+    "head_title": "Listor Smedes",
+    "head_name": "J: G: Metzger",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Den M: G:",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "8 gd uhr",
+     "Krono Pistol"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 30,
+   "answer": {
+    "head_title": "Smeden",
+    "head_name": "Jac: Nänsbom",
+    "head_sex": null,
+    "head_age": 5,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  14,
+  21,
+  29
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0364_t3.jpg",
+ "width": 921,
+ "height": 1054,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    57,
+    653,
+    174
+   ],
+   "text": "Pedellen Andre",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    139,
+    636,
+    214
+   ],
+   "text": "Rydbeck",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    194,
+    610,
+    295
+   ],
+   "text": "vid HofConsist:",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    242,
+    540,
+    341
+   ],
+   "text": "5: R: Län",
+   "conf": 0.729
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    459,
+    265,
+    656,
+    396
+   ],
+   "text": "Hust.",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    413,
+    653,
+    536
+   ],
+   "text": "Strumpwäf:",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    500,
+    617,
+    610
+   ],
+   "text": "gesäl: Änkan",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    548,
+    634,
+    640
+   ],
+   "text": "Ano Ek¬",
+   "conf": 0.942
+  }
+ ]
+}

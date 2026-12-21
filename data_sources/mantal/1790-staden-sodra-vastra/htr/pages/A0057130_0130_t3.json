@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0130_t3.jpg",
+ "width": 900,
+ "height": 967,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1,
+    623,
+    59
+   ],
+   "text": "Wn Tonix",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    36,
+    644,
+    101
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    63,
+    636,
+    183
+   ],
+   "text": "Laquagen Joh:",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    134,
+    628,
+    226
+   ],
+   "text": "Jungblad",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    437,
+    194,
+    645,
+    307
+   ],
+   "text": "2 pigor",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    259,
+    660,
+    376
+   ],
+   "text": "2 rum med sedan",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    351,
+    572,
+    427
+   ],
+   "text": "Meubler.",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    397,
+    653,
+    495
+   ],
+   "text": "1: par hästar som",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    460,
+    641,
+    560
+   ],
+   "text": "nyttjar till och",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    504,
+    654,
+    576
+   ],
+   "text": "emellan Landt¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    563,
+    523,
+    636
+   ],
+   "text": "gården.",
+   "conf": 0.951
+  }
+ ]
+}

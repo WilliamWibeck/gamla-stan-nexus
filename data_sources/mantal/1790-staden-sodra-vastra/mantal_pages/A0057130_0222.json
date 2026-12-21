@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  3,
+  6,
+  13,
+  17,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Gustmak: gess",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Dor:",
+      "count": 1,
+      "ages": [
+       68
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Walter",
+      "count": 1,
+      "ages": [
+       66
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 12,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "And: Wistmarck",
+    "head_sex": null,
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Joh: Södergren",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Zettergren",
+      "count": 1,
+      "ages": [
+       533
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Holm",
+      "count": 1,
+      "ages": [
+       530
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "HofCapellisten",
+    "head_name": "J: M: Kjellberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       32,
+       6,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "2 do 1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "Hof Skrädd",
+    "head_name": "Augustin Halgren",
+    "head_sex": "m",
+    "head_age": 69,
+    "widow": false,
+    "people": [
+     {
+      "role": "longren",
+      "name": null,
+      "count": 1,
+      "ages": [
+       50,
+       1,
+       30
+      ]
+     },
+     {
+      "role": "hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       59,
+       30,
+       4
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "60"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 30,
+   "answer": {
+    "head_title": "Madsen",
+    "head_name": "Madsen",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Rdr 133: 16",
+     "20: dubl: femst.",
+     "11: ankla do"
+    ],
+    "rent": "årl: hyra"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  13,
+  17,
+  25
+ ]
+}

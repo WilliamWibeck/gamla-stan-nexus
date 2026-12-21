@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0329_t1.jpg",
+ "width": 849,
+ "height": 816,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    414,
+    613,
+    483
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    459,
+    495,
+    515
+   ],
+   "text": "N: 730 til 734.",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    473,
+    604,
+    572
+   ],
+   "text": "Regements",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    525,
+    622,
+    647
+   ],
+   "text": "Fäldtschärshust.",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    593,
+    604,
+    690
+   ],
+   "text": "Schleiss",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    657,
+    592,
+    745
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    715,
+    590,
+    814
+   ],
+   "text": "man i finland",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    762,
+    567,
+    814
+   ],
+   "text": "son",
+   "conf": 0.922
+  }
+ ]
+}

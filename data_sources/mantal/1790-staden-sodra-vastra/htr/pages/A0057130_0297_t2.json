@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0297_t2.jpg",
+ "width": 917,
+ "height": 918,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    25,
+    657,
+    147
+   ],
+   "text": "Brännmast.",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    49,
+    17,
+    145,
+    189
+   ],
+   "text": "R",
+   "conf": 0.745
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    98,
+    696,
+    201
+   ],
+   "text": "ank: Bergstedt v",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    179,
+    557,
+    262
+   ],
+   "text": "varit för",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    251,
+    531,
+    346
+   ],
+   "text": "N: 648 & 649.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    48,
+    302,
+    662,
+    452
+   ],
+   "text": "112 82 Hof Uhrmäk.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    391,
+    701,
+    519
+   ],
+   "text": "Känken Lindgren",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    473,
+    644,
+    561
+   ],
+   "text": "1 gd uhr.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    546,
+    651,
+    636
+   ],
+   "text": "årl: hyra",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    599,
+    553,
+    696
+   ],
+   "text": "R: 50.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    666,
+    679,
+    775
+   ],
+   "text": "13: dubl: fenstl",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    733,
+    632,
+    838
+   ],
+   "text": "6: enkla do",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    800,
+    691,
+    877
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  }
+ ]
+}

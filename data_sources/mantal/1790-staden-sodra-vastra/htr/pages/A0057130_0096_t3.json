@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0096_t3.jpg",
+ "width": 822,
+ "height": 1048,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    63,
+    690,
+    164
+   ],
+   "text": "Controlleuren",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    122,
+    688,
+    226
+   ],
+   "text": "wid Postwärket",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    184,
+    695,
+    300
+   ],
+   "text": "Mag: Hagman",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    245,
+    679,
+    352
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    378,
+    679,
+    510
+   ],
+   "text": "Bco drengen",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    462,
+    680,
+    581
+   ],
+   "text": "H: Wretberg",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    519,
+    644,
+    605
+   ],
+   "text": "1 Sr uti",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    570,
+    689,
+    662
+   ],
+   "text": "Hust:",
+   "conf": 0.788
+  }
+ ]
+}

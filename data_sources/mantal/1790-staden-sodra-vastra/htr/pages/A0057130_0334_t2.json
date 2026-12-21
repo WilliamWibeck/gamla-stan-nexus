@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0334_t2.jpg",
+ "width": 883,
+ "height": 1131,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    38,
+    636,
+    144
+   ],
+   "text": "BruksPatron",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    113,
+    626,
+    222
+   ],
+   "text": "af Peterssens",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    179,
+    634,
+    304
+   ],
+   "text": "Stallbyggnad.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    262,
+    613,
+    386
+   ],
+   "text": "Hyran uptagas",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    332,
+    614,
+    432
+   ],
+   "text": "qvart: Auroia",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    383,
+    627,
+    474
+   ],
+   "text": "N: 135: denne del.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    454,
+    635,
+    535
+   ],
+   "text": "under hwilken",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    501,
+    635,
+    591
+   ],
+   "text": "Numer denne bygg¬",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    563,
+    625,
+    637
+   ],
+   "text": "nad altid förut",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    615,
+    632,
+    701
+   ],
+   "text": "ehuru i annat",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    668,
+    639,
+    758
+   ],
+   "text": "qvarter belägen,",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    725,
+    638,
+    802
+   ],
+   "text": "blifwit uptagen.",
+   "conf": 0.973
+  }
+ ]
+}

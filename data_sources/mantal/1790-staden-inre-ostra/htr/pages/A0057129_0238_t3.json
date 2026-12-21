@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0238_t3.jpg",
+ "width": 948,
+ "height": 1032,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    64,
+    689,
+    187
+   ],
+   "text": "Guldsmedsgesel:",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    148,
+    688,
+    263
+   ],
+   "text": "Andre Gabr. Wiggsten",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    165,
+    219,
+    247
+   ],
+   "text": "218.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    201,
+    687,
+    328
+   ],
+   "text": "Jungfrus Joh. Lov:",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    287,
+    678,
+    384
+   ],
+   "text": "Berggren",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    359,
+    684,
+    443
+   ],
+   "text": "hos Gravaren Pihlberg N: 665.",
+   "conf": 0.935
+  }
+ ]
+}

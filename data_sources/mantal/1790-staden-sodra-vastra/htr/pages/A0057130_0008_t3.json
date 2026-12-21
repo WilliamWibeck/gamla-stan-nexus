@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0008_t3.jpg",
+ "width": 1005,
+ "height": 710,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1,
+    569,
+    59
+   ],
+   "text": "Menban.",
+   "conf": 0.682
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    6,
+    727,
+    166
+   ],
+   "text": "4. Gobar H: C: Klint v",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    100,
+    736,
+    183
+   ],
+   "text": "En Lagerholm",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    151,
+    656,
+    229
+   ],
+   "text": "1 silf. usa.",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    178,
+    731,
+    272
+   ],
+   "text": "Pet: Kruger",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    243,
+    721,
+    333
+   ],
+   "text": "Ol: Brodin",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    295,
+    681,
+    401
+   ],
+   "text": "2 pigo,",
+   "conf": 0.719
+  }
+ ]
+}

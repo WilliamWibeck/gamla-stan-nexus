@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0048_t3.jpg",
+ "width": 948,
+ "height": 1290,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    10,
+    680,
+    120
+   ],
+   "text": "Groshandl: och",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    76,
+    657,
+    154
+   ],
+   "text": "Ledamöten i",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    134,
+    682,
+    202
+   ],
+   "text": "Riksgälds Directn",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    176,
+    679,
+    258
+   ],
+   "text": "och Directeuren vid",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    233,
+    676,
+    326
+   ],
+   "text": "nym Discont Cont:",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    283,
+    664,
+    374
+   ],
+   "text": "J: H: Scharp",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    328,
+    661,
+    405
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    378,
+    665,
+    452
+   ],
+   "text": "Frun",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    425,
+    646,
+    507
+   ],
+   "text": "1 gulduse",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    474,
+    465,
+    660,
+    531
+   ],
+   "text": "2 Sr",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    504,
+    683,
+    603
+   ],
+   "text": "i Comp. med Engström",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    471,
+    573,
+    678,
+    677
+   ],
+   "text": "4 pigort",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    624,
+    664,
+    727
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    699,
+    609,
+    766
+   ],
+   "text": "menblir.",
+   "conf": 0.87
+  }
+ ]
+}

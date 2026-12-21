@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0197_t2.jpg",
+ "width": 956,
+ "height": 1320,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    19,
+    640,
+    165
+   ],
+   "text": "Skräddz Gehnl",
+   "conf": 0.748
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    122,
+    637,
+    214
+   ],
+   "text": "And: Fröberg",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    178,
+    634,
+    296
+   ],
+   "text": "hos Fagerström N. 535.",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    293,
+    639,
+    417
+   ],
+   "text": "Skrädd: Mr Joh",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    367,
+    638,
+    476
+   ],
+   "text": "Pet: Holm",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    436,
+    635,
+    514
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    485,
+    640,
+    578
+   ],
+   "text": "modren St: Holm",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    548,
+    638,
+    653
+   ],
+   "text": "timmergess änka",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    698,
+    644,
+    823
+   ],
+   "text": "Skrädd: Apsal",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    803,
+    641,
+    921
+   ],
+   "text": "Joh: Belin",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    890,
+    616,
+    995
+   ],
+   "text": "ses Wifors N: 536.",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    1033,
+    646,
+    1217
+   ],
+   "text": "Do And: Hallberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    1187,
+    621,
+    1299
+   ],
+   "text": "hos Söderqvist.",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1254,
+    544,
+    1309
+   ],
+   "text": "N: 537.",
+   "conf": 0.952
+  }
+ ]
+}

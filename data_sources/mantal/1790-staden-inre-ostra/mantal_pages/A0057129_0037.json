@@ -1,0 +1,129 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  2,
+  8,
+  13,
+  16
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Förgyllare",
+    "head_name": "Änck",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Lov: Ulr. Löfqvist",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 12,
+   "answer": {
+    "head_title": "Ma",
+    "head_name": "Kocks Änkan",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Gr",
+      "name": "Nyman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Pigan",
+      "name": "Gre",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Johansdr",
+      "name": "",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 14,
+   "answer": {
+    "head_title": "HofCasseuren",
+    "head_name": "Pehr Den. Pihler",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 23,
+   "answer": {
+    "head_title": "Kramhandl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 6,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       78
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       47
+      ]
+     }
+    ],
+    "items": [
+     "Rdr 96: 10: 8.",
+     "17: dub. fem st."
+    ],
+    "rent": "årl: Hyra"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  13,
+  16
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "image": "R0002232_0012.jpg",
+ "width": 3000,
+ "height": 2439,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    627,
+    121,
+    1019,
+    236
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    180,
+    1380,
+    319
+   ],
+   "text": "samhet tilfoga, serdeles som",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    274,
+    1388,
+    393
+   ],
+   "text": "nödige säkerhets mått ofelbart",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    358,
+    1378,
+    465
+   ],
+   "text": "blifva widtagne, så at ej nå¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    429,
+    1377,
+    545
+   ],
+   "text": "got wore i berörde afseende",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    496,
+    1372,
+    613
+   ],
+   "text": "at befara. I händelse Kongl.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    581,
+    1395,
+    696
+   ],
+   "text": "HofRätten af desse anledningar",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    654,
+    1384,
+    778
+   ],
+   "text": "skulle tillåta Doctoren enskildte",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    750,
+    1360,
+    862
+   ],
+   "text": "samtal med Ankarström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    817,
+    1395,
+    940
+   ],
+   "text": "anhöll Doctoren at i morgon",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    895,
+    1351,
+    1031
+   ],
+   "text": "eftermiddag då Ankarström",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    967,
+    1395,
+    1110
+   ],
+   "text": "förklarat sig nögd emottaga",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1080,
+    1344,
+    1208
+   ],
+   "text": "hans besök, få af en sådan",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1172,
+    1398,
+    1317
+   ],
+   "text": "frihet sig betjena, för at be¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1248,
+    1337,
+    1387
+   ],
+   "text": "reda Ankarströms sinne til",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1333,
+    1402,
+    1479
+   ],
+   "text": "Christeligit talamod och stånd¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1428,
+    1390,
+    1566
+   ],
+   "text": "agtighet wid den honom före¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1510,
+    1414,
+    1652
+   ],
+   "text": "stående bestraffning. Afträdde.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    1614,
+    1363,
+    1749
+   ],
+   "text": "Kong. HofRätten tog detta",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1728,
+    1405,
+    1835
+   ],
+   "text": "ämne i öfwerwägande, hwar¬",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1784,
+    1413,
+    1916
+   ],
+   "text": "wid Assessoren Lindbom förklarade,",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1879,
+    1359,
+    2006
+   ],
+   "text": "det Assessoren, i anseende til",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1977,
+    1375,
+    2084
+   ],
+   "text": "Ankarströms grymma och hårda",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    2052,
+    1351,
+    2135
+   ],
+   "text": "sinne, hwilket nu mera",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1989,
+    114,
+    2423,
+    226
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    190,
+    2706,
+    304
+   ],
+   "text": "nogsamt wore kändt, funno för",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    278,
+    2733,
+    375
+   ],
+   "text": "sin del betänkeligt tillåta An¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    350,
+    2661,
+    449
+   ],
+   "text": "karström at med Doctor Petrejus",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    423,
+    2721,
+    524
+   ],
+   "text": "wara ensam i arresten, hvar¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    481,
+    2735,
+    598
+   ],
+   "text": "igenom han kunde få tilfälle",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    562,
+    2734,
+    673
+   ],
+   "text": "at antingen å sig sjelf eller",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    637,
+    2699,
+    762
+   ],
+   "text": "emot Doctor Petrejus, såsom",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    749,
+    2667,
+    857
+   ],
+   "text": "en ålderstigen man begä",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    819,
+    2667,
+    931
+   ],
+   "text": "något wåld; Men Kongl.",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    897,
+    2662,
+    1027
+   ],
+   "text": "HofRättens öfrige Herrar",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    965,
+    2725,
+    1099
+   ],
+   "text": "Ledamöter samt Hans Excel¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1056,
+    2705,
+    1179
+   ],
+   "text": "lence Herr Grefwen och Riks¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1134,
+    2680,
+    1259
+   ],
+   "text": "Drothet stadnade i thet be¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1206,
+    2709,
+    1340
+   ],
+   "text": "slut, at Kyrkoherden Doctor",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1295,
+    2718,
+    1413
+   ],
+   "text": "Petrejus tillåtes, at i morgon",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1382,
+    2705,
+    1529
+   ],
+   "text": "eftermiddag och sedermera",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1465,
+    2726,
+    1594
+   ],
+   "text": "under dödsberedelsen, i fängel¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1560,
+    2684,
+    1686
+   ],
+   "text": "se rummet, förutan vaktens",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1636,
+    2698,
+    1761
+   ],
+   "text": "närwaro, besöka Ankarström;",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1727,
+    2695,
+    1863
+   ],
+   "text": "hwarwid dock nödige an¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1801,
+    2653,
+    1930
+   ],
+   "text": "stalter skulle widtagas at",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1895,
+    2648,
+    2024
+   ],
+   "text": "Ankarström hwarken kunde",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1979,
+    2701,
+    2117
+   ],
+   "text": "tilfoga sig sjelf eller Läraren",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    2069,
+    2701,
+    2176
+   ],
+   "text": "någon skada; Derom befäl¬",
+   "conf": 0.98
+  }
+ ]
+}

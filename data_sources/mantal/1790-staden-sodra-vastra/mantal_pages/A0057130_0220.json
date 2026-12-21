@@ -1,0 +1,139 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  3,
+  11,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Registratoren",
+    "head_name": "i Com: Coll: And Alleman",
+    "head_sex": null,
+    "head_age": 69,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Heijduks Änkt",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Sara Benk",
+      "count": 1,
+      "ages": [
+       63
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Gusta Lena",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 19,
+   "answer": {
+    "head_title": "Cantorn",
+    "head_name": "Gust:",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lars Fr. Norstedt",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: do uhr",
+     "3 dr kr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 26,
+   "answer": {
+    "head_title": "Boktryckare",
+    "head_name": "Apsål: Lars Rosenholm",
+    "head_sex": null,
+    "head_age": 89,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       5
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "do usa"
+    ],
+    "rent": "530."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  20
+ ]
+}

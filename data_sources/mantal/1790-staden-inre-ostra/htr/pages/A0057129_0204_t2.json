@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0204_t2.jpg",
+ "width": 943,
+ "height": 987,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    15,
+    715,
+    132
+   ],
+   "text": "Wacktmasthänk:",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    89,
+    709,
+    209
+   ],
+   "text": "Dillpras",
+   "conf": 0.745
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    166,
+    681,
+    275
+   ],
+   "text": "Landt Trägårds",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    228,
+    707,
+    326
+   ],
+   "text": "nästl: änkln",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    307,
+    710,
+    411
+   ],
+   "text": "St: Sefvendahl",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    424,
+    700,
+    558
+   ],
+   "text": "Kammarskrifn",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    126,
+    521,
+    663,
+    627
+   ],
+   "text": "830 i Sjö Fullii",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    580,
+    681,
+    690
+   ],
+   "text": "Joh: A: Åberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    647,
+    672,
+    752
+   ],
+   "text": "1: guld uhr.",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    755,
+    688,
+    868
+   ],
+   "text": "Do i do Carl",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    857,
+    217,
+    965
+   ],
+   "text": "831.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    856,
+    670,
+    971
+   ],
+   "text": "Wilh: Widing",
+   "conf": 0.988
+  }
+ ]
+}

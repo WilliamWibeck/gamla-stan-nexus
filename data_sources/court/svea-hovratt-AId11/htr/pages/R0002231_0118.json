@@ -1,0 +1,540 @@
+{
+ "image": "R0002231_0118.jpg",
+ "width": 3000,
+ "height": 2416,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    628,
+    89,
+    1052,
+    176
+   ],
+   "text": "Den 24 Martii.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    183,
+    1394,
+    283
+   ],
+   "text": "den 16 i denne månad, men Ankarström",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    270,
+    1367,
+    403
+   ],
+   "text": "hade därunder af Hartins Bodbetjent",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    366,
+    1365,
+    498
+   ],
+   "text": "emot nedsättande af en Riksgäldshe¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    472,
+    1370,
+    599
+   ],
+   "text": "del på 10 Rd som nu jämte en därwid",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    577,
+    1374,
+    712
+   ],
+   "text": "fästad Nota upwistes, tagit till Köpsen",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    685,
+    1347,
+    816
+   ],
+   "text": "masque för 32 Skillingar, och hyrt 2ne",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    788,
+    1344,
+    927
+   ],
+   "text": "swarta Dominor, hwardera för lika",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    892,
+    1361,
+    1027
+   ],
+   "text": "summa eller 32 Sklr, hwilka Domi¬",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    993,
+    1367,
+    1125
+   ],
+   "text": "nor Hartin ej ännu återfådt. Förkla¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1110,
+    1351,
+    1235
+   ],
+   "text": "randes på tillfrågan Hartin, at han",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1229,
+    1344,
+    1363
+   ],
+   "text": "ej kunde upgifwa utseendet af den",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1335,
+    1219,
+    1461
+   ],
+   "text": "till Ankarström sålde masquen.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1447,
+    1408,
+    1562
+   ],
+   "text": "3o Wahlgren, hwilken på tillfrågan för¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1535,
+    1415,
+    1654
+   ],
+   "text": "mälte, at han, som förestår försälgnin¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1638,
+    1354,
+    1775
+   ],
+   "text": "gen uti Sockerbruksboden wid stora",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1748,
+    1341,
+    1875
+   ],
+   "text": "Badstufwugatan å södra Mallmen,",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1850,
+    1393,
+    1973
+   ],
+   "text": "äfwen hade till afsalu därstädes filar",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1956,
+    1424,
+    2078
+   ],
+   "text": "af åtskillige sorter utaf Wällings Bruks",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    2033,
+    1359,
+    2179
+   ],
+   "text": "tillwärkning. Tillspord, om han sållt af",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    2150,
+    1337,
+    2250
+   ],
+   "text": "de samma till Ankarström, swarade",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2750,
+    77,
+    2805,
+    154
+   ],
+   "text": "C",
+   "conf": 0.587
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1981,
+    94,
+    2409,
+    180
+   ],
+   "text": "Den 24 Martii.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1611,
+    179,
+    2673,
+    303
+   ],
+   "text": "Wahlgren sig icke sådant kunna veta,",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1608,
+    271,
+    2666,
+    390
+   ],
+   "text": "emedan han icke kände Ankarström,",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1609,
+    373,
+    2641,
+    491
+   ],
+   "text": "men skulle Wahlgren få se honom,",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1609,
+    470,
+    2687,
+    599
+   ],
+   "text": "förmodade han därom kunna med¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    559,
+    2702,
+    693
+   ],
+   "text": "dela närmare uplysning. Förmälan¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1609,
+    665,
+    2684,
+    789
+   ],
+   "text": "des Wahlgren widare, at han i bör¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1609,
+    768,
+    2707,
+    902
+   ],
+   "text": "jan af förleden wecka föryttrat åt¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1612,
+    868,
+    2668,
+    1017
+   ],
+   "text": "skillige filar, men at Torsdagen och",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1612,
+    971,
+    2724,
+    1101
+   ],
+   "text": "Fredagen ganska obetydelig handel där¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    1085,
+    2673,
+    1219
+   ],
+   "text": "af skett, äfwen som han upgaf, det",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1606,
+    1193,
+    2685,
+    1328
+   ],
+   "text": "han på längre tid ej haft trekantige",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1610,
+    1285,
+    2742,
+    1414
+   ],
+   "text": "filar till salu, så ock at priset på smär¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1609,
+    1391,
+    2702,
+    1516
+   ],
+   "text": "re filar, woro ifrån 2 ßr, 6 rst: till 4 och",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1606,
+    1500,
+    2680,
+    1620
+   ],
+   "text": "8 ßr, alt efter deras olika beskaffenhet.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1607,
+    1599,
+    2706,
+    1708
+   ],
+   "text": "Enär de hos Ankarström funne och här",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    1683,
+    2733,
+    1804
+   ],
+   "text": "förwarade trenne filar för Wahlgren",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1609,
+    1780,
+    2661,
+    1887
+   ],
+   "text": "härefter upwistes, sade han sig utaf",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1608,
+    1867,
+    2709,
+    1988
+   ],
+   "text": "stämpeln finna, at allenast den min",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    1951,
+    2687,
+    2075
+   ],
+   "text": "sta ibland dem wore utaf Wällinge",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    2046,
+    2668,
+    2161
+   ],
+   "text": "Bruks tillwärkning, och således Kunde",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1615,
+    2133,
+    2693,
+    2237
+   ],
+   "text": "hafwa blifwit hos honom såld; Men till",
+   "conf": 0.998
+  }
+ ]
+}

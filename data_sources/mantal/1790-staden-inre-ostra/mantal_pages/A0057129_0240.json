@@ -1,0 +1,241 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  5,
+  10,
+  14,
+  18,
+  22,
+  28,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Skrädd: Gesäl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Abr: Dahl",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. utan"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 9,
+   "answer": {
+    "head_title": "Sos",
+    "head_name": "Walström",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23,
+       4
+      ]
+     },
+     {
+      "role": "Pol:",
+      "name": "Gevaldigern",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Joh:",
+      "name": "Blomberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. utan"
+    ],
+    "rent": "N: 651."
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "652 till 653"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": "Victualiehandl.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "dubl: fenstl",
+     "13: mbl. do"
+    ],
+    "rent": "Rs: 141. 3."
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Skrädd ank",
+    "head_name": "Hedv: Catharina Lundgren",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Apsäl: Gust:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "Lundgren",
+    "head_name": "Lundgren",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ulf",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": "Lotta",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lars",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Nordvall",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 31,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Änk.",
+    "head_sex": "f",
+    "head_age": 52,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Br. Lisa Ludberg",
+      "count": 1,
+      "ages": [
+       52,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 32,
+   "answer": {
+    "head_title": null,
+    "head_name": "Lars Kock",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  10,
+  13,
+  18,
+  22,
+  28,
+  32
+ ]
+}

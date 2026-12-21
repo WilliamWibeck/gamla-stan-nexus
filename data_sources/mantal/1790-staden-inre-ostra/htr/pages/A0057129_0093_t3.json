@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0093_t3.jpg",
+ "width": 899,
+ "height": 988,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    27,
+    644,
+    133
+   ],
+   "text": "Figuranten dott",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    79,
+    640,
+    207
+   ],
+   "text": "Carl Meysander",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    155,
+    636,
+    268
+   ],
+   "text": "Häst:",
+   "conf": 0.743
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    229,
+    637,
+    304
+   ],
+   "text": "son",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    290,
+    605,
+    370
+   ],
+   "text": "pigan",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    413,
+    634,
+    556
+   ],
+   "text": "Madsell Johanna",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    520,
+    638,
+    619
+   ],
+   "text": "Christiernin",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    576,
+    632,
+    672
+   ],
+   "text": "refueren barn.",
+   "conf": 0.737
+  }
+ ]
+}

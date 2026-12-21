@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0268_t1.jpg",
+ "width": 894,
+ "height": 879,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    378,
+    668,
+    468
+   ],
+   "text": "Transport",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    73,
+    457,
+    669,
+    600
+   ],
+   "text": "3. 460 Meuble hennes",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    536,
+    668,
+    648
+   ],
+   "text": "Palms hus.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    618,
+    679,
+    716
+   ],
+   "text": "16: dubl som",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    694,
+    609,
+    783
+   ],
+   "text": "14 enklado",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    755,
+    652,
+    868
+   ],
+   "text": "årl: Hyra R: 450.",
+   "conf": 0.845
+  }
+ ]
+}

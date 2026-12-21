@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0022_t1.jpg",
+ "width": 956,
+ "height": 1235,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    368,
+    633,
+    480
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    430,
+    602,
+    549
+   ],
+   "text": "Skomakaren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    520,
+    564,
+    620
+   ],
+   "text": "Noach Både",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    592,
+    620,
+    692
+   ],
+   "text": "1. silfs: 173 r",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    654,
+    649,
+    755
+   ],
+   "text": "gust.",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    725,
+    615,
+    805
+   ],
+   "text": "som",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    769,
+    618,
+    899
+   ],
+   "text": "3 Gesäl: Ms Fors¬",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    841,
+    559,
+    921
+   ],
+   "text": "pelius",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    887,
+    623,
+    979
+   ],
+   "text": "Nils Hofsman",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    949,
+    618,
+    1056
+   ],
+   "text": "Lars Jonsselius",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    1014,
+    611,
+    1148
+   ],
+   "text": "2: Gossen Lars",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1074,
+    664,
+    1176
+   ],
+   "text": "Sandström.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    1142,
+    631,
+    1233
+   ],
+   "text": "Jan Jansson",
+   "conf": 0.999
+  }
+ ]
+}

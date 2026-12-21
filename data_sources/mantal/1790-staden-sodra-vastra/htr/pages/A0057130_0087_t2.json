@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0087_t2.jpg",
+ "width": 903,
+ "height": 1171,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    20,
+    660,
+    127
+   ],
+   "text": "Assessoren Johan",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    86,
+    662,
+    176
+   ],
+   "text": "Ludv: von Ehrenheim",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    147,
+    597,
+    234
+   ],
+   "text": "i Hof Rätten.",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    184,
+    646,
+    274
+   ],
+   "text": "1: gd uti",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    306,
+    660,
+    423
+   ],
+   "text": "Stämpelmäst.",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    385,
+    653,
+    494
+   ],
+   "text": "Ankefrun Ulr.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    441,
+    598,
+    524
+   ],
+   "text": "Woxell",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    485,
+    643,
+    561
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    537,
+    636,
+    629
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    598,
+    561,
+    659
+   ],
+   "text": "menbar.",
+   "conf": 0.745
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    628,
+    640,
+    752
+   ],
+   "text": "Hjulphust: Elis:",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    695,
+    646,
+    790
+   ],
+   "text": "Högström",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    814,
+    661,
+    929
+   ],
+   "text": "Corpvandie Skepp",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    905,
+    652,
+    992
+   ],
+   "text": "Carl Hallberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    958,
+    639,
+    1032
+   ],
+   "text": "1 do uhr",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    1007,
+    646,
+    1102
+   ],
+   "text": "Hust.",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1062,
+    650,
+    1153
+   ],
+   "text": "1: Sr 2 do",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    1120,
+    651,
+    1160
+   ],
+   "text": "Martij",
+   "conf": 0.444
+  }
+ ]
+}

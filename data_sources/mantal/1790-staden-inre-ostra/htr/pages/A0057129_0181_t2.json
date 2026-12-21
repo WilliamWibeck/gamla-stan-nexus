@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0181_t2.jpg",
+ "width": 883,
+ "height": 1249,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    0,
+    654,
+    116
+   ],
+   "text": "håller Tractenn närig",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    156,
+    646,
+    289
+   ],
+   "text": "Soldat Hust.n",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    253,
+    652,
+    377
+   ],
+   "text": "An: St: Widman",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    308,
+    650,
+    408
+   ],
+   "text": "2 Sr 1 dr",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    479,
+    646,
+    633
+   ],
+   "text": "Skofle Carl P:",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    584,
+    633,
+    672
+   ],
+   "text": "Westergren",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    633,
+    652,
+    731
+   ],
+   "text": "1: silf. resol",
+   "conf": 0.734
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    679,
+    649,
+    791
+   ],
+   "text": "Hust.",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    744,
+    656,
+    836
+   ],
+   "text": "1: Sn 2 do",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    786,
+    675,
+    936
+   ],
+   "text": "Swärmode: Skofl:",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    885,
+    669,
+    998
+   ],
+   "text": "ank. H: Holmsten",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    954,
+    665,
+    1086
+   ],
+   "text": "2: Göbar Gust.",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1020,
+    663,
+    1107
+   ],
+   "text": "Hagberg",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1083,
+    624,
+    1182
+   ],
+   "text": "Ol: Öberg",
+   "conf": 0.972
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  7,
+  17,
+  22,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Laquay",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "Br: Svahn",
+    "head_name": "Br: Svahn",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "hos Capit: Stålhamma",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 16,
+   "answer": {
+    "head_title": "Ekomak",
+    "head_name": "Carl Åman",
+    "head_sex": "m",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Guste",
+      "count": 1,
+      "ages": [
+       26,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Gustaf",
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "No Boström",
+      "count": 1,
+      "ages": [
+       85
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Pet: Norman",
+      "count": 1,
+      "ages": [
+       26,
+       25
+      ]
+     },
+     {
+      "role": "gossar",
+      "name": "Pet: Forssberg",
+      "count": 2,
+      "ages": [
+       20,
+       4,
+       25,
+       26,
+       14
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. up.",
+     "1: Metall up"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 21,
+   "answer": {
+    "head_title": "Adam Månström",
+    "head_name": "Adam Månström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "sökare",
+      "name": "Hjelphustl Bu",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "E: Broonie",
+      "count": 1,
+      "ages": [
+       40
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "Skomakare",
+    "head_name": "Ol: Hallberg",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [
+     "Manufacturit"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 35,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ulr Hörberg",
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Gra Joberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  17,
+  22,
+  28
+ ]
+}

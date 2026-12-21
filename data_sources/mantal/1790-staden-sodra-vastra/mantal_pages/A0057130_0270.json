@@ -1,0 +1,174 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  5,
+  14,
+  17,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "bruksBod",
+     "N: 829 et 840",
+     "No 91",
+     "2. a 913"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 13,
+   "answer": {
+    "head_title": "Secreteraren",
+    "head_name": "Fr. Ulr: Bergmans",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "nekta",
+      "name": null,
+      "count": 11,
+      "ages": []
+     },
+     {
+      "role": "Vacktmäst",
+      "name": "Lena Broberg",
+      "count": 40,
+      "ages": []
+     },
+     {
+      "role": "Handelsbetn",
+      "name": null,
+      "count": 70,
+      "ages": []
+     }
+    ],
+    "items": [
+     "22 dubl: fenstl:",
+     "11: nekta do",
+     "40 Vacktmäst: an¬",
+     "70 Handelsbetn"
+    ],
+    "rent": "R: 475."
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 16,
+   "answer": {
+    "head_title": null,
+    "head_name": "Pehr Stenhoff",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 24,
+   "answer": {
+    "head_title": "Madmn An: St:",
+    "head_name": "Lindberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Tapet Fabriqn",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Christopherssons",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Bod.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Sockerbruks Id¬",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Madmn An: St:",
+     "Lindberg",
+     "vid Comisten Thentro",
+     "pigan",
+     "Tapet Fabriqn",
+     "Christopherssons",
+     "Bod.",
+     "Sockerbruks Id¬"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 29,
+   "answer": {
+    "head_title": "Förren",
+    "head_name": "Dybecks",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Bod.",
+     "Mult.",
+     "Fabrs bod."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  5,
+  14,
+  17,
+  25
+ ]
+}

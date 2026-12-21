@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0127_t2.jpg",
+ "width": 910,
+ "height": 1128,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    4,
+    658,
+    175
+   ],
+   "text": "Kram Handl:",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    105,
+    645,
+    227
+   ],
+   "text": "Gust: Brasch",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    165,
+    631,
+    249
+   ],
+   "text": "1 g uhr",
+   "conf": 0.723
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    218,
+    668,
+    326
+   ],
+   "text": "Bodgossen Carl",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    279,
+    681,
+    361
+   ],
+   "text": "A: Lindblad",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    348,
+    572,
+    443
+   ],
+   "text": "N: 265 et 266.",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    420,
+    679,
+    550
+   ],
+   "text": "Skrädd. Ambete",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    509,
+    517,
+    584
+   ],
+   "text": "Hus",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    526,
+    765,
+    645
+   ],
+   "text": "Årlig Hyra RD. 127. 37.",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    603,
+    656,
+    713
+   ],
+   "text": "16: dubl. fenstl:",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    671,
+    580,
+    754
+   ],
+   "text": "1. enkel do",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    836,
+    660,
+    964
+   ],
+   "text": "Bisittaren vid",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    916,
+    654,
+    1021
+   ],
+   "text": "krogare Ämb",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    975,
+    646,
+    1109
+   ],
+   "text": "Gabr: Eklund",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    1033,
+    581,
+    1113
+   ],
+   "text": "4 dr",
+   "conf": 0.715
+  }
+ ]
+}

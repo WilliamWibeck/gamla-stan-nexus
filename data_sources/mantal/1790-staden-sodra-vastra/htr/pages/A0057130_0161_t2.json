@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0161_t2.jpg",
+ "width": 900,
+ "height": 893,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    96,
+    660,
+    188
+   ],
+   "text": "Skomakare Gesäl:",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    153,
+    617,
+    248
+   ],
+   "text": "hos Zander No 402 1/2 L:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    211,
+    648,
+    314
+   ],
+   "text": "Österberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    268,
+    622,
+    361
+   ],
+   "text": "1: do uhr",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    328,
+    648,
+    437
+   ],
+   "text": "lynstl",
+   "conf": 0.804
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    452,
+    391,
+    636,
+    474
+   ],
+   "text": "son",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    457,
+    632,
+    537
+   ],
+   "text": "pigan",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    123,
+    540,
+    639,
+    690
+   ],
+   "text": "42 Skredd: Apehåll:",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    642,
+    623,
+    750
+   ],
+   "text": "C: G: Bergström",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    717,
+    578,
+    821
+   ],
+   "text": "för Vernström N: 402.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    822,
+    565,
+    891
+   ],
+   "text": "N: 403 til 410.",
+   "conf": 0.918
+  }
+ ]
+}

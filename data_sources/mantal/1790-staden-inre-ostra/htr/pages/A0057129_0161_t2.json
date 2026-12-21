@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0161_t2.jpg",
+ "width": 961,
+ "height": 1372,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    1,
+    665,
+    145
+   ],
+   "text": "Klädståndet",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    118,
+    491,
+    215
+   ],
+   "text": "No 17.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    238,
+    656,
+    399
+   ],
+   "text": "Fabriqueuren",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    344,
+    634,
+    451
+   ],
+   "text": "J: M: Obbarii",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    414,
+    650,
+    540
+   ],
+   "text": "Minuts Bod.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    565,
+    644,
+    679
+   ],
+   "text": "N: 425 til 429.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    618,
+    679,
+    780
+   ],
+   "text": "Kopparslagare",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    725,
+    671,
+    835
+   ],
+   "text": "Ank. Ao Cath:",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    796,
+    667,
+    905
+   ],
+   "text": "Möllers hus",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    882,
+    662,
+    1019
+   ],
+   "text": "årl: Hyra Rp: 116: 32",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    970,
+    656,
+    1075
+   ],
+   "text": "17: unkl: fenst.",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    1044,
+    589,
+    1154
+   ],
+   "text": "7: mindre do",
+   "conf": 0.975
+  }
+ ]
+}

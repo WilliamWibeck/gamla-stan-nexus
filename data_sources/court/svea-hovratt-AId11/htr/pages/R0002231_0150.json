@@ -1,0 +1,192 @@
+{
+ "image": "R0002231_0150.jpg",
+ "width": 3000,
+ "height": 2491,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    648,
+    69,
+    1067,
+    169
+   ],
+   "text": "Den 24 Martii",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    164,
+    1364,
+    274
+   ],
+   "text": "ma med Ed bestyrka; så wille",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    236,
+    1350,
+    335
+   ],
+   "text": "Actor hafwa sig förbehållit, at der¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    575,
+    293,
+    844,
+    350
+   ],
+   "text": "utförslan af",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    619,
+    303,
+    1335,
+    417
+   ],
+   "text": "Baron Bjelkes döda",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    315,
+    606,
+    411
+   ],
+   "text": "efter om",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    373,
+    1358,
+    479
+   ],
+   "text": "kropps begrafning gjöra det på",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    440,
+    1313,
+    535
+   ],
+   "text": "stående, hwartill han kunde",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    507,
+    1053,
+    619
+   ],
+   "text": "finna sig befogad.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    566,
+    1378,
+    686
+   ],
+   "text": "Kongl. HofRätten åtskiljdes.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    687,
+    646,
+    1212,
+    737
+   ],
+   "text": "Jona Sylvander",
+   "conf": 0.911
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1716,
+    148,
+    2596,
+    345
+   ],
+   "text": "ang. Konungamordet",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1537,
+    331,
+    2898,
+    521
+   ],
+   "text": "Kongl HofRättens Protokoll för",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1796,
+    476,
+    2551,
+    611
+   ],
+   "text": "den 26 Mars 1792.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1638,
+    2315,
+    1927,
+    2408
+   ],
+   "text": "Inh 20 uppb",
+   "conf": 0.742
+  }
+ ]
+}

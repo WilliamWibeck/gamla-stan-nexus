@@ -1,0 +1,444 @@
+{
+ "image": "R0002231_0151.jpg",
+ "width": 3000,
+ "height": 2467,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1897,
+    138,
+    2580,
+    265
+   ],
+   "text": "1792. den 26te Martii.",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1692,
+    267,
+    2681,
+    395
+   ],
+   "text": "Närwarande: Hans Excellence Herr",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1689,
+    364,
+    2648,
+    460
+   ],
+   "text": "Riks Drothet, Présidenten, Accademiæ",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1677,
+    430,
+    2685,
+    520
+   ],
+   "text": "Cancelleren samt Riddaren och Com¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1676,
+    492,
+    2659,
+    586
+   ],
+   "text": "mendeuren af Kong. Majsts orden",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1671,
+    550,
+    2636,
+    648
+   ],
+   "text": "Högwälborne Grefwe Carl Axel",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1684,
+    604,
+    2125,
+    696
+   ],
+   "text": "Wachtmeister.",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1664,
+    649,
+    2661,
+    799
+   ],
+   "text": "Herr Vice Presidenten Adam Freden¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1676,
+    738,
+    1940,
+    817
+   ],
+   "text": "stierna.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1676,
+    753,
+    2656,
+    905
+   ],
+   "text": "Herrar HofRättsRåd och Assessorer:",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1968,
+    858,
+    2908,
+    962
+   ],
+   "text": "Baron Fredric Cronstedt. Ridvaren af",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1985,
+    933,
+    2369,
+    1023
+   ],
+   "text": "Nils Zellen.",
+   "conf": 0.867
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1977,
+    936,
+    2913,
+    1036
+   ],
+   "text": "Nils Zelleng. Majts Nordström Orden",
+   "conf": 0.876
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1983,
+    1002,
+    2446,
+    1085
+   ],
+   "text": "Carl Johan Norell.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1982,
+    1048,
+    2635,
+    1157
+   ],
+   "text": "Isac Johan Hellmansson.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1984,
+    1123,
+    2681,
+    1211
+   ],
+   "text": "Johan Ludvig von Ehrenheim",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1980,
+    1185,
+    2635,
+    1280
+   ],
+   "text": "Magnus Petter Rosbeck.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1969,
+    1241,
+    2390,
+    1334
+   ],
+   "text": "Carl Estenberg.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1978,
+    1304,
+    2565,
+    1400
+   ],
+   "text": "Johan Carl Stillman.",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1980,
+    1371,
+    2388,
+    1458
+   ],
+   "text": "Carl Ziervogel.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1979,
+    1393,
+    2600,
+    1519
+   ],
+   "text": "Johan Wilhelm Herlin.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1655,
+    1458,
+    2615,
+    1582
+   ],
+   "text": "Herr Lagman Jöran Schröderheim.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1971,
+    1543,
+    2524,
+    1620
+   ],
+   "text": "Carl Petter Sebenius.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1971,
+    1587,
+    2590,
+    1692
+   ],
+   "text": "Eric Magnus Lönnrot.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1964,
+    1665,
+    2572,
+    1763
+   ],
+   "text": "Carl Gustaf Gråsteén.",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1950,
+    1728,
+    2611,
+    1818
+   ],
+   "text": "Johan Adam Widman.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1955,
+    1797,
+    2580,
+    1892
+   ],
+   "text": "Carl Gustaf Lindbom.",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1944,
+    1860,
+    2366,
+    1965
+   ],
+   "text": "Eric Levin.",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1678,
+    1908,
+    2618,
+    2028
+   ],
+   "text": "S: D: Secreteraren Lindenbaum",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1653,
+    2003,
+    2644,
+    2092
+   ],
+   "text": "anmälte, at Politie Mästaren Herr",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1655,
+    2067,
+    2651,
+    2144
+   ],
+   "text": "Lagmannen och Riddaren Lilljen¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1671,
+    2124,
+    2413,
+    2144
+   ],
+   "text": "Den 25 Julij Bekom en Skulle till stadzens till sin stadz",
+   "conf": 0.401
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2700,
+    96,
+    2939,
+    175
+   ],
+   "text": "genomsadt",
+   "conf": 0.922
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2747,
+    154,
+    2896,
+    238
+   ],
+   "text": "Ernz",
+   "conf": 0.837
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2723,
+    159,
+    2894,
+    236
+   ],
+   "text": "Erns",
+   "conf": 0.769
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1523,
+    2229,
+    1598,
+    2300
+   ],
+   "text": "utsäre",
+   "conf": 0.64
+  }
+ ]
+}

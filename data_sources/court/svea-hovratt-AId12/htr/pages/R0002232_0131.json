@@ -1,0 +1,948 @@
+{
+ "image": "R0002232_0131.jpg",
+ "width": 3000,
+ "height": 2428,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    512,
+    50,
+    885,
+    108
+   ],
+   "text": "den 20. April",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    51,
+    1360,
+    159
+   ],
+   "text": "Rådmannen, hade Enhörning återkom¬",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    119,
+    1375,
+    213
+   ],
+   "text": "mit och utan at ingå uti rummet til",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    177,
+    1366,
+    287
+   ],
+   "text": "Thure Stensson och Rådmannen Alegren",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    233,
+    1329,
+    351
+   ],
+   "text": "allenast ögnat dörren och frågat",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    299,
+    1346,
+    431
+   ],
+   "text": "huru det blefwo, om Rådmannen",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    347,
+    1389,
+    473
+   ],
+   "text": "ärnade sig hvilka på Masqueraden, dertil der¬",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    640,
+    356,
+    1386,
+    449
+   ],
+   "text": "på Masqueraden, dertil der¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    387,
+    617,
+    474
+   ],
+   "text": "ärnade sig",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    407,
+    1402,
+    519
+   ],
+   "text": "ne lämnat det hwaraf at han wilja",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    464,
+    1395,
+    580
+   ],
+   "text": "det gjöra, så snart hans främman¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    519,
+    1399,
+    644
+   ],
+   "text": "de wärf bortrittgit; derpå Enhörning",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    549,
+    667,
+    598
+   ],
+   "text": "woro borta",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    581,
+    1381,
+    712
+   ],
+   "text": "tjett sin integ, men efter det Thure",
+   "conf": 0.771
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    735,
+    583,
+    1385,
+    684
+   ],
+   "text": "men efter det Thure",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    599,
+    967,
+    668
+   ],
+   "text": "tagit aftjed gått Innaf denfrån",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    656,
+    1338,
+    785
+   ],
+   "text": "Hensson derpå begifwit sig bort",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    702,
+    1369,
+    828
+   ],
+   "text": "för tredje gången klåckan omkring",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    785,
+    1351,
+    914
+   ],
+   "text": "10. infunnit sig hos Rådmannen.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    819,
+    1348,
+    975
+   ],
+   "text": "som, efter det han blifwit warse,",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    897,
+    1339,
+    1026
+   ],
+   "text": "at Thure Stensson på bordet glömt",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    969,
+    1335,
+    1087
+   ],
+   "text": "3dje Tomen af Histoire de Clevland, den",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1050,
+    1375,
+    1156
+   ],
+   "text": "han begärt låna och blifwit fram¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1107,
+    1358,
+    1246
+   ],
+   "text": "lagd, tagit boken hos sig och följt En¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    1173,
+    1374,
+    1295
+   ],
+   "text": "hörning ut, för at gå på Masqueraden",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    1245,
+    1372,
+    1393
+   ],
+   "text": "hwarföre och Rådmannen, wid ut¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1319,
+    1410,
+    1459
+   ],
+   "text": "gången hemifrån, tagit hos sig Masque,",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    1393,
+    1384,
+    1498
+   ],
+   "text": "men under wägen hade Rådman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1464,
+    1376,
+    1572
+   ],
+   "text": "nen upstigit til Thure Stensson, den",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    1526,
+    1356,
+    1624
+   ],
+   "text": "Rådmannen funnit liggande på",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    1588,
+    1385,
+    1699
+   ],
+   "text": "sängen med Lifstycke, byxor och strum¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1642,
+    1392,
+    1769
+   ],
+   "text": "gor på sig, då Rådmannen tillstält",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1704,
+    1366,
+    1825
+   ],
+   "text": "onom den medtagne boken, och",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    591,
+    1711,
+    874,
+    1772
+   ],
+   "text": "nyßnämnde",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    1782,
+    1385,
+    1902
+   ],
+   "text": "hade Thure Stensson, på ärhållen un¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1847,
+    1311,
+    1966
+   ],
+   "text": "derrättelse, at Rådmannen och",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1908,
+    1370,
+    2031
+   ],
+   "text": "Enhörning ärnade gjöra sällskap",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1970,
+    1371,
+    2102
+   ],
+   "text": "på Masqueraden, sig utlåtit, som",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    2028,
+    1403,
+    2137
+   ],
+   "text": "orden fallit: hwad skolen I där hwar¬",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    2080,
+    1353,
+    2209
+   ],
+   "text": "efter Thure Hensson med Ljus lyst ut",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1253,
+    2086,
+    1356,
+    2138
+   ],
+   "text": "fölgt",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    2157,
+    1397,
+    2266
+   ],
+   "text": "Alegren ut i förstufwan, där Enhörning",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    2235,
+    1388,
+    2332
+   ],
+   "text": "som imedlertid warit hemma i något",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1952,
+    44,
+    2335,
+    102
+   ],
+   "text": "den 20. April.",
+   "conf": 0.903
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    45,
+    2742,
+    162
+   ],
+   "text": "ärende, äfven kommit Rådmannen",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    109,
+    2739,
+    214
+   ],
+   "text": "til mötes, och de begifwit sig åt Norr¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    164,
+    2755,
+    283
+   ],
+   "text": "Malmstorg, widare öfwer Norrbro",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    227,
+    2752,
+    342
+   ],
+   "text": "mynttorget och up till Stora Kyrko¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    291,
+    2755,
+    405
+   ],
+   "text": "Brunken, där Rådmannen hos Hatt¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    357,
+    2756,
+    488
+   ],
+   "text": "stofferaren Svanholm ärnat skaffa",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    427,
+    2753,
+    555
+   ],
+   "text": "sig Domino; men, enär Rådman¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    476,
+    2760,
+    604
+   ],
+   "text": "nen märkt, at luckorne til han",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    537,
+    2825,
+    682
+   ],
+   "text": "holms bod redan warit stängde, hade",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    602,
+    2726,
+    735
+   ],
+   "text": "utan at gjöra något försökat",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    662,
+    2726,
+    803
+   ],
+   "text": "få Domino, Rådmannen, jämte",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    735,
+    2754,
+    864
+   ],
+   "text": "Enhörning, genast begifwit sig öfwer",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    789,
+    2746,
+    948
+   ],
+   "text": "Borggården, Lejonbacken och Slags",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    868,
+    2687,
+    1009
+   ],
+   "text": "tarhus Bron tillbaka åt Nore",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    934,
+    2741,
+    1055
+   ],
+   "text": "Malmstorg, då Enhörning propeni",
+   "conf": 0.908
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    987,
+    2749,
+    1117
+   ],
+   "text": "ret Rådmannen at gå in antin¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1056,
+    2753,
+    1199
+   ],
+   "text": "gen på Opera skällaren eller hos",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1107,
+    2750,
+    1253
+   ],
+   "text": "Tracteuren Hanberg i Develska Huset,",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1179,
+    2759,
+    1330
+   ],
+   "text": "för at äta aftonmåltid, hwilket",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1234,
+    2740,
+    1374
+   ],
+   "text": "likwäl Rådmannen wägrat, och",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1314,
+    2763,
+    1442
+   ],
+   "text": "derpå Kln emot ellofwa skilgt sig wid",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1362,
+    2768,
+    1524
+   ],
+   "text": "Enhörning och begifwit sig hem, utan",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1423,
+    2759,
+    1582
+   ],
+   "text": "at weta hwaräst Enhörning tagit",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1511,
+    2764,
+    1663
+   ],
+   "text": "wägen; och försäkrade Rådmannen",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1629,
+    2771,
+    1801
+   ],
+   "text": "gifwit, sagt sig skola upgå til Thure",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1688,
+    2777,
+    1858
+   ],
+   "text": "stensson, eller ut Rådmannen där",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1772,
+    2758,
+    1931
+   ],
+   "text": "sedermera om natten warit",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1844,
+    2769,
+    1987
+   ],
+   "text": "Äfwen som Rådmannen påstod",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1903,
+    2769,
+    2050
+   ],
+   "text": "det wara lika ogrundat, at wid",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1967,
+    2766,
+    2115
+   ],
+   "text": "Enhörnings besök hos Rådmannen",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    2026,
+    2779,
+    2176
+   ],
+   "text": "om aftonen han, såsom Enhörning",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    2100,
+    2776,
+    2238
+   ],
+   "text": "föregifwit, hade frågat, om upror",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    2154,
+    2782,
+    2295
+   ],
+   "text": "förspordes eller yttrat farhåga för",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    2223,
+    2689,
+    2327
+   ],
+   "text": "någre stämplingar, hwilket",
+   "conf": 0.972
+  }
+ ]
+}

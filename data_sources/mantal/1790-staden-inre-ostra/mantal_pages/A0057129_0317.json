@@ -1,0 +1,220 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  8,
+  14,
+  16,
+  22,
+  26,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Fatriqueuren",
+    "head_name": "Zachts",
+    "head_sex": null,
+    "head_age": 42,
+    "widow": false,
+    "people": [
+     {
+      "role": "brorsdotr",
+      "name": "G: A:",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 13,
+   "answer": {
+    "head_title": "Groshandl",
+    "head_name": "J: C: Waltman",
+    "head_sex": null,
+    "head_age": 39,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Arrold Asplund",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 15,
+   "answer": {
+    "head_title": "Hof Auditeuren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "268"
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 21,
+   "answer": {
+    "head_title": "Jean Hof",
+    "head_name": "Jean Hof",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frud",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dr",
+      "name": "Tro",
+      "count": 2,
+      "ages": [
+       36,
+       25
+      ]
+     },
+     {
+      "role": "Magd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Andr O: Götman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "tjenstl:",
+      "name": "Cath:",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "Lundström",
+      "name": "Lundström",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Tobakshandl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Math: Wervolin",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "Stockh. 2 Kinnröks",
+     "Bruksförsälg: bod."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 34,
+   "answer": {
+    "head_title": "Fabrig:",
+    "head_name": "Cichors",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "försälgr",
+     "bod."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  14,
+  16,
+  22,
+  26,
+  32
+ ]
+}

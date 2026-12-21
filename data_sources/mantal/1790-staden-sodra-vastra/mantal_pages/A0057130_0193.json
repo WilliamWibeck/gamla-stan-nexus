@@ -1,0 +1,67 @@
+{
+ "version": 2,
+ "n_lines": 14,
+ "model_heads": [
+  2,
+  13
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Skomakaren",
+    "head_name": "Joh: Boberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jöns Er: Boberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Alens Norberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": "An: Norberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "2 dr",
+     "1/2"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 14,
+   "answer": {
+    "head_title": "Sn",
+    "head_name": "64 Skommak. Pet:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13
+ ]
+}

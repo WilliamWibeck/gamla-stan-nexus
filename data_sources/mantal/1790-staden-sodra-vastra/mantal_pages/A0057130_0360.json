@@ -1,0 +1,161 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  8,
+  19,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Vacktmäst.",
+    "head_name": "Leonh: Lindahl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "festerson",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "tjänstf.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Kammererar",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 18,
+   "answer": {
+    "head_title": "Joh: Hindr. Boll",
+    "head_name": "Joh: Hindr. Boll",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "modren",
+      "name": "Mr Magr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "foster dotter",
+      "name": "Lov:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Lotta",
+      "count": 1,
+      "ages": [
+       19,
+       25,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1. g. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 25,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "An Tidström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Häst til resor",
+     "neml. Staden",
+     "och Landtgärde",
+     "Kyrkowacktn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "And: Heggroth",
+    "head_name": "Heggroth",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  19,
+  26
+ ]
+}

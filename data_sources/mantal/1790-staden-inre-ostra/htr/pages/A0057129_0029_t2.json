@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0029_t2.jpg",
+ "width": 952,
+ "height": 1362,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    4,
+    636,
+    101
+   ],
+   "text": "2: Goßar Er. Wählgren",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    59,
+    593,
+    142
+   ],
+   "text": "Joh: Borell",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    120,
+    619,
+    245
+   ],
+   "text": "3 pigor",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    327,
+    628,
+    453
+   ],
+   "text": "TobaksHandl:",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    425,
+    637,
+    538
+   ],
+   "text": "och Manufacturister",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    490,
+    636,
+    585
+   ],
+   "text": "And: Billmgren",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    548,
+    634,
+    658
+   ],
+   "text": "Hust:",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    620,
+    601,
+    719
+   ],
+   "text": "3 dr",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    707,
+    639,
+    834
+   ],
+   "text": "Gosan Elias Holm",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    921,
+    629,
+    1079
+   ],
+   "text": "Jungfru Gr.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1040,
+    623,
+    1138
+   ],
+   "text": "Westerberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    1099,
+    640,
+    1220
+   ],
+   "text": "hos Hs Bokhål",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    1175,
+    631,
+    1280
+   ],
+   "text": "M: Ulr: Sundins.",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1251,
+    491,
+    1314
+   ],
+   "text": "N: 56.",
+   "conf": 0.973
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0193_t1.jpg",
+ "width": 1078,
+ "height": 1466,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    347,
+    637,
+    462
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    406,
+    627,
+    546
+   ],
+   "text": "Sr 663 Skomakaren",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    499,
+    621,
+    595
+   ],
+   "text": "Joh: Boberg",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    563,
+    633,
+    684
+   ],
+   "text": "Hust.",
+   "conf": 0.731
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    630,
+    630,
+    739
+   ],
+   "text": "2 dr 1/2",
+   "conf": 0.754
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    715,
+    636,
+    853
+   ],
+   "text": "2 Gebur Er: Bo¬",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    788,
+    589,
+    871
+   ],
+   "text": "berg",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    835,
+    492,
+    940
+   ],
+   "text": "Jöns Er¬",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    981,
+    647,
+    1117
+   ],
+   "text": "Sjöms ank.",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    2,
+    999,
+    172,
+    1131
+   ],
+   "text": "Alens",
+   "conf": 0.31
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    1073,
+    640,
+    1159
+   ],
+   "text": "An: Norberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    1119,
+    623,
+    1228
+   ],
+   "text": "dotr.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    6,
+    1234,
+    647,
+    1393
+   ],
+   "text": "Sn 64 Skommak. Pet:",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1339,
+    649,
+    1451
+   ],
+   "text": "Apelberg",
+   "conf": 0.992
+  }
+ ]
+}

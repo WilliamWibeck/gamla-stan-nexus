@@ -1,0 +1,214 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  2,
+  13,
+  23,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Abr: Wahlström",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Swärmodren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "under Officers",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "St: Cath.a",
+      "count": 1,
+      "ages": [
+       8,
+       4
+      ]
+     },
+     {
+      "role": "fosterdr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [
+     "husfall",
+     "silf.",
+     "use."
+    ],
+    "rent": "31."
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 22,
+   "answer": {
+    "head_title": "Berg",
+    "head_name": "Pet: N. Ridderström",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Carl Fr: Ström",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Carl Magn: Restin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "And: Forssbom",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 silfvehr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 31,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Carl P:",
+    "head_sex": "m",
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lilja",
+      "count": 1,
+      "ages": [
+       52
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sv: Pettersson",
+      "count": 1,
+      "ages": [
+       43
+      ]
+     },
+     {
+      "role": "son",
+      "name": "utan",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "dörr",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr",
+     "Peruque mark.",
+     "1. silf: uhn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 37,
+   "answer": {
+    "head_title": "Consul",
+    "head_name": "No Fredric",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ljung",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl M:",
+      "count": 1,
+      "ages": [
+       17
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lundblad",
+      "count": 1,
+      "ages": [
+       17
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Wm Nordbeck",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  23,
+  32
+ ]
+}

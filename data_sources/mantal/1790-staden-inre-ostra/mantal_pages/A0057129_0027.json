@@ -1,0 +1,261 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  10,
+  11,
+  17,
+  18,
+  19,
+  20,
+  23,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Er. Tharmouth",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "lärling",
+      "name": "den Er: Wm Mura",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "pigale",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 16,
+   "answer": {
+    "head_title": "Kammarskrifn",
+    "head_name": "Joh: Runström",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "wid",
+      "name": null,
+      "count": 1,
+      "ages": [
+       7
+      ]
+     },
+     {
+      "role": "Furuträd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 18,
+   "answer": {
+    "head_title": "Do wid do",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       30,
+       28,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ande",
+      "count": 1,
+      "ages": [
+       1,
+       20,
+       21,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 22,
+   "answer": {
+    "head_title": "Kocks Gesälls",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Str Enberg",
+      "count": 1,
+      "ages": [
+       58
+      ]
+     },
+     {
+      "role": "barnmorska",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "Skomak.",
+    "head_name": "St: Linding",
+    "head_sex": null,
+    "head_age": 8,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "Vittualishandl",
+    "head_name": "Ol: Selgqvist",
+    "head_sex": "m",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "2 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 36,
+   "answer": {
+    "head_title": "Bodbet",
+    "head_name": "Jon Iso¬lander",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "landare",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "swär modren",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  17,
+  19,
+  23,
+  26,
+  30
+ ]
+}

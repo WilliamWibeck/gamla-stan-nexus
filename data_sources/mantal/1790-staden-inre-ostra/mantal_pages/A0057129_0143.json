@@ -1,0 +1,259 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  15,
+  20,
+  26,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 14,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Andel",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cass. Lindahl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Joh: Höijer",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Per. Hellström",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Chr: Nyberg",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Math: Lindström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "A: Apsäl: Ad: Norlin",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "A: Apsäl: Ad: Norlin",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Lena",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Almqvist",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: sistl uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": "tjenstl:",
+    "head_name": "Carl Ekström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Höijer",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Caisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Boman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Hingst Ridard",
+    "head_name": "hos hertig Carl Er: Söderström",
+    "head_sex": null,
+    "head_age": 42,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       80,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       1,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Krog"
+    ],
+    "rent": "N: 17."
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Sara Catharina Hellbom",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Georg",
+      "count": 1,
+      "ages": [
+       52,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Svensson",
+      "count": 1,
+      "ages": [
+       50,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 33,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ulf",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       4,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  15,
+  20,
+  26,
+  31
+ ]
+}

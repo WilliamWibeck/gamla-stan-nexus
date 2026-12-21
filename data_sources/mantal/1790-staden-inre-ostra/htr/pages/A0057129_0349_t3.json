@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0349_t3.jpg",
+ "width": 884,
+ "height": 788,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    25,
+    626,
+    125
+   ],
+   "text": "Stads Upsyning",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    177,
+    42,
+    634,
+    129
+   ],
+   "text": "Stads Upsyning",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    35,
+    59,
+    95,
+    160
+   ],
+   "text": "Ma",
+   "conf": 0.623
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    73,
+    165,
+    174
+   ],
+   "text": "1401",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    38,
+    70,
+    654,
+    180
+   ],
+   "text": "2401 man Carl Hultman",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    74,
+    647,
+    185
+   ],
+   "text": "man Carl Hultman",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    410,
+    132,
+    626,
+    210
+   ],
+   "text": "Hust.",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    133,
+    618,
+    211
+   ],
+   "text": "Hust.",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    355,
+    184,
+    643,
+    265
+   ],
+   "text": "1: Sn 3 dr",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    191,
+    632,
+    310
+   ],
+   "text": "1: Sr 3de",
+   "conf": 0.843
+  }
+ ]
+}

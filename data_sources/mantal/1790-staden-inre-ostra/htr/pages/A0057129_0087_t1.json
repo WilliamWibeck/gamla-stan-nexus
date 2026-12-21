@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0087_t1.jpg",
+ "width": 935,
+ "height": 908,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    1,
+    667,
+    77
+   ],
+   "text": "wid Tullwds, Stande",
+   "conf": 0.768
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    38,
+    619,
+    130
+   ],
+   "text": "Tiliander",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    93,
+    650,
+    184
+   ],
+   "text": "Frun¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    163,
+    569,
+    259
+   ],
+   "text": "2 Dr",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    264,
+    653,
+    362
+   ],
+   "text": "pigan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    390,
+    511,
+    467
+   ],
+   "text": "No 200.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    56,
+    398,
+    684,
+    570
+   ],
+   "text": "70 32 Bagare Änkl",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    492,
+    665,
+    610
+   ],
+   "text": "Wahlbergs arf.s",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    576,
+    495,
+    690
+   ],
+   "text": "Hus",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    619,
+    671,
+    768
+   ],
+   "text": "årl: Hyra R: 111: 5: 4.",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    716,
+    676,
+    815
+   ],
+   "text": "6: dubl: fenstl:",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    781,
+    611,
+    886
+   ],
+   "text": "2: enk. do",
+   "conf": 0.841
+  }
+ ]
+}

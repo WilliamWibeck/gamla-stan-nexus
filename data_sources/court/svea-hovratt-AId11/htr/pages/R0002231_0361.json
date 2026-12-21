@@ -1,0 +1,384 @@
+{
+ "image": "R0002231_0361.jpg",
+ "width": 3000,
+ "height": 2524,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1933,
+    59,
+    2484,
+    165
+   ],
+   "text": "År 1792 den 13 April.",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1674,
+    138,
+    2645,
+    270
+   ],
+   "text": "Närvarande Hans Excellence Herr",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1669,
+    227,
+    2745,
+    334
+   ],
+   "text": "RiksDrotset, Presidenten, Academia Cancelle¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1669,
+    309,
+    2743,
+    417
+   ],
+   "text": "ren, Riddaren och Commendeuren af Kongl.",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1668,
+    380,
+    2702,
+    488
+   ],
+   "text": "Majts Orden, Högwälborne Grefwe",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1671,
+    445,
+    2285,
+    553
+   ],
+   "text": "Carl Axel Wachtmeister,",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1680,
+    518,
+    2731,
+    619
+   ],
+   "text": "Herr Vice Presidenten Adam Fredenstierna",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1744,
+    597,
+    2640,
+    713
+   ],
+   "text": "Herrar HofRättsRåder och Assessorer",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2036,
+    670,
+    2635,
+    786
+   ],
+   "text": "Baron Fredric Cronstedt",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2016,
+    746,
+    2758,
+    835
+   ],
+   "text": "Riddare af Kgl. Majts Nordstjerne Orden",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2015,
+    804,
+    2303,
+    877
+   ],
+   "text": "Nils Zellin",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2015,
+    862,
+    2485,
+    937
+   ],
+   "text": "Carl Johan Norell",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2015,
+    925,
+    2652,
+    1016
+   ],
+   "text": "Isaas Johan Hellmansson",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2007,
+    989,
+    2732,
+    1082
+   ],
+   "text": "Johan Ludvig von Ehrenheim",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2006,
+    1053,
+    2616,
+    1129
+   ],
+   "text": "Magnus Petter Rosbeck.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2016,
+    1113,
+    2416,
+    1218
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1991,
+    1182,
+    2588,
+    1280
+   ],
+   "text": "Johan Carl Stillman",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1991,
+    1256,
+    2424,
+    1353
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1990,
+    1324,
+    2582,
+    1414
+   ],
+   "text": "Johan Wilhelm Herlin",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1993,
+    1392,
+    2745,
+    1485
+   ],
+   "text": "Herr Lagman Jöran Schröderheim",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2006,
+    1458,
+    2509,
+    1550
+   ],
+   "text": "Carl Petter Sebenius",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2004,
+    1528,
+    2578,
+    1622
+   ],
+   "text": "Eric Magnus Lönnrot.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2007,
+    1601,
+    2534,
+    1703
+   ],
+   "text": "Carl Gustaf Gråstein",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1989,
+    1669,
+    2583,
+    1762
+   ],
+   "text": "Johan Adam Widman",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1992,
+    1755,
+    2669,
+    1849
+   ],
+   "text": "Carl Gustaf Lindbom och",
+   "conf": 1.0
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2003,
+    1826,
+    2291,
+    1899
+   ],
+   "text": "Eric Levin",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1666,
+    1861,
+    2752,
+    1979
+   ],
+   "text": "S. D. Justerades Protocollerne uti det här¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1667,
+    1960,
+    2734,
+    2057
+   ],
+   "text": "städes förewarande Högmål för den",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1661,
+    2034,
+    2726,
+    2122
+   ],
+   "text": "10de och 11te i denne månad tillika",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1662,
+    2098,
+    2756,
+    2186
+   ],
+   "text": "med Utslag öfwer den för konun¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2847,
+    118,
+    2882,
+    191
+   ],
+   "text": "13",
+   "conf": 0.609
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "image": "R0002232_0042.jpg",
+ "width": 3000,
+ "height": 2439,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    620,
+    82,
+    1005,
+    200
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    161,
+    1329,
+    283
+   ],
+   "text": "tils widare få wistas; Hwarom",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    242,
+    1351,
+    362
+   ],
+   "text": "Kgl. Majts Befallningshafwande",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    313,
+    1329,
+    422
+   ],
+   "text": "här i Stockholm skulle genom",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    383,
+    1332,
+    496
+   ],
+   "text": "detta protocolls utdrag an¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    462,
+    1308,
+    588
+   ],
+   "text": "modas at föranstalta.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    824,
+    523,
+    1347,
+    624
+   ],
+   "text": "Josua Sylvander",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1824,
+    148,
+    2490,
+    269
+   ],
+   "text": "År 1792 den 17 April.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1874,
+    236,
+    2295,
+    350
+   ],
+   "text": "Före-Middagen",
+   "conf": 0.916
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    313,
+    2708,
+    458
+   ],
+   "text": "Närwarande: Hans Excellence Herr Gref¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    418,
+    2671,
+    509
+   ],
+   "text": "wen och Riksdrothet, Présidenten, Academie¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    485,
+    2671,
+    582
+   ],
+   "text": "Cancelleren samt Riddaren och Commendeuren",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    539,
+    2552,
+    651
+   ],
+   "text": "af Kongl. Majts Orden Högwälborne",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    608,
+    2211,
+    709
+   ],
+   "text": "Carl Axel Wachtmeister.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    676,
+    2671,
+    774
+   ],
+   "text": "Herr Vice Présidenten Adam Fredenstierna",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    739,
+    2520,
+    845
+   ],
+   "text": "Herrar HofRättsRåd och Assessorer:",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1733,
+    810,
+    2649,
+    900
+   ],
+   "text": "Herr Baron Fredric Cronstedt, Riddare",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1735,
+    866,
+    2637,
+    948
+   ],
+   "text": "af Kongl. Majts Norostjerne Orden",
+   "conf": 0.935
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1858,
+    915,
+    2134,
+    1009
+   ],
+   "text": "Nils Zellén",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1856,
+    977,
+    2275,
+    1067
+   ],
+   "text": "Carl Joh. Norell",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1839,
+    1048,
+    2396,
+    1137
+   ],
+   "text": "Isac Joh. Hellmansson",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1840,
+    1109,
+    2320,
+    1188
+   ],
+   "text": "Ludv. v. Ehrenham",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1845,
+    1171,
+    2379,
+    1266
+   ],
+   "text": "Magn. Pet. Rosbeck",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1849,
+    1234,
+    2213,
+    1326
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1841,
+    1310,
+    2293,
+    1389
+   ],
+   "text": "Joh. Carl Stillman",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1826,
+    1375,
+    2174,
+    1467
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1830,
+    1447,
+    2245,
+    1535
+   ],
+   "text": "Joh. Wilh. Herlin",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1508,
+    2325,
+    1602
+   ],
+   "text": "Hr Lagman Jör. Schröderheim",
+   "conf": 0.92
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1807,
+    1578,
+    2271,
+    1653
+   ],
+   "text": "Carl Pet. Sebenius",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1806,
+    1638,
+    2310,
+    1728
+   ],
+   "text": "Eric Magn. Lönnrot.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1803,
+    1709,
+    2277,
+    1801
+   ],
+   "text": "Carl Gust. Gråsteen",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1804,
+    1779,
+    2283,
+    1863
+   ],
+   "text": "Joh. Adam Widman",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1797,
+    1853,
+    2381,
+    1934
+   ],
+   "text": "Carl Gust. Lindbom och",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1784,
+    1915,
+    2090,
+    1995
+   ],
+   "text": "Eric Levin.",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1985,
+    2680,
+    2071
+   ],
+   "text": "Herr Revisions Secreteraren, General Audi¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1587,
+    2042,
+    2622,
+    2149
+   ],
+   "text": "teuren, Lagmannen, Ledamoten i Konungens",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1582,
+    2117,
+    2671,
+    2218
+   ],
+   "text": "Högsta Domstol och Siddaren af Kongl Nord¬",
+   "conf": 0.94
+  }
+ ]
+}

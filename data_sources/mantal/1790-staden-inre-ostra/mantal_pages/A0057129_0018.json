@@ -1,0 +1,217 @@
+{
+ "version": 2,
+ "n_lines": 46,
+ "heads": [
+  3,
+  16,
+  27,
+  33,
+  43
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 14,
+   "answer": {
+    "head_title": "Storkyrkans",
+    "head_name": "Hus.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Jub",
+      "name": null,
+      "count": 5,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "do",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       9
+      ]
+     },
+     {
+      "role": "RDr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [
+     "21: Jub: fem st:",
+     "14 mk do",
+     "årl Hyra af",
+     "dett Hus Rp: 172: 108",
+     "do för Bo¬",
+     "darne i Kyrko",
+     "83: 16",
+     "muren",
+     "RDr 225: 26: 8",
+     "30"
+    ],
+    "rent": "172: 108"
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 26,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "L: B: Ahnger",
+    "head_sex": null,
+    "head_age": 48,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       49
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Gr. Jurtentback",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr.",
+     "1: gulduhr",
+     "70: Dr Spannel",
+     "Påskpg.r 111:5.4.",
+     "för 1/12 Bön 2 Dlr 2/2 Dlr"
+    ],
+    "rent": "Rp: 30: 42: 8"
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 32,
+   "answer": {
+    "head_title": "Adjuncten",
+    "head_name": "Hindr. Alenius",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "fönster",
+      "name": null,
+      "count": 7,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "7 unbela fönster"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 42,
+   "answer": {
+    "head_title": "Continistern",
+    "head_name": "Lars Lindström",
+    "head_sex": "m",
+    "head_age": 16,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       38
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: gulduhr",
+     "1 dr",
+     "70 Dr Spt",
+     "poskpg.r 111: 5: 4"
+    ],
+    "rent": "Rp 38: 128"
+   }
+  },
+  {
+   "head": 43,
+   "first": 43,
+   "last": 46,
+   "answer": {
+    "head_title": "Andjuncten",
+    "head_name": "Joh: Melius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "5 dubbla fönster",
+     "4 Enkla"
+    ],
+    "rent": null
+   }
+  }
+ ]
+}

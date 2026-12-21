@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0307_t2.jpg",
+ "width": 921,
+ "height": 1228,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    0,
+    661,
+    131
+   ],
+   "text": "Hyrkutsk ank",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    70,
+    663,
+    162
+   ],
+   "text": "No Hallberg",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    122,
+    623,
+    194
+   ],
+   "text": "dotter",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    168,
+    649,
+    246
+   ],
+   "text": "den Jan Chri¬",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    233,
+    666,
+    343
+   ],
+   "text": "3 dreng: Lars Holm",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    474,
+    293,
+    650,
+    367
+   ],
+   "text": "qvist",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    344,
+    667,
+    420
+   ],
+   "text": "Ol: Söderström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    397,
+    667,
+    484
+   ],
+   "text": "And: Kihlberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    455,
+    469,
+    655,
+    530
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    515,
+    634,
+    637
+   ],
+   "text": "2 wagnar",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    695,
+    678,
+    817
+   ],
+   "text": "Afsked: Sergeanten",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    789,
+    697,
+    890
+   ],
+   "text": "Joh: Ollonmarck.",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    853,
+    648,
+    923
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    900,
+    671,
+    1012
+   ],
+   "text": "Hust.",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    969,
+    668,
+    1075
+   ],
+   "text": "dottren Soph.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1027,
+    653,
+    1126
+   ],
+   "text": "Magd",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    1101,
+    664,
+    1202
+   ],
+   "text": "2 pegor",
+   "conf": 0.896
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "image": "A0057130_0318_t2.jpg",
+ "width": 883,
+ "height": 1134,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    3,
+    655,
+    100
+   ],
+   "text": "1: pr wagns och ar¬",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    50,
+    643,
+    150
+   ],
+   "text": "bets Hästar för",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    112,
+    633,
+    201
+   ],
+   "text": "rörelsen hemma.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    158,
+    644,
+    255
+   ],
+   "text": "NB: de öfrige skrifves",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    227,
+    630,
+    310
+   ],
+   "text": "på Ladugs lilla",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    289,
+    526,
+    354
+   ],
+   "text": "brännerne",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    311,
+    629,
+    417
+   ],
+   "text": "Betjent: Lars",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    375,
+    670,
+    477
+   ],
+   "text": "In Wingström",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    433,
+    628,
+    502
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    479,
+    637,
+    570
+   ],
+   "text": "Hust.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    548,
+    651,
+    632
+   ],
+   "text": "arbets pigan",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    549,
+    387,
+    633
+   ],
+   "text": "arbett",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    587,
+    644,
+    689
+   ],
+   "text": "3 prung: Er: Alm",
+   "conf": 0.775
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    654,
+    566,
+    714
+   ],
+   "text": "gren",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    679,
+    636,
+    769
+   ],
+   "text": "1: penspr uhr.",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    741,
+    673,
+    817
+   ],
+   "text": "And: Sundell",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    799,
+    679,
+    882
+   ],
+   "text": "Wihrström",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    829,
+    676,
+    956
+   ],
+   "text": "Krutskan Frölund",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    912,
+    652,
+    994
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    982,
+    647,
+    1081
+   ],
+   "text": "3 pigor",
+   "conf": 0.881
+  }
+ ]
+}

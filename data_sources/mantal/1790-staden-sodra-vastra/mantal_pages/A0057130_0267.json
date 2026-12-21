@@ -1,0 +1,160 @@
+{
+ "version": 2,
+ "n_lines": 24,
+ "model_heads": [
+  2,
+  6,
+  10,
+  14,
+  15,
+  16,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Mansson",
+    "head_name": "Löfw: Hallmäst: von Nolcken",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 9,
+   "answer": {
+    "head_title": "Hof Laquaijen",
+    "head_name": "Jon: Löfgren",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Joh: de Marille",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "Sjöms ank.",
+    "head_name": "An: Lisa Sylvester",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "datr",
+      "name": "Soph:",
+      "count": 1,
+      "ages": [
+       37
+      ]
+     },
+     {
+      "role": "tjenstf.",
+      "name": "Hedv. Ule",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 15,
+   "answer": {
+    "head_title": "Appell Skomak",
+    "head_name": "Lars Jac: Lundberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 20,
+   "answer": {
+    "head_title": "Uhrmak",
+    "head_name": "Carl Fr: Bergqvist",
+    "head_sex": "m",
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Plessen",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 24,
+   "answer": {
+    "head_title": "Rörstrands Cor¬cellarnes Fabrig",
+    "head_name": "Carl Bergström",
+    "head_sex": null,
+    "head_age": 13,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  10,
+  14,
+  16,
+  21
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  7,
+  22,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 5,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "försörjare",
+      "name": "får",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "5: enk: fenstl:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 21,
+   "answer": {
+    "head_title": "Communistern",
+    "head_name": "Israel Wåhlberg",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Salberg",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Hinde",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "50: Rhn",
+     "1000 D",
+     "Collector 20"
+    ],
+    "rent": "13. 16"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Groshandl.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 25,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "166: 32"
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 32,
+   "answer": {
+    "head_title": "Hof Trompetare",
+    "head_name": "Ank. An: Dor: Boritz",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jan Fr. Böritz",
+      "count": 1,
+      "ages": [
+       3,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf: uti"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  7,
+  22,
+  27
+ ]
+}

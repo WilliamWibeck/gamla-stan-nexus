@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0039_t2.jpg",
+ "width": 815,
+ "height": 1058,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    2,
+    578,
+    83
+   ],
+   "text": "2: Cont: bete C: A:",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    57,
+    584,
+    139
+   ],
+   "text": "Burgman",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    105,
+    578,
+    174
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    157,
+    581,
+    235
+   ],
+   "text": "Is: Flachsen",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    207,
+    570,
+    285
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    114,
+    248,
+    589,
+    365
+   ],
+   "text": "dreng: Do Grön¬",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    317,
+    584,
+    381
+   ],
+   "text": "vall",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    375,
+    590,
+    443
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    410,
+    590,
+    515
+   ],
+   "text": "1. Eqvipage häst.",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    6,
+    600,
+    614,
+    761
+   ],
+   "text": "År 143 Auscultanten",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    690,
+    595,
+    777
+   ],
+   "text": "i Kr: Coll: Gust:",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    748,
+    587,
+    832
+   ],
+   "text": "R: Hedberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    798,
+    574,
+    887
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    834,
+    613,
+    961
+   ],
+   "text": "dräng: Aron",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    903,
+    604,
+    997
+   ],
+   "text": "Andersson",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    958,
+    601,
+    1037
+   ],
+   "text": "1: do och",
+   "conf": 0.892
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  13,
+  16,
+  22,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Pet: Romberg",
+    "head_sex": "m",
+    "head_age": 64,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: Cathden Studiosus",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Hieron: Wasenberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jac: Wickström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Thom: Lyberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1: silf uhr",
+     "13: ApsäC:n Pet: Lundin"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "No",
+    "head_name": "Hamberg",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. åhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 21,
+   "answer": {
+    "head_title": "Pet: Hagström",
+    "head_name": "Pet: Hagström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "And: Bergström",
+      "name": "And: Bergström",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "Joh: Rosberg",
+      "name": "Joh: Rosberg",
+      "count": 1,
+      "ages": [
+       50,
+       1,
+       2,
+       1
+      ]
+     },
+     {
+      "role": "No L: Runbom",
+      "name": "No L: Runbom",
+      "count": 1,
+      "ages": [
+       28,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "1 silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 24,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl Juman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Nath. Wasenberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Algren",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 31,
+   "answer": {
+    "head_title": "Ande Smedin",
+    "head_name": "And: Lindbom",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "gosar",
+      "name": "Jan Lilja",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gosar",
+      "name": "Lars Forsbon",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gosar",
+      "name": "Jan Er. Nordgren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [
+     "silf.",
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  16,
+  22,
+  25
+ ]
+}

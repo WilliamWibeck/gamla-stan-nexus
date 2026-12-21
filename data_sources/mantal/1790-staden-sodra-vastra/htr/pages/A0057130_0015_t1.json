@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0015_t1.jpg",
+ "width": 1047,
+ "height": 1395,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    371,
+    666,
+    465
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    445,
+    633,
+    557
+   ],
+   "text": "Swarf: d: 9:",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    515,
+    579,
+    610
+   ],
+   "text": "Frölich",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    568,
+    618,
+    659
+   ],
+   "text": "1. Sn och i",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    627,
+    650,
+    729
+   ],
+   "text": "Hust.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    682,
+    653,
+    791
+   ],
+   "text": "Son, Studissons",
+   "conf": 0.77
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    733,
+    660,
+    819
+   ],
+   "text": "1: Do use.",
+   "conf": 0.782
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    799,
+    669,
+    928
+   ],
+   "text": "2 Gesäl: Pet: Ull¬",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    454,
+    857,
+    673,
+    933
+   ],
+   "text": "ström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    902,
+    682,
+    980
+   ],
+   "text": "1 Sr uhr",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    957,
+    692,
+    1045
+   ],
+   "text": "Math: Jönberg",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    1015,
+    663,
+    1090
+   ],
+   "text": "1. Sa uhr",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    1075,
+    656,
+    1199
+   ],
+   "text": "2: Gosar Ad:",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    1127,
+    665,
+    1207
+   ],
+   "text": "Möller",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1185,
+    660,
+    1287
+   ],
+   "text": "Fr. Lohm",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    455,
+    1239,
+    680,
+    1342
+   ],
+   "text": "2 pigor",
+   "conf": 0.868
+  }
+ ]
+}

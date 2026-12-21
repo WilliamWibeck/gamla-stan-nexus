@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0097_t3.jpg",
+ "width": 843,
+ "height": 1277,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    1,
+    641,
+    121
+   ],
+   "text": "Bokbrindaren",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    65,
+    647,
+    173
+   ],
+   "text": "Ands Rising",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    128,
+    627,
+    232
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    197,
+    648,
+    295
+   ],
+   "text": "Hust.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    234,
+    644,
+    376
+   ],
+   "text": "2 Dotr An: Lotta",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    322,
+    629,
+    406
+   ],
+   "text": "No Cath:",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    385,
+    623,
+    520
+   ],
+   "text": "Apsen Carl Fr:",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    456,
+    633,
+    555
+   ],
+   "text": "Österberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    508,
+    630,
+    600
+   ],
+   "text": "pigan",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    555,
+    664,
+    670
+   ],
+   "text": "Swärmodr: Änkt",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    635,
+    655,
+    731
+   ],
+   "text": "Ann Norell",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    692,
+    599,
+    787
+   ],
+   "text": "warit fri.",
+   "conf": 0.967
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  14,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 13,
+   "answer": {
+    "head_title": "Jan: Wetterqvist",
+    "head_name": "Jan: Wetterqvist",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [
+     "1 do uhr",
+     "tjust",
+     "1 do"
+    ],
+    "rent": "1477"
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 22,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "An Mo Åman",
+      "count": 1,
+      "ages": [
+       48
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Past Controllener",
+     "Melall resa"
+    ],
+    "rent": "92 6"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 33,
+   "answer": {
+    "head_title": "Cancellist i Cancell",
+    "head_name": "Den Carl Dav:",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "6: dubl: fenst",
+     "5: ankla do"
+    ],
+    "rent": "Rßr 38: 42: 8."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  14,
+  23
+ ]
+}

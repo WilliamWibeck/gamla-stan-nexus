@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0270_t3.jpg",
+ "width": 896,
+ "height": 978,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    1,
+    644,
+    111
+   ],
+   "text": "Sockerbruks Id¬",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    81,
+    647,
+    198
+   ],
+   "text": "Förren Dybecks",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    157,
+    523,
+    267
+   ],
+   "text": "Bod.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    253,
+    376,
+    356
+   ],
+   "text": "Mult.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    283,
+    619,
+    404
+   ],
+   "text": "Eskils Tuna",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    386,
+    644,
+    490
+   ],
+   "text": "Fabrs bod.",
+   "conf": 0.907
+  }
+ ]
+}

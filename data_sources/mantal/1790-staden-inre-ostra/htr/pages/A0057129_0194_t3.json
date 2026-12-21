@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0194_t3.jpg",
+ "width": 914,
+ "height": 1165,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    8,
+    649,
+    106
+   ],
+   "text": "Bokbindare Fr:",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    64,
+    651,
+    175
+   ],
+   "text": "Willh: Stadtlandet",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    133,
+    636,
+    211
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    174,
+    650,
+    298
+   ],
+   "text": "Hosen Den: Alex¬",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    254,
+    654,
+    349
+   ],
+   "text": "Hyllengren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    314,
+    632,
+    418
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    471,
+    658,
+    604
+   ],
+   "text": "Soldats hust:",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    580,
+    652,
+    671
+   ],
+   "text": "St: Cedström",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    641,
+    635,
+    713
+   ],
+   "text": "brukar siden",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    694,
+    511,
+    788
+   ],
+   "text": "man i fält¬",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    740,
+    629,
+    802
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "version": 2,
+ "n_lines": 24,
+ "model_heads": [
+  2,
+  8,
+  16,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Hof Laquagen",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "And: Behvil",
+      "count": 1,
+      "ages": [
+       33
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 3,
+      "ages": [
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "T",
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf: uhr",
+     "tjust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 15,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Carl Erwallander",
+    "head_sex": "m",
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "sistl",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "swägersk",
+      "name": "Ir Gressman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "bynstl",
+     "uhr"
+    ],
+    "rent": "5"
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Cynsäl:",
+    "head_name": "Lars Bjuhr",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "gas",
+      "name": "Jo",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "Käm",
+      "name": "Mudicus",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 24,
+   "answer": {
+    "head_title": "Hust:",
+    "head_name": "Joh: Jo. Hoffman",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  16,
+  20
+ ]
+}

@@ -1,0 +1,828 @@
+{
+ "image": "R0002231_0296.jpg",
+ "width": 3000,
+ "height": 2392,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    608,
+    60,
+    981,
+    154
+   ],
+   "text": "Den 5 April",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    125,
+    974,
+    215
+   ],
+   "text": "den, som alt ser och wet.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    157,
+    1358,
+    274
+   ],
+   "text": "Jag kan icke föreställa mig at Herr Öf¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    228,
+    1355,
+    327
+   ],
+   "text": "werste Lieutenanten Lilljehorn skulle",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    290,
+    1351,
+    387
+   ],
+   "text": "wara ibland de nyßnämnde, och om",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    355,
+    1358,
+    442
+   ],
+   "text": "så emot all förmodan skulle wa¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    399,
+    1363,
+    497
+   ],
+   "text": "ra, har han sådant för mig dölgt.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    464,
+    1344,
+    580
+   ],
+   "text": "Jag har högagtat honom och hyst",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    518,
+    1360,
+    639
+   ],
+   "text": "till honom det säkra förtroende",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    593,
+    1338,
+    700
+   ],
+   "text": "at han alskade stillhet och lugn",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    679,
+    649,
+    768
+   ],
+   "text": "såsom jag.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    705,
+    1360,
+    827
+   ],
+   "text": "Jag har icke önskat Konungens",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    769,
+    1367,
+    878
+   ],
+   "text": "död; Jag har under Hans wisa",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    830,
+    1357,
+    958
+   ],
+   "text": "styrelse hoppats det bästa, sedan",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    899,
+    1348,
+    1009
+   ],
+   "text": "mera enighet och samdragtighet",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    969,
+    1299,
+    1097
+   ],
+   "text": "blifwit af honom sjelf beredd",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1037,
+    1048,
+    1146
+   ],
+   "text": "wid senaste Riksdag.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1078,
+    1342,
+    1203
+   ],
+   "text": "Ert discoursen hos General Dechlin",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1165,
+    1357,
+    1251
+   ],
+   "text": "war utan ändamål täckes Eder Excel¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1237,
+    1350,
+    1322
+   ],
+   "text": "bence och Höglofl: Kongl: HofRätten",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1285,
+    1334,
+    1385
+   ],
+   "text": "uplyst dömma. Den hade warit",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1343,
+    1365,
+    1460
+   ],
+   "text": "onödig och öfwerflödig om de förekom¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1406,
+    1340,
+    1506
+   ],
+   "text": "ne ämnen hört till någon fast¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1472,
+    1317,
+    1575
+   ],
+   "text": "stäld plan. Det hade warit nog",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1542,
+    1361,
+    1645
+   ],
+   "text": "sent at då öfwerenskomma om nå¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1601,
+    1359,
+    1715
+   ],
+   "text": "gon plan, i fall den skulle hafwa ra¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1664,
+    1350,
+    1761
+   ],
+   "text": "port till den olycka, som beklageli¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1717,
+    1349,
+    1833
+   ],
+   "text": "gen tilldrog sig natten efter. In¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1792,
+    1352,
+    1911
+   ],
+   "text": "ga beslut wår fråga om eller togos",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1850,
+    1372,
+    1957
+   ],
+   "text": "mindre åtog sig någon wärkställig¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1934,
+    742,
+    2047
+   ],
+   "text": "het af något.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1979,
+    1363,
+    2110
+   ],
+   "text": "Jag tillstår, at idéerne woro mer än",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    2062,
+    1351,
+    2168
+   ],
+   "text": "komogna; De woro oberedda och sådane",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    2139,
+    1341,
+    2249
+   ],
+   "text": "som man ofta Hazarderar uti en¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1944,
+    45,
+    2369,
+    154
+   ],
+   "text": "Den 5 April",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    107,
+    2731,
+    212
+   ],
+   "text": "skylte samtal, när man icke stad¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    179,
+    2713,
+    284
+   ],
+   "text": "gat, icke ståd at sine tankar och då",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    234,
+    2705,
+    340
+   ],
+   "text": "hastigt samt obetänckt raisonerar.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    298,
+    2718,
+    405
+   ],
+   "text": "Det war första och sista gången så¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    368,
+    2683,
+    466
+   ],
+   "text": "dane ämnen förekommit uti",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    431,
+    2708,
+    537
+   ],
+   "text": "något samqwäm, der jag warit",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    493,
+    2596,
+    602
+   ],
+   "text": "Det kan jag heligt försäkra.",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    558,
+    2733,
+    669
+   ],
+   "text": "Jag är oförfaren uti Rättegångs¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    622,
+    2699,
+    739
+   ],
+   "text": "mål, hoppas således att mina",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    684,
+    2708,
+    798
+   ],
+   "text": "fel deruti öfwerses af så uplyst",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    752,
+    2716,
+    859
+   ],
+   "text": "Domstol, som Höglofl: Kongl: Hof¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    825,
+    2707,
+    934
+   ],
+   "text": "Rätten, hos hwilken jag ock wä¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    879,
+    2700,
+    999
+   ],
+   "text": "gar förmoda blidare omdöm¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    952,
+    2701,
+    1053
+   ],
+   "text": "me an jag tyckt hysas af Herr",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1006,
+    2694,
+    1120
+   ],
+   "text": "Actor, af hwilken mitt hjerta",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1072,
+    2708,
+    1189
+   ],
+   "text": "och sinnelag icke kan äga den",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1141,
+    2701,
+    1239
+   ],
+   "text": "lyckan at wara kände. At beder",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1207,
+    2709,
+    1306
+   ],
+   "text": "mig föd wara innesluten uti Eder",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1275,
+    2713,
+    1377
+   ],
+   "text": "Excellences och Höglofl: Kongl: HofRät¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1346,
+    2670,
+    1449
+   ],
+   "text": "tens höga ynnest. Stockholm den",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    1400,
+    2704,
+    1515
+   ],
+   "text": "April 1792. Jac: von Engeström.",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1468,
+    2699,
+    1580
+   ],
+   "text": "Herr Cancellie Rådet föreställtes,",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1530,
+    2699,
+    1638
+   ],
+   "text": "at denna berättelse wore nästan",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1608,
+    2696,
+    1701
+   ],
+   "text": "lika ofullständig, som den för¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1667,
+    2692,
+    1766
+   ],
+   "text": "re, och röjde ej den upriktighet",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1732,
+    2695,
+    1831
+   ],
+   "text": "som et ångerfullt hjerta til¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1791,
+    2685,
+    1898
+   ],
+   "text": "hörde; hwarföre Herr Cancellie",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1866,
+    2649,
+    1965
+   ],
+   "text": "Rådet både alfwarsamt och",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1922,
+    2698,
+    2007
+   ],
+   "text": "bewekeligt anmanades, at san¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1984,
+    2709,
+    2102
+   ],
+   "text": "färdigt bekänna alt hwad honom",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    2061,
+    2685,
+    2167
+   ],
+   "text": "wore kunnigt om det emot Högstsa¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    2133,
+    2704,
+    2256
+   ],
+   "text": "lig Hans Kongl: Maijts höga Person",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2840,
+    76,
+    2915,
+    160
+   ],
+   "text": "117",
+   "conf": 0.937
+  }
+ ]
+}

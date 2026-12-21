@@ -1,0 +1,180 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  2,
+  7,
+  11,
+  15,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "Gust: C: Duhn",
+    "head_sex": null,
+    "head_age": 39,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Gustaf Noræus",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 10,
+   "answer": {
+    "head_title": "BodJungfrun",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ba Ekman",
+      "count": 1,
+      "ages": [
+       22,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Peruque Mak",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "42"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 14,
+   "answer": {
+    "head_title": "Gesäl",
+    "head_name": "G: E:",
+    "head_sex": "m",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Axsing",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 24,
+   "answer": {
+    "head_title": "Knappmak",
+    "head_name": "Er Reichoff",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Bn Solander",
+      "count": 1,
+      "ages": [
+       26,
+       25
+      ]
+     },
+     {
+      "role": "gös",
+      "name": "Joh: Gottberg",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "Do uhn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 36,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "8 dubl: fenst",
+     "3: mkl: do",
+     "1: mindre do",
+     "årl: Hyrings R: 44: 21: 4.",
+     "afgånde års",
+     "Hyn för förl",
+     "mudernn — 22: 10: 8",
+     "Pestor 22: 10: 8",
+     "stodo lediga"
+    ],
+    "rent": "44: 21: 4"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  11,
+  15,
+  25
+ ]
+}

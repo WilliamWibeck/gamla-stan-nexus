@@ -1,0 +1,211 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  2,
+  8,
+  12,
+  16,
+  20,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Skrädd: Gesel",
+    "head_name": "Nict: Palm",
+    "head_sex": "m",
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Joh: Björklund",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "875."
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Manufacturist",
+    "head_name": "Lars Ringvall",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       49
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       99
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 15,
+   "answer": {
+    "head_title": "Myntarbetänk",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: Hedberg",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "1399"
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Besöka änkl",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Mr Skogren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "håller Krog N: 264"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 28,
+   "answer": {
+    "head_title": "Besökaren",
+    "head_name": "A. Moo",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "B: Hagstedt",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "petens",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "6: dubl: fensk",
+     "2. en kl: do",
+     "arle Hyra"
+    ],
+    "rent": "Rßr 28: 42: 8."
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 36,
+   "answer": {
+    "head_title": "unthyrde rän",
+    "head_name": "Carl Hultman",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       2
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       3,
+       60,
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "1401"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  12,
+  16,
+  21,
+  29
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0364_t1.jpg",
+ "width": 921,
+ "height": 945,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    468,
+    666,
+    550
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    526,
+    532,
+    614
+   ],
+   "text": "N: 915 & 916.",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    562,
+    643,
+    717
+   ],
+   "text": "5 Cgro Stjend: H:",
+   "conf": 0.779
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    649,
+    613,
+    757
+   ],
+   "text": "R: Groths",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    702,
+    652,
+    842
+   ],
+   "text": "Magazins hus.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    783,
+    678,
+    921
+   ],
+   "text": "erl: hyra B: 369: 21: a",
+   "conf": 0.789
+  }
+ ]
+}

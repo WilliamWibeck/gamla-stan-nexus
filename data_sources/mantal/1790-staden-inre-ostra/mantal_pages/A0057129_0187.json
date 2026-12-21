@@ -1,0 +1,208 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  12,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Sara Blom",
+    "head_sex": "f",
+    "head_age": 17,
+    "widow": false,
+    "people": [
+     {
+      "role": "kyrkodreng",
+      "name": "Er: Ljungdahl",
+      "count": 1,
+      "ages": [
+       42
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       5
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [
+     "10: RDr lön vid Stootycken"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 26,
+   "answer": {
+    "head_title": "Guldsmeds Resol",
+    "head_name": "Hans Slöger",
+    "head_sex": null,
+    "head_age": 52,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Enroth",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Engel",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lindberg",
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sn",
+      "count": 1,
+      "ages": [
+       5,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "man ute med flotten",
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "fodermask",
+      "name": "Fodermask",
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Proban",
+      "count": 1,
+      "ages": [
+       4,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "hust",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ste Backman",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "man i fält",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "758 spistl:"
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 30,
+   "answer": {
+    "head_title": "Handtl: Hust.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "man i fält",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  27
+ ]
+}

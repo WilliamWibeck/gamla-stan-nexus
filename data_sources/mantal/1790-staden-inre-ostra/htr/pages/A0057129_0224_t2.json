@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0224_t2.jpg",
+ "width": 910,
+ "height": 1186,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    51,
+    642,
+    161
+   ],
+   "text": "Skrädd: Carl",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    133,
+    604,
+    257
+   ],
+   "text": "G: Warling",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    206,
+    615,
+    298
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    258,
+    637,
+    358
+   ],
+   "text": "hust.",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    310,
+    562,
+    397
+   ],
+   "text": "1 do",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    363,
+    622,
+    496
+   ],
+   "text": "Ahrs en Peter",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    429,
+    597,
+    519
+   ],
+   "text": "Alstedt",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    483,
+    629,
+    577
+   ],
+   "text": "1: siltl uhr",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    549,
+    641,
+    636
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    671,
+    524,
+    763
+   ],
+   "text": "N: 612.",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    733,
+    635,
+    874
+   ],
+   "text": "Assessoren med",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    810,
+    646,
+    914
+   ],
+   "text": "Expectance Fullm",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    881,
+    644,
+    1004
+   ],
+   "text": "Gabr: Olin",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    941,
+    630,
+    1047
+   ],
+   "text": "1: gulduse",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    1000,
+    636,
+    1091
+   ],
+   "text": "frun",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    1049,
+    626,
+    1140
+   ],
+   "text": "1. gulduse",
+   "conf": 0.912
+  }
+ ]
+}

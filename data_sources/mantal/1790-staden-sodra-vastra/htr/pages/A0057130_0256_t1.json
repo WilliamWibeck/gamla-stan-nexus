@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0256_t1.jpg",
+ "width": 891,
+ "height": 1111,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    364,
+    652,
+    454
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    434,
+    641,
+    522
+   ],
+   "text": "N: 597: til 610. v. 909",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    473,
+    642,
+    595
+   ],
+   "text": "Rådmannen",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    563,
+    642,
+    679
+   ],
+   "text": "And: Reimors",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    625,
+    620,
+    734
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    689,
+    540,
+    781
+   ],
+   "text": "son",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    732,
+    599,
+    819
+   ],
+   "text": "2 do",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    807,
+    579,
+    902
+   ],
+   "text": "don Pet Ulr¬",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    873,
+    633,
+    994
+   ],
+   "text": "årl. hyra R: 288.",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    956,
+    634,
+    1068
+   ],
+   "text": "39 dubl femst:",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1031,
+    628,
+    1108
+   ],
+   "text": "22: enkter do",
+   "conf": 0.778
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1091,
+    639,
+    1108
+   ],
+   "text": "Stockholms",
+   "conf": 0.701
+  }
+ ]
+}

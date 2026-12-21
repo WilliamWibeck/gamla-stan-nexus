@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0151_t1.jpg",
+ "width": 958,
+ "height": 1207,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    0,
+    642,
+    40
+   ],
+   "text": "Transon",
+   "conf": 0.727
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    18,
+    664,
+    134
+   ],
+   "text": "För detta Grob¬",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    97,
+    622,
+    221
+   ],
+   "text": "83 handl.n Jacob",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    165,
+    629,
+    294
+   ],
+   "text": "Galetski",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    226,
+    646,
+    357
+   ],
+   "text": "hust:",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    318,
+    646,
+    424
+   ],
+   "text": "2 Sr 2 dr",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    403,
+    647,
+    523
+   ],
+   "text": "Son Jac: Contoirs",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    495,
+    613,
+    606
+   ],
+   "text": "och skrifn vid Tolags",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    566,
+    378,
+    643
+   ],
+   "text": "Cand:",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    612,
+    596,
+    709
+   ],
+   "text": "pigan",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    726,
+    659,
+    842
+   ],
+   "text": "Skrädd: Gehne",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    806,
+    644,
+    908
+   ],
+   "text": "584 Joh: Campterg",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    864,
+    588,
+    976
+   ],
+   "text": "sinig N:o 395.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    907,
+    660,
+    1015
+   ],
+   "text": "Hust.",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    975,
+    666,
+    1091
+   ],
+   "text": "1: Sn 10",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    1075,
+    670,
+    1161
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  }
+ ]
+}

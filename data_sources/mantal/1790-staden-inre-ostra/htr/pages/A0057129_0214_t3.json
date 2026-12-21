@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0214_t3.jpg",
+ "width": 945,
+ "height": 891,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    5,
+    669,
+    95
+   ],
+   "text": "Slägtingen Johr",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    54,
+    675,
+    163
+   ],
+   "text": "Soph Arfvidsson",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    128,
+    682,
+    269
+   ],
+   "text": "Apsul: Joh: Mn",
+   "conf": 0.745
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    199,
+    713,
+    294
+   ],
+   "text": "Barth",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    262,
+    683,
+    357
+   ],
+   "text": "1: siltl uhr.",
+   "conf": 0.878
+  }
+ ]
+}

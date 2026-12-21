@@ -1,0 +1,816 @@
+{
+ "image": "R0002231_0283.jpg",
+ "width": 3000,
+ "height": 2385,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    581,
+    67,
+    974,
+    177
+   ],
+   "text": "Den 5 April",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    122,
+    1336,
+    274
+   ],
+   "text": "förändring då warit i fråga?",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    211,
+    1391,
+    336
+   ],
+   "text": "Hwilket Ankarström beswärade",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    303,
+    668,
+    413
+   ],
+   "text": "med Nej.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    351,
+    1367,
+    459
+   ],
+   "text": "5to At, til följe af nyssnämnde",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    414,
+    1361,
+    530
+   ],
+   "text": "aftal, Ankarström af Grefwe",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    479,
+    1386,
+    599
+   ],
+   "text": "Horn warit buden at åskåda",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    558,
+    1398,
+    683
+   ],
+   "text": "Operan Orphée, och jemte Grefwan",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    624,
+    1384,
+    762
+   ],
+   "text": "fått rum i Baron Hjertas loge,",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    695,
+    1396,
+    822
+   ],
+   "text": "den tredje eller fjerde från Konun¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    764,
+    1380,
+    910
+   ],
+   "text": "gens, då Ankarström och Horn",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1046,
+    836,
+    1360,
+    890
+   ],
+   "text": "hungfruerne",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    851,
+    1399,
+    976
+   ],
+   "text": "som träffades hos Fröknarne",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    917,
+    1403,
+    1040
+   ],
+   "text": "Linnerhielm, fölgts åt till Ope¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    996,
+    1402,
+    1107
+   ],
+   "text": "ran, hwarwid Ankarström Horn",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1073,
+    1383,
+    1203
+   ],
+   "text": "wetterligen, haft sina båda",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1151,
+    1414,
+    1279
+   ],
+   "text": "pistoler laddade hos sig och ärnat",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1205,
+    1412,
+    1346
+   ],
+   "text": "skjuta Konungen, men at sådant",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1298,
+    1398,
+    1434
+   ],
+   "text": "ej kunnat wårkställas, af or¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1372,
+    1411,
+    1503
+   ],
+   "text": "sak, at Konungen den gången",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1441,
+    1405,
+    1537
+   ],
+   "text": "icke kommit til sin lilla grille¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1504,
+    1405,
+    1608
+   ],
+   "text": "rade loge I anledning häraf,",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1581,
+    1363,
+    1716
+   ],
+   "text": "frågade Actor, om wid detta",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1647,
+    1406,
+    1793
+   ],
+   "text": "tilfälle Ankarström ej hade at",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1710,
+    1409,
+    1849
+   ],
+   "text": "räkna på något biträde? Swa¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1795,
+    1405,
+    1912
+   ],
+   "text": "rades: Nej. Huru han ärnå¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1868,
+    1411,
+    2001
+   ],
+   "text": "de dölja sitt brott om Konun¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1941,
+    1405,
+    2045
+   ],
+   "text": "gen i Corridoren blifwit sku¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    2016,
+    1404,
+    2129
+   ],
+   "text": "ten? Swarades: At han tänkt",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    2082,
+    1411,
+    2230
+   ],
+   "text": "springa ut genom dörren trap¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1964,
+    50,
+    2366,
+    157
+   ],
+   "text": "Den 5 April",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    127,
+    2748,
+    251
+   ],
+   "text": "porna utföre. I öfrigt hade han ej",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    194,
+    2756,
+    292
+   ],
+   "text": "warit bekymrad om följderne, u¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    268,
+    2758,
+    369
+   ],
+   "text": "tan endast tänkt, at om han un¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    324,
+    2753,
+    420
+   ],
+   "text": "dankommo, wore det wål, i an¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    404,
+    2751,
+    522
+   ],
+   "text": "nor händelse finge det blifwa",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    475,
+    1939,
+    555
+   ],
+   "text": "derwid.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    518,
+    2735,
+    638
+   ],
+   "text": "6to At Ankarström derefter en",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    599,
+    2757,
+    729
+   ],
+   "text": "gång instält sig på Dramatiska",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2495,
+    663,
+    2590,
+    714
+   ],
+   "text": "sine",
+   "conf": 0.919
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    696,
+    2542,
+    797
+   ],
+   "text": "Spectailet, och haft en af 2",
+   "conf": 0.92
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    761,
+    2741,
+    873
+   ],
+   "text": "Pistolerne laddad, för at från",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    832,
+    2673,
+    946
+   ],
+   "text": "Parterren skjuta Konungen,",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    907,
+    2740,
+    1017
+   ],
+   "text": "hwilket dock ej kunnat ske, e¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    966,
+    2746,
+    1068
+   ],
+   "text": "medan der då warit litet folk,",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1036,
+    2732,
+    1156
+   ],
+   "text": "och Konungens loge blifwit något",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1095,
+    2735,
+    1196
+   ],
+   "text": "ändrad, så at Ankarström ej",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1174,
+    2733,
+    1285
+   ],
+   "text": "känt dess ställning: At detta",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1237,
+    2717,
+    1360
+   ],
+   "text": "anslag äfwen förut warit",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1315,
+    2753,
+    1432
+   ],
+   "text": "Horn och Ribbing bekant, samt",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2569,
+    1380,
+    2737,
+    1464
+   ],
+   "text": "besök",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1383,
+    2716,
+    1505
+   ],
+   "text": "at de korrt derefter wid besök",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1451,
+    2748,
+    1568
+   ],
+   "text": "hos Ankarström, yttrat sitt miss¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1519,
+    2765,
+    1645
+   ],
+   "text": "nöje deröfwer, at Ankarströms",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1602,
+    2760,
+    1736
+   ],
+   "text": "försök mißlyckats. Actor fram¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1691,
+    2747,
+    1796
+   ],
+   "text": "stälte åter, i anledning häraf,",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2145,
+    1757,
+    2256,
+    1806
+   ],
+   "text": "noml",
+   "conf": 0.665
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1761,
+    2197,
+    1855
+   ],
+   "text": "slikama fråga:",
+   "conf": 0.876
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1763,
+    2705,
+    1870
+   ],
+   "text": "slikama fråga: Om wid detta",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2225,
+    1766,
+    2707,
+    1849
+   ],
+   "text": "Om wid detta",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1834,
+    2741,
+    1951
+   ],
+   "text": "tilfälle Ankarström ej haft nå¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1900,
+    2737,
+    2025
+   ],
+   "text": "gon, som skulle biträda honom",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1974,
+    2744,
+    2091
+   ],
+   "text": "eller befordra mordets döljan¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    2049,
+    2738,
+    2172
+   ],
+   "text": "de? Hwarå Ankarström, jem¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    2123,
+    2736,
+    2232
+   ],
+   "text": "te den anmärkning, at han ej",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    2196,
+    2729,
+    2232
+   ],
+   "text": "",
+   "conf": 0.106
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2840,
+    118,
+    2904,
+    196
+   ],
+   "text": "104.",
+   "conf": 0.879
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "image": "A0057129_0078_t3.jpg",
+ "width": 1027,
+ "height": 872,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    1,
+    637,
+    62
+   ],
+   "text": "man bortrest.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    36,
+    687,
+    171
+   ],
+   "text": "2 Gosar Er. Åkerlöf",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    115,
+    679,
+    208
+   ],
+   "text": "Pet: Londin",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    180,
+    675,
+    260
+   ],
+   "text": "pigan",
+   "conf": 0.985
+  }
+ ]
+}

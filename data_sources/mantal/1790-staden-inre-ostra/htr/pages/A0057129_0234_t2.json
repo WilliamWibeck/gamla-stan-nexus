@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0234_t2.jpg",
+ "width": 948,
+ "height": 1289,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    10,
+    669,
+    136
+   ],
+   "text": "Klockaren Chr.",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    99,
+    649,
+    186
+   ],
+   "text": "Cavlén",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    152,
+    683,
+    252
+   ],
+   "text": "utan bön under änko",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    225,
+    452,
+    324
+   ],
+   "text": "året.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    311,
+    685,
+    468
+   ],
+   "text": "Kjökmäst: mick",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    422,
+    683,
+    534
+   ],
+   "text": "Magd: Burman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    475,
+    616,
+    579
+   ],
+   "text": "datr St:",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    538,
+    619,
+    671
+   ],
+   "text": "Gosen Fr",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    633,
+    677,
+    777
+   ],
+   "text": "Kongl: Kamr",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    753,
+    655,
+    881
+   ],
+   "text": "tjenn Axel",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    821,
+    651,
+    909
+   ],
+   "text": "Friberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    879,
+    664,
+    961
+   ],
+   "text": "1: guldige",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    922,
+    673,
+    1054
+   ],
+   "text": "Hushål Cath:",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    1005,
+    679,
+    1098
+   ],
+   "text": "Anckerman",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1054,
+    673,
+    1166
+   ],
+   "text": "1. gulduse.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    1119,
+    642,
+    1211
+   ],
+   "text": "pigan",
+   "conf": 0.982
+  }
+ ]
+}

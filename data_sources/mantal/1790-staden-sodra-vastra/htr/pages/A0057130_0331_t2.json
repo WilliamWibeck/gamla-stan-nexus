@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0331_t2.jpg",
+ "width": 1051,
+ "height": 1168,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    5,
+    658,
+    137
+   ],
+   "text": "Handes Bokhål¬",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    71,
+    627,
+    202
+   ],
+   "text": "Hust: An: C:",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    138,
+    669,
+    216
+   ],
+   "text": "Nordeman i",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    199,
+    645,
+    307
+   ],
+   "text": "lefwer ej med man",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    249,
+    629,
+    324
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    380,
+    644,
+    491
+   ],
+   "text": "AdvocatFiscal.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    464,
+    623,
+    554
+   ],
+   "text": "i Am: Coll: J: E:",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    521,
+    570,
+    599
+   ],
+   "text": "Skoge",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    565,
+    642,
+    659
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    629,
+    618,
+    716
+   ],
+   "text": "frun",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    677,
+    638,
+    755
+   ],
+   "text": "1: g. up.",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    729,
+    639,
+    836
+   ],
+   "text": "2 Sr 4 dr",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    808,
+    625,
+    905
+   ],
+   "text": "drängen Pet:",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    875,
+    608,
+    952
+   ],
+   "text": "Moberg.",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    922,
+    642,
+    1026
+   ],
+   "text": "3 pegor",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    987,
+    656,
+    1091
+   ],
+   "text": "1: men med sidan",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1074,
+    604,
+    1149
+   ],
+   "text": "Meubler.",
+   "conf": 0.928
+  }
+ ]
+}

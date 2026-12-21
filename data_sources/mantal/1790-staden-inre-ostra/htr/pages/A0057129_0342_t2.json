@@ -1,0 +1,252 @@
+{
+ "image": "A0057129_0342_t2.jpg",
+ "width": 971,
+ "height": 1336,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    15,
+    650,
+    136
+   ],
+   "text": "Kocken vid Hofven",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    105,
+    654,
+    211
+   ],
+   "text": "Carl Joh: Hultberg",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    163,
+    599,
+    251
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    300,
+    679,
+    416
+   ],
+   "text": "Myntarbetarn",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    373,
+    678,
+    493
+   ],
+   "text": "Hinde Bonde¬",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    433,
+    642,
+    546
+   ],
+   "text": "hust.",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    504,
+    654,
+    601
+   ],
+   "text": "2 pigor",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    568,
+    640,
+    681
+   ],
+   "text": "tjenstl Ulr:",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    633,
+    635,
+    725
+   ],
+   "text": "Blom¬",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    684,
+    636,
+    807
+   ],
+   "text": "håller Spisqv:",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    755,
+    501,
+    846
+   ],
+   "text": "No 18.",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    856,
+    638,
+    986
+   ],
+   "text": "Skomak: Pet:",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    955,
+    602,
+    1024
+   ],
+   "text": "Serlin.",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    994,
+    646,
+    1059
+   ],
+   "text": "1 silf. uti",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    1038,
+    638,
+    1098
+   ],
+   "text": "hust.",
+   "conf": 0.749
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    1071,
+    657,
+    1172
+   ],
+   "text": "1 Sr 1 dr 2/5",
+   "conf": 0.706
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    1132,
+    663,
+    1231
+   ],
+   "text": "3: Gesäl: Er: Chris¬",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    1187,
+    673,
+    1261
+   ],
+   "text": "stophersson",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1230,
+    669,
+    1300
+   ],
+   "text": "Er: Lundqvist",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1276,
+    678,
+    1328
+   ],
+   "text": "Math. Ullström",
+   "conf": 0.945
+  }
+ ]
+}

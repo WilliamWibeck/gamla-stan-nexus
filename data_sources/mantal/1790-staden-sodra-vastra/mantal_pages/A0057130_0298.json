@@ -1,0 +1,189 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  4,
+  10,
+  22,
+  29,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 4,
+   "first": 4,
+   "last": 9,
+   "answer": {
+    "head_title": "Hr Præsidentenden",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Mstr 852: 37: 4.",
+     "65: dubl: fenst.",
+     "24 mkla do"
+    ],
+    "rent": "årle hyra"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 21,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "Jon Abr: Hebb",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Nebb",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "swägerska",
+      "name": "Lica Winter",
+      "count": 1,
+      "ages": [
+       60
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "tjenfl",
+      "name": "Joh:a 9de",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: do ehn",
+     "1: Sr uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 28,
+   "answer": {
+    "head_title": "Öfwersten",
+    "head_name": "Helsinge Liljehorn",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Sv: Hillberg",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sv: Hillberg",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 32,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Carell",
+    "head_sex": "f",
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "syster",
+      "name": "Stallmäst",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Stockenström",
+      "name": "N:",
+      "count": 1,
+      "ages": [
+       682
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 36,
+   "answer": {
+    "head_title": "Capitain",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Majoren",
+      "name": "Linde",
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "stäm",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  10,
+  22,
+  29,
+  33
+ ]
+}

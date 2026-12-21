@@ -1,0 +1,672 @@
+{
+ "image": "R0002232_0367.jpg",
+ "width": 3000,
+ "height": 2380,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    510,
+    184,
+    865,
+    317
+   ],
+   "text": "Den 4 Maji",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    289,
+    1403,
+    406
+   ],
+   "text": "styrka afsigten med Herr Cancellie",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    362,
+    1373,
+    463
+   ],
+   "text": "Rådets sednare förehafwande.",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    447,
+    1356,
+    556
+   ],
+   "text": "Öfwerste Lieutenanten Liljehoms",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    518,
+    1356,
+    621
+   ],
+   "text": "berättelse wore äfwen i den delen",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    602,
+    1332,
+    694
+   ],
+   "text": "bestyrkt af sammanhanget",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    675,
+    1356,
+    760
+   ],
+   "text": "med saken, och derigenom",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    735,
+    1361,
+    835
+   ],
+   "text": "skulle åtminståne det före¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    809,
+    1342,
+    906
+   ],
+   "text": "bärande, at Herr Cancellie Rå¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    907,
+    1342,
+    1008
+   ],
+   "text": "det ey förr än den 14 Martii",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    961,
+    1343,
+    1081
+   ],
+   "text": "haft någon underrättelse,",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1044,
+    1365,
+    1148
+   ],
+   "text": "blifwa mindre troligt; äf¬",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1095,
+    1365,
+    1221
+   ],
+   "text": "wen som den och gåfwo där",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1172,
+    1395,
+    1272
+   ],
+   "text": "til anledning, at Herr Cancellie",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1240,
+    1384,
+    1364
+   ],
+   "text": "Rådet, på sätt öfwerste Lieu¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1300,
+    1381,
+    1420
+   ],
+   "text": "tenanten Liljehom anfördt, kun¬",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1387,
+    1338,
+    1492
+   ],
+   "text": "nat wara hufwudman",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1443,
+    1375,
+    1574
+   ],
+   "text": "för den tilämnade Revolu¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1499,
+    1389,
+    1630
+   ],
+   "text": "tions planen och lemnade skjä¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1600,
+    1387,
+    1711
+   ],
+   "text": "liga mißtankar emot Herr",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1659,
+    1375,
+    1782
+   ],
+   "text": "Cancellie Rådet, at redan för¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1752,
+    1360,
+    1871
+   ],
+   "text": "ut hafwa kunnat den",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1831,
+    1366,
+    1942
+   ],
+   "text": "samma anlägga. Sluteligen",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1895,
+    1328,
+    2000
+   ],
+   "text": "bestred actor det af Herr",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1974,
+    1361,
+    2081
+   ],
+   "text": "Cancellie Rådet honom till",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    2029,
+    1391,
+    2141
+   ],
+   "text": "witte mißtag, at hafwa tagits",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1221,
+    2094,
+    1351,
+    2141
+   ],
+   "text": "Herr",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    2099,
+    1367,
+    2141
+   ],
+   "text": "",
+   "conf": 0.623
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2800,
+    128,
+    2858,
+    202
+   ],
+   "text": "25.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1849,
+    174,
+    2237,
+    284
+   ],
+   "text": "Den 4 Maji",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1648,
+    282,
+    2587,
+    375
+   ],
+   "text": "Herr Cancellie rådet till last",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    357,
+    2612,
+    452
+   ],
+   "text": "hwad som han icke sjelf erkändt",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1620,
+    435,
+    2605,
+    510
+   ],
+   "text": "eller ej blifwit honom öfwerbrudist",
+   "conf": 0.887
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1646,
+    508,
+    2589,
+    588
+   ],
+   "text": "och sade actor sig hafwa noga",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    566,
+    2586,
+    668
+   ],
+   "text": "fölgt Herr Concellie Rådets",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1637,
+    652,
+    2575,
+    747
+   ],
+   "text": "egne berättelser och hafwa",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    717,
+    2587,
+    824
+   ],
+   "text": "grundat sitt påstående på det",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    801,
+    2575,
+    902
+   ],
+   "text": "som deruti innefattas",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    868,
+    2595,
+    965
+   ],
+   "text": "och woro en fölgd deraf,",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1631,
+    931,
+    2577,
+    1041
+   ],
+   "text": "samt för öfrigt skulle",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1636,
+    1001,
+    2571,
+    1116
+   ],
+   "text": "styrka afsigten med",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1625,
+    1056,
+    2604,
+    1192
+   ],
+   "text": "Herr Cancellie Rådets för¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1163,
+    2595,
+    1274
+   ],
+   "text": "hållande, hwarföre ock",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1631,
+    1233,
+    2603,
+    1324
+   ],
+   "text": "Actor ytterligare åbero¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    1293,
+    2605,
+    1398
+   ],
+   "text": "pade sig hwad nämde deß",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    1371,
+    2614,
+    1472
+   ],
+   "text": "sluteliga påstående inne¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    1447,
+    1911,
+    1524
+   ],
+   "text": "håller.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1720,
+    1513,
+    2598,
+    1617
+   ],
+   "text": "Herr Cancellie Rådebron",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1587,
+    2595,
+    1672
+   ],
+   "text": "Engeström yttrade sig, at den",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1640,
+    2615,
+    1749
+   ],
+   "text": "af Actor honom gjorde före¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1632,
+    1724,
+    2637,
+    1835
+   ],
+   "text": "bräelse, som skulle Herr Cancellie",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1625,
+    1785,
+    2615,
+    1901
+   ],
+   "text": "Rådets berättelser och anfö¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1614,
+    1886,
+    2603,
+    1974
+   ],
+   "text": "randen i målet icke inne¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1955,
+    2641,
+    2050
+   ],
+   "text": "fatta sanning och upriktig¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1616,
+    2023,
+    2611,
+    2111
+   ],
+   "text": "het, utan at Herr Cancellie",
+   "conf": 0.988
+  }
+ ]
+}

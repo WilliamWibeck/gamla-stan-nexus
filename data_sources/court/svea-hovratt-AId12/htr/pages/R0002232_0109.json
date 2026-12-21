@@ -1,0 +1,852 @@
+{
+ "image": "R0002232_0109.jpg",
+ "width": 3000,
+ "height": 2395,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    666,
+    71,
+    1158,
+    210
+   ],
+   "text": "Den 20 April",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    176,
+    1334,
+    283
+   ],
+   "text": "at twå pistoler och twänne småpuffertar",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    254,
+    1332,
+    349
+   ],
+   "text": "jemte Fjorton stycken Blykulor Fre¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    321,
+    1322,
+    416
+   ],
+   "text": "dags aftonen warit liggande på bor¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    380,
+    1322,
+    464
+   ],
+   "text": "det, hade om Lördags morgonen den",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    446,
+    1319,
+    532
+   ],
+   "text": "ena pistolen legat på ett annat",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    506,
+    1318,
+    605
+   ],
+   "text": "ställe och haft utseende, som hade",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    569,
+    1326,
+    667
+   ],
+   "text": "den warit afskuten, emedan på",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    634,
+    1250,
+    741
+   ],
+   "text": "pipan omkring Långpannan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    702,
+    1319,
+    801
+   ],
+   "text": "funnits damb af krutrök, som",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    769,
+    1309,
+    875
+   ],
+   "text": "Kruus aftorkat; Af Kulorne ha¬",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    839,
+    1320,
+    942
+   ],
+   "text": "de Tolf stycken warit borta och en¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    903,
+    1215,
+    1010
+   ],
+   "text": "dast twänne legat qwar;",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    974,
+    1307,
+    1080
+   ],
+   "text": "Hwilken angifwelse Kruus nu",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1047,
+    1305,
+    1142
+   ],
+   "text": "ytterligare erkände, med den",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    680,
+    1117,
+    1310,
+    1207
+   ],
+   "text": "pistolerne och Kulorne",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1118,
+    668,
+    1223
+   ],
+   "text": "förklaring,",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1178,
+    1319,
+    1287
+   ],
+   "text": "om aftonen legat i ordning",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1238,
+    1315,
+    1339
+   ],
+   "text": "uti fenstret, men Lördags mor¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1315,
+    1312,
+    1412
+   ],
+   "text": "gonen hade blott den ena pisto¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1377,
+    1311,
+    1488
+   ],
+   "text": "len funnits liggande i Fenstret",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1455,
+    1093,
+    1558
+   ],
+   "text": "och den andra på bordet.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    1520,
+    647,
+    1630
+   ],
+   "text": "Baron",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    1529,
+    1311,
+    1634
+   ],
+   "text": "Baron Funck bestridde alde¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1595,
+    1308,
+    1695
+   ],
+   "text": "les at han warit afklädd, min¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    75,
+    1602,
+    309,
+    1692
+   ],
+   "text": "# berörde af",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1664,
+    956,
+    1758
+   ],
+   "text": "dre legat, då Kruus",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    75,
+    1667,
+    294,
+    1739
+   ],
+   "text": "ton gått ifrån",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    982,
+    1674,
+    1302,
+    1774
+   ],
+   "text": "endast af¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    75,
+    1719,
+    300,
+    1785
+   ],
+   "text": "Baronen, utan",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1735,
+    1048,
+    1824
+   ],
+   "text": "dragit honom Råcken.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    75,
+    1776,
+    268,
+    1834
+   ],
+   "text": "hade Kruus",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1795,
+    1301,
+    1908
+   ],
+   "text": "Enär ÖfwerStåthållare Em¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1862,
+    1311,
+    1963
+   ],
+   "text": "betets Protocoll, i hwad det rörer",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1933,
+    1294,
+    2038
+   ],
+   "text": "Baron Funck, hans wistande",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    2013,
+    1288,
+    2122
+   ],
+   "text": "och företagande om aftonen",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    2083,
+    1307,
+    2183
+   ],
+   "text": "den 16. Martii, natten och den",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    2162,
+    1268,
+    2183
+   ],
+   "text": "Inkelt till stadzens",
+   "conf": 0.395
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2016,
+    74,
+    2421,
+    198
+   ],
+   "text": "Den 20 April.",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1707,
+    167,
+    2673,
+    286
+   ],
+   "text": "följande dagen, nu för Baronen",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1700,
+    256,
+    2675,
+    375
+   ],
+   "text": "uplästes, erkände han dess innehåll",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    321,
+    2659,
+    414
+   ],
+   "text": "i det mästa; dock med åtskillige an¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1697,
+    389,
+    2662,
+    499
+   ],
+   "text": "märkningar och förklaringar, för",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1776,
+    439,
+    1859,
+    476
+   ],
+   "text": "nette",
+   "conf": 0.49
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    441,
+    2660,
+    546
+   ],
+   "text": "at wisa, det hans yttranden inför",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    500,
+    2650,
+    605
+   ],
+   "text": "Öfwer Ståthållare Embetet ej al¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    570,
+    2645,
+    665
+   ],
+   "text": "tid skola blifwit rätt fattade",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    634,
+    2657,
+    751
+   ],
+   "text": "samt upgaf nu förloppet på föl¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    697,
+    2053,
+    788
+   ],
+   "text": "jande sätt:",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    753,
+    2642,
+    856
+   ],
+   "text": "At, efter Concertens slut hos",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    817,
+    2649,
+    910
+   ],
+   "text": "Müller, hwarunder Kammare",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    888,
+    2643,
+    988
+   ],
+   "text": "Junkaren Grefwe Claës Horn",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    949,
+    2672,
+    1053
+   ],
+   "text": "infunnit sig i förstufvan samt",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1014,
+    2650,
+    1121
+   ],
+   "text": "begärt och fått låna Barons sa¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    1078,
+    2630,
+    1185
+   ],
+   "text": "bel, och sedan Baron, jemte",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1158,
+    2639,
+    1255
+   ],
+   "text": "de öfrige Gästerne hos Müller",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1222,
+    2655,
+    1303
+   ],
+   "text": "souperat och litet efter klåckan",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1297,
+    2635,
+    1393
+   ],
+   "text": "Tolf på natten skiljts åt, hade",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    1358,
+    2612,
+    1455
+   ],
+   "text": "Baron gått i sin kammare",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1424,
+    2237,
+    1527
+   ],
+   "text": "för at lägga sig.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1754,
+    1481,
+    2665,
+    1586
+   ],
+   "text": "Sedan Drängen Kruus afdra¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1550,
+    2643,
+    1645
+   ],
+   "text": "git Baron Råcken och gåts sin",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1613,
+    2649,
+    1709
+   ],
+   "text": "wäg, hade, under det Baron vi¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1680,
+    2645,
+    1783
+   ],
+   "text": "dare afklädt sig, någon bultat",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1747,
+    2640,
+    1841
+   ],
+   "text": "på Barons kammar dörr, och",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1812,
+    2638,
+    1920
+   ],
+   "text": "enär Baron, i anledning der¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1887,
+    2639,
+    1978
+   ],
+   "text": "af, öpnat dörren, hade Stall¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1952,
+    2642,
+    2075
+   ],
+   "text": "mästaren Henric Bruse, hvil¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    2032,
+    2642,
+    2143
+   ],
+   "text": "ken efter Baron blifvit qwar¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    2100,
+    2640,
+    2193
+   ],
+   "text": "hos Müller, inkommit i rum¬",
+   "conf": 0.998
+  }
+ ]
+}

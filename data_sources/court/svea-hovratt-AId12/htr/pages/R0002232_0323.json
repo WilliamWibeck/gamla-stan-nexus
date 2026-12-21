@@ -1,0 +1,816 @@
+{
+ "image": "R0002232_0323.jpg",
+ "width": 3000,
+ "height": 2452,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    581,
+    83,
+    916,
+    168
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    160,
+    1243,
+    271
+   ],
+   "text": "wäl upbrändt de lösa tankar",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    254,
+    1268,
+    343
+   ],
+   "text": "derom, som jag öfwerkommit.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    317,
+    1254,
+    412
+   ],
+   "text": "Och detta lär Eder Excellence och",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    385,
+    1263,
+    477
+   ],
+   "text": "Höglofl: Kongl: HofRätten finna",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    457,
+    1258,
+    546
+   ],
+   "text": "wara i högsta måtton oskyll¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    535,
+    1236,
+    620
+   ],
+   "text": "digt. Af annan beskaffenhet",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    606,
+    1247,
+    700
+   ],
+   "text": "måste wäl en plan til en Re¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    679,
+    1273,
+    768
+   ],
+   "text": "volution nödwändigt wara.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    732,
+    1264,
+    833
+   ],
+   "text": "En sådan har jag aldrig sett",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    801,
+    1269,
+    909
+   ],
+   "text": "och aldrig några lösa tankar",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    871,
+    1238,
+    965
+   ],
+   "text": "derom. Af mina berättelser",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    936,
+    1265,
+    1038
+   ],
+   "text": "och af Protocollerne lär icke fin¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1014,
+    1257,
+    1115
+   ],
+   "text": "nas minsta sporr, at så skul¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1092,
+    1281,
+    1188
+   ],
+   "text": "le wara; Utan har wäl Herr",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1166,
+    1266,
+    1255
+   ],
+   "text": "Actor blandat detta med äm¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1229,
+    1257,
+    1333
+   ],
+   "text": "net om jämkning i Regerings",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1297,
+    1248,
+    1395
+   ],
+   "text": "Formen. En mißskrifning lär",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1360,
+    1259,
+    1454
+   ],
+   "text": "det wara då Herr Actor näm¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1432,
+    1263,
+    1531
+   ],
+   "text": "ner, at det prat jag hördt om",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1048,
+    1503,
+    1139,
+    1553
+   ],
+   "text": "rätt",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1508,
+    1036,
+    1600
+   ],
+   "text": "ändring i Regerings",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1057,
+    1526,
+    1264,
+    1600
+   ],
+   "text": "och Arre¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1580,
+    1213,
+    1678
+   ],
+   "text": "steringar hade sports under",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1649,
+    1245,
+    1746
+   ],
+   "text": "1788 års Fälttåg i Finland.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1723,
+    1237,
+    1839
+   ],
+   "text": "Om Eder Excellence och Höglofl:",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1782,
+    1235,
+    1887
+   ],
+   "text": "Kong. HofRätten täckes är¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1850,
+    1255,
+    1960
+   ],
+   "text": "indra sig en så liten omstän¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1926,
+    1245,
+    2019
+   ],
+   "text": "dighet, så war först i Proto¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1988,
+    1189,
+    2097
+   ],
+   "text": "collet infördt 1789, men på",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    2076,
+    1273,
+    2153
+   ],
+   "text": "min ärindran rättades det wid",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    2141,
+    1257,
+    2244
+   ],
+   "text": "justeringen, til 1790, fem jag det",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1073,
+    2238,
+    1257,
+    2295
+   ],
+   "text": "wär¬",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1984,
+    105,
+    2311,
+    189
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1751,
+    174,
+    2690,
+    273
+   ],
+   "text": "wärkeligen sagt hade. Hän¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1750,
+    248,
+    2680,
+    341
+   ],
+   "text": "delserne i Frankrike hade gjordt",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1748,
+    317,
+    2649,
+    398
+   ],
+   "text": "det ordet Revolution til et all¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1750,
+    381,
+    2667,
+    483
+   ],
+   "text": "mant tale ämne. När deref¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1749,
+    451,
+    2659,
+    547
+   ],
+   "text": "ter Hans Kongl. Maijst och Hans",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1751,
+    522,
+    2707,
+    619
+   ],
+   "text": "Kongl: Höghet Hertigen af Söder¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1754,
+    585,
+    2666,
+    677
+   ],
+   "text": "manland förenämnde år 1790",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1750,
+    661,
+    2683,
+    731
+   ],
+   "text": "med Stora och Lilla Flottan lå¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1754,
+    717,
+    2689,
+    807
+   ],
+   "text": "go uti Wiken wid Björkö och man",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1757,
+    775,
+    2677,
+    880
+   ],
+   "text": "på längre tid faknade säkra",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1755,
+    845,
+    2681,
+    948
+   ],
+   "text": "underrättelser derifrån, frug¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1759,
+    915,
+    2710,
+    993
+   ],
+   "text": "tade man at olyckor kunde här¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1757,
+    979,
+    2694,
+    1060
+   ],
+   "text": "da, och man kunde icke förutse",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1755,
+    1035,
+    2654,
+    1132
+   ],
+   "text": "at de Höga Herrarne med så",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1757,
+    1112,
+    2686,
+    1220
+   ],
+   "text": "mycken tapperhet och framgång",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1756,
+    1177,
+    2684,
+    1288
+   ],
+   "text": "skulle slå sig igenom en öfwer¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1757,
+    1253,
+    2679,
+    1360
+   ],
+   "text": "lagsen Fientelig Sjömagt, som",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2159,
+    1317,
+    2367,
+    1373
+   ],
+   "text": "troddes",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2298,
+    1329,
+    2676,
+    1435
+   ],
+   "text": "hafwa för¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1759,
+    1339,
+    2281,
+    1425
+   ],
+   "text": "derjämte kunde",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1757,
+    1408,
+    2674,
+    1517
+   ],
+   "text": "delen af belägenheten på sin",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1758,
+    1470,
+    2704,
+    1574
+   ],
+   "text": "sida: I osäkerheten huru det kun¬",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1757,
+    1542,
+    2691,
+    1637
+   ],
+   "text": "de aflöpa, hwiskades då, at, om",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1759,
+    1606,
+    2665,
+    1711
+   ],
+   "text": "olyckan skulle träffa de Höge",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1764,
+    1672,
+    2664,
+    1771
+   ],
+   "text": "Herrarne, kunde det ge an¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1757,
+    1748,
+    2686,
+    1845
+   ],
+   "text": "ledning til en Revolution, där¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1753,
+    1816,
+    2678,
+    1924
+   ],
+   "text": "wid de Embetsmän, som kunde",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1753,
+    1879,
+    2702,
+    1982
+   ],
+   "text": "anses hinderlige, möjeligen kun¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1754,
+    1954,
+    2688,
+    2054
+   ],
+   "text": "de bli arresterade; Men icke hörde",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1761,
+    2022,
+    2679,
+    2108
+   ],
+   "text": "jag någon såga, at han fö¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1758,
+    2093,
+    2684,
+    2171
+   ],
+   "text": "rehade eller wiste, at någon",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1755,
+    2154,
+    2705,
+    2268
+   ],
+   "text": "annan förehade något sådant.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2504,
+    2230,
+    2626,
+    2303
+   ],
+   "text": "Jag",
+   "conf": 0.983
+  }
+ ]
+}

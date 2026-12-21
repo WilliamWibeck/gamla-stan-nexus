@@ -1,0 +1,187 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  14,
+  18,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 13,
+   "answer": {
+    "head_title": "Viotualie Handl:",
+    "head_name": "Er: Ljusberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "systren",
+      "name": "Cath:a",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "bodgosar",
+      "name": "Jon: Schyberg",
+      "count": 1,
+      "ages": [
+       2,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "E: P: Scholdberg",
+      "count": 1,
+      "ages": [
+       88,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "10: dubl: samstl:",
+     "1: enkel do",
+     "1: silf. uhr."
+    ],
+    "rent": "Rs: 56: 32."
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 17,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Änkl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: Rothe",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Magd:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "do Må Sta",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 30,
+   "answer": {
+    "head_title": "HusPredikanten",
+    "head_name": "Nils Ljusberg",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "sos",
+      "name": "Præsid: Leijonhufvud",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Madsdr Sara Holm",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "foster dottr",
+      "name": "Mo",
+      "count": 1,
+      "ages": [
+       37
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Cath: Silfverlad",
+      "count": 1,
+      "ages": [
+       37
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1. silfverse",
+     "P P",
+     "4: dubl. fenstl.",
+     "3 en kl: do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 31,
+   "answer": {
+    "head_title": "Claßon",
+    "head_name": "Perßon i Kopper",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  14,
+  18,
+  31
+ ]
+}

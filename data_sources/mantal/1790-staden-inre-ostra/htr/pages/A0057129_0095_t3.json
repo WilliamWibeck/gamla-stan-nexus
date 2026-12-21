@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0095_t3.jpg",
+ "width": 845,
+ "height": 958,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    1,
+    611,
+    80
+   ],
+   "text": "makare Änkan",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    33,
+    583,
+    107
+   ],
+   "text": "Lottscher",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    84,
+    613,
+    215
+   ],
+   "text": "Apehul: Hindr.",
+   "conf": 0.768
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    144,
+    617,
+    227
+   ],
+   "text": "Halmberg",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    193,
+    615,
+    280
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    260,
+    625,
+    390
+   ],
+   "text": "Ajosen Gudman",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    321,
+    627,
+    409
+   ],
+   "text": "Lundgren",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    380,
+    624,
+    511
+   ],
+   "text": "Jungfru Hedia",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    444,
+    626,
+    543
+   ],
+   "text": "Enmarck",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    521,
+    621,
+    621
+   ],
+   "text": "2 pigor",
+   "conf": 0.805
+  }
+ ]
+}

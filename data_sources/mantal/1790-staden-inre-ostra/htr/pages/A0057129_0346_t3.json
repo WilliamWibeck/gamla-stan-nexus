@@ -1,0 +1,48 @@
+{
+ "image": "A0057129_0346_t3.jpg",
+ "width": 968,
+ "height": 814,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    69,
+    658,
+    171
+   ],
+   "text": "Handlanden",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    132,
+    691,
+    253
+   ],
+   "text": "Argira Adam",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    194,
+    652,
+    297
+   ],
+   "text": "från. Peranten",
+   "conf": 0.922
+  }
+ ]
+}

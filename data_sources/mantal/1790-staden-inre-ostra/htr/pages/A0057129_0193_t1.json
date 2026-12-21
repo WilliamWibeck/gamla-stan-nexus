@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0193_t1.jpg",
+ "width": 962,
+ "height": 1010,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    377,
+    625,
+    462
+   ],
+   "text": "Transport",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    409,
+    610,
+    535
+   ],
+   "text": "Strumpwäf.",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    500,
+    602,
+    629
+   ],
+   "text": "Gesä. Johan",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    558,
+    628,
+    670
+   ],
+   "text": "Sunnerström",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    636,
+    621,
+    746
+   ],
+   "text": "sor Waller N: 523.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    769,
+    622,
+    911
+   ],
+   "text": "Do Nils Gollet",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    867,
+    630,
+    996
+   ],
+   "text": "hos Bergmarck N. 524.",
+   "conf": 0.94
+  }
+ ]
+}

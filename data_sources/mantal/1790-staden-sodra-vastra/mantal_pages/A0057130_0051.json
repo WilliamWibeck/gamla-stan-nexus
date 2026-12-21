@@ -1,0 +1,258 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  5,
+  17,
+  22,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "kammerer",
+      "name": "och Bok",
+      "count": 1,
+      "ages": [
+       2,
+       15
+      ]
+     },
+     {
+      "role": "län",
+      "name": "Som",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "hål",
+      "name": "i Bemell",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 15,
+   "answer": {
+    "head_title": "Comissn",
+    "head_name": "Joh: Fr:",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Som Boktz",
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       80,
+       4
+      ]
+     },
+     {
+      "role": "schultz",
+      "name": "59 Som Boktz",
+      "count": 1,
+      "ages": [
+       2,
+       4,
+       15,
+       18
+      ]
+     },
+     {
+      "role": "schultz",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       100
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       4,
+       4,
+       16
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 10,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Aller",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     }
+    ],
+    "items": [
+     "1 Sr uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 21,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Nils Löfvengren",
+    "head_sex": null,
+    "head_age": 5,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: Sr uhr",
+     "1 gd uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 26,
+   "answer": {
+    "head_title": "Den Gust: Ad:",
+    "head_name": "Cont:",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "sr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 2,
+      "ages": [
+       16,
+       16
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "2 dr 5 öre"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 33,
+   "answer": {
+    "head_title": "Ann 79 SilfwerKneckten",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Er: Löfström",
+      "count": 1,
+      "ages": [
+       34
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       1,
+       5,
+       5
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       24,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "Spisqw"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  5,
+  17,
+  22,
+  27
+ ]
+}

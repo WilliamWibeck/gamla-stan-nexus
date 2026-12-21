@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0117_t2.jpg",
+ "width": 910,
+ "height": 939,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    4,
+    621,
+    93
+   ],
+   "text": "Ahrson Nils",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    47,
+    647,
+    131
+   ],
+   "text": "Molander",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    194,
+    655,
+    330
+   ],
+   "text": "Skrädd: Adam",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    293,
+    602,
+    378
+   ],
+   "text": "Enderberg",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    349,
+    613,
+    448
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    407,
+    648,
+    499
+   ],
+   "text": "hust.",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    468,
+    633,
+    557
+   ],
+   "text": "1: gulduse",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    520,
+    638,
+    647
+   ],
+   "text": "Jungföre Gr:",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    600,
+    641,
+    674
+   ],
+   "text": "Bergman",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    655,
+    642,
+    789
+   ],
+   "text": "2: Gosar Jan",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    717,
+    655,
+    806
+   ],
+   "text": "Bergqvist",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    770,
+    693,
+    886
+   ],
+   "text": "Pet: Nyström",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    838,
+    680,
+    904
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  }
+ ]
+}

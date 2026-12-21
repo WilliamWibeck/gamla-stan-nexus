@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0339_t1.jpg",
+ "width": 901,
+ "height": 1032,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    390,
+    667,
+    496
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    467,
+    647,
+    596
+   ],
+   "text": "Notarien Carl",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    552,
+    692,
+    658
+   ],
+   "text": "P: Lennegrens",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    626,
+    570,
+    709
+   ],
+   "text": "i Com: Call:",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    675,
+    656,
+    755
+   ],
+   "text": "frun",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    722,
+    651,
+    815
+   ],
+   "text": "1: gt uhr",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    770,
+    667,
+    895
+   ],
+   "text": "Syster dottre",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    854,
+    695,
+    960
+   ],
+   "text": "Joh: Chr. Malmstedt of",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    929,
+    669,
+    1004
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0337_t2.jpg",
+ "width": 910,
+ "height": 998,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    14,
+    656,
+    142
+   ],
+   "text": "Kryddkräm",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    87,
+    217,
+    192
+   ],
+   "text": "94",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    107,
+    701,
+    202
+   ],
+   "text": "Er: Nybom.",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    168,
+    647,
+    253
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    230,
+    661,
+    326
+   ],
+   "text": "tjustl",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    286,
+    662,
+    399
+   ],
+   "text": "Bodgören J: C:",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    350,
+    636,
+    425
+   ],
+   "text": "Säfbom",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    403,
+    647,
+    487
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    463,
+    678,
+    563
+   ],
+   "text": "pigan",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    575,
+    679,
+    734
+   ],
+   "text": "Angs HusgerådsKam¬",
+   "conf": 0.763
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    672,
+    638,
+    776
+   ],
+   "text": "dreng. Chr:",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    732,
+    697,
+    806
+   ],
+   "text": "Damm",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    451,
+    783,
+    690,
+    846
+   ],
+   "text": "Hust.",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    815,
+    698,
+    923
+   ],
+   "text": "dotter An: Gr — 1",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    891,
+    699,
+    968
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "image": "R0002231_0077.jpg",
+ "width": 3000,
+ "height": 2397,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    646,
+    80,
+    1056,
+    147
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    128,
+    1364,
+    244
+   ],
+   "text": "kunde påminna sig hafwa hört",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    224,
+    1314,
+    336
+   ],
+   "text": "dem ropa, at elden wore lös, och",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    293,
+    1352,
+    414
+   ],
+   "text": "at han ej eller wiste, hwarföre",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    380,
+    1373,
+    504
+   ],
+   "text": "de til sådan myckenhet å et stäl¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    489,
+    1306,
+    592
+   ],
+   "text": "se woro samlade, dertil han",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    578,
+    1359,
+    680
+   ],
+   "text": "likwäl trodde sig finna orsaken",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    666,
+    1348,
+    786
+   ],
+   "text": "uti den trängsel, som wanli¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    735,
+    1329,
+    880
+   ],
+   "text": "gen å de närmast til dant¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    836,
+    1371,
+    974
+   ],
+   "text": "sen belägne ställen inträffa¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    963,
+    381,
+    1038
+   ],
+   "text": "de.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    995,
+    1308,
+    1122
+   ],
+   "text": "Uppå gifwen anledning be¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1087,
+    1314,
+    1191
+   ],
+   "text": "rättade Ankarström, det Grufve",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1166,
+    1338,
+    1283
+   ],
+   "text": "Clas Horn, då han fredags afto¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1258,
+    1350,
+    1362
+   ],
+   "text": "nen innan masqueraden börjades,",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1330,
+    1354,
+    1463
+   ],
+   "text": "war hos Ankarström och afhämta¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1421,
+    1310,
+    1552
+   ],
+   "text": "de den swarta Domino, som",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    1499,
+    1366,
+    1652
+   ],
+   "text": "Ankarström åt honom hyrk, hade",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1613,
+    1387,
+    1741
+   ],
+   "text": "uti Ankarströms rum qvarlämnat",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1698,
+    1359,
+    1820
+   ],
+   "text": "sin Surtont, som war af dub¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    1789,
+    1306,
+    1901
+   ],
+   "text": "belt fris; och då den Surtout,",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1863,
+    1389,
+    2000
+   ],
+   "text": "som, efter hwad ofwanförmält",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    1974,
+    1375,
+    2087
+   ],
+   "text": "är, uti Ankarströms rum blifwit",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    2047,
+    1330,
+    2156
+   ],
+   "text": "funnen och hit uphämtad, nu",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1888,
+    71,
+    2312,
+    149
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    141,
+    2694,
+    249
+   ],
+   "text": "för Ankarström upwistes, widkän¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    230,
+    2615,
+    345
+   ],
+   "text": "des han den samma, såsom",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    306,
+    2661,
+    424
+   ],
+   "text": "Grefwe Horn tilhörig, och för¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    396,
+    2704,
+    512
+   ],
+   "text": "klarade, på tilfrågan, det hans",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    469,
+    2707,
+    605
+   ],
+   "text": "bror Ryttmästaren Ankarström",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    555,
+    2654,
+    690
+   ],
+   "text": "ej wore ägare af någon så",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    627,
+    2722,
+    772
+   ],
+   "text": "beskaffad Surtont; Tilläggandes",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    729,
+    2719,
+    865
+   ],
+   "text": "widare, at han en gång råkat",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    819,
+    2680,
+    948
+   ],
+   "text": "Grefwe Horn på masqueraden,",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    898,
+    2684,
+    1014
+   ],
+   "text": "då de icke haft annat sam¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    990,
+    2702,
+    1116
+   ],
+   "text": "tal, än at Ankarström frågat",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1080,
+    2692,
+    1207
+   ],
+   "text": "Grefven, om hans Swäger¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1179,
+    2698,
+    1291
+   ],
+   "text": "skor woro der. Sedan hade han",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1262,
+    2674,
+    1387
+   ],
+   "text": "icke träffat Grefwen, som",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1360,
+    2641,
+    1483
+   ],
+   "text": "sluppit ut tidigt, och straxt",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    1453,
+    2712,
+    1587
+   ],
+   "text": "efter det skottet war lossadt;",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1545,
+    2705,
+    1668
+   ],
+   "text": "hwilket och Herr Lagmannen",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1627,
+    2641,
+    1761
+   ],
+   "text": "Lilljensparre besannade, med",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1717,
+    2676,
+    1865
+   ],
+   "text": "förmälan, det Grefwe Horn,",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1812,
+    2689,
+    1941
+   ],
+   "text": "i anseende til sin Frus sjuk¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1907,
+    2694,
+    2053
+   ],
+   "text": "lighet, af Herr Lagmannen",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1983,
+    2658,
+    2137
+   ],
+   "text": "begärt och ärhållit tilstånd",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    2081,
+    2700,
+    2180
+   ],
+   "text": "at gå ifrån Masquerade Sa¬",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2755,
+    81,
+    2797,
+    164
+   ],
+   "text": "48",
+   "conf": 0.905
+  }
+ ]
+}

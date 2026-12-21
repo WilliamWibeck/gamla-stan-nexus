@@ -1,0 +1,552 @@
+{
+ "image": "R0002231_0080.jpg",
+ "width": 3000,
+ "height": 2358,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    590,
+    95,
+    977,
+    184
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    165,
+    1325,
+    279
+   ],
+   "text": "Litet derefter hade åter fem styc¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    252,
+    1328,
+    366
+   ],
+   "text": "ken ankommit, hwilka ock för¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    343,
+    1328,
+    458
+   ],
+   "text": "fogat sig til de förre, så at de",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    416,
+    1346,
+    545
+   ],
+   "text": "tilsammans utgiort nio stycken,",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    514,
+    1341,
+    648
+   ],
+   "text": "som fölgts åt och talat förtro¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    612,
+    1320,
+    751
+   ],
+   "text": "ligt: Alla desse woro klädde i",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    697,
+    1316,
+    820
+   ],
+   "text": "Swart Domino; men om de",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    761,
+    1329,
+    952
+   ],
+   "text": "haft lika hattar och masquer",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    868,
+    1316,
+    1044
+   ],
+   "text": "med den förstnämde, kunde",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1030,
+    1332,
+    1159
+   ],
+   "text": "Fagetberg ej så noga påminna",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    1102,
+    1310,
+    1252
+   ],
+   "text": "sig. Omkring Klockan Tolf",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1226,
+    1345,
+    1347
+   ],
+   "text": "syntes Kongl. Majts omasque¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1305,
+    1312,
+    1435
+   ],
+   "text": "rad i sin Lilla Loge, med en",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1415,
+    1332,
+    1540
+   ],
+   "text": "Herre bredewid sig. När of¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1506,
+    1278,
+    1614
+   ],
+   "text": "wannämde Domino masquer,",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1603,
+    1313,
+    1725
+   ],
+   "text": "som då woro öfwerst uppå",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1685,
+    1334,
+    1797
+   ],
+   "text": "i Salen wid orchestern, blefvo",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1771,
+    1348,
+    1914
+   ],
+   "text": "Konungen warse, hade de gått",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1868,
+    1334,
+    2026
+   ],
+   "text": "hastigt utföre, stadnat midt",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1971,
+    1326,
+    2121
+   ],
+   "text": "för Logen, sedt på Konungen",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    2056,
+    1354,
+    2163
+   ],
+   "text": "och wiskat sins emellan, hwil¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1979,
+    93,
+    2467,
+    173
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    170,
+    2712,
+    279
+   ],
+   "text": "ket wäkt upmärksamhet hos",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    258,
+    2714,
+    369
+   ],
+   "text": "Fagerberg, som då börjat fruk¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    338,
+    2689,
+    453
+   ],
+   "text": "ta at någon ting wore å",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    404,
+    2705,
+    562
+   ],
+   "text": "färde. Efter någon stund ha¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    503,
+    2674,
+    633
+   ],
+   "text": "de Logen blifwit tilsluten, då",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    588,
+    2711,
+    717
+   ],
+   "text": "det masquerade Sällskapet sking¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    694,
+    2691,
+    824
+   ],
+   "text": "Dato och dett sig i flere flor¬",
+   "conf": 0.912
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    792,
+    2705,
+    903
+   ],
+   "text": "kar, två, tre i fyra i hwar¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    868,
+    2707,
+    1010
+   ],
+   "text": "thera, derefter missiquen bön¬",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    976,
+    2684,
+    1094
+   ],
+   "text": "jats, och sedan twänne minu¬",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1055,
+    2739,
+    1188
+   ],
+   "text": "etter och en quadrille blifwit spel¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1158,
+    2678,
+    1275
+   ],
+   "text": "te samt andra quadrillen",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    1239,
+    2701,
+    1380
+   ],
+   "text": "begynts, då, efter hwad Ja¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1341,
+    2709,
+    1473
+   ],
+   "text": "gerberg sig förestält, Konungen",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    1431,
+    2699,
+    1563
+   ],
+   "text": "skall inkommit, hade den",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1523,
+    2684,
+    1661
+   ],
+   "text": "af Fagerberg först omnämde",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1639,
+    2676,
+    1769
+   ],
+   "text": "masque sprungit fram, stad¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1722,
+    2704,
+    1876
+   ],
+   "text": "nande midt före det stäl¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1666,
+    1831,
+    2684,
+    1972
+   ],
+   "text": "le, der Fagerberg stått, hwar¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1925,
+    2731,
+    2068
+   ],
+   "text": "wid han tagit up utur bröst¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    2026,
+    2692,
+    2118
+   ],
+   "text": "fickan något som blänkte,",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2812,
+    130,
+    2863,
+    210
+   ],
+   "text": "51",
+   "conf": 0.972
+  }
+ ]
+}

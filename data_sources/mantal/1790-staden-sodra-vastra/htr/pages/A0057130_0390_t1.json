@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0390_t1.jpg",
+ "width": 871,
+ "height": 1121,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    329,
+    643,
+    441
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    422,
+    631,
+    541
+   ],
+   "text": "Sockenbagaren",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    500,
+    588,
+    610
+   ],
+   "text": "Joh: Alberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    561,
+    599,
+    641
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    604,
+    621,
+    693
+   ],
+   "text": "Hust:",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    677,
+    556,
+    781
+   ],
+   "text": "upsagt löneskap.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    781,
+    627,
+    918
+   ],
+   "text": "Kranhandl",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    876,
+    620,
+    988
+   ],
+   "text": "Anth: Ra Carslén",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    948,
+    620,
+    1036
+   ],
+   "text": "1: do uhr",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    1012,
+    628,
+    1094
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  }
+ ]
+}

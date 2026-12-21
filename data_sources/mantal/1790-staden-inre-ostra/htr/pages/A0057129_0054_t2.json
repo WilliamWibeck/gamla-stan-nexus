@@ -1,0 +1,240 @@
+{
+ "image": "A0057129_0054_t2.jpg",
+ "width": 898,
+ "height": 1246,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    7,
+    637,
+    98
+   ],
+   "text": "Peruque Mak.",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    71,
+    638,
+    178
+   ],
+   "text": "Joh: Fr. Norman",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    138,
+    632,
+    219
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    194,
+    636,
+    294
+   ],
+   "text": "Hust.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    253,
+    642,
+    355
+   ],
+   "text": "Son Gust: Extra Tyg¬",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    317,
+    602,
+    399
+   ],
+   "text": "skrifware",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    364,
+    622,
+    455
+   ],
+   "text": "Fattr. Lena Wa",
+   "conf": 0.748
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    423,
+    617,
+    550
+   ],
+   "text": "Gesäl: Sv: Pot:",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    491,
+    598,
+    575
+   ],
+   "text": "Lohm",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    544,
+    636,
+    672
+   ],
+   "text": "Agos en Pot: Törn¬",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    614,
+    619,
+    690
+   ],
+   "text": "qvist",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    670,
+    622,
+    762
+   ],
+   "text": "pigan",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    782,
+    638,
+    913
+   ],
+   "text": "Kocken vid Kongl",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    882,
+    627,
+    993
+   ],
+   "text": "Hofwet Chr. Fr.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    940,
+    628,
+    1027
+   ],
+   "text": "Plaisant",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    994,
+    619,
+    1083
+   ],
+   "text": "1: silfl uti",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    1034,
+    622,
+    1152
+   ],
+   "text": "Käresten Anderson",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1122,
+    613,
+    1205
+   ],
+   "text": "Norman",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    1178,
+    613,
+    1232
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  }
+ ]
+}

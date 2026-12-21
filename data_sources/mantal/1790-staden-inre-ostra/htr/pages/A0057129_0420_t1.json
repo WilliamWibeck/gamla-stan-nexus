@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0420_t1.jpg",
+ "width": 862,
+ "height": 1026,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    608,
+    338,
+    860,
+    452
+   ],
+   "text": "Transports",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    476,
+    855,
+    617
+   ],
+   "text": "Bryggaren Lo¬",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    667,
+    627,
+    815
+   ],
+   "text": "Winska",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    791,
+    627,
+    928
+   ],
+   "text": "Larffs 15",
+   "conf": 0.62
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    897,
+    630,
+    1024
+   ],
+   "text": "Mussman",
+   "conf": 0.826
+  }
+ ]
+}

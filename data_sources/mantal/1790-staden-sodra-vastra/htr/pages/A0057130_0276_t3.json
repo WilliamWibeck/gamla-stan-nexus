@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0276_t3.jpg",
+ "width": 901,
+ "height": 1111,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    6,
+    669,
+    149
+   ],
+   "text": "Ombudsmans",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    91,
+    662,
+    197
+   ],
+   "text": "Änkan St: Dor¬",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    165,
+    656,
+    239
+   ],
+   "text": "chimont",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    211,
+    618,
+    316
+   ],
+   "text": "infanne barn.",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    83,
+    332,
+    694,
+    513
+   ],
+   "text": "1/2 94 Madrar Ulr. Stolmberg",
+   "conf": 0.831
+  }
+ ]
+}

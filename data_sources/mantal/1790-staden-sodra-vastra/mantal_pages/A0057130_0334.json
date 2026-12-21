@@ -1,0 +1,78 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  3,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 17,
+   "answer": {
+    "head_title": "Assessoren och Boktryck.",
+    "head_name": "Joh: Pfeiffer",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Gust. Rahm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "No Ahlbom",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "N.s Tockerberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: gr uhr.",
+     "g: dubl: fenst",
+     "10: enklad:o",
+     "4: Apbier Gust:",
+     "Björling"
+    ],
+    "rent": "Hyran uptagas"
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 25,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  19
+ ]
+}

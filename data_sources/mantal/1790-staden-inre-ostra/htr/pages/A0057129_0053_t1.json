@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0053_t1.jpg",
+ "width": 884,
+ "height": 884,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    374,
+    628,
+    445
+   ],
+   "text": "Transport",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    420,
+    612,
+    561
+   ],
+   "text": "Hof Punddo¬",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    515,
+    617,
+    616
+   ],
+   "text": "ctorn Fr. Bonni",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    579,
+    606,
+    685
+   ],
+   "text": "1: Gulduhr",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    641,
+    607,
+    748
+   ],
+   "text": "Hust.",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    708,
+    621,
+    798
+   ],
+   "text": "1: gulduhe¬",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    781,
+    617,
+    847
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  }
+ ]
+}

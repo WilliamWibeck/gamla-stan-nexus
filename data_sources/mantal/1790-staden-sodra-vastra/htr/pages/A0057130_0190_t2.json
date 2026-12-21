@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0190_t2.jpg",
+ "width": 905,
+ "height": 1302,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    8,
+    617,
+    107
+   ],
+   "text": "C: Cancellisten.",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    83,
+    631,
+    172
+   ],
+   "text": "Er: Coll: B: C:",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    146,
+    597,
+    233
+   ],
+   "text": "Berger",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    202,
+    640,
+    282
+   ],
+   "text": "1. Sr uti",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    221,
+    645,
+    373
+   ],
+   "text": "Systaren, Kungl:",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    318,
+    649,
+    422
+   ],
+   "text": "Kammartjen: ank",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    393,
+    647,
+    476
+   ],
+   "text": "Mr P: Grönberg",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    449,
+    468,
+    563
+   ],
+   "text": "tjenstl.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    590,
+    643,
+    703
+   ],
+   "text": "Studiosus Samt",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    666,
+    643,
+    781
+   ],
+   "text": "Almarck",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    782,
+    648,
+    929
+   ],
+   "text": "Sjöman Samt",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    873,
+    627,
+    937
+   ],
+   "text": "ström",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    919,
+    656,
+    1028
+   ],
+   "text": "farit år Attest No 458.",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    1033,
+    655,
+    1178
+   ],
+   "text": "Sjöms änk. Ma",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    1108,
+    656,
+    1194
+   ],
+   "text": "Lisa Ström",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1157,
+    647,
+    1260
+   ],
+   "text": "1: Sr 1 dr",
+   "conf": 0.835
+  }
+ ]
+}

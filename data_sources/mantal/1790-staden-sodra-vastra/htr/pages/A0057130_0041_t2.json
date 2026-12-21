@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0041_t2.jpg",
+ "width": 885,
+ "height": 1217,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    47,
+    654,
+    194
+   ],
+   "text": "Styrms Änke",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    144,
+    658,
+    256
+   ],
+   "text": "An: Cath. Kuhlman",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    441,
+    218,
+    587,
+    285
+   ],
+   "text": "do",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    236,
+    637,
+    401
+   ],
+   "text": "Systen do",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    114,
+    406,
+    664,
+    552
+   ],
+   "text": "41 Gos Rätts An¬",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    479,
+    643,
+    576
+   ],
+   "text": "scultanten A: J:",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    544,
+    638,
+    636
+   ],
+   "text": "Halén",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    675,
+    636,
+    810
+   ],
+   "text": "Skrädd: Pet:",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    762,
+    657,
+    861
+   ],
+   "text": "Rundgren",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    819,
+    649,
+    922
+   ],
+   "text": "vänkgehäf: Nn",
+   "conf": 0.677
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    879,
+    653,
+    1020
+   ],
+   "text": "Kjellström",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    952,
+    624,
+    1042
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    1000,
+    660,
+    1143
+   ],
+   "text": "Gossen Carl Balt¬",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    1063,
+    653,
+    1166
+   ],
+   "text": "zar Knolcke",
+   "conf": 0.885
+  }
+ ]
+}

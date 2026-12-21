@@ -1,0 +1,171 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  3,
+  22,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 20,
+   "answer": {
+    "head_title": "Inspectoren",
+    "head_name": "Dah",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ekström",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "besökare",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Stronsberg",
+      "count": 1,
+      "ages": [
+       62
+      ]
+     }
+    ],
+    "items": [
+     "2: dubl: senstl.",
+     "do",
+     "6: en kl: do",
+     "30: dubl: fenstl"
+    ],
+    "rent": "83: 16:"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 32,
+   "answer": {
+    "head_title": "Läderhandlarn",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ank: N: Bjur",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Jungfru An: Gr:",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Malm",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "håller Castiljus",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "näring.",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Sven G. Hollström",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "358",
+     "1. guldusen"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 38,
+   "answer": {
+    "head_title": "Aduarien",
+    "head_name": "Sam:",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Cavallin",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. siltl up",
+     "i Kr: Coll:",
+     "i Kr: Coll: 1. silfl uti"
+    ],
+    "rent": "1359"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  22,
+  33
+ ]
+}

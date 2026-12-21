@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0252_t3.jpg",
+ "width": 902,
+ "height": 1309,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    2,
+    578,
+    110
+   ],
+   "text": "N: 293 til 596.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    95,
+    678,
+    216
+   ],
+   "text": "Af. Groshandl",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    171,
+    697,
+    271
+   ],
+   "text": "No Hasselgrens",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    233,
+    621,
+    345
+   ],
+   "text": "arfs Hus.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    303,
+    692,
+    404
+   ],
+   "text": "härl: hyra",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    365,
+    681,
+    455
+   ],
+   "text": "Rßr 716: 32",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    430,
+    678,
+    544
+   ],
+   "text": "do för N: 65 — 100:",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    487,
+    667,
+    591
+   ],
+   "text": "RDr 816: 32",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    557,
+    686,
+    661
+   ],
+   "text": "57. dubl: femst.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    634,
+    634,
+    734
+   ],
+   "text": "22: ankla do",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    684,
+    666,
+    788
+   ],
+   "text": "både för detta",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    753,
+    656,
+    869
+   ],
+   "text": "och N: 65: detta",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    818,
+    513,
+    913
+   ],
+   "text": "qvarter.",
+   "conf": 0.996
+  }
+ ]
+}

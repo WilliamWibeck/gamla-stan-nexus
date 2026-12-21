@@ -1,0 +1,217 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  12,
+  14,
+  20,
+  21,
+  24,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Joh: Fr: Julius",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "rum",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "med",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "sedan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "Comp: med Pemeresche",
+     "Meubler.",
+     "29 Madsm A: M:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 13,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 19,
+   "answer": {
+    "head_title": "Groshandl",
+    "head_name": "G: Feiff",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr",
+     "2 Cont: bet.e"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 23,
+   "answer": {
+    "head_title": "Laquaij",
+    "head_name": "Gust: Liedström",
+    "head_sex": null,
+    "head_age": 18,
+    "widow": false,
+    "people": [
+     {
+      "role": "H: Hoffler",
+      "name": "G: H: Hoffler",
+      "count": 1,
+      "ages": [
+       27,
+       4
+      ]
+     },
+     {
+      "role": "And:s",
+      "name": "And:s",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 29,
+   "answer": {
+    "head_title": "Kokersk",
+    "head_name": "Cath: Pæderholm",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "2 rum med sidan",
+     "Meubler.",
+     "Supercargeurs"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "änkefrun",
+    "head_name": "Johan",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Sophe Brath",
+      "count": 1,
+      "ages": [
+       50,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "gd uti",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  14,
+  20,
+  24,
+  30
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0376_t2.jpg",
+ "width": 892,
+ "height": 991,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    1,
+    624,
+    115
+   ],
+   "text": "Jungfrur An¬",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    55,
+    584,
+    134
+   ],
+   "text": "st: Sten",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    100,
+    633,
+    157
+   ],
+   "text": "Jan: Soph: Kamp",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    127,
+    625,
+    221
+   ],
+   "text": "Laquagin Carl",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    191,
+    561,
+    265
+   ],
+   "text": "Jaquens¬",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    229,
+    631,
+    314
+   ],
+   "text": "1. siltl uhr.",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    259,
+    622,
+    391
+   ],
+   "text": "Kutsken Joh:",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    349,
+    594,
+    442
+   ],
+   "text": "Gierss.",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    406,
+    649,
+    495
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    468,
+    652,
+    574
+   ],
+   "text": "3 pigor",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    521,
+    648,
+    579
+   ],
+   "text": "11. Do",
+   "conf": 0.727
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    526,
+    648,
+    663
+   ],
+   "text": "Hjulphust. Marg",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    600,
+    634,
+    713
+   ],
+   "text": "Hjorth",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    664,
+    648,
+    768
+   ],
+   "text": "4: rum med sedan",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    737,
+    583,
+    805
+   ],
+   "text": "Meubler.",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    774,
+    645,
+    866
+   ],
+   "text": "1: par wagns",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    833,
+    580,
+    922
+   ],
+   "text": "hästan.",
+   "conf": 0.896
+  }
+ ]
+}

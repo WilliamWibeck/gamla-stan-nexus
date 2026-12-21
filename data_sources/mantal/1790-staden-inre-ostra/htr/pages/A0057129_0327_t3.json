@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0327_t3.jpg",
+ "width": 930,
+ "height": 1081,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    17,
+    673,
+    147
+   ],
+   "text": "Groshandl: Christ",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    101,
+    454,
+    205
+   ],
+   "text": "Hebbe¬",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    155,
+    653,
+    234
+   ],
+   "text": "1: guldelse",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    198,
+    663,
+    306
+   ],
+   "text": "Compagnonen J: O:",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    258,
+    634,
+    355
+   ],
+   "text": "Möller",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    317,
+    673,
+    407
+   ],
+   "text": "1: guldsche",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    362,
+    654,
+    496
+   ],
+   "text": "Bokhål: P: W:",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    425,
+    672,
+    551
+   ],
+   "text": "Engelhardt",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    493,
+    680,
+    574
+   ],
+   "text": "1: guldes",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    538,
+    654,
+    650
+   ],
+   "text": "Cont: bet: G: L:",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    607,
+    665,
+    698
+   ],
+   "text": "Jöransson",
+   "conf": 0.998
+  }
+ ]
+}

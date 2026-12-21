@@ -1,0 +1,48 @@
+{
+ "image": "A0057130_0080_t3.jpg",
+ "width": 910,
+ "height": 919,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    29,
+    678,
+    122
+   ],
+   "text": "För detta",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    77,
+    684,
+    175
+   ],
+   "text": "Kramhandl",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    152,
+    668,
+    235
+   ],
+   "text": "Carl Otto Asplund",
+   "conf": 0.995
+  }
+ ]
+}

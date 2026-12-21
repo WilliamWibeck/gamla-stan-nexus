@@ -1,0 +1,684 @@
+{
+ "image": "R0002231_0220.jpg",
+ "width": 3000,
+ "height": 2397,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    537,
+    60,
+    976,
+    144
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    135,
+    1348,
+    256
+   ],
+   "text": "brott med den Larf af Storhet och",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    230,
+    1350,
+    340
+   ],
+   "text": "styrka i Själen, som fåkunnighe¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    314,
+    1342,
+    424
+   ],
+   "text": "ten tillägger en Gednisk Brutus.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    391,
+    1276,
+    502
+   ],
+   "text": "Man är låg och föraktelig när",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    465,
+    1370,
+    566
+   ],
+   "text": "man är delagtig i brottsliga gjär¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    558,
+    623,
+    636
+   ],
+   "text": "ningar.",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    604,
+    1340,
+    701
+   ],
+   "text": "Ankarström sade mig, at han gjär¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    679,
+    1320,
+    792
+   ],
+   "text": "na skulle söka et tillfälle för at",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    745,
+    1331,
+    854
+   ],
+   "text": "på et eller annat sätt, genom",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    829,
+    1335,
+    934
+   ],
+   "text": "Konungens undanrödjande, öp¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    902,
+    1333,
+    1020
+   ],
+   "text": "na dörren för en upställning",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    967,
+    1321,
+    1092
+   ],
+   "text": "i Riket: Här skull och kän wid",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1057,
+    1275,
+    1171
+   ],
+   "text": "det heligaste bedyra, at jag",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1143,
+    1345,
+    1252
+   ],
+   "text": "mångfalldiga gånger påmin¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1221,
+    1338,
+    1330
+   ],
+   "text": "te honom, det ingenting i verl¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1298,
+    1306,
+    1392
+   ],
+   "text": "den skjedde annorlunda än",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1377,
+    1327,
+    1484
+   ],
+   "text": "efter Guds willja, och at beviset",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1440,
+    1311,
+    1550
+   ],
+   "text": "därtill, at Försynen ej är",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1523,
+    1332,
+    1633
+   ],
+   "text": "nade någon ändrings med Ri¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1611,
+    1345,
+    1715
+   ],
+   "text": "ket, wore just det, at han genom",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1681,
+    1330,
+    1797
+   ],
+   "text": "så många farligheter och öden.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1755,
+    1349,
+    1868
+   ],
+   "text": "bibehållit Konungens Lif och magt.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1836,
+    1332,
+    1958
+   ],
+   "text": "At jag för min det gjärna skulle",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1921,
+    1334,
+    2019
+   ],
+   "text": "se den sednare inskränkt, men",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1994,
+    1330,
+    2111
+   ],
+   "text": "at det förra wore enligt vår",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    2085,
+    1295,
+    2191
+   ],
+   "text": "Christna Lära en hellgedom.",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    2170,
+    1339,
+    2283
+   ],
+   "text": "da, jag har sålunda en tid wör¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1908,
+    61,
+    2384,
+    145
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    134,
+    2734,
+    247
+   ],
+   "text": "dat de sanningar, som ifrån min",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    213,
+    2699,
+    320
+   ],
+   "text": "spädaste barndom af hållda För¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    299,
+    2709,
+    398
+   ],
+   "text": "ålldrar blifwit mig bibragte; Jag",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    377,
+    2686,
+    482
+   ],
+   "text": "har warit dygdig medborgare",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    447,
+    2697,
+    562
+   ],
+   "text": "och trogen Undersåte i mitt hjer¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    540,
+    2722,
+    660
+   ],
+   "text": "ta; men jag har qwäft detta hjer¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    622,
+    2711,
+    730
+   ],
+   "text": "tats rörelser, och mitt öra har",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    708,
+    2748,
+    824
+   ],
+   "text": "wänt sig lyssna till fanatisnens",
+   "conf": 0.919
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    794,
+    1964,
+    905
+   ],
+   "text": "språk.",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1715,
+    850,
+    2700,
+    962
+   ],
+   "text": "Ankarström talte stundom med",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    947,
+    2728,
+    1057
+   ],
+   "text": "mig derom; huruledes man ge¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    1023,
+    2719,
+    1129
+   ],
+   "text": "nom någre stycken raska Kar¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1102,
+    2693,
+    1210
+   ],
+   "text": "lars skulle kunna enlevera ko¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1188,
+    2732,
+    1292
+   ],
+   "text": "nungen från Haga nattetiden",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    1268,
+    2681,
+    1376
+   ],
+   "text": "hwilket war det project af alla,",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1348,
+    2717,
+    1464
+   ],
+   "text": "som jag mäst gillade, och utfä¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1428,
+    2729,
+    1541
+   ],
+   "text": "ste mig äfwen wara bland dem",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1505,
+    2651,
+    1621
+   ],
+   "text": "som skulle utföra entreprisen.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1586,
+    2674,
+    1709
+   ],
+   "text": "meningen war då at dölja",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    1681,
+    2706,
+    1799
+   ],
+   "text": "Konungens Person, tils en Revo¬",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1755,
+    2702,
+    1881
+   ],
+   "text": "lution hade förändrat Rege¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1848,
+    2709,
+    1958
+   ],
+   "text": "ringslagarne; Och till denne",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1945,
+    2704,
+    2053
+   ],
+   "text": "Revolution trodde jag, at ingen",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    2004,
+    2661,
+    2126
+   ],
+   "text": "annan Signal och preparation",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    2097,
+    2732,
+    2220
+   ],
+   "text": "behöfves, än blott Konungens",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    2189,
+    2688,
+    2299
+   ],
+   "text": "undangjömmande, ty Natio¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2836,
+    104,
+    2900,
+    167
+   ],
+   "text": "41",
+   "conf": 0.983
+  }
+ ]
+}

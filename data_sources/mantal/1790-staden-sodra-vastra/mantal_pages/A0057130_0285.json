@@ -1,0 +1,210 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  11,
+  15,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Magazins bete"
+    ],
+    "rent": "1031"
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Pet: Millberg",
+    "head_name": "Pet: Millberg",
+    "head_sex": null,
+    "head_age": 64,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25,
+       16,
+       16
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Spisqw"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 13,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "La: H: Lundqvist",
+    "head_sex": "f",
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "La: H: Lundqvist",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "Ext: Dengaren vid Operar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 24,
+   "answer": {
+    "head_title": "Ext: Capell dreng",
+    "head_name": "Clemens Engström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dötr",
+      "name": "Sta",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "soldat",
+      "name": "Hust.",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "gr",
+      "name": "Lisa Tessnö",
+      "count": 1,
+      "ages": [
+       36,
+       4
+      ]
+     },
+     {
+      "role": "man i fält",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6,
+       4
+      ]
+     },
+     {
+      "role": "sr",
+      "name": null,
+      "count": 5,
+      "ages": []
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "913"
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 32,
+   "answer": {
+    "head_title": "Guldsmeds änke",
+    "head_name": "Gr: Sehl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       7
+      ]
+     }
+    ],
+    "items": [
+     "13: dubl: fenst",
+     "6 makta do",
+     "1: mindre do"
+    ],
+    "rent": "RDr 286.32"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  15,
+  25
+ ]
+}

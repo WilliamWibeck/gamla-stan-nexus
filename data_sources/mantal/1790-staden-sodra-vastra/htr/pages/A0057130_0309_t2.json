@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0309_t2.jpg",
+ "width": 836,
+ "height": 1145,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    60,
+    585,
+    186
+   ],
+   "text": "Hof Stalldren",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    127,
+    584,
+    222
+   ],
+   "text": "Joh: Tegenson",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    186,
+    583,
+    273
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    244,
+    583,
+    336
+   ],
+   "text": "tyn",
+   "conf": 0.717
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    320,
+    585,
+    392
+   ],
+   "text": "piga",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    372,
+    584,
+    452
+   ],
+   "text": "son",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    416,
+    580,
+    541
+   ],
+   "text": "håller Kro¬",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    483,
+    576,
+    593
+   ],
+   "text": "No 531.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    655,
+    580,
+    767
+   ],
+   "text": "Professoren i",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    728,
+    585,
+    821
+   ],
+   "text": "Mål. Acaden",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    796,
+    521,
+    883
+   ],
+   "text": "L: Pasch",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    849,
+    578,
+    938
+   ],
+   "text": "1 gd up",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    887,
+    577,
+    1017
+   ],
+   "text": "Systren Ulr: G",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    954,
+    572,
+    1036
+   ],
+   "text": "Pasch",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1019,
+    577,
+    1103
+   ],
+   "text": "1 g.s uhr",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1065,
+    576,
+    1136
+   ],
+   "text": "do sjedr: Los",
+   "conf": 0.756
+  }
+ ]
+}

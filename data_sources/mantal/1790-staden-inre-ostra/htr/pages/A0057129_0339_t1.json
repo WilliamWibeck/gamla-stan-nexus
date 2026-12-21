@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0339_t1.jpg",
+ "width": 878,
+ "height": 1152,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    354,
+    630,
+    464
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    386,
+    442,
+    471
+   ],
+   "text": "N: 844 11886",
+   "conf": 0.692
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    444,
+    614,
+    537
+   ],
+   "text": "Inspectoren Dah:",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    503,
+    594,
+    616
+   ],
+   "text": "Ekströms Hus.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    568,
+    618,
+    685
+   ],
+   "text": "är C: Hyra R: 83: 16:",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    640,
+    620,
+    737
+   ],
+   "text": "2: dubl: senstl.",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    701,
+    523,
+    781
+   ],
+   "text": "do",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    706,
+    522,
+    796
+   ],
+   "text": "6: en kl: do",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    796,
+    627,
+    908
+   ],
+   "text": "Stånd Drabanten",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    884,
+    617,
+    960
+   ],
+   "text": "Er: Norman",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    925,
+    605,
+    1021
+   ],
+   "text": "hust.",
+   "conf": 0.733
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    989,
+    619,
+    1049
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    1003,
+    620,
+    1129
+   ],
+   "text": "håller Krog No 55.",
+   "conf": 0.966
+  }
+ ]
+}

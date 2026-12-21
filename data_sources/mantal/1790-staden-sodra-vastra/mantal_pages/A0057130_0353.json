@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "n_lines": 40,
+ "model_heads": [
+  4,
+  14,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Assessoren i Hof\nRätten med",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 13,
+   "answer": {
+    "head_title": "Notarie lön",
+    "head_name": "Er. Lönroth",
+    "head_sex": "m",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": "uhn",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "fru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "gd",
+      "name": "uhr",
+      "count": 1,
+      "ages": [
+       26,
+       5,
+       6
+      ]
+     },
+     {
+      "role": "Sr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       5,
+       6
+      ]
+     },
+     {
+      "role": "dS",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       5,
+       6
+      ]
+     },
+     {
+      "role": "gd",
+      "name": "up",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1 Sr 1 dS",
+     "2 pigor"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 27,
+   "answer": {
+    "head_title": "Stats Commissarne",
+    "head_name": "C: G: Ekman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Ns Blomberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jan: Björckman",
+      "count": 1,
+      "ages": [
+       24,
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "quinn med sidan",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "mäle:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "gardiner.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1. do ehu¬",
+     "Do i Discont Cont:",
+     "1: Sr n si",
+     "1: do med sidan"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 40,
+   "answer": {
+    "head_title": "Kungl: Secreter: A:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": "uhi",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "furing",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Pehr Jonsson",
+      "count": 1,
+      "ages": [
+       5,
+       30,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       30,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "2 rum med sedan Maltz",
+     "1: Chaishust som likwäl mäst nyt jas vid Lundtbönket och tilförslor emel Staden och landet."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  14,
+  28
+ ]
+}

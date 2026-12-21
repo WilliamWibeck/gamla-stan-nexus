@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0028_t3.jpg",
+ "width": 914,
+ "height": 1215,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    94,
+    645,
+    200
+   ],
+   "text": "Fendrichen utan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    173,
+    648,
+    262
+   ],
+   "text": "lön och indelning",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    231,
+    639,
+    305
+   ],
+   "text": "wid Westerbottr",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    288,
+    643,
+    385
+   ],
+   "text": "Joh: Hindr. Möller¬",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    346,
+    635,
+    445
+   ],
+   "text": "Dotv. Joh: Magd",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    413,
+    642,
+    517
+   ],
+   "text": "Madall Ma Magd.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    489,
+    570,
+    578
+   ],
+   "text": "Gemell",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    547,
+    623,
+    666
+   ],
+   "text": "66 2/3 Rd: Lön wid",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    618,
+    551,
+    708
+   ],
+   "text": "Loperan.",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    665,
+    637,
+    753
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.957
+  }
+ ]
+}

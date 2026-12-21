@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0379_t1.jpg",
+ "width": 828,
+ "height": 856,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    418,
+    627,
+    529
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    478,
+    612,
+    594
+   ],
+   "text": "Organist Änk",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    562,
+    654,
+    675
+   ],
+   "text": "Brita Tytelin",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    664,
+    363,
+    736
+   ],
+   "text": "2.",
+   "conf": 0.411
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    705,
+    639,
+    852
+   ],
+   "text": "Stadens Hus",
+   "conf": 0.97
+  }
+ ]
+}

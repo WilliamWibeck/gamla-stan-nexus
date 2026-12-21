@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0295_t1.jpg",
+ "width": 871,
+ "height": 837,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    328,
+    625,
+    407
+   ],
+   "text": "Transport",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    387,
+    540,
+    468
+   ],
+   "text": "N: 756: & 357.",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    42,
+    442,
+    614,
+    594
+   ],
+   "text": "3. 1186 Gros Handln",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    523,
+    578,
+    631
+   ],
+   "text": "G: A: Luhr",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    595,
+    564,
+    689
+   ],
+   "text": "1: gelduhr",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    649,
+    616,
+    750
+   ],
+   "text": "i Consipagl. med Nehrert.",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    699,
+    617,
+    810
+   ],
+   "text": "Hust:",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    756,
+    570,
+    825
+   ],
+   "text": "1 dr",
+   "conf": 0.917
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  4,
+  13,
+  23,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 4,
+   "first": 4,
+   "last": 12,
+   "answer": {
+    "head_title": "Fabriqueuren",
+    "head_name": "Beckelin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust.",
+      "count": 1,
+      "ages": [
+       25,
+       4,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. gd uhr",
+     "34. enkla fembl",
+     "9 mindre do"
+    ],
+    "rent": "RDr 483:16."
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 22,
+   "answer": {
+    "head_title": "Apsål.",
+    "head_name": "Stenshellberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Pet: Wickström",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gust: Schlyter",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hellgren",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Grundberg",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Magr Öberg",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Apra Sigge",
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       26,
+       26,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: So uhr.",
+     "3: Apra Sigge",
+     "2 pgor"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Copisten i Kr:",
+    "head_name": "Coll: S: D: Lundmark",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Er: Humbla",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": "Er: Humbla",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Er: Humbla",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "52 Handels Commission"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 32,
+   "answer": {
+    "head_title": "Städersk.",
+    "head_name": "An: Jalck",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "PastContoirs",
+      "name": null,
+      "count": 5,
+      "ages": [
+       9,
+       1
+      ]
+     }
+    ],
+    "items": [
+     "skrif"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  13,
+  23,
+  28
+ ]
+}

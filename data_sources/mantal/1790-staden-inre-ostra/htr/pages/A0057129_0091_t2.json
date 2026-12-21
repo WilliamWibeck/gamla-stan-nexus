@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0091_t2.jpg",
+ "width": 885,
+ "height": 1068,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    0,
+    645,
+    129
+   ],
+   "text": "Kong. Alex: Malén",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    68,
+    609,
+    154
+   ],
+   "text": "I: silf uti",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    124,
+    602,
+    219
+   ],
+   "text": "Hustru",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    171,
+    632,
+    287
+   ],
+   "text": "2 Dotr",
+   "conf": 0.711
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    248,
+    630,
+    399
+   ],
+   "text": "Syßerdotren Hedvig",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    458,
+    648,
+    566
+   ],
+   "text": "LandsSecreterare",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    540,
+    608,
+    620
+   ],
+   "text": "Andrehem",
+   "conf": 0.681
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    585,
+    642,
+    701
+   ],
+   "text": "Joh: D: Lindberg",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    648,
+    646,
+    726
+   ],
+   "text": "1: silfs åhr",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    699,
+    624,
+    803
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    798,
+    651,
+    924
+   ],
+   "text": "v: KrigsFiscalen",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    892,
+    635,
+    1015
+   ],
+   "text": "E: G: Nobelius",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    946,
+    649,
+    1053
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.91
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  14,
+  25,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Laquayhust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 13,
+   "answer": {
+    "head_title": "Br: Engberg",
+    "head_name": "Br: Engberg",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Capit: Zachaus.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "tjenstfl",
+      "name": "Jul: Berg¬",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Lagman",
+      "name": "C:",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Er. Lindberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: do uti",
+     "1: rum med sådan",
+     "Meubler.",
+     "1: par wagnshä¬",
+     "står"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 24,
+   "answer": {
+    "head_title": "Stadsmäktaren",
+    "head_name": "Joh: D: Bähr",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. gd visa",
+     "1. ge uhr",
+     "1. gd usa",
+     "1: g. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 28,
+   "answer": {
+    "head_title": "Contr betjenten",
+    "head_name": "Pehr Hansson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Lars",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 32,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "men",
+      "name": "med sidan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Meubler"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  14,
+  25,
+  29
+ ]
+}

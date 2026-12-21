@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0046_t1.jpg",
+ "width": 947,
+ "height": 1232,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    452,
+    404,
+    708,
+    487
+   ],
+   "text": "Transport",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    439,
+    684,
+    577
+   ],
+   "text": "Kryddkrämare",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    550,
+    691,
+    645
+   ],
+   "text": "Pehr Alström",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    615,
+    679,
+    704
+   ],
+   "text": "1: guldehr",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    671,
+    664,
+    799
+   ],
+   "text": "3: Borgesmästar Ol:",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    741,
+    690,
+    830
+   ],
+   "text": "Kihlblad",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    797,
+    652,
+    912
+   ],
+   "text": "Gust. Griberg",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    868,
+    672,
+    946
+   ],
+   "text": "1: Sr nhr",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    922,
+    672,
+    1025
+   ],
+   "text": "Joh: Enberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    993,
+    714,
+    1109
+   ],
+   "text": "dreng. Jan Ersson",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    457,
+    1083,
+    678,
+    1169
+   ],
+   "text": "2 pgor 2",
+   "conf": 0.804
+  }
+ ]
+}

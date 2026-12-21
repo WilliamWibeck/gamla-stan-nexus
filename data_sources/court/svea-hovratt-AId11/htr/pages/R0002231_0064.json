@@ -1,0 +1,600 @@
+{
+ "image": "R0002231_0064.jpg",
+ "width": 3000,
+ "height": 2414,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    559,
+    99,
+    969,
+    182
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    161,
+    1370,
+    299
+   ],
+   "text": "tänkt, särdeles som han wiste",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    266,
+    1336,
+    392
+   ],
+   "text": "Ankarström äga skicklighet at",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    367,
+    1374,
+    494
+   ],
+   "text": "sjelf åt sig förfärdiga hwar¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    459,
+    1401,
+    579
+   ],
+   "text": "sehanda arbete, hwartil knif¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    551,
+    1352,
+    657
+   ],
+   "text": "wen kunnat wara ärnad.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    644,
+    1382,
+    786
+   ],
+   "text": "förklarandes Capitainen Gyllen¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    756,
+    1386,
+    886
+   ],
+   "text": "creutz, på tilfrågan, det berör¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    852,
+    1355,
+    990
+   ],
+   "text": "de knif warit i öfrigt lika",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    965,
+    1389,
+    1090
+   ],
+   "text": "med den för honom nu fram¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1075,
+    1340,
+    1191
+   ],
+   "text": "wiste; men hullingen hade",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1175,
+    1346,
+    1293
+   ],
+   "text": "derå då ej funnits, och, som",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1265,
+    1346,
+    1399
+   ],
+   "text": "han wille minnas, skaftet",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    1359,
+    1260,
+    1514
+   ],
+   "text": "warit hwitt. Afträdde.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    1485,
+    1323,
+    1592
+   ],
+   "text": "Öfwerste Lieutenanten och",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1576,
+    1374,
+    1715
+   ],
+   "text": "Riddaren Alf Gyllenereutz, hwil¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1681,
+    1373,
+    1794
+   ],
+   "text": "ken, kallad af enahanda an¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1778,
+    1373,
+    1908
+   ],
+   "text": "ledning som Capitaine Gyllen¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    914,
+    1857,
+    1085,
+    1940
+   ],
+   "text": "härvid",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    920,
+    1885,
+    1332,
+    1972
+   ],
+   "text": "anmältes",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1898,
+    907,
+    1998
+   ],
+   "text": "creutz, och härvid",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1960,
+    1339,
+    2090
+   ],
+   "text": "wara upkommen, före¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    2065,
+    1370,
+    2174
+   ],
+   "text": "trädde och berättade på tilfrågan;",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2800,
+    72,
+    2863,
+    138
+   ],
+   "text": "36",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1995,
+    89,
+    2301,
+    151
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1650,
+    164,
+    2681,
+    256
+   ],
+   "text": "at nästledne fredags morgon hade",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1653,
+    233,
+    2702,
+    335
+   ],
+   "text": "Capitainen Ankarström warit hemma",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1653,
+    309,
+    2669,
+    414
+   ],
+   "text": "hos Öfwerste Lieutenanten och sökt",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1651,
+    394,
+    2694,
+    502
+   ],
+   "text": "honom, hwarefter han längre",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1655,
+    482,
+    2708,
+    583
+   ],
+   "text": "fram på föremiddagen klockan",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1650,
+    568,
+    2676,
+    666
+   ],
+   "text": "emellan Tio och Ellofwa åter",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1648,
+    647,
+    2731,
+    754
+   ],
+   "text": "ditkommit, då han träffat Öfver¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1650,
+    708,
+    2690,
+    833
+   ],
+   "text": "ste Lieutenanten hemma och för",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1649,
+    805,
+    2712,
+    913
+   ],
+   "text": "honom omtalt, at Capitaine Gyllen¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1655,
+    882,
+    2669,
+    1009
+   ],
+   "text": "creuts begärt af honom låna",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1661,
+    962,
+    2718,
+    1070
+   ],
+   "text": "penningar, men at honom feltes",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1651,
+    1039,
+    2698,
+    1174
+   ],
+   "text": "något i fulla summan, hwarföre",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1658,
+    1145,
+    2727,
+    1263
+   ],
+   "text": "Ankarström frågat om icke Öfver¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1654,
+    1212,
+    2699,
+    1340
+   ],
+   "text": "ste Lieutenanten, efter sin Swär¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1658,
+    1315,
+    2712,
+    1443
+   ],
+   "text": "faders nyligen inträffade döds¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1660,
+    1397,
+    2711,
+    1528
+   ],
+   "text": "fall, hade lägenhet at lämna",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1656,
+    1479,
+    2728,
+    1610
+   ],
+   "text": "sin Consin detta Lån, som den sist¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1651,
+    1573,
+    2689,
+    1697
+   ],
+   "text": "nämde swarat sig icke kunna",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1654,
+    1668,
+    2712,
+    1762
+   ],
+   "text": "åstadkomma. Annat hade i detta",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1665,
+    1749,
+    2713,
+    1868
+   ],
+   "text": "samtal icke förefallit, och Öfver¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1665,
+    1836,
+    2710,
+    1956
+   ],
+   "text": "ste Lieutenanten ej eller förrut",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1656,
+    1921,
+    2710,
+    2052
+   ],
+   "text": "någonsin hört af Ankarström nå¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1664,
+    2005,
+    2701,
+    2115
+   ],
+   "text": "gre brottslige utlåtelser om",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1668,
+    2089,
+    2720,
+    2181
+   ],
+   "text": "Konungen fällas; dock hade han",
+   "conf": 0.973
+  }
+ ]
+}

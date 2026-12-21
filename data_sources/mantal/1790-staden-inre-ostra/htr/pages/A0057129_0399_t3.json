@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0399_t3.jpg",
+ "width": 883,
+ "height": 1330,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    0,
+    657,
+    144
+   ],
+   "text": "Kryddkrämn",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    69,
+    635,
+    190
+   ],
+   "text": "Pet: Lilja",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    146,
+    648,
+    243
+   ],
+   "text": "1. silf. uhr",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    215,
+    651,
+    321
+   ],
+   "text": "Hust.",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    285,
+    645,
+    374
+   ],
+   "text": "1: gultahr",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    323,
+    621,
+    448
+   ],
+   "text": "Bodgas en",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    407,
+    657,
+    511
+   ],
+   "text": "And: Duckman",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    472,
+    658,
+    571
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    564,
+    496,
+    661
+   ],
+   "text": "1",
+   "conf": 0.49
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    681,
+    688,
+    823
+   ],
+   "text": "Thenn Intaren",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    781,
+    661,
+    915
+   ],
+   "text": "C: Sauers meß",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    871,
+    504,
+    943
+   ],
+   "text": "Hus.",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    895,
+    670,
+    1021
+   ],
+   "text": "uptagit Indra Del",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    975,
+    638,
+    1067
+   ],
+   "text": "under d.o 142",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1038,
+    645,
+    1136
+   ],
+   "text": "detta qvarter.",
+   "conf": 0.909
+  }
+ ]
+}

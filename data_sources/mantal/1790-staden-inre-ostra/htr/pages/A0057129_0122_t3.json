@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0122_t3.jpg",
+ "width": 940,
+ "height": 1284,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    16,
+    675,
+    102
+   ],
+   "text": "Oecon: Intendentz",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    80,
+    676,
+    189
+   ],
+   "text": "453 Joh: Fischerström",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    133,
+    655,
+    236
+   ],
+   "text": "1 gulduhr",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    218,
+    439,
+    302
+   ],
+   "text": "",
+   "conf": 0.206
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    277,
+    611,
+    420
+   ],
+   "text": "handelsmans",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    359,
+    664,
+    486
+   ],
+   "text": "Hemans Anders",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    436,
+    661,
+    553
+   ],
+   "text": "Lisa Greiff",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    637,
+    676,
+    772
+   ],
+   "text": "Borgaren Apsals",
+   "conf": 0.723
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    714,
+    664,
+    832
+   ],
+   "text": "Hust. Mr Cath:",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    778,
+    672,
+    874
+   ],
+   "text": "Holmström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    841,
+    663,
+    934
+   ],
+   "text": "man hos alderne Röhl",
+   "conf": 0.836
+  }
+ ]
+}

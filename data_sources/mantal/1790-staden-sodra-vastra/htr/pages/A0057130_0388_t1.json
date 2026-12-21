@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0388_t1.jpg",
+ "width": 872,
+ "height": 1092,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    352,
+    640,
+    445
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    403,
+    613,
+    531
+   ],
+   "text": "Olof Chirurgus",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    477,
+    619,
+    588
+   ],
+   "text": "hos Hertig Fr: Ad:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    539,
+    624,
+    655
+   ],
+   "text": "Fr: Wernander.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    597,
+    605,
+    682
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    652,
+    617,
+    744
+   ],
+   "text": "Gust",
+   "conf": 0.739
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    702,
+    601,
+    791
+   ],
+   "text": "1 do",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    776,
+    617,
+    917
+   ],
+   "text": "Copisten i Kr:",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    872,
+    624,
+    985
+   ],
+   "text": "Coll: C: Acker¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    945,
+    565,
+    1014
+   ],
+   "text": "man",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    988,
+    621,
+    1077
+   ],
+   "text": "1: gd uti",
+   "conf": 0.919
+  }
+ ]
+}

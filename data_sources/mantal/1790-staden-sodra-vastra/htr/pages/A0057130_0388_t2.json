@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0388_t2.jpg",
+ "width": 872,
+ "height": 1158,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    14,
+    623,
+    161
+   ],
+   "text": "Jungfru Eva",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    107,
+    619,
+    218
+   ],
+   "text": "Widgren",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    164,
+    627,
+    268
+   ],
+   "text": "3 pigor",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    241,
+    608,
+    382
+   ],
+   "text": "håller Caffe",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    334,
+    628,
+    442
+   ],
+   "text": "skjänks näring",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    466,
+    629,
+    618
+   ],
+   "text": "Kramhand:",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    558,
+    628,
+    653
+   ],
+   "text": "Ad: Collin",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    627,
+    609,
+    707
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    663,
+    630,
+    790
+   ],
+   "text": "Bodbet: And.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    737,
+    619,
+    820
+   ],
+   "text": "Norin",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    792,
+    607,
+    892
+   ],
+   "text": "1. gd uhr",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    845,
+    621,
+    968
+   ],
+   "text": "Städerskan H:",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    924,
+    629,
+    1022
+   ],
+   "text": "A: Hoffman",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    998,
+    629,
+    1124
+   ],
+   "text": "1: Eqvipage Hjuste",
+   "conf": 0.91
+  }
+ ]
+}

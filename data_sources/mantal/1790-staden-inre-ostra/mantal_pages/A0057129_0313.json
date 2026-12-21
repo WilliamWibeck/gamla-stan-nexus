@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  3,
+  12,
+  26,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 11,
+   "answer": {
+    "head_title": "Järnkrämare",
+    "head_name": "Antl. St: Örnbecks",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "dubl. hänstl:",
+     "4. mk. do",
+     "1: mindre do"
+    ],
+    "rent": "Rsdr 88: 42: 8."
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 25,
+   "answer": {
+    "head_title": "Skrädd: Gehul",
+    "head_name": "Pet: Sundstrun",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Jöns Kruse",
+      "count": 1,
+      "ages": [
+       37
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "An: Ged",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Ers Norström",
+      "count": 1,
+      "ages": [
+       37
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Graveurs Apsäl",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Er: Näsman",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "vid opera värkstad.",
+     "Do vid do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 32,
+   "answer": {
+    "head_title": "Krono Magaz",
+    "head_name": "Sos Zetterström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Pet: Forsgren",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       1
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 9,
+      "ages": [
+       9,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       9
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Håller Krog",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "2/3"
+    ],
+    "rent": "780."
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 36,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Carl: HyrnrD",
+    "head_sex": null,
+    "head_age": 5,
+    "widow": false,
+    "people": [
+     {
+      "role": "är",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  12,
+  26,
+  33
+ ]
+}

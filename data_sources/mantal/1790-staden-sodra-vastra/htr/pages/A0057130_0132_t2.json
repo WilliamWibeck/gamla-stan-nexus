@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0132_t2.jpg",
+ "width": 901,
+ "height": 1156,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    0,
+    562,
+    60
+   ],
+   "text": "Meubler",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    18,
+    639,
+    136
+   ],
+   "text": "1: Cqvipage Hust.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    212,
+    573,
+    290
+   ],
+   "text": "N: 313.",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    115,
+    266,
+    658,
+    423
+   ],
+   "text": "35 Chroshandln",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    357,
+    657,
+    472
+   ],
+   "text": "Carl Gust: Herpel",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    423,
+    613,
+    508
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    475,
+    640,
+    568
+   ],
+   "text": "Hust.",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    533,
+    632,
+    629
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    588,
+    651,
+    694
+   ],
+   "text": "arl: Hyra",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    660,
+    639,
+    752
+   ],
+   "text": "Rdr 177: 37.v.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    717,
+    652,
+    825
+   ],
+   "text": "24: dubl: fenstl.",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    782,
+    572,
+    869
+   ],
+   "text": "7: ankla do",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    836,
+    595,
+    936
+   ],
+   "text": "4: mindre do",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    885,
+    647,
+    987
+   ],
+   "text": "2 pgor",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    950,
+    650,
+    1055
+   ],
+   "text": "1: rum med siden",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1023,
+    577,
+    1115
+   ],
+   "text": "Säng.",
+   "conf": 0.883
+  }
+ ]
+}

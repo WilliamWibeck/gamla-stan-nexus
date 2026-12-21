@@ -1,0 +1,504 @@
+{
+ "image": "R0002231_0175.jpg",
+ "width": 3000,
+ "height": 2438,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    574,
+    76,
+    1050,
+    197
+   ],
+   "text": "Den 28. Martii.",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    171,
+    1371,
+    296
+   ],
+   "text": "utaf Kongl. Majsts Lif Drabante",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    269,
+    1373,
+    371
+   ],
+   "text": "Corps, samt Lätta Dragone Corpsen",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    344,
+    1376,
+    463
+   ],
+   "text": "och Lif-Gardiet; hwilke samtel. er¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    426,
+    1379,
+    548
+   ],
+   "text": "kändt sine berättelser, såsom",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    505,
+    796,
+    630
+   ],
+   "text": "riktigt fattade.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    601,
+    1325,
+    697
+   ],
+   "text": "Syans Excellence bortreste, och",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    676,
+    1393,
+    809
+   ],
+   "text": "Kongl. HofRätten åtskildes klockan",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    771,
+    579,
+    857
+   ],
+   "text": "Ev",
+   "conf": 0.509
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    845,
+    783,
+    1360,
+    932
+   ],
+   "text": "E: L: Lauring",
+   "conf": 0.902
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1810,
+    123,
+    2680,
+    259
+   ],
+   "text": "År 1792. d: 29. Martii",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    222,
+    2703,
+    360
+   ],
+   "text": "Närwarande Herrar Hof¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    309,
+    2678,
+    420
+   ],
+   "text": "Rätts Råder och Assessorer",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1823,
+    374,
+    2704,
+    480
+   ],
+   "text": "Baron Fredric Pronstedt",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1967,
+    441,
+    2713,
+    552
+   ],
+   "text": "Riddare af Kg. Nordstjerne Orden,",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1865,
+    510,
+    2314,
+    609
+   ],
+   "text": "Nils Lillén,",
+   "conf": 0.923
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1870,
+    555,
+    2565,
+    678
+   ],
+   "text": "Carl Johan Norell,",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1865,
+    614,
+    2695,
+    739
+   ],
+   "text": "Isaac Johan Hellmansson.",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1858,
+    687,
+    2693,
+    798
+   ],
+   "text": "Johan Ludvig von Ehrenheim",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1868,
+    761,
+    2672,
+    872
+   ],
+   "text": "Magnus Peter Rosbeck",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1869,
+    836,
+    2374,
+    923
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1876,
+    906,
+    2608,
+    991
+   ],
+   "text": "Johan Carl Stillman",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1874,
+    963,
+    2427,
+    1057
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1886,
+    1004,
+    2665,
+    1126
+   ],
+   "text": "Johan Wilhelm Herlin",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    1086,
+    2640,
+    1196
+   ],
+   "text": "H. Lagman Jöran Schröderheim¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1883,
+    1144,
+    2616,
+    1245
+   ],
+   "text": "Carl Peter Sebenius",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1890,
+    1203,
+    2639,
+    1303
+   ],
+   "text": "Eric Magnus Lönnrot.",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1890,
+    1276,
+    2599,
+    1365
+   ],
+   "text": "Carl Gustaf Gråstéen",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1896,
+    1344,
+    2656,
+    1441
+   ],
+   "text": "Johan Adam Widman",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1889,
+    1404,
+    2630,
+    1491
+   ],
+   "text": "Carl Gustaf Lindbom",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1825,
+    1466,
+    2403,
+    1555
+   ],
+   "text": "och Erik Levin.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1840,
+    1568,
+    2650,
+    1696
+   ],
+   "text": "Herr Vice Presidenten",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1656,
+    2641,
+    1764
+   ],
+   "text": "lät anmäla, det han af",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    1728,
+    2662,
+    1841
+   ],
+   "text": "åkommen opaßlighet vore",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1802,
+    2625,
+    1931
+   ],
+   "text": "hindrad at i Kong. Hof¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    1879,
+    2487,
+    2002
+   ],
+   "text": "Rätten sig infinna.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1702,
+    1971,
+    2691,
+    2107
+   ],
+   "text": "S: D: Sedan Hans Excellence",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    2073,
+    2701,
+    2193
+   ],
+   "text": "Herr Drefven och Riksdrotset",
+   "conf": 0.931
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    2147,
+    2658,
+    2266
+   ],
+   "text": "låtit gifwa Kong. HofRätten",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2437,
+    2232,
+    2658,
+    2275
+   ],
+   "text": "249",
+   "conf": 0.258
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2792,
+    140,
+    2835,
+    225
+   ],
+   "text": "5",
+   "conf": 0.947
+  }
+ ]
+}

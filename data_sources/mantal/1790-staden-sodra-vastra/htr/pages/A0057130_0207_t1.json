@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0207_t1.jpg",
+ "width": 907,
+ "height": 877,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    387,
+    664,
+    473
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    423,
+    638,
+    560
+   ],
+   "text": "170 Skärdd: Lars",
+   "conf": 0.729
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    507,
+    645,
+    609
+   ],
+   "text": "Schagerstedt",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    568,
+    645,
+    680
+   ],
+   "text": "Hust.",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    632,
+    656,
+    762
+   ],
+   "text": "2 dr 5",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    725,
+    659,
+    831
+   ],
+   "text": "gosen Widlund",
+   "conf": 0.885
+  }
+ ]
+}

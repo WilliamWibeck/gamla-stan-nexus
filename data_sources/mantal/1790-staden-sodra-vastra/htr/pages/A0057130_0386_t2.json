@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0386_t2.jpg",
+ "width": 867,
+ "height": 836,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    47,
+    628,
+    141
+   ],
+   "text": "Kramhandl",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    107,
+    619,
+    198
+   ],
+   "text": "Carl Wiberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    166,
+    605,
+    271
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    226,
+    368,
+    301
+   ],
+   "text": "8",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    265,
+    595,
+    384
+   ],
+   "text": "Abr. B: Elfving",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    343,
+    589,
+    427
+   ],
+   "text": "1. gd 12 / r",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    399,
+    616,
+    509
+   ],
+   "text": "Bodbet: Joh: Abr.",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    467,
+    509,
+    556
+   ],
+   "text": "Theel",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    514,
+    610,
+    600
+   ],
+   "text": "1: do ähr.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    581,
+    584,
+    693
+   ],
+   "text": "Bodgasin Sv:",
+   "conf": 0.771
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    644,
+    628,
+    725
+   ],
+   "text": "Luthman",
+   "conf": 0.994
+  }
+ ]
+}

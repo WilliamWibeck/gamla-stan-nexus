@@ -1,0 +1,792 @@
+{
+ "image": "R0002232_0115.jpg",
+ "width": 3000,
+ "height": 2413,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    636,
+    85,
+    1094,
+    198
+   ],
+   "text": "Den 20 April",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    169,
+    1327,
+    270
+   ],
+   "text": "hwilket han trodt Müller skul¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    234,
+    1327,
+    334
+   ],
+   "text": "le kunna desto låttare uträtta",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    300,
+    1339,
+    406
+   ],
+   "text": "som Müller warit Grefwe Hörns",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    368,
+    1335,
+    468
+   ],
+   "text": "Läromästare i musiquen. Mül¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    436,
+    1332,
+    528
+   ],
+   "text": "ler hade då gått ut i Förstufvan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    501,
+    1325,
+    622
+   ],
+   "text": "och bedt Grefwe Horn kom¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    570,
+    1317,
+    662
+   ],
+   "text": "ma in i rummet; men enär",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    638,
+    1318,
+    749
+   ],
+   "text": "han det wägrat, frågat honom,",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    714,
+    1327,
+    824
+   ],
+   "text": "om Grefwen hade någon affaire",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    780,
+    1263,
+    894
+   ],
+   "text": "d'honneur, hwartil Grefwe",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    850,
+    1320,
+    957
+   ],
+   "text": "Horn skall swarat: Jag skall",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    923,
+    1308,
+    1021
+   ],
+   "text": "resa til Hufvudstad och under",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    983,
+    1298,
+    1089
+   ],
+   "text": "wägen behöfwer jag en Sabel",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1060,
+    1294,
+    1147
+   ],
+   "text": "at freda mig för öfwerwåld;",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1115,
+    1309,
+    1211
+   ],
+   "text": "Och hade Baron Funck deref¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1178,
+    1308,
+    1272
+   ],
+   "text": "ter lemnat til Grefwe Horn",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1237,
+    1291,
+    1339
+   ],
+   "text": "sin Sabel. Sällskapet hade",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1301,
+    1318,
+    1417
+   ],
+   "text": "sedan icke skillts ifrån Mül¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1375,
+    1314,
+    1482
+   ],
+   "text": "ler förr än efter Klockan Tolf",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1444,
+    1288,
+    1543
+   ],
+   "text": "då Baron Funck budit god",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1516,
+    1285,
+    1618
+   ],
+   "text": "natt och sagt sig skola gå til",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1568,
+    1306,
+    1682
+   ],
+   "text": "sängs. Korrt derefter hade",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1645,
+    1304,
+    1742
+   ],
+   "text": "Stallmästaren Bruse också",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1708,
+    1286,
+    1815
+   ],
+   "text": "bortgåtts utan at Müller",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1774,
+    1314,
+    1909
+   ],
+   "text": "haft sig bekandt, om Bruse",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1856,
+    1316,
+    1973
+   ],
+   "text": "förmått Baron Funck at gå",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1928,
+    1285,
+    2052
+   ],
+   "text": "ut; men frampå natten då",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1995,
+    1322,
+    2111
+   ],
+   "text": "Müller och hans Hustru legat",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    2070,
+    1322,
+    2184
+   ],
+   "text": "hade Baron Funck i rummet in¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2029,
+    56,
+    2440,
+    176
+   ],
+   "text": "Den 20 April",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    169,
+    2674,
+    258
+   ],
+   "text": "kommit och omtalt, det han med",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    243,
+    2677,
+    329
+   ],
+   "text": "Bruse warit ute och ut de wid Opera",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    245,
+    2186,
+    328
+   ],
+   "text": "Bruse warit ute",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2223,
+    246,
+    2677,
+    331
+   ],
+   "text": "at de wid Opera",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2007,
+    295,
+    2419,
+    359
+   ],
+   "text": "Herr General Directeuren af",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2143,
+    315,
+    2681,
+    397
+   ],
+   "text": "Acrell blifwit ef¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    316,
+    2124,
+    403
+   ],
+   "text": "huset hört det,",
+   "conf": 0.897
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    378,
+    2665,
+    456
+   ],
+   "text": "terskickad och dörrarne til Opera",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    441,
+    2679,
+    536
+   ],
+   "text": "huset stängde, hwarföre Baron",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    498,
+    2672,
+    588
+   ],
+   "text": "dröjt til dess han kunnat få we¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    567,
+    2694,
+    666
+   ],
+   "text": "ta hwad å färde warit, det Stall¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    623,
+    2683,
+    717
+   ],
+   "text": "mästaren Baron Hammilton",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    687,
+    2665,
+    795
+   ],
+   "text": "för honom berättat, nemligen",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    752,
+    2666,
+    848
+   ],
+   "text": "at Konungen på masqueraden",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    815,
+    2691,
+    916
+   ],
+   "text": "blifwit skuten eller blesserade.",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    880,
+    2674,
+    983
+   ],
+   "text": "Innehållandes Öfwer Ståt¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    960,
+    2682,
+    1058
+   ],
+   "text": "hållare Embetes protocoll wida¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    1021,
+    2667,
+    1119
+   ],
+   "text": "re, at uppå fråga till Müller, om",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    1096,
+    2697,
+    1183
+   ],
+   "text": "han kunnat märka, at Baron Funck",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    1164,
+    2679,
+    1257
+   ],
+   "text": "sedan han lemnat Grefwe Horn",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1227,
+    2662,
+    1324
+   ],
+   "text": "Sabeln, wid återkomsten i rum¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1296,
+    2683,
+    1392
+   ],
+   "text": "met wisat sig glåtsig, som Müller",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    1364,
+    2669,
+    1456
+   ],
+   "text": "sedt honom dansa på golfwet el¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1428,
+    2679,
+    1514
+   ],
+   "text": "ler hört honom sjunga victoria",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    1487,
+    2682,
+    1586
+   ],
+   "text": "hwarom et ryckte wore utspridt?",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    1554,
+    2660,
+    1656
+   ],
+   "text": "hade Müller swarat, det Baron",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    1628,
+    2657,
+    1730
+   ],
+   "text": "Funck ofta brukat härma en",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    1699,
+    2686,
+    1799
+   ],
+   "text": "Fransysk Danseur benämnd Victor,",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1773,
+    2665,
+    1877
+   ],
+   "text": "och wille Müller jemwäl på min",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1844,
+    2679,
+    1953
+   ],
+   "text": "na sig, at Baron då om aftonen",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    1907,
+    2661,
+    2015
+   ],
+   "text": "hoppat och slängt benen, under yt¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1987,
+    2662,
+    2085
+   ],
+   "text": "trande: så dansar Victor; men icke",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    2066,
+    2659,
+    2161
+   ],
+   "text": "hade Müller hört honom sjunga",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    2141,
+    2678,
+    2245
+   ],
+   "text": "victoria, ej eller sedt honom owan¬",
+   "conf": 0.969
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0005_t2.jpg",
+ "width": 798,
+ "height": 766,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    123,
+    32,
+    766,
+    100
+   ],
+   "text": "Morphaeus. — 1.",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    80,
+    768,
+    163
+   ],
+   "text": "Latona. — 14.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    125,
+    144,
+    769,
+    237
+   ],
+   "text": "Trivia — 28.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    232,
+    773,
+    322
+   ],
+   "text": "Proserpina 37.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    304,
+    773,
+    403
+   ],
+   "text": "Pluto — 38.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    384,
+    776,
+    481
+   ],
+   "text": "Narcissus. 39.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    461,
+    775,
+    556
+   ],
+   "text": "Cadmus. 43.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    537,
+    779,
+    638
+   ],
+   "text": "Achilles 44.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    615,
+    780,
+    724
+   ],
+   "text": "Qvarnhuset. 50.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    699,
+    457,
+    764
+   ],
+   "text": "Medusa.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    118,
+    700,
+    780,
+    764
+   ],
+   "text": "Medusa. 51.",
+   "conf": 0.949
+  }
+ ]
+}

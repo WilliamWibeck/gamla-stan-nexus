@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0151_t2.jpg",
+ "width": 958,
+ "height": 1052,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    4,
+    681,
+    119
+   ],
+   "text": "Afsked: Gs Un¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    71,
+    669,
+    172
+   ],
+   "text": "der Officeren",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    91,
+    211,
+    185
+   ],
+   "text": "585.",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    135,
+    686,
+    258
+   ],
+   "text": "C: P: Liljemarck",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    201,
+    674,
+    317
+   ],
+   "text": "Hust.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    471,
+    275,
+    681,
+    354
+   ],
+   "text": "1 do",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    381,
+    733,
+    535
+   ],
+   "text": "Pådrifwaren",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    463,
+    728,
+    586
+   ],
+   "text": "Pet: Kjellmodin",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    498,
+    232,
+    594
+   ],
+   "text": "586",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    541,
+    699,
+    656
+   ],
+   "text": "se E: Östlunds bevis",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    606,
+    501,
+    678
+   ],
+   "text": "No 396.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    489,
+    603,
+    696,
+    720
+   ],
+   "text": "hustru",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    499,
+    671,
+    692,
+    773
+   ],
+   "text": "3die",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    819,
+    704,
+    940
+   ],
+   "text": "Gr Sold: Hust.",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    898,
+    702,
+    1004
+   ],
+   "text": "Ingrid Diberg",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    947,
+    644,
+    1050
+   ],
+   "text": "man i fält.",
+   "conf": 0.963
+  }
+ ]
+}

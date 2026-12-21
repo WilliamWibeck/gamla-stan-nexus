@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0081_t2.jpg",
+ "width": 901,
+ "height": 1208,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    42,
+    658,
+    184
+   ],
+   "text": "Ryttmästaren",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    127,
+    603,
+    222
+   ],
+   "text": "wid LisDrab:",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    176,
+    688,
+    302
+   ],
+   "text": "Rudenschöld",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    422,
+    683,
+    568
+   ],
+   "text": "vart: Tyschon",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    554,
+    539,
+    638
+   ],
+   "text": "N: 161. et 162.",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    612,
+    656,
+    745
+   ],
+   "text": "Thenn Jutaren",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    684,
+    632,
+    776
+   ],
+   "text": "C: P: Kreitz",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    736,
+    646,
+    820
+   ],
+   "text": "1: Sr uhr.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    777,
+    657,
+    858
+   ],
+   "text": "Hust.",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    831,
+    646,
+    934
+   ],
+   "text": "1: Sn 2 do",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    897,
+    654,
+    997
+   ],
+   "text": "Carl Hyra",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    966,
+    637,
+    1043
+   ],
+   "text": "Rsdr 55: 26: 8.",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    1022,
+    653,
+    1121
+   ],
+   "text": "16: dubl: fenstl:",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    1083,
+    674,
+    1187
+   ],
+   "text": "Son Jan Peter Ap¬",
+   "conf": 0.787
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    1151,
+    604,
+    1203
+   ],
+   "text": "säll",
+   "conf": 0.779
+  }
+ ]
+}

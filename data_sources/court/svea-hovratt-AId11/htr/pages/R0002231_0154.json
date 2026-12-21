@@ -1,0 +1,672 @@
+{
+ "image": "R0002231_0154.jpg",
+ "width": 3000,
+ "height": 2430,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    574,
+    58,
+    1101,
+    181
+   ],
+   "text": "den 26. Martii.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    175,
+    1360,
+    287
+   ],
+   "text": "en half bekännelse: at Gud alle",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    254,
+    1378,
+    368
+   ],
+   "text": "nast kan förlåta synder, och Prä¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    324,
+    1369,
+    442
+   ],
+   "text": "sten endast försäkra om synda",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    406,
+    1332,
+    522
+   ],
+   "text": "förlåtelse, uppå tydliga teckn",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    470,
+    1362,
+    596
+   ],
+   "text": "af et rätt botfärdigt hjerta: at",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    556,
+    1358,
+    659
+   ],
+   "text": "man, som orden föllo, bör bära",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    635,
+    1367,
+    744
+   ],
+   "text": "sanningen för sig, då man vill",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    712,
+    1261,
+    827
+   ],
+   "text": "nalkas Gud, och söka hans",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    789,
+    1379,
+    906
+   ],
+   "text": "barmhertighet. Jag upmun¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    847,
+    1339,
+    974
+   ],
+   "text": "trade honom därföre, at ej",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    941,
+    1385,
+    1049
+   ],
+   "text": "allenast hjerteligen känna och",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1008,
+    1384,
+    1129
+   ],
+   "text": "ångra sin grufliga missgjer¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1097,
+    1352,
+    1213
+   ],
+   "text": "ning, utan äfwen, til bevis",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1178,
+    1363,
+    1292
+   ],
+   "text": "af uprigtig förbättring, up¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1275,
+    1380,
+    1381
+   ],
+   "text": "täcka sammanhanget, så myc¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1353,
+    1388,
+    1462
+   ],
+   "text": "ket mer, som man befara¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1425,
+    1330,
+    1520
+   ],
+   "text": "de, det ännu många dälda",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1497,
+    1342,
+    1607
+   ],
+   "text": "skadeliga werkningar kunde",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1577,
+    1352,
+    1683
+   ],
+   "text": "återstå af den gjorda anlägg¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1659,
+    1338,
+    1767
+   ],
+   "text": "ningen. Friherre Bjelke",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1741,
+    1351,
+    1846
+   ],
+   "text": "swarade, at om han, genom",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1817,
+    1359,
+    1927
+   ],
+   "text": "sin delagtighet i denna an¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1898,
+    1345,
+    2010
+   ],
+   "text": "läggning, felat, önskade han",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1978,
+    1314,
+    2100
+   ],
+   "text": "Gud wille förlåta honom det,",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    2054,
+    1363,
+    2170
+   ],
+   "text": "såsom sina andra fel. Jnner¬",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    2136,
+    1356,
+    2256
+   ],
+   "text": "ligen bedröfwad, at hos honom",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1173,
+    2260,
+    1339,
+    2325
+   ],
+   "text": "röja",
+   "conf": 0.889
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1937,
+    78,
+    2426,
+    204
+   ],
+   "text": "Den 26. Martii.",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    175,
+    2714,
+    304
+   ],
+   "text": "röja så liten fasa för et brott",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    262,
+    2711,
+    372
+   ],
+   "text": "af så swår beskaffenhet, sökte",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    333,
+    2716,
+    438
+   ],
+   "text": "jag genom ytterligare före¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    399,
+    2678,
+    511
+   ],
+   "text": "ställningar föra honom til",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    470,
+    2705,
+    595
+   ],
+   "text": "en lifligare erkänsla. Jag wi¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    543,
+    2658,
+    670
+   ],
+   "text": "sade därföre, at, enligt wår",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    630,
+    2721,
+    723
+   ],
+   "text": "Christeliga lära, den han, på til¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    704,
+    2682,
+    813
+   ],
+   "text": "frågan sade sig utan undantag",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    772,
+    2712,
+    887
+   ],
+   "text": "bekänna, är, näst Gud, ingenting",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    859,
+    2725,
+    969
+   ],
+   "text": "heligare för et människjo-sam¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    929,
+    2623,
+    1053
+   ],
+   "text": "fund, än dess Öfwerhet, och i",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1019,
+    2666,
+    1129
+   ],
+   "text": "följd däraf ingen missgjer¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1094,
+    2687,
+    1213
+   ],
+   "text": "ning gröfre, än at, på hwad",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1174,
+    2684,
+    1293
+   ],
+   "text": "sätt som hälst, föra wåld på",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1234,
+    2669,
+    1380
+   ],
+   "text": "en så dyr Person. Baronen",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1334,
+    2677,
+    1440
+   ],
+   "text": "anmärkte härwid, at han ej",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1409,
+    2708,
+    1520
+   ],
+   "text": "warit den, som skulle werk¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1496,
+    2708,
+    1605
+   ],
+   "text": "ställa gjerningen; och at, för",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1581,
+    2699,
+    1698
+   ],
+   "text": "öfrigt Religionen bjuder frihet;",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1663,
+    2705,
+    1775
+   ],
+   "text": "hvilket åter gaf mig anled¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1736,
+    2676,
+    1841
+   ],
+   "text": "ning at nämna, hwad art",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1813,
+    2722,
+    1943
+   ],
+   "text": "af frihet Christendomen yrkar¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1879,
+    2748,
+    2010
+   ],
+   "text": "Baronen uprepade sit förra yttran¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1973,
+    2648,
+    2087
+   ],
+   "text": "de, at om det wore et fel, en",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    2059,
+    2704,
+    2172
+   ],
+   "text": "willfarelse, så ångrade han det,",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    2129,
+    2708,
+    2252
+   ],
+   "text": "som et annat fel. Jag före¬",
+   "conf": 0.999
+  }
+ ]
+}

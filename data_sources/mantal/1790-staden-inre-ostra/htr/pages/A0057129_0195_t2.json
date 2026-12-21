@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0195_t2.jpg",
+ "width": 873,
+ "height": 1068,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    56,
+    616,
+    215
+   ],
+   "text": "Lyckt Ländar:",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    148,
+    578,
+    262
+   ],
+   "text": "Joh: Hedberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    208,
+    613,
+    328
+   ],
+   "text": "Hustru",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    272,
+    616,
+    390
+   ],
+   "text": "datr: Gr: Lena¬",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    451,
+    641,
+    606
+   ],
+   "text": "Besökare ankl",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    231,
+    538,
+    637,
+    650
+   ],
+   "text": "Br. Bromberg",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    692,
+    634,
+    813
+   ],
+   "text": "Förare änkl.",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    784,
+    642,
+    888
+   ],
+   "text": "An: Lisa Ahlin",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    854,
+    629,
+    949
+   ],
+   "text": "dotr: Eva Lotta",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    925,
+    636,
+    1062
+   ],
+   "text": "Junfru Soph: Bn",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    990,
+    573,
+    1063
+   ],
+   "text": "Pihl",
+   "conf": 0.782
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0043_t1.jpg",
+ "width": 886,
+ "height": 1142,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    55,
+    563,
+    146
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    11,
+    118,
+    560,
+    265
+   ],
+   "text": "142. Andissus Joh: Jac¬",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    210,
+    524,
+    316
+   ],
+   "text": "Stadig",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    109,
+    351,
+    570,
+    472
+   ],
+   "text": "Skrädd: Apehåll:",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    142,
+    444,
+    574,
+    522
+   ],
+   "text": "Joh: Lidberg",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    495,
+    550,
+    603
+   ],
+   "text": "1: siltl uhr",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    547,
+    578,
+    650
+   ],
+   "text": "Hust:",
+   "conf": 0.709
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    614,
+    549,
+    691
+   ],
+   "text": "1 dr",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    672,
+    454,
+    763
+   ],
+   "text": "fing N: 223.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    119,
+    720,
+    572,
+    832
+   ],
+   "text": "håller Krog",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    773,
+    456,
+    868
+   ],
+   "text": "No 311.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    46,
+    944,
+    605,
+    1098
+   ],
+   "text": "vart: Asculapius",
+   "conf": 0.962
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0070_t2.jpg",
+ "width": 911,
+ "height": 1247,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    2,
+    634,
+    81
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    130,
+    643,
+    241
+   ],
+   "text": "Bokbindaren",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    204,
+    629,
+    289
+   ],
+   "text": "Dan: Londe¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    268,
+    632,
+    357
+   ],
+   "text": "Hust.",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    332,
+    643,
+    419
+   ],
+   "text": "3 dr 1 do",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    409,
+    529,
+    482
+   ],
+   "text": "Son",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    453,
+    639,
+    598
+   ],
+   "text": "Skrädd: Mn",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    552,
+    594,
+    661
+   ],
+   "text": "Änk. S: B:",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    623,
+    634,
+    706
+   ],
+   "text": "Lorckell.",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    696,
+    628,
+    785
+   ],
+   "text": "detr: Lars Ma",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    805,
+    639,
+    923
+   ],
+   "text": "Skrädd: Gesäl:",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    891,
+    626,
+    969
+   ],
+   "text": "Er: Ekbom",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    956,
+    626,
+    1050
+   ],
+   "text": "hos Hedlund No 286.",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    1039,
+    650,
+    1150
+   ],
+   "text": "Do Carl Blomstedt",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    1116,
+    538,
+    1220
+   ],
+   "text": "sirig N: 287.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    1148,
+    645,
+    1230
+   ],
+   "text": "1: silf. uthi",
+   "conf": 0.878
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0198_t3.jpg",
+ "width": 888,
+ "height": 1085,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    1,
+    618,
+    69
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    37,
+    627,
+    137
+   ],
+   "text": "arl. Hyra",
+   "conf": 0.656
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    105,
+    615,
+    202
+   ],
+   "text": "Rßr 38: 42: 8.",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    161,
+    636,
+    266
+   ],
+   "text": "weckohyran upgift",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    228,
+    637,
+    303
+   ],
+   "text": "i Kgl: H: Cancell.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    275,
+    643,
+    384
+   ],
+   "text": "6: dubl: fenst",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    344,
+    645,
+    446
+   ],
+   "text": "5: ankla do",
+   "conf": 0.855
+  }
+ ]
+}

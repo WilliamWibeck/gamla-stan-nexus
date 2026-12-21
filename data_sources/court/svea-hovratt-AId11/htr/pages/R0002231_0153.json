@@ -1,0 +1,684 @@
+{
+ "image": "R0002231_0153.jpg",
+ "width": 3000,
+ "height": 2413,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    548,
+    75,
+    1048,
+    187
+   ],
+   "text": "Den 26. Martii.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    175,
+    1375,
+    292
+   ],
+   "text": "Baron borde försöka hwad en skicken",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    245,
+    1370,
+    353
+   ],
+   "text": "lig Läkare kunde uträtta, invän¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    320,
+    1270,
+    416
+   ],
+   "text": "de han, at alt sådant försök",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    381,
+    1348,
+    493
+   ],
+   "text": "nu mera skulle komma för sent,",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    449,
+    1303,
+    557
+   ],
+   "text": "och frågade däruppå, om icke",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    521,
+    1339,
+    634
+   ],
+   "text": "Prästerne woro förbundne at",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    582,
+    1362,
+    693
+   ],
+   "text": "tiga med saker, som dem för¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    650,
+    1358,
+    761
+   ],
+   "text": "troddes, det jag bejakade. Fri¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    730,
+    1341,
+    857
+   ],
+   "text": "herre Bjelke berättade då, det",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    829,
+    1369,
+    937
+   ],
+   "text": "han, med en hop andra, warit",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    887,
+    1343,
+    1013
+   ],
+   "text": "i anläggning åt, (: som hans ord",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    958,
+    1351,
+    1092
+   ],
+   "text": "föllo :) befria Landet från den",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    1075,
+    1326,
+    1175
+   ],
+   "text": "här mannen, som styr så",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1135,
+    1352,
+    1261
+   ],
+   "text": "besynnerligt, (: eller något dylikt",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1228,
+    1355,
+    1336
+   ],
+   "text": "uttryck.). Anläggningen, fort¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1299,
+    1373,
+    1427
+   ],
+   "text": "for han, hade misslyckats: han",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1376,
+    1354,
+    1499
+   ],
+   "text": "hade därföre tagit in förgift,",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1451,
+    1350,
+    1591
+   ],
+   "text": "af förtwiflan, sade han, icke",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1546,
+    1347,
+    1679
+   ],
+   "text": "för sig, men för saken, samt",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1636,
+    1325,
+    1765
+   ],
+   "text": "af fruktan, at, då han blef",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1714,
+    1376,
+    1863
+   ],
+   "text": "arresterad, hwilket troligen kun¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1814,
+    1386,
+    1930
+   ],
+   "text": "de hända, genom torturer twin¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1898,
+    1332,
+    2022
+   ],
+   "text": "gas til uptäckter, som, utan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1979,
+    1346,
+    2090
+   ],
+   "text": "at gagna någon, skulle gjöra",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    2049,
+    1316,
+    2185
+   ],
+   "text": "flere personer olyckliga. Vid",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    2148,
+    1353,
+    2263
+   ],
+   "text": "närmare eftersinnande, erhin¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1214,
+    2262,
+    1355,
+    2317
+   ],
+   "text": "drar",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1917,
+    67,
+    2372,
+    185
+   ],
+   "text": "den 26. Martii.",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    175,
+    2681,
+    273
+   ],
+   "text": "drar jag mig äfven et yttrande",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    247,
+    2660,
+    357
+   ],
+   "text": "af Baronen, som skulle farhågan",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    306,
+    2685,
+    420
+   ],
+   "text": "det hans efterlefwande kunde för",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    380,
+    2680,
+    492
+   ],
+   "text": "böra egendomen, hafwa medver¬",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    442,
+    2700,
+    558
+   ],
+   "text": "kat til hans beslut, at förkorta",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    525,
+    2669,
+    641
+   ],
+   "text": "sina dagar. Vid mit rop af",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    607,
+    2674,
+    712
+   ],
+   "text": "häpnad och bestörtning, huru han",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    685,
+    2665,
+    790
+   ],
+   "text": "kunnat utan fasa tänka på, och",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    746,
+    2690,
+    853
+   ],
+   "text": "ännu mer ingå uti en så afsky¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    813,
+    2693,
+    925
+   ],
+   "text": "wärd anläggning, och wälja et så",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    895,
+    2686,
+    1007
+   ],
+   "text": "förtwifladt dödssätt, yttrade sig",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    958,
+    2688,
+    1066
+   ],
+   "text": "Baronen, at hans afsigt icke varit",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1036,
+    2685,
+    1149
+   ],
+   "text": "elak, at kärleken til frihet fört",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1111,
+    2707,
+    1235
+   ],
+   "text": "honom til det förra, och at han",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1186,
+    2679,
+    1315
+   ],
+   "text": "af nödwändighet walt det se¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1273,
+    2643,
+    1397
+   ],
+   "text": "nare. — \" Jag frågade då, i",
+   "conf": 0.903
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1358,
+    2677,
+    1468
+   ],
+   "text": "hwad afsigt Baronen låtit kalla",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1437,
+    2650,
+    1533
+   ],
+   "text": "mig, och hwad han trodde, jag",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1512,
+    2702,
+    1621
+   ],
+   "text": "skulle, å Embetets wägnar, kunna",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1586,
+    2678,
+    1681
+   ],
+   "text": "uträtta i en så ryslig ställning?",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1655,
+    2656,
+    1781
+   ],
+   "text": "hwarpå han swarade, at han",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1738,
+    2636,
+    1842
+   ],
+   "text": "welat lätta sit samwete, och",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1815,
+    2682,
+    1949
+   ],
+   "text": "at jag skulle meddela honom",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1895,
+    2700,
+    2031
+   ],
+   "text": "Herrans nattward, om jag trod¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1984,
+    2674,
+    2095
+   ],
+   "text": "de mig kunna gjöra det. Jag",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    2062,
+    2711,
+    2190
+   ],
+   "text": "förehöll honom härwid, at sam¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    2129,
+    2682,
+    2230
+   ],
+   "text": "wetet förgäfwes lättas genom",
+   "conf": 0.973
+  }
+ ]
+}

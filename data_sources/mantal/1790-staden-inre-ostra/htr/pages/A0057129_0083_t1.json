@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0083_t1.jpg",
+ "width": 882,
+ "height": 1079,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    101,
+    622,
+    205
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    133,
+    149,
+    624,
+    288
+   ],
+   "text": "Knappina Karen",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    250,
+    624,
+    365
+   ],
+   "text": "Lars Björckman",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    314,
+    599,
+    414
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    375,
+    602,
+    484
+   ],
+   "text": "Hust.",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    433,
+    527,
+    537
+   ],
+   "text": "2 dr",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    527,
+    645,
+    668
+   ],
+   "text": "Apsä. Joh: Neppius",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    621,
+    623,
+    713
+   ],
+   "text": "pigan",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    728,
+    624,
+    864
+   ],
+   "text": "Kamarskrifn",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    835,
+    619,
+    938
+   ],
+   "text": "Carl Dalerus",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    905,
+    608,
+    1007
+   ],
+   "text": "vid Landt Tull¬",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    959,
+    632,
+    1054
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.936
+  }
+ ]
+}

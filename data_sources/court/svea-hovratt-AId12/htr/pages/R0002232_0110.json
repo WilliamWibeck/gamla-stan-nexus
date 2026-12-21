@@ -1,0 +1,780 @@
+{
+ "image": "R0002232_0110.jpg",
+ "width": 3000,
+ "height": 2395,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    648,
+    52,
+    1154,
+    161
+   ],
+   "text": "Den 20de April",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    144,
+    1314,
+    257
+   ],
+   "text": "met och föreslagit Baron at",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    223,
+    1343,
+    315
+   ],
+   "text": "göra en promenade til Norrmalms",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    291,
+    1318,
+    389
+   ],
+   "text": "torg, för at bese dem, som gingo",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    341,
+    1308,
+    438
+   ],
+   "text": "til masqueraden; Och som Baron wa¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    420,
+    1309,
+    515
+   ],
+   "text": "rit ech aufferad af den Bischoff han",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    485,
+    1314,
+    567
+   ],
+   "text": "til någon myckenhet druckit hos",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    545,
+    1304,
+    632
+   ],
+   "text": "Concert Mästaren Muller, och",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    597,
+    1287,
+    693
+   ],
+   "text": "ej haft särdeles lust at straxt",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    664,
+    1306,
+    758
+   ],
+   "text": "lägga sig, utan ansedt tjenligt",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    728,
+    1270,
+    817
+   ],
+   "text": "at gå ut och taga frisk Luft,",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    786,
+    1290,
+    892
+   ],
+   "text": "hade Baron bifallit Bruses",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    860,
+    1306,
+    954
+   ],
+   "text": "förslag, genast åter tagit på",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    931,
+    1303,
+    1015
+   ],
+   "text": "sig sine kläder och i Bruses sål¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    996,
+    1305,
+    1094
+   ],
+   "text": "skap gått til Norrmalms Torg",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1057,
+    1289,
+    1162
+   ],
+   "text": "på sidan åt Opera Huset, deri¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    1128,
+    1311,
+    1224
+   ],
+   "text": "från Baron Funck sedt en Her¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1192,
+    1316,
+    1281
+   ],
+   "text": "re, wäl friserad, utkomma, som",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1270,
+    1278,
+    1368
+   ],
+   "text": "satt sig i en wagn och befallt",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1335,
+    1303,
+    1433
+   ],
+   "text": "Kusken köra det fortaste han",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1399,
+    1316,
+    1497
+   ],
+   "text": "kunde til Herr General Directeu¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1463,
+    1303,
+    1563
+   ],
+   "text": "ren af Acrell. Baron hade då frå¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1531,
+    1308,
+    1632
+   ],
+   "text": "gat Stallmästaren Bruse, hwad",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1595,
+    1322,
+    1691
+   ],
+   "text": "som kunde wara å färde, då Bru¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1661,
+    1308,
+    1755
+   ],
+   "text": "se, efter hwad Baron nu kunde",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1729,
+    1308,
+    1823
+   ],
+   "text": "påminna sig, swarat, det han",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1793,
+    1302,
+    1877
+   ],
+   "text": "trodde, at något Fruntimmer",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1860,
+    1288,
+    1958
+   ],
+   "text": "blifwit sjuk på masqueraden,",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1929,
+    1310,
+    2028
+   ],
+   "text": "efter de nyss förut sedt Madami",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    2005,
+    1315,
+    2112
+   ],
+   "text": "St Eriests wagn. Af denne an¬",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    2072,
+    1322,
+    2172
+   ],
+   "text": "ledning hade Baron gått när¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2017,
+    70,
+    2508,
+    196
+   ],
+   "text": "Den 20de April",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    149,
+    2652,
+    264
+   ],
+   "text": "mare til Opera Huset, för at gjö¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    224,
+    2643,
+    322
+   ],
+   "text": "ra sig underrättad om hwad",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    277,
+    2649,
+    367
+   ],
+   "text": "som händt, hwarunder Baron",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    338,
+    2595,
+    436
+   ],
+   "text": "ibland Folkhopen skiljt sig",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    392,
+    2649,
+    494
+   ],
+   "text": "från Stallmästaren Bruse,",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    452,
+    2663,
+    549
+   ],
+   "text": "den Baron sedermera icke",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    520,
+    2658,
+    615
+   ],
+   "text": "sedt; Och hade Baron af en Gar¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    563,
+    2665,
+    666
+   ],
+   "text": "des Soldat, som warit på wackt",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    630,
+    2657,
+    722
+   ],
+   "text": "och wisat sig bestört, på fråga",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    691,
+    2622,
+    785
+   ],
+   "text": "hwad som wore å färde, fått til",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    743,
+    2657,
+    830
+   ],
+   "text": "swar, at Konungen wore skuten",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    801,
+    2651,
+    881
+   ],
+   "text": "eller blesserad. Häpen häröfwer",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    848,
+    2661,
+    943
+   ],
+   "text": "hade Baron gått ännu närma",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    906,
+    2652,
+    1003
+   ],
+   "text": "re in til Opera Huset, och ibland",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    980,
+    2649,
+    1061
+   ],
+   "text": "andre i synnerhet träffat",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1034,
+    2646,
+    1133
+   ],
+   "text": "Stallmästaren Baron Ha¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    1094,
+    2656,
+    1185
+   ],
+   "text": "milton, med hwilken, såsom",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    1156,
+    2662,
+    1247
+   ],
+   "text": "känd, Baron gifwit sig i Cam¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    1223,
+    2642,
+    1317
+   ],
+   "text": "tal om händelsen och följt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    1283,
+    2584,
+    1374
+   ],
+   "text": "honom gående til Kongl:",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    1345,
+    2656,
+    1436
+   ],
+   "text": "Slottet, der han skiljt sig vid",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    1404,
+    2662,
+    1493
+   ],
+   "text": "Baron Hammilton och sedan",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1473,
+    2648,
+    1552
+   ],
+   "text": "ensam förfogat sig til sitt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1525,
+    2668,
+    1638
+   ],
+   "text": "hemwist i Palenska Huset, der",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1597,
+    2649,
+    1701
+   ],
+   "text": "han först bultat på en dörr",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1667,
+    2659,
+    1765
+   ],
+   "text": "emellan hans och Müllers rum",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    1736,
+    2645,
+    1813
+   ],
+   "text": "och sedan den blifwit öpnad,",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    1797,
+    2655,
+    1909
+   ],
+   "text": "för Müller berättat, det han",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1864,
+    2650,
+    1977
+   ],
+   "text": "fått höra att Konungen wore",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1930,
+    2648,
+    2046
+   ],
+   "text": "skuten eller blesserad, hwaref¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    2020,
+    2632,
+    2126
+   ],
+   "text": "ter Baron lagt sig at sofwa.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    2093,
+    2648,
+    2188
+   ],
+   "text": "I likhet med de swar Baron",
+   "conf": 0.981
+  }
+ ]
+}

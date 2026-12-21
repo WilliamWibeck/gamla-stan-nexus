@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0263_t1.jpg",
+ "width": 1066,
+ "height": 1398,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    356,
+    630,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    81,
+    428,
+    585,
+    550
+   ],
+   "text": "Professoren P:",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    512,
+    628,
+    619
+   ],
+   "text": "Melanderhjelm",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    582,
+    609,
+    674
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    625,
+    610,
+    774
+   ],
+   "text": "Laquagen Fr:",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    699,
+    569,
+    786
+   ],
+   "text": "Wigh.",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    763,
+    602,
+    857
+   ],
+   "text": "1: Sr åhr.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    836,
+    618,
+    959
+   ],
+   "text": "2 pigor",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    105,
+    992,
+    610,
+    1128
+   ],
+   "text": "2. Notarien hos",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    1089,
+    569,
+    1201
+   ],
+   "text": "Magistraten",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1145,
+    626,
+    1287
+   ],
+   "text": "Westell",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1217,
+    622,
+    1325
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.904
+  }
+ ]
+}

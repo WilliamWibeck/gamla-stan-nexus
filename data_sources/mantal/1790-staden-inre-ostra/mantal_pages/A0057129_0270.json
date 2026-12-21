@@ -1,0 +1,148 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  2,
+  9,
+  15
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "Matts Backman",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh: G:",
+      "count": 1,
+      "ages": [
+       2,
+       2,
+       2,
+       26
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 3,
+      "ages": [
+       3,
+       13
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "ljust.",
+     "1: gulduss"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 14,
+   "answer": {
+    "head_title": "Brandt",
+    "head_name": "Brandt",
+    "head_sex": null,
+    "head_age": 21,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Brobeck",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Goben Jan:",
+      "count": 1,
+      "ages": [
+       15,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lindgren",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "hjelphustrun",
+      "count": 1,
+      "ages": [
+       62
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 15,
+   "answer": {
+    "head_title": "Klädståendes",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 27,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "19: dubl: senstl",
+     "9 enkl do",
+     "116 Rp 32 ß hyra",
+     "Axl. Hyra Riks¬",
+     "dalr 116: 32.",
+     "hwarföre Kyr¬",
+     "Koherden Vale¬",
+     "nius Debiteras."
+    ],
+    "rent": "116 Rp 32 ß"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  15,
+  18
+ ]
+}

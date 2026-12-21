@@ -1,0 +1,118 @@
+{
+ "version": 2,
+ "n_lines": 19,
+ "model_heads": [
+  1,
+  4,
+  13,
+  16
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 1,
+   "first": 1,
+   "last": 3,
+   "answer": {
+    "head_title": "arbetshäst",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "260dygtrar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 12,
+   "answer": {
+    "head_title": "Suhr",
+    "head_name": "Pehr Ramström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "sr",
+      "name": "Lisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hosdreng",
+      "name": "Hans Persson",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "husdreng",
+      "name": "St: Hallberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "man hos Stats 2dr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "Secrect. Bentzalstierna",
+    "head_name": "J. O. Lidin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Stadgeßen",
+    "head_name": "And Lindström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "sr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Sr uhr",
+     "Suhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  1,
+  4,
+  13,
+  16
+ ]
+}

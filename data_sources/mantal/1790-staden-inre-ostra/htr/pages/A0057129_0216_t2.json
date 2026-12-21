@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0216_t2.jpg",
+ "width": 907,
+ "height": 917,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    17,
+    602,
+    57
+   ],
+   "text": "No 1",
+   "conf": 0.448
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    17,
+    664,
+    134
+   ],
+   "text": "Trågs mäst.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    85,
+    622,
+    189
+   ],
+   "text": "vinsl: Cath:a",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    159,
+    610,
+    276
+   ],
+   "text": "Langenberg",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    268,
+    660,
+    405
+   ],
+   "text": "Peruque mak.",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    377,
+    614,
+    469
+   ],
+   "text": "N.s Wahlberg",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    101,
+    365,
+    171,
+    483
+   ],
+   "text": "287.",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    455,
+    683,
+    564
+   ],
+   "text": "Do B: Ekblom v.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    525,
+    631,
+    637
+   ],
+   "text": "gosen Carl Jac:",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    595,
+    604,
+    676
+   ],
+   "text": "Edman",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    735,
+    647,
+    876
+   ],
+   "text": "Skrädd: Anders",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    101,
+    823,
+    196,
+    915
+   ],
+   "text": "888",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    830,
+    642,
+    915
+   ],
+   "text": "Nyström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    897,
+    636,
+    915
+   ],
+   "text": "Stockholms",
+   "conf": 0.689
+  }
+ ]
+}

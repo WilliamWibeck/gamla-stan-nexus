@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0046_t3.jpg",
+ "width": 947,
+ "height": 1005,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    34,
+    689,
+    145
+   ],
+   "text": "Apothecaren",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    104,
+    698,
+    204
+   ],
+   "text": "L: Collins Hus",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    166,
+    664,
+    277
+   ],
+   "text": "årl. Hyra Riks¬",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    238,
+    648,
+    336
+   ],
+   "text": "dalr 444: 21: 4.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    292,
+    667,
+    403
+   ],
+   "text": "25: dubl: fenstl",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    374,
+    616,
+    464
+   ],
+   "text": "10: mkl do",
+   "conf": 0.907
+  }
+ ]
+}

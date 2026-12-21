@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0222_t2.jpg",
+ "width": 887,
+ "height": 1200,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    0,
+    632,
+    75
+   ],
+   "text": "sos Holm N: 530.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    113,
+    666,
+    258
+   ],
+   "text": "HofCapellisten",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    207,
+    668,
+    333
+   ],
+   "text": "J: M: Kjellberg",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    281,
+    645,
+    371
+   ],
+   "text": "Hust.",
+   "conf": 0.726
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    353,
+    647,
+    479
+   ],
+   "text": "2 do 1 do,",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    477,
+    697,
+    628
+   ],
+   "text": "Hof Skrädd",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    570,
+    644,
+    684
+   ],
+   "text": "Augustin Hal¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    637,
+    670,
+    720
+   ],
+   "text": "longren",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    700,
+    697,
+    770,
+    765
+   ],
+   "text": "60",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    691,
+    639,
+    803
+   ],
+   "text": "Hust.",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    700,
+    752,
+    770,
+    861
+   ],
+   "text": "38",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    769,
+    666,
+    867
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    850,
+    610,
+    916
+   ],
+   "text": "N: 535 et 536.",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    894,
+    622,
+    1019
+   ],
+   "text": "Madsen 8ta",
+   "conf": 0.718
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    976,
+    696,
+    1094
+   ],
+   "text": "Björkgrens husv",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1071,
+    641,
+    1153
+   ],
+   "text": "årl: hyra",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    1127,
+    628,
+    1198
+   ],
+   "text": "Rdr 133: 16",
+   "conf": 0.899
+  }
+ ]
+}

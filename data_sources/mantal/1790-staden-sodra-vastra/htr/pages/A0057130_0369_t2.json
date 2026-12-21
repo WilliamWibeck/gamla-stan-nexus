@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0369_t2.jpg",
+ "width": 1014,
+ "height": 1442,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    9,
+    442,
+    91
+   ],
+   "text": "N: 896.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    75,
+    578,
+    168
+   ],
+   "text": "Notarien i",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    134,
+    573,
+    231
+   ],
+   "text": "Spanns Dir:",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    198,
+    580,
+    304
+   ],
+   "text": "Fr: Agrell",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    254,
+    586,
+    363
+   ],
+   "text": "1: pinsp. uhr",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    385,
+    589,
+    523
+   ],
+   "text": "Madsm E: R:",
+   "conf": 0.781
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    493,
+    599,
+    592
+   ],
+   "text": "Bering",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    555,
+    593,
+    652
+   ],
+   "text": "sos Fru Schantz",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    617,
+    435,
+    705
+   ],
+   "text": "N: 841.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    702,
+    603,
+    836
+   ],
+   "text": "Friseuren Jean",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    798,
+    585,
+    881
+   ],
+   "text": "Almänge",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    843,
+    571,
+    932
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    895,
+    599,
+    993
+   ],
+   "text": "Hust.",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    963,
+    609,
+    1063
+   ],
+   "text": "Swågersk: Gr: Lisa",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    1036,
+    603,
+    1120
+   ],
+   "text": "Tingan",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    1090,
+    606,
+    1198
+   ],
+   "text": "2 par — 2",
+   "conf": 0.746
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    1160,
+    608,
+    1288
+   ],
+   "text": "hållen Tractum",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    1243,
+    537,
+    1329
+   ],
+   "text": "näring:",
+   "conf": 0.987
+  }
+ ]
+}

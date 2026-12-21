@@ -1,0 +1,106 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  2,
+  16,
+  23,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 14,
+   "answer": {
+    "head_title": "Klädmäkl: ank.",
+    "head_name": "Gr: Sundstrand",
+    "head_sex": null,
+    "head_age": 58,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Gr: Sta",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Lars Humbla",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jon: Moreen",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "82 afsk: LifDrab:",
+     "Pet: Leijell"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 22,
+   "answer": {
+    "head_title": "Guldsmeden",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ivac Sauers",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "Rsdr 44: 21: 7",
+     "9: ankla femst",
+     "1: mindre do"
+    ],
+    "rent": "Rsdr 44: 21: 7"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Inspectoren",
+    "head_name": "Joh. Stoos",
+    "head_sex": null,
+    "head_age": 68,
+    "widow": false,
+    "people": [],
+    "items": [
+     "frälse"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  16,
+  23
+ ]
+}

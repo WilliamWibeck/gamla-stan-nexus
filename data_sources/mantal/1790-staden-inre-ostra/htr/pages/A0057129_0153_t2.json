@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0153_t2.jpg",
+ "width": 878,
+ "height": 1262,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    6,
+    310,
+    34
+   ],
+   "text": "5",
+   "conf": 0.589
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    7,
+    633,
+    107
+   ],
+   "text": "erl: hyra Rp: 83:16.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    66,
+    620,
+    190
+   ],
+   "text": "23: mik: fanstl:",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    158,
+    622,
+    287
+   ],
+   "text": "2. Gesel: Magr",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    219,
+    648,
+    299
+   ],
+   "text": "Berggren",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    275,
+    650,
+    357
+   ],
+   "text": "Joh: Rundbom",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    331,
+    649,
+    459
+   ],
+   "text": "5: Aphar Amanders",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    394,
+    628,
+    471
+   ],
+   "text": "Tunberg:",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    448,
+    652,
+    530
+   ],
+   "text": "And: Edman",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    491,
+    664,
+    571
+   ],
+   "text": "Ol: Markström",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    549,
+    656,
+    639
+   ],
+   "text": "No Gust: Stenius",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    612,
+    653,
+    705
+   ],
+   "text": "Chr: Ulmberg",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    685,
+    657,
+    793
+   ],
+   "text": "2: pigor",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    862,
+    666,
+    987
+   ],
+   "text": "Consistorie Vackt",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    935,
+    665,
+    1059
+   ],
+   "text": "mäst. Lars Winge",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    996,
+    630,
+    1102
+   ],
+   "text": "1: siltl uhr",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    1052,
+    658,
+    1155
+   ],
+   "text": "hust.",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    1117,
+    664,
+    1222
+   ],
+   "text": "2 dömer",
+   "conf": 0.782
+  }
+ ]
+}

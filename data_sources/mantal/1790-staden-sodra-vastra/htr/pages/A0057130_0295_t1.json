@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0295_t1.jpg",
+ "width": 916,
+ "height": 1070,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    354,
+    676,
+    470
+   ],
+   "text": "N: 642 til 646. Transport",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    437,
+    662,
+    537
+   ],
+   "text": "Commissarii och",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    55,
+    458,
+    208,
+    570
+   ],
+   "text": "10. 1078",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    514,
+    671,
+    613
+   ],
+   "text": "Boktr: Änkan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    568,
+    659,
+    712
+   ],
+   "text": "Broden född Bro¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    640,
+    674,
+    721
+   ],
+   "text": "mander",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    690,
+    678,
+    788
+   ],
+   "text": "dotte: Sara Gr",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    753,
+    663,
+    854
+   ],
+   "text": "årl. Hyra",
+   "conf": 0.785
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    818,
+    642,
+    926
+   ],
+   "text": "Stdr 211: 5:4.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    881,
+    668,
+    997
+   ],
+   "text": "20: dubl: fenste",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    947,
+    647,
+    1055
+   ],
+   "text": "11: ankläde",
+   "conf": 0.863
+  }
+ ]
+}

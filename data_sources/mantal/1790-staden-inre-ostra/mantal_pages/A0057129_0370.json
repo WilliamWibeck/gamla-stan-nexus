@@ -1,0 +1,183 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  10,
+  20,
+  26,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Ösabriqs Änkan",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": 25,
+    "widow": true,
+    "people": [],
+    "items": [
+     "21: dubl: senstl",
+     "18: en kl: do"
+    ],
+    "rent": "Rsdr 347: 21: 11."
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 19,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "And: Wahlström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Jan Åkerberg",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "jungfru",
+      "name": "Bn",
+      "count": 1,
+      "ages": [
+       2,
+       2,
+       2,
+       1
+      ]
+     },
+     {
+      "role": "systr",
+      "name": "Grafström",
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhre",
+     "tjustl:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 24,
+   "answer": {
+    "head_title": "Coopv: Skepp.",
+    "head_name": "Strömstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 27,
+   "answer": {
+    "head_title": "Junkaren",
+    "head_name": "Mannercrantz",
+    "head_sex": null,
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       52,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 34,
+   "answer": {
+    "head_title": "Bco Kammereran",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma Ge¬jerdes",
+      "count": 1,
+      "ages": [
+       22,
+       17,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Sta Grn",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  20,
+  25,
+  29
+ ]
+}

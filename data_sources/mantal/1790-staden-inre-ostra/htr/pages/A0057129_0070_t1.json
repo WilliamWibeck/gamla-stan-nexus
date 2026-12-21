@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0070_t1.jpg",
+ "width": 1010,
+ "height": 1344,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    477,
+    427,
+    723,
+    539
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    74,
+    505,
+    180,
+    617
+   ],
+   "text": "Pen",
+   "conf": 0.502
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    504,
+    707,
+    624
+   ],
+   "text": "Revisors Änter",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    581,
+    224,
+    687
+   ],
+   "text": "247",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    595,
+    705,
+    690
+   ],
+   "text": "frun Stina Schy¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    667,
+    622,
+    742
+   ],
+   "text": "lander",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    724,
+    692,
+    821
+   ],
+   "text": "2 dottr Ulr. Reb:",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    798,
+    683,
+    867
+   ],
+   "text": "Ma Magd:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    870,
+    721,
+    965
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    974,
+    526,
+    1061
+   ],
+   "text": "N: 139.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    69,
+    1032,
+    706,
+    1177
+   ],
+   "text": "88. 248 Tyska Kyrkans",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1127,
+    553,
+    1213
+   ],
+   "text": "Hus",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    1173,
+    694,
+    1282
+   ],
+   "text": "9 dub. fenst.",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    1244,
+    632,
+    1342
+   ],
+   "text": "3 mk. do",
+   "conf": 0.838
+  }
+ ]
+}

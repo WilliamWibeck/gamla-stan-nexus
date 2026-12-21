@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0032_t2.jpg",
+ "width": 950,
+ "height": 1204,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    2,
+    642,
+    75
+   ],
+   "text": "2 dr Mr fal",
+   "conf": 0.745
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    46,
+    677,
+    121
+   ],
+   "text": "1: gulduse",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    90,
+    719,
+    169
+   ],
+   "text": "Cath: Lotta",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    152,
+    682,
+    225
+   ],
+   "text": "1. guldehr",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    184,
+    699,
+    319
+   ],
+   "text": "Madne Gedv: Törn",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    265,
+    611,
+    341
+   ],
+   "text": "gren",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    299,
+    686,
+    385
+   ],
+   "text": "1: gulduhn",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    347,
+    661,
+    451
+   ],
+   "text": "Cont: bet: Er:",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    416,
+    686,
+    505
+   ],
+   "text": "Carlsson",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    469,
+    694,
+    598
+   ],
+   "text": "Jungfru Gust¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    550,
+    721,
+    641
+   ],
+   "text": "Burgharde",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    616,
+    684,
+    724
+   ],
+   "text": "drengen Jac:",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    689,
+    725,
+    775
+   ],
+   "text": "Törnqvist",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    761,
+    687,
+    865
+   ],
+   "text": "3 pigor,",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    840,
+    691,
+    940
+   ],
+   "text": "1: rum med siden",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    918,
+    549,
+    1005
+   ],
+   "text": "säng.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    944,
+    681,
+    1059
+   ],
+   "text": "1: arbets häst",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    1024,
+    754,
+    1123
+   ],
+   "text": "för vårelse hem",
+   "conf": 0.774
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    1076,
+    686,
+    1189
+   ],
+   "text": "och på Malmgårde",
+   "conf": 0.88
+  }
+ ]
+}

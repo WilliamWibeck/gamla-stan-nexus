@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0122_t2.jpg",
+ "width": 940,
+ "height": 903,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    28,
+    678,
+    108
+   ],
+   "text": "Kammarskrifn",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    84,
+    668,
+    187
+   ],
+   "text": "i Sjö Zulle J: P:",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    146,
+    632,
+    234
+   ],
+   "text": "Bailler",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    203,
+    657,
+    285
+   ],
+   "text": "1: guldehr",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    249,
+    661,
+    333
+   ],
+   "text": "Hustru",
+   "conf": 0.78
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    303,
+    648,
+    387
+   ],
+   "text": "S: guldehr",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    359,
+    672,
+    451
+   ],
+   "text": "pigan",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    471,
+    673,
+    616
+   ],
+   "text": "Hof. Trompet:",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    562,
+    691,
+    660
+   ],
+   "text": "Joh: Diedr Ophoff",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    634,
+    649,
+    715
+   ],
+   "text": "1: petl. uti",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    680,
+    695,
+    779
+   ],
+   "text": "tjustl",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    747,
+    697,
+    816
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  }
+ ]
+}

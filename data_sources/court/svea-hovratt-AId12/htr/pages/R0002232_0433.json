@@ -1,0 +1,516 @@
+{
+ "image": "R0002232_0433.jpg",
+ "width": 3000,
+ "height": 2400,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    69,
+    1234,
+    214
+   ],
+   "text": "det å Högstselig Hans Majsts Konung",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1187,
+    153,
+    1322,
+    246
+   ],
+   "text": "samt",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1000,
+    154,
+    1322,
+    247
+   ],
+   "text": "mond samt",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    994,
+    157,
+    1164,
+    209
+   ],
+   "text": "mord",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    166,
+    980,
+    310
+   ],
+   "text": "Gustaf den 3die föröfvade",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1076,
+    229,
+    1197,
+    299
+   ],
+   "text": "haft",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1137,
+    241,
+    1351,
+    368
+   ],
+   "text": "och blef",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    247,
+    1114,
+    373
+   ],
+   "text": "hwad dermed gemenskap fått;",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    329,
+    1133,
+    464
+   ],
+   "text": "härmede nu ej til slut hunnit",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    819,
+    443,
+    1198,
+    571
+   ],
+   "text": "J; J; Peterson",
+   "conf": 0.881
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1935,
+    63,
+    2517,
+    193
+   ],
+   "text": "År 1792 den 18 Maji",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1726,
+    137,
+    2638,
+    264
+   ],
+   "text": "Närwarande Herr Vice Presi¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1737,
+    241,
+    2530,
+    323
+   ],
+   "text": "denten Adam Fredenstierna",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1797,
+    290,
+    2626,
+    405
+   ],
+   "text": "Herrar HofRättsRåder och",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1752,
+    391,
+    2012,
+    486
+   ],
+   "text": "Assessorer",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1846,
+    420,
+    2653,
+    521
+   ],
+   "text": "Baron Fredric Cronstedt Riddare",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1851,
+    492,
+    2663,
+    589
+   ],
+   "text": "af Kongl: Maijts Nordstjorne Orden",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1922,
+    568,
+    2266,
+    635
+   ],
+   "text": "Nils Zellén",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1905,
+    615,
+    2408,
+    683
+   ],
+   "text": "Carl Johan Norell",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1905,
+    671,
+    2536,
+    748
+   ],
+   "text": "Isac Johan Hellmansson",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1916,
+    726,
+    2612,
+    817
+   ],
+   "text": "Johan Ludvig von Ehrenkeim",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1918,
+    791,
+    2518,
+    868
+   ],
+   "text": "Magnus Peter Rosbeck,",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1923,
+    861,
+    2334,
+    930
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1923,
+    905,
+    2518,
+    987
+   ],
+   "text": "Johan Carl Stillman",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1930,
+    979,
+    2374,
+    1055
+   ],
+   "text": "Carl Ziervogel",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1942,
+    1023,
+    2473,
+    1105
+   ],
+   "text": "Johan Wilh: Herlin",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1744,
+    1074,
+    2674,
+    1180
+   ],
+   "text": "Herr Lagman Jöran Schröderheim",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1942,
+    1136,
+    2519,
+    1217
+   ],
+   "text": "Carl Peter Sebenius",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1947,
+    1200,
+    2532,
+    1295
+   ],
+   "text": "Eric Magnus Lönnrot",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1952,
+    1260,
+    2568,
+    1342
+   ],
+   "text": "Carl Gustaf Gråsteen",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1944,
+    1327,
+    2592,
+    1411
+   ],
+   "text": "Johan Adam Widman",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1961,
+    1392,
+    2606,
+    1483
+   ],
+   "text": "Carl Gustaf Lindbom och",
+   "conf": 1.0
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1955,
+    1460,
+    2280,
+    1535
+   ],
+   "text": "Eric Levin",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1742,
+    1494,
+    2630,
+    1616
+   ],
+   "text": "S: D: Justerades Protocoller för",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1721,
+    1579,
+    2655,
+    1705
+   ],
+   "text": "den 7, 8, 9 och 15 i denne månad, uti",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1734,
+    1652,
+    2604,
+    1755
+   ],
+   "text": "det härstädes förehafde Högmål,",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1732,
+    1721,
+    2705,
+    1814
+   ],
+   "text": "rörande det å högsthalig Hans Majt",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1730,
+    1781,
+    2665,
+    1892
+   ],
+   "text": "Konung Gustaf den 111 föröfwade",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1715,
+    1845,
+    2693,
+    1947
+   ],
+   "text": "mord. Hwarefter Kongl: HofRät¬",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1714,
+    1924,
+    2692,
+    2013
+   ],
+   "text": "tens Herrar Ledamöter afträdde",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1717,
+    1992,
+    2179,
+    2110
+   ],
+   "text": "på Divisioner.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2278,
+    2004,
+    2665,
+    2142
+   ],
+   "text": "J H Peterson",
+   "conf": 0.953
+  }
+ ]
+}

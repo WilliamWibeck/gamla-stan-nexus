@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0106_t3.jpg",
+ "width": 903,
+ "height": 766,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    5,
+    653,
+    97
+   ],
+   "text": "dreng. Pet: Wäl¬",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    52,
+    646,
+    130
+   ],
+   "text": "skog",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    104,
+    643,
+    182
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    161,
+    659,
+    264
+   ],
+   "text": "Spigort",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    233,
+    635,
+    318
+   ],
+   "text": "/: rum med sidan",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    295,
+    620,
+    356
+   ],
+   "text": "Tapeten, Canape,",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    340,
+    644,
+    414
+   ],
+   "text": "stoften och gardiner",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    382,
+    651,
+    474
+   ],
+   "text": "1. do med endast sidan",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    441,
+    522,
+    502
+   ],
+   "text": "lång.",
+   "conf": 0.783
+  }
+ ]
+}

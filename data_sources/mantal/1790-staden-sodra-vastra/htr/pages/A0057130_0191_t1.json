@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0191_t1.jpg",
+ "width": 1082,
+ "height": 1377,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    361,
+    651,
+    465
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    74,
+    415,
+    663,
+    545
+   ],
+   "text": "651 Sillpack: ank",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    496,
+    641,
+    606
+   ],
+   "text": "Cath: Skog",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    572,
+    631,
+    691
+   ],
+   "text": "dottr: Cath: Skog",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    722,
+    645,
+    856
+   ],
+   "text": "52 Boksägekaren",
+   "conf": 0.822
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    809,
+    633,
+    931
+   ],
+   "text": "Appel: Israel",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    878,
+    609,
+    976
+   ],
+   "text": "Duchans",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    940,
+    629,
+    1050
+   ],
+   "text": "Hust.",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    1002,
+    566,
+    1079
+   ],
+   "text": "son",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    1051,
+    624,
+    1140
+   ],
+   "text": "hos Långa N: 4: 9.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    1124,
+    623,
+    1227
+   ],
+   "text": "3dr Albertmä",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1169,
+    590,
+    1238
+   ],
+   "text": "Rebecka",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1221,
+    626,
+    1322
+   ],
+   "text": "Soph: Lotta",
+   "conf": 0.968
+  }
+ ]
+}

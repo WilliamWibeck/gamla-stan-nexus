@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0343_t1.jpg",
+ "width": 952,
+ "height": 1285,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    350,
+    637,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    446,
+    619,
+    599
+   ],
+   "text": "Afsk: Gr Soldn",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    519,
+    627,
+    601
+   ],
+   "text": "Wibom",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    574,
+    615,
+    678
+   ],
+   "text": "Hust.",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    627,
+    589,
+    708
+   ],
+   "text": "1de",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    688,
+    617,
+    762
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    726,
+    628,
+    850
+   ],
+   "text": "håller Krog",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    798,
+    505,
+    889
+   ],
+   "text": "No 239.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    904,
+    643,
+    1027
+   ],
+   "text": "Stenhuggaren",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    987,
+    642,
+    1109
+   ],
+   "text": "Lärlingen Adam",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1049,
+    640,
+    1146
+   ],
+   "text": "Sundström",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    1117,
+    585,
+    1228
+   ],
+   "text": "hos Gothe N:o 861.",
+   "conf": 0.955
+  }
+ ]
+}

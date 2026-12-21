@@ -1,0 +1,660 @@
+{
+ "image": "R0002232_0031.jpg",
+ "width": 3000,
+ "height": 2487,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    650,
+    104,
+    1064,
+    223
+   ],
+   "text": "den 16. April.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    204,
+    1426,
+    317
+   ],
+   "text": "wördnad, med all den resignation",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    281,
+    1416,
+    379
+   ],
+   "text": "en olycklig någonsin wågat nal¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    340,
+    1355,
+    460
+   ],
+   "text": "kas sin Gud och sin Konung.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    422,
+    1334,
+    557
+   ],
+   "text": "Då jag, jemte flere af mine",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    523,
+    1378,
+    629
+   ],
+   "text": "vänner återkom ifrån en resa",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    591,
+    1364,
+    694
+   ],
+   "text": "genom Fahlun och Bergslagen,",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    652,
+    1365,
+    760
+   ],
+   "text": "och om Thorsdags aftonen, den",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    716,
+    1348,
+    833
+   ],
+   "text": "15 Martii, klockan vid pass Njo,",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    785,
+    1356,
+    907
+   ],
+   "text": "i sällskap med Friherre Ahl¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    863,
+    1340,
+    988
+   ],
+   "text": "strömmer, anlände till min",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    944,
+    1402,
+    1067
+   ],
+   "text": "Faders egendom, Säby, träffade",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1012,
+    1382,
+    1140
+   ],
+   "text": "jag där Baron Ehrensvärd, som",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    1100,
+    1394,
+    1217
+   ],
+   "text": "någre dagar gjordt mine För¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1202,
+    1365,
+    1301
+   ],
+   "text": "äldrar sällskap, och dagen deref¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1282,
+    1378,
+    1397
+   ],
+   "text": "ter ärnade sig til Stockholm. Jag",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1374,
+    1366,
+    1487
+   ],
+   "text": "öfwerlemnade mig då endast",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1454,
+    1370,
+    1564
+   ],
+   "text": "till de känslor, som hos ömma",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    1535,
+    1375,
+    1644
+   ],
+   "text": "Föräldrar upkomma wid å¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1618,
+    1366,
+    1729
+   ],
+   "text": "synen af deras enda älskade",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1691,
+    1385,
+    1802
+   ],
+   "text": "barn, och hos en son då han,",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1776,
+    1359,
+    1903
+   ],
+   "text": "efter lång saknad, åter får",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    1853,
+    1402,
+    1964
+   ],
+   "text": "omfamna sine åldrige För¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1953,
+    1408,
+    2051
+   ],
+   "text": "äldrar. Olycklige Föräldrar.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    2035,
+    1384,
+    2129
+   ],
+   "text": "war då detta sista gången åtan¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    2106,
+    1363,
+    2211
+   ],
+   "text": "kan af Ederson, skulle gjuta",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    2172,
+    1105,
+    2284
+   ],
+   "text": "glädje i Edra hjertan.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1987,
+    105,
+    2382,
+    219
+   ],
+   "text": "Den 16. April.",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    158,
+    2706,
+    310
+   ],
+   "text": "Min Fader berättade mig sam¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    271,
+    2690,
+    375
+   ],
+   "text": "me afton at Herr Grefve Douglas",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    337,
+    2678,
+    430
+   ],
+   "text": "med hwilken jag hade ett arrende",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    408,
+    2692,
+    508
+   ],
+   "text": "contract, at afsluta, hade i Stock¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    482,
+    2677,
+    582
+   ],
+   "text": "holm legat sjuk, men nu åter",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    559,
+    2671,
+    668
+   ],
+   "text": "tilfrisknat, och wore sinnad at",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    626,
+    2648,
+    745
+   ],
+   "text": "så snart hans krafter det",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    701,
+    2673,
+    808
+   ],
+   "text": "tilläte skyndesamt begifwa",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    787,
+    2666,
+    909
+   ],
+   "text": "sig til sin egendom i Söder¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    857,
+    2655,
+    977
+   ],
+   "text": "manland. Jag beslöt derföre,",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    955,
+    2671,
+    1054
+   ],
+   "text": "at genast följande morgonen",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1032,
+    2629,
+    1140
+   ],
+   "text": "resa til Staden för at där",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1120,
+    2671,
+    1223
+   ],
+   "text": "ännu träffa honom, hwarwid",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1192,
+    2659,
+    1305
+   ],
+   "text": "Baron Ehrenswärd, som redan låtit",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1264,
+    2675,
+    1396
+   ],
+   "text": "tinga sig hästar, tillböd mig ett",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1349,
+    2654,
+    1478
+   ],
+   "text": "rum i sin Täck-släde, det jag",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1427,
+    2689,
+    1559
+   ],
+   "text": "ock emottog och reste i dess säll¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1518,
+    2631,
+    1640
+   ],
+   "text": "skap till Stockholm, dit äfwen",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1613,
+    2579,
+    1708
+   ],
+   "text": "Baron Ahlströmmer war oss",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1688,
+    2030,
+    1828
+   ],
+   "text": "följaktig.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1803,
+    2633,
+    1907
+   ],
+   "text": "Under wägen, ibland flere",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1884,
+    2625,
+    1999
+   ],
+   "text": "oskyldige samtal, dem jag nu",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1938,
+    2649,
+    2086
+   ],
+   "text": "ej kan mig påminna, sade",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    2035,
+    2640,
+    2167
+   ],
+   "text": "mig Baron Ehrensvärd, at han",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    2116,
+    2612,
+    2250
+   ],
+   "text": "hade anledning at tro det",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    2188,
+    2604,
+    2315
+   ],
+   "text": "någon hade dessein emot",
+   "conf": 0.998
+  }
+ ]
+}

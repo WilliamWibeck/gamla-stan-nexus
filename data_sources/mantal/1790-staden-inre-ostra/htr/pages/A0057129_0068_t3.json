@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0068_t3.jpg",
+ "width": 995,
+ "height": 1153,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    24,
+    664,
+    174
+   ],
+   "text": "Kyrko dreng.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    125,
+    655,
+    224
+   ],
+   "text": "Joh: Engrer",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    182,
+    659,
+    275
+   ],
+   "text": "1. Silf. uhr",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    242,
+    661,
+    344
+   ],
+   "text": "Hust.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    295,
+    632,
+    405
+   ],
+   "text": "4 do",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    388,
+    661,
+    507
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    569,
+    642,
+    711
+   ],
+   "text": "Capv: Skepp: J: C:",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    657,
+    645,
+    774
+   ],
+   "text": "Kassdorff",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    722,
+    648,
+    797
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    757,
+    650,
+    825
+   ],
+   "text": "Hust.",
+   "conf": 0.752
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    798,
+    649,
+    904
+   ],
+   "text": "2 Sr 2 dr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    874,
+    644,
+    998
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  }
+ ]
+}

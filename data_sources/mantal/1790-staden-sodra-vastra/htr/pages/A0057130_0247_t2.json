@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0247_t2.jpg",
+ "width": 902,
+ "height": 1107,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    3,
+    674,
+    113
+   ],
+   "text": "Bläckslagaren",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    69,
+    684,
+    189
+   ],
+   "text": "S: D: Langes Hustru",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    160,
+    645,
+    248
+   ],
+   "text": "årl: hyra",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    219,
+    649,
+    332
+   ],
+   "text": "Mstr 361: 5: 4.",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    290,
+    641,
+    405
+   ],
+   "text": "20: dub. femst.",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    363,
+    621,
+    474
+   ],
+   "text": "11: enkter do",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    436,
+    449,
+    505
+   ],
+   "text": "1",
+   "conf": 0.709
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    479,
+    677,
+    621
+   ],
+   "text": "Hof Uhrmak:",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    574,
+    680,
+    666
+   ],
+   "text": "och Fabriqueuren",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    622,
+    768,
+    729
+   ],
+   "text": "Carl Er: Örbin 5 14",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    686,
+    644,
+    783
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    703,
+    725,
+    777,
+    825
+   ],
+   "text": "249",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    738,
+    641,
+    830
+   ],
+   "text": "Hust.",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    798,
+    644,
+    874
+   ],
+   "text": "1. gr uhr",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    832,
+    641,
+    936
+   ],
+   "text": "4: Apbar. Jöns",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    903,
+    788,
+    994
+   ],
+   "text": "Ingelmark d 30.",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    970,
+    772,
+    1070
+   ],
+   "text": "Dan: Östberg d: 19",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1042,
+    785,
+    1105
+   ],
+   "text": "Ad: Endell 20",
+   "conf": 0.863
+  }
+ ]
+}

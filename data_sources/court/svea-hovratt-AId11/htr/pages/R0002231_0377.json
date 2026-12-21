@@ -1,0 +1,720 @@
+{
+ "image": "R0002231_0377.jpg",
+ "width": 3000,
+ "height": 2423,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    651,
+    116,
+    1002,
+    183
+   ],
+   "text": "Den 14 April",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    147,
+    1399,
+    291
+   ],
+   "text": "Lieutenant Liljehorn wid ankom¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    245,
+    1365,
+    381
+   ],
+   "text": "sten eller någon Grefwe; ty",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    312,
+    1412,
+    439
+   ],
+   "text": "sedan de gått bort ifrån mid¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    393,
+    1364,
+    514
+   ],
+   "text": "dagsspisningen, har ingen mig",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    483,
+    1376,
+    583
+   ],
+   "text": "wetande warit i unna rum,",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    557,
+    1393,
+    661
+   ],
+   "text": "utan han och Kongl. Secreteraren",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    638,
+    1364,
+    753
+   ],
+   "text": "Congeström. Stockholm den 13. April i",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    710,
+    1335,
+    825
+   ],
+   "text": "min arrest 1792. Carl Friedr. Peehlin.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    796,
+    1368,
+    919
+   ],
+   "text": "Härefter anhöll Actor, Borgmästaren",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    872,
+    1370,
+    980
+   ],
+   "text": "sagerström, at, til beswärande af åt¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    957,
+    1373,
+    1062
+   ],
+   "text": "skilliga nödiga frågor, Lieutenan¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    1025,
+    1365,
+    1146
+   ],
+   "text": "ten Baron Ehrensvärd, Öfwerste Lieute¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1095,
+    1116,
+    1172,
+    1155
+   ],
+   "text": "won",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    1117,
+    1112,
+    1220
+   ],
+   "text": "nanten Liljehorn och Majoren",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1121,
+    1136,
+    1379,
+    1209
+   ],
+   "text": "Hartmans¬",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    1197,
+    1345,
+    1298
+   ],
+   "text": "dorff kunde inställas och så wäl",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1269,
+    1369,
+    1375
+   ],
+   "text": "särskildt, som sedermera mot",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    1357,
+    1377,
+    1466
+   ],
+   "text": "hwarannan höras, för at när¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    1431,
+    1359,
+    1548
+   ],
+   "text": "mare utreda någre i deras",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    1520,
+    1393,
+    1632
+   ],
+   "text": "berättelser skiljaktige omständig¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    1609,
+    1377,
+    1710
+   ],
+   "text": "heter. Och blef i anseende här¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    1685,
+    1400,
+    1799
+   ],
+   "text": "Alb Lieutenanten Baron Ehrensvärd nu",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    1762,
+    1370,
+    1905
+   ],
+   "text": "förestäld; då Borgmästaren Fager¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    1862,
+    1392,
+    1984
+   ],
+   "text": "ström anhöll, at som Ehrensvärd uti",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    1953,
+    1353,
+    2072
+   ],
+   "text": "sin skrifteliga berättelse af den",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    2040,
+    1384,
+    2148
+   ],
+   "text": "2 i denne månad upgifwit det",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    2130,
+    1347,
+    2217
+   ],
+   "text": "han en fredag straxt efter",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1995,
+    111,
+    2352,
+    183
+   ],
+   "text": "Den 14. April",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    148,
+    2777,
+    269
+   ],
+   "text": "Grefwe Ribbings återkomst från Gefle",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    248,
+    2697,
+    349
+   ],
+   "text": "af honom emottagit förtroendet",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    320,
+    2743,
+    428
+   ],
+   "text": "om möjeligheten af en Revolution",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    393,
+    2771,
+    506
+   ],
+   "text": "genom Konungens undanrödjande",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2267,
+    454,
+    2402,
+    520
+   ],
+   "text": "Grefve",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2303,
+    483,
+    2715,
+    580
+   ],
+   "text": "Ribbing då",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    485,
+    2287,
+    573
+   ],
+   "text": "med mera, och at",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    543,
+    2725,
+    668
+   ],
+   "text": "frågat honom om man kunde",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    622,
+    2766,
+    756
+   ],
+   "text": "lita på Gamizon, Baron Ehrensvärd alt¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    719,
+    2764,
+    835
+   ],
+   "text": "så måtte antydas noga upgif¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    792,
+    2786,
+    890
+   ],
+   "text": "wa tiden när detta skjett? hwar¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    883,
+    2724,
+    980
+   ],
+   "text": "å Baron Ehrensvärd förmälte, at",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    936,
+    2764,
+    1057
+   ],
+   "text": "det warit den 2 sistl. Martii. Äf¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1032,
+    2766,
+    1147
+   ],
+   "text": "wen som, på tilfrågan, om ti¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1109,
+    2759,
+    1224
+   ],
+   "text": "den när han, enligt sin nyss¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1194,
+    2758,
+    1300
+   ],
+   "text": "nämde berättelse, omnämt",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1280,
+    2767,
+    1408
+   ],
+   "text": "detta för Öfwerste Lieutenanten",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1344,
+    2737,
+    1480
+   ],
+   "text": "Liljehorn och straxt derpå för",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1444,
+    2797,
+    1572
+   ],
+   "text": "Majoren Hartmansdorff? Baron Ehren¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1884,
+    1448,
+    1953,
+    1501
+   ],
+   "text": "von",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1484,
+    1923,
+    1575
+   ],
+   "text": "Majoren",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1521,
+    2744,
+    1656
+   ],
+   "text": "svärd förklarade, at det skedt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1624,
+    2769,
+    1726
+   ],
+   "text": "samma dag eller den 2 Martii",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1708,
+    2722,
+    1791
+   ],
+   "text": "Widare androg Actor, at då",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1777,
+    2763,
+    1866
+   ],
+   "text": "meranämde berättelse in¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1846,
+    2789,
+    1957
+   ],
+   "text": "nehölls, det de kommit öfver¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1923,
+    2799,
+    2042
+   ],
+   "text": "ens, at om något skedde, derom",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    1999,
+    2800,
+    2129
+   ],
+   "text": "Ehrensvärd af Lilschorn skulle blif¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    2099,
+    2768,
+    2190
+   ],
+   "text": "wa underrättad, wille de sö¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2859,
+    121,
+    2899,
+    200
+   ],
+   "text": "15",
+   "conf": 0.935
+  }
+ ]
+}

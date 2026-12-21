@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0009_t1.jpg",
+ "width": 947,
+ "height": 1251,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    369,
+    649,
+    491
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    133,
+    470,
+    625,
+    585
+   ],
+   "text": "Bn Commissarie",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    535,
+    632,
+    629
+   ],
+   "text": "Ankeföre An: Br.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    602,
+    632,
+    704
+   ],
+   "text": "Gottsman",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    652,
+    641,
+    768
+   ],
+   "text": "Regem.s Pastors",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    722,
+    644,
+    812
+   ],
+   "text": "änkefrun Sara",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    779,
+    617,
+    873
+   ],
+   "text": "Cath: Thelea",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    849,
+    640,
+    946
+   ],
+   "text": "pigan",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    932,
+    664,
+    1066
+   ],
+   "text": "16. Cancellisten Joh",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1026,
+    678,
+    1113
+   ],
+   "text": "Billmarck",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    1083,
+    573,
+    1191
+   ],
+   "text": "vid Landtfällen",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1125,
+    645,
+    1228
+   ],
+   "text": "1. gulduse",
+   "conf": 0.857
+  }
+ ]
+}

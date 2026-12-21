@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0107_t1.jpg",
+ "width": 908,
+ "height": 1071,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    341,
+    641,
+    471
+   ],
+   "text": "kundetta härdes Stockholms",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    440,
+    628,
+    541
+   ],
+   "text": "Gurshandl. Detta",
+   "conf": 0.72
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    501,
+    624,
+    591
+   ],
+   "text": "Bn Horneij",
+   "conf": 0.775
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    553,
+    618,
+    629
+   ],
+   "text": "1: do uhr",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    588,
+    633,
+    692
+   ],
+   "text": "Städerske änkl",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    649,
+    616,
+    731
+   ],
+   "text": "Ma Persdr",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    840,
+    643,
+    959
+   ],
+   "text": "Hof RättsRä¬",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    89,
+    905,
+    173,
+    999
+   ],
+   "text": "368.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    924,
+    638,
+    1029
+   ],
+   "text": "det Linderstedt",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    998,
+    616,
+    1069
+   ],
+   "text": "Frun",
+   "conf": 0.896
+  }
+ ]
+}

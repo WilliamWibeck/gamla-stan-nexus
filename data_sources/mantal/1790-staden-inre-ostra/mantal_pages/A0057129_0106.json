@@ -1,0 +1,180 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  9,
+  15,
+  22,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "GostGraveuren",
+    "head_name": "A: A: Wilkomen",
+    "head_sex": null,
+    "head_age": 7,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "jungfru",
+      "name": "An¬",
+      "count": 1,
+      "ages": [
+       32,
+       4
+      ]
+     },
+     {
+      "role": "st:",
+      "name": "Beckström",
+      "count": 2,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": "392"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 14,
+   "answer": {
+    "head_title": "Kjörsnärs",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 21,
+   "answer": {
+    "head_title": "Hust.",
+    "head_name": "Elias Sandberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       19,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. åhr",
+     "8: dubC: fenstl",
+     "5: mk. do"
+    ],
+    "rent": "Rp: 80"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 28,
+   "answer": {
+    "head_title": "Appä. Joh. Gal¬",
+    "head_name": "Joh. Galander",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "gossen",
+      "name": "Sam",
+      "count": 1,
+      "ages": [
+       14
+      ]
+     },
+     {
+      "role": "schepner",
+      "name": null,
+      "count": 1,
+      "ages": [
+       14
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Metall utan"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 30,
+   "answer": {
+    "head_title": "Laqvaij",
+    "head_name": "Änke",
+    "head_sex": null,
+    "head_age": 60,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: Lindberg",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  15,
+  22,
+  29
+ ]
+}

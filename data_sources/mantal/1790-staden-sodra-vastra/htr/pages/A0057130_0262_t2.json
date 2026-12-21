@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0262_t2.jpg",
+ "width": 887,
+ "height": 1146,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    27,
+    654,
+    135
+   ],
+   "text": "Rådmannen",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    123,
+    652,
+    228
+   ],
+   "text": "Reimers hus",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    194,
+    502,
+    276
+   ],
+   "text": "andel.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    213,
+    641,
+    348
+   ],
+   "text": "årl: Hyra Rp: 272",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    314,
+    642,
+    416
+   ],
+   "text": "11: dubl. fenst",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    388,
+    579,
+    489
+   ],
+   "text": "C: ankta d:o",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    525,
+    631,
+    662
+   ],
+   "text": "HofConditors",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    613,
+    647,
+    742
+   ],
+   "text": "antl: Joh: Gro",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    687,
+    667,
+    771
+   ],
+   "text": "Scherbeck",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    744,
+    645,
+    856
+   ],
+   "text": "2 Sr 1 dr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    843,
+    649,
+    940
+   ],
+   "text": "pigan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    55,
+    943,
+    633,
+    1081
+   ],
+   "text": "40 Madsm G:L:",
+   "conf": 0.762
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    1031,
+    580,
+    1144
+   ],
+   "text": "Sjöberg",
+   "conf": 0.989
+  }
+ ]
+}

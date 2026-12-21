@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0040_t2.jpg",
+ "width": 933,
+ "height": 1205,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    9,
+    617,
+    79
+   ],
+   "text": "Löfgren",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    60,
+    657,
+    137
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    111,
+    657,
+    206
+   ],
+   "text": "Hust.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    171,
+    654,
+    260
+   ],
+   "text": "1: Sn 1 Dr",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    261,
+    660,
+    348
+   ],
+   "text": "pigan",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    385,
+    676,
+    524
+   ],
+   "text": "Guldsmeds Änk",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    472,
+    659,
+    591
+   ],
+   "text": "Gr. Cath: Lind",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    538,
+    663,
+    643
+   ],
+   "text": "pigan",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    686,
+    674,
+    848
+   ],
+   "text": "KramHandl.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    802,
+    612,
+    888
+   ],
+   "text": "Stutens 8",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    869,
+    662,
+    968
+   ],
+   "text": "Kramhandlare",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    935,
+    654,
+    1030
+   ],
+   "text": "Änkan Carrés",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1004,
+    512,
+    1094
+   ],
+   "text": "tjus.",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    1058,
+    663,
+    1155
+   ],
+   "text": "4: dubl: fenstl:",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    1128,
+    594,
+    1202
+   ],
+   "text": "3: mk. do",
+   "conf": 0.854
+  }
+ ]
+}

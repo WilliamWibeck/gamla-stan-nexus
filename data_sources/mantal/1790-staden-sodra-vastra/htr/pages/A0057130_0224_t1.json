@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0224_t1.jpg",
+ "width": 825,
+ "height": 1015,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    367,
+    666,
+    454
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    85,
+    431,
+    674,
+    569
+   ],
+   "text": "Bokbind: Dan:",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    519,
+    605,
+    628
+   ],
+   "text": "Drake",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    576,
+    632,
+    674
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    640,
+    674,
+    740
+   ],
+   "text": "Hust.",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    697,
+    640,
+    790
+   ],
+   "text": "dotter",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    745,
+    634,
+    889
+   ],
+   "text": "Gesel: Er: Chr:",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    821,
+    616,
+    907
+   ],
+   "text": "Berger",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    871,
+    654,
+    964
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    936,
+    686,
+    1013
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  }
+ ]
+}

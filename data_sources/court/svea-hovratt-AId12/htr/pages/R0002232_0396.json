@@ -1,0 +1,744 @@
+{
+ "image": "R0002232_0396.jpg",
+ "width": 3000,
+ "height": 2404,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    696,
+    134,
+    1041,
+    230
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    190,
+    1389,
+    309
+   ],
+   "text": "uti ett enständigt nekande til",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    281,
+    1366,
+    383
+   ],
+   "text": "att hwad emot honom inlupit,",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    345,
+    1333,
+    464
+   ],
+   "text": "utan ock trotsigt påstått sin",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    414,
+    1350,
+    542
+   ],
+   "text": "oskuld wara klar och oförwita",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    493,
+    1382,
+    605
+   ],
+   "text": "lig; så har jag med Eder Excel¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    559,
+    1342,
+    684
+   ],
+   "text": "lences och Höglofl Kong. Hof¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    641,
+    1346,
+    753
+   ],
+   "text": "Rättens tilstånd, för at ge¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    712,
+    1387,
+    828
+   ],
+   "text": "nom det, som mitt Embeta til",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    775,
+    1341,
+    892
+   ],
+   "text": "hör, söka betaga Herr Genual",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    866,
+    1375,
+    969
+   ],
+   "text": "Majoren dess emot egen och an¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    940,
+    1378,
+    1041
+   ],
+   "text": "dras öfwertygelse stridande fö¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1002,
+    1339,
+    1113
+   ],
+   "text": "resats och förmodan, ansett",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    1079,
+    1382,
+    1186
+   ],
+   "text": "mig befogad at til hög rättas",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    1155,
+    1392,
+    1259
+   ],
+   "text": "pröfning anmärka de skäl ock",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    1215,
+    1344,
+    1326
+   ],
+   "text": "omständigheter, som inlupit",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1296,
+    1332,
+    1398
+   ],
+   "text": "Herr General Majoren til last",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    1369,
+    1372,
+    1472
+   ],
+   "text": "och med minsta sannolikhet",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1431,
+    1272,
+    1550
+   ],
+   "text": "icke kunnat wederläggas.",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    1518,
+    1352,
+    1617
+   ],
+   "text": "Af desse förekommer först",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    1576,
+    1323,
+    1683
+   ],
+   "text": "Grefve Ribbings bekännelse",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1647,
+    1363,
+    1746
+   ],
+   "text": "som innehåller: at Grefwen",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1716,
+    1359,
+    1816
+   ],
+   "text": "om fredags förmiddagen d.",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    1787,
+    1356,
+    1881
+   ],
+   "text": "16 sidstl Martii warit hos Herr",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1854,
+    1300,
+    1955
+   ],
+   "text": "General Majoren och berättat",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    1921,
+    1386,
+    2009
+   ],
+   "text": "honom om konunga mordaren",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    1995,
+    1361,
+    2088
+   ],
+   "text": "Ankarströms då förehafde an¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    2055,
+    1290,
+    2162
+   ],
+   "text": "läggning, då Herr General",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1070,
+    2129,
+    1344,
+    2199
+   ],
+   "text": "Majoren",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1980,
+    104,
+    2333,
+    213
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1673,
+    201,
+    2686,
+    313
+   ],
+   "text": "Majoren wist sig okunnig derom",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    279,
+    2672,
+    387
+   ],
+   "text": "och sagt sig wäl ofta sedt An¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    344,
+    2651,
+    451
+   ],
+   "text": "Karström, men at denne al¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    418,
+    2649,
+    525
+   ],
+   "text": "drig hade gjordt Herr General¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    493,
+    2633,
+    588
+   ],
+   "text": "Majoren förtroende om sitt",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    563,
+    2660,
+    660
+   ],
+   "text": "upsåt. Wid samma tilfälle",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    626,
+    2692,
+    741
+   ],
+   "text": "hade ock Herr General Majoren",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    699,
+    2686,
+    803
+   ],
+   "text": "sagt, at Herr General Majoren,",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    768,
+    2685,
+    881
+   ],
+   "text": "när han wille, kunde genom",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    839,
+    2707,
+    953
+   ],
+   "text": "Konungens Blå och Gula Gaddie,",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    910,
+    2669,
+    1019
+   ],
+   "text": "Artilleriet, Enka Drottningens",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    974,
+    2667,
+    1084
+   ],
+   "text": "Regemente och talrika flockar",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1048,
+    2673,
+    1156
+   ],
+   "text": "af Borgerskapet gjöre en Re¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1113,
+    2657,
+    1213
+   ],
+   "text": "volution, och at så snart ko¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1199,
+    2691,
+    1296
+   ],
+   "text": "nungen wore undanröjd Herr",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1259,
+    2685,
+    1364
+   ],
+   "text": "General Majoren skulle den fäll¬",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    1330,
+    2674,
+    1425
+   ],
+   "text": "borda; til hwilken ända Herr",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    1404,
+    2701,
+    1509
+   ],
+   "text": "General Majoren anmodat Gref¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1675,
+    1461,
+    2672,
+    1584
+   ],
+   "text": "ve Ribbing, at skaffa sig fem",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    1530,
+    2686,
+    1649
+   ],
+   "text": "eller sex raska karlar til an¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    1606,
+    2664,
+    1719
+   ],
+   "text": "förare; Äfwen som Herr Ge¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2159,
+    1676,
+    2227,
+    1725
+   ],
+   "text": "på",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2181,
+    1684,
+    2681,
+    1781
+   ],
+   "text": "anmädat Gref¬",
+   "conf": 0.844
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1670,
+    1685,
+    2161,
+    1769
+   ],
+   "text": "neral Majoren",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    1761,
+    2667,
+    1847
+   ],
+   "text": "ve Ribbings anmodan lofwat",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    1824,
+    2659,
+    1934
+   ],
+   "text": "skaffa folck til den samma",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    1876,
+    2695,
+    1996
+   ],
+   "text": "dag skeende olyckliga Masquerade,",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    1951,
+    2658,
+    2065
+   ],
+   "text": "hwarmed afsigten warit at",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    2019,
+    2682,
+    2132
+   ],
+   "text": "Ankarström i trängseln af folk,",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2471,
+    2115,
+    2573,
+    2180
+   ],
+   "text": "så",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1433,
+    165,
+    1621,
+    244
+   ],
+   "text": "",
+   "conf": 0.529
+  }
+ ]
+}

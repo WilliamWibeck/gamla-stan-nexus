@@ -1,0 +1,144 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  3,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 25,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "Jac: Wagner",
+    "head_sex": "m",
+    "head_age": 68,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Eml",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jacob Fr",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Burchardt",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Svensson",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sefeldt",
+      "count": 1,
+      "ages": [
+       25,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gostar Gustaf",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Backman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lars Dahlström",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: g. uhr",
+     "1: br uhr",
+     "1 gd uhr.",
+     "31: dubl: fenstl.",
+     "8: mkla do",
+     "3: Apehul: Dan"
+    ],
+    "rent": "Rdr 233: 16"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 27,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "An: Callt",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "melin",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  26
+ ]
+}

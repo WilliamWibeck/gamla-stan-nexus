@@ -1,0 +1,213 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  9,
+  16,
+  17,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Ryrkoherden",
+    "head_name": "Anders Ryrkoherden",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Mathr",
+      "name": "Hultgren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. do uhr",
+     "100: Rs: perssion tils befordran skjer."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 15,
+   "answer": {
+    "head_title": "Robakshandl.",
+    "head_name": "Joh: Hallberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "A: H: Bergman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 27,
+   "answer": {
+    "head_title": "Ehroshandlare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "A: D:",
+      "count": 1,
+      "ages": [
+       53,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Grooth",
+      "count": 1,
+      "ages": [
+       53,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "1: gd uhr",
+      "count": 1,
+      "ages": [
+       19,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "det v: Ule¬",
+      "count": 1,
+      "ages": [
+       19,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "1: gd uhr",
+      "count": 1,
+      "ages": [
+       26,
+       1,
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Madra Denom",
+      "count": 1,
+      "ages": [
+       28,
+       1,
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "som Sällskap.",
+      "count": 1,
+      "ages": [
+       26,
+       2,
+       26,
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       25,
+       25,
+       20
+      ]
+     }
+    ],
+    "items": [
+     "2 rum med sidan",
+     "Meubler.",
+     "1. Eqvipage Häst."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 34,
+   "answer": {
+    "head_title": "Victualishandl",
+    "head_name": "Joseph Kellbeck",
+    "head_sex": "m",
+    "head_age": 42,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "And: Westenius",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Sv: Johansson",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr",
+     "2 Bodgesar"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  16,
+  28
+ ]
+}

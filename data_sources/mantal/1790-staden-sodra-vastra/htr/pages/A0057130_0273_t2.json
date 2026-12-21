@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0273_t2.jpg",
+ "width": 892,
+ "height": 953,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    14,
+    29,
+    662,
+    185
+   ],
+   "text": "Ibm 80 Hustrengs Hust.",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    120,
+    670,
+    206
+   ],
+   "text": "Cath: Ryholm",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    188,
+    646,
+    283
+   ],
+   "text": "hos Stallmäst: von",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    231,
+    611,
+    339
+   ],
+   "text": "Essen. son",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    386,
+    645,
+    539
+   ],
+   "text": "81 Hof Stalldreng",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    471,
+    668,
+    557
+   ],
+   "text": "And. Grandelius",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    545,
+    606,
+    649
+   ],
+   "text": "hos Hertig Carl",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    7,
+    652,
+    674,
+    795
+   ],
+   "text": "Sr 82 Do Er. Bergström v",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    724,
+    610,
+    799
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    773,
+    631,
+    885
+   ],
+   "text": "på KronStat. Gust:",
+   "conf": 0.893
+  }
+ ]
+}

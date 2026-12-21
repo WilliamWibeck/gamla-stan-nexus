@@ -1,0 +1,118 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  5,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 25,
+   "answer": {
+    "head_title": "Ankefru",
+    "head_name": "Borgmäst.n från Åbo",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gabr. v: Not:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Johan",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Agatha",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "19: dubl: fem ß",
+     "17: mkta do",
+     "1: rum med sidan",
+     "Meubler.",
+     "Söder Telje Strump",
+     "Fabriques bod."
+    ],
+    "rent": "368: 16"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Factoren",
+    "head_name": "Magr\nPalmgren",
+    "head_sex": null,
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       40,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15,
+       1,
+       12
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  5,
+  26
+ ]
+}

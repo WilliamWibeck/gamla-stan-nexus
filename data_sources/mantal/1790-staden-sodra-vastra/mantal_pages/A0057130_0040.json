@@ -1,0 +1,203 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  4,
+  14,
+  20,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Kryddkrämn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 13,
+   "answer": {
+    "head_title": "Tjeste",
+    "head_name": "Eric Wennerström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1: gd uhr",
+     "31: dubl: fem st.",
+     "5: enkta do",
+     "1/2 års do 16: 32"
+    ],
+    "rent": "Rs: 176: 32"
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 19,
+   "answer": {
+    "head_title": "Bodgeska",
+    "head_name": "G: N: Risbeck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ol: M: Sundsten",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 29,
+   "answer": {
+    "head_title": "Skomakaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ms Ljuren",
+      "count": 1,
+      "ages": [
+       1,
+       45,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       6,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Er: Öberg",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Jbn Madren Lena",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "amman",
+      "name": "Fr. Nordmark",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "amman",
+      "name": "Munster",
+      "count": 1,
+      "ages": [
+       53,
+       1,
+       2,
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: silf: uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 32,
+   "answer": {
+    "head_title": "An",
+    "head_name": "46 Jungfriudisa",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Trotzig",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "föreberad myndig."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  14,
+  20,
+  30
+ ]
+}

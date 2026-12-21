@@ -1,0 +1,143 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  9,
+  14,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "RDr 144: 21: 4",
+     "14 enkl fenstl.",
+     "7: mindre do"
+    ],
+    "rent": "RDr 144: 21: 4"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 13,
+   "answer": {
+    "head_title": "Bagaren",
+    "head_name": "P:",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: mindre fanstl"
+    ],
+    "rent": "37. 110."
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 21,
+   "answer": {
+    "head_title": "Skarmmataren",
+    "head_name": "Er: Fellborg",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       30,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "håller krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 28,
+   "answer": {
+    "head_title": "Guldsmeds Apsad",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 41,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Marcus Jaquell",
+      "count": 1,
+      "ages": [
+       91
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": "736."
+   }
+  }
+ ],
+ "heads": [
+  9,
+  14,
+  22
+ ]
+}

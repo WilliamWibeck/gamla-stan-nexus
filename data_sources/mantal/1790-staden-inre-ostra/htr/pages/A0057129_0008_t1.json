@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0008_t1.jpg",
+ "width": 938,
+ "height": 1133,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    436,
+    357,
+    681,
+    468
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    436,
+    673,
+    560
+   ],
+   "text": "Swärdsäijaren",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    543,
+    655,
+    636
+   ],
+   "text": "Joh: Scherling",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    604,
+    642,
+    702
+   ],
+   "text": "1: siltl uhr.",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    661,
+    643,
+    759
+   ],
+   "text": "Hust.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    728,
+    662,
+    820
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    800,
+    676,
+    912
+   ],
+   "text": "2: Cynsurl: Pet: Wålberg",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    861,
+    665,
+    971
+   ],
+   "text": "Hindr: Wahlros",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    939,
+    671,
+    1079
+   ],
+   "text": "Ajosen Isac Törngren",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    444,
+    1030,
+    654,
+    1107
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  }
+ ]
+}

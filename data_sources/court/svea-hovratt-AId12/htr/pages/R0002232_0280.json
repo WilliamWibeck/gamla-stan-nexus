@@ -1,0 +1,480 @@
+{
+ "image": "R0002232_0280.jpg",
+ "width": 3000,
+ "height": 2455,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2542,
+    63,
+    2877,
+    161
+   ],
+   "text": "Genomsett",
+   "conf": 0.851
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1823,
+    116,
+    2537,
+    268
+   ],
+   "text": "År 1792 Den 3:dje Maji",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1800,
+    234,
+    2698,
+    350
+   ],
+   "text": "Närwarande Hans Excellen¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1722,
+    308,
+    2680,
+    408
+   ],
+   "text": "ce, Herr RiksDrottet, Présidenten",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1724,
+    375,
+    2689,
+    470
+   ],
+   "text": "Academiæ Cancelleren, Riddaren och",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1719,
+    452,
+    2698,
+    544
+   ],
+   "text": "Commendeuren af Kongl: Maijts Orden,",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1722,
+    514,
+    2675,
+    623
+   ],
+   "text": "Högwälborne Grefwe Carl Axel",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1722,
+    583,
+    2165,
+    685
+   ],
+   "text": "Wachtmeister.",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1787,
+    653,
+    2679,
+    772
+   ],
+   "text": "Herr Vice Présidenten Adam Fre¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1716,
+    729,
+    2039,
+    811
+   ],
+   "text": "denstierna",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1800,
+    755,
+    2679,
+    878
+   ],
+   "text": "Herrar HofRätts Råder och Assesso¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1718,
+    842,
+    2902,
+    940
+   ],
+   "text": "rer: Baron Fredric Cronstedt Riddare af Kgl. Mts",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2409,
+    902,
+    2759,
+    986
+   ],
+   "text": "Nordstjerne Orden",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1899,
+    910,
+    2208,
+    987
+   ],
+   "text": "Nils Zellen¬",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1889,
+    954,
+    2435,
+    1036
+   ],
+   "text": "Carl Johan Norell",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1886,
+    1009,
+    2509,
+    1098
+   ],
+   "text": "Isaac Johan Hellmansson",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1860,
+    1052,
+    2630,
+    1157
+   ],
+   "text": "Johan Ludvig von Ehrenheim,",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1872,
+    1123,
+    2497,
+    1220
+   ],
+   "text": "Magnus Petter Rosbeck,",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1879,
+    1180,
+    2247,
+    1265
+   ],
+   "text": "Carl Estenberg",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1866,
+    1232,
+    2416,
+    1307
+   ],
+   "text": "Johan Carl Hillman,",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1869,
+    1288,
+    2269,
+    1365
+   ],
+   "text": "Carl Ziervogel,",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1868,
+    1332,
+    2475,
+    1421
+   ],
+   "text": "Johan Wilhelm Herlin",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1701,
+    1368,
+    2645,
+    1492
+   ],
+   "text": "Herr Rågillan Jöran Schröderheim,",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1859,
+    1437,
+    2401,
+    1517
+   ],
+   "text": "Carl Petter Sebenius",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1857,
+    1495,
+    2425,
+    1572
+   ],
+   "text": "Eric Magnus Lönnrot",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1864,
+    1546,
+    2485,
+    1638
+   ],
+   "text": "Carl Gustaf Gråsteén",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1861,
+    1599,
+    2504,
+    1695
+   ],
+   "text": "Johan Adam Widman",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1848,
+    1662,
+    2434,
+    1751
+   ],
+   "text": "Carl Gustaf Lindbom,",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1858,
+    1719,
+    2163,
+    1799
+   ],
+   "text": "Eric Levin",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1736,
+    1753,
+    2643,
+    1861
+   ],
+   "text": "Herr Revisions Secreteraren, Gene¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1989,
+    1827,
+    2238,
+    1883
+   ],
+   "text": "Lagmannen",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    1837,
+    2610,
+    1930
+   ],
+   "text": "ral Auditeuren, Ledamöten i Ko¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    1837,
+    2088,
+    1911
+   ],
+   "text": "ral Auditeuren",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1698,
+    1907,
+    2640,
+    1997
+   ],
+   "text": "nungens Högsta Domstol samt Rid¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1697,
+    1968,
+    2633,
+    2072
+   ],
+   "text": "daren af Låstbom war och tilstä¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1699,
+    2029,
+    1818,
+    2107
+   ],
+   "text": "des.",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1726,
+    2086,
+    2707,
+    2220
+   ],
+   "text": "S: D: Sedan Befälhafwande Officereraren",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1698,
+    2165,
+    2622,
+    2274
+   ],
+   "text": "blifwit tilsagd, at Grefwarne Hora",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2542,
+    2250,
+    2608,
+    2301
+   ],
+   "text": "och",
+   "conf": 0.999
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  2,
+  11,
+  30,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Hros Hjundtaren",
+    "head_name": "E: Noer¬Simsson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gulduhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "siltjuhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduse",
+     "gulduhr",
+     "siltjuhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 29,
+   "answer": {
+    "head_title": "Kyparen",
+    "head_name": "Chr: Ledbestadius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An: Gr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Joh: Larsson Renström",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Memell",
+      "count": 1,
+      "ages": [
+       31
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "And: Sundström",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "",
+      "count": 4,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "1: silf. uhr",
+     "1: rum med sidan",
+     "lång",
+     "1: Eqvipagehust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "Groshandlare",
+    "head_name": "Carl Apelroth",
+    "head_sex": "m",
+    "head_age": 42,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf: uhr"
+    ],
+    "rent": "252"
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 38,
+   "answer": {
+    "head_title": "KrigsFiscalen 253 och Ombudsman i Bränd Contoir.",
+    "head_name": "Joh: Isman",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. åhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  30,
+  34
+ ]
+}

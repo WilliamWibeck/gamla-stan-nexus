@@ -1,0 +1,126 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  11,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Gros Handlare",
+    "head_name": "Änkan Paschs",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "Rdr 300.",
+     "24 dubl: fenst.",
+     "13 ankla do",
+     "Elwen wid Mål"
+    ],
+    "rent": "300."
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 18,
+   "answer": {
+    "head_title": "Academien",
+    "head_name": "Joh: Pasch",
+    "head_sex": null,
+    "head_age": 57,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Christoph: Lasch",
+      "count": 1,
+      "ages": [
+       4,
+       1,
+       2,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       50,
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "Cont: skrifn",
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 31,
+   "answer": {
+    "head_title": "Professoren och Medic Doctoren",
+    "head_name": "And: Joh: Hagström",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       7
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Carl Dalgren",
+      "count": 1,
+      "ages": [
+       6,
+       1,
+       28,
+       18
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1 gr uhr",
+     "1: rum med sidan",
+     "1: par Häster"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  19
+ ]
+}

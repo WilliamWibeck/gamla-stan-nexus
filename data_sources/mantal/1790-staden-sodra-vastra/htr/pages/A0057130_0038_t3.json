@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0038_t3.jpg",
+ "width": 950,
+ "height": 742,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    39,
+    678,
+    168
+   ],
+   "text": "Fabriqueuren Joh:",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    119,
+    661,
+    229
+   ],
+   "text": "Gladberg",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    173,
+    664,
+    267
+   ],
+   "text": "1:ge uhr",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    245,
+    676,
+    337
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    660,
+    501,
+    740
+   ],
+   "text": "",
+   "conf": 0.259
+  }
+ ]
+}

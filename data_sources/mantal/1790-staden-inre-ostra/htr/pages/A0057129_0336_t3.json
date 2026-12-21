@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0336_t3.jpg",
+ "width": 920,
+ "height": 1199,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    14,
+    654,
+    151
+   ],
+   "text": "Kramhandl. J: W:",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    90,
+    575,
+    160
+   ],
+   "text": "Hall¬",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    130,
+    653,
+    216
+   ],
+   "text": "1. gulduhr",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    177,
+    653,
+    268
+   ],
+   "text": "hust:",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    220,
+    621,
+    286
+   ],
+   "text": "1: do",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    242,
+    643,
+    360
+   ],
+   "text": "Bodgesson J: E:",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    316,
+    640,
+    419
+   ],
+   "text": "Westerberg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    376,
+    653,
+    472
+   ],
+   "text": "2 pigor",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    418,
+    655,
+    552
+   ],
+   "text": "Jungfru Gr: Cath:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    497,
+    659,
+    590
+   ],
+   "text": "Gebhardt",
+   "conf": 0.987
+  }
+ ]
+}

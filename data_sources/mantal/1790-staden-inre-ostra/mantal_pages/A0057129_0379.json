@@ -1,0 +1,161 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  17,
+  21,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 16,
+   "answer": {
+    "head_title": "ÖfwerInspector",
+    "head_name": "Carl Ludv: Fine",
+    "head_sex": "m",
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": [
+       20,
+       1,
+       2,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "spig",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "3: dubl. fenstl",
+     "1: tjenstl häst",
+     "1: rum med sida",
+     "Stohlar",
+     "7. D:r Skufter i deß"
+    ],
+    "rent": "Rs: 25"
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Kamereraren",
+    "head_name": "W: Hellström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 silf. uhr",
+     "2. dubbla f.r lufter"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 30,
+   "answer": {
+    "head_title": "Wacktmästaren",
+    "head_name": "And: Meurling",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Murgels ankl",
+      "count": 1,
+      "ages": [
+       54
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Chr: Hagman",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "2. dublan f.r lufter",
+     "och förl: me."
+    ],
+    "rent": "Stockholms Per Person"
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 35,
+   "answer": {
+    "head_title": "Bokbindare",
+    "head_name": "Carl Chr Asklund",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "skrifs",
+      "name": "hos Almark",
+      "count": 1,
+      "ages": [
+       2,
+       30,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  17,
+  21,
+  31
+ ]
+}

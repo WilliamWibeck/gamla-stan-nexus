@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0300_t2.jpg",
+ "width": 893,
+ "height": 1270,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    9,
+    681,
+    145
+   ],
+   "text": "Rs Stallmäst:",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    108,
+    627,
+    211
+   ],
+   "text": "C: G: von Stoc¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    176,
+    636,
+    274
+   ],
+   "text": "Renström",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    238,
+    632,
+    329
+   ],
+   "text": "1: gd uhn.",
+   "conf": 0.755
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    293,
+    636,
+    422
+   ],
+   "text": "2 Laquaijer Chr.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    371,
+    630,
+    433
+   ],
+   "text": "Corell",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    418,
+    602,
+    484
+   ],
+   "text": "1: Sr åhr",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    435,
+    682,
+    544
+   ],
+   "text": "Joh: Holmström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    517,
+    635,
+    642
+   ],
+   "text": "Rutskan Lars",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    592,
+    626,
+    688
+   ],
+   "text": "Hallberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    669,
+    645,
+    763
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    46,
+    809,
+    683,
+    985
+   ],
+   "text": "No 95 Kjöksmäst.",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    909,
+    784,
+    1040
+   ],
+   "text": "Sundgren",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    989,
+    626,
+    1095
+   ],
+   "text": "1: gd uti",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    1069,
+    636,
+    1175
+   ],
+   "text": "1: rum med sedan",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    1140,
+    555,
+    1220
+   ],
+   "text": "meubler.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    706,
+    1176,
+    782,
+    1254
+   ],
+   "text": "40",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    1187,
+    616,
+    1254
+   ],
+   "text": "pigan",
+   "conf": 0.976
+  }
+ ]
+}

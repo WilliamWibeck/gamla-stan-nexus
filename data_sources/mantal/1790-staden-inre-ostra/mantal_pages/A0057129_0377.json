@@ -1,0 +1,165 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  16,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 15,
+   "answer": {
+    "head_title": "Skeps Clareraren",
+    "head_name": "E: H: Källstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "foster dotr",
+      "name": "M: Gr.",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Lidström",
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "Cont:n",
+      "name": "bet: S: C:",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Hedendahl",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhn",
+     "1. guldehr",
+     "1 silf. uhr",
+     "1. silf. åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 22,
+   "answer": {
+    "head_title": "Adjuncten vid Spen¬huskyrkan",
+    "head_name": "And: Billdahl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "St: Hal¬din",
+      "count": 1,
+      "ages": [
+       60
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       20,
+       38,
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 33,
+   "answer": {
+    "head_title": "Stadsmak.n",
+    "head_name": "Lars Moreen Larsson",
+    "head_sex": null,
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Soph: Cath:",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "An: Lisa",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       26,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "20: dub. fenstl",
+     "1: enkel do"
+    ],
+    "rent": "100"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  16,
+  23
+ ]
+}

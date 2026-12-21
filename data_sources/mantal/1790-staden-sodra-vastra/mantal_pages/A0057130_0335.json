@@ -1,0 +1,208 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  4,
+  7,
+  15,
+  17,
+  19,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 4,
+   "first": 4,
+   "last": 6,
+   "answer": {
+    "head_title": "Gros Handl:",
+    "head_name": "P:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": "Pomeresche",
+      "count": 1,
+      "ages": [
+       47
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 14,
+   "answer": {
+    "head_title": "Casseuren",
+    "head_name": "G: T:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Alstrand",
+      "count": 1,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Bokhål: Jac:",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Nestadius",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "son",
+      "name": "J: L: Knaffs",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     }
+    ],
+    "items": [
+     "1. gd uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "A: F: Clason",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gt uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 18,
+   "answer": {
+    "head_title": "O: A: Sylvan",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 25,
+   "answer": {
+    "head_title": "Hushål",
+    "head_name": "A: Sta",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Soltendick",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Kutskan Joh:",
+      "count": 2,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Walström",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 37,
+   "answer": {
+    "head_title": "Laquagen",
+    "head_name": "P:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Dalman",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "35: dubl: fenst",
+     "22: mklen do",
+     "10: mindre do",
+     "7 efter RDr 580.",
+     "2 rum med sidan",
+     "Menbler",
+     "1: pr wagns hästar"
+    ],
+    "rent": "100"
+   }
+  }
+ ],
+ "heads": [
+  4,
+  7,
+  15,
+  17,
+  19,
+  26
+ ]
+}

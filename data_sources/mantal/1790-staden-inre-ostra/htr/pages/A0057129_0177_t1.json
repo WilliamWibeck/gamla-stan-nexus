@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0177_t1.jpg",
+ "width": 962,
+ "height": 1171,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    6,
+    662,
+    55
+   ],
+   "text": "dan",
+   "conf": 0.569
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    13,
+    637,
+    117
+   ],
+   "text": "Hust.",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    81,
+    631,
+    226
+   ],
+   "text": "1: Sr 3 Dr",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    249,
+    652,
+    378
+   ],
+   "text": "Skrädt Gesäl",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    348,
+    637,
+    453
+   ],
+   "text": "Pet: Boman",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    422,
+    596,
+    535
+   ],
+   "text": "hos Nille N: 462.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    458,
+    649,
+    562
+   ],
+   "text": "Hust.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    569,
+    638,
+    692
+   ],
+   "text": "Do Stefan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    660,
+    574,
+    755
+   ],
+   "text": "Östberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    703,
+    646,
+    813
+   ],
+   "text": "1: siltl uti",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    775,
+    655,
+    878
+   ],
+   "text": "hos Apelqvist N. 463.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    870,
+    675,
+    1020
+   ],
+   "text": "Do Erland Sal¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    978,
+    588,
+    1054
+   ],
+   "text": "berg",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    1024,
+    607,
+    1151
+   ],
+   "text": "hos Hjerpe N: 464.",
+   "conf": 0.977
+  }
+ ]
+}

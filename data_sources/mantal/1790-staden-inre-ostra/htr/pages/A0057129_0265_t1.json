@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0265_t1.jpg",
+ "width": 960,
+ "height": 1229,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    375,
+    645,
+    485
+   ],
+   "text": "N. 694. Transport",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    454,
+    630,
+    574
+   ],
+   "text": "Tobs Fabriqn Gold¬",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    530,
+    626,
+    631
+   ],
+   "text": "Kuhls arfs hus",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    614,
+    626,
+    702
+   ],
+   "text": "årl: Bodhyra",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    678,
+    523,
+    789
+   ],
+   "text": "Rßr 100",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    755,
+    629,
+    850
+   ],
+   "text": "GS. flere rum",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    796,
+    632,
+    887
+   ],
+   "text": "under Separatn",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    849,
+    631,
+    949
+   ],
+   "text": "10: dulel fansbl:",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    908,
+    580,
+    1018
+   ],
+   "text": "17: ank: do",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    998,
+    631,
+    1131
+   ],
+   "text": "Proskutskhust.",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    1099,
+    609,
+    1186
+   ],
+   "text": "Ma Uppman",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    1135,
+    625,
+    1223
+   ],
+   "text": "man i Förland.",
+   "conf": 0.877
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0116_t2.jpg",
+ "width": 889,
+ "height": 854,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    0,
+    469,
+    42
+   ],
+   "text": "hus",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    0,
+    629,
+    120
+   ],
+   "text": "14: dub. fenst.",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    77,
+    545,
+    179
+   ],
+   "text": "4. mk. do",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    122,
+    701,
+    237
+   ],
+   "text": "för detta och N: 113. detta",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    211,
+    618,
+    340
+   ],
+   "text": "arl: Hyra d: 66: 32",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    285,
+    627,
+    392
+   ],
+   "text": "weckohyran upgifvas",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    366,
+    483,
+    454
+   ],
+   "text": "i Al: Cancell.",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    497,
+    609,
+    618
+   ],
+   "text": "Snickar: Joh: Chr.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    574,
+    590,
+    648
+   ],
+   "text": "Linning",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    627,
+    580,
+    725
+   ],
+   "text": "1: siltl uhr",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    681,
+    600,
+    786
+   ],
+   "text": "Hust.",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    742,
+    582,
+    821
+   ],
+   "text": "son",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    782,
+    563,
+    821
+   ],
+   "text": "de",
+   "conf": 0.453
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 21,
+   "answer": {
+    "head_title": "Borstbindaren",
+    "head_name": "Er: Thun",
+    "head_sex": "m",
+    "head_age": 63,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gust.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Chr: Ad: Thun",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Hagen",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "syster",
+      "name": "Cath: Thun",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Gotan Er. Edbom",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Tr",
+      "count": 2,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "4: dubl: fenstl:",
+     "10: ank. do",
+     "8 små do",
+     "1: silfversv."
+    ],
+    "rent": "50."
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 35,
+   "answer": {
+    "head_title": "Skomakaren",
+    "head_name": "Pet: Werlander",
+    "head_sex": "m",
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Magr A: Nordin",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Er: Sundström",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Mart: Simonson",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Hindr. Wickberg",
+      "count": 1,
+      "ages": [
+       21,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gosar Lars",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Liljegren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Joh: Nyman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Pigan",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Hjelphustl: Cath:",
+      "count": 1,
+      "ages": [
+       27,
+       15,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Skarstedt",
+      "count": 1,
+      "ages": [
+       64
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  22
+ ]
+}

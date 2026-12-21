@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0243_t1.jpg",
+ "width": 905,
+ "height": 1051,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    90,
+    546,
+    701,
+    645
+   ],
+   "text": "Qvart: Mercurius",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    611,
+    582,
+    694
+   ],
+   "text": "N: 573 til 575.",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    8,
+    656,
+    657,
+    821
+   ],
+   "text": "61. 881. Winskjänken",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    748,
+    660,
+    841
+   ],
+   "text": "No Otter",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    798,
+    623,
+    884
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    851,
+    656,
+    946
+   ],
+   "text": "Hust.",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    912,
+    621,
+    999
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    962,
+    606,
+    1046
+   ],
+   "text": "son",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    485,
+    1003,
+    596,
+    1049
+   ],
+   "text": "do",
+   "conf": 0.786
+  }
+ ]
+}

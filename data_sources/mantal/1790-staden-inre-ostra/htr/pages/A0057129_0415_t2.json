@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0415_t2.jpg",
+ "width": 933,
+ "height": 1209,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    2,
+    619,
+    121
+   ],
+   "text": "Mats Frun Friher¬",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    92,
+    627,
+    195
+   ],
+   "text": "rinnan Wrangell",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    163,
+    619,
+    285
+   ],
+   "text": "1 gd utir",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    120,
+    224,
+    659,
+    361
+   ],
+   "text": "Kammare Jungfrun Annders",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    107,
+    348,
+    637,
+    479
+   ],
+   "text": "Twätterskan Grundel",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    413,
+    487,
+    530
+   ],
+   "text": "sjelphustrun",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    481,
+    622,
+    615
+   ],
+   "text": "Soldats Hustrun Malm",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    507,
+    549,
+    618,
+    606
+   ],
+   "text": "borg",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    492,
+    596,
+    607,
+    673
+   ],
+   "text": "2 Sr",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    489,
+    649,
+    602,
+    723
+   ],
+   "text": "1 dr",
+   "conf": 0.887
+  }
+ ]
+}

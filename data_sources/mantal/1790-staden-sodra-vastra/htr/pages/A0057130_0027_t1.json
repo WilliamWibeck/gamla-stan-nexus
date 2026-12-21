@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0027_t1.jpg",
+ "width": 1014,
+ "height": 1239,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    353,
+    633,
+    451
+   ],
+   "text": "Nisberg. Transport",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    81,
+    431,
+    606,
+    545
+   ],
+   "text": "94 gandelsman",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    486,
+    619,
+    577
+   ],
+   "text": "Annon Lamm",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    545,
+    574,
+    636
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    591,
+    600,
+    687
+   ],
+   "text": "Hustru",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    637,
+    598,
+    739
+   ],
+   "text": "1. gulduhn",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    687,
+    625,
+    818
+   ],
+   "text": "Brodern David",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    758,
+    601,
+    846
+   ],
+   "text": "1. So uhr.",
+   "conf": 0.756
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    807,
+    633,
+    893
+   ],
+   "text": "Hust.",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    871,
+    611,
+    967
+   ],
+   "text": "1. guldehe.",
+   "conf": 0.741
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    912,
+    634,
+    997
+   ],
+   "text": "1: do",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    954,
+    648,
+    1088
+   ],
+   "text": "Juda Pigan Rachen",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    1056,
+    642,
+    1134
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    1098,
+    640,
+    1203
+   ],
+   "text": "Betjent: Jac:",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    1165,
+    634,
+    1237
+   ],
+   "text": "Livisson",
+   "conf": 0.987
+  }
+ ]
+}

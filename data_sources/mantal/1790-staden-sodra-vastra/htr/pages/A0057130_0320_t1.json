@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0320_t1.jpg",
+ "width": 1092,
+ "height": 1300,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    366,
+    629,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    73,
+    433,
+    607,
+    551
+   ],
+   "text": "113 Tramhandl.",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    498,
+    620,
+    589
+   ],
+   "text": "Carl Fr: Höök",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    560,
+    597,
+    637
+   ],
+   "text": "1: Sr åhr",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    605,
+    590,
+    691
+   ],
+   "text": "tjust",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    649,
+    621,
+    734
+   ],
+   "text": "2 dr",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    704,
+    642,
+    842
+   ],
+   "text": "Hs Betjentur",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    782,
+    658,
+    860
+   ],
+   "text": "Er: Almqvists",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    833,
+    644,
+    908
+   ],
+   "text": "1 dr uti",
+   "conf": 0.781
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    901,
+    644,
+    979
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    1022,
+    620,
+    1139
+   ],
+   "text": "35 Drengen Nils",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    1100,
+    618,
+    1188
+   ],
+   "text": "Holmbeck",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    1152,
+    623,
+    1225
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    1197,
+    598,
+    1280
+   ],
+   "text": "hos Capitain vid",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    1251,
+    621,
+    1298
+   ],
+   "text": "hururerne Mörner",
+   "conf": 0.961
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  15,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 14,
+   "answer": {
+    "head_title": "Kutsk Änkl",
+    "head_name": "Cath: Söderberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Bartolomens",
+      "count": 1,
+      "ages": [
+       26,
+       25
+      ]
+     },
+     {
+      "role": "vart",
+      "name": "Prosessina",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "ank",
+      "name": "An: Jul",
+      "count": 1,
+      "ages": [
+       65,
+       4
+      ]
+     },
+     {
+      "role": "Höök",
+      "name": "arl",
+      "count": 1,
+      "ages": [
+       65,
+       3
+      ]
+     }
+    ],
+    "items": [
+     "Fabriqs arbet:",
+     "for Rossi. Hust.",
+     "Rdr 333: 16."
+    ],
+    "rent": "333: 16."
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 24,
+   "answer": {
+    "head_title": "J H: Magn Balcken",
+    "head_name": "J H: Magn Balcken",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "systren",
+      "name": "Cath: Gr. von Schoting",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "fogiste",
+      "name": "Fr: Lotta Do",
+      "count": 1,
+      "ages": [
+       5,
+       1,
+       2,
+       1
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "25: dubl: fenstl.",
+     "Do Fr: Lotta Do",
+     "pigan"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 31,
+   "answer": {
+    "head_title": "Joh: Fogelgren",
+    "head_name": "Joh: Fogelgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Bodgeson Fr:",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lindstedt",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [
+     "1: do uhr",
+     "1: 3de resa"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  15,
+  25
+ ]
+}

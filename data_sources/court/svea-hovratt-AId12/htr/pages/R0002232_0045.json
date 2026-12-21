@@ -1,0 +1,636 @@
+{
+ "image": "R0002232_0045.jpg",
+ "width": 3000,
+ "height": 2397,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    562,
+    113,
+    942,
+    219
+   ],
+   "text": "Den 17. April.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    206,
+    1384,
+    303
+   ],
+   "text": "och anmärkning, at Herr Generalen Baron",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    280,
+    1360,
+    377
+   ],
+   "text": "Pahlins ord til mig syntes wara oskyldige",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    356,
+    1436,
+    449
+   ],
+   "text": "och således icke bordt hos mig upwäcka nå¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    424,
+    1083,
+    512
+   ],
+   "text": "gon willrådighet m. m.; Swaras:",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    491,
+    1388,
+    590
+   ],
+   "text": "Det är wäl möjeligit, at Herr Genera¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    554,
+    1383,
+    665
+   ],
+   "text": "lon Baron Pechlins mening warit hanska o¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    647,
+    1395,
+    738
+   ],
+   "text": "skyldig, och at jag såg spöken wår inga finn,",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    726,
+    1393,
+    812
+   ],
+   "text": "nos; men som ingen menniska här i werlden",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    788,
+    1377,
+    883
+   ],
+   "text": "kan wara för mycket förhigtig, så kan",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    869,
+    1385,
+    960
+   ],
+   "text": "det ej eller blifwa något fel at äfwen af",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    942,
+    1359,
+    1039
+   ],
+   "text": "de oskyldigaste saker taga sig warning.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1011,
+    1366,
+    1111
+   ],
+   "text": "Imelertid war det i detta fall en härde¬",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1101,
+    1354,
+    1196
+   ],
+   "text": "les lycka för mig, at jag ansåg Herr",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1150,
+    1398,
+    1268
+   ],
+   "text": "Generalens utlåtelse, det jag åter skulle kom¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1247,
+    1371,
+    1346
+   ],
+   "text": "ma til honom om aftonen, och imelentid",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1316,
+    1369,
+    1424
+   ],
+   "text": "kalla några wänner til mig, för owan¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1399,
+    1379,
+    1492
+   ],
+   "text": "lig och underlig, hwilket är rätta menin¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1485,
+    1368,
+    1564
+   ],
+   "text": "gen af mine ord uti min skrifteliga be¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1551,
+    1372,
+    1646
+   ],
+   "text": "rättelse, hälst jag första gången blef Ar¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1629,
+    1347,
+    1719
+   ],
+   "text": "resterad blott på det skjäl, at jag på",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1699,
+    1358,
+    1797
+   ],
+   "text": "den olyckeliga fredagen en gång warit",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1768,
+    1371,
+    1874
+   ],
+   "text": "hos Herr Generalen Pechlin; och hwaraf",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1853,
+    1352,
+    1949
+   ],
+   "text": "åter följer, at jag ännu wärre hade",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1938,
+    1392,
+    2024
+   ],
+   "text": "förmodeligen blifwit ansedd, om jag twän¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    2006,
+    1395,
+    2086
+   ],
+   "text": "ne gångor på samma väg, i synnerhet",
+   "conf": 0.929
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1883,
+    128,
+    2294,
+    244
+   ],
+   "text": "Den 17. April.",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    223,
+    2677,
+    322
+   ],
+   "text": "sent på aftonen gjordt Herr Generalen be¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    307,
+    2646,
+    393
+   ],
+   "text": "sök. Dessutom anmärkes i allmänhet wid",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1587,
+    376,
+    2648,
+    464
+   ],
+   "text": "den af mig hos Höga Öfwerståthållare Embe¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1582,
+    444,
+    2644,
+    540
+   ],
+   "text": "tet afgifne berättelse, at den egenteligen",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1576,
+    508,
+    2640,
+    606
+   ],
+   "text": "är stäld til Herr Lagmannen och Siöda¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1579,
+    578,
+    2615,
+    670
+   ],
+   "text": "ren Liljensparre, öfwer och til förklaring",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1587,
+    666,
+    2609,
+    753
+   ],
+   "text": "å de förebråelser som han mig gjordt,",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1591,
+    751,
+    2638,
+    829
+   ],
+   "text": "och de misstankar han emot mig yppat, dels",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    823,
+    2643,
+    906
+   ],
+   "text": "inför Protocollet, dels ock uti min arrest;",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1593,
+    887,
+    2637,
+    988
+   ],
+   "text": "Hwarföre ock flere omständigheter uti",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1597,
+    974,
+    2650,
+    1063
+   ],
+   "text": "min berättelse blifwit inblandade, som nu",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1047,
+    2624,
+    1137
+   ],
+   "text": "förmodeligen icke höra til saken; Men",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1125,
+    2643,
+    1218
+   ],
+   "text": "deraf följer åter tydeligen, at om nu",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1194,
+    2636,
+    1292
+   ],
+   "text": "warande Herr Actor anser för oskyl¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1256,
+    2633,
+    1365
+   ],
+   "text": "digt, hwar Herr Lagmannen Liljensparre",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1364,
+    2636,
+    1445
+   ],
+   "text": "förwitat mig såsom brottsligt, det jag",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1433,
+    2637,
+    1518
+   ],
+   "text": "äfwen i sådane delar nödwändigt må,",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1514,
+    2650,
+    1609
+   ],
+   "text": "ste jämka eller rätta min första förkla¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1598,
+    1743,
+    1673
+   ],
+   "text": "ring.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    1639,
+    2654,
+    1746
+   ],
+   "text": "Efter upläsande häraf; förmälte Nor¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1566,
+    1725,
+    2654,
+    1824
+   ],
+   "text": "dell, det han wid ÖfwerStåthållare Embetets",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1562,
+    1801,
+    2661,
+    1898
+   ],
+   "text": "protocoller börjat författa någre af honom",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1570,
+    1888,
+    2638,
+    1973
+   ],
+   "text": "nödige ansedde anmärkningar, som han an¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1569,
+    1946,
+    2609,
+    2057
+   ],
+   "text": "höll, at framdeles för Kongl. HofRätten",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1563,
+    2032,
+    2634,
+    2099
+   ],
+   "text": "få förete; Och som han sade sig i sådant",
+   "conf": 0.994
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0092_t2.jpg",
+ "width": 934,
+ "height": 962,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    51,
+    709,
+    185
+   ],
+   "text": "Ord. Vackträst",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    147,
+    662,
+    232
+   ],
+   "text": "And: Råberg.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    211,
+    663,
+    290
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    260,
+    666,
+    378
+   ],
+   "text": "vid Sjö Assar: Cont:",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    317,
+    663,
+    397
+   ],
+   "text": "Hust.",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    383,
+    654,
+    498
+   ],
+   "text": "1: Sn 2 dr 5/4",
+   "conf": 0.69
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    474,
+    625,
+    557
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    646,
+    663,
+    755
+   ],
+   "text": "Bodbetjents",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    724,
+    653,
+    806
+   ],
+   "text": "åter Inga",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    783,
+    626,
+    879
+   ],
+   "text": "Kröger",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    866,
+    634,
+    925
+   ],
+   "text": "piga¬",
+   "conf": 0.907
+  }
+ ]
+}

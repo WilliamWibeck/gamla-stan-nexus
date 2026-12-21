@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0219_t3.jpg",
+ "width": 911,
+ "height": 833,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    179,
+    49,
+    640,
+    151
+   ],
+   "text": "Cext: Executions",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    77,
+    634,
+    155
+   ],
+   "text": "Ext: Executions",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    181,
+    114,
+    672,
+    216
+   ],
+   "text": "bet: Olof Skan¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    115,
+    670,
+    216
+   ],
+   "text": "bet: Olof Skan¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    178,
+    631,
+    247
+   ],
+   "text": "marck",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    331,
+    178,
+    633,
+    249
+   ],
+   "text": "marck",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    436,
+    230,
+    653,
+    325
+   ],
+   "text": "Hust.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    430,
+    235,
+    653,
+    353
+   ],
+   "text": "Hust.",
+   "conf": 0.91
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  6,
+  23,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Notar:",
+    "head_name": "Joh: P: Sandberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 22,
+   "answer": {
+    "head_title": "Sadetmakaren",
+    "head_name": "J: D: Finck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl",
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": "Rosenlund",
+      "count": 6,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Jon: Sund",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "gösse",
+      "name": "Chr: Hollmén",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "berg.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr.",
+     "1 do uhr",
+     "29: dubl: fanstl",
+     "13: en kl: do",
+     "Msr 167: 37:4."
+    ],
+    "rent": "167: 37:4."
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Com: Rådet",
+    "head_name": "P: Holmer",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Cath: Westergren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "städerska",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "Stenhygg: ankl"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Br: Linbom",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Capit:",
+      "name": "Koskull",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "N: 296."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  23,
+  30
+ ]
+}

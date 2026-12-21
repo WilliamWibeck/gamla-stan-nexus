@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0344_t2.jpg",
+ "width": 871,
+ "height": 1232,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    38,
+    630,
+    140
+   ],
+   "text": "Vndbäraren",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    121,
+    628,
+    212
+   ],
+   "text": "Lars Engholm",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    181,
+    620,
+    251
+   ],
+   "text": "1: Sr åhr.",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    225,
+    617,
+    310
+   ],
+   "text": "Hust.",
+   "conf": 0.754
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    274,
+    616,
+    367
+   ],
+   "text": "Brorsdotr",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    335,
+    625,
+    440
+   ],
+   "text": "håller Krog",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    393,
+    552,
+    473
+   ],
+   "text": "No 540.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    519,
+    629,
+    645
+   ],
+   "text": "Handelsman",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    603,
+    612,
+    708
+   ],
+   "text": "G: Hirsch",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    661,
+    619,
+    747
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    713,
+    617,
+    794
+   ],
+   "text": "Hust.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    769,
+    625,
+    857
+   ],
+   "text": "1: gd uti",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    824,
+    620,
+    915
+   ],
+   "text": "4 dr 9",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    891,
+    618,
+    982
+   ],
+   "text": "1: Son",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    957,
+    615,
+    1041
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    988,
+    620,
+    1098
+   ],
+   "text": "dottern Johan",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    1061,
+    627,
+    1149
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    1115,
+    511,
+    1207
+   ],
+   "text": "do Ester",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    1174,
+    637,
+    1230
+   ],
+   "text": "vo Maria",
+   "conf": 0.839
+  }
+ ]
+}

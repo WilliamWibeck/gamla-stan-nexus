@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0078_t2.jpg",
+ "width": 917,
+ "height": 1217,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    11,
+    668,
+    81
+   ],
+   "text": "2 pigor",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    55,
+    652,
+    152
+   ],
+   "text": "do Lina Salqvist",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    121,
+    609,
+    190
+   ],
+   "text": "inhyses.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    156,
+    731,
+    274
+   ],
+   "text": "årlig hyra rD: 127.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    269,
+    664,
+    403
+   ],
+   "text": "HofSkaffaren",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    351,
+    673,
+    459
+   ],
+   "text": "Joh: Cassunen Clovs",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    420,
+    649,
+    501
+   ],
+   "text": "1. gd uhr.",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    465,
+    678,
+    571
+   ],
+   "text": "Artill: Tygwakt",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    530,
+    621,
+    624
+   ],
+   "text": "P: W: Cloos",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    598,
+    657,
+    707
+   ],
+   "text": "Hjelphustrun",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    646,
+    689,
+    751
+   ],
+   "text": "Porcellaines Vitare",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    718,
+    696,
+    813
+   ],
+   "text": "ank. An: Boreng.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    769,
+    668,
+    873
+   ],
+   "text": "pigan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    905,
+    664,
+    1018
+   ],
+   "text": "Slottsbonaren",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    976,
+    697,
+    1085
+   ],
+   "text": "Er. Wadström",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    1046,
+    678,
+    1159
+   ],
+   "text": "Hust.",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    1108,
+    672,
+    1207
+   ],
+   "text": "2 Sr 1 do",
+   "conf": 0.802
+  }
+ ]
+}

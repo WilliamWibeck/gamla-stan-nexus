@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0267_t1.jpg",
+ "width": 880,
+ "height": 1258,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    228,
+    621,
+    338
+   ],
+   "text": "Transport",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    291,
+    424,
+    369
+   ],
+   "text": "No 696.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    328,
+    615,
+    432
+   ],
+   "text": "Stadsmäktaren",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    406,
+    614,
+    508
+   ],
+   "text": "Jab: Schenmarck",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    458,
+    578,
+    543
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    503,
+    607,
+    583
+   ],
+   "text": "Hust.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    557,
+    599,
+    644
+   ],
+   "text": "1: gulduga",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    602,
+    584,
+    678
+   ],
+   "text": "datum",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    654,
+    573,
+    738
+   ],
+   "text": "1: gulduse",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    710,
+    563,
+    794
+   ],
+   "text": "son",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    768,
+    627,
+    901
+   ],
+   "text": "årl: Hyra R: 47:10:8",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    852,
+    630,
+    972
+   ],
+   "text": "2 dubbl: fenstl.",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    936,
+    574,
+    1029
+   ],
+   "text": "18: mtl: do",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    997,
+    637,
+    1089
+   ],
+   "text": "Fadren för detta",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    1067,
+    634,
+    1145
+   ],
+   "text": "trätte Inspector.",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    1124,
+    633,
+    1211
+   ],
+   "text": "Fr. Schenmark",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    1181,
+    638,
+    1256
+   ],
+   "text": "Conf: bet: Carl",
+   "conf": 0.87
+  }
+ ]
+}

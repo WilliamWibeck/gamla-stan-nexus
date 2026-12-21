@@ -1,0 +1,48 @@
+{
+ "image": "A0057130_0267_t3.jpg",
+ "width": 891,
+ "height": 1052,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    95,
+    625,
+    186
+   ],
+   "text": "Rörstrands Cor¬",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    153,
+    628,
+    271
+   ],
+   "text": "cellarnes Fabrig",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    229,
+    475,
+    320
+   ],
+   "text": "Bod.",
+   "conf": 0.949
+  }
+ ]
+}

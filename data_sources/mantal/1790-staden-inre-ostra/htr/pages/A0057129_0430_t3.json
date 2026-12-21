@@ -1,0 +1,60 @@
+{
+ "image": "A0057129_0430_t3.jpg",
+ "width": 968,
+ "height": 747,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    11,
+    966,
+    132
+   ],
+   "text": "Fabriqueuren Pauli",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    95,
+    958,
+    250
+   ],
+   "text": "Kattmatiaren Elias F",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    226,
+    930,
+    342
+   ],
+   "text": "Skomakare Ämbetet",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    325,
+    954,
+    489
+   ],
+   "text": "Bryggaren Schultz",
+   "conf": 0.966
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0188_t1.jpg",
+ "width": 940,
+ "height": 968,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    445,
+    369,
+    689,
+    466
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    416,
+    706,
+    562
+   ],
+   "text": "Hros Handl: an¬",
+   "conf": 0.733
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    500,
+    678,
+    612
+   ],
+   "text": "Sara Habichts",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    579,
+    646,
+    690
+   ],
+   "text": "arfr Hus.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    670,
+    660,
+    763
+   ],
+   "text": "iS: 509 til 507.",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    729,
+    707,
+    845
+   ],
+   "text": "24 dull. fenst.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    802,
+    612,
+    901
+   ],
+   "text": "4 ank: do",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    852,
+    746,
+    965
+   ],
+   "text": "årlig: hyrn rD: 141 2/3",
+   "conf": 0.951
+  }
+ ]
+}

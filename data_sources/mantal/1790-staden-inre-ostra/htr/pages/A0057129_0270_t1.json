@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0270_t1.jpg",
+ "width": 964,
+ "height": 1242,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    359,
+    641,
+    462
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    409,
+    642,
+    564
+   ],
+   "text": "Skrädd. Matts",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    514,
+    661,
+    624
+   ],
+   "text": "Backman",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    592,
+    626,
+    674
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    642,
+    628,
+    739
+   ],
+   "text": "ljust.",
+   "conf": 0.7
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    699,
+    614,
+    786
+   ],
+   "text": "1: gulduss",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    759,
+    625,
+    879
+   ],
+   "text": "1 Sr 3 Dr",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    876,
+    641,
+    1020
+   ],
+   "text": "Gesäl: Joh: G:",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    969,
+    657,
+    1058
+   ],
+   "text": "Brandt",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1019,
+    647,
+    1116
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    1082,
+    639,
+    1220
+   ],
+   "text": "Goben Jan:",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    1171,
+    646,
+    1240
+   ],
+   "text": "Lindgren",
+   "conf": 0.999
+  }
+ ]
+}

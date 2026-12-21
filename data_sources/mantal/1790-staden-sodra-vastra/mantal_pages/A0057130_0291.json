@@ -1,0 +1,175 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  2,
+  12,
+  22,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Mynt Wacktmäst.",
+    "head_name": "Jonas Wexman",
+    "head_sex": "m",
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Er: Malmberg",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gustl",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Do dosforsselius",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 do",
+     "58 Stalldrenge"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 20,
+   "answer": {
+    "head_title": "Do do Nyström",
+    "head_name": "Do do Nyström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dreng",
+      "name": "Lars Forss",
+      "count": 1,
+      "ages": [
+       29,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "berg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18
+      ]
+     }
+    ],
+    "items": [
+     "Ext: Stads Pådrif.",
+     "Pet: Hornstrand",
+     "2 Ext: Rustkam",
+     "Håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Stads Zimarin:",
+    "head_name": "Er Lindström",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "sr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 28,
+   "answer": {
+    "head_title": "Tornwacktaren",
+    "head_name": "Carl Granberg",
+    "head_sex": "m",
+    "head_age": 67,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       61
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  22,
+  26
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0234_t3.jpg",
+ "width": 905,
+ "height": 1044,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    115,
+    4,
+    660,
+    132
+   ],
+   "text": "49 Wingaren Mr",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    69,
+    635,
+    173
+   ],
+   "text": "Sjöberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    179,
+    657,
+    308
+   ],
+   "text": "Johans änkt",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    267,
+    689,
+    377
+   ],
+   "text": "Lena Åkerberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    362,
+    659,
+    492
+   ],
+   "text": "Silfwertwät¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    451,
+    627,
+    563
+   ],
+   "text": "terskan Sta",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    521,
+    651,
+    599
+   ],
+   "text": "Norberg",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    580,
+    657,
+    656
+   ],
+   "text": "pigan",
+   "conf": 0.996
+  }
+ ]
+}

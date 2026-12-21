@@ -1,0 +1,684 @@
+{
+ "image": "R0002232_0150.jpg",
+ "width": 3000,
+ "height": 2403,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    662,
+    226,
+    987,
+    307
+   ],
+   "text": "Den 23 April.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    256,
+    1369,
+    369
+   ],
+   "text": "i Konungens Högsta Domstol samt Ridda¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    347,
+    1321,
+    435
+   ],
+   "text": "ren af Låstbom war äfwen tilstädes.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    411,
+    1380,
+    532
+   ],
+   "text": "S: D: Uppå anmälan förekom Bygg¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    488,
+    1361,
+    594
+   ],
+   "text": "nings Inspectoren Carl Fredric Cloos, som",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    595,
+    1379,
+    665
+   ],
+   "text": "efter erhållen wederbörlig befallning åter¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    648,
+    1373,
+    738
+   ],
+   "text": "lemnade Kistolen och Knifwen, hwilka un¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    706,
+    566,
+    760
+   ],
+   "text": "det det",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    794,
+    708,
+    974,
+    763
+   ],
+   "text": "stått för",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    732,
+    1339,
+    808
+   ],
+   "text": "son Ankarströms chavellenande warit å",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    502,
+    784,
+    743,
+    846
+   ],
+   "text": "warit därå",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    650,
+    792,
+    1278,
+    889
+   ],
+   "text": "upsatte; Cloos afträdde",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    810,
+    616,
+    888
+   ],
+   "text": "skampalen",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    866,
+    1367,
+    972
+   ],
+   "text": "Sedan, uppå Actors Borgmästaren Fa¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    961,
+    1363,
+    1036
+   ],
+   "text": "gerströms begäran, at, til slutelig confron¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1026,
+    1367,
+    1119
+   ],
+   "text": "tation emellan de för delagtighet i före¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1094,
+    1368,
+    1190
+   ],
+   "text": "warande Högmål häcktade Personer, de i",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1172,
+    1379,
+    1252
+   ],
+   "text": "dag kunde samfält få förekomma, at",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1253,
+    1378,
+    1343
+   ],
+   "text": "uplysa åtskillige under ransakningen in¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1321,
+    1367,
+    1417
+   ],
+   "text": "lupne stridige omständigheter, Kongl. Hof¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1401,
+    1365,
+    1499
+   ],
+   "text": "Rätten altså låtit foga den anstalt, at",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1476,
+    1358,
+    1575
+   ],
+   "text": "de i sine rum under bewakning wa¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1560,
+    1390,
+    1655
+   ],
+   "text": "rande personer blefwo til Kongl. HofRät¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1629,
+    1376,
+    1720
+   ],
+   "text": "ten genast uphämtade, samt at de här å",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1701,
+    1390,
+    1793
+   ],
+   "text": "Siddareholmen arresterade emedlertid woro nå¬",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1774,
+    1410,
+    1870
+   ],
+   "text": "ra til hans at inställas; äfwensom Kallel¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    1852,
+    1393,
+    1953
+   ],
+   "text": "se blifwit utfärdad å dem, hwilka uplys¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1919,
+    1398,
+    2002
+   ],
+   "text": "ningswis uti detta mål borde närmare hö¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1981,
+    1408,
+    2080
+   ],
+   "text": "ras; så anhöll Borgmästaren Fagerström,",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    2048,
+    1389,
+    2121
+   ],
+   "text": "af, til utrönande deraf, huruwida Gref¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2070,
+    206,
+    2410,
+    292
+   ],
+   "text": "den 23 April",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    241,
+    2695,
+    353
+   ],
+   "text": "warne Horn och Ribbing erkände hwad som",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1671,
+    341,
+    2655,
+    428
+   ],
+   "text": "förut, och innan de wid ÖfwerStåthållare",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    419,
+    2669,
+    507
+   ],
+   "text": "Embetet bekänt sin delagtighet uti det å",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    486,
+    2708,
+    586
+   ],
+   "text": "HögstSalig Hans Majt Konungen föröfwa¬",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    565,
+    2676,
+    661
+   ],
+   "text": "de mord, derstädes rörande dem förelupit,",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    641,
+    2669,
+    733
+   ],
+   "text": "samt hwad som til deras sluteliga be¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1668,
+    719,
+    2701,
+    806
+   ],
+   "text": "kännelse egenteligen kunnat dem föran¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    778,
+    2687,
+    869
+   ],
+   "text": "leda, bemälte Grefwar altså kunde nu",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    866,
+    2686,
+    944
+   ],
+   "text": "få förekomma, för at i desse omständighe¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    916,
+    1921,
+    1002
+   ],
+   "text": "ter höras.",
+   "conf": 0.919
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1762,
+    991,
+    2694,
+    1094
+   ],
+   "text": "Kongl. HofRätten lät derföre genom",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1076,
+    2634,
+    1168
+   ],
+   "text": "Befalhafwande Officeraren först inställa",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1145,
+    2688,
+    1253
+   ],
+   "text": "Grefwe Horn, då Borgmästaren Fagerscröm",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1225,
+    2694,
+    1329
+   ],
+   "text": "utur ÖfwerStåthållare Embetets protocoller för",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1308,
+    2686,
+    1397
+   ],
+   "text": "den 18, 19 och 20de sistl. Martii upläste de om¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1386,
+    2682,
+    1471
+   ],
+   "text": "ståndigheter, som derutinnan funnos haf¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1456,
+    2689,
+    1558
+   ],
+   "text": "wa emot Grefven förekommit, neml: at",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1544,
+    2654,
+    1632
+   ],
+   "text": "Grefwen på fredags aftonen nyss före",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1610,
+    2662,
+    1710
+   ],
+   "text": "masqueraden och sedan efter Ankarströms",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1693,
+    2682,
+    1782
+   ],
+   "text": "påstående, den af honom föröfwade gruf¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1756,
+    2668,
+    1846
+   ],
+   "text": "weliga gjerning redan warit emellan",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1849,
+    2678,
+    1924
+   ],
+   "text": "hans medbrottslige afgjord, ganska sorg¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1904,
+    2681,
+    1989
+   ],
+   "text": "fälligt sökt förse sig med en Sabel, den",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1970,
+    2673,
+    2063
+   ],
+   "text": "Grefwen wäl föregifwit sig til annat",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    2042,
+    2651,
+    2115
+   ],
+   "text": "ehuru mindre rimligt ändamål hafwa",
+   "conf": 0.997
+  }
+ ]
+}

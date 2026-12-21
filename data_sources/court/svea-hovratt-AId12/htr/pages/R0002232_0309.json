@@ -1,0 +1,816 @@
+{
+ "image": "R0002232_0309.jpg",
+ "width": 3000,
+ "height": 2403,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    519,
+    100,
+    845,
+    189
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    165,
+    1274,
+    281
+   ],
+   "text": "dömma, som jag dem aldrig kändt.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    254,
+    1225,
+    349
+   ],
+   "text": "Icke eller har Herr Lilljehorn på¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    320,
+    1248,
+    427
+   ],
+   "text": "stått, at jag dem kände, utan blott",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    386,
+    1265,
+    502
+   ],
+   "text": "ytande, at Herr Generalen Pechlin",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    389,
+    475,
+    450
+   ],
+   "text": "yttrat.",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    468,
+    1255,
+    575
+   ],
+   "text": "sagt, det jag derom wore under¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    523,
+    1215,
+    616
+   ],
+   "text": "rättad, hwilket likwäl aldrig",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    591,
+    1223,
+    698
+   ],
+   "text": "skjedt, mindre kan bewisas wa¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    661,
+    634,
+    760
+   ],
+   "text": "ra skjedt.",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    714,
+    1230,
+    817
+   ],
+   "text": "Herr ofullkomlig min Kunstax",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    783,
+    1196,
+    871
+   ],
+   "text": "warit om den fara, som Ko¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    851,
+    1246,
+    944
+   ],
+   "text": "nningen förestod, har jag redan",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    920,
+    1259,
+    1029
+   ],
+   "text": "upgifwit. Hwarifrån det inlu¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    982,
+    1240,
+    1082
+   ],
+   "text": "pit, at jag hufwudsakeligen",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1058,
+    1237,
+    1160
+   ],
+   "text": "anlagt och föreslagit plan til",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1126,
+    1211,
+    1226
+   ],
+   "text": "ett annat Regerings sätt in:",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1199,
+    1233,
+    1308
+   ],
+   "text": "m: Kjänner jag intet. Herr",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1274,
+    1246,
+    1380
+   ],
+   "text": "Lilljeborns angifwelse innehål¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1342,
+    1249,
+    1447
+   ],
+   "text": "ler blott en suposition, att jag",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1417,
+    1249,
+    1516
+   ],
+   "text": "troligen skulle hafwa förme¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1485,
+    1252,
+    1595
+   ],
+   "text": "rat en hästig plan, om hwad",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1557,
+    1253,
+    1663
+   ],
+   "text": "som skulle göras wid tilfälle",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1621,
+    1251,
+    1721
+   ],
+   "text": "af den inträffade olyckan. Är",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1694,
+    1284,
+    1788
+   ],
+   "text": "nu angifwelsen en blott suposition,",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1762,
+    1237,
+    1866
+   ],
+   "text": "hwad kan wäl deraf följa?",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1831,
+    1265,
+    1931
+   ],
+   "text": "Innehåller supositionen en hastig",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1898,
+    1245,
+    2008
+   ],
+   "text": "plan, hwarifrån kan då kom¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1961,
+    1254,
+    2075
+   ],
+   "text": "ma, hufwudsakeligen anlagt",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    2042,
+    1232,
+    2148
+   ],
+   "text": "och föreslagit? Ämnet är ock",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    2109,
+    1244,
+    2203
+   ],
+   "text": "helt annorlunda suponerat af",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1028,
+    2173,
+    1215,
+    2256
+   ],
+   "text": "Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1961,
+    78,
+    2283,
+    146
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1961,
+    95,
+    2286,
+    163
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1713,
+    140,
+    2688,
+    251
+   ],
+   "text": "Herr Lilljehorn och alt är mißta¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1714,
+    228,
+    2593,
+    329
+   ],
+   "text": "git, såsom de flere af honom",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1712,
+    306,
+    2670,
+    407
+   ],
+   "text": "gjorde supositioner, hwarföre de",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1707,
+    372,
+    2561,
+    468
+   ],
+   "text": "äfwen obewiste förblifwit.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1779,
+    443,
+    2657,
+    535
+   ],
+   "text": "Sannerligen så främmande he¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1705,
+    497,
+    2645,
+    604
+   ],
+   "text": "la denna upgift mig förekom¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1699,
+    567,
+    2609,
+    666
+   ],
+   "text": "mit, så oskyldig är jag och at",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1700,
+    635,
+    2676,
+    743
+   ],
+   "text": "hafwa anlagt eller föreslagit",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1696,
+    707,
+    2656,
+    819
+   ],
+   "text": "någon plan til et annat Rege¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1692,
+    774,
+    2625,
+    873
+   ],
+   "text": "rings sätt. Af ingen wet jag",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1699,
+    834,
+    2655,
+    956
+   ],
+   "text": "detta warit angifwit, mindre",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1693,
+    906,
+    1992,
+    990
+   ],
+   "text": "bewist.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1776,
+    959,
+    2626,
+    1054
+   ],
+   "text": "Har någon sådan plan wid",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1685,
+    1029,
+    2624,
+    1132
+   ],
+   "text": "Konungens beklagans wärde",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1689,
+    1092,
+    2643,
+    1211
+   ],
+   "text": "död warit häftad, måtte den ju",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1690,
+    1162,
+    2667,
+    1263
+   ],
+   "text": "hafwa warit beredd innan den",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1689,
+    1234,
+    2629,
+    1330
+   ],
+   "text": "9. Martii, om det annars är",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1683,
+    1306,
+    2634,
+    1406
+   ],
+   "text": "sannt, som upgifwits, at man",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1912,
+    1358,
+    2081,
+    1404
+   ],
+   "text": "ämnat",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1682,
+    1360,
+    2019,
+    1447
+   ],
+   "text": "då annat",
+   "conf": 0.901
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2035,
+    1375,
+    2605,
+    1449
+   ],
+   "text": "wärkställa det",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1687,
+    1435,
+    2643,
+    1532
+   ],
+   "text": "hiskeliga försåtet, ifall Mas¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1681,
+    1500,
+    2630,
+    1595
+   ],
+   "text": "querade blifwit. Jag war då",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1682,
+    1563,
+    2601,
+    1645
+   ],
+   "text": "ännu icke återkommen til",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1687,
+    1637,
+    2619,
+    1718
+   ],
+   "text": "Staden, efter mitt wistande",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1671,
+    1699,
+    2638,
+    1799
+   ],
+   "text": "wid Riksdagen i Gefle, kunde",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1669,
+    1766,
+    2629,
+    1882
+   ],
+   "text": "således omöjeligen deruti haf¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1674,
+    1826,
+    2629,
+    1948
+   ],
+   "text": "wa kunnat deltaga, ägan¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1670,
+    1896,
+    2638,
+    1991
+   ],
+   "text": "de deßutom icke minsta kun¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1674,
+    1962,
+    2628,
+    2066
+   ],
+   "text": "skap om denna hiskeliga til¬",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1682,
+    2033,
+    2634,
+    2138
+   ],
+   "text": "ställningen, förr än jag ef¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1672,
+    2101,
+    2610,
+    2191
+   ],
+   "text": "ter middagen den 14. Martii,",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2446,
+    2177,
+    2608,
+    2263
+   ],
+   "text": "efter",
+   "conf": 0.996
+  }
+ ]
+}

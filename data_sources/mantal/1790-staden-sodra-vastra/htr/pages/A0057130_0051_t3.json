@@ -1,0 +1,48 @@
+{
+ "image": "A0057130_0051_t3.jpg",
+ "width": 1014,
+ "height": 957,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    3,
+    665,
+    94
+   ],
+   "text": "3 pigor",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    76,
+    672,
+    209
+   ],
+   "text": "håller Spisqw:",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    157,
+    615,
+    251
+   ],
+   "text": "No 36.",
+   "conf": 0.991
+  }
+ ]
+}

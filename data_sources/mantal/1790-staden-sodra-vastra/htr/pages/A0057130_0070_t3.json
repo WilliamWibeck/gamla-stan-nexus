@@ -1,0 +1,36 @@
+{
+ "image": "A0057130_0070_t3.jpg",
+ "width": 911,
+ "height": 739,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    93,
+    35,
+    693,
+    149
+   ],
+   "text": "50 Do And: Hofgren",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    125,
+    521,
+    219
+   ],
+   "text": "finig N: 288.",
+   "conf": 0.834
+  }
+ ]
+}

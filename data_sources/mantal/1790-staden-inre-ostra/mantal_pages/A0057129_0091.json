@@ -1,0 +1,214 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  10,
+  15,
+  17,
+  21,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Joh: A: Rehbinder",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: guldur.",
+     "1: rum med sedan",
+     "Gardiner."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 14,
+   "answer": {
+    "head_title": "Kong. Alex:",
+    "head_name": "Malén",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       68,
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Hedvig",
+      "count": 1,
+      "ages": [
+       3,
+       5,
+       8,
+       50
+      ]
+     }
+    ],
+    "items": [
+     "I: silf uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "LandsSecreterare",
+    "head_name": "Andrehem",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Joh: D: Lindberg",
+    "head_name": "Joh: D: Lindberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: silfs åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 22,
+   "answer": {
+    "head_title": "E: G: Nobelius",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf: uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 31,
+   "answer": {
+    "head_title": "Stadsmäk.n",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: H: Weglands",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "gulduhn",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": "guldus.",
+      "count": 1,
+      "ages": [
+       12,
+       32
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "2 rum med sedan",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  15,
+  17,
+  21,
+  23
+ ]
+}

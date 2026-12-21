@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0411_t1.jpg",
+ "width": 937,
+ "height": 1170,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    111,
+    1,
+    561,
+    37
+   ],
+   "text": "Erich Perßon Perßon",
+   "conf": 0.477
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    118,
+    1,
+    574,
+    141
+   ],
+   "text": "H. H. Durietz",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    40,
+    125,
+    518,
+    250
+   ],
+   "text": "1662 Ad: Bruse",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    181,
+    593,
+    280
+   ],
+   "text": "10r Uhr¬",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    106,
+    226,
+    573,
+    377
+   ],
+   "text": "Joh: Durietz",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    55,
+    354,
+    612,
+    508
+   ],
+   "text": "1663 Magn: Uggla 1 g: Uhr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    81,
+    470,
+    599,
+    638
+   ],
+   "text": "C: F: Rotkirk",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    73,
+    586,
+    615,
+    764
+   ],
+   "text": "Berndt Aminoff",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    717,
+    618,
+    894
+   ],
+   "text": "Anno 1664 H. F: Coyet 19: Uhr",
+   "conf": 0.832
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    846,
+    619,
+    1011
+   ],
+   "text": "Ibm 1664 Gust: L. Grönhagen",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    949,
+    602,
+    1104
+   ],
+   "text": "Betjenter",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    7,
+    1051,
+    603,
+    1167
+   ],
+   "text": "Ibm 1666 Eric Dahl",
+   "conf": 0.991
+  }
+ ]
+}

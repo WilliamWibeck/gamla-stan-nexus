@@ -1,0 +1,199 @@
+{
+ "version": 2,
+ "n_lines": 43,
+ "model_heads": [
+  4,
+  24,
+  36
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Civart",
+      "name": "Nessus",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 23,
+   "answer": {
+    "head_title": "Bjof Apothecaren",
+    "head_name": "G: E: Georgii",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       17
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "informator",
+      "name": "Studiosum",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gs uhr",
+     "1: g. uhr",
+     "32: dubl: fenst.",
+     "18: unkläde",
+     "1: Rum med siden.",
+     "Meublir, och",
+     "äkta förgyll: å",
+     "stången.",
+     "1: rum med sidan",
+     "Mennur.",
+     "1: pr Vagns hästar"
+    ],
+    "rent": "180."
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 35,
+   "answer": {
+    "head_title": "Gust: Landby",
+    "head_name": "Gustav Landby",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Sv: Joh: Nolleroth",
+      "count": 1,
+      "ages": [
+       26,
+       26,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lars Joh: Klerck",
+      "count": 1,
+      "ages": [
+       20,
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Dan: Walqvist",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "H: Gosar Fr. Dobruv",
+     "Maj: Hedin",
+     "F: Niclall uhr",
+     "A. J. Luthman",
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 36,
+   "first": 36,
+   "last": 43,
+   "answer": {
+    "head_title": "Rokerskan",
+    "head_name": "Eva St:",
+    "head_sex": "f",
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Witting",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ol: Wretling",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jonsson",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Tjugor",
+      "count": 1,
+      "ages": [
+       28,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr åhr.",
+     "Laquagen No",
+     "1. do uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  24,
+  36
+ ]
+}

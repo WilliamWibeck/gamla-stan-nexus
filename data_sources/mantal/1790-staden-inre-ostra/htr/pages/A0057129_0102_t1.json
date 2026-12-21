@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0102_t1.jpg",
+ "width": 906,
+ "height": 883,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    392,
+    654,
+    486
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    43,
+    435,
+    628,
+    548
+   ],
+   "text": "Som Rådets Rätts: vid",
+   "conf": 0.53
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    59,
+    514,
+    627,
+    616
+   ],
+   "text": "373 Beniem C: Com:",
+   "conf": 0.706
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    583,
+    620,
+    672
+   ],
+   "text": "Ol: Bergius.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    644,
+    625,
+    728
+   ],
+   "text": "1: silfsuss",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    697,
+    633,
+    782
+   ],
+   "text": "Hust.",
+   "conf": 0.79
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  3,
+  13,
+  22,
+  35
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "Tull Inspectn",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Joh: Fornholm",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: rum med sidan",
+     "nembler. Gardiner"
+    ],
+    "rent": "1240"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 21,
+   "answer": {
+    "head_title": "Jon",
+    "head_name": "Änk. Lotta Hellström",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Hedv. Gust",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "contrissar",
+      "name": "i Wiksr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "sts",
+      "name": "Cont:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "lanell",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 34,
+   "answer": {
+    "head_title": "Kramhandl",
+    "head_name": "Pet: Lundegren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "jungfrunna",
+      "name": "Agata",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "jungfrunna",
+      "name": "Agnetus",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "dyneten Fischer",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gust",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "Bodgasten",
+     "Er: Torget",
+     "Bodgasten Er: Torger",
+     "53 Jungfrunna"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 35,
+   "first": 35,
+   "last": 37,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "An: Cath. Forssberg",
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  22,
+  35
+ ]
+}

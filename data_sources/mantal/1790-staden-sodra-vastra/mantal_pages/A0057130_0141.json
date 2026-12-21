@@ -1,0 +1,151 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  9,
+  18,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "André Lundqvist",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gösta Laquaijen",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       32
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 17,
+   "answer": {
+    "head_title": "Kramhandl",
+    "head_name": "Nymarck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "rum",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "Sr",
+     "do",
+     "Meubler.",
+     "Häst."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Cancellisten",
+    "head_name": "No Modin",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": true,
+    "people": [],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Groshandl",
+    "head_name": "Alf. Groshandl",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25,
+       16,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "22. dub. fenst.",
+     "1: enkel do"
+    ],
+    "rent": "Rdr 233:16"
+   }
+  }
+ ],
+ "heads": [
+  9,
+  18,
+  23
+ ]
+}

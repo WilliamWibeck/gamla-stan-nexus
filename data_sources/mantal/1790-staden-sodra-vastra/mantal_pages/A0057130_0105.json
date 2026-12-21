@@ -1,0 +1,209 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  13,
+  16,
+  19,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "Fabrigs Änkan",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Ulr. Carol:",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1. do uhr",
+     "24: dubl: fenst",
+     "14 enk. do"
+    ],
+    "rent": "RDr 161: 4 1/4."
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "Cont:n",
+    "head_name": "Isac Northman",
+    "head_sex": null,
+    "head_age": 35,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": "bet:"
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 18,
+   "answer": {
+    "head_title": "Magars",
+    "head_name": "Albr: Ulr. Holmqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 25,
+   "answer": {
+    "head_title": "Magaz: Mäste",
+    "head_name": "Abr: Nordström",
+    "head_sex": null,
+    "head_age": 83,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1: rum med sedan",
+     "Meubler:",
+     "62 Chirur Candidat:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 33,
+   "answer": {
+    "head_title": "Hoffman",
+    "head_name": "Carl Hoffman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "syster",
+      "name": "Sopha",
+      "count": 1,
+      "ages": [
+       1,
+       25,
+       22,
+       4
+      ]
+     },
+     {
+      "role": "barnmorska",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16,
+       4,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "drottning",
+      "name": "Dor: Granberg",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "pinspärla",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "fosterdräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1: pinsp: uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  16,
+  19,
+  26
+ ]
+}

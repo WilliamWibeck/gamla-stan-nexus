@@ -1,0 +1,258 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  5,
+  11,
+  13,
+  20,
+  22,
+  27,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 10,
+   "answer": {
+    "head_title": "An: Ma",
+    "head_name": "Halment",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": true,
+    "people": [
+     {
+      "role": "syster",
+      "name": "dotr Mo Lied",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "foster",
+      "name": "dotr",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "17: dub. fenst.",
+     "8 enk: do"
+    ],
+    "rent": "156: 32"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 19,
+   "answer": {
+    "head_title": "Hof Birckman och Mästaren i ämbetet L:",
+    "head_name": "Hallmén",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       25,
+       2,
+       4,
+       24
+      ]
+     }
+    ],
+    "items": [
+     "1: sist. uhr",
+     "3 do 1/4"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 21,
+   "answer": {
+    "head_title": "Slagtingen",
+    "head_name": "Lov:",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 26,
+   "answer": {
+    "head_title": "Cynsul:",
+    "head_name": "Birger",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Wälander",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "mandin",
+      "name": "hans Mandin",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Pehr Hasselgren",
+      "count": 1,
+      "ages": [
+       85
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 31,
+   "answer": {
+    "head_title": "Gosar",
+    "head_name": "Jan Er.",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Norman",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Chr: Hasselqvist",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Math: Dalgren",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 33,
+   "answer": {
+    "head_title": "Sägtare",
+    "head_name": "Änkt",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  5,
+  11,
+  13,
+  20,
+  22,
+  27,
+  32
+ ]
+}

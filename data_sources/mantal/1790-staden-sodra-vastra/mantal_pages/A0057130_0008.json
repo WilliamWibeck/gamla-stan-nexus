@@ -1,0 +1,201 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  5,
+  10,
+  15,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Timmerdrängen",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Jon: Bertman",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "mörck",
+      "name": "N:",
+      "count": 6,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 9,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Apehul Jon:",
+    "head_sex": null,
+    "head_age": 39,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "firig N: 7."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "Do And: Geting",
+    "head_name": "And: Geting",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Sundberg",
+      "count": 1,
+      "ages": [
+       30,
+       25,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "G: M: Dallander",
+      "count": 1,
+      "ages": [
+       25,
+       25,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "Upbördsskrifn"
+    ],
+    "rent": "8."
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 29,
+   "answer": {
+    "head_title": "Guldsmed",
+    "head_name": "Pet:Eneroth",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "foster dotr",
+      "name": "Gr: Lisa",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Neiber",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "1: gälduhet",
+     "1: men med sedan",
+     "Menban."
+    ],
+    "rent": "Rpr 188: 42:8."
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 35,
+   "answer": {
+    "head_title": "Gobar H: C: Klint v",
+    "head_name": "En Lagerholm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Pet: Kruger",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ol: Brodin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1 silf. usa."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  10,
+  15,
+  30
+ ]
+}

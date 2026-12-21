@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0239_t2.jpg",
+ "width": 884,
+ "height": 958,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    57,
+    628,
+    176
+   ],
+   "text": "Jungfru Lisa",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    122,
+    606,
+    230
+   ],
+   "text": "Berggren",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    243,
+    607,
+    390
+   ],
+   "text": "Pigan Cath:",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    334,
+    608,
+    411
+   ],
+   "text": "Norman",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    456,
+    651,
+    591
+   ],
+   "text": "Hof Douvelerar",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    545,
+    632,
+    650
+   ],
+   "text": "Samt Tescher¬",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    541,
+    590,
+    686,
+    641
+   ],
+   "text": "1. thr uthi",
+   "conf": 0.634
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    558,
+    617,
+    657,
+    673
+   ],
+   "text": "Z.",
+   "conf": 0.687
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    618,
+    553,
+    697
+   ],
+   "text": "hus",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    649,
+    689,
+    750
+   ],
+   "text": "Gesällen Radons",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    707,
+    636,
+    788
+   ],
+   "text": "pigan",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    751,
+    645,
+    873
+   ],
+   "text": "Stadens Hus.",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    872,
+    530,
+    954
+   ],
+   "text": "N: 650.",
+   "conf": 0.953
+  }
+ ]
+}

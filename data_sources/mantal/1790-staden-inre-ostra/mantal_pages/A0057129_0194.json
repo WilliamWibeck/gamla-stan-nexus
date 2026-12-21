@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  9,
+  17,
+  23,
+  26,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Af.ne",
+      "name": "Thenn",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Intaren",
+    "head_name": "Carls Sauers arfs Hust.",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "hyrn",
+      "name": "rß: 18. 3. 16.",
+      "count": 1,
+      "ages": [
+       3,
+       6
+      ]
+     },
+     {
+      "role": "dubbl:",
+      "name": null,
+      "count": 20,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "små",
+      "name": "do",
+      "count": 9,
+      "ages": []
+     }
+    ],
+    "items": [
+     "dubl: fenstl",
+     "små do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 16,
+   "answer": {
+    "head_title": "Thenn Intaren",
+    "head_name": "Carl Sauer",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "gossen",
+      "name": "Carl Erflinck",
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Er: Söderqvist",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 22,
+   "answer": {
+    "head_title": "Hushål St: Waste¬",
+    "head_name": "Segeldukswaf.n\nank. St: Magd:",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "Magd",
+      "name": "Ekman",
+      "count": 1,
+      "ages": [
+       66
+      ]
+     }
+    ],
+    "items": [
+     "warit fri."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "Bokbindare",
+    "head_name": "Willh: Stadtlandet",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 29,
+   "answer": {
+    "head_title": "Hosen Den:",
+    "head_name": "Alex¬Hyllengren",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 33,
+   "answer": {
+    "head_title": "St: Cedström",
+    "head_name": "Cedström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "brukar siden",
+     "man i fält"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  17,
+  23,
+  26,
+  30
+ ]
+}

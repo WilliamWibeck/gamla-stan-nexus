@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0179_t1.jpg",
+ "width": 902,
+ "height": 900,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    369,
+    657,
+    465
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    408,
+    441,
+    475
+   ],
+   "text": "m 12",
+   "conf": 0.445
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    447,
+    616,
+    582
+   ],
+   "text": "Gres Handl:",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    522,
+    591,
+    647
+   ],
+   "text": "Dassans hus",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    600,
+    628,
+    720
+   ],
+   "text": "härl. hyra",
+   "conf": 0.709
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    680,
+    635,
+    798
+   ],
+   "text": "Mar 313:16.",
+   "conf": 0.708
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    745,
+    642,
+    865
+   ],
+   "text": "8: enkla fenstl:",
+   "conf": 0.888
+  }
+ ]
+}

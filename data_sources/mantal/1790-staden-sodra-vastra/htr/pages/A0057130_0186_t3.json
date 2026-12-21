@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0186_t3.jpg",
+ "width": 897,
+ "height": 1148,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    3,
+    624,
+    66
+   ],
+   "text": "son",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    29,
+    643,
+    129
+   ],
+   "text": "foster hon",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    91,
+    632,
+    209
+   ],
+   "text": "Gesäl: And: Chr:",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    148,
+    646,
+    241
+   ],
+   "text": "Bergsten",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    201,
+    619,
+    280
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    239,
+    633,
+    367
+   ],
+   "text": "Gosen Ands",
+   "conf": 0.791
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    310,
+    638,
+    424
+   ],
+   "text": "Westerberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    380,
+    652,
+    469
+   ],
+   "text": "2 pegort",
+   "conf": 0.839
+  }
+ ]
+}

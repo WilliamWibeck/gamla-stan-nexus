@@ -1,0 +1,134 @@
+{
+ "version": 2,
+ "n_lines": 19,
+ "model_heads": [
+  3,
+  13,
+  17
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "appå",
+      "name": "Skärade",
+      "count": 1,
+      "ages": [
+       20,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 11,
+   "answer": {
+    "head_title": "Hos Ranqvist",
+    "head_name": "Harald Malmberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "arbetskarl",
+      "name": "Opwan And:",
+      "count": 1,
+      "ages": [
+       2,
+       38,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Källström",
+      "count": 1,
+      "ages": [
+       30,
+       25,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": "Ao 355"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Landtmjölnare",
+    "head_name": "Ank: H: Engholm",
+    "head_sex": null,
+    "head_age": 54,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 19,
+   "answer": {
+    "head_title": "Vedbäraren",
+    "head_name": "Jon Norling",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "Er.",
+      "name": "Lundblad",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  17
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0152_t3.jpg",
+ "width": 899,
+ "height": 1351,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    3,
+    651,
+    92
+   ],
+   "text": "pigan",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    104,
+    670,
+    215
+   ],
+   "text": "Organisten vid Ridd",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    182,
+    653,
+    294
+   ],
+   "text": "Holms Kyrkan",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    240,
+    659,
+    332
+   ],
+   "text": "och Wacktmäst",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    304,
+    652,
+    390
+   ],
+   "text": "wid Wetenskaps",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    368,
+    649,
+    454
+   ],
+   "text": "Academ: Nils",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    409,
+    646,
+    507
+   ],
+   "text": "Wiklund",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    469,
+    641,
+    551
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    524,
+    638,
+    603
+   ],
+   "text": "tjust.",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    580,
+    640,
+    677
+   ],
+   "text": "1 Sr 1 do",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    638,
+    652,
+    775
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  }
+ ]
+}

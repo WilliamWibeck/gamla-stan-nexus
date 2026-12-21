@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0167_t3.jpg",
+ "width": 900,
+ "height": 1332,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    5,
+    632,
+    133
+   ],
+   "text": "3: Gesä.r Carl",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    70,
+    623,
+    152
+   ],
+   "text": "Sjöberg",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    114,
+    615,
+    185
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    157,
+    635,
+    242
+   ],
+   "text": "Albr. Flodin",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    213,
+    624,
+    322
+   ],
+   "text": "Dalstedt",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    284,
+    650,
+    422
+   ],
+   "text": "H Gabrin Jan Lund",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    362,
+    647,
+    436
+   ],
+   "text": "ström",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    410,
+    645,
+    474
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    444,
+    644,
+    550
+   ],
+   "text": "Lars Jönsson",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    500,
+    635,
+    576
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    552,
+    644,
+    666
+   ],
+   "text": "Gust: Kydenius",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    628,
+    634,
+    722
+   ],
+   "text": "2 pigor",
+   "conf": 0.912
+  }
+ ]
+}

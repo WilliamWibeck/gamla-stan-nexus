@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0199_t3.jpg",
+ "width": 905,
+ "height": 1087,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    121,
+    4,
+    647,
+    146
+   ],
+   "text": "999. Bokbind: änkt",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    66,
+    655,
+    178
+   ],
+   "text": "L: Fr. Säfbom",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    130,
+    628,
+    265
+   ],
+   "text": "wår Lynsal. H.",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    207,
+    638,
+    308
+   ],
+   "text": "Volers",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    263,
+    639,
+    356
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    307,
+    611,
+    451
+   ],
+   "text": "Cyrsä C: Joh:",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    370,
+    652,
+    474
+   ],
+   "text": "Högström",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    442,
+    638,
+    573
+   ],
+   "text": "Gossen Gust:",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    500,
+    655,
+    601
+   ],
+   "text": "Lindström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    565,
+    650,
+    650
+   ],
+   "text": "pigan",
+   "conf": 0.986
+  }
+ ]
+}

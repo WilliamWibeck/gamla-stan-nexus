@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0051_t2.jpg",
+ "width": 997,
+ "height": 967,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    69,
+    667,
+    175
+   ],
+   "text": "HofLaquaij Änke",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    727,
+    76,
+    992,
+    226
+   ],
+   "text": "54 v 789 Dr — 1",
+   "conf": 0.774
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    124,
+    685,
+    227
+   ],
+   "text": "Ma Magd: Wickström",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    192,
+    653,
+    285
+   ],
+   "text": "är Barnmorska¬",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    252,
+    656,
+    348
+   ],
+   "text": "Dottr: Auguste Cath",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    311,
+    528,
+    385
+   ],
+   "text": "ofärdig",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    309,
+    663,
+    436
+   ],
+   "text": "Do Lagmaij Änk",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    387,
+    654,
+    489
+   ],
+   "text": "Ma Magd: Sjöberg",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    458,
+    629,
+    541
+   ],
+   "text": "fattigl: kan 1 dlr",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    510,
+    664,
+    649
+   ],
+   "text": "tjenstf. St: Lund",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    585,
+    578,
+    684
+   ],
+   "text": "berg",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    733,
+    674,
+    876
+   ],
+   "text": "HofLaquaijen",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    824,
+    670,
+    937
+   ],
+   "text": "Gust: Hedman",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    876,
+    599,
+    954
+   ],
+   "text": "på kronottat.",
+   "conf": 0.872
+  }
+ ]
+}

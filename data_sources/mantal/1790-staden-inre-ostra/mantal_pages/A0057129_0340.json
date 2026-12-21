@@ -1,0 +1,178 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  13,
+  14,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Corp: Skepp äntel"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "A: M:",
+    "head_name": "Söderberg Holm",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "An:o Carl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "tjenstf.",
+      "name": "An:o Carl",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduse",
+     "mun med sidan",
+     "menber",
+     "tt",
+     "vart: Pollux"
+    ],
+    "rent": "849 a 850"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 24,
+   "answer": {
+    "head_title": "Järnkrämare",
+    "head_name": "Änk. Lisa Östermarck",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       38
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": "An: Lisa",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Er: Söderstedt",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Mssr 345: 26: 8.",
+     "34 dubl: fenstl:"
+    ],
+    "rent": "345: 26: 8."
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 34,
+   "answer": {
+    "head_title": "Groshandl.",
+    "head_name": "Carl Fyrberg",
+    "head_sex": "m",
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "gulduhr",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "pinsa",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1 gulduhr",
+     "Hust.",
+     "1. gulduhn",
+     "1 do",
+     "3 rum med si¬den Meub."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  25
+ ]
+}

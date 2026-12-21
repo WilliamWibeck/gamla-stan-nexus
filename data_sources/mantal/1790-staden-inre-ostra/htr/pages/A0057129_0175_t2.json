@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0175_t2.jpg",
+ "width": 834,
+ "height": 1051,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    35,
+    563,
+    71
+   ],
+   "text": "1 — 1",
+   "conf": 0.484
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    40,
+    582,
+    149
+   ],
+   "text": "under Officers",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    98,
+    576,
+    212
+   ],
+   "text": "Ank. Hedvig",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    160,
+    625,
+    266
+   ],
+   "text": "Hallman",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    285,
+    605,
+    405
+   ],
+   "text": "Skrädd: Aphul",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    374,
+    628,
+    486
+   ],
+   "text": "Martin Sundt",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    460,
+    471,
+    580
+   ],
+   "text": "fing N: 459",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    595,
+    610,
+    733
+   ],
+   "text": "Laquay Hust:",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    694,
+    622,
+    797
+   ],
+   "text": "st: Lisa Bergman",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    747,
+    613,
+    857
+   ],
+   "text": "man hos KammarJung¬",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    822,
+    567,
+    913
+   ],
+   "text": "Lären af Jonssellis.",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    871,
+    590,
+    954
+   ],
+   "text": "son",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    937,
+    601,
+    1000
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  }
+ ]
+}

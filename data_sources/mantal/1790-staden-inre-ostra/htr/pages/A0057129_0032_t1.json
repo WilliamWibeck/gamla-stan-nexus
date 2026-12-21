@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0032_t1.jpg",
+ "width": 901,
+ "height": 1262,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    412,
+    378,
+    660,
+    474
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    435,
+    652,
+    565
+   ],
+   "text": "Regemnets Ma",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    529,
+    659,
+    619
+   ],
+   "text": "sicants hust.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    595,
+    636,
+    705
+   ],
+   "text": "An: Gr. Marcug",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    670,
+    609,
+    772
+   ],
+   "text": "man i finland",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    715,
+    639,
+    843
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    883,
+    630,
+    1008
+   ],
+   "text": "Jungfru An¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    972,
+    605,
+    1076
+   ],
+   "text": "Mr Lund¬",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    1043,
+    636,
+    1157
+   ],
+   "text": "Hos Lieutenant D:",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    1124,
+    673,
+    1224
+   ],
+   "text": "Svinhufvud Ann. nya",
+   "conf": 0.682
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    1184,
+    304,
+    1254
+   ],
+   "text": "bebrog",
+   "conf": 0.794
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0031_t1.jpg",
+ "width": 973,
+ "height": 1243,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    358,
+    653,
+    451
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    417,
+    619,
+    527
+   ],
+   "text": "Stalldrängen",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    503,
+    612,
+    585
+   ],
+   "text": "Ol: Wahlberg",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    565,
+    600,
+    660
+   ],
+   "text": "sos Groshandl: H: J:",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    627,
+    544,
+    722
+   ],
+   "text": "Meijen N: 80.",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    736,
+    646,
+    886
+   ],
+   "text": "HofLaquayen",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    832,
+    649,
+    929
+   ],
+   "text": "Er: Hallgren",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    885,
+    655,
+    992
+   ],
+   "text": "Hust.",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    958,
+    655,
+    1067
+   ],
+   "text": "1 Sr 3 dr 2",
+   "conf": 0.673
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    1054,
+    657,
+    1156
+   ],
+   "text": "Slägtingen Ma",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1122,
+    651,
+    1213
+   ],
+   "text": "Willardt",
+   "conf": 0.994
+  }
+ ]
+}

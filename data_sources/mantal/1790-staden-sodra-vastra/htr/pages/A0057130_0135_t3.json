@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0135_t3.jpg",
+ "width": 908,
+ "height": 1110,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    1,
+    560,
+    57
+   ],
+   "text": "Meubler.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    22,
+    632,
+    153
+   ],
+   "text": "1. Eqvipage Häst.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    194,
+    650,
+    320
+   ],
+   "text": "Victualishandl",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    287,
+    648,
+    396
+   ],
+   "text": "Joseph Kellbeck",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    353,
+    612,
+    428
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    388,
+    641,
+    498
+   ],
+   "text": "2 Bodgesar And:",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    464,
+    615,
+    553
+   ],
+   "text": "Westenius",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    521,
+    644,
+    624
+   ],
+   "text": "Sv: Johansson",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    596,
+    646,
+    658
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

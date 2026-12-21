@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0270_t2.jpg",
+ "width": 964,
+ "height": 1380,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    0,
+    673,
+    108
+   ],
+   "text": "hjelphustrun",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    56,
+    673,
+    174
+   ],
+   "text": "Cath: Brobeck",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    202,
+    660,
+    380
+   ],
+   "text": "Klädståendes",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    330,
+    530,
+    426
+   ],
+   "text": "No 43.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    442,
+    564,
+    531
+   ],
+   "text": "N:o 707 8 708.",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    518,
+    668,
+    656
+   ],
+   "text": "Finska Kyrkans",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    611,
+    499,
+    727
+   ],
+   "text": "hus",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    670,
+    648,
+    801
+   ],
+   "text": "19: dubl: senstl",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    748,
+    562,
+    856
+   ],
+   "text": "9 enkl do",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    810,
+    589,
+    933
+   ],
+   "text": "116 Rp 32 ß hyra",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    881,
+    662,
+    1016
+   ],
+   "text": "Axl. Hyra Riks¬",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    968,
+    627,
+    1089
+   ],
+   "text": "dalr 116: 32.",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    1014,
+    654,
+    1161
+   ],
+   "text": "hwarföre Kyr¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    1106,
+    652,
+    1220
+   ],
+   "text": "Koherden Vale¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    1176,
+    636,
+    1277
+   ],
+   "text": "nius Debiteras.",
+   "conf": 0.955
+  }
+ ]
+}

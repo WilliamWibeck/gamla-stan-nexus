@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0225_t2.jpg",
+ "width": 884,
+ "height": 897,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    7,
+    659,
+    118
+   ],
+   "text": "Snörmak",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    83,
+    646,
+    211
+   ],
+   "text": "Christ: Bretzner",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    152,
+    644,
+    269
+   ],
+   "text": "Hust.",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    221,
+    645,
+    322
+   ],
+   "text": "son",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    327,
+    684,
+    478
+   ],
+   "text": "Hans Snickare",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    407,
+    605,
+    518
+   ],
+   "text": "änk. Sta",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    460,
+    692,
+    596
+   ],
+   "text": "Hedström",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    621,
+    653,
+    762
+   ],
+   "text": "Bn Cevisors",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    728,
+    654,
+    839
+   ],
+   "text": "Carl Lina Sara",
+   "conf": 0.716
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    796,
+    673,
+    895
+   ],
+   "text": "Calsander",
+   "conf": 0.929
+  }
+ ]
+}

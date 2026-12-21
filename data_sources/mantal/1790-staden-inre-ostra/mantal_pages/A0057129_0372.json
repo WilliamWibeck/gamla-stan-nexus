@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "n_lines": 24,
+ "model_heads": [
+  4,
+  10,
+  11,
+  18,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 9,
+   "answer": {
+    "head_title": "Notarien",
+    "head_name": "And: Grops Hus.",
+    "head_sex": null,
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "Mstr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "dubl",
+      "name": null,
+      "count": 22,
+      "ages": []
+     },
+     {
+      "role": "en kl",
+      "name": null,
+      "count": 9,
+      "ages": []
+     }
+    ],
+    "items": [
+     "22: dubl: fenstl",
+     "9: en kl: do"
+    ],
+    "rent": "166. 32. 166 2/3"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 17,
+   "answer": {
+    "head_title": "Gros Handl.",
+    "head_name": "Chr: Lutteman",
+    "head_sex": "m",
+    "head_age": 46,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       52
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "1. pinsp: uhr",
+     "håller Caffe"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 24,
+   "answer": {
+    "head_title": "Skjänkerne",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Elis: Wennerlind",
+      "count": 1,
+      "ages": [
+       59
+      ]
+     },
+     {
+      "role": "tjenstl",
+      "name": "Cath:",
+      "count": 1,
+      "ages": [
+       34,
+       6
+      ]
+     },
+     {
+      "role": "göf",
+      "name": "Laquaijen",
+      "count": 1,
+      "ages": [
+       1,
+       96
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Dahlman",
+      "count": 1,
+      "ages": [
+       1,
+       9,
+       56,
+       5
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Hust:",
+      "count": 1,
+      "ages": [
+       2,
+       54
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  10,
+  18
+ ]
+}

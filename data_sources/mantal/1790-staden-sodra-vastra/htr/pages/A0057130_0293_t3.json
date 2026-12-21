@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0293_t3.jpg",
+ "width": 917,
+ "height": 808,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    463,
+    0,
+    666,
+    57
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    12,
+    649,
+    119
+   ],
+   "text": "2: rum med sidan",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    88,
+    591,
+    143
+   ],
+   "text": "menbler",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    103,
+    661,
+    198
+   ],
+   "text": "1: do med äkta för¬",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    170,
+    649,
+    247
+   ],
+   "text": "gylla dången",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    220,
+    668,
+    305
+   ],
+   "text": "30: dubl: fenst.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    274,
+    594,
+    357
+   ],
+   "text": "10: ankla do",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    323,
+    601,
+    412
+   ],
+   "text": "3 mindre do",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    380,
+    635,
+    471
+   ],
+   "text": "anl: Hynna",
+   "conf": 0.655
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    440,
+    644,
+    543
+   ],
+   "text": "Affr 316: 5:4.",
+   "conf": 0.85
+  }
+ ]
+}

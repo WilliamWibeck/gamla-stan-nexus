@@ -1,0 +1,276 @@
+{
+ "image": "A0057130_0335_t2.jpg",
+ "width": 875,
+ "height": 1223,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    14,
+    620,
+    103
+   ],
+   "text": "3: Cont: betr",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    63,
+    659,
+    159
+   ],
+   "text": "J: L: Knaffs",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    134,
+    613,
+    213
+   ],
+   "text": "1. gd uhr.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    179,
+    656,
+    257
+   ],
+   "text": "A: F: Clason",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    234,
+    611,
+    313
+   ],
+   "text": "1: gt uhr",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    283,
+    660,
+    360
+   ],
+   "text": "O: A: Sylvan",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    331,
+    638,
+    419
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    374,
+    622,
+    500
+   ],
+   "text": "Hushål: A: Sta",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    690,
+    458,
+    751,
+    519
+   ],
+   "text": "37",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    448,
+    628,
+    532
+   ],
+   "text": "Soltendick",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    523,
+    628,
+    620
+   ],
+   "text": "2 pigors",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    551,
+    604,
+    689
+   ],
+   "text": "Kutskan Joh:",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    648,
+    662,
+    728
+   ],
+   "text": "Walström",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    701,
+    619,
+    771
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    711,
+    599,
+    844
+   ],
+   "text": "Laquagen P:",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    793,
+    661,
+    865
+   ],
+   "text": "Dalman",
+   "conf": 0.797
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    846,
+    631,
+    926
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    887,
+    655,
+    985
+   ],
+   "text": "35: dubl: fenst",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    959,
+    589,
+    1054
+   ],
+   "text": "22: mklen do",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    1012,
+    591,
+    1107
+   ],
+   "text": "10: mindre do",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    1073,
+    632,
+    1178
+   ],
+   "text": "årl: Hyrk: 100",
+   "conf": 0.741
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1132,
+    659,
+    1204
+   ],
+   "text": "men bet: sjelf — 120",
+   "conf": 0.934
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  10,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Transport",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Lars Dalberg",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Ma Cath:",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Evart: Charon",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "finner hår",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 27,
+   "answer": {
+    "head_title": "Målare",
+    "head_name": "Änkl",
+    "head_sex": null,
+    "head_age": 58,
+    "widow": true,
+    "people": [
+     {
+      "role": "magd",
+      "name": "Wacklin",
+      "count": 1,
+      "ages": [
+       57
+      ]
+     },
+     {
+      "role": "fastardstren",
+      "name": "Fr:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "losch",
+      "name": "Losch",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "losch",
+      "name": "An: Lotta",
+      "count": 1,
+      "ages": [
+       103
+      ]
+     },
+     {
+      "role": "peterson",
+      "name": "Peterson",
+      "count": 1,
+      "ages": [
+       13
+      ]
+     },
+     {
+      "role": "peterson",
+      "name": "Ripstimman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "fr: losch",
+      "name": "v 20.",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "priel",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "9. dublin fr lufter",
+     "16. ankln Do",
+     "4. sina Do",
+     "24 Stenhugg: drengen"
+    ],
+    "rent": "26"
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 32,
+   "answer": {
+    "head_title": "And: Holmberg",
+    "head_name": "And: Holmberg",
+    "head_sex": null,
+    "head_age": 40,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "W",
+      "count": 1,
+      "ages": [
+       3,
+       50
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "42"
+   }
+  }
+ ],
+ "heads": [
+  10,
+  28
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0271_t1.jpg",
+ "width": 944,
+ "height": 1296,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    359,
+    624,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    411,
+    630,
+    564
+   ],
+   "text": "HofPredikanten",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    503,
+    612,
+    614
+   ],
+   "text": "utan lön, Kyrko¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    572,
+    623,
+    693
+   ],
+   "text": "Herden samt Lull¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    140,
+    637,
+    618,
+    743
+   ],
+   "text": "mägtigen wid",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    711,
+    618,
+    816
+   ],
+   "text": "Riksens Ständers",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    769,
+    596,
+    871
+   ],
+   "text": "Contoir, 9:",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    849,
+    585,
+    941
+   ],
+   "text": "Walenius",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    897,
+    607,
+    990
+   ],
+   "text": "1: gulduse",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    954,
+    613,
+    1039
+   ],
+   "text": "Lund¬",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1013,
+    613,
+    1102
+   ],
+   "text": "1. gulduse",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    1069,
+    612,
+    1159
+   ],
+   "text": "Lön som Kyrko¬",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    1126,
+    611,
+    1219
+   ],
+   "text": "Garde, RDr 100",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    1195,
+    479,
+    1293
+   ],
+   "text": "Posk peng. och",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    1226,
+    638,
+    1294
+   ],
+   "text": "Collcoter — 103. 16",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    1253,
+    438,
+    1294
+   ],
+   "text": "Collcoter",
+   "conf": 0.828
+  }
+ ]
+}

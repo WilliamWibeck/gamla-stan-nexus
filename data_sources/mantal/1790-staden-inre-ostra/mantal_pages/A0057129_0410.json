@@ -1,0 +1,317 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  4,
+  7,
+  8,
+  11,
+  13,
+  14,
+  16,
+  18,
+  19,
+  20,
+  21,
+  23,
+  27,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Ibm",
+    "head_name": "1645 Kall ardrängen",
+    "head_sex": null,
+    "head_age": 48,
+    "widow": false,
+    "people": [
+     {
+      "role": "Ekman",
+      "name": "St",
+      "count": 1,
+      "ages": [
+       38
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 6,
+   "answer": {
+    "head_title": "Hofmästaren och SlottsCasseuren",
+    "head_name": "N: Gladheim",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1646",
+     "Page",
+     "Uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 10,
+   "answer": {
+    "head_title": "Ibm",
+    "head_name": "Hindr Brautenberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Kammar Pager",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 Do"
+    ],
+    "rent": "1687"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": "Landricken",
+    "head_name": "Östgjöta",
+    "head_sex": null,
+    "head_age": 21,
+    "widow": false,
+    "people": [
+     {
+      "role": "Infanterse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "Baron B: Lieven",
+    "head_name": "Baron B: Lieven",
+    "head_sex": null,
+    "head_age": 21,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 17,
+   "answer": {
+    "head_title": "Baron",
+    "head_name": "B. G: Sverin",
+    "head_sex": null,
+    "head_age": 18,
+    "widow": false,
+    "people": [
+     {
+      "role": "g: Ulr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": "Jändricken",
+    "head_name": "wid Nyland",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Inf",
+      "name": "C: M: Tigerstedt",
+      "count": 1,
+      "ages": [
+       3,
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "Rid och Stall Pager",
+    "head_name": "Carl W: Grönhagen",
+    "head_sex": "m",
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Reinh: v: Brunou",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Brunou",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 26,
+   "answer": {
+    "head_title": "Cornetten vid Dra¬",
+    "head_name": "C: Aminoff",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "Sr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 Sr Uhr."
+    ],
+    "rent": "1653"
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 29,
+   "answer": {
+    "head_title": "Lieutenanten",
+    "head_name": "Ibm Fr: Adlerberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Smålands Cavallerie",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Adlerberg",
+      "count": 2,
+      "ages": [
+       80,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "2 g: Uhr"
+    ],
+    "rent": "1652"
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 32,
+   "answer": {
+    "head_title": "Ibm",
+    "head_name": "1655 Cornetten wid Nylands",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Dragoner",
+      "name": "Berndt",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Uggla",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  7,
+  11,
+  13,
+  16,
+  18,
+  20,
+  23,
+  27,
+  30
+ ]
+}

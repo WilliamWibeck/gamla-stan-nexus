@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0162_t2.jpg",
+ "width": 1018,
+ "height": 1410,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    32,
+    646,
+    156
+   ],
+   "text": "Auscultanten i",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    118,
+    646,
+    213
+   ],
+   "text": "Krom: Coll: L: M:",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    184,
+    633,
+    285
+   ],
+   "text": "Bonnedahl",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    230,
+    621,
+    316
+   ],
+   "text": "1: Sr usa",
+   "conf": 0.765
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    303,
+    500,
+    389
+   ],
+   "text": "Cancellisten",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    331,
+    626,
+    474
+   ],
+   "text": "v: Fiscalen hans",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    415,
+    606,
+    493
+   ],
+   "text": "Ring",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    463,
+    467,
+    534
+   ],
+   "text": "i Kara Jevi",
+   "conf": 0.747
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    477,
+    637,
+    563
+   ],
+   "text": "frunt",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    549,
+    637,
+    633
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    659,
+    634,
+    797
+   ],
+   "text": "Skrädd: gesn",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    762,
+    617,
+    856
+   ],
+   "text": "Ol: Lundberg",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    822,
+    625,
+    915
+   ],
+   "text": "hintl",
+   "conf": 0.696
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    895,
+    624,
+    969
+   ],
+   "text": "for Wennberg N: 411.",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    945,
+    632,
+    1030
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1062,
+    617,
+    1202
+   ],
+   "text": "Myntsmeds",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1149,
+    623,
+    1260
+   ],
+   "text": "Änkan Magd:",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    1227,
+    582,
+    1309
+   ],
+   "text": "Sellberg",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    1275,
+    610,
+    1384
+   ],
+   "text": "dotr: Mo Lisa",
+   "conf": 0.917
+  }
+ ]
+}

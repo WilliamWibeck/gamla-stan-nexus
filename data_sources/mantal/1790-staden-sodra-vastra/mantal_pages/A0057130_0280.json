@@ -1,0 +1,108 @@
+{
+ "version": 2,
+ "n_lines": 23,
+ "model_heads": [
+  8,
+  14
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Vinskjänks",
+    "head_name": "Änkt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "Rdr 22:10:8",
+     "6: dubl: thenstl"
+    ],
+    "rent": "årl: Hyra"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 12,
+   "answer": {
+    "head_title": "LifRutsken",
+    "head_name": "Jon: Höök",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       7
+      ]
+     }
+    ],
+    "items": [
+     "vårt: Lychaor"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 23,
+   "answer": {
+    "head_title": "för detta Hyr",
+    "head_name": "Kutsten Joh: Pet:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Åberg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32,
+       2
+      ]
+     },
+     {
+      "role": "hust",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "30: dubl: fenst.",
+     "10: små do"
+    ],
+    "rent": "Rsr 425."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  14
+ ]
+}

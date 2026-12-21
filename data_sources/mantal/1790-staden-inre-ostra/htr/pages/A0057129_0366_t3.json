@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0366_t3.jpg",
+ "width": 926,
+ "height": 1304,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    31,
+    660,
+    146
+   ],
+   "text": "Peruque mark.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    100,
+    697,
+    197
+   ],
+   "text": "Sv: Pettersson",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    164,
+    646,
+    249
+   ],
+   "text": "1. silf: uhr",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    483,
+    207,
+    661,
+    244
+   ],
+   "text": "hustrun",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    227,
+    603,
+    292
+   ],
+   "text": "dörr¬",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    233,
+    661,
+    369
+   ],
+   "text": "Cgesäl: No Fredric",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    312,
+    657,
+    394
+   ],
+   "text": "Ljung¬",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    350,
+    656,
+    479
+   ],
+   "text": "2 Gosar Carl M:",
+   "conf": 0.834
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    411,
+    697,
+    494
+   ],
+   "text": "Lundblad",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    457,
+    696,
+    561
+   ],
+   "text": "In Wm Nordbeck",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    530,
+    664,
+    603
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  }
+ ]
+}

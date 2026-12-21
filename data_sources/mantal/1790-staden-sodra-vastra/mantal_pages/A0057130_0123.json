@@ -1,0 +1,201 @@
+{
+ "version": 2,
+ "n_lines": 44,
+ "model_heads": [
+  4,
+  19,
+  25,
+  35
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "betjent",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 18,
+   "answer": {
+    "head_title": "BruksPatron",
+    "head_name": "Pehr Falck",
+    "head_sex": "m",
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Bn Gröndahl",
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ekells Sunde.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduse",
+     "1: gd uhr",
+     "1: gd use",
+     "2 rum med sidan",
+     "Menberg."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 24,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "An Granberg",
+    "head_sex": "f",
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Löfgren",
+      "count": 6,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": "262 a 263"
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 34,
+   "answer": {
+    "head_title": "Stads Actuarii",
+    "head_name": "Ankefrun Zetterman",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Carolina",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. gd uhr",
+     "1: rum med sidan",
+     "Måler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 35,
+   "first": 35,
+   "last": 44,
+   "answer": {
+    "head_title": "Madre Br: Mo",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "sällskap",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "14: dubl: fenstl",
+     "4 enkl do"
+    ],
+    "rent": "Msdr 194: 21: 4."
+   }
+  }
+ ],
+ "heads": [
+  4,
+  19,
+  25,
+  35
+ ]
+}

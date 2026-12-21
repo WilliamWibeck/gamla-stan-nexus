@@ -1,0 +1,252 @@
+{
+ "image": "A0057129_0271_t2.jpg",
+ "width": 944,
+ "height": 1153,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    14,
+    471,
+    76
+   ],
+   "text": "Lön i Riks¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    31,
+    616,
+    145
+   ],
+   "text": "gäldsCont:s 500.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    97,
+    638,
+    212
+   ],
+   "text": "RDr 703: 16.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    167,
+    601,
+    281
+   ],
+   "text": "Adjunctug Bs",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    230,
+    577,
+    282
+   ],
+   "text": "Lange",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    265,
+    630,
+    387
+   ],
+   "text": "Jungfru Hedv: Lieus",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    328,
+    602,
+    402
+   ],
+   "text": "Solitander",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    372,
+    634,
+    444
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    404,
+    644,
+    532
+   ],
+   "text": "årlig fyra af 116",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    519,
+    630,
+    649
+   ],
+   "text": "Krannhandl:",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    609,
+    635,
+    740
+   ],
+   "text": "Peter Westryntins",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    667,
+    604,
+    757
+   ],
+   "text": "1: sistl uti",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    706,
+    639,
+    810
+   ],
+   "text": "Hust.",
+   "conf": 0.749
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    766,
+    636,
+    863
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    821,
+    629,
+    925
+   ],
+   "text": "3: Söners",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    889,
+    623,
+    1006
+   ],
+   "text": "Bodges en Gust:",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    958,
+    632,
+    1049
+   ],
+   "text": "Ad: Alén",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1007,
+    630,
+    1090
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    1064,
+    640,
+    1141
+   ],
+   "text": "Hindr: Backman",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    469,
+    1129,
+    634,
+    1141
+   ],
+   "text": "Stockholms",
+   "conf": 0.737
+  }
+ ]
+}

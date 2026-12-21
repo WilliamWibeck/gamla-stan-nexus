@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0342_t2.jpg",
+ "width": 885,
+ "height": 1244,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    118,
+    13,
+    645,
+    160
+   ],
+   "text": "9 Aprild Gravaren",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    90,
+    628,
+    175
+   ],
+   "text": "O: J: Ekman",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    159,
+    629,
+    252
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    213,
+    632,
+    305
+   ],
+   "text": "Hust.",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    266,
+    623,
+    348
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    321,
+    626,
+    423
+   ],
+   "text": "2 Sr 1 dr 2/3",
+   "conf": 0.806
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    389,
+    627,
+    525
+   ],
+   "text": "2: Gosar Carl",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    465,
+    604,
+    543
+   ],
+   "text": "Heggberg",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    521,
+    632,
+    620
+   ],
+   "text": "Joh: Wernberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    584,
+    639,
+    699
+   ],
+   "text": "2 pigor,",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    118,
+    708,
+    670,
+    864
+   ],
+   "text": "10 HofKnappmal",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    826,
+    664,
+    934
+   ],
+   "text": "Martin Holmberg",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    953,
+    663,
+    1081
+   ],
+   "text": "Kammar dreng.",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    1052,
+    638,
+    1144
+   ],
+   "text": "i Bergs Coll",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    1122,
+    659,
+    1242
+   ],
+   "text": "C: G: Widmark",
+   "conf": 0.945
+  }
+ ]
+}

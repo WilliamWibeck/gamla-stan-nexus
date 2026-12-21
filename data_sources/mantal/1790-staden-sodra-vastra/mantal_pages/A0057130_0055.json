@@ -1,0 +1,239 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  10,
+  20,
+  26,
+  31,
+  36
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 4,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Stadens",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "bodar",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "8 par stenan",
+     "wins."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 18,
+   "answer": {
+    "head_title": "Venskjänken",
+    "head_name": "C: Wn Megander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dottren",
+      "name": null,
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "gossen",
+      "name": "Carl Gust: Bosens",
+      "count": 1,
+      "ages": [
+       14
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Jansson",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       24,
+       8,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Intersson",
+    "head_name": "Ström qwarn Intersson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Sam",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Björling",
+      "count": 1,
+      "ages": [
+       4,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And: Lundholm",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Kjörsnären",
+    "head_name": "Lars Wahlberg",
+    "head_sex": "m",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lars Lindström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "And: Stenman",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 35,
+   "answer": {
+    "head_title": "L:",
+    "head_name": "Westerberg",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "Eklund",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       32,
+       34,
+       4
+      ]
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Bokhål.",
+      "name": "Carl",
+      "count": 94,
+      "ages": []
+     },
+     {
+      "role": "J:",
+      "name": "Frisk",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Do uhr",
+     "94 Bokhål.",
+     "J: Frisk"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 36,
+   "first": 36,
+   "last": 38,
+   "answer": {
+    "head_title": "Sn",
+    "head_name": "Soph: Montan",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  20,
+  26,
+  31,
+  36
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0271_t3.jpg",
+ "width": 900,
+ "height": 1094,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    2,
+    683,
+    96
+   ],
+   "text": "H: Gosar Fr. Dobruv",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    43,
+    683,
+    114
+   ],
+   "text": "Maj: Hedin",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    94,
+    652,
+    165
+   ],
+   "text": "F: Niclall uhr",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    133,
+    680,
+    235
+   ],
+   "text": "A. J. Luthman",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    186,
+    616,
+    254
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    215,
+    647,
+    309
+   ],
+   "text": "Rokerskan Eva St:",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    273,
+    630,
+    340
+   ],
+   "text": "Witting",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    295,
+    652,
+    411
+   ],
+   "text": "Kutsk: Ol: Wretling",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    373,
+    615,
+    441
+   ],
+   "text": "1: Sr åhr.",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    400,
+    630,
+    522
+   ],
+   "text": "Laquagen No",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    475,
+    591,
+    540
+   ],
+   "text": "Jonsson",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    511,
+    608,
+    599
+   ],
+   "text": "1. do uhr",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    571,
+    644,
+    660
+   ],
+   "text": "Tjugor",
+   "conf": 0.696
+  }
+ ]
+}

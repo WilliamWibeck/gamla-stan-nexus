@@ -1,0 +1,185 @@
+{
+ "version": 2,
+ "n_lines": 21,
+ "model_heads": [
+  3,
+  10,
+  19
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "J: Stromberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Math: Borgmarck",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Math: Borgmarck",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. Sr uhr",
+     "hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 18,
+   "answer": {
+    "head_title": "Jiqurants änkt",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Sabin",
+      "name": "Sabin",
+      "count": 1,
+      "ages": [
+       4,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "Spigor",
+      "name": "Spigor",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "Mr",
+      "name": "Mr",
+      "count": 1,
+      "ages": [
+       166
+      ]
+     },
+     {
+      "role": "Såm",
+      "name": "Såm",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Fundelius",
+      "name": "Fundelius",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Sn",
+      "name": "Sn",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": "uhr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Regeme",
+      "name": "Regeme",
+      "count": 1,
+      "ages": [
+       3,
+       4,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "Commiss",
+      "name": "Commiss",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "och",
+      "name": "och",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Rättegs",
+      "name": "Rättegs",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "skrifn",
+      "name": "skrifn",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Joh:",
+      "name": "Joh:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Schaar",
+      "name": "Schaar",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "Commiss",
+     "Regeme",
+     "och",
+     "Rättegs",
+     "skrifn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 21,
+   "answer": {
+    "head_title": "Figuranten",
+    "head_name": "Car Joh: Savenius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: Sr uhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  19
+ ]
+}

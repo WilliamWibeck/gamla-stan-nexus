@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  2,
+  8,
+  10,
+  19,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Hof Stalldreng",
+    "head_name": "Carl Fr. Nyman",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       3,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": "Chor Songaren",
+    "head_name": "Jan: Sundman",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 18,
+   "answer": {
+    "head_title": "Skrifwaren",
+    "head_name": "Bengt Liednér",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       25,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "utan engagoment",
+     "och Lön, och för detta",
+     "Konungens Persiö¬naire"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 26,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Hamarin",
+    "head_sex": null,
+    "head_age": 35,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Telander",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Eric Lörander",
+      "count": 1,
+      "ages": [
+       5,
+       14
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 31,
+   "answer": {
+    "head_title": "Ext: SlottsCancell",
+    "head_name": "1041",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "bet",
+      "name": "Sjöberg",
+      "count": 1,
+      "ages": [
+       20,
+       4,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "Klädståndet"
+    ],
+    "rent": "71e"
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 33,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  10,
+  19,
+  27,
+  33
+ ]
+}

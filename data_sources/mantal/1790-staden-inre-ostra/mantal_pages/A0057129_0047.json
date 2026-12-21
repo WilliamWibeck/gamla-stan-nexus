@@ -1,0 +1,171 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  10,
+  12,
+  17,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "handelsbetjän",
+      "name": "Stenberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "lärare",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Mejorian K.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Ludvig Em",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "Notzell",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: sist. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "HandelsBokhål.",
+    "head_name": "P: O: Hagström",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 28,
+   "answer": {
+    "head_title": "Byggmästar",
+    "head_name": "Dieder. Battrand",
+    "head_sex": null,
+    "head_age": 53,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Gust:",
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Anidri",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1 rum und sidan",
+     "Menbler.",
+     "20: mkl: fenstl:",
+     "årl: hyra R: 72:10:8."
+    ],
+    "rent": "72:10:8"
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 32,
+   "answer": {
+    "head_title": "Swärnadren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Åkare",
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Ma Stenman",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  12,
+  17,
+  29
+ ]
+}

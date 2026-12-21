@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0139_t2.jpg",
+ "width": 877,
+ "height": 1122,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    11,
+    628,
+    136
+   ],
+   "text": "Groshandln",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    81,
+    644,
+    191
+   ],
+   "text": "C: Kjellbeck",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    142,
+    626,
+    238
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    200,
+    629,
+    316
+   ],
+   "text": "välbne Alexander",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    269,
+    573,
+    356
+   ],
+   "text": "Seton",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    323,
+    610,
+    423
+   ],
+   "text": "lärer på Handeln",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    367,
+    627,
+    459
+   ],
+   "text": "1: siltl uhr",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    426,
+    631,
+    566
+   ],
+   "text": "Systren An: Elis:",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    483,
+    608,
+    568
+   ],
+   "text": "Rockes",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    548,
+    651,
+    646
+   ],
+   "text": "änka efter Kopparslag",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    624,
+    607,
+    716
+   ],
+   "text": "Do Br: H: Kellbeck",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    667,
+    597,
+    709
+   ],
+   "text": "Kellbeck",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    690,
+    582,
+    761
+   ],
+   "text": "Lov: Ulr.) — ogista",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    715,
+    630,
+    815
+   ],
+   "text": "Cont: bet: Pet:",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    783,
+    586,
+    880
+   ],
+   "text": "Chr. Sasse",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    830,
+    636,
+    917
+   ],
+   "text": "1. silf: uhr",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    882,
+    679,
+    1014
+   ],
+   "text": "dräng. Joh: Jernsten",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    969,
+    650,
+    1052
+   ],
+   "text": "2 pigor",
+   "conf": 0.973
+  }
+ ]
+}

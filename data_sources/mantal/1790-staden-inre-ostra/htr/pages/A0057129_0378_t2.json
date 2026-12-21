@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0378_t2.jpg",
+ "width": 840,
+ "height": 849,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    9,
+    597,
+    132
+   ],
+   "text": "2 piga",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    112,
+    84,
+    593,
+    207
+   ],
+   "text": "/: rummes sedan",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    159,
+    535,
+    235
+   ],
+   "text": "menbler.",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    122,
+    187,
+    676,
+    302
+   ],
+   "text": "Contl bet. A. Lundgean",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    315,
+    625,
+    446
+   ],
+   "text": "Kongl Maijts",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    412,
+    604,
+    570
+   ],
+   "text": "och Kronans",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    483,
+    513,
+    611
+   ],
+   "text": "Hus.",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    555,
+    525,
+    642
+   ],
+   "text": "N: 942. til 945",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    610,
+    610,
+    716
+   ],
+   "text": "Öfwer Directeur",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    672,
+    627,
+    791
+   ],
+   "text": "Axel Kellman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    730,
+    595,
+    834
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    800,
+    603,
+    842
+   ],
+   "text": "frun",
+   "conf": 0.841
+  }
+ ]
+}

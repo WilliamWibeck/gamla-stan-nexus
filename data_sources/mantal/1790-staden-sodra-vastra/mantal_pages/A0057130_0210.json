@@ -1,0 +1,162 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  10,
+  14,
+  18,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       44
+      ]
+     }
+    ],
+    "items": [
+     "gd uhr",
+     "gd eho"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "Glasmäst:",
+    "head_name": "Joh: Dahlin",
+    "head_sex": null,
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       38
+      ]
+     }
+    ],
+    "items": [
+     "Do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 17,
+   "answer": {
+    "head_title": "Cyrsnr",
+    "head_name": "Jan Er¬muhl",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": "Pet: Flostedt",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 22,
+   "answer": {
+    "head_title": "Graveuren",
+    "head_name": "Lars",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "dr",
+      "name": "Mr Gr",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Hedda",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 28,
+   "answer": {
+    "head_title": "Ext: Kammarskrif:",
+    "head_name": "Joh: Grans",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Städersk",
+      "name": "Mr Lan",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Marberg",
+      "count": 1,
+      "ages": [
+       25,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  10,
+  14,
+  18,
+  23
+ ]
+}

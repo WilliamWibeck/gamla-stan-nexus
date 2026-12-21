@@ -1,0 +1,792 @@
+{
+ "image": "R0002231_0274.jpg",
+ "width": 3000,
+ "height": 2416,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    652,
+    86,
+    989,
+    162
+   ],
+   "text": "Den 4. April",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    145,
+    1357,
+    239
+   ],
+   "text": "aktat tredskas att närmare",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    242,
+    1380,
+    340
+   ],
+   "text": "utreda och förklara, beskaffen¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    930,
+    309,
+    1033,
+    367
+   ],
+   "text": "sökt",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    322,
+    953,
+    431
+   ],
+   "text": "heten dermed, utan",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    984,
+    328,
+    1393,
+    420
+   ],
+   "text": "den samma",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    395,
+    1385,
+    512
+   ],
+   "text": "sätt dölja under sådant före¬",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    985,
+    476,
+    1095,
+    536
+   ],
+   "text": "wore",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    487,
+    956,
+    595
+   ],
+   "text": "bärande, som icke",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1132,
+    488,
+    1370,
+    568
+   ],
+   "text": "eller",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    572,
+    1354,
+    672
+   ],
+   "text": "kände blifwa troligt; så hem¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    661,
+    1284,
+    767
+   ],
+   "text": "stälte Actor om icke Herr",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    746,
+    1381,
+    844
+   ],
+   "text": "Cancellie Rådet, såsom redan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    815,
+    1367,
+    925
+   ],
+   "text": "genom egen bekännelse",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    894,
+    1397,
+    998
+   ],
+   "text": "til et swårt brott förvun¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    616,
+    959,
+    729,
+    1018
+   ],
+   "text": "borde",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    974,
+    1387,
+    1078
+   ],
+   "text": "nen, kunde med swaran",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1057,
+    1351,
+    1169
+   ],
+   "text": "fängelse tilhållas, at uti",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1138,
+    1377,
+    1254
+   ],
+   "text": "detta högst wigtiga och hela",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1219,
+    1382,
+    1328
+   ],
+   "text": "riket rörande mål afgif¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    1316,
+    1302,
+    1429
+   ],
+   "text": "wa en fullständig och",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1400,
+    1346,
+    1509
+   ],
+   "text": "samfärdig bekännelse.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    473,
+    1473,
+    1343,
+    1586
+   ],
+   "text": "Kong. Hofrätten lät",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1556,
+    1329,
+    1676
+   ],
+   "text": "Borgmästaren Fagerström",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1638,
+    1336,
+    1735
+   ],
+   "text": "och Herr Cancillie Rådet",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1721,
+    1389,
+    1836
+   ],
+   "text": "afträda, och resolverade, som",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1807,
+    1391,
+    1910
+   ],
+   "text": "för dem åter inkallade.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1898,
+    776,
+    2011
+   ],
+   "text": "munteligen",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    686,
+    1955,
+    1007,
+    2043
+   ],
+   "text": "Afsades:",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1131,
+    1969,
+    1255,
+    2034
+   ],
+   "text": "witt",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1990,
+    1000,
+    2118
+   ],
+   "text": "At Kongl. Hofrätte",
+   "conf": 0.774
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    2076,
+    1386,
+    2184
+   ],
+   "text": "godt lemna Herr Cancellet",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    838,
+    2133,
+    1034,
+    2178
+   ],
+   "text": "lemnas",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    923,
+    2142,
+    1411,
+    2221
+   ],
+   "text": "tid til i mom¬",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    2147,
+    900,
+    2221
+   ],
+   "text": "Rådet i Engeström",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2022,
+    95,
+    2424,
+    174
+   ],
+   "text": "Den 4. April",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    151,
+    2723,
+    259
+   ],
+   "text": "gon föremiddagen Klockan Tio, at",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1985,
+    220,
+    2081,
+    276
+   ],
+   "text": "sin",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    234,
+    1908,
+    324
+   ],
+   "text": "författa",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2123,
+    236,
+    2708,
+    341
+   ],
+   "text": "skrifteliga berät¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    301,
+    2728,
+    407
+   ],
+   "text": "telse under förmodan, at Herr",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    388,
+    2697,
+    456
+   ],
+   "text": "Cancellie-Rådet derutinnan",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    446,
+    2256,
+    554
+   ],
+   "text": "noga följer sitt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    522,
+    2734,
+    639
+   ],
+   "text": "den upriktighet, han sannin¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    600,
+    2692,
+    719
+   ],
+   "text": "gen skylldig är; Emedlertid",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    688,
+    2692,
+    792
+   ],
+   "text": "will. Kong. Hofrätten med",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    759,
+    2701,
+    855
+   ],
+   "text": "utlåtande öfwer Actors påstå¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    857,
+    2702,
+    947
+   ],
+   "text": "ende om hårdare fängelse",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    923,
+    2043,
+    1023
+   ],
+   "text": "låta anstå.",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    959,
+    2451,
+    1093
+   ],
+   "text": "Befalhafwande Officeraren",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1723,
+    1002,
+    2742,
+    1107
+   ],
+   "text": "Herr Öfwersten och Riddaren",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1072,
+    2712,
+    1166
+   ],
+   "text": "Enefäld inkallades och för¬",
+   "conf": 0.882
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    1162,
+    2740,
+    1276
+   ],
+   "text": "ständigades, at Herr Cancellie",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1230,
+    2742,
+    1338
+   ],
+   "text": "Rådet von Engeström nu skulle",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1320,
+    2712,
+    1439
+   ],
+   "text": "uti arresten återföras, samt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1403,
+    2716,
+    1515
+   ],
+   "text": "honom lämnas tilstånd, at",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1488,
+    2728,
+    1583
+   ],
+   "text": "til författande af dess skrif¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1567,
+    2739,
+    1678
+   ],
+   "text": "teliga berättelse, uti arresten",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1659,
+    2699,
+    1761
+   ],
+   "text": "få betjena sig af penna,",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1746,
+    2334,
+    1843
+   ],
+   "text": "bleck och papper.",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1864,
+    1805,
+    2772,
+    1928
+   ],
+   "text": "Hwarefter Borgmästa¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1893,
+    2685,
+    2020
+   ],
+   "text": "ren Fagerström förnyade sitt",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1972,
+    2748,
+    2086
+   ],
+   "text": "förrut giorde påstående, at,",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    2050,
+    2749,
+    2159
+   ],
+   "text": "i anseende til hwad wid den¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    2122,
+    2766,
+    2222
+   ],
+   "text": "ne undersökning blifwit be¬",
+   "conf": 0.996
+  }
+ ]
+}

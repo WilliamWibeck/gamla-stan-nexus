@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0126_t3.jpg",
+ "width": 901,
+ "height": 1361,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    83,
+    619,
+    165
+   ],
+   "text": "N: 300: til 302.",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    141,
+    658,
+    234
+   ],
+   "text": "Controlleuren och",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    203,
+    654,
+    304
+   ],
+   "text": "Boktryckaren",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    271,
+    656,
+    401
+   ],
+   "text": "Carl Gust: Cronland",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    331,
+    647,
+    408
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    379,
+    646,
+    480
+   ],
+   "text": "Hust:",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    434,
+    644,
+    511
+   ],
+   "text": "1 Sr 1 dr L",
+   "conf": 0.756
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    482,
+    658,
+    575
+   ],
+   "text": "2dr Sara H: Kumbling",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    545,
+    602,
+    618
+   ],
+   "text": "Mr Caisa",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    583,
+    638,
+    699
+   ],
+   "text": "7: dubl: fenstl",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    663,
+    656,
+    796
+   ],
+   "text": "Apten Samt",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    733,
+    657,
+    826
+   ],
+   "text": "Rumström",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    808,
+    644,
+    893
+   ],
+   "text": "pigan",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    834,
+    602,
+    974
+   ],
+   "text": "Enbor sin andel.",
+   "conf": 0.936
+  }
+ ]
+}

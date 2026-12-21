@@ -1,0 +1,588 @@
+{
+ "image": "R0002231_0072.jpg",
+ "width": 3000,
+ "height": 2418,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    630,
+    112,
+    1032,
+    176
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    179,
+    1359,
+    310
+   ],
+   "text": "dre, hwilka äfwen började",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    269,
+    1352,
+    413
+   ],
+   "text": "skingras och begifwa sig åt",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    378,
+    1374,
+    490
+   ],
+   "text": "dörren under ropande: at el¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    465,
+    1331,
+    566
+   ],
+   "text": "den wore lös. Örnberg, som",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    551,
+    1388,
+    646
+   ],
+   "text": "warit uti Domino klädd, hade",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    644,
+    1386,
+    766
+   ],
+   "text": "deruppå aftagit den, och, sedan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    723,
+    1384,
+    855
+   ],
+   "text": "han påklädt sig Surtonten, för¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    805,
+    1372,
+    964
+   ],
+   "text": "fogat sig ned på Theatren, der",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    911,
+    1379,
+    1054
+   ],
+   "text": "han sedermera för Herr Gene¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1012,
+    1375,
+    1144
+   ],
+   "text": "ralen Klingsporr, så wäl som för",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1105,
+    1388,
+    1246
+   ],
+   "text": "Herr Lagmannen Lilljensparre,",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    1200,
+    1367,
+    1343
+   ],
+   "text": "på tilfrågan, berättat hwad",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1308,
+    1369,
+    1439
+   ],
+   "text": "han i förrberörde måtto sedt.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    1415,
+    1369,
+    1521
+   ],
+   "text": "Efter det alla på masque¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1494,
+    1369,
+    1597
+   ],
+   "text": "raden warande personer seder¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1589,
+    1376,
+    1685
+   ],
+   "text": "mera blifwit demasquerade, ha¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    871,
+    1664,
+    1030,
+    1717
+   ],
+   "text": "träffat",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    916,
+    1670,
+    1417,
+    1784
+   ],
+   "text": "Törnberg i Måsque",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1674,
+    900,
+    1779
+   ],
+   "text": "de Ankarström, som",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1760,
+    1312,
+    1863
+   ],
+   "text": "rade Salen, men hwilken",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1841,
+    1374,
+    1962
+   ],
+   "text": "Örnberg då ej känt, eller wi¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1917,
+    1391,
+    2046
+   ],
+   "text": "ste sig förrut hafwa sedt, frå¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    2033,
+    1355,
+    2139
+   ],
+   "text": "gat honom, om han blifwit",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1972,
+    113,
+    2390,
+    171
+   ],
+   "text": "Den 18 Martii",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    180,
+    2704,
+    288
+   ],
+   "text": "warse hwem som skjutit Konun¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    266,
+    2687,
+    381
+   ],
+   "text": "gen, och då Örnberg dertil sva¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    346,
+    2740,
+    462
+   ],
+   "text": "rat ja, hade Ankarström yttrat",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    425,
+    1763,
+    497
+   ],
+   "text": "sagt",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1742,
+    436,
+    2725,
+    551
+   ],
+   "text": "det wore tyckligt, om man",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    536,
+    2722,
+    641
+   ],
+   "text": "kunde få rätt på den samma",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    631,
+    2675,
+    741
+   ],
+   "text": "då Örnberg derpå yttrat sig:",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    722,
+    2717,
+    828
+   ],
+   "text": "jag har ej den äran känna",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    802,
+    2717,
+    916
+   ],
+   "text": "min Herre, och Ankarström sva¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    896,
+    2653,
+    1007
+   ],
+   "text": "rat, at han wore Capitaine,",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    984,
+    2693,
+    1108
+   ],
+   "text": "hade Örnberg frågat: om han",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1085,
+    2689,
+    1202
+   ],
+   "text": "fingo bjuda honom et glas",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1180,
+    2735,
+    1299
+   ],
+   "text": "pounsch; hwarefter Ankarström",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2526,
+    1241,
+    2679,
+    1310
+   ],
+   "text": "Lange",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1269,
+    2681,
+    1403
+   ],
+   "text": "fölgt med honom til de Låge",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1369,
+    2680,
+    1481
+   ],
+   "text": "uti Caffi-Salen, der Örnberg",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1454,
+    2742,
+    1580
+   ],
+   "text": "begärt pounsch, men Ankarström",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1554,
+    2714,
+    1677
+   ],
+   "text": "hade då utlåtit sig: jag besin¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    1659,
+    2752,
+    1766
+   ],
+   "text": "nar mig, jag dricker ej ponnsch.",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    1747,
+    2725,
+    1865
+   ],
+   "text": "Örnbergs sedan han för sin del ta¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1848,
+    2713,
+    1967
+   ],
+   "text": "git sig någon förfriskning, ha¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1939,
+    2678,
+    2057
+   ],
+   "text": "de derpå tillika med Ankar¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    2043,
+    2712,
+    2136
+   ],
+   "text": "ström utgått i masquerade — Sa¬",
+   "conf": 0.954
+  }
+ ]
+}

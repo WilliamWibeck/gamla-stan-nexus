@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0203_t2.jpg",
+ "width": 908,
+ "height": 1093,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    21,
+    655,
+    151
+   ],
+   "text": "Windragn Änkan",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    115,
+    647,
+    235
+   ],
+   "text": "Lena Lundstedt",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    250,
+    668,
+    366
+   ],
+   "text": "Strumpwäf.n",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    337,
+    655,
+    472
+   ],
+   "text": "gesel: Pet: Nord¬",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    459,
+    408,
+    639,
+    496
+   ],
+   "text": "qvist",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    470,
+    646,
+    570
+   ],
+   "text": "hos Wallen N: 494.",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    627,
+    667,
+    750
+   ],
+   "text": "BruksPatron",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    719,
+    644,
+    824
+   ],
+   "text": "J: Wegelins",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    802,
+    541,
+    879
+   ],
+   "text": "tjus.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    859,
+    649,
+    955
+   ],
+   "text": "årl. hyra",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    913,
+    650,
+    1022
+   ],
+   "text": "Mstr 188: 42: 8.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    982,
+    668,
+    1091
+   ],
+   "text": "33. dubl: fenst.",
+   "conf": 0.86
+  }
+ ]
+}

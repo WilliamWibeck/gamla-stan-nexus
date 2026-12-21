@@ -1,0 +1,60 @@
+{
+ "image": "A0057130_0153_t3.jpg",
+ "width": 906,
+ "height": 1323,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    13,
+    669,
+    120
+   ],
+   "text": "Beridaren",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    87,
+    642,
+    206
+   ],
+   "text": "hos Hertig Carl",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    151,
+    624,
+    246
+   ],
+   "text": "J: W: Westée",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    214,
+    637,
+    310
+   ],
+   "text": "1. 9de uhr.",
+   "conf": 0.917
+  }
+ ]
+}

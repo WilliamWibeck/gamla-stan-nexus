@@ -1,0 +1,636 @@
+{
+ "image": "R0002232_0165.jpg",
+ "width": 3000,
+ "height": 2466,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    650,
+    236,
+    1046,
+    307
+   ],
+   "text": "Den 23 April.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    278,
+    1379,
+    395
+   ],
+   "text": "utsedd til en sådan critisk beställning. Och",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    359,
+    1378,
+    448
+   ],
+   "text": "kunde Öfwerste Lieutenanten icke påminna",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    435,
+    1397,
+    513
+   ],
+   "text": "sig at något annat samtal dem emellan",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    496,
+    1130,
+    582
+   ],
+   "text": "wid berörde tilfälle förefallit.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    558,
+    1390,
+    656
+   ],
+   "text": "Herr General Majoren Baron Pechlin",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    646,
+    1391,
+    732
+   ],
+   "text": "medgaf, på tilfrågan, at Öfwerste Lieute¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    712,
+    1387,
+    816
+   ],
+   "text": "nanten Lilljehorn Onsdagen den 14 sistledne",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    786,
+    1394,
+    890
+   ],
+   "text": "Martii på eftermiddagen gjort Herr Ba¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    869,
+    1397,
+    954
+   ],
+   "text": "ronen och General Majoren besök; hwarwid",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    940,
+    1409,
+    1047
+   ],
+   "text": "Öfwerste Lieutenanten blifwit bjuden, at Fre¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1028,
+    1403,
+    1131
+   ],
+   "text": "dagen derpå eller den 16 Martii hos Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1096,
+    1363,
+    1201
+   ],
+   "text": "Baron och General Majoren spisa middag;",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1180,
+    1411,
+    1270
+   ],
+   "text": "Och förmälte Öfwerste Lieutenanten Liljehorn",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1263,
+    1394,
+    1365
+   ],
+   "text": "at han wid detta tilställe för Herr Ba¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    1340,
+    1393,
+    1435
+   ],
+   "text": "ron och GeneralMajoren omtalt hwad Gref¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1417,
+    1380,
+    1512
+   ],
+   "text": "we Ribbing och Thure Stensson för det¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1497,
+    1388,
+    1589
+   ],
+   "text": "ta Baron Bjilke, angående det då tiläm¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1564,
+    1401,
+    1657
+   ],
+   "text": "nade Konunga mordet berättat, och hwar¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1647,
+    1403,
+    1742
+   ],
+   "text": "om Herr Baron och Generat Majoren sagt",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1722,
+    1375,
+    1816
+   ],
+   "text": "sig redan af Thure Stensson hafwa er¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    1791,
+    1399,
+    1890
+   ],
+   "text": "hållit Kunskap, med mera, som Öfwerste Lieu¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1871,
+    1382,
+    1965
+   ],
+   "text": "tenantens skrifteliga bekännelse innehål¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1951,
+    1389,
+    2044
+   ],
+   "text": "ler; Men Herr Baron och General Ma¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    2027,
+    1343,
+    2118
+   ],
+   "text": "joren bestred, nu som förut, at detta",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    2104,
+    1391,
+    2184
+   ],
+   "text": "blifwit för honom omtalt; och wille der¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1981,
+    241,
+    2367,
+    316
+   ],
+   "text": "Den 23 April.",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    294,
+    2667,
+    373
+   ],
+   "text": "emot erinra sig, at det warit wid detta",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    355,
+    2658,
+    447
+   ],
+   "text": "Öfwerste Lieutenantens besök, som Herr",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    419,
+    2657,
+    499
+   ],
+   "text": "Baron och General Majoren, efter hvad",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    494,
+    2673,
+    574
+   ],
+   "text": "ofwan förmäldt år, skal gifwit Öfwerste¬",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    563,
+    2682,
+    659
+   ],
+   "text": "Lieutenanten del af Lieutenanten Strussen¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    632,
+    2663,
+    729
+   ],
+   "text": "feldts berättelse, angående den blån¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    718,
+    2662,
+    808
+   ],
+   "text": "kande pistolen å förra masqueraden.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1771,
+    789,
+    2671,
+    884
+   ],
+   "text": "Öfwerste Lieutenanten Liljehorn til¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    875,
+    2677,
+    960
+   ],
+   "text": "spordes, huruwida han erkände hwad",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    941,
+    2641,
+    1043
+   ],
+   "text": "Herr General Majoren Baron Pechlin",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1019,
+    2679,
+    1114
+   ],
+   "text": "wid Förhöret hos ÖfwerStåthållare Em¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1106,
+    2661,
+    1196
+   ],
+   "text": "betet den 5. i denne månad berättat,",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1178,
+    2681,
+    1274
+   ],
+   "text": "nemligen at wid Herr Baron och Ge¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1254,
+    2678,
+    1348
+   ],
+   "text": "neral Majorens återkomst från Gefle",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1328,
+    2682,
+    1430
+   ],
+   "text": "Öfwerste Lieutenanten skal frågat Herr",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1401,
+    2686,
+    1501
+   ],
+   "text": "Baron och General Majoren, om derstå¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    1492,
+    2702,
+    1589
+   ],
+   "text": "des under Riksdagen warit buller samt,",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1554,
+    2700,
+    1658
+   ],
+   "text": "och at, då Herr Baron och GeneralMa¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1651,
+    1637,
+    2668,
+    1733
+   ],
+   "text": "joren derå swarat nej, Öfwerste",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1715,
+    2671,
+    1806
+   ],
+   "text": "Lieutenanten yttrat sig, at det aldrig",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1793,
+    2688,
+    1878
+   ],
+   "text": "kunnat hafwa bestånd. Öfwerste¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1848,
+    2694,
+    1953
+   ],
+   "text": "Lieutenanten förklarade sammanhanget",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    1941,
+    2687,
+    2036
+   ],
+   "text": "häraf wara sådant, at Herr Baron",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    2012,
+    2676,
+    2112
+   ],
+   "text": "och General Majoren yttrat sig wara",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    2102,
+    2684,
+    2167
+   ],
+   "text": "rändeligen nöjd med utgången af de å",
+   "conf": 0.957
+  }
+ ]
+}

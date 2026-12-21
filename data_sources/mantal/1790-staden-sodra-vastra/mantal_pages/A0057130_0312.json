@@ -1,0 +1,167 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  11,
+  21,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Mengel",
+      "count": 1,
+      "ages": [
+       68
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sergeanten",
+      "count": 1,
+      "ages": [
+       68
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Gust:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "Hust.",
+     "Billard"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 19,
+   "answer": {
+    "head_title": "Fru",
+    "head_name": "Bengtes",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Hof Stalldreng",
+      "name": "Joh: Tegenborg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 29,
+   "answer": {
+    "head_title": "Professoren",
+    "head_name": "L: Pasch",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "systren",
+      "name": "Ulr: Fr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Hedr. Lova",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Lars",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gd use",
+     "1 gs åhr",
+     "do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 31,
+   "answer": {
+    "head_title": "Westman",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  11,
+  21,
+  30
+ ]
+}

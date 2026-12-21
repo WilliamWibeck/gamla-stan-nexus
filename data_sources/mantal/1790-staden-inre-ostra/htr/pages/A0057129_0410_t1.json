@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0410_t1.jpg",
+ "width": 905,
+ "height": 1302,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    356,
+    664,
+    489
+   ],
+   "text": "Transport",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    42,
+    401,
+    616,
+    562
+   ],
+   "text": "Ibm 1645 Kall ardrängen",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    520,
+    709,
+    635
+   ],
+   "text": "Ekman St",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    29,
+    604,
+    686,
+    783
+   ],
+   "text": "Ibm 1646 Page Hofmästaren",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    723,
+    683,
+    846
+   ],
+   "text": "och SlottsCasseuren",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    815,
+    639,
+    945
+   ],
+   "text": "N: Gladheim 19. Uhr",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    28,
+    911,
+    623,
+    1074
+   ],
+   "text": "Ibm 1687 Dito och Kong. Hof¬",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    1019,
+    641,
+    1128
+   ],
+   "text": "Predikanten Hindr",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    1099,
+    620,
+    1209
+   ],
+   "text": "Brautenberg 1 Do",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    1159,
+    675,
+    1294
+   ],
+   "text": "Kammar Pager",
+   "conf": 0.966
+  }
+ ]
+}

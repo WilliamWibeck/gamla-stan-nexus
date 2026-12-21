@@ -1,0 +1,245 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  8,
+  11,
+  17,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "ton"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "Joh: Stockman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Er: Sammberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "289"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 10,
+   "answer": {
+    "head_title": "Do And: Dahlin",
+    "head_name": "And: Dahlin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "291."
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 15,
+   "answer": {
+    "head_title": "Skrädd: Gesäl",
+    "head_name": "Lars Mellgren",
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Opermarkstl",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 23,
+   "answer": {
+    "head_title": "Tunn Intaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Pet: Gillman",
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       93
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       33,
+       15
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       12
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": "Rp: 60."
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 34,
+   "answer": {
+    "head_title": "Gesälr",
+    "head_name": "Jon:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hallberg",
+      "count": 1,
+      "ages": [
+       2,
+       7,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "No Albeck",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Jan Ekblom",
+      "count": 1,
+      "ages": [
+       25,
+       3,
+       29,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "son",
+      "name": "D: Thun",
+      "count": 1,
+      "ages": [
+       25,
+       60,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1 da uhr",
+     "3. dela fr lufter",
+     "6. enkla",
+     "dhn Bokhåln",
+     "1 do åhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  11,
+  17,
+  24
+ ]
+}

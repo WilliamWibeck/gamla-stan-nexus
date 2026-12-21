@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0204_t1.jpg",
+ "width": 943,
+ "height": 1169,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    441,
+    370,
+    687,
+    458
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    429,
+    671,
+    554
+   ],
+   "text": "Rådman Andr",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    517,
+    619,
+    607
+   ],
+   "text": "Wallin.",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    575,
+    657,
+    669
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    632,
+    674,
+    739
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    704,
+    586,
+    829
+   ],
+   "text": "Gardiner",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    812,
+    659,
+    938
+   ],
+   "text": "Prot: Secret:n",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    913,
+    684,
+    1005
+   ],
+   "text": "vid Utv: Expedits",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    976,
+    678,
+    1077
+   ],
+   "text": "And.n Dahlman",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1035,
+    669,
+    1128
+   ],
+   "text": "1: guld uhr",
+   "conf": 0.962
+  }
+ ]
+}

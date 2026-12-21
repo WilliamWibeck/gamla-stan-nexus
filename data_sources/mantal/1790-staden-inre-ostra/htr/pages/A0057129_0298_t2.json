@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0298_t2.jpg",
+ "width": 903,
+ "height": 909,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1,
+    632,
+    98
+   ],
+   "text": "Gustl:",
+   "conf": 0.729
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    46,
+    575,
+    140
+   ],
+   "text": "1 dr",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    107,
+    630,
+    221
+   ],
+   "text": "Badgaren Jan:",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    179,
+    626,
+    281
+   ],
+   "text": "Pet: Sandlund",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    245,
+    631,
+    363
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    382,
+    641,
+    514
+   ],
+   "text": "Strömbecks Glas¬",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    470,
+    624,
+    593
+   ],
+   "text": "bruksBod.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    593,
+    555,
+    691
+   ],
+   "text": "N. 767 et 768.",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    680,
+    625,
+    806
+   ],
+   "text": "Coopv: Skepp:",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    766,
+    609,
+    866
+   ],
+   "text": "Ank: H: M:",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    846,
+    605,
+    907
+   ],
+   "text": "Södergren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    890,
+    604,
+    907
+   ],
+   "text": "Petront",
+   "conf": 0.301
+  }
+ ]
+}

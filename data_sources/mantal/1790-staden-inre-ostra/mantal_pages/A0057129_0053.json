@@ -1,0 +1,159 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  9,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Hof Punddoctorn",
+    "head_name": "Fr. Bonni",
+    "head_sex": null,
+    "head_age": 59,
+    "widow": false,
+    "people": [
+     {
+      "role": "gulduhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       33,
+       4,
+       16
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "Hust.",
+     "Silkes Under"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 18,
+   "answer": {
+    "head_title": "Idkaren",
+    "head_name": "Andr Torstenius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "slägtinge",
+      "name": "Br. SS",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Moberg",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [
+     "1: sistl: uhr",
+     "1: guldust:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Gjördelmak",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [],
+    "items": [
+     "33: dubl: fenstl",
+     "9: enk. do",
+     "årl. Hyra",
+     "Rdr 426: 32"
+    ],
+    "rent": "426: 32"
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 32,
+   "answer": {
+    "head_title": "Klensmeden",
+    "head_name": "Johan Pussar",
+    "head_sex": null,
+    "head_age": 64,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       67
+      ]
+     },
+     {
+      "role": "gosse",
+      "name": "Joh: Widman",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And: Carlbom",
+      "count": 1,
+      "ages": [
+       18,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  20,
+  26
+ ]
+}

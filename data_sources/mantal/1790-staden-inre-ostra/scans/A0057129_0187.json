@@ -1,0 +1,417 @@
+{
+ "image": "A0057129_0187.jpg",
+ "width": 5000,
+ "height": 3731,
+ "crop": [
+  512,
+  250,
+  1388,
+  3439
+ ],
+ "columns": {
+  "numbers": [
+   512,
+   712
+  ],
+  "name": [
+   712,
+   1133
+  ],
+  "ages": [
+   1133,
+   1388
+  ]
+ },
+ "lines": [
+  {
+   "text": "Transport",
+   "conf": 0.998,
+   "bbox": [
+    892,
+    587,
+    1139,
+    700
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 1
+  },
+  {
+   "text": "Jungfru Sara",
+   "conf": 0.995,
+   "bbox": [
+    647,
+    691,
+    1126,
+    828
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 2
+  },
+  {
+   "text": "Blom",
+   "conf": 0.946,
+   "bbox": [
+    794,
+    765,
+    1104,
+    847
+   ],
+   "numbers": null,
+   "age": "17",
+   "n": 3
+  },
+  {
+   "text": "föder sig med söm¬",
+   "conf": 0.933,
+   "bbox": [
+    664,
+    814,
+    1131,
+    930
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 4
+  },
+  {
+   "text": "Kyrkodreng",
+   "conf": 0.922,
+   "bbox": [
+    658,
+    946,
+    1153,
+    1104
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 5
+  },
+  {
+   "text": "Er: Ljungdahl",
+   "conf": 0.974,
+   "bbox": [
+    681,
+    1059,
+    1187,
+    1140
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 6
+  },
+  {
+   "text": "10: RDr lön vid Stootycken",
+   "conf": 0.876,
+   "bbox": [
+    662,
+    1110,
+    1208,
+    1224
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 7
+  },
+  {
+   "text": "friseras här.",
+   "conf": 0.974,
+   "bbox": [
+    706,
+    1186,
+    1063,
+    1279
+   ],
+   "numbers": null,
+   "age": "42",
+   "n": 8
+  },
+  {
+   "text": "Hust.",
+   "conf": 0.834,
+   "bbox": [
+    886,
+    1227,
+    1148,
+    1307
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 9
+  },
+  {
+   "text": "2 Sr 1 do",
+   "conf": 0.931,
+   "bbox": [
+    813,
+    1291,
+    1138,
+    1406
+   ],
+   "numbers": null,
+   "age": "5/5/2/4",
+   "n": 10
+  },
+  {
+   "text": "pigan",
+   "conf": 0.984,
+   "bbox": [
+    934,
+    1396,
+    1167,
+    1473
+   ],
+   "numbers": null,
+   "age": "21",
+   "n": 11
+  },
+  {
+   "text": "Guldsmeds Resol",
+   "conf": 0.934,
+   "bbox": [
+    673,
+    1483,
+    1163,
+    1627
+   ],
+   "numbers": null,
+   "age": "52",
+   "n": 12
+  },
+  {
+   "text": "Hans Slöger¬",
+   "conf": 0.952,
+   "bbox": [
+    689,
+    1563,
+    1128,
+    1692
+   ],
+   "numbers": null,
+   "age": "52",
+   "n": 13
+  },
+  {
+   "text": "sos Enroth N: 508.",
+   "conf": 0.974,
+   "bbox": [
+    670,
+    1648,
+    1120,
+    1746
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 14
+  },
+  {
+   "text": "Skeppsskrifn",
+   "conf": 0.906,
+   "bbox": [
+    682,
+    1798,
+    1156,
+    1961
+   ],
+   "numbers": null,
+   "age": "4",
+   "n": 15
+  },
+  {
+   "text": "758 spistl: Engel",
+   "conf": 0.884,
+   "bbox": [
+    625,
+    1899,
+    1155,
+    2035
+   ],
+   "numbers": null,
+   "age": "30/4",
+   "n": 16
+  },
+  {
+   "text": "Lindberg",
+   "conf": 0.995,
+   "bbox": [
+    775,
+    1975,
+    1156,
+    2074
+   ],
+   "numbers": null,
+   "age": "30/4",
+   "n": 17
+  },
+  {
+   "text": "1: Sn 1: dr",
+   "conf": 0.872,
+   "bbox": [
+    837,
+    2043,
+    1152,
+    2132
+   ],
+   "numbers": null,
+   "age": "5/1/2",
+   "n": 18
+  },
+  {
+   "text": "man ute med flotten",
+   "conf": 0.92,
+   "bbox": [
+    687,
+    2119,
+    1152,
+    2225
+   ],
+   "numbers": null,
+   "age": "5",
+   "n": 19
+  },
+  {
+   "text": "pigan",
+   "conf": 0.989,
+   "bbox": [
+    918,
+    2192,
+    1157,
+    2272
+   ],
+   "numbers": null,
+   "age": "19",
+   "n": 20
+  },
+  {
+   "text": "Fodermask:",
+   "conf": 0.825,
+   "bbox": [
+    709,
+    2330,
+    1152,
+    2447
+   ],
+   "numbers": "Anno 754",
+   "age": "2/4",
+   "n": 21
+  },
+  {
+   "text": "Backmans",
+   "conf": 0.925,
+   "bbox": [
+    964,
+    2405,
+    1155,
+    2457
+   ],
+   "numbers": "Mats 50",
+   "age": null,
+   "n": 22
+  },
+  {
+   "text": "wid Proban, Hustru",
+   "conf": 0.824,
+   "bbox": [
+    704,
+    2424,
+    1172,
+    2518
+   ],
+   "numbers": null,
+   "age": "4/4",
+   "n": 23
+  },
+  {
+   "text": "hust",
+   "conf": 0.631,
+   "bbox": [
+    1039,
+    2442,
+    1172,
+    2512
+   ],
+   "numbers": null,
+   "age": "4",
+   "n": 24
+  },
+  {
+   "text": "Ste Backman",
+   "conf": 0.906,
+   "bbox": [
+    712,
+    2485,
+    1170,
+    2589
+   ],
+   "numbers": null,
+   "age": "4",
+   "n": 25
+  },
+  {
+   "text": "man i fält.",
+   "conf": 0.977,
+   "bbox": [
+    728,
+    2546,
+    1112,
+    2652
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 26
+  },
+  {
+   "text": "Handtl: Hust.",
+   "conf": 0.912,
+   "bbox": [
+    713,
+    2712,
+    1189,
+    2848
+   ],
+   "numbers": "Alun — 4",
+   "age": null,
+   "n": 27
+  },
+  {
+   "text": "Ma Gr. Pelander",
+   "conf": 0.934,
+   "bbox": [
+    687,
+    2787,
+    1175,
+    2932
+   ],
+   "numbers": null,
+   "age": "25",
+   "n": 28
+  },
+  {
+   "text": "son",
+   "conf": 0.972,
+   "bbox": [
+    958,
+    2861,
+    1133,
+    2950
+   ],
+   "numbers": null,
+   "age": "20/5",
+   "n": 29
+  },
+  {
+   "text": "man i fält.",
+   "conf": 0.926,
+   "bbox": [
+    715,
+    2927,
+    1128,
+    3026
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 30
+  }
+ ]
+}

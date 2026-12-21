@@ -1,0 +1,214 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  4,
+  23,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Evart",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Python",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 22,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "Carl Törnqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       3,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       18,
+       1,
+       12
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "And: Lundblad",
+      "count": 1,
+      "ages": [
+       28,
+       1,
+       28
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Hosen, Hans Lundqvist",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [
+     "1: silf uhr",
+     "1. silfsuhr",
+     "1. silf. uhr",
+     "Uhr Fabriq.n"
+    ],
+    "rent": "5.4."
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl A: von Schmedan",
+    "head_sex": "m",
+    "head_age": 38,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 37,
+   "answer": {
+    "head_title": "Vinskjänken",
+    "head_name": "P. Jæderqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       9,
+       4
+      ]
+     },
+     {
+      "role": "utan rörelse",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "Tjörsnärs häst",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Lena Gusta Tunberg",
+      "name": "Lena Gusta Tunberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "förd Gisselkorss",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       4
+      ]
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  23,
+  26
+ ]
+}

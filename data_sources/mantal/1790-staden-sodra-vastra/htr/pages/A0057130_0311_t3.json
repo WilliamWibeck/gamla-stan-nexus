@@ -1,0 +1,48 @@
+{
+ "image": "A0057130_0311_t3.jpg",
+ "width": 889,
+ "height": 847,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    13,
+    613,
+    83
+   ],
+   "text": "dreng: Lars",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    58,
+    630,
+    150
+   ],
+   "text": "Westman",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    105,
+    647,
+    185
+   ],
+   "text": "pigan",
+   "conf": 0.993
+  }
+ ]
+}

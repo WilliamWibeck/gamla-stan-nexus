@@ -1,0 +1,146 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  15,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 13,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Hans Söderberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "No Lindström",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "gosse",
+      "name": "And Jac",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Ms Skoström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "amman",
+      "name": "Axt: Kammarskrifn",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "informator",
+      "name": "Joh: Hedberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "19d uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 28,
+   "answer": {
+    "head_title": "Peruque Mak.",
+    "head_name": "Jan Gottl: Halle",
+    "head_sex": null,
+    "head_age": 48,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Carl",
+      "count": 2,
+      "ages": [
+       4,
+       15
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Pet: Petersson",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "19. dubel: fenstl:",
+     "11: meta do",
+     "3 smärre do",
+     "2 Gosar"
+    ],
+    "rent": "rß. 145"
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 31,
+   "answer": {
+    "head_title": "Handlaren",
+    "head_name": "Pehr Norlin",
+    "head_sex": null,
+    "head_age": 7,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  15,
+  29
+ ]
+}

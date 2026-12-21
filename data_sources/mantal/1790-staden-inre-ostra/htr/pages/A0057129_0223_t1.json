@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0223_t1.jpg",
+ "width": 957,
+ "height": 998,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    376,
+    633,
+    458
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    422,
+    620,
+    562
+   ],
+   "text": "Sjötulls Besö¬",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    512,
+    633,
+    631
+   ],
+   "text": "karen A: Bjuhr",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    577,
+    642,
+    687
+   ],
+   "text": "hust.",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    646,
+    621,
+    754
+   ],
+   "text": "1: Sr 1 drs",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    751,
+    625,
+    836
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    801,
+    637,
+    911
+   ],
+   "text": "Brandw? Ank.",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    867,
+    650,
+    993
+   ],
+   "text": "Mr Lindgren",
+   "conf": 0.975
+  }
+ ]
+}

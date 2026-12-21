@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0047_t2.jpg",
+ "width": 658,
+ "height": 939,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    4,
+    610,
+    73
+   ],
+   "text": "son",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    41,
+    613,
+    130
+   ],
+   "text": "dreng. Math:",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    92,
+    614,
+    177
+   ],
+   "text": "Borgmarck",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    145,
+    618,
+    258
+   ],
+   "text": "Jiqurants änkt",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    202,
+    607,
+    307
+   ],
+   "text": "St: Sabin",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    249,
+    629,
+    399
+   ],
+   "text": "Spigor",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    19,
+    416,
+    636,
+    550
+   ],
+   "text": "Mr 166 Wågskrifwar",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    496,
+    631,
+    613
+   ],
+   "text": "Såm Fundelius",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    562,
+    609,
+    662
+   ],
+   "text": "1: Sn uhr.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    688,
+    651,
+    814
+   ],
+   "text": "Regeme 25 Commiss",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    765,
+    652,
+    907
+   ],
+   "text": "och Rättegs skrifn",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    836,
+    651,
+    936
+   ],
+   "text": "Joh: Schaar",
+   "conf": 0.93
+  }
+ ]
+}

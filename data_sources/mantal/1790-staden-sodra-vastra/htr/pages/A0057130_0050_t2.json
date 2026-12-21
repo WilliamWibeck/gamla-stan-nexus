@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0050_t2.jpg",
+ "width": 940,
+ "height": 1266,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    65,
+    659,
+    194
+   ],
+   "text": "Kammar Rådet",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    178,
+    665,
+    275
+   ],
+   "text": "Ol: Elias Lager¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    242,
+    661,
+    323
+   ],
+   "text": "hem¬",
+   "conf": 0.75
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    301,
+    661,
+    379
+   ],
+   "text": "1: 32 åhr.",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    351,
+    666,
+    424
+   ],
+   "text": "frun",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    405,
+    658,
+    488
+   ],
+   "text": "1 gd uhn.",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    451,
+    652,
+    548
+   ],
+   "text": "3 dr",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    527,
+    663,
+    680
+   ],
+   "text": "2 Jungfrun L: F:",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    622,
+    630,
+    700
+   ],
+   "text": "Berg",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    669,
+    672,
+    756
+   ],
+   "text": "La: Lindgren",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    737,
+    675,
+    857
+   ],
+   "text": "Laquaijen Math:",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    799,
+    675,
+    875
+   ],
+   "text": "Lindblad",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    857,
+    662,
+    956
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    925,
+    667,
+    1056
+   ],
+   "text": "3 pigor",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    1024,
+    659,
+    1113
+   ],
+   "text": "2 rum med sedan",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    1093,
+    596,
+    1170
+   ],
+   "text": "Meubler.",
+   "conf": 0.859
+  }
+ ]
+}

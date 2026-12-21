@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0123_t2.jpg",
+ "width": 908,
+ "height": 977,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    47,
+    671,
+    156
+   ],
+   "text": "BruksPatron",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    113,
+    675,
+    221
+   ],
+   "text": "och Gres Handl.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    175,
+    671,
+    254
+   ],
+   "text": "Fr: Wretman",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    225,
+    607,
+    299
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    266,
+    646,
+    343
+   ],
+   "text": "Frun",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    321,
+    642,
+    403
+   ],
+   "text": "1: gd use",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    470,
+    362,
+    650,
+    432
+   ],
+   "text": "son",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    401,
+    631,
+    511
+   ],
+   "text": "1500. Ekells Sunde.",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    478,
+    646,
+    579
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    544,
+    540,
+    623
+   ],
+   "text": "Menberg.",
+   "conf": 0.684
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    588,
+    642,
+    696
+   ],
+   "text": "Jungfru An¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    640,
+    628,
+    732
+   ],
+   "text": "Granberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    685,
+    652,
+    789
+   ],
+   "text": "dreng: 6: Löfgren",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    745,
+    650,
+    828
+   ],
+   "text": "1. do uhr.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    804,
+    655,
+    894
+   ],
+   "text": "Opigort",
+   "conf": 0.776
+  }
+ ]
+}

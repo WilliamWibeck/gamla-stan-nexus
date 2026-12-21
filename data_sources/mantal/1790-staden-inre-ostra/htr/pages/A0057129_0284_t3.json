@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0284_t3.jpg",
+ "width": 935,
+ "height": 1138,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    4,
+    680,
+    148
+   ],
+   "text": "Guldsmeds Apsad",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    94,
+    673,
+    194
+   ],
+   "text": "Marcus Jaquell",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    149,
+    655,
+    239
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    221,
+    669,
+    324
+   ],
+   "text": "hos Gothilander N: 736.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    277,
+    662,
+    389
+   ],
+   "text": "Hust.",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    359,
+    660,
+    453
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    411,
+    688,
+    557
+   ],
+   "text": "håller Krogs",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    496,
+    583,
+    591
+   ],
+   "text": "No 346.",
+   "conf": 0.998
+  }
+ ]
+}

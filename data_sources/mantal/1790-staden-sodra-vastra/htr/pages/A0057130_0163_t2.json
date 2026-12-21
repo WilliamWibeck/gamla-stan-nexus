@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0163_t2.jpg",
+ "width": 907,
+ "height": 938,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    11,
+    634,
+    116
+   ],
+   "text": "3 Apsål. Stens¬",
+   "conf": 0.698
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    27,
+    782,
+    126
+   ],
+   "text": "Hellberg v 65",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    101,
+    773,
+    189
+   ],
+   "text": "Pet: Wickström v 27",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    171,
+    780,
+    297
+   ],
+   "text": "Gust: Schlyter — 1 21",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    229,
+    651,
+    314
+   ],
+   "text": "1: So uhr.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    298,
+    624,
+    424
+   ],
+   "text": "3: Apra Sigge",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    349,
+    778,
+    448
+   ],
+   "text": "Hellgren i",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    417,
+    777,
+    507
+   ],
+   "text": "Carl Grundberg 26",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    479,
+    777,
+    590
+   ],
+   "text": "Magr Öberg — 20",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    549,
+    630,
+    651
+   ],
+   "text": "2 pgor",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    738,
+    646,
+    875
+   ],
+   "text": "Copisten i Kr:",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    828,
+    661,
+    928
+   ],
+   "text": "Coll: S: D: Lundmark",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    712,
+    840,
+    781,
+    928
+   ],
+   "text": "27",
+   "conf": 0.984
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0148_t2.jpg",
+ "width": 911,
+ "height": 1106,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    33,
+    648,
+    162
+   ],
+   "text": "Kammarskrifn",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    122,
+    642,
+    214
+   ],
+   "text": "i Kam: Coll:",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    223,
+    655,
+    320
+   ],
+   "text": "Allm: Brand För¬",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    301,
+    651,
+    401
+   ],
+   "text": "säkr: Direction",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    356,
+    647,
+    469
+   ],
+   "text": "Joh: Wexvik",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    416,
+    638,
+    517
+   ],
+   "text": "1 dr uhr",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    525,
+    649,
+    652
+   ],
+   "text": "Cancellisten i",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    614,
+    653,
+    732
+   ],
+   "text": "HofRätten",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    679,
+    655,
+    784
+   ],
+   "text": "Carl P: Mallm",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    741,
+    645,
+    848
+   ],
+   "text": "1 Sr uhr",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    843,
+    664,
+    999
+   ],
+   "text": "Jungfru An¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    939,
+    658,
+    1054
+   ],
+   "text": "Cath: Sjöblom",
+   "conf": 0.992
+  }
+ ]
+}

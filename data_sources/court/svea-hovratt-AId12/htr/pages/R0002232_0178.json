@@ -1,0 +1,900 @@
+{
+ "image": "R0002232_0178.jpg",
+ "width": 3000,
+ "height": 2398,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    484,
+    22,
+    939,
+    113
+   ],
+   "text": "Den 23. April",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    248,
+    113,
+    1249,
+    218
+   ],
+   "text": "Cancellie Rådet von Engeström hade re¬",
+   "conf": 1.0
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    250,
+    187,
+    1268,
+    281
+   ],
+   "text": "dan uti bekännelse ingått så wida, at",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    247,
+    259,
+    1257,
+    347
+   ],
+   "text": "Assessoren, särdeles som fara för Ri¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    248,
+    319,
+    1230,
+    410
+   ],
+   "text": "ket och den allmänna säkerheten",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    262,
+    395,
+    1259,
+    478
+   ],
+   "text": "ej widare wore at befrukta, anså¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    260,
+    463,
+    1277,
+    555
+   ],
+   "text": "go någon tilämpning af 37. SS 17. Cap:",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    260,
+    530,
+    1273,
+    636
+   ],
+   "text": "Rättegs Balken, angående försök med",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    260,
+    602,
+    1248,
+    696
+   ],
+   "text": "swårare fängelse til sanningens",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    262,
+    666,
+    1257,
+    776
+   ],
+   "text": "updagande i grofwa brottmål, icke",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    265,
+    742,
+    656,
+    834
+   ],
+   "text": "wara nödig.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    900,
+    773,
+    1006,
+    840
+   ],
+   "text": "utlåt",
+   "conf": 0.728
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    359,
+    799,
+    913,
+    901
+   ],
+   "text": "Assessoren Lindbom",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    927,
+    819,
+    1255,
+    912
+   ],
+   "text": "gittwande sig:",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    279,
+    868,
+    1220,
+    965
+   ],
+   "text": "Herr Cancellie Rådet von Engeström",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    280,
+    933,
+    1255,
+    1023
+   ],
+   "text": "har erkänt, at han redan Onsdagen",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    282,
+    1007,
+    1242,
+    1103
+   ],
+   "text": "för sidsta Masqueraden blifwit af Öf¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    280,
+    1070,
+    1248,
+    1173
+   ],
+   "text": "werste Lieutenanten Lilljehorn under¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    285,
+    1138,
+    1233,
+    1220
+   ],
+   "text": "rättad, at Konungens Höga Person",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    288,
+    1193,
+    1253,
+    1288
+   ],
+   "text": "warit i fara fredagen förrut, i fall",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    290,
+    1262,
+    1220,
+    1352
+   ],
+   "text": "då blifwit masquerade och at denna",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    295,
+    1326,
+    1248,
+    1416
+   ],
+   "text": "fara än ytterligare förestode. På",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    298,
+    1383,
+    1223,
+    1483
+   ],
+   "text": "föreställning at upgifwa hwad",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    301,
+    1445,
+    1217,
+    1534
+   ],
+   "text": "mening warit med fara för",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    302,
+    1501,
+    1218,
+    1584
+   ],
+   "text": "Konungens Höga Person, har",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    304,
+    1565,
+    1243,
+    1644
+   ],
+   "text": "Herr Cancellie Rådet förklarat,",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    302,
+    1617,
+    1312,
+    1707
+   ],
+   "text": "det han supponerat, at faran wore",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    300,
+    1680,
+    1246,
+    1774
+   ],
+   "text": "rit för Konungens dyra lif. O¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    305,
+    1738,
+    1250,
+    1824
+   ],
+   "text": "aktadt den kunskap Herr Cancellie",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    310,
+    1798,
+    1259,
+    1898
+   ],
+   "text": "Rådet von Engeström således ärhål¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    312,
+    1860,
+    1266,
+    1952
+   ],
+   "text": "lit och hwaraf han funnit, det",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    320,
+    1926,
+    1240,
+    2018
+   ],
+   "text": "stämplingar emot Konungens",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    320,
+    1997,
+    1253,
+    2075
+   ],
+   "text": "dyra lif förehades, här, i stäl¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    315,
+    2045,
+    1245,
+    2144
+   ],
+   "text": "let för åt, såsom en trogen och",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    316,
+    2108,
+    1225,
+    2223
+   ],
+   "text": "rättskaffens undersåte, gifwa",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1108,
+    2185,
+    1207,
+    2255
+   ],
+   "text": "så¬",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1965,
+    43,
+    2439,
+    133
+   ],
+   "text": "Den 23. April",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1722,
+    97,
+    2741,
+    209
+   ],
+   "text": "sådant Konungen eller Deß Embets¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1716,
+    163,
+    2727,
+    268
+   ],
+   "text": "män med behörig försigtighet tilkän¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1714,
+    237,
+    2740,
+    338
+   ],
+   "text": "na, Herr Cancellie Rådet icke allenast",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1718,
+    305,
+    2676,
+    392
+   ],
+   "text": "denna skyldighet aldeles åsidosatt",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1716,
+    369,
+    2736,
+    466
+   ],
+   "text": "utan ock inlåtit sig i samtal med Öf¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1810,
+    425,
+    2044,
+    475
+   ],
+   "text": "Lieutenanten",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1927,
+    450,
+    2720,
+    546
+   ],
+   "text": "Lillseborn och Herr General Ma¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1719,
+    459,
+    1918,
+    523
+   ],
+   "text": "werste",
+   "conf": 0.932
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1713,
+    500,
+    2719,
+    597
+   ],
+   "text": "joren Baron Pechlin om anstalter",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1725,
+    567,
+    2747,
+    686
+   ],
+   "text": "som, i fall Konungens dyra lif upoffra¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    621,
+    2723,
+    728
+   ],
+   "text": "des, skulle widtagas, så wäl at der¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1719,
+    720,
+    2723,
+    807
+   ],
+   "text": "om prevenera Cheferne, hwilka Herr",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1721,
+    760,
+    2661,
+    871
+   ],
+   "text": "Cancellie Rådet i sådant afseende",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1724,
+    825,
+    2693,
+    913
+   ],
+   "text": "pa en Promemoria upteknat, som ock",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1721,
+    888,
+    2709,
+    981
+   ],
+   "text": "huru Råds Embeten åter skulle til¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1721,
+    948,
+    2711,
+    1054
+   ],
+   "text": "sättas, hwarom äfwen någon com¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1720,
+    1020,
+    2694,
+    1137
+   ],
+   "text": "pliment blifwit gjord til Herr Ge¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    1087,
+    2701,
+    1192
+   ],
+   "text": "neral Majoren Baron Pechlin, såsom",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    1159,
+    2669,
+    1248
+   ],
+   "text": "en man hwilken derwid kunde",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1719,
+    1221,
+    2684,
+    1323
+   ],
+   "text": "komma i åtanka, samt hwad i",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1718,
+    1282,
+    2718,
+    1407
+   ],
+   "text": "anseende til Hennes Kongl: Maijst",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1716,
+    1350,
+    2686,
+    1466
+   ],
+   "text": "Drottningen och då warande Hans",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1729,
+    1418,
+    2650,
+    1514
+   ],
+   "text": "Kong. Höghet KronPrinsen, nu",
+   "conf": 0.944
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2191,
+    1477,
+    2397,
+    1545
+   ],
+   "text": "Konungen",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1713,
+    1490,
+    2701,
+    1580
+   ],
+   "text": "mera Hans Maystr skulle i akt ta¬",
+   "conf": 0.919
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2320,
+    1499,
+    2691,
+    1572
+   ],
+   "text": "skulle i akt ta¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1717,
+    1558,
+    2686,
+    1649
+   ],
+   "text": "gas; Men Herr Cancellie Rådets up¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1719,
+    1620,
+    2670,
+    1722
+   ],
+   "text": "gifter om deßa anstalter och af¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1720,
+    1684,
+    2675,
+    1780
+   ],
+   "text": "sigterne dermed äro så obestämde",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1720,
+    1753,
+    2661,
+    1842
+   ],
+   "text": "och oredige, at de icke kunna an¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1723,
+    1808,
+    2654,
+    1902
+   ],
+   "text": "tagas såsom fullständige och enli¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1718,
+    1874,
+    2661,
+    1990
+   ],
+   "text": "ge med rätta förloppet. Herr",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1715,
+    1933,
+    2690,
+    2052
+   ],
+   "text": "Cancellie Rådet von Engeström war",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1714,
+    1995,
+    2666,
+    2137
+   ],
+   "text": "wist icke den man, hwilken, i fall",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1725,
+    2064,
+    2637,
+    2179
+   ],
+   "text": "någon olycka timade komm¬",
+   "conf": 0.932
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1715,
+    2119,
+    2641,
+    2235
+   ],
+   "text": "gen, det tilkom, at taga an¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2463,
+    2210,
+    2655,
+    2282
+   ],
+   "text": "stalter",
+   "conf": 0.96
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0040_t2.jpg",
+ "width": 926,
+ "height": 1090,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    0,
+    650,
+    100
+   ],
+   "text": "3: Bodgeska G: N:",
+   "conf": 0.831
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    49,
+    605,
+    131
+   ],
+   "text": "Källberg",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    95,
+    638,
+    173
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    145,
+    655,
+    235
+   ],
+   "text": "B: G: Risbeck",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    207,
+    661,
+    308
+   ],
+   "text": "Ol: M: Sundsten",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    292,
+    650,
+    419
+   ],
+   "text": "2 pigor",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    500,
+    655,
+    626
+   ],
+   "text": "Skomakaren",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    600,
+    645,
+    699
+   ],
+   "text": "Ms Ljuren",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    656,
+    653,
+    755
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    717,
+    651,
+    826
+   ],
+   "text": "Hust:",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    472,
+    786,
+    653,
+    861
+   ],
+   "text": "son",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    833,
+    662,
+    967
+   ],
+   "text": "2 Gossar Er: Öberg",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    903,
+    652,
+    1008
+   ],
+   "text": "Fr. Nordmark",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    986,
+    635,
+    1061
+   ],
+   "text": "pigan¬",
+   "conf": 0.947
+  }
+ ]
+}

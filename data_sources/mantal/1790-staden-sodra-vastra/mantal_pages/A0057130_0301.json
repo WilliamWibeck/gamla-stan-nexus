@@ -1,0 +1,90 @@
+{
+ "version": 2,
+ "n_lines": 13,
+ "model_heads": [
+  6,
+  8,
+  9
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Fabriqueuren",
+    "head_name": "Björcks Stemep",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 7,
+   "answer": {
+    "head_title": "Fabriqueuren",
+    "head_name": "Mazzas Nypper",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 13,
+   "answer": {
+    "head_title": "Bod.",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Ste M.a",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "Trybom",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "HusHål Bn Mo",
+     "Erlandi"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  8
+ ]
+}

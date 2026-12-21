@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0365_t1.jpg",
+ "width": 910,
+ "height": 1172,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    369,
+    630,
+    453
+   ],
+   "text": "Transport",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    419,
+    611,
+    544
+   ],
+   "text": "Kussktjust. B:",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    522,
+    490,
+    625
+   ],
+   "text": "L: Gierss",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    581,
+    603,
+    681
+   ],
+   "text": "man skrift hos",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    633,
+    537,
+    727
+   ],
+   "text": "Wahrendorff.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    721,
+    611,
+    857
+   ],
+   "text": "Sjöms Änkan",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    811,
+    622,
+    924
+   ],
+   "text": "Gr: Lindqvist",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    918,
+    623,
+    1031
+   ],
+   "text": "Skrädd: Gesäl.",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    999,
+    547,
+    1092
+   ],
+   "text": "El: Gross¬",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    1058,
+    613,
+    1160
+   ],
+   "text": "hos Söderqvist N: 922.",
+   "conf": 0.952
+  }
+ ]
+}

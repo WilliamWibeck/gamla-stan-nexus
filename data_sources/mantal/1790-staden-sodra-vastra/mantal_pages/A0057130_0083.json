@@ -1,0 +1,138 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  2,
+  10,
+  20,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 9,
+   "answer": {
+    "head_title": "Språkmästaren",
+    "head_name": "Hans J: Gether Åman",
+    "head_sex": null,
+    "head_age": 87,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1. Sn uhr",
+     "på Locoske Brukat"
+    ],
+    "rent": "Attest N: 166."
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 19,
+   "answer": {
+    "head_title": "Kramhandl.",
+    "head_name": "Wendelius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "An: Lov: Claren",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Joh: Lov: Grundt",
+      "count": 1,
+      "ages": [
+       35
+      ]
+     }
+    ],
+    "items": [
+     "1. g. uhr.",
+     "i Compel: med Kock.",
+     "1: gd uhr.",
+     "2 Fester"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "Bodbetjänten",
+    "head_name": "Nils Melin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1. Do uhrt"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Kutsken",
+    "head_name": "Wennström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Magr",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: par wagns häste",
+     "1: rum med sedan",
+     "gardiner."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  10,
+  20,
+  23
+ ]
+}

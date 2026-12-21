@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0255_t1.jpg",
+ "width": 1069,
+ "height": 1031,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    371,
+    638,
+    466
+   ],
+   "text": "Transport",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    416,
+    621,
+    542
+   ],
+   "text": "BruksPatron",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    510,
+    658,
+    610
+   ],
+   "text": "Björckmans",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    564,
+    630,
+    643
+   ],
+   "text": "Fru",
+   "conf": 0.742
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    623,
+    586,
+    703
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    684,
+    602,
+    784
+   ],
+   "text": "har öfwer 1500:",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    742,
+    546,
+    827
+   ],
+   "text": "Skllb: Smidne",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    786,
+    607,
+    895
+   ],
+   "text": "skrifwen för Hs",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    847,
+    627,
+    943
+   ],
+   "text": "rörelsen i Comp.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    913,
+    621,
+    1015
+   ],
+   "text": "med Hasselgren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    484,
+    960,
+    605,
+    1026
+   ],
+   "text": "dr",
+   "conf": 0.969
+  }
+ ]
+}

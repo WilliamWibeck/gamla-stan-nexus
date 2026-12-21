@@ -42,6 +42,8 @@ function monthGroupLabel(key: string, yearStart: number): string {
   return key
 }
 
+const LEDGER_PAGE = 200
+
 export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onCollapse }: NexusEventLedgerProps) {
   const events = useMemo(
     () =>
@@ -55,9 +57,23 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
     [nodes],
   )
 
+  // A year can hold tens of thousands of notices: render them a page at a time.
+  // The limit resets whenever the list itself changes (new filter, year or month).
+  const [limitFor, setLimitFor] = useState({ events, limit: LEDGER_PAGE })
+  const limit = limitFor.events === events ? limitFor.limit : LEDGER_PAGE
+  const shown = useMemo(() => events.slice(0, limit), [events, limit])
+  const totalByGroup = useMemo(() => {
+    const counts = new Map<string, number>()
+    for (const event of events) {
+      const key = monthGroupKey(eventDateIso(event), event.yearStart)
+      counts.set(key, (counts.get(key) ?? 0) + 1)
+    }
+    return counts
+  }, [events])
+
   const groupedEvents = useMemo(() => {
     const groups = new Map<string, PocNode[]>()
-    for (const event of events) {
+    for (const event of shown) {
       const iso = eventDateIso(event)
       const key = monthGroupKey(iso, event.yearStart)
       const list = groups.get(key) ?? []
@@ -65,9 +81,9 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
       groups.set(key, list)
     }
     return [...groups.entries()]
-  }, [events])
+  }, [shown])
 
-  const useMonthGroups = groupedEvents.length > 1
+  const useMonthGroups = totalByGroup.size > 1
 
   const [expandedId, setExpandedId] = useState<string | null>(null)
   const [showOriginal, setShowOriginal] = useState(false)
@@ -156,10 +172,10 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
               <div className="flex items-center gap-1.5 text-stone-500">
                 <Languages className="size-3" />
                 <span className="font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider">
-                  {showOriginal ? 'Historical Record' : 'Modern Text'}
+                  {showOriginal || !description ? 'Historical Record' : 'Modern Text'}
                 </span>
               </div>
-              {originalSpelling && (
+              {originalSpelling && description && (
                 <button
                   type="button"
                   onClick={(e) => {
@@ -176,8 +192,30 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
             <p
               className={`font-[family-name:var(--font-nexus-serif)] text-[12px] leading-relaxed text-stone-300 ${showOriginal ? 'italic' : ''}`}
             >
-              {showOriginal ? originalSpelling : description || 'No description available.'}
+              {showOriginal || !description ? originalSpelling || 'No description available.' : description}
             </p>
+
+            {typeof innerMeta.scan_crop_url === 'string' && (
+              <a
+                href={typeof innerMeta.scan_page_url === 'string' ? innerMeta.scan_page_url : innerMeta.scan_crop_url}
+                target="_blank"
+                rel="noreferrer"
+                onClick={(e) => e.stopPropagation()}
+                className="mt-3 block"
+                title="Open the whole page (KB)"
+              >
+                <img
+                  src={innerMeta.scan_crop_url}
+                  alt="The notice as printed"
+                  loading="lazy"
+                  className="w-full rounded border border-stone-800/60 bg-stone-200/90"
+                />
+                <span className="mt-1 block font-[family-name:var(--font-nexus-mono)] text-[9px] text-stone-500">
+                  {typeof innerMeta.source_paper === 'string' ? innerMeta.source_paper : 'Scan'}
+                  {typeof innerMeta.page === 'number' ? `, page ${innerMeta.page}` : ''} · open whole page (KB)
+                </span>
+              </a>
+            )}
 
             {(typeof innerMeta.record_type === 'string' ||
               typeof innerMeta.crime === 'string' ||
@@ -281,7 +319,7 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
                 <div className="sticky top-0 z-10 border-b border-stone-800/40 bg-[#070608]/95 px-4 py-2 backdrop-blur-sm">
                   <h3 className="font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-[0.16em] text-stone-500">
                     {monthGroupLabel(key, group[0]?.yearStart ?? 0)}
-                    <span className="ml-2 text-stone-600">{group.length}</span>
+                    <span className="ml-2 text-stone-600">{totalByGroup.get(key) ?? group.length}</span>
                   </h3>
                 </div>
                 <ul className="divide-y divide-stone-800/20">{group.map(renderEvent)}</ul>
@@ -289,7 +327,21 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
             ))}
           </div>
         ) : (
-          <ul className="divide-y divide-stone-800/30">{events.map(renderEvent)}</ul>
+          <ul className="divide-y divide-stone-800/30">{shown.map(renderEvent)}</ul>
+        )}
+        {events.length > shown.length && (
+          <div className="flex flex-col items-center gap-1.5 px-4 py-4">
+            <button
+              type="button"
+              onClick={() => setLimitFor({ events, limit: limit + LEDGER_PAGE })}
+              className="rounded border border-stone-700 bg-stone-900 px-3 py-1 font-[family-name:var(--font-nexus-mono)] text-[10px] text-stone-300 hover:bg-stone-800 hover:text-stone-100"
+            >
+              Show {Math.min(LEDGER_PAGE, events.length - shown.length).toLocaleString('sv-SE')} more
+            </button>
+            <span className="font-[family-name:var(--font-nexus-mono)] text-[9px] text-stone-600">
+              {shown.length.toLocaleString('sv-SE')} of {events.length.toLocaleString('sv-SE')} shown · pick a month to narrow the list
+            </span>
+          </div>
         )}
       </div>
     </div>

@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0023_t2.jpg",
+ "width": 897,
+ "height": 1016,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    5,
+    694,
+    104
+   ],
+   "text": "3: dreng: Er. Frisk",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    62,
+    698,
+    176
+   ],
+   "text": "Abr: Hiertström",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    137,
+    642,
+    222
+   ],
+   "text": "1. Sr uhr.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    192,
+    659,
+    309
+   ],
+   "text": "Hans Sjöberg",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    460,
+    257,
+    677,
+    412
+   ],
+   "text": "2 pigor",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    449,
+    696,
+    572
+   ],
+   "text": "Curator ad Liten",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    535,
+    682,
+    657
+   ],
+   "text": "och Not. Publr",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    595,
+    674,
+    704
+   ],
+   "text": "C: A: Björling",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    671,
+    658,
+    770
+   ],
+   "text": "1. guldehr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    460,
+    714,
+    647,
+    794
+   ],
+   "text": "son",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    774,
+    684,
+    873
+   ],
+   "text": "2 pigor",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    837,
+    681,
+    965
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    921,
+    625,
+    1008
+   ],
+   "text": "Meubler.",
+   "conf": 0.761
+  }
+ ]
+}

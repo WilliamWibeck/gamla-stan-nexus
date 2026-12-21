@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0364_t2.jpg",
+ "width": 888,
+ "height": 1004,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    1,
+    640,
+    108
+   ],
+   "text": "2 pigor",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    157,
+    637,
+    294
+   ],
+   "text": "19 Lamandreng:",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    242,
+    635,
+    359
+   ],
+   "text": "Hans Åberg Larsson",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    303,
+    616,
+    413
+   ],
+   "text": "Hust.",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    370,
+    593,
+    457
+   ],
+   "text": "son",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    414,
+    592,
+    496
+   ],
+   "text": "do",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    481,
+    660,
+    573
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    103,
+    591,
+    645,
+    719
+   ],
+   "text": "80 Vacktmäst.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    680,
+    627,
+    794
+   ],
+   "text": "Ol: Kellberg",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    738,
+    627,
+    821
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    795,
+    624,
+    894
+   ],
+   "text": "tjustl",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    843,
+    611,
+    924
+   ],
+   "text": "1 dr",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    914,
+    636,
+    974
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  }
+ ]
+}

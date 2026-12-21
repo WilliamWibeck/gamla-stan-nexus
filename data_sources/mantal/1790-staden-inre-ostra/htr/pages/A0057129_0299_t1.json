@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0299_t1.jpg",
+ "width": 948,
+ "height": 1355,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    345,
+    627,
+    457
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    434,
+    617,
+    567
+   ],
+   "text": "Ingenieuren Carl",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    510,
+    538,
+    623
+   ],
+   "text": "Enagrius",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    659,
+    623,
+    786
+   ],
+   "text": "Afsked. Wåg In¬",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    730,
+    564,
+    873
+   ],
+   "text": "spectn Er: D:",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    811,
+    615,
+    921
+   ],
+   "text": "Bohman",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    863,
+    611,
+    985
+   ],
+   "text": "Hüß.",
+   "conf": 0.721
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    934,
+    576,
+    1024
+   ],
+   "text": "son",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    994,
+    611,
+    1088
+   ],
+   "text": "pigan",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    1091,
+    626,
+    1260
+   ],
+   "text": "vågskrifn A: G:",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    1207,
+    544,
+    1339
+   ],
+   "text": "Gåse",
+   "conf": 0.939
+  }
+ ]
+}

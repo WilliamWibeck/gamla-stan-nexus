@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0207_t2.jpg",
+ "width": 907,
+ "height": 928,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    18,
+    668,
+    133
+   ],
+   "text": "Wagnmäst:",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    99,
+    656,
+    197
+   ],
+   "text": "och Sadel Knekten",
+   "conf": 0.814
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    167,
+    666,
+    276
+   ],
+   "text": "hos Hertig Carl",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    224,
+    684,
+    320
+   ],
+   "text": "Eric Molin",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    280,
+    660,
+    370
+   ],
+   "text": "ljust.",
+   "conf": 0.758
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    359,
+    656,
+    493
+   ],
+   "text": "2Sr 8de 5",
+   "conf": 0.777
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    498,
+    664,
+    628
+   ],
+   "text": "2 Skrädd: gesäl",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    601,
+    666,
+    731
+   ],
+   "text": "Herm i Myrstedt",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    663,
+    666,
+    789
+   ],
+   "text": "Hust.",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    456,
+    741,
+    614,
+    819
+   ],
+   "text": "son",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    778,
+    646,
+    885
+   ],
+   "text": "sos Söderberg N: 402.",
+   "conf": 0.954
+  }
+ ]
+}

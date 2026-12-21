@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0327_t2.jpg",
+ "width": 930,
+ "height": 945,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    6,
+    662,
+    104
+   ],
+   "text": "håller Krog",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    37,
+    597,
+    127
+   ],
+   "text": "No 675.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    105,
+    662,
+    219
+   ],
+   "text": "2 pigor",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    187,
+    390,
+    270
+   ],
+   "text": "N: 825.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    238,
+    670,
+    364
+   ],
+   "text": "Extra Härbarn",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    326,
+    683,
+    435
+   ],
+   "text": "Math: Lindgren",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    385,
+    660,
+    500
+   ],
+   "text": "Hust.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    445,
+    639,
+    539
+   ],
+   "text": "son",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    506,
+    668,
+    575
+   ],
+   "text": "pigan",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    558,
+    678,
+    672
+   ],
+   "text": "håller Krog",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    613,
+    569,
+    694
+   ],
+   "text": "No 328.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    789,
+    698,
+    916
+   ],
+   "text": "Qvart: Diana",
+   "conf": 0.981
+  }
+ ]
+}

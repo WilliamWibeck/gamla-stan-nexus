@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0115_t1.jpg",
+ "width": 911,
+ "height": 1083,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    360,
+    666,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    379,
+    666,
+    535
+   ],
+   "text": "KramHandl",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    508,
+    679,
+    597
+   ],
+   "text": "Alex: Sundin i",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    557,
+    647,
+    648
+   ],
+   "text": "1 do uhr",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    621,
+    648,
+    729
+   ],
+   "text": "Badgasen Lars¬",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    697,
+    681,
+    782
+   ],
+   "text": "aman",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    741,
+    667,
+    861
+   ],
+   "text": "Städerskan Stads",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    811,
+    643,
+    940
+   ],
+   "text": "tjen: ank: Sta",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    889,
+    659,
+    1008
+   ],
+   "text": "Holmqvist",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    455,
+    945,
+    630,
+    1023
+   ],
+   "text": "1 do",
+   "conf": 0.897
+  }
+ ]
+}

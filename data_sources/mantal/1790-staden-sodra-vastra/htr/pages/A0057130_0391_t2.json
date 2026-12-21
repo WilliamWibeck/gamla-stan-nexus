@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0391_t2.jpg",
+ "width": 852,
+ "height": 859,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    0,
+    551,
+    73
+   ],
+   "text": "1: mindre d",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    23,
+    632,
+    150
+   ],
+   "text": "Jungfru Lotta",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    87,
+    642,
+    187
+   ],
+   "text": "Petron: Bergström",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    162,
+    624,
+    258
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    300,
+    612,
+    413
+   ],
+   "text": "Contoirsskrift",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    385,
+    611,
+    496
+   ],
+   "text": "i Banquen Magr",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    437,
+    645,
+    547
+   ],
+   "text": "Degelund",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    497,
+    605,
+    598
+   ],
+   "text": "1: Sr uti",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    597,
+    638,
+    738
+   ],
+   "text": "HandelsBokhål",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    679,
+    593,
+    796
+   ],
+   "text": "And: Degenäer",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    740,
+    606,
+    828
+   ],
+   "text": "1: Sr uti.",
+   "conf": 0.816
+  }
+ ]
+}

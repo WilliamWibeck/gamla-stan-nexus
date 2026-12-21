@@ -1,0 +1,252 @@
+{
+ "image": "A0057130_0176_t2.jpg",
+ "width": 915,
+ "height": 1249,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    4,
+    536,
+    82
+   ],
+   "text": "No 904",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    53,
+    807,
+    198
+   ],
+   "text": "9 Rslr Lagman och Adv.",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    140,
+    792,
+    241
+   ],
+   "text": "Th: Krook — 55",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    196,
+    883,
+    296
+   ],
+   "text": "1: gd uhr v 189",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    202,
+    602,
+    291
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    247,
+    804,
+    326
+   ],
+   "text": "kom",
+   "conf": 0.526
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    305,
+    630,
+    397
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    363,
+    656,
+    450
+   ],
+   "text": "Faster dottren",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    422,
+    658,
+    523
+   ],
+   "text": "dräng: Jöran",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    501,
+    660,
+    610
+   ],
+   "text": "Österman",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    556,
+    633,
+    636
+   ],
+   "text": "1: do uhr",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    715,
+    591,
+    799,
+    690
+   ],
+   "text": "30.",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    617,
+    659,
+    706
+   ],
+   "text": "pigan",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    661,
+    658,
+    776
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    744,
+    598,
+    817
+   ],
+   "text": "Meubler.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    774,
+    664,
+    890
+   ],
+   "text": "1. Eqvipage Häst.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    855,
+    631,
+    961
+   ],
+   "text": "1: tjenst häst.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    128,
+    1006,
+    663,
+    1156
+   ],
+   "text": "Besökaren",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    1083,
+    648,
+    1172
+   ],
+   "text": "Carlén",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    1146,
+    630,
+    1238
+   ],
+   "text": "1: do uhr.",
+   "conf": 0.899
+  }
+ ]
+}

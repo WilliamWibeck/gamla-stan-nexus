@@ -1,0 +1,204 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  10,
+  20,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Transport"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "Sillpack.",
+    "head_name": "Joh:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Rsdr: 116: 32.",
+     "8: dubl: fenstl",
+     "3 mkl do"
+    ],
+    "rent": "116: 32."
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 19,
+   "answer": {
+    "head_title": "Hof",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Ericksdotter",
+      "count": 1,
+      "ages": [
+       35,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Nils Rosengren",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hust",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [
+     "1 silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 25,
+   "answer": {
+    "head_title": "Joh: Jac: Wolff",
+    "head_name": "Joh: Jac: Wolff",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: sist. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 38,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "J: J: Wulf",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ulfl",
+      "count": 1,
+      "ages": [
+       40
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       45
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: Ulfl uhr",
+     "24 dubl fenstl",
+     "1: enkel do"
+    ],
+    "rent": "R: 116: 32"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  20,
+  28
+ ]
+}

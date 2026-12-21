@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0434_t2.jpg",
+ "width": 1023,
+ "height": 1469,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    31,
+    1008,
+    162
+   ],
+   "text": "Brutckning på Stadens",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    127,
+    891,
+    283
+   ],
+   "text": "Södermalm",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    235,
+    1020,
+    377
+   ],
+   "text": "Räknadt ifrån d. 1 sta Octo",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    323,
+    1001,
+    473
+   ],
+   "text": "till samma tid 1790.",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    421,
+    992,
+    522
+   ],
+   "text": "Söder stad",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    584,
+    419,
+    1021,
+    530
+   ],
+   "text": "Söderstads",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    501,
+    1021,
+    642
+   ],
+   "text": "Winskänken Brobe",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    616,
+    1021,
+    774
+   ],
+   "text": "Kryddkrämaren Lauri",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    745,
+    1021,
+    915
+   ],
+   "text": "Walitmästaren Berg",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    859,
+    1019,
+    1035
+   ],
+   "text": "Franstia Abben Öster",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    1000,
+    1021,
+    1191
+   ],
+   "text": "Grosshandlaren Hågar",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    1176,
+    1021,
+    1371
+   ],
+   "text": "Kåltarmästaren Hiint",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    1342,
+    1008,
+    1455
+   ],
+   "text": "Spanmålshandlaren",
+   "conf": 0.971
+  }
+ ]
+}

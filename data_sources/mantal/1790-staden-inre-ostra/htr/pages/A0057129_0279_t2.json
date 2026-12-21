@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0279_t2.jpg",
+ "width": 868,
+ "height": 1196,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    44,
+    634,
+    163
+   ],
+   "text": "Band Fabriquens",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    130,
+    629,
+    255
+   ],
+   "text": "And: Gust: Genrzell",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    186,
+    629,
+    280
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    247,
+    628,
+    341
+   ],
+   "text": "Hust.",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    299,
+    628,
+    386
+   ],
+   "text": "1: gultuhr",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    361,
+    634,
+    490
+   ],
+   "text": "2: Jungfrun Öberg",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    425,
+    639,
+    553
+   ],
+   "text": "S: B: Glanstedt",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    499,
+    637,
+    594
+   ],
+   "text": "pigan",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    537,
+    418,
+    686
+   ],
+   "text": "Boden.",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    539,
+    657,
+    685
+   ],
+   "text": "Boden",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    671,
+    656,
+    796
+   ],
+   "text": "Ext: Sillpackaren",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    753,
+    655,
+    856
+   ],
+   "text": "Lars Lundin",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    822,
+    645,
+    909
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    872,
+    637,
+    967
+   ],
+   "text": "Hustru",
+   "conf": 0.663
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    916,
+    641,
+    1018
+   ],
+   "text": "Swärmodren",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    984,
+    649,
+    1089
+   ],
+   "text": "Råck träste merk",
+   "conf": 0.589
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1050,
+    588,
+    1149
+   ],
+   "text": "Jerle.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    1110,
+    625,
+    1190
+   ],
+   "text": "2 pigor",
+   "conf": 0.93
+  }
+ ]
+}

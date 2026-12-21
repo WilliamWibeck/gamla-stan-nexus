@@ -1,0 +1,60 @@
+{
+ "image": "R0002232_0414.jpg",
+ "width": 3000,
+ "height": 2324,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1631,
+    100,
+    2741,
+    294
+   ],
+   "text": "ang. Konungamordet",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1546,
+    243,
+    2773,
+    480
+   ],
+   "text": "Kongl HofRättens Protokoll",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1515,
+    372,
+    2882,
+    613
+   ],
+   "text": "fr. och med 10 Maj till och med d. 14 Juni",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1895,
+    547,
+    2267,
+    742
+   ],
+   "text": "1792",
+   "conf": 0.988
+  }
+ ]
+}

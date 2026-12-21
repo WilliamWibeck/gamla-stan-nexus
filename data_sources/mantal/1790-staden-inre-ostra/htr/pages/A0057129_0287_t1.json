@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0287_t1.jpg",
+ "width": 825,
+ "height": 1023,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    364,
+    581,
+    455
+   ],
+   "text": "Transport",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    108,
+    401,
+    564,
+    536
+   ],
+   "text": "Rådman Abr:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    496,
+    563,
+    582
+   ],
+   "text": "Dalgren",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    559,
+    559,
+    651
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    107,
+    599,
+    553,
+    722
+   ],
+   "text": "Styrmn Ank.",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    110,
+    675,
+    570,
+    779
+   ],
+   "text": "M: C: Plath",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    740,
+    576,
+    830
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    106,
+    789,
+    570,
+    900
+   ],
+   "text": "dreng. Son And:",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    864,
+    522,
+    982
+   ],
+   "text": "Sjöberg",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    925,
+    571,
+    1021
+   ],
+   "text": "1: sist. risa",
+   "conf": 0.732
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    988,
+    564,
+    1021
+   ],
+   "text": "5.",
+   "conf": 0.623
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "version": 2,
+ "n_lines": 20,
+ "model_heads": [
+  2,
+  9,
+  10,
+  16
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Anno LäderHandl.",
+    "head_name": "Joh: Fischon",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gustl",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Salund",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Joh:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. Sr",
+     "11 st"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 14,
+   "answer": {
+    "head_title": "Kamartjen",
+    "head_name": "An: Sta\nScharnberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Klädstånder"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 20,
+   "answer": {
+    "head_title": "Ext: Järnbär",
+    "head_name": "Joseph Bergman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "sr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16
+      ]
+     }
+    ],
+    "items": [
+     "Spelat La¬Bell."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  16
+ ]
+}

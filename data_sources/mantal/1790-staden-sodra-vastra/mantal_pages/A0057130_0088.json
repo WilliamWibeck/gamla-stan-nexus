@@ -1,0 +1,214 @@
+{
+ "version": 2,
+ "n_lines": 46,
+ "model_heads": [
+  2,
+  11,
+  17,
+  29,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "fransport",
+      "name": null,
+      "count": 1,
+      "ages": [
+       33
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "C Gros Handl: L: D:",
+    "head_name": "Engström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Westermarck",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: gd uhr",
+     "i bomp. med Scharpf.",
+     "2 dr 2 dr",
+     "3: Cont: bet:e Dav:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 16,
+   "answer": {
+    "head_title": "J: J: Bödman",
+    "head_name": "J: J: Bödman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Per Hinner",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 28,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "An: Cath: Åberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Lengberg",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "rum med sidan",
+     "Mubler",
+     "dubl. Junst",
+     "gambl do",
+     "årl. Hyra",
+     "Rsdr 60: 32"
+    ],
+    "rent": "Rsdr 60: 32"
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 31,
+   "answer": {
+    "head_title": "Anthon Sjöström",
+    "head_name": "Anthon Sjöström",
+    "head_sex": "m",
+    "head_age": 43,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 46,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Ma Wrelman",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Sus: Helenia",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       30
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "upsagt burskap",
+     "Källaren antsgod.",
+     "1: sist. uhr",
+     "hust.",
+     "2 rummed sidan mina",
+     "1: par wagnshästar:"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  17,
+  29,
+  33
+ ]
+}

@@ -1,0 +1,660 @@
+{
+ "image": "R0002232_0153.jpg",
+ "width": 3000,
+ "height": 2444,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    615,
+    201,
+    1003,
+    276
+   ],
+   "text": "Den 23 April.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    612,
+    210,
+    1002,
+    291
+   ],
+   "text": "Den 23 April.",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    313,
+    251,
+    1396,
+    367
+   ],
+   "text": "drängen Peter Bark, som, angående det til Högst¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    311,
+    329,
+    1371,
+    418
+   ],
+   "text": "Salig hans Majt Konungen ifrån Öfwerste¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    304,
+    397,
+    1376,
+    489
+   ],
+   "text": "Lieutenanten afskickade bref, sin berättelse för¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    304,
+    491,
+    1364,
+    562
+   ],
+   "text": "ut afgifwit, kunde, såsom nu jemwäl tilstädes,",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    302,
+    537,
+    1091,
+    638
+   ],
+   "text": "med wittnesed densamma styrka.",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    407,
+    611,
+    1361,
+    715
+   ],
+   "text": "Enär i anledning häraf Öfwerste Lieute¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    290,
+    681,
+    1384,
+    780
+   ],
+   "text": "nanten Liljehorn genom Befällafwande Offd¬",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    292,
+    761,
+    1361,
+    855
+   ],
+   "text": "ceraren blifwit för Kongl. HofRätten instäld,",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    291,
+    847,
+    1360,
+    945
+   ],
+   "text": "samt drängen Bark förekommit, feck den",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    288,
+    920,
+    1391,
+    1012
+   ],
+   "text": "sistnämnde med hand å bok aflägga wanlig",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    299,
+    1010,
+    1375,
+    1101
+   ],
+   "text": "Wittnes Ed, om hwars dyra förbindelse han",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    296,
+    1092,
+    1357,
+    1165
+   ],
+   "text": "tjenligen förestältes; Och uplästes häruppå",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    298,
+    1158,
+    1373,
+    1253
+   ],
+   "text": "Barks den 17. sistledne Martii gjorde berät¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    295,
+    1243,
+    1349,
+    1324
+   ],
+   "text": "telse, den han til alla delar erkände, med",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    290,
+    1332,
+    1349,
+    1417
+   ],
+   "text": "förmälan, at han derwid icke hade något",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    302,
+    1394,
+    909,
+    1487
+   ],
+   "text": "at ändra eller tillägga.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    400,
+    1456,
+    1348,
+    1560
+   ],
+   "text": "Vid Barks uti berörde sin berät¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    280,
+    1552,
+    1328,
+    1632
+   ],
+   "text": "telse gjorde beskrifning om utseendet af",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    280,
+    1631,
+    1373,
+    1715
+   ],
+   "text": "den person, som lemnat honom brefwet för",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    283,
+    1686,
+    1349,
+    1790
+   ],
+   "text": "at upbäras til Konungens Kammartju¬",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    282,
+    1763,
+    1377,
+    1858
+   ],
+   "text": "nare Remis, anmärkte Öfwerste Lieutenan¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    286,
+    1840,
+    1324,
+    1930
+   ],
+   "text": "ten Liljehorn, at han warit klädd uti",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    284,
+    1920,
+    1328,
+    2013
+   ],
+   "text": "wargskinspåls, men wittnet kunde icke",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    286,
+    1998,
+    1295,
+    2093
+   ],
+   "text": "erinra sig sådant, utan wille Bark",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    288,
+    2068,
+    1344,
+    2145
+   ],
+   "text": "minnas, det samma person haft blå Sur¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2008,
+    184,
+    2390,
+    298
+   ],
+   "text": "Den 23 April",
+   "conf": 0.932
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1642,
+    276,
+    2691,
+    364
+   ],
+   "text": "tout, såsom han wid brefwets mottagande",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1644,
+    348,
+    2683,
+    425
+   ],
+   "text": "tyckt sig blifwa warse. Bark afträdde.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1784,
+    404,
+    2715,
+    497
+   ],
+   "text": "Borgmästaren Fagerström anförde här¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    485,
+    2690,
+    557
+   ],
+   "text": "efter, huruledes sig företedde skiljaktighet e¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    547,
+    2694,
+    649
+   ],
+   "text": "mellan Herr Öfwerste Lieutenanten Liljehorns",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    621,
+    2707,
+    726
+   ],
+   "text": "bekännelse och Solvaten Löfs aflagde Vittnes¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    704,
+    2651,
+    787
+   ],
+   "text": "mål, i så måtto, at den sistnämnde sagt",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    778,
+    2673,
+    865
+   ],
+   "text": "sig hafwa sedt Öfwerste Lieutenanten om",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1620,
+    866,
+    2667,
+    948
+   ],
+   "text": "natten emellan fredagen och lördagen, då",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    936,
+    2672,
+    1014
+   ],
+   "text": "den olykliga händelsen med Konnungen ti¬",
+   "conf": 0.93
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    1019,
+    2673,
+    1099
+   ],
+   "text": "mat, hemkomma Klockan wid pass 1; åkan¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1624,
+    1086,
+    2672,
+    1173
+   ],
+   "text": "de i wagn, deremot Öfwerste Lieutinanten",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1626,
+    1157,
+    2683,
+    1251
+   ],
+   "text": "enständigt påstått sig hafwa Klockan un¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    1243,
+    2633,
+    1333
+   ],
+   "text": "gefärligen Ellofwa kommit gående hem;",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1614,
+    1305,
+    2678,
+    1408
+   ],
+   "text": "I anseende hwartil Borgmästaren anhöll, at",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    1386,
+    2667,
+    1496
+   ],
+   "text": "Öfwerste Lieutenanten måtte antydas när¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1621,
+    1472,
+    2663,
+    1563
+   ],
+   "text": "mare utreda en sådan skiljaktighet, och",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1623,
+    1562,
+    2674,
+    1641
+   ],
+   "text": "erinra sig, om icke til äfwentyrs Öf¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1618,
+    1623,
+    2665,
+    1710
+   ],
+   "text": "werste Lieutenanten, sedan han först hemkom¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1620,
+    1703,
+    2673,
+    1792
+   ],
+   "text": "mit, åter på någon stund warit utgången.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1624,
+    1763,
+    2642,
+    1864
+   ],
+   "text": "Men Öfwerste Lieutenanten betygade, at",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1619,
+    1840,
+    2649,
+    1932
+   ],
+   "text": "hwad Soldaten Löf i förrberörde måtto",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1617,
+    1915,
+    2650,
+    2017
+   ],
+   "text": "berättat woro en uppenbar osanning,",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2251,
+    1998,
+    2332,
+    2049
+   ],
+   "text": "deraf",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1613,
+    2004,
+    2669,
+    2091
+   ],
+   "text": "hwilket lätteligen skulle kunna intagas,",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1622,
+    2074,
+    2666,
+    2150
+   ],
+   "text": "at Soldaten Smitt, hwilken ifrån Klockan",
+   "conf": 0.99
+  }
+ ]
+}

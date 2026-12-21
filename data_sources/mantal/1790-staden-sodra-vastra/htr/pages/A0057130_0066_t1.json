@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0066_t1.jpg",
+ "width": 945,
+ "height": 1306,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    410,
+    697,
+    521
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    467,
+    507,
+    532
+   ],
+   "text": "N: 146 et 147.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    493,
+    683,
+    599
+   ],
+   "text": "Socken BruksPa¬",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    581,
+    686,
+    671
+   ],
+   "text": "bron Joh: Ph: Möl¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    632,
+    606,
+    723
+   ],
+   "text": "lers Hus.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    687,
+    608,
+    782
+   ],
+   "text": "hwarest är",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    742,
+    688,
+    861
+   ],
+   "text": "des försälgnings",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    822,
+    559,
+    894
+   ],
+   "text": "Bod.",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    870,
+    674,
+    997
+   ],
+   "text": "årl Hyra Rg: 100",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    958,
+    676,
+    1083
+   ],
+   "text": "34: dubl. fenstl:",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    1048,
+    673,
+    1141
+   ],
+   "text": "den Elias, Copist",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1119,
+    668,
+    1192
+   ],
+   "text": "i Just: Revision",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    1168,
+    637,
+    1245
+   ],
+   "text": "1: guldsche",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    1219,
+    829,
+    1304
+   ],
+   "text": "Den Samt, Studiosus v 18.",
+   "conf": 0.873
+  }
+ ]
+}

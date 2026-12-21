@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0117_t3.jpg",
+ "width": 910,
+ "height": 1169,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    57,
+    648,
+    200
+   ],
+   "text": "Kläderskan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    178,
+    604,
+    270
+   ],
+   "text": "wid Aperan¬",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    239,
+    657,
+    340
+   ],
+   "text": "An: Ma Brunberg",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    482,
+    295,
+    624,
+    387
+   ],
+   "text": "ogift.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    382,
+    662,
+    504
+   ],
+   "text": "Mynt arbet:",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    463,
+    682,
+    592
+   ],
+   "text": "Jon: Wickström",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    533,
+    660,
+    630
+   ],
+   "text": "hust.",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    593,
+    652,
+    702
+   ],
+   "text": "ditr: Mo Lov:",
+   "conf": 0.858
+  }
+ ]
+}

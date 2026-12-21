@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0067_t2.jpg",
+ "width": 899,
+ "height": 1134,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    6,
+    626,
+    124
+   ],
+   "text": "Bco Bokhål.",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    102,
+    618,
+    198
+   ],
+   "text": "Änk: Cicilia",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    166,
+    601,
+    256
+   ],
+   "text": "Lindberg",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    230,
+    630,
+    335
+   ],
+   "text": "dotr: Hind. blind.",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    405,
+    629,
+    529
+   ],
+   "text": "drengen Carl",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    490,
+    560,
+    573
+   ],
+   "text": "Edberg",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    547,
+    635,
+    646
+   ],
+   "text": "skrifs hos Groshandl.",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    609,
+    587,
+    690
+   ],
+   "text": "Lundholm N: 135.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    651,
+    633,
+    757
+   ],
+   "text": "Hust.",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    800,
+    640,
+    926
+   ],
+   "text": "Timmerdrengen",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    890,
+    588,
+    976
+   ],
+   "text": "Edberg",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    892,
+    593,
+    1016
+   ],
+   "text": "Edberg",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    956,
+    641,
+    1066
+   ],
+   "text": "hos Lundholm N: 136",
+   "conf": 0.985
+  }
+ ]
+}

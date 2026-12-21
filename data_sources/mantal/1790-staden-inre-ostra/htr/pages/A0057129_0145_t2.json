@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0145_t2.jpg",
+ "width": 841,
+ "height": 1069,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    51,
+    633,
+    183
+   ],
+   "text": "Skredd: Apsäl:",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    136,
+    635,
+    248
+   ],
+   "text": "Pet: Kloster",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    204,
+    642,
+    323
+   ],
+   "text": "hos Ranqvist N. 386",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    269,
+    639,
+    380
+   ],
+   "text": "hust.",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    333,
+    637,
+    483
+   ],
+   "text": "2 drs",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    489,
+    649,
+    605
+   ],
+   "text": "Klemsmeds änk",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    575,
+    634,
+    687
+   ],
+   "text": "Br: St: Blom",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    644,
+    651,
+    757
+   ],
+   "text": "arbetar som hjelphustru",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    790,
+    648,
+    923
+   ],
+   "text": "Murdr: Andr",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    879,
+    636,
+    976
+   ],
+   "text": "Wicklund",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    950,
+    623,
+    1056
+   ],
+   "text": "hos Thun N: 387.",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    993,
+    634,
+    1064
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  }
+ ]
+}

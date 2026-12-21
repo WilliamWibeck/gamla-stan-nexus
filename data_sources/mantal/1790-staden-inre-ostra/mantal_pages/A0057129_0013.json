@@ -1,0 +1,163 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  6,
+  11,
+  18,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "KronoBokhåll"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 5,
+   "answer": {
+    "head_title": "Joh: G: Palmer",
+    "head_name": "Joh: G: Palmer",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 10,
+   "answer": {
+    "head_title": "Kramhandln",
+    "head_name": "Joh: Flodman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: silt uhr",
+     "N: 229 dit 240",
+     "2."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Wickmans arfs",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "ges.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "R: 316: 32"
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 26,
+   "answer": {
+    "head_title": "Secreter",
+    "head_name": "Borgström",
+    "head_sex": null,
+    "head_age": 19,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "sjelf",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "bör",
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [
+     "24 dubl. fastl:",
+     "19. nek. do"
+    ],
+    "rent": "236: 32"
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 31,
+   "answer": {
+    "head_title": "Kryddkrämare",
+    "head_name": "Carsbergsson",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       3,
+       5,
+       3,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       30,
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  6,
+  11,
+  18,
+  27
+ ]
+}

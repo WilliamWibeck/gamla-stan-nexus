@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0079_t2.jpg",
+ "width": 898,
+ "height": 1231,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    4,
+    636,
+    107
+   ],
+   "text": "Er: Berggren",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    67,
+    649,
+    142
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    491,
+    180,
+    552,
+    240
+   ],
+   "text": "5.",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    219,
+    661,
+    379
+   ],
+   "text": "Hofmuntz tjänsk",
+   "conf": 0.653
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    320,
+    661,
+    427
+   ],
+   "text": "Peter Zetterling",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    376,
+    637,
+    487
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    449,
+    635,
+    569
+   ],
+   "text": "Häst.",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    522,
+    634,
+    606
+   ],
+   "text": "son",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    571,
+    669,
+    711
+   ],
+   "text": "på Hertig Carls Stat¬",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    642,
+    653,
+    742
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    754,
+    595,
+    840
+   ],
+   "text": "N: 182.",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    814,
+    647,
+    944
+   ],
+   "text": "Skredd Chr:",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    899,
+    663,
+    1016
+   ],
+   "text": "Wollins Hus¬",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    982,
+    650,
+    1090
+   ],
+   "text": "årl Hyra",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    1064,
+    653,
+    1177
+   ],
+   "text": "Rsdr 110: 37: 4",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    1136,
+    666,
+    1229
+   ],
+   "text": "11: nekl: fenstl:",
+   "conf": 0.874
+  }
+ ]
+}

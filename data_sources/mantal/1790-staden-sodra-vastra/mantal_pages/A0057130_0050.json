@@ -1,0 +1,235 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  8,
+  9,
+  14,
+  24,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Carola",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hultman",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Burskap",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Gustav",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 13,
+   "answer": {
+    "head_title": "Comitz",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Bn Sta",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Ol: Ström",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "berg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "52",
+     "39",
+     "3/32"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 23,
+   "answer": {
+    "head_title": "Kammar Rådet",
+    "head_name": "Ol: Elias Lagerberg",
+    "head_sex": null,
+    "head_age": 48,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 3,
+      "ages": [
+       1,
+       9,
+       4
+      ]
+     },
+     {
+      "role": "jungfrun",
+      "name": "L: F: Berg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "jungfrun",
+      "name": "La: Lindgren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "32 åhr.",
+     "1 gd uhn."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 29,
+   "answer": {
+    "head_title": "Laquaijen",
+    "head_name": "Math: Lindblad",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3,
+       1,
+       22
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       6,
+       22,
+       22
+      ]
+     },
+     {
+      "role": "rum",
+      "name": null,
+      "count": 2,
+      "ages": [
+       22,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "uhr",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 34,
+   "answer": {
+    "head_title": "C Grobhandln",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  8,
+  14,
+  24,
+  30
+ ]
+}

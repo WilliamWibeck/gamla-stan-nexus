@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0188_t3.jpg",
+ "width": 900,
+ "height": 900,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    60,
+    521,
+    134
+   ],
+   "text": "N. 424 til ven",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    81,
+    660,
+    234
+   ],
+   "text": "40 Kammarberne",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    173,
+    658,
+    270
+   ],
+   "text": "ankafrun Buren¬",
+   "conf": 0.827
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    229,
+    626,
+    341
+   ],
+   "text": "schölds Gus.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    299,
+    647,
+    377
+   ],
+   "text": "årl. hyra",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    341,
+    578,
+    441
+   ],
+   "text": "Rdr 66: 32.",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    390,
+    661,
+    493
+   ],
+   "text": "4: dubl: fenst",
+   "conf": 0.762
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    463,
+    612,
+    558
+   ],
+   "text": "3 mindre do",
+   "conf": 0.97
+  }
+ ]
+}

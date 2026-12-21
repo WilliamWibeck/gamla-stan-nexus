@@ -1,0 +1,180 @@
+{
+ "image": "A0057130_0139_t3.jpg",
+ "width": 903,
+ "height": 1197,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    7,
+    643,
+    121
+   ],
+   "text": "She Commissar",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    89,
+    657,
+    183
+   ],
+   "text": "Pehr Wennerstierna",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    153,
+    642,
+    245
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    186,
+    647,
+    302
+   ],
+   "text": "Städerskan Caisa",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    260,
+    636,
+    359
+   ],
+   "text": "Söderling",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    344,
+    640,
+    471
+   ],
+   "text": "pigan",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    481,
+    654,
+    577
+   ],
+   "text": "Bokhandln och",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    553,
+    650,
+    654
+   ],
+   "text": "Domkyrko Sysslo¬",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    621,
+    654,
+    723
+   ],
+   "text": "man M: Svederus",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    686,
+    620,
+    783
+   ],
+   "text": "1: gd uhr.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    743,
+    621,
+    846
+   ],
+   "text": "skrifs med des",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    805,
+    623,
+    902
+   ],
+   "text": "folk i Westerås",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    848,
+    639,
+    965
+   ],
+   "text": "Bodgosan L: G:",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    902,
+    652,
+    1031
+   ],
+   "text": "Berglund",
+   "conf": 0.928
+  }
+ ]
+}

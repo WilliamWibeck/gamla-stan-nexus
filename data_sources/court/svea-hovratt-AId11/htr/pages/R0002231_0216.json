@@ -1,0 +1,720 @@
+{
+ "image": "R0002231_0216.jpg",
+ "width": 3000,
+ "height": 2411,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    548,
+    46,
+    1035,
+    125
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    113,
+    1373,
+    242
+   ],
+   "text": "kostnad, som lida för hvar minut",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    208,
+    1254,
+    320
+   ],
+   "text": "den längre blifwer fördold.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    290,
+    1365,
+    375
+   ],
+   "text": "Medlemmar båda twå af et",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    367,
+    1337,
+    480
+   ],
+   "text": "Stånd, som afwunden förföljer",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    440,
+    1327,
+    542
+   ],
+   "text": "och hätet wille förstöra, Låtom",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    528,
+    1331,
+    635
+   ],
+   "text": "oß gjenast genom wåre sann¬",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    598,
+    1349,
+    704
+   ],
+   "text": "färdige bekännelser bekräf¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    689,
+    1312,
+    788
+   ],
+   "text": "tade med wåre lifsförlust,",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    768,
+    1326,
+    874
+   ],
+   "text": "updaga huru brottslige å wa¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    849,
+    1333,
+    975
+   ],
+   "text": "rit, huru oskylldig resten af Adlen",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    930,
+    469,
+    1002
+   ],
+   "text": "är.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    982,
+    1313,
+    1110
+   ],
+   "text": "dag föraktar, at längre",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1063,
+    1317,
+    1182
+   ],
+   "text": "med konster och Lägner söka",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1143,
+    1293,
+    1258
+   ],
+   "text": "frälsa et lif jag förwärkat.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1229,
+    1319,
+    1337
+   ],
+   "text": "Ej trottsande, ware det långt",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1310,
+    1345,
+    1418
+   ],
+   "text": "ifrån mig, men ock ej nedrigt,",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1376,
+    1323,
+    1498
+   ],
+   "text": "utan tåligt som en man äg¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1469,
+    1329,
+    1582
+   ],
+   "text": "när skall jag afbida och under¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1548,
+    761,
+    1642
+   ],
+   "text": "gå mitt öde.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    1613,
+    1312,
+    1749
+   ],
+   "text": "Fredagsmiddag råkade jag",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1696,
+    1326,
+    1817
+   ],
+   "text": "hos General Peihlin där jag åt,",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1767,
+    1314,
+    1878
+   ],
+   "text": "mycket Folk, men talades",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1861,
+    1275,
+    1976
+   ],
+   "text": "alldeles icke, om denna nyss",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    1937,
+    1302,
+    2056
+   ],
+   "text": "upgifne plan; Jag gjeck hem",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    2013,
+    1312,
+    2133
+   ],
+   "text": "straxt eftermiddagen till mig,",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    2091,
+    1325,
+    2215
+   ],
+   "text": "dit först Ankarström och sedan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    2172,
+    1313,
+    2282
+   ],
+   "text": "Horn anlände. För dem be¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1898,
+    38,
+    2349,
+    135
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    126,
+    2712,
+    240
+   ],
+   "text": "rättade jag då först, at Pechlin war",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1657,
+    202,
+    2721,
+    303
+   ],
+   "text": "underrättad om alt, och at han",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2208,
+    278,
+    2549,
+    338
+   ],
+   "text": "förrnämnde",
+   "conf": 0.945
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1653,
+    291,
+    2702,
+    415
+   ],
+   "text": "låfwat hålla de tre Regemen¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2348,
+    324,
+    2699,
+    415
+   ],
+   "text": "Regemen¬",
+   "conf": 0.934
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    379,
+    2694,
+    488
+   ],
+   "text": "ter samt en stor mängd Bor¬",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    449,
+    2700,
+    559
+   ],
+   "text": "gerskap, Drottningen och Kron",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    528,
+    2708,
+    651
+   ],
+   "text": "Printsen till hända, samt äfven",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    606,
+    2691,
+    717
+   ],
+   "text": "skicka så mycket folk han Lun¬",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1874,
+    681,
+    1932,
+    735
+   ],
+   "text": "på",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    682,
+    2704,
+    803
+   ],
+   "text": "de till på masqueraden. Dag tilla¬",
+   "conf": 0.874
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    769,
+    2672,
+    886
+   ],
+   "text": "de, skjer saken ej nu, så äro",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    850,
+    2705,
+    963
+   ],
+   "text": "wi uptäckte. Jag wisade min",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    933,
+    2748,
+    1051
+   ],
+   "text": "Damino och mina twära stöflor",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1011,
+    2685,
+    1123
+   ],
+   "text": "för at på dem igenkännas;",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1104,
+    2708,
+    1196
+   ],
+   "text": "wi skilgdes åt. — Baron Kurk kom",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1165,
+    2697,
+    1281
+   ],
+   "text": "hem en godstund efter deras",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1660,
+    1251,
+    2699,
+    1368
+   ],
+   "text": "bortgång. Jag öfwertalte ho¬",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1337,
+    2634,
+    1444
+   ],
+   "text": "nom; at om aftonen följa",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1659,
+    1410,
+    2752,
+    1516
+   ],
+   "text": "mig på Masqueraden, men utan",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    1485,
+    2678,
+    1603
+   ],
+   "text": "at hafwa hvarken då, förr",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    1571,
+    2662,
+    1689
+   ],
+   "text": "eller efteråt uptäkt för",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1653,
+    2658,
+    1773
+   ],
+   "text": "honom et enda ord af hvad",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1665,
+    1733,
+    2695,
+    1847
+   ],
+   "text": "jag wiste med Ankarström om",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1823,
+    2717,
+    1921
+   ],
+   "text": "dess förehafvande eller om nå¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1663,
+    1892,
+    2693,
+    2019
+   ],
+   "text": "gen Revoluteris plan. Jag an¬",
+   "conf": 0.922
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1662,
+    1977,
+    2673,
+    2082
+   ],
+   "text": "såg et sådant förtroende till",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1667,
+    2059,
+    2696,
+    2166
+   ],
+   "text": "honom för farligt i alla em¬",
+   "conf": 0.934
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1669,
+    2130,
+    2676,
+    2248
+   ],
+   "text": "ständigheter, men alldra¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2826,
+    98,
+    2907,
+    173
+   ],
+   "text": "37.",
+   "conf": 0.94
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0147_t1.jpg",
+ "width": 895,
+ "height": 1222,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    333,
+    630,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    408,
+    598,
+    514
+   ],
+   "text": "Extra Wägskrift",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    482,
+    617,
+    621
+   ],
+   "text": "Gust: Hultstedt",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    538,
+    618,
+    641
+   ],
+   "text": "1: siltluse",
+   "conf": 0.743
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    591,
+    626,
+    732
+   ],
+   "text": "Jungten Mastr",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    660,
+    638,
+    785
+   ],
+   "text": "Wennerström",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    780,
+    639,
+    924
+   ],
+   "text": "HofTrompet: änk",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    872,
+    657,
+    977
+   ],
+   "text": "Lisa Cath: Hindrichsson",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    940,
+    641,
+    1069
+   ],
+   "text": "Swärmodr: Skräd",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    1010,
+    628,
+    1151
+   ],
+   "text": "Gesels änk: Gr.",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    1083,
+    645,
+    1198
+   ],
+   "text": "Lisa Hindrichsson",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1141,
+    577,
+    1218
+   ],
+   "text": "warit fri",
+   "conf": 0.847
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "image": "A0057129_0010_t2.jpg",
+ "width": 984,
+ "height": 1099,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    12,
+    575,
+    83
+   ],
+   "text": "N: 11317.",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    66,
+    654,
+    175
+   ],
+   "text": "Byggmäst. Rob¬",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    136,
+    610,
+    243
+   ],
+   "text": "Johns Hus.",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    213,
+    624,
+    308
+   ],
+   "text": "14 dubl: fens el.",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    274,
+    529,
+    357
+   ],
+   "text": "4 en kl: do",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    319,
+    627,
+    434
+   ],
+   "text": "årlig Hyra",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    395,
+    616,
+    517
+   ],
+   "text": "S Dr 286: 5: 4:",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    539,
+    653,
+    687
+   ],
+   "text": "Gof Laquaijen",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    629,
+    656,
+    750
+   ],
+   "text": "på Princtses: Stat.",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    691,
+    630,
+    789
+   ],
+   "text": "Joh: Löfstedt",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    751,
+    645,
+    830
+   ],
+   "text": "1: siltl åhr",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    801,
+    666,
+    896
+   ],
+   "text": "Hust.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    859,
+    661,
+    972
+   ],
+   "text": "2 Sr 1 dr",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    481,
+    961,
+    645,
+    1036
+   ],
+   "text": "pigan",
+   "conf": 0.98
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0315_t1.jpg",
+ "width": 883,
+ "height": 1267,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    351,
+    638,
+    453
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    425,
+    522,
+    489
+   ],
+   "text": "N: 701: til 703.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    455,
+    625,
+    555
+   ],
+   "text": "Jouveleraren Bl",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    528,
+    573,
+    610
+   ],
+   "text": "Sander",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    575,
+    620,
+    659
+   ],
+   "text": "1: gt uhr",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    643,
+    644,
+    740
+   ],
+   "text": "årl. Bodhyra",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    708,
+    622,
+    807
+   ],
+   "text": "Rsdr 55: 26: 8.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    775,
+    645,
+    873
+   ],
+   "text": "30: dubl: femst.",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    834,
+    597,
+    929
+   ],
+   "text": "14 enkta do",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    905,
+    627,
+    1008
+   ],
+   "text": "Brorsdottern",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    964,
+    605,
+    1069
+   ],
+   "text": "Ma Christ",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    1020,
+    626,
+    1142
+   ],
+   "text": "Jungfru Bro",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    1088,
+    618,
+    1186
+   ],
+   "text": "Lotta Hoffsten",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    1147,
+    639,
+    1265
+   ],
+   "text": "dreng. Jon: Lund¬",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    430,
+    1220,
+    576,
+    1265
+   ],
+   "text": "berg",
+   "conf": 0.937
+  }
+ ]
+}

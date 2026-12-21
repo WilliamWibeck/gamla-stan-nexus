@@ -1,0 +1,648 @@
+{
+ "image": "R0002232_0444.jpg",
+ "width": 3000,
+ "height": 2400,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    475,
+    164,
+    941,
+    316
+   ],
+   "text": "Den 24de Maji",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    316,
+    1422,
+    410
+   ],
+   "text": "och jag wägar föreställa mig, at",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    388,
+    1412,
+    486
+   ],
+   "text": "Tit: icke lärer hafva miß kiändt",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    461,
+    1387,
+    554
+   ],
+   "text": "mitt okonstlade hjertas enfald,",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    525,
+    1405,
+    631
+   ],
+   "text": "hwilket i all min lefnad warit",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    602,
+    1416,
+    711
+   ],
+   "text": "skilgdt från twetydigheter, från",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    664,
+    1409,
+    767
+   ],
+   "text": "ondt upsåt, widsträkte afsig¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    736,
+    1399,
+    857
+   ],
+   "text": "ter, eller andre, än de mäst",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    810,
+    1399,
+    940
+   ],
+   "text": "ordentelige begär. Det är",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    888,
+    1397,
+    1028
+   ],
+   "text": "af sådane naturliga stilla",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    969,
+    1408,
+    1093
+   ],
+   "text": "och jag wågar säga oskyldige",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    1053,
+    1379,
+    1165
+   ],
+   "text": "böyelser, som jag aldrig sedt af",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    1118,
+    1389,
+    1253
+   ],
+   "text": "flyga högt i Politiske företag,",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1213,
+    1382,
+    1307
+   ],
+   "text": "upöfwer Kretsen af mine",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1256,
+    1420,
+    1382
+   ],
+   "text": "skyldigheter. At inga uti widt",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1346,
+    1401,
+    1467
+   ],
+   "text": "utseende planer, har warit",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1415,
+    1395,
+    1521
+   ],
+   "text": "emot mitt kymme, icke in¬",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1477,
+    1394,
+    1587
+   ],
+   "text": "tänet med min Caracten. Jag",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1537,
+    1401,
+    1681
+   ],
+   "text": "wågar smickra mig med",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    1602,
+    1415,
+    1753
+   ],
+   "text": "den förmodan, at Tit: nog¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1669,
+    1413,
+    1836
+   ],
+   "text": "samt förstådt detta af mit",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1746,
+    1425,
+    1896
+   ],
+   "text": "enkla förhållande wid detta",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1837,
+    1435,
+    1969
+   ],
+   "text": "tilfälle då Herrar Liljehorns",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1913,
+    1434,
+    2073
+   ],
+   "text": "och Baron Ehrenswärds särskildte be¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1985,
+    1399,
+    2121
+   ],
+   "text": "rättelser, haft den olyckliga",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1181,
+    2047,
+    1392,
+    2121
+   ],
+   "text": "wärkan",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1917,
+    138,
+    2280,
+    279
+   ],
+   "text": "Den 24 Maji",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    237,
+    2595,
+    320
+   ],
+   "text": "wärkan på min personliga",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    286,
+    2630,
+    411
+   ],
+   "text": "frihet, at jag blifwit på anled¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    366,
+    2362,
+    466
+   ],
+   "text": "ning deraf häcktad.",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1745,
+    433,
+    2606,
+    533
+   ],
+   "text": "Den Alswåldiga Guden ware",
+   "conf": 0.899
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    521,
+    2600,
+    625
+   ],
+   "text": "witne, om mins oskuld i anseende",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    596,
+    2590,
+    705
+   ],
+   "text": "til någon med wetenhet i den",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    661,
+    2597,
+    787
+   ],
+   "text": "Grufweliga gjerningen och",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    770,
+    2252,
+    867
+   ],
+   "text": "deß anläggning.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1737,
+    809,
+    2598,
+    950
+   ],
+   "text": "Imedlertid har jag både",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    901,
+    2594,
+    1018
+   ],
+   "text": "af arresten och af innerlig sorg",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    968,
+    2624,
+    1082
+   ],
+   "text": "och grammelse, så ansenligt lidit",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1037,
+    2629,
+    1162
+   ],
+   "text": "skada til um hälsa, at den skulle",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1108,
+    2611,
+    1237
+   ],
+   "text": "blifva obotelig för mig, om",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1636,
+    1190,
+    2620,
+    1300
+   ],
+   "text": "jag icke snart blefwo ändtle¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1256,
+    2623,
+    1363
+   ],
+   "text": "digad utur detta fängelset,",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1323,
+    2431,
+    1443
+   ],
+   "text": "hwari jag nu dräljes.",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1780,
+    1384,
+    2619,
+    1497
+   ],
+   "text": "Jag bönfaller derföre",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1465,
+    2602,
+    1552
+   ],
+   "text": "eller ödmjukast, at Tit: af",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1543,
+    2615,
+    1656
+   ],
+   "text": "wanlig omhet och medlidande",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1613,
+    2644,
+    1742
+   ],
+   "text": "när gunstigast täckes tillåta",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1664,
+    1691,
+    2638,
+    1818
+   ],
+   "text": "mig få, intil deß Hans Kongl:",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1775,
+    2627,
+    1891
+   ],
+   "text": "Maijst i anledning af ifrån",
+   "conf": 0.935
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1864,
+    2638,
+    1981
+   ],
+   "text": "mig til ingifwande under i",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1930,
+    2628,
+    2045
+   ],
+   "text": "dånig böneskrift, i nåder",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    2001,
+    2648,
+    2103
+   ],
+   "text": "täckes besluta öfwer mitt öde,",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2186,
+    2069,
+    2649,
+    2103
+   ],
+   "text": "Stockholm",
+   "conf": 0.658
+  }
+ ]
+}

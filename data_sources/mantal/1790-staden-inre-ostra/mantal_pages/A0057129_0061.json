@@ -1,0 +1,154 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "model_heads": [
+  2,
+  14,
+  15,
+  23,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 13,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Jac: Blanck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": "Agnsäl: E: Hedgrick",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. resa",
+     "1: sist. uhr",
+     "1: Mesings uhr",
+     "2 Gostar Lars Er.",
+     "Lundgren"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 22,
+   "answer": {
+    "head_title": "Borgmästare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 1,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Torpadii",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Rßr 108: 16",
+     "1: våning outhyrd.",
+     "25: Jubl: fenstl",
+     "1: enkel do",
+     "3: sine do"
+    ],
+    "rent": "Rßr 108: 16"
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "An Eliss",
+      "count": 1,
+      "ages": [
+       63
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Ulr: Beata Torpadia",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": "Hof Secreter",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Cath Svahn",
+      "count": 1,
+      "ages": [
+       6
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  14,
+  23,
+  26
+ ]
+}

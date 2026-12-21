@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0071_t2.jpg",
+ "width": 876,
+ "height": 845,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    19,
+    380,
+    64
+   ],
+   "text": "7",
+   "conf": 0.431
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    19,
+    625,
+    147
+   ],
+   "text": "4 Skrädd: Gesäl",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    83,
+    646,
+    189
+   ],
+   "text": "wid Opermarkstl",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    153,
+    642,
+    259
+   ],
+   "text": "Lars Mellgren",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    218,
+    590,
+    322
+   ],
+   "text": "hust.",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    273,
+    622,
+    402
+   ],
+   "text": "SS 1 Sr 2 dr §",
+   "conf": 0.784
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    426,
+    473,
+    509
+   ],
+   "text": "N: 160.",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    126,
+    493,
+    653,
+    618
+   ],
+   "text": "5 Tunn Intaren",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    570,
+    674,
+    699
+   ],
+   "text": "Pet: Gillman",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    630,
+    605,
+    713
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    679,
+    640,
+    799
+   ],
+   "text": "Hust.",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    743,
+    619,
+    833
+   ],
+   "text": "26r",
+   "conf": 0.693
+  }
+ ]
+}

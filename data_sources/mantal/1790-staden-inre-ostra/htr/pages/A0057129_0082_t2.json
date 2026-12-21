@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0082_t2.jpg",
+ "width": 904,
+ "height": 997,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    3,
+    619,
+    87
+   ],
+   "text": "Jouveleraren Isr.",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    63,
+    627,
+    146
+   ],
+   "text": "Hernelius",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    120,
+    637,
+    222
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    189,
+    640,
+    313
+   ],
+   "text": "Hushål: Regeria",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    263,
+    636,
+    356
+   ],
+   "text": "Manné",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    429,
+    648,
+    549
+   ],
+   "text": "Dragaren wid",
+   "conf": 0.865
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    521,
+    627,
+    618
+   ],
+   "text": "Operan Joh: P:",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    585,
+    493,
+    663
+   ],
+   "text": "Ebbe",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    643,
+    613,
+    722
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    704,
+    611,
+    809
+   ],
+   "text": "50: RDr lön.",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    749,
+    636,
+    862
+   ],
+   "text": "Swärmodr: Sjö¬",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    836,
+    638,
+    928
+   ],
+   "text": "mans Änkan",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    892,
+    641,
+    990
+   ],
+   "text": "An: Br. Ringbom",
+   "conf": 0.968
+  }
+ ]
+}

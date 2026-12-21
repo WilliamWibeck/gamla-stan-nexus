@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0227_t2.jpg",
+ "width": 875,
+ "height": 858,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    14,
+    608,
+    89
+   ],
+   "text": "pigan",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    83,
+    657,
+    215
+   ],
+   "text": "Kramhandl:",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    176,
+    635,
+    313
+   ],
+   "text": "Pet: Joh: Forstadius.",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    243,
+    631,
+    338
+   ],
+   "text": "1: sistl: uhr.",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    292,
+    629,
+    404
+   ],
+   "text": "Bodbed: Sv: H:",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    349,
+    619,
+    460
+   ],
+   "text": "Wikblad",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    479,
+    628,
+    606
+   ],
+   "text": "Fabriqs änkt",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    566,
+    641,
+    668
+   ],
+   "text": "An: Gr: Laurin",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    618,
+    645,
+    706
+   ],
+   "text": "1: guldsch",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    502,
+    664,
+    621,
+    705
+   ],
+   "text": "son",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    668,
+    635,
+    785
+   ],
+   "text": "Jungfru Ulr.",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    737,
+    639,
+    829
+   ],
+   "text": "Nyström",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    788,
+    638,
+    844
+   ],
+   "text": "pigan",
+   "conf": 0.894
+  }
+ ]
+}

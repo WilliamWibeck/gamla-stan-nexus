@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0010_t3.jpg",
+ "width": 907,
+ "height": 1337,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    0,
+    632,
+    127
+   ],
+   "text": "Skomak: Mn",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    92,
+    639,
+    199
+   ],
+   "text": "Joh: Neiman",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    167,
+    631,
+    286
+   ],
+   "text": "afsted: Sold: Joh",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    228,
+    626,
+    335
+   ],
+   "text": "Björssell",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    284,
+    632,
+    391
+   ],
+   "text": "Hust.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    405,
+    640,
+    549
+   ],
+   "text": "Husdrengshustru",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    498,
+    586,
+    591
+   ],
+   "text": "Br. Öberg.",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    553,
+    620,
+    628
+   ],
+   "text": "2 dr",
+   "conf": 0.815
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    602,
+    632,
+    709
+   ],
+   "text": "man skrift för Grill",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    741,
+    629,
+    878
+   ],
+   "text": "Skundel Apehål",
+   "conf": 0.76
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    834,
+    632,
+    914
+   ],
+   "text": "Ol: Nisvards",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    898,
+    589,
+    996
+   ],
+   "text": "hos Sandberg N: 18.",
+   "conf": 0.966
+  }
+ ]
+}

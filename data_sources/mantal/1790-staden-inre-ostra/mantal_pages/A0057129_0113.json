@@ -1,0 +1,255 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  9,
+  12,
+  13,
+  22,
+  25,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Murdreng",
+      "count": 1,
+      "ages": [
+       33
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl Fr: Karth",
+    "head_sex": "m",
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       43,
+       48,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       16,
+       16
+      ]
+     },
+     {
+      "role": "hos",
+      "name": "Kolmsden",
+      "count": 1,
+      "ages": [
+       287
+      ]
+     },
+     {
+      "role": "Bager",
+      "name": "No",
+      "count": 1,
+      "ages": [
+       3,
+       30,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 11,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 20,
+   "answer": {
+    "head_title": "Wacktmäst.",
+    "head_name": "Anna Westerberg",
+    "head_sex": "f",
+    "head_age": 1,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "sister",
+      "name": "Rotbåds",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "servant",
+      "name": "Gr: Grossman.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "maid",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 24,
+   "answer": {
+    "head_title": "Skom: Gesäl",
+    "head_name": "Joh: Stenudd",
+    "head_sex": null,
+    "head_age": 37,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "288"
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 27,
+   "answer": {
+    "head_title": "Stads Soldats",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 55,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 32,
+   "answer": {
+    "head_title": "Änk.",
+    "head_name": "Jul: Tom",
+    "head_sex": "f",
+    "head_age": 51,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Ulr",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Angersk: Lisa",
+      "count": 1,
+      "ages": [
+       53
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Berg",
+      "count": 1,
+      "ages": [
+       6,
+       1,
+       2,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "420"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  12,
+  22,
+  25,
+  28
+ ]
+}

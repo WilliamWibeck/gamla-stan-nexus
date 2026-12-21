@@ -1,0 +1,792 @@
+{
+ "image": "R0002232_0304.jpg",
+ "width": 3000,
+ "height": 2452,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    541,
+    88,
+    942,
+    170
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    540,
+    94,
+    944,
+    184
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    300,
+    162,
+    1267,
+    309
+   ],
+   "text": "fått denna underrättelse; och jag",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    300,
+    266,
+    1264,
+    382
+   ],
+   "text": "hoppades at tidningen kunde",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    304,
+    347,
+    1250,
+    454
+   ],
+   "text": "wara ogrundad eller et löst",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    305,
+    416,
+    1286,
+    528
+   ],
+   "text": "prat. Icke deß mindre ryste jag",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    301,
+    489,
+    1267,
+    593
+   ],
+   "text": "wid det hiskeliga, som denna ny¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    305,
+    564,
+    1286,
+    672
+   ],
+   "text": "het innebar, och önskade af uprig¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    309,
+    636,
+    1284,
+    737
+   ],
+   "text": "tigaste hjerta, at den icke måt¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    312,
+    699,
+    1261,
+    810
+   ],
+   "text": "ke wara sann, samt at olyc¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    297,
+    776,
+    1244,
+    890
+   ],
+   "text": "kan måtte kunna undwikas",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    309,
+    854,
+    1262,
+    973
+   ],
+   "text": "hwarom äfwen Herr Öfwerste",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    310,
+    923,
+    1258,
+    1009
+   ],
+   "text": "Lieutenanten Lilljehorn, som med",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    302,
+    1007,
+    1274,
+    1103
+   ],
+   "text": "mig i deßa önskningar instäm¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    315,
+    1075,
+    1277,
+    1194
+   ],
+   "text": "de, lämnat mig det gåfagti¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    307,
+    1145,
+    942,
+    1251
+   ],
+   "text": "gaste witnesbörd.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    439,
+    1194,
+    1295,
+    1328
+   ],
+   "text": "Jag medgifwer mer än gär¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    309,
+    1286,
+    1248,
+    1397
+   ],
+   "text": "na, at jag gjordt wäl, om jag å",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    309,
+    1353,
+    1251,
+    1467
+   ],
+   "text": "wederbörlig ort i tid angifwit",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    307,
+    1425,
+    1250,
+    1541
+   ],
+   "text": "hwad jag, ehuru ofullkomligen",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    306,
+    1502,
+    1260,
+    1600
+   ],
+   "text": "kände om den fara, som kunde",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    310,
+    1571,
+    1241,
+    1678
+   ],
+   "text": "Konungen förestå. Jag war",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    311,
+    1643,
+    1262,
+    1754
+   ],
+   "text": "såsom jag det anfördt, wärke¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    317,
+    1719,
+    1265,
+    1838
+   ],
+   "text": "ligen i beråd derom, ehuru jag",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    315,
+    1793,
+    1267,
+    1909
+   ],
+   "text": "af de då nämnde skjäl därifrån",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    308,
+    1868,
+    1266,
+    1993
+   ],
+   "text": "afhöllts. Jag angrar wißer¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    310,
+    1949,
+    1265,
+    2067
+   ],
+   "text": "ligen af innersta hjerta, at jag",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    313,
+    2022,
+    1249,
+    2135
+   ],
+   "text": "icke ansett mig kunna gjöra",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    315,
+    2098,
+    1214,
+    2210
+   ],
+   "text": "mig mera härtil, än hwila",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    315,
+    2166,
+    1278,
+    2271
+   ],
+   "text": "wid de mått och steg jag wän¬",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1170,
+    2232,
+    1279,
+    2312
+   ],
+   "text": "ta¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1523,
+    59,
+    1573,
+    122
+   ],
+   "text": "5.",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1972,
+    77,
+    2308,
+    178
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2320,
+    134,
+    2554,
+    196
+   ],
+   "text": "Lieutenanten",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1737,
+    159,
+    2377,
+    271
+   ],
+   "text": "tade, at Herr Öfwerste",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2394,
+    185,
+    2708,
+    265
+   ],
+   "text": "Liljehorn i an¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1727,
+    235,
+    2683,
+    337
+   ],
+   "text": "seende dertil kunde taga, om hwars",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1727,
+    318,
+    2690,
+    426
+   ],
+   "text": "uprigtigaste instämmande med mig",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1728,
+    381,
+    2684,
+    478
+   ],
+   "text": "uti afsky för något försåt emot Ro¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1722,
+    454,
+    2704,
+    553
+   ],
+   "text": "nungen jag war fulleligen öfwer¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1730,
+    512,
+    2695,
+    603
+   ],
+   "text": "tygad. Men at denna min under¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1724,
+    579,
+    2667,
+    676
+   ],
+   "text": "låtenhet bör anses med det straff,",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1728,
+    642,
+    2648,
+    740
+   ],
+   "text": "Lagen i de emot mig åberopade",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1715,
+    707,
+    2701,
+    800
+   ],
+   "text": "rum stadgar, wågar jag tro wa¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1716,
+    779,
+    2683,
+    871
+   ],
+   "text": "ra emot Lagens Sprit. Hwarken",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1723,
+    841,
+    2704,
+    942
+   ],
+   "text": "hade jag sådane bewis, at jag kun¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1719,
+    906,
+    2659,
+    1000
+   ],
+   "text": "de beröd binda den brotslige til",
+   "conf": 0.9
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1725,
+    969,
+    2682,
+    1080
+   ],
+   "text": "gjärningen, eller kände jag min¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1727,
+    1052,
+    2669,
+    1152
+   ],
+   "text": "sta omständighet, hwarigenom",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1720,
+    1112,
+    2557,
+    1220
+   ],
+   "text": "stämplingen kunde utletas.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1812,
+    1185,
+    2681,
+    1283
+   ],
+   "text": "Herr Actor täckes tillåta ung",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1715,
+    1253,
+    2650,
+    1352
+   ],
+   "text": "säga, at han mißtagit sig, då",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1715,
+    1316,
+    2683,
+    1429
+   ],
+   "text": "han uti slutpåståendet yttrar sig",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1711,
+    1381,
+    2696,
+    1504
+   ],
+   "text": "det jag widgått mig weta, at den",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1710,
+    1460,
+    2689,
+    1570
+   ],
+   "text": "olyckliga och beklaganswärda hän¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1709,
+    1542,
+    2669,
+    1635
+   ],
+   "text": "delsen skulle sig den 16. Martii till¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1705,
+    1607,
+    2646,
+    1719
+   ],
+   "text": "draga. Sådant har jag aldrig",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1703,
+    1663,
+    2682,
+    1776
+   ],
+   "text": "kunnat säga. Om tiden när fa¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1707,
+    1746,
+    2679,
+    1856
+   ],
+   "text": "ran förestod war mig ingen ting",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1715,
+    1816,
+    2672,
+    1938
+   ],
+   "text": "sagt, den har jag wist icke kändt.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1797,
+    1886,
+    2682,
+    1989
+   ],
+   "text": "Alt hwad jag möjeligen kunnat",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1708,
+    1967,
+    2677,
+    2060
+   ],
+   "text": "angifwa, hade warit: at jag af",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1708,
+    2032,
+    2691,
+    2149
+   ],
+   "text": "en Person, hwars namn jag, i an¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1709,
+    2101,
+    2663,
+    2229
+   ],
+   "text": "seende til bristande bewis, icke",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2430,
+    2166,
+    2629,
+    2266
+   ],
+   "text": "kunde",
+   "conf": 0.974
+  }
+ ]
+}

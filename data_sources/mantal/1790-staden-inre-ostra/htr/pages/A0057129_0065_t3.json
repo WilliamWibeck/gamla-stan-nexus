@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0065_t3.jpg",
+ "width": 965,
+ "height": 880,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1,
+    686,
+    153
+   ],
+   "text": "Hof Wacktmäst.",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    105,
+    684,
+    205
+   ],
+   "text": "Nils Malmström",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    171,
+    630,
+    277
+   ],
+   "text": "på Gertig 6 fr: Stat.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    222,
+    683,
+    336
+   ],
+   "text": "Hust:",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    288,
+    656,
+    391
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.939
+  }
+ ]
+}

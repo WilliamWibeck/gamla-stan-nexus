@@ -1,0 +1,108 @@
+{
+ "image": "A0057130_0119_t1.jpg",
+ "width": 912,
+ "height": 1077,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    363,
+    661,
+    483
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    468,
+    651,
+    582
+   ],
+   "text": "Öfwer Landt¬",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    549,
+    638,
+    645
+   ],
+   "text": "Rabbi, Levin",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    620,
+    572,
+    731
+   ],
+   "text": "Hirsch Levi",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    679,
+    647,
+    787
+   ],
+   "text": "Hust.",
+   "conf": 0.805
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    752,
+    649,
+    862
+   ],
+   "text": "1 do 1 do",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    810,
+    547,
+    938
+   ],
+   "text": "den Jacob",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    901,
+    631,
+    1000
+   ],
+   "text": "2 pigor",
+   "conf": 0.931
+  }
+ ]
+}

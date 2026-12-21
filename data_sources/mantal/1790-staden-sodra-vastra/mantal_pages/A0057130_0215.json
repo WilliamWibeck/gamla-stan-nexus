@@ -1,0 +1,121 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  2,
+  15,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 14,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Nils Biverlou",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Swensindren",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "murmäst. ank.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6,
+       15
+      ]
+     },
+     {
+      "role": "gossen",
+      "name": "Erich Ståhl",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [
+     "Stadens Tomt",
+     "SS: 1."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 18,
+   "answer": {
+    "head_title": "Großhandl",
+    "head_name": "Robsamssons",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Hus.",
+     "nyttjas til egit behof."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 26,
+   "answer": {
+    "head_title": "Tyska Kyrkans",
+    "head_name": "Fattighus Directz",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 6,
+      "ages": [
+       6,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "garl hyra",
+     "Mr 100.",
+     "11: enklafenstl"
+    ],
+    "rent": "100."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  15,
+  21
+ ]
+}

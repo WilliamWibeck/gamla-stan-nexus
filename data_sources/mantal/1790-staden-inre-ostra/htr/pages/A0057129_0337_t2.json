@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0337_t2.jpg",
+ "width": 873,
+ "height": 909,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    10,
+    639,
+    116
+   ],
+   "text": "27: dubl: fenstl.",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    76,
+    543,
+    178
+   ],
+   "text": "2: mkl: do",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    127,
+    626,
+    254
+   ],
+   "text": "årl: Hyra Rs: 68:16.",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    199,
+    624,
+    293
+   ],
+   "text": "men bet: sjelf 80: Rs: i",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    268,
+    474,
+    332
+   ],
+   "text": "Källarehyra.",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    292,
+    630,
+    419
+   ],
+   "text": "Jungfru Cathr",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    368,
+    598,
+    458
+   ],
+   "text": "Wåhlberg",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    419,
+    640,
+    525
+   ],
+   "text": "Kyparen Jon: Näs¬",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    476,
+    477,
+    622,
+    535
+   ],
+   "text": "berg",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    512,
+    618,
+    591
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    553,
+    623,
+    676
+   ],
+   "text": "2: Källar Gossar",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    623,
+    643,
+    699
+   ],
+   "text": "Jon: Jungqvist",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    680,
+    641,
+    760
+   ],
+   "text": "In Löfgren",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    733,
+    645,
+    839
+   ],
+   "text": "dreng. Pet: Ekholm",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    794,
+    647,
+    880
+   ],
+   "text": "3 pigor",
+   "conf": 0.931
+  }
+ ]
+}

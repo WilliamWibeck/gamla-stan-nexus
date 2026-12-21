@@ -1,0 +1,534 @@
+{
+ "image": "A0057129_0142.jpg",
+ "width": 5000,
+ "height": 3773,
+ "crop": [
+  547,
+  154,
+  1482,
+  3411
+ ],
+ "columns": {
+  "numbers": [
+   547,
+   760
+  ],
+  "name": [
+   760,
+   1221
+  ],
+  "ages": [
+   1221,
+   1482
+  ]
+ },
+ "lines": [
+  {
+   "text": "Transport",
+   "conf": 0.999,
+   "bbox": [
+    972,
+    587,
+    1213,
+    677
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 1
+  },
+  {
+   "text": "Skrädd. Ma",
+   "conf": 0.837,
+   "bbox": [
+    731,
+    627,
+    1189,
+    750
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 2
+  },
+  {
+   "text": "Ol: Fagerholm",
+   "conf": 0.97,
+   "bbox": [
+    726,
+    732,
+    1190,
+    841
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 3
+  },
+  {
+   "text": "1 sistl uti",
+   "conf": 0.813,
+   "bbox": [
+    871,
+    794,
+    1196,
+    880
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 4
+  },
+  {
+   "text": "Skrädd: Änk.",
+   "conf": 0.942,
+   "bbox": [
+    721,
+    842,
+    1202,
+    951
+   ],
+   "numbers": null,
+   "age": "3",
+   "n": 5
+  },
+  {
+   "text": "St: Hoffman.",
+   "conf": 0.908,
+   "bbox": [
+    758,
+    912,
+    1188,
+    992
+   ],
+   "numbers": null,
+   "age": "3",
+   "n": 6
+  },
+  {
+   "text": "dottr: An: Sundberg",
+   "conf": 0.944,
+   "bbox": [
+    734,
+    970,
+    1207,
+    1064
+   ],
+   "numbers": null,
+   "age": "20/25",
+   "n": 7
+  },
+  {
+   "text": "Lönedreng: Lars",
+   "conf": 0.936,
+   "bbox": [
+    724,
+    1034,
+    1207,
+    1130
+   ],
+   "numbers": null,
+   "age": "23/2/25",
+   "n": 8
+  },
+  {
+   "text": "Broberg",
+   "conf": 0.984,
+   "bbox": [
+    876,
+    1106,
+    1192,
+    1188
+   ],
+   "numbers": null,
+   "age": "22/3",
+   "n": 9
+  },
+  {
+   "text": "2 Gosser Jan",
+   "conf": 0.858,
+   "bbox": [
+    731,
+    1163,
+    1190,
+    1290
+   ],
+   "numbers": null,
+   "age": "4/25/25",
+   "n": 10
+  },
+  {
+   "text": "Lundberg",
+   "conf": 0.998,
+   "bbox": [
+    907,
+    1217,
+    1205,
+    1288
+   ],
+   "numbers": null,
+   "age": "12/1/2",
+   "n": 11
+  },
+  {
+   "text": "Jan: Boberg",
+   "conf": 0.985,
+   "bbox": [
+    766,
+    1269,
+    1210,
+    1366
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 12
+  },
+  {
+   "text": "pigan",
+   "conf": 0.984,
+   "bbox": [
+    957,
+    1339,
+    1193,
+    1408
+   ],
+   "numbers": null,
+   "age": "28",
+   "n": 13
+  },
+  {
+   "text": "Swärf.ne Änk.",
+   "conf": 0.779,
+   "bbox": [
+    759,
+    1476,
+    1224,
+    1616
+   ],
+   "numbers": "Man — 4",
+   "age": null,
+   "n": 14
+  },
+  {
+   "text": "Inga Hyberth",
+   "conf": 0.988,
+   "bbox": [
+    786,
+    1575,
+    1221,
+    1676
+   ],
+   "numbers": "Arbin 542",
+   "age": null,
+   "n": 15
+  },
+  {
+   "text": "2 Sr Chr",
+   "conf": 0.883,
+   "bbox": [
+    772,
+    1652,
+    1035,
+    1750
+   ],
+   "numbers": null,
+   "age": "23/23",
+   "n": 16
+  },
+  {
+   "text": "Apphus:",
+   "conf": 0.606,
+   "bbox": [
+    1006,
+    1654,
+    1200,
+    1786
+   ],
+   "numbers": null,
+   "age": "23/4",
+   "n": 17
+  },
+  {
+   "text": "Jan / Apsäl:",
+   "conf": 0.805,
+   "bbox": [
+    810,
+    1655,
+    1202,
+    1809
+   ],
+   "numbers": null,
+   "age": "2/26/25/25",
+   "n": 18
+  },
+  {
+   "text": "Jan",
+   "conf": 0.981,
+   "bbox": [
+    813,
+    1717,
+    975,
+    1814
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 19
+  },
+  {
+   "text": "Goßen Pet: Olsson",
+   "conf": 0.954,
+   "bbox": [
+    758,
+    1763,
+    1218,
+    1892
+   ],
+   "numbers": null,
+   "age": "1/20/23/4",
+   "n": 20
+  },
+  {
+   "text": "2 pigor",
+   "conf": 0.875,
+   "bbox": [
+    875,
+    1851,
+    1172,
+    1968
+   ],
+   "numbers": null,
+   "age": "15",
+   "n": 21
+  },
+  {
+   "text": "Timardreng",
+   "conf": 0.863,
+   "bbox": [
+    761,
+    2049,
+    1216,
+    2180
+   ],
+   "numbers": "Ann 545",
+   "age": "26/1",
+   "n": 22
+  },
+  {
+   "text": "Jac: Blom¬",
+   "conf": 0.954,
+   "bbox": [
+    763,
+    2151,
+    1167,
+    2235
+   ],
+   "numbers": null,
+   "age": "28/3",
+   "n": 23
+  },
+  {
+   "text": "hos Sonlag et Blom",
+   "conf": 0.929,
+   "bbox": [
+    763,
+    2212,
+    1211,
+    2300
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 24
+  },
+  {
+   "text": "N:o 375.",
+   "conf": 0.924,
+   "bbox": [
+    861,
+    2268,
+    1051,
+    2336
+   ],
+   "numbers": null,
+   "age": "27",
+   "n": 25
+  },
+  {
+   "text": "hust.",
+   "conf": 0.861,
+   "bbox": [
+    965,
+    2278,
+    1213,
+    2400
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 26
+  },
+  {
+   "text": "pigan",
+   "conf": 0.992,
+   "bbox": [
+    987,
+    2365,
+    1203,
+    2445
+   ],
+   "numbers": null,
+   "age": "18",
+   "n": 27
+  },
+  {
+   "text": "håller Korg N: 198.",
+   "conf": 0.903,
+   "bbox": [
+    761,
+    2388,
+    1215,
+    2510
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 28
+  },
+  {
+   "text": "Innerdräng ank",
+   "conf": 0.777,
+   "bbox": [
+    761,
+    2473,
+    1224,
+    2576
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 29
+  },
+  {
+   "text": "Beneda Skånberg",
+   "conf": 0.957,
+   "bbox": [
+    776,
+    2544,
+    1224,
+    2625
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 30
+  },
+  {
+   "text": "N: 376.",
+   "conf": 0.982,
+   "bbox": [
+    937,
+    2672,
+    1089,
+    2745
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 31
+  },
+  {
+   "text": "Commissarien",
+   "conf": 0.987,
+   "bbox": [
+    764,
+    2704,
+    1223,
+    2817
+   ],
+   "numbers": "118 544",
+   "age": null,
+   "n": 32
+  },
+  {
+   "text": "544",
+   "conf": 0.944,
+   "bbox": [
+    679,
+    2774,
+    765,
+    2862
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 33
+  },
+  {
+   "text": "Er. Lindgrens hus",
+   "conf": 0.951,
+   "bbox": [
+    763,
+    2787,
+    1218,
+    2888
+   ],
+   "numbers": "118 544",
+   "age": null,
+   "n": 34
+  },
+  {
+   "text": "årl: hyra R: 68:16",
+   "conf": 0.859,
+   "bbox": [
+    758,
+    2853,
+    1222,
+    2975
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 35
+  },
+  {
+   "text": "12 dubl: fenstl",
+   "conf": 0.87,
+   "bbox": [
+    755,
+    2916,
+    1246,
+    3049
+   ],
+   "numbers": null,
+   "age": "25/16/6",
+   "n": 36
+  },
+  {
+   "text": "do",
+   "conf": 0.994,
+   "bbox": [
+    1048,
+    2992,
+    1202,
+    3101
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 37
+  },
+  {
+   "text": "1: mtl do",
+   "conf": 0.833,
+   "bbox": [
+    756,
+    2997,
+    1216,
+    3101
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 38
+  },
+  {
+   "text": "1: mk.",
+   "conf": 0.704,
+   "bbox": [
+    755,
+    3000,
+    962,
+    3101
+   ],
+   "numbers": null,
+   "age": null,
+   "n": 39
+  }
+ ]
+}

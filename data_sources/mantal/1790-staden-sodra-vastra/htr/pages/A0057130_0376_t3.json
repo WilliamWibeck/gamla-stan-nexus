@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0376_t3.jpg",
+ "width": 875,
+ "height": 844,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    182,
+    61,
+    625,
+    83
+   ],
+   "text": "till protocollionium propropria",
+   "conf": 0.427
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    169,
+    62,
+    664,
+    159
+   ],
+   "text": "Fru HofMästarinnan",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    124,
+    67,
+    665,
+    159
+   ],
+   "text": "48 fru HofMästarinnan",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    185,
+    109,
+    665,
+    232
+   ],
+   "text": "Grefw: Fersen",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    109,
+    665,
+    234
+   ],
+   "text": "Grefw: Fersen",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    191,
+    658,
+    328
+   ],
+   "text": "skrifs per Slottes",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    205,
+    202,
+    651,
+    334
+   ],
+   "text": "skrifs per Slotte",
+   "conf": 0.871
+  }
+ ]
+}

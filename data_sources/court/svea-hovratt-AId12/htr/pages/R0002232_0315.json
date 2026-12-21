@@ -1,0 +1,828 @@
+{
+ "image": "R0002232_0315.jpg",
+ "width": 3000,
+ "height": 2445,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    549,
+    76,
+    861,
+    156
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    151,
+    1255,
+    246
+   ],
+   "text": "redd och säker deruppå at hwar",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    226,
+    1250,
+    325
+   ],
+   "text": "och en särskildt skulle hafwa ne¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    300,
+    1251,
+    395
+   ],
+   "text": "kat dertil, och jag i det yttersta",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    367,
+    870,
+    473
+   ],
+   "text": "warda blottstäld.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    439,
+    1251,
+    540
+   ],
+   "text": "3o Hwad jag sjelf upgifwit i min",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    501,
+    1270,
+    607
+   ],
+   "text": "skrifteliga berättelse den 2. April",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    577,
+    1244,
+    680
+   ],
+   "text": "med de rättelser jag den 4. 11. och 14.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    642,
+    1238,
+    745
+   ],
+   "text": "påföljande anmält, innehattar i",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    714,
+    578,
+    793
+   ],
+   "text": "korthet:",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    743,
+    1257,
+    845
+   ],
+   "text": "At före Riksdagen hade Herr",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    820,
+    1194,
+    916
+   ],
+   "text": "Generalen Baron Pechlin sagt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    891,
+    1244,
+    986
+   ],
+   "text": "mig, det man befarade nå¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    954,
+    1245,
+    1049
+   ],
+   "text": "gen wåldsamhet i Gefle, och om",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1017,
+    1239,
+    1116
+   ],
+   "text": "så hände jag måtte adressera mig",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    1084,
+    1259,
+    1192
+   ],
+   "text": "til Herr Öfwerste Lieutenanten Lillje¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1150,
+    1236,
+    1259
+   ],
+   "text": "horn och bidraga til lugnets wi¬",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1222,
+    1237,
+    1315
+   ],
+   "text": "behållande här i Staden, hwar¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1283,
+    1250,
+    1388
+   ],
+   "text": "til jag swarat, at, såsom jag icke",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1360,
+    1244,
+    1455
+   ],
+   "text": "war tjenstgörande, utan Herr",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1431,
+    1202,
+    1539
+   ],
+   "text": "Öfwersten Baron Gyllengranat",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    1490,
+    1234,
+    1594
+   ],
+   "text": "hade Befalet, så kunde jag in¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1560,
+    1224,
+    1668
+   ],
+   "text": "gen ting mig åtaga eller ut¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1631,
+    1249,
+    1732
+   ],
+   "text": "rätta i Generalen Pechlin adressera¬",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    1689,
+    1207,
+    1793
+   ],
+   "text": "de mig i alla fahl til Baron",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1767,
+    1238,
+    1866
+   ],
+   "text": "Ehrensvärd. At jag efter Riks¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1835,
+    1236,
+    1932
+   ],
+   "text": "dagen blott om Thorsdagen för",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1913,
+    1231,
+    2000
+   ],
+   "text": "den olyckliga masqueraden wa¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1968,
+    1229,
+    2070
+   ],
+   "text": "kat Generalen hos honom wid",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    2042,
+    1232,
+    2126
+   ],
+   "text": "middagsmåltid, då als intet",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    2100,
+    1217,
+    2189
+   ],
+   "text": "blifwit talt om Politique eller",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    2161,
+    906,
+    2247
+   ],
+   "text": "eller dylike ämnen.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1029,
+    2193,
+    1232,
+    2281
+   ],
+   "text": "Således",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1918,
+    73,
+    2294,
+    153
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.958
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    133,
+    2611,
+    240
+   ],
+   "text": "Således kan i afseende härpå i¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    204,
+    2595,
+    308
+   ],
+   "text": "från presumtioner den tiden så",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    289,
+    2621,
+    383
+   ],
+   "text": "mycket mindre något läggas",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    358,
+    2631,
+    445
+   ],
+   "text": "mig til last, såsom efterlåtenhet",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    431,
+    2655,
+    519
+   ],
+   "text": "eller ur aktlemnad upmärksam¬",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    510,
+    2640,
+    624
+   ],
+   "text": "het, eller anledning til angifwan¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    579,
+    2658,
+    682
+   ],
+   "text": "de, som frågan endast warit will¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    652,
+    2586,
+    757
+   ],
+   "text": "korlig och jag aldeles afböjdt",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    725,
+    2642,
+    828
+   ],
+   "text": "från mig alt åtagande eller",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    790,
+    2641,
+    885
+   ],
+   "text": "befattning om lugnets bibehål¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    856,
+    2614,
+    932
+   ],
+   "text": "lande, och just detta suponerade",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    924,
+    2647,
+    1024
+   ],
+   "text": "men uteblifne buller beredde",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    991,
+    2641,
+    1109
+   ],
+   "text": "nått finne åbgifwa föga el¬",
+   "conf": 0.928
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    1060,
+    2657,
+    1166
+   ],
+   "text": "ler alsintet afseende åthwad",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    1133,
+    2655,
+    1223
+   ],
+   "text": "derefter, under enskildte sam¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1695,
+    1203,
+    2631,
+    1316
+   ],
+   "text": "tat blef mig i oronen wistat",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    1259,
+    2126,
+    1350
+   ],
+   "text": "och berättadt.",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1794,
+    1315,
+    2626,
+    1429
+   ],
+   "text": "I denna sinnes försattning",
+   "conf": 0.955
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1706,
+    1394,
+    2598,
+    1490
+   ],
+   "text": "styrktes jag då Öfwersten",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1461,
+    2642,
+    1570
+   ],
+   "text": "Baron Gyllengranat på min för¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1694,
+    1530,
+    2593,
+    1633
+   ],
+   "text": "frågan, hwad til gjörande",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1596,
+    2630,
+    1702
+   ],
+   "text": "woro i fahl owäsende emellan",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2283,
+    1660,
+    2458,
+    1708
+   ],
+   "text": "swarade",
+   "conf": 0.916
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2334,
+    1668,
+    2570,
+    1743
+   ],
+   "text": "at det",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1670,
+    2316,
+    1769
+   ],
+   "text": "Ständerne upstode.",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1689,
+    1732,
+    2625,
+    1826
+   ],
+   "text": "skulle wara ganska olyckligt",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1692,
+    1791,
+    2614,
+    1889
+   ],
+   "text": "som sådant under Konungens",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1797,
+    1832,
+    1850
+   ],
+   "text": "något",
+   "conf": 0.914
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1688,
+    1869,
+    2606,
+    1960
+   ],
+   "text": "Regering hände och at han",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    1935,
+    2633,
+    2030
+   ],
+   "text": "aldrig deltogo deruti, hwar¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1691,
+    1992,
+    2556,
+    2088
+   ],
+   "text": "med jag äfwen instämde.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1800,
+    2058,
+    2635,
+    2162
+   ],
+   "text": "Det war i detta upfåt jag",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    2125,
+    2628,
+    2226
+   ],
+   "text": "communicerade Baron Gyllengra¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2504,
+    2199,
+    2630,
+    2259
+   ],
+   "text": "nabs",
+   "conf": 0.763
+  }
+ ]
+}

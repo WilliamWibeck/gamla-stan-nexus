@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0046_t1.jpg",
+ "width": 934,
+ "height": 898,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    410,
+    676,
+    490
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    465,
+    596,
+    546
+   ],
+   "text": "No 96 til 100.",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    493,
+    657,
+    616
+   ],
+   "text": "Apothecaren",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    579,
+    651,
+    705
+   ],
+   "text": "P: Gillberg",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    649,
+    645,
+    742
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    707,
+    652,
+    802
+   ],
+   "text": "Hust:",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    765,
+    646,
+    853
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    820,
+    594,
+    896
+   ],
+   "text": "1: do",
+   "conf": 0.803
+  }
+ ]
+}

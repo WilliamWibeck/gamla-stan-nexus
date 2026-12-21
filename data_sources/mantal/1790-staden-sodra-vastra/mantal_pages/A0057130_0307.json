@@ -1,0 +1,160 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  4,
+  10,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Evart",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Milon",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 9,
+   "answer": {
+    "head_title": "Guldsmeds",
+    "head_name": "Dor. El: Sauers",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [],
+    "items": [
+     "dubl. fenstl.",
+     "14: mkla"
+    ],
+    "rent": "466 2/3"
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 19,
+   "answer": {
+    "head_title": "Hyrkutsk",
+    "head_name": "No Hallberg",
+    "head_sex": "m",
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "den Jan Chri",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "dreng",
+      "name": "Lars Holm",
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "qvist",
+      "name": "Ol: Söderström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "And: Kihlberg",
+      "name": "And: Kihlberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       31
+      ]
+     }
+    ],
+    "items": [
+     "2 wagnar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 26,
+   "answer": {
+    "head_title": "Sergeanten",
+    "head_name": "Joh: Ollonmarck.",
+    "head_sex": null,
+    "head_age": 58,
+    "widow": false,
+    "people": [
+     {
+      "role": "dottren",
+      "name": "Soph.",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Magd",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "pigor",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "Hust."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  10,
+  20
+ ]
+}

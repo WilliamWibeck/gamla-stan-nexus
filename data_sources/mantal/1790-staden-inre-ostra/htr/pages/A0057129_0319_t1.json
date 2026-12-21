@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0319_t1.jpg",
+ "width": 892,
+ "height": 1097,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    363,
+    640,
+    457
+   ],
+   "text": "Transport",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    407,
+    457,
+    500
+   ],
+   "text": "N: 795.",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    460,
+    622,
+    595
+   ],
+   "text": "Organisten Abr.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    545,
+    612,
+    635
+   ],
+   "text": "Medelberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    610,
+    625,
+    726
+   ],
+   "text": "16 2/3 Rhs lön 1: silf. uhr",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    667,
+    637,
+    786
+   ],
+   "text": "Hust.",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    740,
+    637,
+    847
+   ],
+   "text": "don, Er: Pit: Extra",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    823,
+    619,
+    914
+   ],
+   "text": "Cont.n skrifn i Anne",
+   "conf": 0.783
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    888,
+    427,
+    962
+   ],
+   "text": "Coll:",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    937,
+    627,
+    1047
+   ],
+   "text": "12: dubl: fembl.",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    1011,
+    588,
+    1095
+   ],
+   "text": "16: mill do",
+   "conf": 0.89
+  }
+ ]
+}

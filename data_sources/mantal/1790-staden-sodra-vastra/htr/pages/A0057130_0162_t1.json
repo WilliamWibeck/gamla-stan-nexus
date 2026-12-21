@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0162_t1.jpg",
+ "width": 1018,
+ "height": 1148,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    373,
+    674,
+    464
+   ],
+   "text": "Transport",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    98,
+    425,
+    651,
+    555
+   ],
+   "text": "2544 Skrädd: Ad: C:",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    512,
+    652,
+    613
+   ],
+   "text": "Bauman",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    571,
+    644,
+    661
+   ],
+   "text": "Hust.",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    617,
+    624,
+    710
+   ],
+   "text": "dotr: An: St",
+   "conf": 0.836
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    680,
+    650,
+    787
+   ],
+   "text": "pigan",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    779,
+    649,
+    916
+   ],
+   "text": "Hs Bokhåll:",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    876,
+    598,
+    991
+   ],
+   "text": "Joh: Ulr: Egge¬",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    932,
+    621,
+    1014
+   ],
+   "text": "Sigd uti",
+   "conf": 0.672
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    986,
+    467,
+    1069
+   ],
+   "text": "hos Geyer.",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    1022,
+    644,
+    1112
+   ],
+   "text": "dräng: Jan Gust:",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1072,
+    644,
+    1146
+   ],
+   "text": "Pilgren",
+   "conf": 0.944
+  }
+ ]
+}

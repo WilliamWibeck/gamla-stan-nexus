@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0133_t2.jpg",
+ "width": 908,
+ "height": 1251,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    23,
+    649,
+    176
+   ],
+   "text": "Klädståndet",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    250,
+    136,
+    512,
+    238
+   ],
+   "text": "No 33.",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    254,
+    655,
+    383
+   ],
+   "text": "Wacktkarlen",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    345,
+    667,
+    449
+   ],
+   "text": "wid SlottsCancell",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    411,
+    644,
+    502
+   ],
+   "text": "Lars Walgren",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    478,
+    647,
+    602
+   ],
+   "text": "ej skrifven för i fjohl",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    595,
+    565,
+    676
+   ],
+   "text": "N: 314a 315.",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    115,
+    667,
+    652,
+    808
+   ],
+   "text": "40 Chroshandl.",
+   "conf": 0.771
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    731,
+    633,
+    845
+   ],
+   "text": "A: Dassau",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    797,
+    631,
+    869
+   ],
+   "text": "1: gs usa",
+   "conf": 0.801
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    418,
+    846,
+    633,
+    923
+   ],
+   "text": "Hust.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    889,
+    608,
+    966
+   ],
+   "text": "1: gå uhr",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    938,
+    636,
+    1034
+   ],
+   "text": "3 Sr 1 dr",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    1001,
+    649,
+    1113
+   ],
+   "text": "Jungfru Gahm",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    1081,
+    404,
+    1136
+   ],
+   "text": "Brodern",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    1076,
+    643,
+    1191
+   ],
+   "text": "Bokhål: Carl",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    1119,
+    431,
+    1194
+   ],
+   "text": "Bokhål",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1141,
+    619,
+    1224
+   ],
+   "text": "Dassau",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1192,
+    630,
+    1245
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.859
+  }
+ ]
+}

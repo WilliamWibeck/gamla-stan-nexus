@@ -1,0 +1,131 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  2,
+  11,
+  12,
+  18,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Boktryckare",
+    "head_name": "Apehul: Jac. Qväderlöf",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Lund",
+      "count": 1,
+      "ages": [
+       25,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "hos Zetterberg N: 156",
+     "Sjöms Hust:",
+     "An: Cath: Lund",
+     "ström.",
+     "man rymd."
+    ],
+    "rent": "N: 156"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Dödgrafwaren",
+    "head_name": "Er: Westerberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Lieuten:",
+     "utan lön och pension"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": "Kong. HofMusi",
+    "head_name": "Joh: Grafström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 27,
+   "answer": {
+    "head_title": "Lagnay Hust",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Stina Kinblom",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uhn"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  18,
+  20
+ ]
+}

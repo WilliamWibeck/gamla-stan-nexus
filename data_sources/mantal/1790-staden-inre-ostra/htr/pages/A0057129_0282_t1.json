@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0282_t1.jpg",
+ "width": 913,
+ "height": 1202,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    439,
+    661,
+    523
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    493,
+    651,
+    614
+   ],
+   "text": "S: 25 Besökarne",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    579,
+    648,
+    713
+   ],
+   "text": "Manritz Hartkopf",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    657,
+    646,
+    788
+   ],
+   "text": "Hust.",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    432,
+    733,
+    609,
+    816
+   ],
+   "text": "1 dr",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    427,
+    792,
+    599,
+    886
+   ],
+   "text": "1 Dr",
+   "conf": 0.847
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    855,
+    650,
+    963
+   ],
+   "text": "pigan",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    984,
+    648,
+    1119
+   ],
+   "text": "Jungfru Sara",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    1068,
+    638,
+    1196
+   ],
+   "text": "Gr: Röpke",
+   "conf": 0.963
+  }
+ ]
+}

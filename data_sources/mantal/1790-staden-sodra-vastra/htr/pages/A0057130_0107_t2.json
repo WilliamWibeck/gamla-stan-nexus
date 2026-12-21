@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0107_t2.jpg",
+ "width": 908,
+ "height": 956,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    3,
+    574,
+    87
+   ],
+   "text": "2 dr Sara",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    180,
+    14,
+    646,
+    79
+   ],
+   "text": "2 do Sara",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    274,
+    52,
+    583,
+    131
+   ],
+   "text": "Joha Ma",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    53,
+    567,
+    137
+   ],
+   "text": "Joha Ma",
+   "conf": 0.945
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    103,
+    644,
+    203
+   ],
+   "text": "Kokerskan Lina",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    178,
+    103,
+    644,
+    206
+   ],
+   "text": "Kokerskan Lena",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    163,
+    603,
+    255
+   ],
+   "text": "Lindforss",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    308,
+    163,
+    600,
+    256
+   ],
+   "text": "Lindforss",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    236,
+    645,
+    328
+   ],
+   "text": "2 pigor",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    400,
+    235,
+    639,
+    343
+   ],
+   "text": "2 pigor",
+   "conf": 0.965
+  }
+ ]
+}

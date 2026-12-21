@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0254_t2.jpg",
+ "width": 908,
+ "height": 1255,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    223,
+    3,
+    481,
+    75
+   ],
+   "text": "Contoir",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    31,
+    645,
+    117
+   ],
+   "text": "dotr: An: Em:",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    96,
+    649,
+    208
+   ],
+   "text": "3 pigor",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    171,
+    650,
+    289
+   ],
+   "text": "1: rum med sedan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    261,
+    584,
+    335
+   ],
+   "text": "Menaler.",
+   "conf": 0.786
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    370,
+    657,
+    501
+   ],
+   "text": "Bokhandl:",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    471,
+    558,
+    562
+   ],
+   "text": "Is: Utter",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    528,
+    647,
+    601
+   ],
+   "text": "1. Sr usa",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    576,
+    648,
+    677
+   ],
+   "text": "Bodber: Pet:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    644,
+    653,
+    741
+   ],
+   "text": "Beckendorff",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    709,
+    648,
+    763
+   ],
+   "text": "1: Puse.",
+   "conf": 0.715
+  }
+ ]
+}

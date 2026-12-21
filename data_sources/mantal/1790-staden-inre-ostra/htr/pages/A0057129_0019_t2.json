@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0019_t2.jpg",
+ "width": 862,
+ "height": 974,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    0,
+    482,
+    23
+   ],
+   "text": "Den 1747",
+   "conf": 0.415
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    0,
+    611,
+    82
+   ],
+   "text": "Posk peng.r 111: 5: v",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    48,
+    432,
+    150
+   ],
+   "text": "70: Dr Spt",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    113,
+    602,
+    194
+   ],
+   "text": "2 pigor",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    173,
+    563,
+    266
+   ],
+   "text": "5 dubbla fönster",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    251,
+    408,
+    322
+   ],
+   "text": "3 fella",
+   "conf": 0.79
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    84,
+    291,
+    593,
+    436
+   ],
+   "text": "50. Klockaren Er:",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    381,
+    595,
+    468
+   ],
+   "text": "Hedberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    443,
+    598,
+    517
+   ],
+   "text": "1: guldehr.",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    480,
+    648,
+    614
+   ],
+   "text": "Skost peng: Rs: 50",
+   "conf": 0.733
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    546,
+    623,
+    638
+   ],
+   "text": "Lön — 10",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    569,
+    385,
+    638
+   ],
+   "text": "dön",
+   "conf": 0.643
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    606,
+    630,
+    693
+   ],
+   "text": "Fostardn",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    668,
+    630,
+    789
+   ],
+   "text": "Gossen h: Höglind",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    743,
+    624,
+    835
+   ],
+   "text": "1: sistl uti",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    804,
+    620,
+    910
+   ],
+   "text": "2 pegor",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    856,
+    566,
+    962
+   ],
+   "text": "6 kalla fönster",
+   "conf": 0.899
+  }
+ ]
+}

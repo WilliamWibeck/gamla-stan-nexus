@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  4,
+  21,
+  25,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 3,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Siden Fabriqu"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 20,
+   "answer": {
+    "head_title": "Kramhandl",
+    "head_name": "Carl Jungqvist",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Apper Mathi",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Juslén",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Boman",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: gd uti",
+     "1: Sr uhr",
+     "1: Sn uhr",
+     "1: rum med sedan",
+     "mubler.",
+     "1: par wagnshästar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 23,
+   "answer": {
+    "head_title": "Fabriqueuren",
+    "head_name": "And: Stenbergs",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 26,
+   "answer": {
+    "head_title": "Controlleuren och Boktryckaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 37,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl Gust: Cronland",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hust",
+      "count": 1,
+      "ages": [
+       15,
+       15,
+       16,
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Sara H: Kumbling",
+      "count": 2,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Mr Caisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Apten Samt",
+      "count": 7,
+      "ages": [
+       2,
+       3,
+       9,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Rumström",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "7: dubl: fenstl"
+    ],
+    "rent": "Enbor sin andel."
+   }
+  }
+ ],
+ "heads": [
+  4,
+  21,
+  25,
+  27
+ ]
+}

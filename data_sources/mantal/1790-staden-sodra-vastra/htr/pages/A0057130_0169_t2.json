@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0169_t2.jpg",
+ "width": 1086,
+ "height": 1550,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    0,
+    669,
+    111
+   ],
+   "text": "1. arbetshäst",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    81,
+    646,
+    213
+   ],
+   "text": "260dygtrar And:",
+   "conf": 0.735
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    140,
+    768,
+    234
+   ],
+   "text": "Hellström 2.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    198,
+    641,
+    266
+   ],
+   "text": "1. Suhr",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    218,
+    743,
+    326
+   ],
+   "text": "Pehr Ramström",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    455,
+    300,
+    687,
+    382
+   ],
+   "text": "1. Sr Lisa",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    310,
+    603,
+    463
+   ],
+   "text": "hosdreng Hans",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    399,
+    666,
+    491
+   ],
+   "text": "Persson",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    462,
+    655,
+    577
+   ],
+   "text": "2 pigor.",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    596,
+    693,
+    735
+   ],
+   "text": "Husdrengs Hust:",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    699,
+    690,
+    788
+   ],
+   "text": "St: Hallberg",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    763,
+    704,
+    860
+   ],
+   "text": "man hos Stats 2dr",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    835,
+    713,
+    926
+   ],
+   "text": "Secrect. Bentzalstierna",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    925,
+    682,
+    1052
+   ],
+   "text": "Victualia Gandt¬",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    218,
+    1019,
+    589,
+    1127
+   ],
+   "text": "J. O. Lidin",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    472,
+    1078,
+    696,
+    1163
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    1116,
+    680,
+    1244
+   ],
+   "text": "Stadgeßen And",
+   "conf": 0.816
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    1201,
+    691,
+    1303
+   ],
+   "text": "Lindström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    500,
+    1248,
+    701,
+    1347
+   ],
+   "text": "1. Suhr",
+   "conf": 0.854
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "version": 2,
+ "n_lines": 40,
+ "model_heads": [
+  2,
+  8,
+  16,
+  22,
+  28,
+  33,
+  35,
+  38
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Assessoren och Post\nInspectoren",
+    "head_name": "N: M: Rulander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "goss",
+      "name": "usa",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "Kamerer",
+      "name": "Strömstens",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "bewis No 722."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 15,
+   "answer": {
+    "head_title": "Laquaij",
+    "head_name": "Änkl Sta Sandström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Lov",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Rdr 294",
+     "21",
+     "4",
+     "23",
+     "dubla fenstl",
+     "2 enkla",
+     "50 Hofmäst: Charta"
+    ],
+    "rent": "294"
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 21,
+   "answer": {
+    "head_title": "Griel",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 24,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10
+      ]
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 Sr uhr",
+     "1: gd uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 27,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Chr: Forssberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "N:s Westerlund",
+      "count": 1,
+      "ages": [
+       28,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       38
+      ]
+     },
+     {
+      "role": "son",
+      "name": "C",
+      "count": 1,
+      "ages": [
+       21
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 32,
+   "answer": {
+    "head_title": "General Lieuten",
+    "head_name": "Hr Baron H: S: Mörner",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gd uhr.",
+     "Kamartjenn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 34,
+   "answer": {
+    "head_title": "Joh: Hoffman",
+    "head_name": "Joh: Hoffman",
+    "head_sex": null,
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 35,
+   "first": 35,
+   "last": 37,
+   "answer": {
+    "head_title": "Kutsken",
+    "head_name": "And Hallberg",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lisa",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 38,
+   "first": 38,
+   "last": 40,
+   "answer": {
+    "head_title": "Laquayor",
+    "head_name": "Hindr. Boin",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Algren",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20,
+       24,
+       4,
+       16
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  16,
+  22,
+  28,
+  33,
+  35,
+  38
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "image": "R0002232_0378.jpg",
+ "width": 3000,
+ "height": 2432,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    651,
+    237,
+    991,
+    334
+   ],
+   "text": "Den 4 Maji",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    295,
+    1351,
+    397
+   ],
+   "text": "bewakning til deß målet",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    383,
+    1327,
+    473
+   ],
+   "text": "kunde blifwa afgjordt;",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    453,
+    1366,
+    546
+   ],
+   "text": "hwilken HäradsHöfdingen Nor¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    516,
+    1377,
+    619
+   ],
+   "text": "dells begäran, actor Borgmä¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    603,
+    1368,
+    704
+   ],
+   "text": "staren Fagerström til Kong. Hof¬",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    678,
+    1368,
+    764
+   ],
+   "text": "Rätten öfwerlemnade at derom,",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    753,
+    1367,
+    848
+   ],
+   "text": "efter godtfinnande förordna",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    835,
+    1367,
+    929
+   ],
+   "text": "och blef Häradshöfdingen",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    905,
+    1344,
+    1020
+   ],
+   "text": "Norden i förmaket utförd.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    457,
+    981,
+    1357,
+    1074
+   ],
+   "text": "Därefter instältes Secre¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    1051,
+    1358,
+    1152
+   ],
+   "text": "teraren Johan von Engeström,",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    1131,
+    1368,
+    1225
+   ],
+   "text": "uti hwars närwaro Berg¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    1200,
+    1369,
+    1309
+   ],
+   "text": "mästaren Fagerström, til be¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    1259,
+    1395,
+    1375
+   ],
+   "text": "swarande af Secreterarens näst¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    1343,
+    1377,
+    1423
+   ],
+   "text": "ledne dag inlemnade för¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    1416,
+    1338,
+    1497
+   ],
+   "text": "klaring, endast sade sig",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    1484,
+    1358,
+    1597
+   ],
+   "text": "böra gjöra den anmärk¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    1547,
+    1370,
+    1662
+   ],
+   "text": "ning, at den kundskap Se¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    1620,
+    1378,
+    1746
+   ],
+   "text": "creteraren von Engeström er¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    1697,
+    1364,
+    1818
+   ],
+   "text": "hållit, om den förestående",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    380,
+    1781,
+    1351,
+    1905
+   ],
+   "text": "stora olycka, som samma",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    1859,
+    1332,
+    1978
+   ],
+   "text": "dag Konungen drabbat,",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    1923,
+    1347,
+    2032
+   ],
+   "text": "warit af det föregående",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    2006,
+    1340,
+    2117
+   ],
+   "text": "så tilräckeligen uplyst, at",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    2083,
+    1361,
+    2181
+   ],
+   "text": "Secreteraren von Engeström",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2769,
+    133,
+    2826,
+    202
+   ],
+   "text": "36.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1916,
+    229,
+    2309,
+    332
+   ],
+   "text": "Den 4 Maji",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1661,
+    273,
+    2606,
+    377
+   ],
+   "text": "emot sin undersåteliga ed",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1659,
+    357,
+    2611,
+    468
+   ],
+   "text": "hwarken bordt underlåta",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1675,
+    440,
+    2629,
+    519
+   ],
+   "text": "at derom inhämta närma¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1664,
+    506,
+    2649,
+    605
+   ],
+   "text": "re Kundskap, eller uptäcka",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1648,
+    592,
+    2635,
+    692
+   ],
+   "text": "hwad fara efter hans er¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1659,
+    657,
+    2645,
+    749
+   ],
+   "text": "kända wettskap warit å får",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1653,
+    718,
+    2650,
+    825
+   ],
+   "text": "de. dertil fordrades efter",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2193,
+    786,
+    2279,
+    841
+   ],
+   "text": "icke",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1648,
+    799,
+    2669,
+    907
+   ],
+   "text": "Actors tanka intet någonbe¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2203,
+    800,
+    2666,
+    894
+   ],
+   "text": "utat någonbe¬",
+   "conf": 0.85
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1649,
+    809,
+    2168,
+    910
+   ],
+   "text": "Actors tanka.",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1652,
+    892,
+    2646,
+    981
+   ],
+   "text": "wisning, emedan uptäckan¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1644,
+    956,
+    2670,
+    1052
+   ],
+   "text": "det deß förutan både kun¬",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1647,
+    1034,
+    2638,
+    1124
+   ],
+   "text": "nat och bordt skje samt en¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1657,
+    1110,
+    2617,
+    1204
+   ],
+   "text": "som warit tilräkelig at",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1657,
+    1163,
+    2643,
+    1272
+   ],
+   "text": "möta och afböya en befa¬",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1659,
+    1254,
+    2607,
+    1338
+   ],
+   "text": "rad olycka. Ehwad färg",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1675,
+    1322,
+    2601,
+    1412
+   ],
+   "text": "Secreteraren von Engeström",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1672,
+    1402,
+    2640,
+    1489
+   ],
+   "text": "sökt sätta på sitt upföran.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1676,
+    1444,
+    2646,
+    1550
+   ],
+   "text": "de, kunde dock hans förhål¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1664,
+    1522,
+    2656,
+    1613
+   ],
+   "text": "lande aldrig förswaras, hwar¬",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1674,
+    1614,
+    2666,
+    1695
+   ],
+   "text": "ken deruti, at han efter¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1662,
+    1691,
+    2675,
+    1790
+   ],
+   "text": "låtit hwad nu blifwit nämt",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1676,
+    1766,
+    2641,
+    1851
+   ],
+   "text": "eller i det stillatigande,",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1677,
+    1841,
+    2616,
+    1953
+   ],
+   "text": "hwarmed han längre",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1683,
+    1893,
+    2655,
+    1990
+   ],
+   "text": "tid hållit den kundskap",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1681,
+    1981,
+    2635,
+    2078
+   ],
+   "text": "dold, som om uproriska",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1695,
+    2049,
+    2641,
+    2144
+   ],
+   "text": "öfwerläggningar warit",
+   "conf": 0.996
+  }
+ ]
+}

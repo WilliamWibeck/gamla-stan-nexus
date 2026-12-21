@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0032_t3.jpg",
+ "width": 950,
+ "height": 1158,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    80,
+    689,
+    185
+   ],
+   "text": "Secretern i Kr: Coll",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    163,
+    679,
+    271
+   ],
+   "text": "A: H: Stenius",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    223,
+    660,
+    306
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    275,
+    664,
+    349
+   ],
+   "text": "frun",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    328,
+    654,
+    405
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    358,
+    681,
+    495
+   ],
+   "text": "Systerdote C: Bog¬",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    434,
+    634,
+    499
+   ],
+   "text": "man",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    474,
+    649,
+    564
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    526,
+    516,
+    676,
+    606
+   ],
+   "text": "son",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    436,
+    565,
+    675,
+    695
+   ],
+   "text": "Spegortz",
+   "conf": 0.77
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    655,
+    664,
+    745
+   ],
+   "text": "1: rum med sidan",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    729,
+    597,
+    827
+   ],
+   "text": "Meubler.",
+   "conf": 0.968
+  }
+ ]
+}

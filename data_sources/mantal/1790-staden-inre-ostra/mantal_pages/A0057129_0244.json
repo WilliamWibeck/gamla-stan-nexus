@@ -1,0 +1,139 @@
+{
+ "version": 2,
+ "n_lines": 16,
+ "model_heads": [
+  2,
+  5,
+  12,
+  13,
+  15
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Hof Laquaijen",
+    "head_name": "Er: Hamberg",
+    "head_sex": null,
+    "head_age": 66,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 11,
+   "answer": {
+    "head_title": "Skrädd: Mr",
+    "head_name": "Bt Runqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "eqvipage",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. gulduhr",
+     "Husal.",
+     "1: Eqvipage Häst."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "And:",
+    "head_name": "Sundell",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "Pet",
+      "name": "G: Reuterström",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "Er",
+      "name": "Eklund",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 16,
+   "answer": {
+    "head_title": "Gobar",
+    "head_name": "Er: Lindroth",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh",
+      "count": 1,
+      "ages": [
+       13
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Knu",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  12,
+  15
+ ]
+}

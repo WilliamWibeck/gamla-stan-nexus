@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0192_t3.jpg",
+ "width": 908,
+ "height": 1183,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    81,
+    644,
+    208
+   ],
+   "text": "Skomak: gesäl",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    183,
+    647,
+    308
+   ],
+   "text": "Carl Fr: Söderdahl",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    260,
+    641,
+    377
+   ],
+   "text": "hust:",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    345,
+    632,
+    447
+   ],
+   "text": "hos Timan N: 662.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    530,
+    644,
+    688
+   ],
+   "text": "Bisökare änkt",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    654,
+    643,
+    762
+   ],
+   "text": "St: Bergqvist",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    722,
+    632,
+    822
+   ],
+   "text": "1: do 1 dr",
+   "conf": 0.856
+  }
+ ]
+}

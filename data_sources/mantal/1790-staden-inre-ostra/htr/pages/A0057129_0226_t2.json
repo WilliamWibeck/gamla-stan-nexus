@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0226_t2.jpg",
+ "width": 933,
+ "height": 1279,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    7,
+    665,
+    105
+   ],
+   "text": "Frälse Fogde",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    73,
+    648,
+    175
+   ],
+   "text": "änk. St: Mr:",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    141,
+    647,
+    237
+   ],
+   "text": "Wessman",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    190,
+    655,
+    301
+   ],
+   "text": "modren Sjöm",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    253,
+    666,
+    370
+   ],
+   "text": "änk. Lisa Ottman",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    376,
+    666,
+    507
+   ],
+   "text": "StadsMåhln",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    241,
+    469,
+    650,
+    594
+   ],
+   "text": "Gust: Rahm",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    531,
+    644,
+    648
+   ],
+   "text": "Hust.",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    426,
+    609,
+    652,
+    682
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    686,
+    671,
+    819
+   ],
+   "text": "Skrädd: Gesäl",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    785,
+    648,
+    881
+   ],
+   "text": "J: Wellander¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    856,
+    648,
+    944
+   ],
+   "text": "hos Sundman N: 623.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    959,
+    673,
+    1078
+   ],
+   "text": "Mjölnare dreng",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    214,
+    1043,
+    672,
+    1172
+   ],
+   "text": "Hust. Björling",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    1104,
+    659,
+    1213
+   ],
+   "text": "man skrifs i Söder",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    1185,
+    667,
+    1267
+   ],
+   "text": "Strämqvarn N: 624.",
+   "conf": 0.94
+  }
+ ]
+}

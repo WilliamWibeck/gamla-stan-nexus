@@ -1,0 +1,60 @@
+{
+ "image": "A0057130_0313_t1.jpg",
+ "width": 676,
+ "height": 823,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    375,
+    413,
+    450
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    6,
+    421,
+    412,
+    534
+   ],
+   "text": "Afskad. Sergeanten",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1,
+    495,
+    401,
+    604
+   ],
+   "text": "M: Mengel",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    652,
+    438,
+    814
+   ],
+   "text": "Ma",
+   "conf": 0.839
+  }
+ ]
+}

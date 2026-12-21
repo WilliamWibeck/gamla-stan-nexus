@@ -1,0 +1,148 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  11,
+  17,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Controlleuren",
+    "head_name": "Carl: Kammarhansson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Er: Jo¬hansson",
+      "count": 1,
+      "ages": [
+       4,
+       4,
+       4,
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1: do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 15,
+   "answer": {
+    "head_title": "R Gros Handl:",
+    "head_name": "Wretmans Husnyttjas til egit behof.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "enk",
+      "name": null,
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [
+     "fenstl"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 22,
+   "answer": {
+    "head_title": "Badaren",
+    "head_name": "C: G:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "systran",
+      "name": "An: Lisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "apsäl",
+      "name": "C: F:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr.",
+     "1. gd uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 36,
+   "answer": {
+    "head_title": "Caldoven",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Ol: Olofsson",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       26,
+       25
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "St: Lisa Nyman",
+      "count": 1,
+      "ages": [
+       25,
+       16
+      ]
+     }
+    ],
+    "items": [
+     "1: Cqvipags häst.",
+     "26: dubel: fem st.",
+     "11: ankla do"
+    ],
+    "rent": "208: 16"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  17,
+  23
+ ]
+}

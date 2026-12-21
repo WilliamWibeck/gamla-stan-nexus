@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0182_t3.jpg",
+ "width": 879,
+ "height": 887,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    72,
+    636,
+    178
+   ],
+   "text": "Skrädd: Gehulr",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    140,
+    626,
+    246
+   ],
+   "text": "Joh: Lindholm",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    214,
+    620,
+    310
+   ],
+   "text": "1: silf. use",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    265,
+    609,
+    374
+   ],
+   "text": "Hust.",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    331,
+    599,
+    433
+   ],
+   "text": "1: Sn 1: do",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    409,
+    583,
+    514
+   ],
+   "text": "hos Hellberg N: 487.",
+   "conf": 0.975
+  }
+ ]
+}

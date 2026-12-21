@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0124_t2.jpg",
+ "width": 895,
+ "height": 963,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    53,
+    642,
+    152
+   ],
+   "text": "Stads Actuarien",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    123,
+    608,
+    212
+   ],
+   "text": "P: Norberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    180,
+    624,
+    271
+   ],
+   "text": "1. do uhr.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    305,
+    639,
+    422
+   ],
+   "text": "Ext: Post Cont:n",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    370,
+    627,
+    502
+   ],
+   "text": "skrif.n Lars",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    433,
+    633,
+    537
+   ],
+   "text": "Askerqvist",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    480,
+    635,
+    584
+   ],
+   "text": "1: do uhr",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    550,
+    622,
+    700
+   ],
+   "text": "Klädståndet",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    649,
+    519,
+    760
+   ],
+   "text": "No 65.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    759,
+    643,
+    898
+   ],
+   "text": "Stahlmakare",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    845,
+    646,
+    954
+   ],
+   "text": "ämbetets Bod",
+   "conf": 0.897
+  }
+ ]
+}

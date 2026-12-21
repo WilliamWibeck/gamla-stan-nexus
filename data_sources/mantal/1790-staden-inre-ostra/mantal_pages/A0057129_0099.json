@@ -1,0 +1,189 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  6,
+  18,
+  22,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "Florin",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "man",
+      "name": "på Slottan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 17,
+   "answer": {
+    "head_title": "Koiken vid Kong.",
+    "head_name": "Hofvetz Ande",
+    "head_sex": null,
+    "head_age": 51,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Folckert",
+      "count": 1,
+      "ages": [
+       15,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Br. Lov.",
+      "count": 1,
+      "ages": [
+       15,
+       15
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       68
+      ]
+     },
+     {
+      "role": "tjenstl",
+      "name": "An: H:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "håller Cafféskju",
+      "name": "Wult",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf: uhr",
+     "Häste"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Lotta Meurling",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 29,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "Pehr Hamar",
+    "head_sex": null,
+    "head_age": 35,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Gosar Jan Igelbeck",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "son",
+      "name": "And:r",
+      "count": 1,
+      "ages": [
+       12
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 31,
+   "answer": {
+    "head_title": "Kongl: Maijts och Kronans Hus",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  6,
+  18,
+  22,
+  30
+ ]
+}

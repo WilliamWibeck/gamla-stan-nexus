@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0225_t3.jpg",
+ "width": 911,
+ "height": 1163,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    29,
+    664,
+    157
+   ],
+   "text": "Hall Skomak",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    110,
+    639,
+    214
+   ],
+   "text": "Martin Hauste",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    178,
+    644,
+    288
+   ],
+   "text": "Hust.",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    236,
+    678,
+    346
+   ],
+   "text": "Dotr: An: Cath.",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    313,
+    680,
+    426
+   ],
+   "text": "gossen And: Rolanders",
+   "conf": 0.948
+  }
+ ]
+}

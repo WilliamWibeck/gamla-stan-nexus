@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0175_t3.jpg",
+ "width": 834,
+ "height": 762,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    42,
+    614,
+    137
+   ],
+   "text": "Do Ma Lena",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    97,
+    620,
+    211
+   ],
+   "text": "Löfgren",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    160,
+    614,
+    268
+   ],
+   "text": "man hos Brukspat:",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    235,
+    619,
+    338
+   ],
+   "text": "Wretman. son",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    299,
+    621,
+    394
+   ],
+   "text": "Swägerskan",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    364,
+    605,
+    443
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  }
+ ]
+}

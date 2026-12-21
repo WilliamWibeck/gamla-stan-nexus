@@ -1,0 +1,198 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  15,
+  20,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 14,
+   "answer": {
+    "head_title": "Skräddaren",
+    "head_name": "And. Nyströms Hus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Julel",
+      "name": "Junst",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Bco",
+      "name": "Kamererar",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "J",
+      "name": "Winge",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "V",
+      "name": "Stockholms",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Trägsmäst.",
+      "name": "vins.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Cath:a",
+      "name": "Lungenberg",
+      "count": 1,
+      "ages": [
+       78,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "4 mk. do",
+     "1: silf. uti"
+    ],
+    "rent": "135."
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 19,
+   "answer": {
+    "head_title": "Peruque mak.",
+    "head_name": "N. Wahlberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gosum",
+      "name": "Carl Jac:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Edman",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 30,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Anders Nyström",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Anders Normarck",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "Anders Normarck",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "goss",
+      "name": "Gustav Björck",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Anke G: Gr.",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Qvast",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uhr",
+     "Hust.",
+     "1: den 2 dr",
+     "2 Gosar"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 32,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Ulr.",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "lotta",
+      "name": "Lind",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  15,
+  20,
+  31
+ ]
+}

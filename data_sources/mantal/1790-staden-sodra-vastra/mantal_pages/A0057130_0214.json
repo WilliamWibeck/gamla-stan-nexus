@@ -1,0 +1,178 @@
+{
+ "version": 2,
+ "n_lines": 28,
+ "model_heads": [
+  2,
+  13,
+  18,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Johan Witting",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 12,
+   "answer": {
+    "head_title": "Af. Commissn",
+    "head_name": "De Rouveraijs",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Mstr",
+      "name": null,
+      "count": 66,
+      "ages": [
+       19,
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "dubl",
+      "name": null,
+      "count": 14,
+      "ages": []
+     },
+     {
+      "role": "enkla",
+      "name": null,
+      "count": 7,
+      "ages": []
+     }
+    ],
+    "items": [
+     "senstl"
+    ],
+    "rent": "årl. hyra"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 17,
+   "answer": {
+    "head_title": "De Rouveray",
+    "head_name": "De Rouveray",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Br: R:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Hykert",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. Sr uhr",
+     "60 Lagnay hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 26,
+   "answer": {
+    "head_title": "Söderlund",
+    "head_name": "Söderlund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "skrift på Slot",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "bock",
+      "name": "hos Grefve Sten",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "timmerdreng",
+      "name": "An: Bergström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "krigsfiscalen",
+      "name": "",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 28,
+   "answer": {
+    "head_title": "Sn",
+    "head_name": "Jac: Axel Ollenqvist",
+    "head_sex": null,
+    "head_age": 60,
+    "widow": false,
+    "people": [],
+    "items": [
+     "uhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  13,
+  18,
+  27
+ ]
+}

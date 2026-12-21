@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0229_t2.jpg",
+ "width": 901,
+ "height": 897,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    39,
+    550,
+    128
+   ],
+   "text": "N: 554 til 556.",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    98,
+    648,
+    225
+   ],
+   "text": "Sockerbagare",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    18,
+    58,
+    101,
+    316
+   ],
+   "text": "48",
+   "conf": 0.349
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    178,
+    656,
+    279
+   ],
+   "text": "H: Starck",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    238,
+    649,
+    334
+   ],
+   "text": "1: do uhr",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    300,
+    641,
+    406
+   ],
+   "text": "årl: hyra",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    372,
+    632,
+    479
+   ],
+   "text": "Rsr 55: 26: 8.",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    433,
+    665,
+    547
+   ],
+   "text": "10: dubl: fenstl",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    509,
+    639,
+    615
+   ],
+   "text": "drängen Er:",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    579,
+    685,
+    675
+   ],
+   "text": "Lännström",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    646,
+    630,
+    771
+   ],
+   "text": "Gossen Gust:",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    716,
+    684,
+    813
+   ],
+   "text": "Fogman",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    795,
+    628,
+    854
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  }
+ ]
+}

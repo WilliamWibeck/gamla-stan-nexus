@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0257_t1.jpg",
+ "width": 881,
+ "height": 1241,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    387,
+    372,
+    634,
+    458
+   ],
+   "text": "Transport",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    433,
+    618,
+    565
+   ],
+   "text": "Wacktmäst.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    515,
+    615,
+    622
+   ],
+   "text": "And: Broberg",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    156,
+    594,
+    523,
+    704
+   ],
+   "text": "vid HofCont:",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    618,
+    606,
+    745
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    376,
+    687,
+    624,
+    807
+   ],
+   "text": "hust.",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    760,
+    566,
+    862
+   ],
+   "text": "2 do",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    829,
+    630,
+    965
+   ],
+   "text": "Fadren Bonden",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    926,
+    622,
+    1058
+   ],
+   "text": "Hans Jöransson",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    1006,
+    624,
+    1082
+   ],
+   "text": "pigan",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    1049,
+    634,
+    1194
+   ],
+   "text": "håller Krog",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    1122,
+    555,
+    1227
+   ],
+   "text": "No 606.",
+   "conf": 0.991
+  }
+ ]
+}

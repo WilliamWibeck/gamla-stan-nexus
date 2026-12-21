@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0234_t2.jpg",
+ "width": 905,
+ "height": 1005,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    1,
+    689,
+    114
+   ],
+   "text": "Boktryckare",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    101,
+    4,
+    190,
+    118
+   ],
+   "text": "46",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    79,
+    633,
+    214
+   ],
+   "text": "Gesäl: Er:",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    153,
+    603,
+    234
+   ],
+   "text": "Hessler.",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    210,
+    629,
+    304
+   ],
+   "text": "hos Esseiffa N: 568.",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    428,
+    261,
+    665,
+    359
+   ],
+   "text": "Hust.",
+   "conf": 0.807
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    462,
+    318,
+    655,
+    400
+   ],
+   "text": "dote",
+   "conf": 0.689
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    121,
+    387,
+    695,
+    522
+   ],
+   "text": "47. Tegelbruksdreng",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    484,
+    684,
+    578
+   ],
+   "text": "änk. Regina",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    540,
+    689,
+    640
+   ],
+   "text": "Lundberg",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    601,
+    645,
+    706
+   ],
+   "text": "son",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    126,
+    688,
+    663,
+    827
+   ],
+   "text": "48 Skrädd. gesäl.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    769,
+    669,
+    866
+   ],
+   "text": "Er: Lind",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    839,
+    537,
+    929
+   ],
+   "text": "fing N: 569.",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    453,
+    860,
+    665,
+    954
+   ],
+   "text": "hustru",
+   "conf": 0.749
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    503,
+    909,
+    650,
+    973
+   ],
+   "text": "son",
+   "conf": 0.924
+  }
+ ]
+}

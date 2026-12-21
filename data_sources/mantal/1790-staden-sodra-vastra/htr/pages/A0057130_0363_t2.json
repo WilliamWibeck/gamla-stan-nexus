@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0363_t2.jpg",
+ "width": 873,
+ "height": 947,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    51,
+    644,
+    213
+   ],
+   "text": "Klockaren och",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    126,
+    616,
+    266
+   ],
+   "text": "Kyrkoskrif:",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    200,
+    648,
+    292
+   ],
+   "text": "And: Wiklöf",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    260,
+    597,
+    354
+   ],
+   "text": "hust.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    313,
+    623,
+    408
+   ],
+   "text": "den And: Brederande",
+   "conf": 0.813
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    366,
+    609,
+    439
+   ],
+   "text": "1: Sr uti",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    409,
+    619,
+    514
+   ],
+   "text": "3 dot",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    482,
+    614,
+    615
+   ],
+   "text": "Dottr: Gust: Soph:",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    127,
+    683,
+    629,
+    826
+   ],
+   "text": "77 Jungfru Gr.",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    762,
+    581,
+    865
+   ],
+   "text": "Lexelia",
+   "conf": 0.926
+  }
+ ]
+}

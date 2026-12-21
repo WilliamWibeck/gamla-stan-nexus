@@ -1,0 +1,113 @@
+{
+ "version": 2,
+ "n_lines": 16,
+ "model_heads": [
+  3,
+  11,
+  14
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dantsmästare",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Stads Dantsmäst."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 9,
+   "answer": {
+    "head_title": "B: Berner",
+    "head_name": "Bernar",
+    "head_sex": null,
+    "head_age": 90,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Tieder",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     },
+     {
+      "role": "son",
+      "name": "D:s Wacktmäst:",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1 silf.",
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 13,
+   "answer": {
+    "head_title": "HofLagnäyen",
+    "head_name": "Gust: Mattbom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1. silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 16,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Do",
+     "Joseph. Reuten",
+     "på Kronotat.",
+     "1. silf. uhr."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  10,
+  14
+ ]
+}

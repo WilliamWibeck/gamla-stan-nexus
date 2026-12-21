@@ -1,0 +1,120 @@
+{
+ "image": "A0057130_0283_t1.jpg",
+ "width": 927,
+ "height": 1012,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    441,
+    410,
+    694,
+    491
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    475,
+    684,
+    591
+   ],
+   "text": "Afsked: Brander",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    539,
+    672,
+    647
+   ],
+   "text": "wacktmäst. Jon:",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    608,
+    632,
+    701
+   ],
+   "text": "Turin",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    431,
+    656,
+    669,
+    758
+   ],
+   "text": "häst",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    724,
+    680,
+    827
+   ],
+   "text": "1 Sr 3 dr 9",
+   "conf": 0.774
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    786,
+    531,
+    904
+   ],
+   "text": "2 do Ulr",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    865,
+    458,
+    951
+   ],
+   "text": "Gr",
+   "conf": 0.637
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    903,
+    671,
+    1004
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  }
+ ]
+}

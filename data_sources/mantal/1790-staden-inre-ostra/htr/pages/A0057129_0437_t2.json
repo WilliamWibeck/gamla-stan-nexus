@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0437_t2.jpg",
+ "width": 932,
+ "height": 1186,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    8,
+    852,
+    145
+   ],
+   "text": "GeneralMajoren",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    82,
+    928,
+    275
+   ],
+   "text": "Grosshandl: Petter ./.",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    210,
+    930,
+    400
+   ],
+   "text": "Grosshandl: Sjöberg",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    367,
+    870,
+    504
+   ],
+   "text": "Directeuren Grils",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    494,
+    930,
+    655
+   ],
+   "text": "Gusthandl. Rosenda",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    618,
+    855,
+    762
+   ],
+   "text": "Directeuren Kysell",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    752,
+    926,
+    913
+   ],
+   "text": "Lagman Spationere",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    886,
+    883,
+    1084
+   ],
+   "text": "Grosshandl. Sjöberg",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    1046,
+    734,
+    1174
+   ],
+   "text": "Dito Björkman",
+   "conf": 0.961
+  }
+ ]
+}

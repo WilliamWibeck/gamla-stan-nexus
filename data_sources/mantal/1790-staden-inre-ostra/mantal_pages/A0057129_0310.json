@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  3,
+  7,
+  14,
+  23,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Corpzandis",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Skepp",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 6,
+   "answer": {
+    "head_title": "borgare här i Staden",
+    "head_name": "Carl Pet: Skonberg",
+    "head_sex": null,
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "sist.",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Coopvandie Skepp"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 13,
+   "answer": {
+    "head_title": "Stockholms",
+    "head_name": "Ernst Dav: Widström",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 21,
+   "answer": {
+    "head_title": "Slägtingen Bn",
+    "head_name": "Bergblom",
+    "head_sex": null,
+    "head_age": 60,
+    "widow": false,
+    "people": [
+     {
+      "role": "ogift",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       27,
+       29
+      ]
+     },
+     {
+      "role": "håller Krog",
+      "name": "N:",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "nådehjonet",
+      "name": "An",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "Scherbert",
+      "name": "Scherbert",
+      "count": 1,
+      "ages": [
+       75
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 27,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Ulr: Gothendahl",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hyra",
+      "name": null,
+      "count": 6,
+      "ages": []
+     },
+     {
+      "role": "en kl:",
+      "name": null,
+      "count": 9,
+      "ages": []
+     }
+    ],
+    "items": [
+     "dubl. fenstl",
+     "en kl: do"
+    ],
+    "rent": "Rs: 66: 32"
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 32,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "M: änk:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Fosterson",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "håller Spisqvr",
+      "count": 1,
+      "ages": [
+       15,
+       26
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "1236"
+   }
+  }
+ ],
+ "heads": [
+  3,
+  7,
+  14,
+  23,
+  28
+ ]
+}

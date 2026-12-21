@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0268_t1.jpg",
+ "width": 912,
+ "height": 1308,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    352,
+    641,
+    456
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    397,
+    629,
+    522
+   ],
+   "text": "Kramhandl.",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    491,
+    633,
+    601
+   ],
+   "text": "Gust: Nordlund",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    548,
+    620,
+    644
+   ],
+   "text": "Hust.",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    600,
+    591,
+    680
+   ],
+   "text": "1 do",
+   "conf": 0.811
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    657,
+    622,
+    743
+   ],
+   "text": "pigan",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    738,
+    638,
+    868
+   ],
+   "text": "Cantorn vid Tri¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    844,
+    642,
+    931
+   ],
+   "text": "mal Scholan och",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    903,
+    629,
+    985
+   ],
+   "text": "Chor Mästl vid",
+   "conf": 0.854
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    961,
+    638,
+    1075
+   ],
+   "text": "Operan Joh: Gust:",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1026,
+    630,
+    1101
+   ],
+   "text": "Bonn",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1081,
+    593,
+    1157
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    1131,
+    652,
+    1215
+   ],
+   "text": "300: Rß: lön vid Opera",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    1186,
+    646,
+    1288
+   ],
+   "text": "20: Tr Spl som Cantor",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    1238,
+    641,
+    1306
+   ],
+   "text": "tynstl",
+   "conf": 0.671
+  }
+ ]
+}

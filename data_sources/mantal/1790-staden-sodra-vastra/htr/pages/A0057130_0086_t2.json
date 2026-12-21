@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0086_t2.jpg",
+ "width": 907,
+ "height": 896,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    10,
+    33,
+    651,
+    167
+   ],
+   "text": "Mr 98 Ext: Cancellisten",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    93,
+    651,
+    174
+   ],
+   "text": "i Inst: Revision",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    151,
+    627,
+    236
+   ],
+   "text": "Sv: Löven¬",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    209,
+    644,
+    334
+   ],
+   "text": "1. gd visa",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    83,
+    314,
+    637,
+    484
+   ],
+   "text": "2/2 99 Hof Skrädd.",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    411,
+    660,
+    539
+   ],
+   "text": "Pet: Lagerqvist",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    8,
+    533,
+    675,
+    678
+   ],
+   "text": "No 11 1/2 Stads Upsyningz",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    622,
+    608,
+    749
+   ],
+   "text": "man Joh: Fr:",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    695,
+    651,
+    791
+   ],
+   "text": "Dickman",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    825,
+    600,
+    891
+   ],
+   "text": "N: 172 til 177.",
+   "conf": 0.948
+  }
+ ]
+}

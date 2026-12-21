@@ -1,0 +1,756 @@
+{
+ "image": "R0002231_0291.jpg",
+ "width": 3000,
+ "height": 2414,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    584,
+    60,
+    974,
+    141
+   ],
+   "text": "Den 5 April",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    95,
+    1382,
+    233
+   ],
+   "text": "han sjelf blefwo olycklig? Ankar¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    186,
+    1337,
+    294
+   ],
+   "text": "Ström swarade, at denna omsorg,",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    238,
+    1374,
+    367
+   ],
+   "text": "efter hwad man lätt kunde förestäl¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    304,
+    1387,
+    433
+   ],
+   "text": "la sig, skulle bestå deruti, at Gref¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    364,
+    1362,
+    483
+   ],
+   "text": "warne skulle råda och biträ¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    442,
+    1366,
+    559
+   ],
+   "text": "da hans hustru, laga så, at",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    500,
+    1359,
+    622
+   ],
+   "text": "hon med Barnen blefwo be¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    561,
+    1341,
+    696
+   ],
+   "text": "skyddade och hjelpte, samt ej",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    622,
+    1265,
+    765
+   ],
+   "text": "råkade i nöd och uselhet.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    632,
+    696,
+    1367,
+    824
+   ],
+   "text": "Actoranhöll häruppå",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    778,
+    1370,
+    895
+   ],
+   "text": "at Kongl: Majts LifDrabanten",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    836,
+    1375,
+    945
+   ],
+   "text": "Lieutenanterne Falkenberg, Wi¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    918,
+    1362,
+    1031
+   ],
+   "text": "gelstierna och Croneborg, efter",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    970,
+    1378,
+    1111
+   ],
+   "text": "föregången anstalt nu i för¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1056,
+    1358,
+    1154
+   ],
+   "text": "maket tilstädes, måtte få med",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1126,
+    1372,
+    1230
+   ],
+   "text": "Ed fästa sine inför Kongl: Hof¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1189,
+    1357,
+    1298
+   ],
+   "text": "Rätten den 22 sistledne Martii",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1277,
+    1382,
+    1385
+   ],
+   "text": "afgifne berättelser om tilgån¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1337,
+    1357,
+    1456
+   ],
+   "text": "gen på Masqueraden, då det",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    1419,
+    1379,
+    1517
+   ],
+   "text": "nedriga mordet å Högstsalige",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1482,
+    1373,
+    1595
+   ],
+   "text": "Hans Kongl. Majt utöfwades;",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1556,
+    1384,
+    1669
+   ],
+   "text": "i hwilken afsigt bemälte Lieute¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    1631,
+    1377,
+    1734
+   ],
+   "text": "nanter förekallades, och sedan",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1711,
+    1382,
+    1831
+   ],
+   "text": "Ankarström förklarat sig ej haf¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    277,
+    1785,
+    1385,
+    1905
+   ],
+   "text": "wa något jäf emot dem at an¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    1862,
+    1366,
+    1980
+   ],
+   "text": "föra, och det ej eller annorledes",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1939,
+    1372,
+    2050
+   ],
+   "text": "utrönas kunde, fingo de med",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    2021,
+    1374,
+    2127
+   ],
+   "text": "hand å Bok aflägga den wan¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    2099,
+    1340,
+    2212
+   ],
+   "text": "liga witnes-Eden, om hwars",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2005,
+    63,
+    2406,
+    131
+   ],
+   "text": "Den 5 April",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    99,
+    2752,
+    201
+   ],
+   "text": "wigt och förbindelse de tjenligen på¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    171,
+    2759,
+    267
+   ],
+   "text": "mintes, med erindran derjemte, at om",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    232,
+    2760,
+    317
+   ],
+   "text": "de, efter förhöret den 22 Martii fort",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    283,
+    2731,
+    393
+   ],
+   "text": "sig til minnes något, som förut ej",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    350,
+    2742,
+    458
+   ],
+   "text": "blifwit omtalt, ålåge dem sådant",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    424,
+    2737,
+    517
+   ],
+   "text": "nu tilkänna gifwa. hwarefter",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    487,
+    2749,
+    587
+   ],
+   "text": "enskilt för hwar och en, i det wån¬",
+   "conf": 0.912
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    546,
+    2741,
+    655
+   ],
+   "text": "ne andras frånwaro, uplästes de¬",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    631,
+    2740,
+    727
+   ],
+   "text": "ras i protocollet för nyßnämn¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    702,
+    2760,
+    798
+   ],
+   "text": "de dag intagna och för dem justera¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    769,
+    2747,
+    881
+   ],
+   "text": "de berättelser, dem de nu ytterli¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    844,
+    2730,
+    948
+   ],
+   "text": "gare erkände, utan förändring",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    914,
+    2662,
+    1010
+   ],
+   "text": "eller tilläggning. Afträdde",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1654,
+    976,
+    2743,
+    1071
+   ],
+   "text": "I anledning af deße witnesmål",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1040,
+    2745,
+    1152
+   ],
+   "text": "tilspordes Ankarström, om han ej för¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    1107,
+    2697,
+    1208
+   ],
+   "text": "ut gjort aftal med någre andren",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1172,
+    2747,
+    1273
+   ],
+   "text": "som skulle ropa, at elden wore lös?",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1656,
+    1239,
+    2748,
+    1350
+   ],
+   "text": "Swarades Nej — det war en idée, som",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1315,
+    2744,
+    1425
+   ],
+   "text": "då i ögnablicket fallit honom in",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    1388,
+    2743,
+    1491
+   ],
+   "text": "för at desto lättare utkomma från",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1456,
+    2207,
+    1546
+   ],
+   "text": "masquerade — Salen",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1759,
+    1515,
+    2737,
+    1638
+   ],
+   "text": "Derefter inkallades Hof-Trum¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1581,
+    2726,
+    1698
+   ],
+   "text": "petaren Örnberg, Pistol smeden",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1656,
+    2731,
+    1767
+   ],
+   "text": "Kauffman och Betjenten Fagerberg,",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1734,
+    2744,
+    1833
+   ],
+   "text": "hwilka och, sedan de ojäfwade swu¬",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1803,
+    2707,
+    1903
+   ],
+   "text": "rit witnes-Eden samt erhållit",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1865,
+    2699,
+    1979
+   ],
+   "text": "tjenlige warningar för menEd,",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1652,
+    1926,
+    2738,
+    2031
+   ],
+   "text": "särskilt hörde, widkändes sine in¬",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    2004,
+    2738,
+    2130
+   ],
+   "text": "för Kong. HofRätten den 18. Martii",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    2080,
+    2733,
+    2191
+   ],
+   "text": "aflagde och utur Protocollet nu up¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2832,
+    108,
+    2916,
+    187
+   ],
+   "text": "112.",
+   "conf": 0.928
+  }
+ ]
+}

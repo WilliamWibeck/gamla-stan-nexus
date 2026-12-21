@@ -1,0 +1,257 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  2,
+  11,
+  16,
+  22,
+  27,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Foderal Mak.",
+    "head_name": "Joseph A: Wallander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       52
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: Sn uhr",
+     "1 gr uhr",
+     "Rdr 27: 37:v.",
+     "outhyrde rum.",
+     "12 dubl: fenstl"
+    ],
+    "rent": "arl. hyra"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 15,
+   "answer": {
+    "head_title": "Ahnsäl",
+    "head_name": "Pehr Herm:",
+    "head_sex": "m",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Bultorp",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Gosen Herm: Wn",
+      "count": 1,
+      "ages": [
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Grabbe",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 20,
+   "answer": {
+    "head_title": "Kram Handl:",
+    "head_name": "Gust: Brasch",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "bodgossen",
+      "name": "Carl A: Lindblad",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "1 g uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 26,
+   "answer": {
+    "head_title": "Skrädd.",
+    "head_name": "Ambete",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hus",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       7,
+       37
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 16,
+      "ages": [
+       27,
+       37,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "16: dubl. fenstl:",
+     "1. enkel do"
+    ],
+    "rent": "RD. 127. 37."
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 31,
+   "answer": {
+    "head_title": "Bisittaren vid krogare Ämb",
+    "head_name": "Gabr: Eklund",
+    "head_sex": null,
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "dr",
+      "name": null,
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "Modren Bonde",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 34,
+   "answer": {
+    "head_title": "änek",
+    "head_name": "An: Ryberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       3,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "håller Krog"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  11,
+  16,
+  22,
+  27,
+  32
+ ]
+}

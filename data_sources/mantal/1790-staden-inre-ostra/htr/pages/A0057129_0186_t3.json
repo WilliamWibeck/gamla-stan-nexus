@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0186_t3.jpg",
+ "width": 870,
+ "height": 1214,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    52,
+    610,
+    194
+   ],
+   "text": "Heyduks änke",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    136,
+    597,
+    243
+   ],
+   "text": "Cath: Lind¬",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    157,
+    363,
+    613,
+    477
+   ],
+   "text": "Walmak. Apso",
+   "conf": 0.742
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    95,
+    446,
+    616,
+    595
+   ],
+   "text": "Margman",
+   "conf": 0.534
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    648,
+    610,
+    751
+   ],
+   "text": "Artill: Sergenats",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    723,
+    615,
+    823
+   ],
+   "text": "hust. Neppiu",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    780,
+    475,
+    875
+   ],
+   "text": "man i fält.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    381,
+    795,
+    586,
+    899
+   ],
+   "text": "2 dr",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    136,
+    864,
+    596,
+    982
+   ],
+   "text": "Swägersk: Ma",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    952,
+    574,
+    1063
+   ],
+   "text": "Hagelberg",
+   "conf": 0.973
+  }
+ ]
+}

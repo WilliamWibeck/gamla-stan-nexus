@@ -1,0 +1,252 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  8,
+  12,
+  15,
+  19,
+  24,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lena Lilja",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 5,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 4,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [
+     "Stads Soldatn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 11,
+   "answer": {
+    "head_title": "Soldat",
+    "head_name": "Hust.",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Gr: Boucht",
+      "count": 1,
+      "ages": [
+       63
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "Am Gr. Westmarck",
+    "head_name": "Am Gr. Westmarck",
+    "head_sex": null,
+    "head_age": 48,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "på Fästning",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 18,
+   "answer": {
+    "head_title": "Hof Stalldrengs",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "el",
+      "name": "Klas",
+      "count": 1,
+      "ages": [
+       55
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Ank. Mr Cloos",
+      "count": 1,
+      "ages": [
+       50,
+       40
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 23,
+   "answer": {
+    "head_title": "Commissarien",
+    "head_name": "Er: Lindgrens",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [],
+    "items": [
+     "19: dubl: fenst",
+     "6: mkl: do"
+    ],
+    "rent": "R: 141: 32."
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 28,
+   "answer": {
+    "head_title": "Uhr Foderalmak",
+    "head_name": "Pehr Åberg",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Joh:",
+      "count": 1,
+      "ages": [
+       20,
+       4,
+       16
+      ]
+     }
+    ],
+    "items": [
+     "silf."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 32,
+   "answer": {
+    "head_title": "Penberg",
+    "head_name": "Gust: Bergqvist",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gosten",
+      "name": "Lars Gering",
+      "count": 1,
+      "ages": [
+       20,
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  8,
+  12,
+  15,
+  19,
+  24,
+  29
+ ]
+}

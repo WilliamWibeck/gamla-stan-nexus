@@ -1,0 +1,60 @@
+{
+ "image": "A0057129_0440_t1.jpg",
+ "width": 839,
+ "height": 939,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    250,
+    675,
+    354
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    551,
+    806,
+    707
+   ],
+   "text": "A andra sivan",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    680,
+    836,
+    820
+   ],
+   "text": "Rsr 8 ß uti 1 sta Ar",
+   "conf": 0.825
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    821,
+    835,
+    937
+   ],
+   "text": "Aikeln Njohund",
+   "conf": 0.922
+  }
+ ]
+}

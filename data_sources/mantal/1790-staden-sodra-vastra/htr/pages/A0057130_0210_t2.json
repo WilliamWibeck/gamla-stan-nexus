@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0210_t2.jpg",
+ "width": 892,
+ "height": 1055,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    25,
+    653,
+    173
+   ],
+   "text": "44 Glasmäst:",
+   "conf": 0.859
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    120,
+    646,
+    216
+   ],
+   "text": "Joh: Dahlin",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    186,
+    631,
+    266
+   ],
+   "text": "1: Do och",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    238,
+    647,
+    333
+   ],
+   "text": "Hust.",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    302,
+    638,
+    437
+   ],
+   "text": "2 Cyrsnr Jan Er¬",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    374,
+    616,
+    438
+   ],
+   "text": "Talen.",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    421,
+    646,
+    507
+   ],
+   "text": "Pet: Flostedt",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    490,
+    634,
+    585
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    110,
+    626,
+    631,
+    764
+   ],
+   "text": "45 Graveuren Lars",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    709,
+    635,
+    807
+   ],
+   "text": "Insulander",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    779,
+    638,
+    886
+   ],
+   "text": "Hust.",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    850,
+    605,
+    952
+   ],
+   "text": "2 dr Mr Gr",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    912,
+    591,
+    1031
+   ],
+   "text": "Hedda A.o",
+   "conf": 0.798
+  }
+ ]
+}

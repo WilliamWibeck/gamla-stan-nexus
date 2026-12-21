@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0241_t1.jpg",
+ "width": 879,
+ "height": 1250,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    359,
+    627,
+    464
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    449,
+    599,
+    557
+   ],
+   "text": "Skomak: Pet:",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    536,
+    617,
+    647
+   ],
+   "text": "Hallgren",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    585,
+    615,
+    678
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    655,
+    623,
+    765
+   ],
+   "text": "Hust.",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    717,
+    612,
+    836
+   ],
+   "text": "1: Sr 1 Dr kr",
+   "conf": 0.826
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    807,
+    627,
+    935
+   ],
+   "text": "Gesäl: Joh: Berg¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    905,
+    554,
+    1000
+   ],
+   "text": "qvist",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    961,
+    622,
+    1097
+   ],
+   "text": "3 Gosm Carl",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    1031,
+    587,
+    1124
+   ],
+   "text": "Gillberg",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    1096,
+    621,
+    1206
+   ],
+   "text": "N: Palm",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    1170,
+    435,
+    1247
+   ],
+   "text": "Carl",
+   "conf": 0.999
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0166_t2.jpg",
+ "width": 942,
+ "height": 1290,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    166,
+    6,
+    617,
+    126
+   ],
+   "text": "Ba Commissar:",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    97,
+    619,
+    198
+   ],
+   "text": "Wm Hethervid",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    156,
+    603,
+    236
+   ],
+   "text": "1: silf. uhr.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    205,
+    611,
+    320
+   ],
+   "text": "den, Bco Fiscalen",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    274,
+    615,
+    354
+   ],
+   "text": "Netherum",
+   "conf": 0.762
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    331,
+    610,
+    429
+   ],
+   "text": "1: siltl. uhr.",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    399,
+    628,
+    489
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    509,
+    615,
+    661
+   ],
+   "text": "HallRätts",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    612,
+    614,
+    697
+   ],
+   "text": "Betjenten",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    673,
+    620,
+    755
+   ],
+   "text": "Er. Lindstahl",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    727,
+    611,
+    818
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    787,
+    619,
+    893
+   ],
+   "text": "Hust.",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    859,
+    626,
+    935
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    903,
+    635,
+    1033
+   ],
+   "text": "Jungfru Lina",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    970,
+    621,
+    1074
+   ],
+   "text": "Br: Lindstedt",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1031,
+    644,
+    1173
+   ],
+   "text": "Fr: Tingström",
+   "conf": 0.978
+  }
+ ]
+}

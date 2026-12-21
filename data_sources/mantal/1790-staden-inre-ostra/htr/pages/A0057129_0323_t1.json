@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0323_t1.jpg",
+ "width": 925,
+ "height": 1228,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    364,
+    661,
+    459
+   ],
+   "text": "Transport",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    440,
+    630,
+    551
+   ],
+   "text": "Consiv: Skepe",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    518,
+    652,
+    635
+   ],
+   "text": "Änk: Billings",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    598,
+    482,
+    708
+   ],
+   "text": "hus.",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    645,
+    649,
+    775
+   ],
+   "text": "årl hyra R: 124:8.",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    720,
+    645,
+    860
+   ],
+   "text": "13: en kl: sanstl.",
+   "conf": 0.84
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    846,
+    557,
+    930
+   ],
+   "text": "N: 814.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    895,
+    636,
+    1030
+   ],
+   "text": "Tracteur: Ol:",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    301,
+    970,
+    623,
+    1056
+   ],
+   "text": "Engström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    326,
+    1029,
+    636,
+    1109
+   ],
+   "text": "1. silfwer",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    406,
+    1082,
+    650,
+    1163
+   ],
+   "text": "hust.",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    1138,
+    550,
+    1226
+   ],
+   "text": "2do",
+   "conf": 0.816
+  }
+ ]
+}

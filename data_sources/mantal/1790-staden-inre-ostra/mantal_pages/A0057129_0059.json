@@ -1,0 +1,226 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  3,
+  6,
+  14,
+  19,
+  23,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 5,
+   "answer": {
+    "head_title": "Handl:",
+    "head_name": "J: R:",
+    "head_sex": null,
+    "head_age": 7,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 13,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Casper Åman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Apban Lars Sved",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Murgehåf",
+      "count": 1,
+      "ages": [
+       58
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 18,
+   "answer": {
+    "head_title": "Coopvacrau",
+    "head_name": "Skeppar",
+    "head_sex": null,
+    "head_age": 55,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: sistl uhr",
+     "hos Uhr N: 157.",
+     "N: 144: till155"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 22,
+   "answer": {
+    "head_title": "Änkan",
+    "head_name": "H: Lisa",
+    "head_sex": "f",
+    "head_age": 50,
+    "widow": true,
+    "people": [
+     {
+      "role": "Sjöberg",
+      "name": "el: Peterson",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr.",
+     "1 do"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 30,
+   "answer": {
+    "head_title": "Slägtingen B: Gr.",
+    "head_name": "Littnén",
+    "head_sex": null,
+    "head_age": 17,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       2,
+       20
+      ]
+     }
+    ],
+    "items": [
+     "8: dubl: fenst.",
+     "12: en kl do",
+     "håller Tracteurs",
+     "näring."
+    ],
+    "rent": "R: 122: 31: d"
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 32,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "madren",
+      "name": "Ma Tresser",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "infora",
+      "name": "Stenn",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  6,
+  14,
+  19,
+  23,
+  31
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0229_t2.jpg",
+ "width": 885,
+ "height": 1225,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    31,
+    647,
+    140
+   ],
+   "text": "Kamar Musicus",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    713,
+    114,
+    772,
+    198
+   ],
+   "text": "25",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    120,
+    606,
+    230
+   ],
+   "text": "Pannenberg",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    200,
+    608,
+    324
+   ],
+   "text": "hos Herrig Carl",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    714,
+    318,
+    792,
+    398
+   ],
+   "text": "26",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    312,
+    604,
+    447
+   ],
+   "text": "hußum",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    384,
+    781,
+    502
+   ],
+   "text": "wid Commiß Thoration",
+   "conf": 0.739
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    472,
+    647,
+    609
+   ],
+   "text": "Pigan",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    737,
+    701,
+    918
+   ],
+   "text": "Köparen wid Hofwet",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    855,
+    664,
+    950
+   ],
+   "text": "Er: Wiberg",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    462,
+    919,
+    722,
+    1015
+   ],
+   "text": "1. Sr uhr",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    440,
+    983,
+    729,
+    1094
+   ],
+   "text": "hust:",
+   "conf": 0.728
+  }
+ ]
+}

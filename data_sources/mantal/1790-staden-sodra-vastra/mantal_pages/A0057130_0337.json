@@ -1,0 +1,188 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  8,
+  14,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Kamerer",
+    "head_name": "Carl Fr. Stråhle",
+    "head_sex": null,
+    "head_age": 15,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Coll",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sn uhr",
+     "Ext: Ord: Cancel",
+     "listen vid Poster"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 13,
+   "answer": {
+    "head_title": "C: T: Jungstedt",
+    "head_name": "C: T: Jungstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Er: Nybom",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "uhr"
+    ],
+    "rent": "94"
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 23,
+   "answer": {
+    "head_title": "Bodgören",
+    "head_name": "J: C: Säfbom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "uhr",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "drenge",
+      "name": "Chr: Damm",
+      "count": 1,
+      "ages": [
+       50,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "An: Gr",
+      "count": 1,
+      "ages": [
+       25,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6,
+       15
+      ]
+     }
+    ],
+    "items": [
+     "Angs HusgerådsKamdreng."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 31,
+   "answer": {
+    "head_title": "Lieutn",
+    "head_name": "Hust.",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "man",
+      "name": "vid Österbots",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Rt",
+      "name": "man",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "lefver ej",
+      "name": "",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "tjenstf.",
+      "name": "Lov:",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "Håller",
+      "name": "Klädstånd",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  14,
+  24
+ ]
+}

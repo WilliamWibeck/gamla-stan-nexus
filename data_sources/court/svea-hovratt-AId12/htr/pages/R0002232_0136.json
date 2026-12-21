@@ -1,0 +1,948 @@
+{
+ "image": "R0002232_0136.jpg",
+ "width": 3000,
+ "height": 2426,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    478,
+    52,
+    870,
+    111
+   ],
+   "text": "den 20. April",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    75,
+    1367,
+    168
+   ],
+   "text": "det han ibland sofwit och ibland slum¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    142,
+    1376,
+    255
+   ],
+   "text": "rat, hört flere personer inkomma",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    203,
+    1360,
+    296
+   ],
+   "text": "i rummet, dock utan at kunna",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    270,
+    1382,
+    379
+   ],
+   "text": "skörja, hwilka de woro, och om ibland",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    320,
+    1351,
+    414
+   ],
+   "text": "dem warit Rådmannen Alegren.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    367,
+    1395,
+    488
+   ],
+   "text": "På denhe anledning af Borgmästaren",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    397,
+    394,
+    539,
+    438
+   ],
+   "text": "fråga",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    428,
+    1398,
+    533
+   ],
+   "text": "Fagerströms begäran förestälde fråga",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    486,
+    1371,
+    620
+   ],
+   "text": "förklarade wittnet, at han icke",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    550,
+    1405,
+    657
+   ],
+   "text": "warit till Rådmannen Alegren efter",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    617,
+    1398,
+    724
+   ],
+   "text": "böcker föreberörde fredag, men wäl",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    678,
+    1398,
+    786
+   ],
+   "text": "någon tid förut, den wittnet likwäl",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    732,
+    1381,
+    862
+   ],
+   "text": "ej nu kunde minnas at upgifwa.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    804,
+    1402,
+    922
+   ],
+   "text": "Lundquist, hwilken ej hade sig något",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    262,
+    862,
+    1385,
+    975
+   ],
+   "text": "widare bekant, som til uplysning",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    917,
+    1403,
+    1041
+   ],
+   "text": "i målet tjena kunde, underrätta",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    987,
+    1399,
+    1100
+   ],
+   "text": "des härpå, at, i anledning af hans",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1047,
+    1404,
+    1172
+   ],
+   "text": "förut gjorde skrifteliga anhållan,",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1113,
+    1387,
+    1235
+   ],
+   "text": "at utaf Thure Stenssons qwarlåter,",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    1179,
+    1412,
+    1305
+   ],
+   "text": "skap erhålla innestående kost- och",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    1244,
+    1380,
+    1360
+   ],
+   "text": "skjuts-penningar och skjuteankostnad til",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    1304,
+    1375,
+    1405
+   ],
+   "text": "Södermanland, dit Lundquist ärnade",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    1366,
+    1401,
+    1488
+   ],
+   "text": "sig åter begifwa för at sin tjenst",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    1427,
+    1331,
+    1543
+   ],
+   "text": "wid Uthof fortsätta Kongl Hof¬",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    795,
+    1482,
+    1412,
+    1546
+   ],
+   "text": "höst Banco Cassinen Wäljerius",
+   "conf": 0.796
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1510,
+    802,
+    1600
+   ],
+   "text": "Rätten redan",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    1510,
+    1408,
+    1599
+   ],
+   "text": "Rätten redan förut den stält, at",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1562,
+    1380,
+    1640
+   ],
+   "text": "som åtagit sig att desse penningar utbetala i hva",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    1600,
+    1303,
+    1677
+   ],
+   "text": "Lundquist fingo upwära, hwad",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1635,
+    1372,
+    1758
+   ],
+   "text": "honom tilkommo af BancoCas¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1644,
+    594,
+    1699
+   ],
+   "text": "vid Lundqvist",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1694,
+    1403,
+    1803
+   ],
+   "text": "seuren Wallenius, som Thure Henssons",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1754,
+    1353,
+    1873
+   ],
+   "text": "Sterbhus angelägenheter här",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1815,
+    1379,
+    1947
+   ],
+   "text": "städes besörjde och förmälte Lund¬",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    1884,
+    1375,
+    2011
+   ],
+   "text": "qvist at Bancolasseuren Wallenus",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    1940,
+    1394,
+    2063
+   ],
+   "text": "redan til Lundquist utgifwit hwad",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1968,
+    771,
+    2027
+   ],
+   "text": "honom redan förnöjt",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    2010,
+    1394,
+    2136
+   ],
+   "text": "honom blifwit tillslagit afträdde",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    2074,
+    1388,
+    2189
+   ],
+   "text": "Efter det Actor Borgmästaren",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    2144,
+    1381,
+    2253
+   ],
+   "text": "Fagerström sig förbehållit, at wid",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    2193,
+    1404,
+    2305
+   ],
+   "text": "Rådmannen Alegrens ofwanintagne",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1909,
+    32,
+    2330,
+    101
+   ],
+   "text": "Den 20 April",
+   "conf": 0.901
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    41,
+    2779,
+    152
+   ],
+   "text": "berättelse och förklaringar framde¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    124,
+    2790,
+    212
+   ],
+   "text": "les få gjöra de anmärkningar, hwar",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    179,
+    2778,
+    273
+   ],
+   "text": "til Borgmästaren å Ämbetes wäg¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    240,
+    2774,
+    335
+   ],
+   "text": "nar kunde finna sig befogad an¬",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    300,
+    2768,
+    413
+   ],
+   "text": "förde Rådmannen Alegren, det han",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    353,
+    2783,
+    457
+   ],
+   "text": "wäl wore olycklig nog, at om afto¬",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    424,
+    2765,
+    524
+   ],
+   "text": "nen den 16. nästledne Martii hafwa",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1649,
+    474,
+    2747,
+    586
+   ],
+   "text": "warit ute, och än mera olycklig",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    537,
+    2780,
+    646
+   ],
+   "text": "at utaf Cancellisten Enhörning wara",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    590,
+    2777,
+    720
+   ],
+   "text": "oskyldigt angifwen, för medweter¬",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    657,
+    2764,
+    803
+   ],
+   "text": "het i förewarande högmål, men",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    723,
+    2774,
+    858
+   ],
+   "text": "sådant alt skulle dock icke utgjöra",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    781,
+    2796,
+    898
+   ],
+   "text": "annat än illa fattade mißtankar;",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    845,
+    2768,
+    986
+   ],
+   "text": "Och anhöll Rådmannen Alegren, at",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1647,
+    906,
+    2774,
+    1050
+   ],
+   "text": "han, som ej deßmindre en längre",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    978,
+    2766,
+    1100
+   ],
+   "text": "tid måst sakna sin frihet, kunde",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1030,
+    2782,
+    1172
+   ],
+   "text": "utur fängelset endtledigas och tillå¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1089,
+    2737,
+    1217
+   ],
+   "text": "tas, at, under bewakning, wistas",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1148,
+    2787,
+    1284
+   ],
+   "text": "hemma uti sine rum; förmälan",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1210,
+    2764,
+    1335
+   ],
+   "text": "des Rådmannen widare, at han",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    1280,
+    2750,
+    1422
+   ],
+   "text": "tillfredsstäld at känna sin oskuld",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    1341,
+    2765,
+    1492
+   ],
+   "text": "icke så mycket för egen del skulle",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1406,
+    2772,
+    1544
+   ],
+   "text": "önska sig bifall uti denne anhål¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    1476,
+    2757,
+    1615
+   ],
+   "text": "lan, som fast mera, at dermed",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    1550,
+    2693,
+    1675
+   ],
+   "text": "til någon del kunna minska",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1650,
+    1606,
+    2786,
+    1738
+   ],
+   "text": "wida ålderstegne och älskade för¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1682,
+    2793,
+    1808
+   ],
+   "text": "aldrars frätande sorg och ängslar",
+   "conf": 0.938
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1750,
+    2752,
+    1883
+   ],
+   "text": "öfwer sin Sons nu warande be¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    1833,
+    2005,
+    1929
+   ],
+   "text": "lägenhet.",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1711,
+    1854,
+    2778,
+    1966
+   ],
+   "text": "Actor Borgmästaren Lagerström",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1655,
+    1935,
+    2740,
+    2055
+   ],
+   "text": "förklarade, at han utaf hwad",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1646,
+    1991,
+    2744,
+    2113
+   ],
+   "text": "emot Rådmannen Alegren hitin¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    2044,
+    2784,
+    2159
+   ],
+   "text": "tils under Ransakningen inlupit,",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    2119,
+    2775,
+    2243
+   ],
+   "text": "ej funno tillräckelige skjäl, at Råd¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    2181,
+    2735,
+    2284
+   ],
+   "text": "mannens anhållan bestrida",
+   "conf": 0.981
+  }
+ ]
+}

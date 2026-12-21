@@ -1,0 +1,828 @@
+{
+ "image": "R0002231_0183.jpg",
+ "width": 3000,
+ "height": 2407,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    582,
+    52,
+    1033,
+    133
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    107,
+    1391,
+    227
+   ],
+   "text": "wåldsgjärning; Men som det anmältes,",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    199,
+    1382,
+    325
+   ],
+   "text": "at Capitainen Ankarström nu wore syßel¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    252,
+    1386,
+    378
+   ],
+   "text": "satt med författande af en omständeli¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    322,
+    1348,
+    435
+   ],
+   "text": "gare skriftelig bekännelse om detta",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    393,
+    1372,
+    527
+   ],
+   "text": "af honom begångne faseliga brott; Så up¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    466,
+    1346,
+    585
+   ],
+   "text": "skjöts med Undersökningen till efter¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    532,
+    623,
+    627
+   ],
+   "text": "middagen.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    597,
+    589,
+    983,
+    715
+   ],
+   "text": "Eftermiddagen.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    322,
+    659,
+    1378,
+    795
+   ],
+   "text": "S: D: Sammanträdde åter hans Exellence",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    318,
+    747,
+    1329,
+    891
+   ],
+   "text": "Herr Grefwen och Riksdrotset och Kong",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1133,
+    774,
+    1229,
+    822
+   ],
+   "text": "samt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    818,
+    1073,
+    929
+   ],
+   "text": "HofRättens ofwannämde",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1011,
+    834,
+    1152,
+    878
+   ],
+   "text": "Herrar",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1092,
+    866,
+    1365,
+    930
+   ],
+   "text": "Ledamöter",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    880,
+    1370,
+    995
+   ],
+   "text": "Klåckan fyra efter middagen, och var",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    950,
+    988,
+    1058
+   ],
+   "text": "Herr Revisions Secreteraren,",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    886,
+    957,
+    1262,
+    1016
+   ],
+   "text": "General Auditeuren",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1020,
+    999,
+    1363,
+    1071
+   ],
+   "text": "Lagmannen",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    1017,
+    1354,
+    1133
+   ],
+   "text": "Ledamöten i Konungens Högsta Dom¬",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    1087,
+    1358,
+    1208
+   ],
+   "text": "stol och Riddaren af Låstbom, å Justitiæ",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1155,
+    1355,
+    1261
+   ],
+   "text": "Cancellers Embetets wägnar, närwa¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    1216,
+    1360,
+    1335
+   ],
+   "text": "rande; Äfwen som Actor Borgmästa¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1289,
+    1121,
+    1388
+   ],
+   "text": "ren Fagerström sig instälte.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1353,
+    1330,
+    1483
+   ],
+   "text": "Härwid företrädde Politie Mästaren",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1425,
+    1338,
+    1563
+   ],
+   "text": "Herr Lagmannen och Riddaren Liljen",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    1503,
+    1356,
+    1614
+   ],
+   "text": "sparre ock upläste et Memorial, innehål¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1572,
+    1352,
+    1689
+   ],
+   "text": "lande i synnerhet förtekning på nedan¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    1644,
+    1336,
+    1766
+   ],
+   "text": "skrifne Handlingar, hwilka äfwen in¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1713,
+    812,
+    1814
+   ],
+   "text": "gåfwos, nemligen.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    1792,
+    1340,
+    1905
+   ],
+   "text": "1o De hos Öfwer Ståthållare Ämbetet, den",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1860,
+    1342,
+    1981
+   ],
+   "text": "18, 19 och 20 sistledne Martii hållne Proto¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    1930,
+    1312,
+    2054
+   ],
+   "text": "coller i concept, samt en af Capitainen",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    1999,
+    1333,
+    2126
+   ],
+   "text": "Ankarström egenhändigt skrifwen bekän¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    2081,
+    1240,
+    2204
+   ],
+   "text": "nelse, den han nu aflämnat.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    2153,
+    1326,
+    2266
+   ],
+   "text": "2o en afskrift af Grefwe Claës Fredrikssons",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1883,
+    69,
+    2349,
+    143
+   ],
+   "text": "Den 3 April 1792.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    131,
+    2635,
+    233
+   ],
+   "text": "Horns den 22 och 23 sistledne Martii för",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    203,
+    2677,
+    308
+   ],
+   "text": "Herr Lagmannen gjorde och sederme¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    277,
+    2660,
+    386
+   ],
+   "text": "ra af Grefwe Horn sjelf skrifteligen",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    342,
+    2675,
+    446
+   ],
+   "text": "författade bekännelse om sin del¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    412,
+    2670,
+    518
+   ],
+   "text": "aktighet i brottet, till hwilken bekän¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    485,
+    2635,
+    595
+   ],
+   "text": "nelse Originalet blifwit till Kongl:",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    551,
+    2366,
+    672
+   ],
+   "text": "Regeringen aflämnadt.",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    624,
+    2675,
+    739
+   ],
+   "text": "3o Grefwe Adolph Ludvig Ribings den 25te",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    700,
+    2670,
+    821
+   ],
+   "text": "sistledne Martii egenhändigt skrifne be¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    785,
+    2673,
+    894
+   ],
+   "text": "kännelse i afskrift, hwartill äfwen",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    858,
+    2683,
+    966
+   ],
+   "text": "originalet hade blifwit till Kongl: Rege¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    927,
+    2124,
+    1034
+   ],
+   "text": "ringen ingifwit.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    998,
+    2668,
+    1104
+   ],
+   "text": "4o ÖfwersteLieutenanten Liljehorns för¬",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1066,
+    2673,
+    1176
+   ],
+   "text": "sta bekännelse den 28 sistledne Mar¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1146,
+    2676,
+    1253
+   ],
+   "text": "tii, hvaraf Originalet äfwen skulle va¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1213,
+    2446,
+    1328
+   ],
+   "text": "ra hos Kongl: Regeringen.",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    1293,
+    2679,
+    1417
+   ],
+   "text": "5o ÖfwersteLieutenanten Liljehorns andra",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1363,
+    2668,
+    1493
+   ],
+   "text": "förklaring den 29 nästledne Martii.",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1448,
+    2678,
+    1567
+   ],
+   "text": "6o Bemälte ÖfwersteLieutenants ytter¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1526,
+    2691,
+    1645
+   ],
+   "text": "ligare skrifteliga tilläggning den 1sta",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1597,
+    2177,
+    1691
+   ],
+   "text": "i denna månad.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1663,
+    2674,
+    1778
+   ],
+   "text": "7to Stats adjutanten och Lieutenanten Ba¬",
+   "conf": 0.901
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1734,
+    2645,
+    1841
+   ],
+   "text": "ron Carl Fredrik Ehrensvärds första be¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1811,
+    2689,
+    1919
+   ],
+   "text": "kännelse skrifteligen författad den",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1881,
+    2192,
+    1971
+   ],
+   "text": "29 sistledne Martii.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1958,
+    2679,
+    2066
+   ],
+   "text": "8o Bemälte Baron Ehrensvärds ytterli¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    2020,
+    2658,
+    2126
+   ],
+   "text": "gare bekännelse den 2 i denne",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    2103,
+    1907,
+    2173
+   ],
+   "text": "månad.",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2076,
+    2126,
+    2173,
+    2214
+   ],
+   "text": "Herr",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    2171,
+    2685,
+    2297
+   ],
+   "text": "9o En afskrift af Cancellie Rådet von Enge¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2763,
+    197,
+    2814,
+    277
+   ],
+   "text": "4.",
+   "conf": 0.96
+  }
+ ]
+}

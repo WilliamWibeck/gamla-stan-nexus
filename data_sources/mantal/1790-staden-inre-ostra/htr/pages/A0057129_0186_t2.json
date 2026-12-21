@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0186_t2.jpg",
+ "width": 870,
+ "height": 1006,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    1,
+    601,
+    124
+   ],
+   "text": "Afsk: Piparen",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    79,
+    641,
+    172
+   ],
+   "text": "Ol: Riddersporre v",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    139,
+    599,
+    227
+   ],
+   "text": "Hust.",
+   "conf": 0.818
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    137,
+    207,
+    637,
+    315
+   ],
+   "text": "dotr: Cath: Lotta",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    138,
+    375,
+    623,
+    520
+   ],
+   "text": "Afsked: Styck¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    487,
+    590,
+    593
+   ],
+   "text": "junkaren",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    542,
+    569,
+    666
+   ],
+   "text": "Hindr: Hell¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    615,
+    597,
+    703
+   ],
+   "text": "1: silf: åhr",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    329,
+    676,
+    608,
+    781
+   ],
+   "text": "Hust.",
+   "conf": 0.823
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    740,
+    616,
+    820
+   ],
+   "text": "son",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    405,
+    787,
+    621,
+    876
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    844,
+    610,
+    962
+   ],
+   "text": "håller Spisqv:",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    912,
+    486,
+    981
+   ],
+   "text": "No 56.",
+   "conf": 0.971
+  }
+ ]
+}

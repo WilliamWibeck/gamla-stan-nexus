@@ -1,0 +1,648 @@
+{
+ "image": "R0002231_0265.jpg",
+ "width": 3000,
+ "height": 2413,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    636,
+    93,
+    932,
+    166
+   ],
+   "text": "Den 4. April",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    162,
+    1365,
+    262
+   ],
+   "text": "på förekallad och tilsades at til arre¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    244,
+    1299,
+    334
+   ],
+   "text": "sten återföra Majoren Hartmansdorff,",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    316,
+    1329,
+    413
+   ],
+   "text": "samt at Copisten uti Kongl. Majsts",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    390,
+    1370,
+    498
+   ],
+   "text": "Cancellis Ingemund Lilljestråle för Kongl.",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    472,
+    881,
+    584
+   ],
+   "text": "Hofrätten inställa.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    511,
+    1370,
+    641
+   ],
+   "text": "Sedan Lilljestråle förekommit, Lät",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    610,
+    1356,
+    733
+   ],
+   "text": "Kong. HofRätten honom föreläsas",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    672,
+    1387,
+    815
+   ],
+   "text": "Öfwer Nåthållare Embetets Proto¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    776,
+    1343,
+    894
+   ],
+   "text": "coll öfwer hans derstädes den 2. i",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    860,
+    1380,
+    963
+   ],
+   "text": "denne månad afgifne berättelse,",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    942,
+    1380,
+    1067
+   ],
+   "text": "som war af följande innehåll: at",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    265,
+    1017,
+    1361,
+    1148
+   ],
+   "text": "efter det Lilljestråle thersdags af¬",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    1126,
+    1402,
+    1229
+   ],
+   "text": "tonen den 15 sistledne Martii i säll¬",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    1204,
+    1376,
+    1326
+   ],
+   "text": "skap med Baron Ahlströmer och Hof¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1290,
+    1390,
+    1410
+   ],
+   "text": "Junkaren Cronstedt hemkommit",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1095,
+    1365,
+    1192,
+    1423
+   ],
+   "text": "och",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    275,
+    1371,
+    1385,
+    1491
+   ],
+   "text": "til Säby ifrån Fahlun eller Gefte,",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    272,
+    1468,
+    1374,
+    1589
+   ],
+   "text": "då Baron Ehrensvärd förut warit",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    1560,
+    1387,
+    1685
+   ],
+   "text": "ute på besök wid Säby; så hade",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    1665,
+    1375,
+    1784
+   ],
+   "text": "Lilljestråle följande dagen eller",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1753,
+    1360,
+    1876
+   ],
+   "text": "fredagen rest in hit til Staden,",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    273,
+    1851,
+    1362,
+    1970
+   ],
+   "text": "för at afgöra en afhandling",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    1928,
+    1371,
+    2059
+   ],
+   "text": "om något arrende med Grefve",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    2013,
+    1359,
+    2138
+   ],
+   "text": "Dougglas, som Lilljestråles Fader",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    279,
+    2091,
+    1377,
+    2197
+   ],
+   "text": "sagt warit sjuk, men då nyss",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1981,
+    76,
+    2324,
+    162
+   ],
+   "text": "Den 4. April",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    125,
+    2758,
+    247
+   ],
+   "text": "tilfrisknat och färdig at resa hem¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    224,
+    2747,
+    335
+   ],
+   "text": "hwilket påskyndat, at Lilljestråle",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    305,
+    2717,
+    409
+   ],
+   "text": "så promt måst begifva sig hit",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    391,
+    2733,
+    480
+   ],
+   "text": "til Staden. Wid inresan hade",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    468,
+    2730,
+    582
+   ],
+   "text": "Lilljestråle och Baron Ehrensvärd åt¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    557,
+    2760,
+    682
+   ],
+   "text": "fölgt hwarannan i denne sedna¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    630,
+    2735,
+    758
+   ],
+   "text": "res Kur-släda; men Baron Ahl¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    737,
+    2741,
+    853
+   ],
+   "text": "strömmer åkt för sig sjelf och då",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    819,
+    2760,
+    955
+   ],
+   "text": "de på föremiddagen ankommit",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    914,
+    2721,
+    1049
+   ],
+   "text": "hit til Staden samt skiljt sig",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1007,
+    2739,
+    1138
+   ],
+   "text": "från hwarannan, hade fråga",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1098,
+    2751,
+    1222
+   ],
+   "text": "blifwit, hwar de åter skulle kun¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1211,
+    2729,
+    1320
+   ],
+   "text": "na råkas och de sins emellan",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1279,
+    2770,
+    1408
+   ],
+   "text": "öfwerenskommit, at sådant kun¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2314,
+    1347,
+    2723,
+    1430
+   ],
+   "text": "Herr General Majoren",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1389,
+    2736,
+    1502
+   ],
+   "text": "de skje til middagen hos Punim",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2339,
+    1394,
+    2738,
+    1484
+   ],
+   "text": "hos Pechlin",
+   "conf": 0.889
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    1467,
+    2739,
+    1592
+   ],
+   "text": "dit Lilljestråle ock gått samt der",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1635,
+    1558,
+    2721,
+    1681
+   ],
+   "text": "träffat, jämte Ehrensvärd, Grefwe",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    1653,
+    2761,
+    1767
+   ],
+   "text": "Ribbing, Baron Bjelke, Herr Cancellie",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1723,
+    2722,
+    1851
+   ],
+   "text": "Rådet v. Engeström, Öfwerste Lieute¬",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1827,
+    2748,
+    1943
+   ],
+   "text": "nanten Lilljehorn, Baron Hermelin, en",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1907,
+    2702,
+    2039
+   ],
+   "text": "ung Officer den Lilljestråle icke",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    1996,
+    2768,
+    2125
+   ],
+   "text": "känt, samt en annan wid namn",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1641,
+    2083,
+    2729,
+    2184
+   ],
+   "text": "Strussenfelt; men inga discourser",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2854,
+    135,
+    2907,
+    213
+   ],
+   "text": "867",
+   "conf": 0.844
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0291_t3.jpg",
+ "width": 919,
+ "height": 1043,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    130,
+    692,
+    212
+   ],
+   "text": "Tracteuren",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    179,
+    696,
+    279
+   ],
+   "text": "Carl E: Hamarlind",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    245,
+    679,
+    338
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    447,
+    296,
+    692,
+    415
+   ],
+   "text": "Gust.",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    487,
+    375,
+    714,
+    483
+   ],
+   "text": "2 pigor",
+   "conf": 0.88
+  }
+ ]
+}

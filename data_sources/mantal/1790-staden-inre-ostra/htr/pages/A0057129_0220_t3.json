@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0220_t3.jpg",
+ "width": 903,
+ "height": 1399,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    8,
+    621,
+    122
+   ],
+   "text": "Notarien i",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    74,
+    634,
+    168
+   ],
+   "text": "SlottsCanrell.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    134,
+    648,
+    233
+   ],
+   "text": "Carl Liedgren",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    207,
+    639,
+    301
+   ],
+   "text": "pigan",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    292,
+    614,
+    374
+   ],
+   "text": "N. 603 til 606.",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    351,
+    642,
+    469
+   ],
+   "text": "Af.ne Fru Wil¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    423,
+    631,
+    529
+   ],
+   "text": "des Sterbhus",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    496,
+    622,
+    610
+   ],
+   "text": "delägares hus",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    561,
+    528,
+    639
+   ],
+   "text": "andel.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    621,
+    618,
+    721
+   ],
+   "text": "årl hyra",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    684,
+    616,
+    785
+   ],
+   "text": "Rsr 78: 37. 4.",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    727,
+    642,
+    866
+   ],
+   "text": "3 dub. fanstl:",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    825,
+    590,
+    939
+   ],
+   "text": "10: mil do",
+   "conf": 0.788
+  }
+ ]
+}

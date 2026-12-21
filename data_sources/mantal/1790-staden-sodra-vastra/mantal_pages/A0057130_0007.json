@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  11,
+  19,
+  24,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Victualii Handl:",
+    "head_name": "Maija Wägström",
+    "head_sex": "f",
+    "head_age": 23,
+    "widow": true,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "RDr 69: 21:v.",
+     "6: dubl: fenstl",
+     "6: ankla do"
+    ],
+    "rent": "årl. Hyra"
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Lif Kutskan",
+    "head_name": "Carl Söderström",
+    "head_sex": null,
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       5,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. Sn uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 23,
+   "answer": {
+    "head_title": "Guldsmeds An säln",
+    "head_name": "Pet: Dyring",
+    "head_sex": null,
+    "head_age": 27,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Enroth",
+      "count": 5,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "tjustl"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 28,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Lif Fouriers",
+      "count": 1,
+      "ages": [
+       20,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Cath: Gerfström",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "änka",
+      "name": "Anste Ägander",
+      "count": 1,
+      "ages": [
+       3,
+       4,
+       16
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 35,
+   "answer": {
+    "head_title": "Hof Stalldreng",
+    "head_name": "Joh: Aström",
+    "head_sex": null,
+    "head_age": 8,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hertig Carl.",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Limnelius",
+      "count": 1,
+      "ages": [
+       5,
+       40
+      ]
+     },
+     {
+      "role": "ruse",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 Ruse"
+    ],
+    "rent": "frå Larolh No 597."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  19,
+  24,
+  29
+ ]
+}

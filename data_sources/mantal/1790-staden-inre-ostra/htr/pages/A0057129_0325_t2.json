@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0325_t2.jpg",
+ "width": 918,
+ "height": 1305,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    23,
+    651,
+    154
+   ],
+   "text": "Afsk: Handtln",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    101,
+    629,
+    201
+   ],
+   "text": "Carl Boberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    162,
+    644,
+    280
+   ],
+   "text": "Gust:",
+   "conf": 0.736
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    277,
+    643,
+    394
+   ],
+   "text": "Soldat Hustr:",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    367,
+    643,
+    462
+   ],
+   "text": "Cath: Tistrand",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    422,
+    594,
+    493
+   ],
+   "text": "1 do",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    475,
+    519,
+    562
+   ],
+   "text": "man i fält.",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    567,
+    645,
+    686
+   ],
+   "text": "Jungfru Sta",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    635,
+    655,
+    737
+   ],
+   "text": "Mr. Källström",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    260,
+    689,
+    631,
+    790
+   ],
+   "text": "utan tjenst.",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    830,
+    652,
+    990
+   ],
+   "text": "Gröshandl: och",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    938,
+    654,
+    1032
+   ],
+   "text": "Tobaks Fabriq",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    1009,
+    654,
+    1093
+   ],
+   "text": "Dan: Rystedt",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1066,
+    635,
+    1145
+   ],
+   "text": "1: siltl uhr",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    1108,
+    637,
+    1184
+   ],
+   "text": "Hust.",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1152,
+    635,
+    1223
+   ],
+   "text": "1. guldrisa",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    1196,
+    619,
+    1285
+   ],
+   "text": "dotr: Ir: Lov",
+   "conf": 0.81
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    1255,
+    641,
+    1285
+   ],
+   "text": "",
+   "conf": 0.424
+  }
+ ]
+}

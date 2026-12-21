@@ -1,0 +1,189 @@
+{
+ "version": 2,
+ "n_lines": 40,
+ "model_heads": [
+  3,
+  17,
+  20,
+  32
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 16,
+   "answer": {
+    "head_title": "Directeuren med Kongl. Fullmagt",
+    "head_name": "Elias von Langenberg",
+    "head_sex": "m",
+    "head_age": 68,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Frun",
+      "count": 1,
+      "ages": [
+       50
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Burskap",
+      "count": 1,
+      "ages": [
+       16
+      ]
+     },
+     {
+      "role": "gros handl.",
+      "name": "Groshand.",
+      "count": 1,
+      "ages": [
+       56
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "31: dubl: fenstl.",
+     "18: ank. do",
+     "2 mindre do",
+     "1: par Vägeshästare"
+    ],
+    "rent": "Rsr 360."
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 18,
+   "answer": {
+    "head_title": "Madren",
+    "head_name": "Lina Dalmansson",
+    "head_sex": "f",
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Lina Dalmansson",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 19,
+   "first": 19,
+   "last": 31,
+   "answer": {
+    "head_title": "För detta Contr",
+    "head_name": "Arfvid Arfvidsson",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lisa Lenberg",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Hushål",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: rum med sidan",
+     "Tapeter och sidan",
+     "Meubler.",
+     "1: rum med sidan",
+     "Menalin",
+     "1: rum med sidan",
+     "läng"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 40,
+   "answer": {
+    "head_title": "Kutsken",
+    "head_name": "Joh: Norvall",
+    "head_sex": null,
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hinde Boman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "tjenstgös",
+      "name": "Pet: Myrberg",
+      "count": 3,
+      "ages": [
+       25,
+       25,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1. do uhr",
+     "3 pigor"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  17,
+  19,
+  32
+ ]
+}

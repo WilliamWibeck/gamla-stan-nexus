@@ -1,0 +1,48 @@
+{
+ "image": "R0002231_0306.jpg",
+ "width": 3000,
+ "height": 2513,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1699,
+    142,
+    2554,
+    336
+   ],
+   "text": "ang. Konungamordet.",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1555,
+    332,
+    2881,
+    561
+   ],
+   "text": "Kongl. HofRättens Protokoll för",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    1722,
+    492,
+    2413,
+    656
+   ],
+   "text": "den 7 April 1792.",
+   "conf": 0.992
+  }
+ ]
+}

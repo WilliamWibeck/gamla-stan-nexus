@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0025_t3.jpg",
+ "width": 843,
+ "height": 1268,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    11,
+    620,
+    154
+   ],
+   "text": "Dödgräfwar:",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    106,
+    628,
+    246
+   ],
+   "text": "Joh: Hellerstedt",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    173,
+    624,
+    289
+   ],
+   "text": "Hust.",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    339,
+    551,
+    430
+   ],
+   "text": "N: 43 a 44.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    414,
+    626,
+    560
+   ],
+   "text": "Gros Handl:",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    506,
+    658,
+    629
+   ],
+   "text": "Robsahms Hus",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    588,
+    635,
+    693
+   ],
+   "text": "årl: Hejan",
+   "conf": 0.757
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    656,
+    587,
+    780
+   ],
+   "text": "Mr 65:16.",
+   "conf": 0.824
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    744,
+    638,
+    857
+   ],
+   "text": "5: dubl fenstl",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    815,
+    575,
+    913
+   ],
+   "text": "4: nekl: do",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    879,
+    573,
+    978
+   ],
+   "text": "1 mindre do",
+   "conf": 0.98
+  }
+ ]
+}

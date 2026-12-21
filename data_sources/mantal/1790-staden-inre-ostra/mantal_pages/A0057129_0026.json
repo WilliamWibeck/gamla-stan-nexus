@@ -1,0 +1,269 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  2,
+  7,
+  12,
+  15,
+  18,
+  20,
+  23,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 6,
+   "answer": {
+    "head_title": "Polit: Gevaldigen",
+    "head_name": "Auk: Gr. Cath:",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Brindsman",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 11,
+   "answer": {
+    "head_title": "Peruque Mak.",
+    "head_name": "Carl Joh: Techtor",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 14,
+   "answer": {
+    "head_title": "Gestel",
+    "head_name": "Alexand: Björckström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Alexand:",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. silf. åhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 17,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl Björcklund",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gebar Carl",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 19,
+   "answer": {
+    "head_title": "Wickström",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       19
+      ]
+     }
+    ],
+    "items": [
+     "S: silf uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": "And:",
+    "head_name": "Wennerberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "Capi",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 23,
+   "answer": {
+    "head_title": "H:",
+    "head_name": "Schytte",
+    "head_sex": null,
+    "head_age": 50,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 38,
+   "answer": {
+    "head_title": "Thenn Jutaren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Jac: Sauer",
+      "count": 1,
+      "ages": [
+       58,
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       24,
+       6
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Gabr.",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     },
+     {
+      "role": "malm",
+      "name": null,
+      "count": 1,
+      "ages": [
+       34
+      ]
+     },
+     {
+      "role": "piquen",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: metall uhr",
+     "14 dubl: fenstl.",
+     "2 mil do"
+    ],
+    "rent": "Rp: 160."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  7,
+  12,
+  15,
+  18,
+  20,
+  23,
+  25
+ ]
+}

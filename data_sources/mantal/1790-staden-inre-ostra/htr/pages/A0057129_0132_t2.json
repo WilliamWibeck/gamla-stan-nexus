@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0132_t2.jpg",
+ "width": 939,
+ "height": 1166,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    0,
+    659,
+    74
+   ],
+   "text": "hos Kolmodin N. 339.",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    47,
+    652,
+    154
+   ],
+   "text": "2 pigor",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    179,
+    672,
+    291
+   ],
+   "text": "Stads Upsyning",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    265,
+    675,
+    372
+   ],
+   "text": "man P: Mandelberg",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    404,
+    326,
+    671,
+    413
+   ],
+   "text": "1: siltl uhr",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    475,
+    384,
+    654,
+    454
+   ],
+   "text": "Sun¬",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    438,
+    657,
+    545
+   ],
+   "text": "Stalldrengen",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    522,
+    655,
+    625
+   ],
+   "text": "hos Hartig Carl,",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    571,
+    659,
+    654
+   ],
+   "text": "Jon: Olander",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    682,
+    669,
+    814
+   ],
+   "text": "Madren Ma Cathari",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    778,
+    622,
+    860
+   ],
+   "text": "Lundin",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    835,
+    662,
+    917
+   ],
+   "text": "pigan",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    899,
+    664,
+    1036
+   ],
+   "text": "Maden Lotta Hr",
+   "conf": 0.94
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    1003,
+    640,
+    1099
+   ],
+   "text": "Linnea",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    1063,
+    650,
+    1149
+   ],
+   "text": "pigan",
+   "conf": 0.987
+  }
+ ]
+}

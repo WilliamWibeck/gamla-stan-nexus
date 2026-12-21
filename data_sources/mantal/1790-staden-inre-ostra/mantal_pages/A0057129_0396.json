@@ -1,0 +1,185 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  3,
+  8,
+  10,
+  13,
+  16
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "ÖfwerDirecteur",
+    "head_name": "M: Tavelin",
+    "head_sex": "m",
+    "head_age": 5,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": [
+       43
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: guldusa"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": "Madma",
+    "head_name": "Lov: Ulr.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 12,
+   "answer": {
+    "head_title": "Jungfrun",
+    "head_name": "An Sellberg",
+    "head_sex": "f",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "St",
+      "name": "Hamarin",
+      "count": 1,
+      "ages": [
+       24
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": "Laquagen",
+    "head_name": "Ol:",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "silfverson",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 31,
+   "answer": {
+    "head_title": "Kutskan",
+    "head_name": "Petersson",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "1: silf uhr",
+     "1: rum med sidan",
+     "Tapeter och sidan",
+     "Meublin.",
+     "2 rum med seda",
+     "Meubler.",
+     "1: par wagns",
+     "hästar.",
+     "14 dubble fr lüfter",
+     "13 daler Do"
+    ],
+    "rent": "13 daler Do"
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 33,
+   "answer": {
+    "head_title": "R. 156. Klädståndes",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  10,
+  13,
+  16,
+  33
+ ]
+}

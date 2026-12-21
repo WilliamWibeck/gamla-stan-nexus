@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0313_t3.jpg",
+ "width": 874,
+ "height": 1252,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    153,
+    5,
+    611,
+    125
+   ],
+   "text": "Graveurs Apsäl",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    158,
+    82,
+    607,
+    158
+   ],
+   "text": "Carl Er: Näsman",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    136,
+    612,
+    249
+   ],
+   "text": "sos Zetterström N: 780.",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    255,
+    601,
+    390
+   ],
+   "text": "Krono Magaz",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    354,
+    607,
+    439
+   ],
+   "text": "bete Pet: Forsgren",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    410,
+    607,
+    514
+   ],
+   "text": "Hust.",
+   "conf": 0.833
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    466,
+    605,
+    559
+   ],
+   "text": "2 Sr 9",
+   "conf": 0.744
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    530,
+    606,
+    655
+   ],
+   "text": "2 pigor 2/3",
+   "conf": 0.842
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    633,
+    603,
+    739
+   ],
+   "text": "håller Krog No 9",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    141,
+    701,
+    602,
+    835
+   ],
+   "text": "Groshandl: Popie¬",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    150,
+    786,
+    575,
+    876
+   ],
+   "text": "reschs hus.",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    143,
+    864,
+    603,
+    991
+   ],
+   "text": "arl: Hyrn rD: 4.",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    144,
+    958,
+    591,
+    1071
+   ],
+   "text": "är under och boda.",
+   "conf": 0.879
+  }
+ ]
+}

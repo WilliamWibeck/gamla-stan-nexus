@@ -1,0 +1,804 @@
+{
+ "image": "R0002232_0340.jpg",
+ "width": 3000,
+ "height": 2460,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    541,
+    92,
+    874,
+    177
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    136,
+    1286,
+    251
+   ],
+   "text": "mig anledning at fråga Herr",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    209,
+    1283,
+    318
+   ],
+   "text": "Secreteraren Engeström i förtro¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    291,
+    1295,
+    383
+   ],
+   "text": "ende om han mente någon revolu¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    354,
+    1267,
+    456
+   ],
+   "text": "tion kunde wara i fråga, men",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    428,
+    1282,
+    521
+   ],
+   "text": "hwartil han nekade och hwar¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    488,
+    1248,
+    590
+   ],
+   "text": "före denne förflugne idel hos",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    551,
+    1264,
+    659
+   ],
+   "text": "mig äfwen förföll. Den an¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    619,
+    1277,
+    722
+   ],
+   "text": "dra åter: at Herr Secreteraren",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    688,
+    1237,
+    783
+   ],
+   "text": "von Engeström ankom til mig",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    755,
+    1266,
+    849
+   ],
+   "text": "på Källaren Klockan Tio om af¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    296,
+    830,
+    1293,
+    920
+   ],
+   "text": "tonen och endast omtalte det Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    881,
+    1235,
+    985
+   ],
+   "text": "Baron Pechlin ej sagt annat,",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    956,
+    1284,
+    1059
+   ],
+   "text": "än at kanskje något kunde hän¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1022,
+    822,
+    1131
+   ],
+   "text": "da den aftonen.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    1077,
+    1270,
+    1191
+   ],
+   "text": "Enär nu detta jämföres med",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1155,
+    1263,
+    1255
+   ],
+   "text": "det af Herr Actor åberopade",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1220,
+    1274,
+    1347
+   ],
+   "text": "Lagens rum 4. Cap: 4. § Missgjär¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1288,
+    1304,
+    1389
+   ],
+   "text": "nings Balken; så finnes sokklart,",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    292,
+    1350,
+    1249,
+    1463
+   ],
+   "text": "at det samma emot mig icke",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    1430,
+    1263,
+    1529
+   ],
+   "text": "lämpas kom; ty deri utstakas",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    295,
+    1501,
+    1278,
+    1621
+   ],
+   "text": "tydeligen: at den som bör gjö¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    1563,
+    1264,
+    1675
+   ],
+   "text": "ra angifwelse om förrädista",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1639,
+    1278,
+    1741
+   ],
+   "text": "stämglingar, skall förut weta",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1718,
+    1282,
+    1811
+   ],
+   "text": "med wißhet 1o Hwilken som är",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    299,
+    1786,
+    1274,
+    1880
+   ],
+   "text": "brottslig och 2:o Hwari sjelfwa",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1856,
+    1266,
+    1968
+   ],
+   "text": "gjärningen eller upsåtet be¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    1926,
+    1216,
+    2023
+   ],
+   "text": "står; men tillägger 3o at",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    297,
+    1999,
+    1283,
+    2103
+   ],
+   "text": "han skal straffas om han näm¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    291,
+    2073,
+    1262,
+    2164
+   ],
+   "text": "ner någon wißeman, utan at",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    2129,
+    1214,
+    2252
+   ],
+   "text": "kunna honom öfwertyga.",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1087,
+    2222,
+    1227,
+    2284
+   ],
+   "text": "Men",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1520,
+    48,
+    1568,
+    95
+   ],
+   "text": "11.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1966,
+    58,
+    2328,
+    140
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1968,
+    68,
+    2335,
+    153
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1824,
+    134,
+    2663,
+    270
+   ],
+   "text": "Men nu kände jag icke det",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1722,
+    231,
+    2616,
+    347
+   ],
+   "text": "minsta af anläggningen",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1719,
+    301,
+    2676,
+    406
+   ],
+   "text": "hwarken personerne eller de¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1718,
+    368,
+    2692,
+    472
+   ],
+   "text": "ras upsåt eller någon dermed",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1719,
+    439,
+    2660,
+    545
+   ],
+   "text": "förknippad omständighet; Och",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1725,
+    508,
+    2330,
+    623
+   ],
+   "text": "hwad war det då",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2333,
+    539,
+    2671,
+    634
+   ],
+   "text": "jag hade",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1727,
+    590,
+    2672,
+    708
+   ],
+   "text": "bordt angifwa. Om jag ha¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1726,
+    660,
+    2651,
+    784
+   ],
+   "text": "de författadt en skriftelig",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1720,
+    741,
+    2648,
+    852
+   ],
+   "text": "angifwelse samt til någon",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1728,
+    834,
+    2698,
+    935
+   ],
+   "text": "Embetsmän inlemnadt och deri",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1722,
+    903,
+    2638,
+    1032
+   ],
+   "text": "sagt: at en wißman, (ty i",
+   "conf": 0.924
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1727,
+    964,
+    2610,
+    1074
+   ],
+   "text": "brist af bewis feck jag ej",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1724,
+    1044,
+    2614,
+    1154
+   ],
+   "text": "nämna Personen) hade",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1725,
+    1113,
+    2674,
+    1222
+   ],
+   "text": "bedt mig komma til sig i af¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1720,
+    1181,
+    2669,
+    1301
+   ],
+   "text": "ton, samt derjämte sig utlåtit,",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1722,
+    1260,
+    2656,
+    1383
+   ],
+   "text": "at det ej skadade om jag hade",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1719,
+    1351,
+    2623,
+    1447
+   ],
+   "text": "några wänner hos mig til",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1721,
+    1400,
+    2643,
+    1513
+   ],
+   "text": "deß wi råkades, i anledning",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1726,
+    1467,
+    2666,
+    1589
+   ],
+   "text": "hwaraf en inbillad aning mig",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1724,
+    1540,
+    2666,
+    1646
+   ],
+   "text": "infallit, at jag sådant ej bordt",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1724,
+    1601,
+    2658,
+    1723
+   ],
+   "text": "efterkomma; så hade jag utan",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1725,
+    1673,
+    2623,
+    1789
+   ],
+   "text": "twifwel exponerat mig för",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1721,
+    1739,
+    2636,
+    1859
+   ],
+   "text": "åtlöje. Hade jag åter kun¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1720,
+    1800,
+    2631,
+    1918
+   ],
+   "text": "nat föreställa mig, hwartil",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1724,
+    1870,
+    2649,
+    1986
+   ],
+   "text": "jag likwäl ej hade någon an¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1719,
+    1948,
+    2649,
+    2048
+   ],
+   "text": "ledning, at hwad Herr Secre¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1717,
+    2004,
+    2630,
+    2106
+   ],
+   "text": "teraren von Engeström seder¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1714,
+    2065,
+    2622,
+    2176
+   ],
+   "text": "mera Klockan tid om aftonen",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1721,
+    2124,
+    2629,
+    2229
+   ],
+   "text": "på Källaren Isork Tavern mig",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2516,
+    2203,
+    2607,
+    2271
+   ],
+   "text": "be¬",
+   "conf": 0.997
+  }
+ ]
+}

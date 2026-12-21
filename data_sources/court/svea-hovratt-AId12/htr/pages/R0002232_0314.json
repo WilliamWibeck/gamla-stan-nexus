@@ -1,0 +1,756 @@
+{
+ "image": "R0002232_0314.jpg",
+ "width": 3000,
+ "height": 2454,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    525,
+    74,
+    852,
+    152
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    530,
+    122,
+    871,
+    170
+   ],
+   "text": "Den 1733.",
+   "conf": 0.487
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    316,
+    148,
+    1234,
+    266
+   ],
+   "text": "stilla, inga ytterligheten be¬",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    310,
+    249,
+    546,
+    343
+   ],
+   "text": "höfdes.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    389,
+    300,
+    1245,
+    418
+   ],
+   "text": "Deße omständigheter bewisa",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    303,
+    370,
+    1250,
+    475
+   ],
+   "text": "nog tydeligen, at jag ingen an¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    301,
+    436,
+    1240,
+    553
+   ],
+   "text": "ledning kunde hafwa, hwarken",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    298,
+    517,
+    1224,
+    642
+   ],
+   "text": "at mißtänka eller befara",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    294,
+    585,
+    1237,
+    698
+   ],
+   "text": "något försök emot Konungen, ej",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    300,
+    668,
+    1228,
+    776
+   ],
+   "text": "eller och fast mindre, at äf¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    303,
+    752,
+    1245,
+    849
+   ],
+   "text": "wentyra någon med ofelbart",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    301,
+    830,
+    1224,
+    929
+   ],
+   "text": "åtföljande answar behäftad",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    307,
+    913,
+    1246,
+    1026
+   ],
+   "text": "angifwelse om en sak, om hwil¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    301,
+    984,
+    1228,
+    1093
+   ],
+   "text": "kens grund och sammanhang",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    301,
+    1063,
+    1236,
+    1172
+   ],
+   "text": "jag icke kunde fatta minsta",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    302,
+    1153,
+    560,
+    1261
+   ],
+   "text": "begrep.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    349,
+    1210,
+    1256,
+    1316
+   ],
+   "text": "Den sednare, eller Herr Baron Ehren¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    299,
+    1290,
+    481,
+    1378
+   ],
+   "text": "svärd:",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    372,
+    1314,
+    1225,
+    1416
+   ],
+   "text": "At han nämndt något om",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    295,
+    1384,
+    1250,
+    1501
+   ],
+   "text": "saken för Herr Öfwerste Lieu¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    296,
+    1458,
+    1214,
+    1552
+   ],
+   "text": "tenanten Lilljehorn och sedan",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    294,
+    1531,
+    1246,
+    1645
+   ],
+   "text": "för mig, men at wi icke stort",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    302,
+    1602,
+    1240,
+    1708
+   ],
+   "text": "tordt derpå: at wi skulle hål¬",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    295,
+    1687,
+    1178,
+    1773
+   ],
+   "text": "la Artillerie gården Kron¬",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    296,
+    1748,
+    1209,
+    1851
+   ],
+   "text": "Prinsen tilhanda på Drottnin¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    296,
+    1822,
+    1257,
+    1918
+   ],
+   "text": "gens Ordres, i händelse något skul¬",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    293,
+    1889,
+    1243,
+    2001
+   ],
+   "text": "le skje, hwarom Lilljeborn skul¬",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    290,
+    1973,
+    1289,
+    2081
+   ],
+   "text": "le gifwa Ehrensvärd underrättelse.",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    385,
+    2036,
+    1177,
+    2137
+   ],
+   "text": "Detta förlopp han jag icke",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    295,
+    2088,
+    1219,
+    2191
+   ],
+   "text": "kunnat widkännas, ehuru",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    291,
+    2167,
+    1195,
+    2267
+   ],
+   "text": "det ingen ting innehåller.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1090,
+    2234,
+    1193,
+    2305
+   ],
+   "text": "än",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1892,
+    82,
+    2239,
+    183
+   ],
+   "text": "Den 3 Maji",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1674,
+    134,
+    2636,
+    246
+   ],
+   "text": "än obestämde uttryck och tan¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1676,
+    220,
+    2623,
+    318
+   ],
+   "text": "kar, hwaraf jag i alla fall ic¬",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1677,
+    296,
+    2683,
+    392
+   ],
+   "text": "ke kunde sluta til någon åtgjärd",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1676,
+    372,
+    2626,
+    462
+   ],
+   "text": "eller befattnings widtagande å",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1673,
+    455,
+    2004,
+    532
+   ],
+   "text": "min sida.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1744,
+    491,
+    2619,
+    598
+   ],
+   "text": "Det följande af Baron Ehren¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1680,
+    573,
+    2626,
+    679
+   ],
+   "text": "svärds berättelse bestyrker der¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1678,
+    648,
+    2661,
+    747
+   ],
+   "text": "emot, at jag aldrig tänkt wär¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1678,
+    715,
+    2646,
+    818
+   ],
+   "text": "ka, utan efter Ordres ifrån Rege¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1685,
+    798,
+    2631,
+    904
+   ],
+   "text": "mentet i min grad, således ej el¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1685,
+    865,
+    2614,
+    967
+   ],
+   "text": "ler ingått i någon revolutions",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1688,
+    949,
+    2586,
+    1044
+   ],
+   "text": "plan eller befordran deraf.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1766,
+    1007,
+    2628,
+    1113
+   ],
+   "text": "För öfrigt och då sederme¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1686,
+    1084,
+    2625,
+    1178
+   ],
+   "text": "wa wid confrontations förhöret",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1690,
+    1147,
+    2634,
+    1261
+   ],
+   "text": "i Kong. HofRätten Herr Ba¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1684,
+    1222,
+    2630,
+    1312
+   ],
+   "text": "ron ärkjändt, at han icke an¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1683,
+    1293,
+    2623,
+    1390
+   ],
+   "text": "norlunda, än uti generde ter¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1688,
+    1369,
+    2628,
+    1462
+   ],
+   "text": "mer för mig nämnde, at nå¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1689,
+    1440,
+    2636,
+    1538
+   ],
+   "text": "got kunde hända på masquera¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1687,
+    1506,
+    2650,
+    1623
+   ],
+   "text": "den, så uplyser det ytterligare",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1694,
+    1591,
+    2609,
+    1703
+   ],
+   "text": "huru omöjeligen jag af så",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1691,
+    1661,
+    2630,
+    1760
+   ],
+   "text": "dubitalive ordalag kunde fat¬",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1698,
+    1736,
+    2644,
+    1836
+   ],
+   "text": "ta något beslut hos mig sjelf",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1691,
+    1800,
+    2646,
+    1912
+   ],
+   "text": "om sakens sammanhang aldra¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1688,
+    1865,
+    2638,
+    1984
+   ],
+   "text": "minst om eller på hwad sätt jag",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1692,
+    1939,
+    2651,
+    2045
+   ],
+   "text": "i alla fall skulle förebringa",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1694,
+    2018,
+    2616,
+    2129
+   ],
+   "text": "någon ting derom, ty jag",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1689,
+    2089,
+    2637,
+    2195
+   ],
+   "text": "borde i den händelsen wara be¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2472,
+    2168,
+    2627,
+    2237
+   ],
+   "text": "redd",
+   "conf": 0.894
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  3,
+  11,
+  18,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "SkeppsClareraren",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "30: dub. fenst.",
+     "6: en kl: do",
+     "7: mindre do",
+     "årl: Hyra",
+     "Rsdr 477: 37:4."
+    ],
+    "rent": "477: 37:4."
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Cancellisten",
+    "head_name": "J: C: Osængius",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Ext: Cancellisten",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: sut uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 20,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Br: Sta",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Lundström",
+      "count": 1,
+      "ages": [
+       2,
+       22
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 36,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "Ulr: H: Starbus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hedvig",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Hedvig",
+      "count": 1,
+      "ages": [
+       10
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Hedvig",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "systerdotter",
+      "name": "M:",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "syster",
+      "name": "Willman",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "syster",
+      "name": "M: E:",
+      "count": 1,
+      "ages": [
+       1,
+       28,
+       58,
+       4
+      ]
+     },
+     {
+      "role": "syster",
+      "name": "Willman",
+      "count": 1,
+      "ages": [
+       58
+      ]
+     },
+     {
+      "role": "ogift",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30,
+       25,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduse",
+     "2. rum med sidre",
+     "1: gulduhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  18,
+  21
+ ]
+}

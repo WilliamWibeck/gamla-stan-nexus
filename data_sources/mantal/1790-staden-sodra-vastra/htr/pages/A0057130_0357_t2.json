@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0357_t2.jpg",
+ "width": 856,
+ "height": 1135,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    11,
+    600,
+    39
+   ],
+   "text": "Stockholmstaden 1",
+   "conf": 0.515
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    13,
+    549,
+    164
+   ],
+   "text": "Jungfru Ma",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    90,
+    596,
+    220
+   ],
+   "text": "Westdahl.",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    190,
+    521,
+    291
+   ],
+   "text": "2. Rum med",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    248,
+    617,
+    375
+   ],
+   "text": "Sedan Menb.",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    321,
+    515,
+    424
+   ],
+   "text": "Candidaten",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    373,
+    641,
+    475
+   ],
+   "text": "S: B: Wilcken",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    453,
+    603,
+    577
+   ],
+   "text": "1. guld resa",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    536,
+    590,
+    649
+   ],
+   "text": "Krom. Pigan",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    617,
+    673,
+    717
+   ],
+   "text": "An: Lita Steneå",
+   "conf": 0.773
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    718,
+    581,
+    839
+   ],
+   "text": "Laqvay Peter",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    669,
+    767,
+    737,
+    877
+   ],
+   "text": "30.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    308,
+    795,
+    639,
+    899
+   ],
+   "text": "Sjögren",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    848,
+    632,
+    960
+   ],
+   "text": "1. Suhr",
+   "conf": 0.819
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    926,
+    598,
+    1057
+   ],
+   "text": "3. Pigor.",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    660,
+    1029,
+    725,
+    1087
+   ],
+   "text": "44",
+   "conf": 0.924
+  }
+ ]
+}

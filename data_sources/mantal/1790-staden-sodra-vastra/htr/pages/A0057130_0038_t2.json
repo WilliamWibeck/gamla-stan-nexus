@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0038_t2.jpg",
+ "width": 950,
+ "height": 1207,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    1,
+    653,
+    86
+   ],
+   "text": "2 Cont:r bet: A:",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    59,
+    649,
+    138
+   ],
+   "text": "Pouletman",
+   "conf": 0.795
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    112,
+    669,
+    198
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    153,
+    686,
+    256
+   ],
+   "text": "C: E: Schultzberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    228,
+    678,
+    298
+   ],
+   "text": "1: Sn uhr",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    282,
+    687,
+    382
+   ],
+   "text": "2 pr wagns hustru",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    351,
+    660,
+    442
+   ],
+   "text": "2 rum med sidan",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    414,
+    613,
+    488
+   ],
+   "text": "meubler.",
+   "conf": 0.829
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    461,
+    687,
+    576
+   ],
+   "text": "Jungfru Gr: Hagberg",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    540,
+    675,
+    651
+   ],
+   "text": "Rutskan Knut",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    604,
+    642,
+    677
+   ],
+   "text": "Lustig",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    648,
+    681,
+    737
+   ],
+   "text": "1: do uti",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    687,
+    653,
+    833
+   ],
+   "text": "Lagärijen Er:",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    772,
+    683,
+    857
+   ],
+   "text": "Schenberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    826,
+    652,
+    916
+   ],
+   "text": "1: So uhr",
+   "conf": 0.696
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    872,
+    662,
+    1000
+   ],
+   "text": "Husdräng: Ol:",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    943,
+    687,
+    1062
+   ],
+   "text": "Broström",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    1033,
+    673,
+    1127
+   ],
+   "text": "4 pegor",
+   "conf": 0.845
+  }
+ ]
+}

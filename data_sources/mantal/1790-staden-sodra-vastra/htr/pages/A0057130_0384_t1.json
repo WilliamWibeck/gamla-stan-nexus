@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0384_t1.jpg",
+ "width": 904,
+ "height": 1175,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    355,
+    641,
+    447
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    62,
+    483,
+    654,
+    627
+   ],
+   "text": "Ivart: Neptunus",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    600,
+    490,
+    677
+   ],
+   "text": "N: 883.",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    5,
+    642,
+    628,
+    783
+   ],
+   "text": "160. 1373 Spentstofferar",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    729,
+    628,
+    850
+   ],
+   "text": "A: Geringius",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    784,
+    625,
+    864
+   ],
+   "text": "1: Do ehr",
+   "conf": 0.789
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    414,
+    841,
+    613,
+    931
+   ],
+   "text": "Hust.",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    906,
+    620,
+    977
+   ],
+   "text": "1: g. uhr",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    361,
+    959,
+    620,
+    1035
+   ],
+   "text": "dottren",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    1007,
+    613,
+    1089
+   ],
+   "text": "1: oss uhr.",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    1055,
+    544,
+    1158
+   ],
+   "text": "Son, Studisson",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    384,
+    1115,
+    620,
+    1173
+   ],
+   "text": "1: do uhr",
+   "conf": 0.889
+  }
+ ]
+}

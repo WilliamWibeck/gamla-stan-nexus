@@ -1,0 +1,172 @@
+{
+ "version": 2,
+ "n_lines": 25,
+ "model_heads": [
+  8,
+  15,
+  18,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Johan Sunnerström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Waller Nils Gollet",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 14,
+   "answer": {
+    "head_title": "Skrifware",
+    "head_name": "Jul: Cath: Flaström",
+    "head_sex": "f",
+    "head_age": 66,
+    "widow": true,
+    "people": [
+     {
+      "role": "barnmorska",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "ank. Flinck",
+      "count": 1,
+      "ages": [
+       17
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       72
+      ]
+     },
+     {
+      "role": "portvaktare",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 17,
+   "answer": {
+    "head_title": "Änka",
+    "head_name": "Cathar: Enberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       6,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 21,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Ma Norling",
+    "head_sex": "f",
+    "head_age": 64,
+    "widow": false,
+    "people": [
+     {
+      "role": "Sprutlagare",
+      "name": "ank. Mär Wennström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 25,
+   "answer": {
+    "head_title": "Kläddrängen",
+    "head_name": "Nils Ryberg",
+    "head_sex": null,
+    "head_age": 66,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       7
+      ]
+     }
+    ],
+    "items": [
+     "do"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  8,
+  15,
+  18,
+  22
+ ]
+}

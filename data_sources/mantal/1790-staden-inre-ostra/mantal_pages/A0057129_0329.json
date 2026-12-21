@@ -1,0 +1,210 @@
+{
+ "version": 2,
+ "n_lines": 40,
+ "model_heads": [
+  2,
+  12,
+  27,
+  34
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Grobhandl.",
+    "head_name": "Auck",
+    "head_sex": null,
+    "head_age": 39,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Sara Carol: Schman",
+      "count": 1,
+      "ages": [
+       37
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Pehr",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Okstedt",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     }
+    ],
+    "items": [
+     "guldighe"
+    ],
+    "rent": "1318"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 26,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Anders Fagerström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": "Apbin Jan Er. Lundgren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "1: guldschet",
+     "12: dubl: fenst.",
+     "18: en kl: do"
+    ],
+    "rent": "Rsdr 223: 16"
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 33,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "M: Wigström",
+    "head_sex": "m",
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "L:",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Gud:",
+      "count": 2,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Österling",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uti"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 34,
+   "first": 34,
+   "last": 40,
+   "answer": {
+    "head_title": "Comministern",
+    "head_name": "Carl H: Beckström",
+    "head_sex": "m",
+    "head_age": 20,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       39,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "C",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. uti",
+     "1: rum med sedan",
+     "säng",
+     "1: arbetehäst"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  27,
+  34
+ ]
+}

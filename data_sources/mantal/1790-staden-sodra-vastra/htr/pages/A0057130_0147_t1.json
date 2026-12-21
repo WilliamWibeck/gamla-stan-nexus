@@ -1,0 +1,132 @@
+{
+ "image": "A0057130_0147_t1.jpg",
+ "width": 901,
+ "height": 1106,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    374,
+    662,
+    475
+   ],
+   "text": "Transport",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    167,
+    421,
+    642,
+    551
+   ],
+   "text": "Controlleuren",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    512,
+    576,
+    621
+   ],
+   "text": "vid S: Fulle",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    288,
+    571,
+    604,
+    675
+   ],
+   "text": "Buleau",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    634,
+    642,
+    733
+   ],
+   "text": "1: do uhr",
+   "conf": 0.852
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    719,
+    640,
+    868
+   ],
+   "text": "Carl: Kammar",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    102,
+    791,
+    173,
+    894
+   ],
+   "text": "88",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    823,
+    624,
+    949
+   ],
+   "text": "skrif:n wid L:",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    893,
+    631,
+    1005
+   ],
+   "text": "tillie Er: Jo¬",
+   "conf": 0.83
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    954,
+    635,
+    1056
+   ],
+   "text": "hansson",
+   "conf": 0.992
+  }
+ ]
+}

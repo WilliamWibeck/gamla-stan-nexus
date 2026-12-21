@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0050_t2.jpg",
+ "width": 954,
+ "height": 970,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    143,
+    688,
+    269
+   ],
+   "text": "vart: Åttas.",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    252,
+    653,
+    318
+   ],
+   "text": "N: 104 til 108.",
+   "conf": 0.856
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    290,
+    680,
+    415
+   ],
+   "text": "Skrädd Christ:",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    324,
+    378,
+    666,
+    469
+   ],
+   "text": "Middag.",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    441,
+    667,
+    520
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    487,
+    658,
+    586
+   ],
+   "text": "Hust.",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    551,
+    688,
+    652
+   ],
+   "text": "1: do 1 å — 2/5",
+   "conf": 0.736
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    614,
+    677,
+    713
+   ],
+   "text": "Dottr: Sara Lov",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    689,
+    702,
+    798
+   ],
+   "text": "Badare Änkan",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    756,
+    662,
+    834
+   ],
+   "text": "Schultz",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    213,
+    828,
+    684,
+    956
+   ],
+   "text": "2: Gesäl: Erents",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    907,
+    689,
+    968
+   ],
+   "text": "And: Middag",
+   "conf": 0.992
+  }
+ ]
+}

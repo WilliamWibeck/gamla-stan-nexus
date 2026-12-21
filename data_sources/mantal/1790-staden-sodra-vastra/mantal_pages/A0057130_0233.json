@@ -1,0 +1,96 @@
+{
+ "version": 2,
+ "n_lines": 18,
+ "model_heads": [
+  3,
+  14
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 13,
+   "answer": {
+    "head_title": "Skomakaren",
+    "head_name": "Joh: Hoffmarcks",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Rßr 166: 32.",
+     "13: dub. fenst.",
+     "9: enkta do",
+     "4 mindre do",
+     "43 Do Nils Engvall",
+     "1: Do uhr",
+     "sos Wennberg N. 567."
+    ],
+    "rent": "166: 32."
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 18,
+   "answer": {
+    "head_title": "Laquay",
+    "head_name": "Hust.",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Agneda Lundberg",
+      "count": 1,
+      "ages": [
+       2,
+       9,
+       30,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 2,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Secred.",
+      "count": 1,
+      "ages": [
+       8
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  14
+ ]
+}

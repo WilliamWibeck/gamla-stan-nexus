@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0370_t2.jpg",
+ "width": 895,
+ "height": 1140,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    18,
+    647,
+    152
+   ],
+   "text": "Skrädd: And:",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    268,
+    82,
+    661,
+    185
+   ],
+   "text": "Wahlström",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    148,
+    654,
+    231
+   ],
+   "text": "1. silf. uhre",
+   "conf": 0.837
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    198,
+    656,
+    292
+   ],
+   "text": "tjustl:",
+   "conf": 0.753
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    260,
+    662,
+    359
+   ],
+   "text": "1. Sr 1 dr 2",
+   "conf": 0.767
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    326,
+    680,
+    456
+   ],
+   "text": "Gossen Jan Åkerberg",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    422,
+    655,
+    505
+   ],
+   "text": "pigan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    498,
+    661,
+    655
+   ],
+   "text": "Jungfru Bn",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    212,
+    592,
+    686,
+    698
+   ],
+   "text": "Systr: Grafström",
+   "conf": 0.879
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    274,
+    666,
+    640,
+    760
+   ],
+   "text": "söker tjenst",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    782,
+    656,
+    910
+   ],
+   "text": "Coopv: Skepp.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    885,
+    650,
+    983
+   ],
+   "text": "och Borg: här i",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    918,
+    625,
+    1025
+   ],
+   "text": "Staden Er:",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    276,
+    970,
+    674,
+    1071
+   ],
+   "text": "Strömstedt",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1032,
+    673,
+    1114
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.906
+  }
+ ]
+}

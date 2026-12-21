@@ -1,0 +1,60 @@
+{
+ "image": "A0057130_0235_t3.jpg",
+ "width": 902,
+ "height": 1049,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    113,
+    12,
+    682,
+    151
+   ],
+   "text": "4 Do Carl Blaven",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    87,
+    652,
+    175
+   ],
+   "text": "1: Sn uhr",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    140,
+    652,
+    256
+   ],
+   "text": "Gustl",
+   "conf": 0.788
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    448,
+    201,
+    646,
+    286
+   ],
+   "text": "1 dr",
+   "conf": 0.907
+  }
+ ]
+}

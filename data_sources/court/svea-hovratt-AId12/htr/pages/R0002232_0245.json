@@ -1,0 +1,636 @@
+{
+ "image": "R0002232_0245.jpg",
+ "width": 3000,
+ "height": 2423,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    643,
+    84,
+    1081,
+    214
+   ],
+   "text": "Den 27. April",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    535,
+    171,
+    695,
+    263
+   ],
+   "text": "at der",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    560,
+    190,
+    1378,
+    318
+   ],
+   "text": "efter deß omkställade",
+   "conf": 0.77
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    204,
+    529,
+    322
+   ],
+   "text": "samt",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    275,
+    1370,
+    397
+   ],
+   "text": "jembikt Karl Eij of Rättens",
+   "conf": 0.627
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    550,
+    345,
+    720,
+    405
+   ],
+   "text": "blifvit",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    346,
+    718,
+    417
+   ],
+   "text": "Olof blifvit",
+   "conf": 0.743
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    548,
+    352,
+    1389,
+    464
+   ],
+   "text": "å Galgen blifwit up¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    364,
+    541,
+    418
+   ],
+   "text": "Alla",
+   "conf": 0.545
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    378,
+    506,
+    464
+   ],
+   "text": "Man",
+   "conf": 0.544
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    431,
+    1392,
+    549
+   ],
+   "text": "spikad en Tafla, derå Ankar¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    517,
+    1381,
+    640
+   ],
+   "text": "ströms brott och straff wore",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    600,
+    1382,
+    721
+   ],
+   "text": "beskrifwit. Och hos Eman",
+   "conf": 0.857
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    695,
+    1323,
+    811
+   ],
+   "text": "om inderställt ophoflägit.",
+   "conf": 0.501
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    446,
+    774,
+    1261,
+    920
+   ],
+   "text": "Assessoren afträdde.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    861,
+    921,
+    1300,
+    1040
+   ],
+   "text": "E: J: Laurina",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    135,
+    792,
+    251,
+    905
+   ],
+   "text": "Coll:",
+   "conf": 0.949
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1718,
+    130,
+    2366,
+    253
+   ],
+   "text": "År 1792. Den 28de April",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1680,
+    249,
+    2667,
+    351
+   ],
+   "text": "Närwarande Herrar HofRätts",
+   "conf": 0.941
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    307,
+    2191,
+    385
+   ],
+   "text": "Råder och Assessour.",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1673,
+    381,
+    2689,
+    474
+   ],
+   "text": "Baron — Fredric Cronstedt Riddare af Kongl.",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2020,
+    446,
+    2657,
+    528
+   ],
+   "text": "Maysts Nordstjerne Orden",
+   "conf": 0.929
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1881,
+    478,
+    2351,
+    569
+   ],
+   "text": "Carl Johan Norells",
+   "conf": 0.888
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1877,
+    524,
+    2611,
+    625
+   ],
+   "text": "Johan Ludvig von Ehrenheim",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1862,
+    603,
+    2434,
+    690
+   ],
+   "text": "Magnus Petter Rosbeck",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1871,
+    671,
+    2412,
+    755
+   ],
+   "text": "Johan Wilhelm Herlin",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1877,
+    733,
+    2424,
+    814
+   ],
+   "text": "Eric Magnus Lönnrot",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1877,
+    795,
+    2401,
+    877
+   ],
+   "text": "Jan Adam Widman.",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1878,
+    863,
+    2473,
+    946
+   ],
+   "text": "Carl Gustaf Lindbom.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1878,
+    931,
+    2334,
+    1021
+   ],
+   "text": "Eric Levin.",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1650,
+    974,
+    2644,
+    1103
+   ],
+   "text": "S: D: Herr HofRättsRådet Rosbeck",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1627,
+    1065,
+    2651,
+    1161
+   ],
+   "text": "anmälte at, enär Herr HofRättsRådet",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1621,
+    1140,
+    2706,
+    1226
+   ],
+   "text": "morgonstunden i dag, efter erhållen till¬",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1628,
+    1194,
+    2702,
+    1289
+   ],
+   "text": "sägelse, infunnit sig hos Hans Excellence",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1258,
+    2677,
+    1353
+   ],
+   "text": "Herr Riksdrotset, Présidenten Academie",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1633,
+    1329,
+    2695,
+    1428
+   ],
+   "text": "Canzleren, Riddaren och Commendeuren",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1630,
+    1401,
+    2680,
+    1505
+   ],
+   "text": "af Kongl Maijsts Orden Grefwe Wacht¬",
+   "conf": 0.953
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1637,
+    1465,
+    2682,
+    1561
+   ],
+   "text": "meister, hans Excellence gifwit Herr",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1631,
+    1529,
+    2647,
+    1618
+   ],
+   "text": "HofRättsRådet til känna, det den",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    1592,
+    2665,
+    1695
+   ],
+   "text": "för delaktighet i förewarande",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1639,
+    1657,
+    2684,
+    1776
+   ],
+   "text": "Högmål, Häcktade Majoren och Kamarskin¬",
+   "conf": 0.934
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1641,
+    1733,
+    2663,
+    1836
+   ],
+   "text": "karen Grefwe Claes Fredrich Horn",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1640,
+    1797,
+    2666,
+    1889
+   ],
+   "text": "låtit til Hans Excellence aflämna",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1631,
+    1860,
+    2661,
+    1951
+   ],
+   "text": "en skrift deruti Grefwen anhållit",
+   "conf": 0.946
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1632,
+    1922,
+    2655,
+    2005
+   ],
+   "text": "at, i anseende til sin swaga hälsa,",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1629,
+    1984,
+    2658,
+    2072
+   ],
+   "text": "få wid författandet af sin för¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1632,
+    2040,
+    2634,
+    2121
+   ],
+   "text": "Klaring öfwer Actors den 26te",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1624,
+    2103,
+    2662,
+    2179
+   ],
+   "text": "i denne månad emot honom gjor¬",
+   "conf": 0.96
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1632,
+    2157,
+    1898,
+    2202
+   ],
+   "text": "slut påstående",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1721,
+    2166,
+    2651,
+    2259
+   ],
+   "text": "blifwa biträdd af någon Lag¬",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1611,
+    2185,
+    1707,
+    2235
+   ],
+   "text": "der",
+   "conf": 0.733
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1573,
+    2248,
+    1671,
+    2334
+   ],
+   "text": "coll",
+   "conf": 0.957
+  }
+ ]
+}

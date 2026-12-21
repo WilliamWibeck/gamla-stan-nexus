@@ -1,0 +1,636 @@
+{
+ "image": "R0002231_0258.jpg",
+ "width": 3000,
+ "height": 2424,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    611,
+    110,
+    950,
+    174
+   ],
+   "text": "Den 4. April",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    139,
+    1316,
+    272
+   ],
+   "text": "Hofrätten, och, då jag gick deri¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    266,
+    232,
+    1333,
+    343
+   ],
+   "text": "från, fölgde jag med Lilljehorn,",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    316,
+    1299,
+    433
+   ],
+   "text": "som jag frågade om det i dag",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    385,
+    1322,
+    506
+   ],
+   "text": "blefwe någon ting af med det",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    256,
+    481,
+    1319,
+    596
+   ],
+   "text": "som Grefwe Ribbing hade om",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    563,
+    1328,
+    692
+   ],
+   "text": "händer, då Lilljehorn swarade,",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    662,
+    1320,
+    783
+   ],
+   "text": "at han det icke wiste; men",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    745,
+    1330,
+    860
+   ],
+   "text": "han skulle äta middag hos Lech¬",
+   "conf": 0.96
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    253,
+    821,
+    1350,
+    925
+   ],
+   "text": "sin, där han trodde och förmo¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    906,
+    1352,
+    1015
+   ],
+   "text": "dade sig få höra talas derom.",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    983,
+    1289,
+    1111
+   ],
+   "text": "Jag yttrade och önskade, at",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1077,
+    1345,
+    1183
+   ],
+   "text": "detta måtte wara sådane per¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    1169,
+    1350,
+    1289
+   ],
+   "text": "söner med, som icke skulle skaf¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    263,
+    1266,
+    1324,
+    1383
+   ],
+   "text": "fa oss i större olycka och bad",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    251,
+    1358,
+    1333,
+    1470
+   ],
+   "text": "honom höra derefter. Emel¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    1436,
+    1295,
+    1554
+   ],
+   "text": "lan Lilljehorn och mig war",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    1523,
+    1283,
+    1654
+   ],
+   "text": "ingen widare fråga, ty och",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    1630,
+    1336,
+    1736
+   ],
+   "text": "råkades ej sedan. Samma dag",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1709,
+    1351,
+    1837
+   ],
+   "text": "efter middagen kom Ehrensvärd",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    1806,
+    1307,
+    1923
+   ],
+   "text": "til mig och omtalte, at han",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    1890,
+    1314,
+    2023
+   ],
+   "text": "hört, at det war säkert, at",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1982,
+    1311,
+    2078
+   ],
+   "text": "det skulle ske den natten och",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    2074,
+    1293,
+    2174
+   ],
+   "text": "at han sjelf ärnade sig",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    259,
+    2139,
+    1299,
+    2225
+   ],
+   "text": "på Masqueraden samt at",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1962,
+    108,
+    2338,
+    179
+   ],
+   "text": "Den 4. April",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    165,
+    2722,
+    278
+   ],
+   "text": "jag hade at afbida ordres, i fall",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    242,
+    2634,
+    362
+   ],
+   "text": "jag kom til at nyttjas. Jag",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    339,
+    2675,
+    449
+   ],
+   "text": "war hemma hela natten och",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    411,
+    2717,
+    544
+   ],
+   "text": "fick först om morgonen under",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    484,
+    2681,
+    617
+   ],
+   "text": "rättelse af Baron Sjöblad om",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    593,
+    2346,
+    698
+   ],
+   "text": "den timade olyckan.",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1696,
+    666,
+    2657,
+    762
+   ],
+   "text": "Danen til Revolutionen och",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    749,
+    2702,
+    872
+   ],
+   "text": "den Regering, som skulle tilsät¬",
+   "conf": 0.978
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    839,
+    2706,
+    949
+   ],
+   "text": "tas, kände jag icke, och jag kan",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    921,
+    2697,
+    1035
+   ],
+   "text": "icke tillägga någon annan af",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    988,
+    2714,
+    1127
+   ],
+   "text": "Artilleriets Officerare, än Ehrensvärd,",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    1094,
+    2703,
+    1227
+   ],
+   "text": "kundskap och delaktighet härom",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    1172,
+    2685,
+    1299
+   ],
+   "text": "så wida mig bekant är; ty",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    1256,
+    2703,
+    1397
+   ],
+   "text": "jag har ingen underrättat.",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1334,
+    2682,
+    1483
+   ],
+   "text": "Jag är icke bekant med",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1627,
+    1416,
+    2682,
+    1580
+   ],
+   "text": "Ankarström eller Ribbing, den",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1527,
+    2698,
+    1669
+   ],
+   "text": "förre känner jag icke ens til",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1625,
+    1622,
+    2711,
+    1736
+   ],
+   "text": "utseendet. Stockholm den 2. April",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1712,
+    2558,
+    1837
+   ],
+   "text": "1792. Christ. von Hartmansdorff.",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1717,
+    1793,
+    2687,
+    1928
+   ],
+   "text": "Majoren Hartmansdorff förkla¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1894,
+    2692,
+    2021
+   ],
+   "text": "rade på tilfrågan det han wäl",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1970,
+    2694,
+    2099
+   ],
+   "text": "til dess hufwudsakeliga inne¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1620,
+    1976,
+    1730,
+    2067
+   ],
+   "text": "til",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    2059,
+    2688,
+    2173
+   ],
+   "text": "hållet ärkände denne för be¬",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    2137,
+    2692,
+    2233
+   ],
+   "text": "rättelse, men anhöll dock",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    2841,
+    156,
+    2886,
+    233
+   ],
+   "text": "74",
+   "conf": 0.672
+  }
+ ]
+}

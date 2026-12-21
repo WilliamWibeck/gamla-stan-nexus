@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0285_t2.jpg",
+ "width": 917,
+ "height": 1114,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    15,
+    666,
+    156
+   ],
+   "text": "Jungfru La: H:",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    98,
+    654,
+    189
+   ],
+   "text": "Lundqvist",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    165,
+    668,
+    268
+   ],
+   "text": "Ext: Dengaren vid Operar",
+   "conf": 0.794
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    215,
+    509,
+    290
+   ],
+   "text": "N: 660.",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    330,
+    682,
+    440
+   ],
+   "text": "Ext: Capell dreng.",
+   "conf": 0.916
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    406,
+    704,
+    521
+   ],
+   "text": "Clemens Engström",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    476,
+    667,
+    572
+   ],
+   "text": "Hust:",
+   "conf": 0.809
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    539,
+    662,
+    635
+   ],
+   "text": "Dötr: Sta",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    663,
+    663,
+    791
+   ],
+   "text": "Soldat Hust.",
+   "conf": 0.941
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    768,
+    626,
+    865
+   ],
+   "text": "Gr: Lisa Tessnö¬",
+   "conf": 0.963
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    826,
+    590,
+    905
+   ],
+   "text": "man i fält.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    389,
+    865,
+    676,
+    972
+   ],
+   "text": "1. Sr 1 dr 5",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    962,
+    684,
+    1051
+   ],
+   "text": "pigan",
+   "conf": 0.97
+  }
+ ]
+}

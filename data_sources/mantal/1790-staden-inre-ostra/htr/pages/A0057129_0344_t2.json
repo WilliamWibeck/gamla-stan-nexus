@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0344_t2.jpg",
+ "width": 926,
+ "height": 1093,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    37,
+    661,
+    129
+   ],
+   "text": "Swärdfäijaren",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    97,
+    650,
+    217
+   ],
+   "text": "Gusäl: Änkan",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    163,
+    655,
+    253
+   ],
+   "text": "A: C: Åman",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    214,
+    646,
+    287
+   ],
+   "text": "1. guldusen",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    273,
+    647,
+    368
+   ],
+   "text": "Swärmodren",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    315,
+    643,
+    410
+   ],
+   "text": "Frälse Inspectors",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    376,
+    446,
+    444
+   ],
+   "text": "änka",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    300,
+    407,
+    653,
+    512
+   ],
+   "text": "dotr: Mo No",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    417,
+    465,
+    650,
+    558
+   ],
+   "text": "pigan",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    524,
+    627,
+    648
+   ],
+   "text": "Systren H: Ek¬",
+   "conf": 0.904
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    210,
+    590,
+    651,
+    717
+   ],
+   "text": "Haller Spisap:",
+   "conf": 0.746
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    659,
+    482,
+    747
+   ],
+   "text": "N: 166.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    798,
+    661,
+    919
+   ],
+   "text": "Peruquemak:",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    885,
+    661,
+    980
+   ],
+   "text": "Sv: Klinta",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    940,
+    655,
+    1034
+   ],
+   "text": "hust.",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    998,
+    598,
+    1064
+   ],
+   "text": "hon",
+   "conf": 0.902
+  }
+ ]
+}

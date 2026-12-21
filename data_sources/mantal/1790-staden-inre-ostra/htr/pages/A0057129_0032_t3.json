@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0032_t3.jpg",
+ "width": 901,
+ "height": 1064,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    8,
+    632,
+    159
+   ],
+   "text": "Krono Ombude",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    135,
+    129,
+    534,
+    229
+   ],
+   "text": "Man P: F:",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    190,
+    554,
+    266
+   ],
+   "text": "Richter",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    303,
+    256,
+    591,
+    350
+   ],
+   "text": "1: gulduser",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    314,
+    599,
+    395
+   ],
+   "text": "frun",
+   "conf": 0.882
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    370,
+    615,
+    466
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    434,
+    604,
+    514
+   ],
+   "text": "1: den",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    395,
+    504,
+    601,
+    591
+   ],
+   "text": "pigan",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    550,
+    650,
+    656
+   ],
+   "text": "166 1/5 r.d. lön i Spann",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    632,
+    611,
+    716
+   ],
+   "text": "Direction",
+   "conf": 0.986
+  }
+ ]
+}

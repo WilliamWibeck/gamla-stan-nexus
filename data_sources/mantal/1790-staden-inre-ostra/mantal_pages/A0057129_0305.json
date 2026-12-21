@@ -1,0 +1,139 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  3,
+  13,
+  16,
+  20
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "Groshandl.",
+    "head_name": "Cath: Kinper",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. gulduhr",
+     "RDr 333:16:",
+     "27: dubl: fenst",
+     "11: mkl: do",
+     "10.",
+     "3 mindre i"
+    ],
+    "rent": "333:16:"
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 15,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Ba Stråhle",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Kutskingen",
+    "head_name": "Jan Fr.",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Peter",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: silf. resa."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 27,
+   "answer": {
+    "head_title": "Sands Glasbr",
+    "head_name": "Carlbom",
+    "head_sex": null,
+    "head_age": 26,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": [
+       2,
+       26,
+       4
+      ]
+     },
+     {
+      "role": "rum",
+      "name": null,
+      "count": 2,
+      "ages": [
+       23,
+       26,
+       4,
+       40
+      ]
+     }
+    ],
+    "items": [
+     "silf.",
+     "uhn",
+     "menble",
+     "par vägeshästar",
+     "bod"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  16,
+  20
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0406_t3.jpg",
+ "width": 938,
+ "height": 1242,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    57,
+    2,
+    211,
+    158
+   ],
+   "text": "Ibm 1613",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    19,
+    681,
+    156
+   ],
+   "text": "Dito Madame Forssberg",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    128,
+    678,
+    234
+   ],
+   "text": "Man är Wacktmästar",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    214,
+    672,
+    303
+   ],
+   "text": "Dottre Uller: Ch:",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    459,
+    280,
+    673,
+    369
+   ],
+   "text": "1 gr åhr",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    267,
+    320,
+    669,
+    456
+   ],
+   "text": "Pigan Anna S:",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    449,
+    585,
+    606
+   ],
+   "text": "Hofmästaren",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    566,
+    667,
+    693
+   ],
+   "text": "Jouffroy 1gd Uhr",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    644,
+    641,
+    772
+   ],
+   "text": "hustrun 1 Do",
+   "conf": 0.906
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    572,
+    696,
+    673,
+    809
+   ],
+   "text": "Sa",
+   "conf": 0.723
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    744,
+    678,
+    912
+   ],
+   "text": "2 Pigor Anna och Maja",
+   "conf": 0.995
+  }
+ ]
+}

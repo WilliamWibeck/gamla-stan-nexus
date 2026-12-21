@@ -1,0 +1,24 @@
+{
+ "image": "A0057130_0238_t3.jpg",
+ "width": 1010,
+ "height": 620,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    116,
+    47,
+    687,
+    151
+   ],
+   "text": "66 Do Richter",
+   "conf": 0.978
+  }
+ ]
+}

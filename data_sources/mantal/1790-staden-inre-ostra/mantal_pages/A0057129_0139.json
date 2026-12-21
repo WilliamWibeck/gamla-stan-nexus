@@ -1,0 +1,193 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  8,
+  17,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Settons Hus",
+     "31: dubl: fenst.",
+     "21: ank: do",
+     "årl. hyra Rs: 200."
+    ],
+    "rent": "200"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 16,
+   "answer": {
+    "head_title": "Groshandln",
+    "head_name": "C: Kjellbeck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "lärer",
+      "name": "välbne Alexander Seton",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "systren",
+      "name": "An: Elis: Rockes",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "1: siltl uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 25,
+   "answer": {
+    "head_title": "Änka efter Kopparslag",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Do Br: H: Kellbeck",
+      "count": 1,
+      "ages": [
+       40,
+       40
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Kellbeck",
+      "count": 1,
+      "ages": [
+       20,
+       1,
+       2,
+       16
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Lov: Ulr.) — ogista",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Cont: bet: Pet:",
+      "count": 1,
+      "ages": [
+       2,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Chr. Sasse",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Joh: Jernsten",
+      "count": 1,
+      "ages": [
+       26,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. silf: uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 31,
+   "answer": {
+    "head_title": "Dobati Fabriq",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Fr: B: Carelius",
+      "name": "Carelius",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       1,
+       8
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       33,
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. use",
+     "tjuste"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  8,
+  17,
+  26
+ ]
+}

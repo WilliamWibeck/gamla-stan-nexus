@@ -1,0 +1,141 @@
+{
+ "version": 2,
+ "n_lines": 18,
+ "model_heads": [
+  3,
+  9,
+  11,
+  15
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": "Probs Handl:",
+    "head_name": "Joh: H: Stohre",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Soph:",
+      "name": "Rosman",
+      "count": 1,
+      "ages": [
+       13
+      ]
+     }
+    ],
+    "items": [
+     "Friscrerhar 1: silf. uhr",
+     "tjeste",
+     "tjenstfl:"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 10,
+   "answer": {
+    "head_title": "Fröken",
+    "head_name": "Gusta Mannercrantz",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 14,
+   "answer": {
+    "head_title": "Segelmak: Stycke",
+    "head_name": null,
+    "head_sex": "m",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "mästl",
+      "name": "Mag. And:",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "Ceder",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 18,
+   "answer": {
+    "head_title": "Besökare",
+    "head_name": "Änk",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "Mr",
+      "name": "Löfblad",
+      "count": 1,
+      "ages": [
+       4,
+       25,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "Bod",
+      "name": "Jungtrun",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "M:",
+      "name": "Cath: Åkerström",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  9,
+  11,
+  15
+ ]
+}

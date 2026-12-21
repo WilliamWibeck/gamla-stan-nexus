@@ -1,0 +1,230 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  3,
+  10,
+  12,
+  21,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Påsten"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 7,
+   "answer": {
+    "head_title": "Gust: Hillström",
+    "head_name": "Gust: Hillström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 2,
+      "ages": [
+       3,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": "Stads Båtsmans",
+    "head_name": "Änkan",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "Br. St:",
+    "head_name": "Nordvall",
+    "head_sex": null,
+    "head_age": 47,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 19,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "J. Anlochner",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       38
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10
+      ]
+     }
+    ],
+    "items": [
+     "utan rörelse.",
+     "Fyrbergs Boklåda",
+     "tjenstfl: Sta"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 26,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "Ulr: Lotta Fernmärck",
+    "head_sex": "f",
+    "head_age": 57,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 16,
+      "ages": [
+       21,
+       4,
+       1,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "dubl: fenstl:",
+     "8 en k. Do"
+    ],
+    "rent": "rß 14"
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 35,
+   "answer": {
+    "head_title": "Satemak.",
+    "head_name": "Carl Mag.s Jernmarck",
+    "head_sex": "m",
+    "head_age": 32,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "B: Rytterström",
+      "count": 2,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Carl Herlitz",
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh Gust",
+      "count": 2,
+      "ages": [
+       1,
+       16,
+       1,
+       6
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     }
+    ],
+    "items": [
+     "V: gälduhr"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  8,
+  10,
+  12,
+  21,
+  27
+ ]
+}

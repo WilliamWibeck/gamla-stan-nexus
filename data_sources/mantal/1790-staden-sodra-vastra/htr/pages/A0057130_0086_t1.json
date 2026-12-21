@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0086_t1.jpg",
+ "width": 907,
+ "height": 1253,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    407,
+    360,
+    661,
+    469
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    438,
+    639,
+    558
+   ],
+   "text": "Capitain Nor¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    525,
+    578,
+    600
+   ],
+   "text": "man",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    565,
+    633,
+    673
+   ],
+   "text": "i Halländst tjenst",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    617,
+    642,
+    731
+   ],
+   "text": "dreng. Nove¬",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    730,
+    642,
+    848
+   ],
+   "text": "Commissarien",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    818,
+    649,
+    932
+   ],
+   "text": "vid Assist: Contun",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    879,
+    634,
+    969
+   ],
+   "text": "Erikumblin¬",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    335,
+    937,
+    638,
+    1036
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    117,
+    1048,
+    646,
+    1185
+   ],
+   "text": "97 Madsma G: Pust¬",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1147,
+    639,
+    1239
+   ],
+   "text": "pigan",
+   "conf": 0.976
+  }
+ ]
+}

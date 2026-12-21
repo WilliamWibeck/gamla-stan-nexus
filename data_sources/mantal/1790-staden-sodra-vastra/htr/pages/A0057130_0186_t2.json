@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0186_t2.jpg",
+ "width": 897,
+ "height": 1040,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    0,
+    637,
+    92
+   ],
+   "text": "tjustl:",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    45,
+    635,
+    137
+   ],
+   "text": "1: g. uhn",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    86,
+    567,
+    210
+   ],
+   "text": "Fosterson",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    169,
+    591,
+    304
+   ],
+   "text": "Gesäl Lars",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    244,
+    624,
+    349
+   ],
+   "text": "Widström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    300,
+    633,
+    381
+   ],
+   "text": "1: do uhr",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    162,
+    363,
+    637,
+    496
+   ],
+   "text": "2 Grsten Joh: Jo¬",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    419,
+    639,
+    507
+   ],
+   "text": "lander",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    448,
+    780,
+    562
+   ],
+   "text": "A: Löfgren — 25",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    533,
+    637,
+    627
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    701,
+    648,
+    840
+   ],
+   "text": "Bokbindaren",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    801,
+    645,
+    926
+   ],
+   "text": "Joh: Goth: Dit¬",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    877,
+    628,
+    943
+   ],
+   "text": "Zinger",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    920,
+    654,
+    1003
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    975,
+    661,
+    1038
+   ],
+   "text": "Hust:",
+   "conf": 0.773
+  }
+ ]
+}

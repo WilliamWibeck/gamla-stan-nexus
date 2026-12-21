@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0206_t3.jpg",
+ "width": 944,
+ "height": 1142,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    382,
+    43,
+    641,
+    120
+   ],
+   "text": "N: 572 et 574:",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    111,
+    682,
+    255
+   ],
+   "text": "Bokhållare",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    201,
+    657,
+    324
+   ],
+   "text": "Antl. Lisa Ma",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    284,
+    680,
+    363
+   ],
+   "text": "Norman",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    232,
+    332,
+    670,
+    464
+   ],
+   "text": "Syster dottrn",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    235,
+    413,
+    688,
+    516
+   ],
+   "text": "Mr St: Albom",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    270,
+    482,
+    675,
+    596
+   ],
+   "text": "Foster de¬",
+   "conf": 0.862
+  }
+ ]
+}

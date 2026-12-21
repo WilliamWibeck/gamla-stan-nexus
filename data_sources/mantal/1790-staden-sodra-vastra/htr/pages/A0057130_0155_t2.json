@@ -1,0 +1,240 @@
+{
+ "image": "A0057130_0155_t2.jpg",
+ "width": 1070,
+ "height": 1476,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    29,
+    37,
+    643,
+    217
+   ],
+   "text": "Mr 21 Hof Jungke¬",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    152,
+    646,
+    249
+   ],
+   "text": "ren och Notarium",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    220,
+    634,
+    314
+   ],
+   "text": "i Bergs Coll.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    276,
+    631,
+    388
+   ],
+   "text": "B: Sandells",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    342,
+    631,
+    439
+   ],
+   "text": "1: gd uhr:",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    29,
+    436,
+    642,
+    587
+   ],
+   "text": "An 22 Wacktmäst.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    543,
+    629,
+    635
+   ],
+   "text": "wid Allmänna",
+   "conf": 0.896
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    171,
+    594,
+    646,
+    700
+   ],
+   "text": "Brandförsäkr",
+   "conf": 0.911
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    662,
+    647,
+    775
+   ],
+   "text": "Inrättningen",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    718,
+    642,
+    809
+   ],
+   "text": "And: Almqvist",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    773,
+    636,
+    871
+   ],
+   "text": "hust.",
+   "conf": 0.803
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    298,
+    836,
+    635,
+    936
+   ],
+   "text": "1 dr 1 do",
+   "conf": 0.894
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    410,
+    897,
+    641,
+    1009
+   ],
+   "text": "pigan",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    29,
+    997,
+    625,
+    1147
+   ],
+   "text": "23 Kryddkrämn",
+   "conf": 0.929
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    1107,
+    615,
+    1215
+   ],
+   "text": "J: J: Jestrin",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1167,
+    607,
+    1248
+   ],
+   "text": "1. gd uhr",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    1218,
+    612,
+    1315
+   ],
+   "text": "Bodgeson Sv: Nn",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    1281,
+    595,
+    1356
+   ],
+   "text": "Sidvall",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    1337,
+    589,
+    1438
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  }
+ ]
+}

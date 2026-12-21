@@ -1,0 +1,326 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  5,
+  7,
+  8,
+  11,
+  17,
+  21,
+  22,
+  23,
+  26,
+  28,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Europa"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 6,
+   "answer": {
+    "head_title": "RiksRådet, Öfwer",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 10,
+   "answer": {
+    "head_title": "Cancelleren",
+    "head_name": "Högw. Ca Baron Carl Sparre",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 16,
+   "answer": {
+    "head_title": "Hofmästaren",
+    "head_name": "Holst",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Blomberg",
+      "count": 1,
+      "ages": [
+       20,
+       1,
+       20
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Joh: Markan",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr 1/2 öhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Syßningfru",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": 33,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 22,
+   "answer": {
+    "head_title": "And. Berlind",
+    "head_name": "And. Berlind",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "Norberg",
+      "name": "Norberg",
+      "count": 1,
+      "ages": [
+       29
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 25,
+   "answer": {
+    "head_title": "Ståhr",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "And: Engelbeck",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "hus och rubs"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 27,
+   "answer": {
+    "head_title": "Jac: Trygg",
+    "head_name": "Jac: Trygg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 29,
+   "answer": {
+    "head_title": "Gust: Fredell",
+    "head_name": "Gust: Fredell",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "smöhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 39,
+   "answer": {
+    "head_title": "Kutzken",
+    "head_name": "And: Stenberg",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       39,
+       40,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 5,
+      "ages": [
+       35
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4,
+       4,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 2,
+      "ages": [
+       8,
+       25
+      ]
+     },
+     {
+      "role": "ridhäst",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "3. Rum med Siden Tapoter",
+     "och Siden Mellb.",
+     "5. Krono med Riden Meub.",
+     "för Quinbetet"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  5,
+  7,
+  11,
+  17,
+  21,
+  23,
+  26,
+  28,
+  30
+ ]
+}

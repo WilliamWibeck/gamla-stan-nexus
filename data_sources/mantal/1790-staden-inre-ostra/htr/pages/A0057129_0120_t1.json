@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0120_t1.jpg",
+ "width": 950,
+ "height": 1115,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    456,
+    384,
+    698,
+    471
+   ],
+   "text": "Transport",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    388,
+    456,
+    630,
+    538
+   ],
+   "text": "No 295 til 298.",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    488,
+    699,
+    612
+   ],
+   "text": "Qwamhandln",
+   "conf": 0.741
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    580,
+    693,
+    680
+   ],
+   "text": "och Strump Fabriq",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    281,
+    643,
+    679,
+    728
+   ],
+   "text": "Pehr Wallén.",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    706,
+    678,
+    782
+   ],
+   "text": "1: silfwehr",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    747,
+    671,
+    880
+   ],
+   "text": "Dotr: Gr: Lena",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    220,
+    839,
+    683,
+    943
+   ],
+   "text": "7: dub. fenst.",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    225,
+    908,
+    684,
+    1047
+   ],
+   "text": "årl: Hyre Rp: 27: 27: 4.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    455,
+    985,
+    684,
+    1071
+   ],
+   "text": "2 pigor",
+   "conf": 0.929
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "version": 2,
+ "n_lines": 26,
+ "model_heads": [
+  2,
+  12,
+  22
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 11,
+   "answer": {
+    "head_title": "Groshandl:",
+    "head_name": "A: Reimers",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "magar",
+      "name": "Isac Edberg",
+      "count": 1,
+      "ages": [
+       27
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Lar: Nilsson",
+      "count": 1,
+      "ages": [
+       30
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Cont: bete C: A:",
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. gd uhr.",
+     "i Comp. med Doffer.",
+     "1: Sr uhr   [age: 30/1/2]",
+     "1: 8t och a."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 21,
+   "answer": {
+    "head_title": "Burgman",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Is: Flachsen",
+      "count": 1,
+      "ages": [
+       19,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Do Grön",
+      "count": 1,
+      "ages": [
+       2,
+       36,
+       4
+      ]
+     },
+     {
+      "role": "vall",
+      "name": null,
+      "count": 1,
+      "ages": [
+       1,
+       26
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "eqvipage häst",
+      "name": null,
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1. Sr uhr",
+     "1: Sr uhr",
+     "1. Eqvipage häst"
+    ],
+    "rent": "143"
+   }
+  },
+  {
+   "head": 22,
+   "first": 22,
+   "last": 26,
+   "answer": {
+    "head_title": "R:",
+    "head_name": "Hedberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Aron",
+      "count": 1,
+      "ages": [
+       15,
+       16
+      ]
+     },
+     {
+      "role": "Andersson",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr.",
+     "1: do och"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  22
+ ]
+}

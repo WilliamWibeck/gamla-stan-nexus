@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0309_t2.jpg",
+ "width": 888,
+ "height": 862,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    82,
+    600,
+    170
+   ],
+   "text": "Cont:n skrifn",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    138,
+    600,
+    238
+   ],
+   "text": "J: Ahlström.",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    199,
+    588,
+    330
+   ],
+   "text": "i Sjö Assecur: Cont:",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    254,
+    603,
+    371
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    395,
+    609,
+    535
+   ],
+   "text": "Järnkrämn",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    491,
+    622,
+    597
+   ],
+   "text": "Carl And: Rosenberg",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    570,
+    603,
+    657
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.845
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    623,
+    618,
+    731
+   ],
+   "text": "budbert: Hans Gust:",
+   "conf": 0.9
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    702,
+    580,
+    785
+   ],
+   "text": "Mossberg",
+   "conf": 0.99
+  }
+ ]
+}

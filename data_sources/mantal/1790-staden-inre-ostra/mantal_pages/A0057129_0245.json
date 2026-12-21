@@ -1,0 +1,185 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  6,
+  11,
+  18,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Skomakare",
+    "head_name": "An: Gr: Kinnwelbert",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Joh",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Welbert",
+      "count": 1,
+      "ages": [
+       28,
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 10,
+   "answer": {
+    "head_title": "Skrädd. Gehål",
+    "head_name": "And: Zettergren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "Er: G: Stabeus",
+    "head_name": "Er: G: Stabeus",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "half systern",
+      "name": null,
+      "count": 1,
+      "ages": [
+       51
+      ]
+     },
+     {
+      "role": "ulr. r: schl:",
+      "name": null,
+      "count": 1,
+      "ages": [
+       57
+      ]
+     },
+     {
+      "role": "drängen",
+      "name": "Nils",
+      "count": 1,
+      "ages": [
+       5,
+       4
+      ]
+     },
+     {
+      "role": "Melin",
+      "name": null,
+      "count": 25,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gulduhr.",
+     "1 gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 27,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Sochn",
+      "count": 1,
+      "ages": [
+       26
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       26
+      ]
+     }
+    ],
+    "items": [
+     "35. dublin fr luffter",
+     "13. enklar"
+    ],
+    "rent": "348: ib"
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 31,
+   "answer": {
+    "head_title": "Läderhandl.",
+    "head_name": "An: C: Lundvall",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotterdotren",
+      "name": null,
+      "count": 2,
+      "ages": [
+       24,
+       78
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  11,
+  18,
+  28
+ ]
+}

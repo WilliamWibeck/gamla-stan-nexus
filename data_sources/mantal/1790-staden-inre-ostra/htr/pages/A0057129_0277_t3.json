@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0277_t3.jpg",
+ "width": 869,
+ "height": 1179,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    98,
+    640,
+    220
+   ],
+   "text": "Grothandlr",
+   "conf": 0.844
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    168,
+    648,
+    271
+   ],
+   "text": "Joach: Ulmgren",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    337,
+    225,
+    637,
+    316
+   ],
+   "text": "1: silf uhr",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    275,
+    641,
+    392
+   ],
+   "text": "Hushål: Cath:",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    350,
+    595,
+    434
+   ],
+   "text": "Tilenia",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    405,
+    648,
+    481
+   ],
+   "text": "pigan",
+   "conf": 0.98
+  }
+ ]
+}

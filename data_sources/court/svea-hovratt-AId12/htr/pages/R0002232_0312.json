@@ -1,0 +1,828 @@
+{
+ "image": "R0002232_0312.jpg",
+ "width": 3000,
+ "height": 2456,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    515,
+    50,
+    838,
+    128
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    320,
+    149,
+    1251,
+    257
+   ],
+   "text": "tilförordnade Actors, Herr Borg¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    319,
+    226,
+    1241,
+    325
+   ],
+   "text": "mästaren Fagerströms påstående mot",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    310,
+    298,
+    473,
+    384
+   ],
+   "text": "mig.",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    411,
+    337,
+    1245,
+    451
+   ],
+   "text": "Alt från mitt första inträde på",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    319,
+    413,
+    1235,
+    502
+   ],
+   "text": "den militariska banan i Konungens",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    315,
+    491,
+    1215,
+    583
+   ],
+   "text": "och Rikets tjenst, har jag winlagt",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    320,
+    567,
+    1227,
+    647
+   ],
+   "text": "mig endast om de Kunskapers in¬",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    312,
+    636,
+    1214,
+    733
+   ],
+   "text": "hämtande, hwilke egenteligen",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    310,
+    698,
+    1230,
+    820
+   ],
+   "text": "höra til mitt yrke, Krigs weten¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    308,
+    779,
+    548,
+    856
+   ],
+   "text": "skapen.",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    424,
+    821,
+    1216,
+    950
+   ],
+   "text": "Genom obrottsligt klanderfritt",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    302,
+    882,
+    1213,
+    993
+   ],
+   "text": "fullgjörande af mine skyldigheter,",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    304,
+    961,
+    1222,
+    1068
+   ],
+   "text": "har jag både under fredslugnet",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    300,
+    1034,
+    1184,
+    1132
+   ],
+   "text": "och i det Pommerska samt sidsta",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    304,
+    1100,
+    1206,
+    1202
+   ],
+   "text": "Finska Kriget, i min toar, hun¬",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    297,
+    1161,
+    1220,
+    1278
+   ],
+   "text": "nit til den grad, jag nu innehaf¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    294,
+    1241,
+    1221,
+    1353
+   ],
+   "text": "wer. Jag pakallar inne Rame¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    295,
+    1309,
+    1224,
+    1408
+   ],
+   "text": "raters och deras witsord, som mig",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    285,
+    1375,
+    1215,
+    1463
+   ],
+   "text": "känna, at min wandel och lef¬",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    288,
+    1442,
+    1213,
+    1554
+   ],
+   "text": "nad altid warit stilla, at jag",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    287,
+    1505,
+    1222,
+    1616
+   ],
+   "text": "aldrig blandat mig i Politiska",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    289,
+    1583,
+    1247,
+    1698
+   ],
+   "text": "eller mig obehörige företaganden.",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    319,
+    1639,
+    1218,
+    1754
+   ],
+   "text": "Jag hade således aldrig förmo¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    286,
+    1700,
+    1194,
+    1798
+   ],
+   "text": "dat, at någon tid råka i den",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    287,
+    1770,
+    1208,
+    1863
+   ],
+   "text": "bedröfweliga belägenhet, hwari",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    282,
+    1828,
+    1200,
+    1941
+   ],
+   "text": "jag skulle nödgas förswara",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    281,
+    1892,
+    1197,
+    2017
+   ],
+   "text": "mitt lif, ära och wälfärd för",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    281,
+    1962,
+    1190,
+    2068
+   ],
+   "text": "brottslige tilmälen. Likwäl",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    284,
+    2036,
+    1180,
+    2137
+   ],
+   "text": "har den olyckan drabbat mig",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    281,
+    2100,
+    1221,
+    2204
+   ],
+   "text": "wid närwarande för hela Ri¬",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 1,
+   "bbox": [
+    1079,
+    2178,
+    1184,
+    2249
+   ],
+   "text": "ket",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1944,
+    66,
+    2297,
+    149
+   ],
+   "text": "Den 3. Maji",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1689,
+    139,
+    2609,
+    264
+   ],
+   "text": "ket och mig högst beklageliga til¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1685,
+    225,
+    1888,
+    322
+   ],
+   "text": "fälle.",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1774,
+    277,
+    2617,
+    378
+   ],
+   "text": "Genom någre för delagtighet el¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1684,
+    350,
+    2606,
+    444
+   ],
+   "text": "ler med wetande i det ohyggeliga",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1682,
+    417,
+    2628,
+    526
+   ],
+   "text": "afskywärda Konunga mordet häfta",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1681,
+    484,
+    2615,
+    578
+   ],
+   "text": "de Personers särskildte berättel¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1679,
+    552,
+    2607,
+    663
+   ],
+   "text": "ser, har jag blifwit inweklad i",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1678,
+    624,
+    2602,
+    742
+   ],
+   "text": "så måtto, som jag blifwit miß¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1685,
+    697,
+    2597,
+    810
+   ],
+   "text": "tänkt gjord för mer eller min¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1685,
+    776,
+    2626,
+    870
+   ],
+   "text": "dre med wetenhet om saken och up¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1685,
+    837,
+    2581,
+    934
+   ],
+   "text": "såtet til en Revolutions wärk¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1702,
+    912,
+    1984,
+    1002
+   ],
+   "text": "ställande.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1769,
+    973,
+    2588,
+    1060
+   ],
+   "text": "På sådane anledningar han",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1687,
+    1036,
+    2617,
+    1129
+   ],
+   "text": "jag, ganska oförmodadt för mig",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1686,
+    1094,
+    2165,
+    1200
+   ],
+   "text": "blifwit häcktad.",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1764,
+    1158,
+    2588,
+    1262
+   ],
+   "text": "Jag befannar nu med egen",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1685,
+    1232,
+    2578,
+    1319
+   ],
+   "text": "är farenhet den gamla regeln:",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1691,
+    1300,
+    2625,
+    1389
+   ],
+   "text": "ex carcere loqui, misere loqui est: hu¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1689,
+    1350,
+    2591,
+    1450
+   ],
+   "text": "ru swårt det är at tala och",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1678,
+    1412,
+    2346,
+    1522
+   ],
+   "text": "swara utur fängelset",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1765,
+    1478,
+    2613,
+    1601
+   ],
+   "text": "Öfwerrumplad och bestört, har",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1687,
+    1561,
+    2615,
+    1674
+   ],
+   "text": "jag wid företrädet inför Kongl:",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1938,
+    1627,
+    2110,
+    1681
+   ],
+   "text": "Rätten",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1696,
+    1635,
+    2599,
+    1726
+   ],
+   "text": "Police Kämnären, et undersök¬",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1699,
+    1708,
+    2573,
+    1807
+   ],
+   "text": "nings ställe, hwar jag aldrig",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1702,
+    1775,
+    2605,
+    1886
+   ],
+   "text": "förestäldt mig kunna i egenstap",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2095,
+    1844,
+    2178,
+    1888
+   ],
+   "text": "före",
+   "conf": 0.936
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2140,
+    1845,
+    2606,
+    1934
+   ],
+   "text": "komma, under",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1692,
+    1854,
+    2119,
+    1958
+   ],
+   "text": "af förbrytare",
+   "conf": 0.935
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1690,
+    1914,
+    2614,
+    2008
+   ],
+   "text": "min då äfwen warande. sjuk¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1691,
+    1982,
+    2610,
+    2082
+   ],
+   "text": "lighet, icke förmått bibehålla",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1691,
+    2050,
+    2647,
+    2152
+   ],
+   "text": "den redighet til finnen och tan¬",
+   "conf": 0.954
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    1688,
+    2120,
+    2619,
+    2234
+   ],
+   "text": "kar, som fordras i ett så gran¬",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2509,
+    2200,
+    2609,
+    2260
+   ],
+   "text": "la¬",
+   "conf": 0.942
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2339,
+    2239,
+    2593,
+    2369
+   ],
+   "text": "Alla",
+   "conf": 0.808
+  }
+ ]
+}

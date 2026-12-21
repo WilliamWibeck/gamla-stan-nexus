@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "n_lines": 34,
+ "model_heads": [
+  2,
+  13,
+  23,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 12,
+   "answer": {
+    "head_title": "Tapet Fabrign",
+    "head_name": "And: Christophersson",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "goss",
+      "name": "Mr 83 Carl: Silfwer",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "knäkt",
+      "name": "Jon: Dalman",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "K",
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sn uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 18,
+   "answer": {
+    "head_title": "Klädwäf.",
+    "head_name": "Carl Gust: Palm",
+    "head_sex": "m",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "An: Sta",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gesä"
+    ],
+    "rent": "båda hos J W: Hongelin"
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 22,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Cath: Jungstedt",
+      "count": 1,
+      "ages": [
+       9,
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 29,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Er: Berggren",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "aps",
+      "name": "Er: Rolander",
+      "count": 3,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "fr",
+      "name": "Fr: Lindberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 34,
+   "answer": {
+    "head_title": "Joh: Berg",
+    "head_name": "Joh: Berg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gosar",
+      "name": "Carl P: Zetterberg",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "Gust: Westerberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  13,
+  20,
+  23,
+  30
+ ]
+}

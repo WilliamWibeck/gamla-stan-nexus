@@ -1,0 +1,636 @@
+{
+ "image": "R0002232_0207.jpg",
+ "width": 3000,
+ "height": 2381,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    591,
+    107,
+    1062,
+    203
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    172,
+    1375,
+    305
+   ],
+   "text": "upgifter, rörande öfwerenskom¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    262,
+    1383,
+    385
+   ],
+   "text": "melsen, at följas åt på Masquera¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    344,
+    1384,
+    451
+   ],
+   "text": "den, tiden, då han i sådant ända",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    429,
+    1354,
+    549
+   ],
+   "text": "mål kom til ung sista gången",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    512,
+    1337,
+    640
+   ],
+   "text": "på fredags aftonen, stället, där",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    606,
+    1316,
+    711
+   ],
+   "text": "wi, efter återkomsten från",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    673,
+    1304,
+    752
+   ],
+   "text": "Svanholms bod til Norrmalms",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    736,
+    1370,
+    811
+   ],
+   "text": "Uthötesplatsen hos Baron Bilke, sedan Enhörning ätit afton måttid",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    340,
+    787,
+    830,
+    877
+   ],
+   "text": "borg, åtskildes;",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    866,
+    787,
+    1396,
+    875
+   ],
+   "text": "samt hans föregif¬",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    343,
+    833,
+    1370,
+    954
+   ],
+   "text": "ne besök hos mig Lördags mor¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    339,
+    915,
+    1320,
+    1037
+   ],
+   "text": "gonen; Så har jag redan i",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    995,
+    1346,
+    1120
+   ],
+   "text": "mine förklaringar därpå swa¬",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1076,
+    1340,
+    1177
+   ],
+   "text": "rat, och kan ej annat, än til",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1164,
+    1313,
+    1285
+   ],
+   "text": "mitt sista slut därwid, såsom",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    334,
+    1272,
+    1318,
+    1394
+   ],
+   "text": "öfwerensstämmande med san¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1352,
+    1340,
+    1476
+   ],
+   "text": "ning och mitt samvetes wit¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    338,
+    1444,
+    1319,
+    1567
+   ],
+   "text": "nesbörd, förblifwa; men at",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    1542,
+    1333,
+    1665
+   ],
+   "text": "Enhörning ett par dagar der¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    333,
+    1617,
+    1307,
+    1755
+   ],
+   "text": "efter, en morgonstund, ensam",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1722,
+    1349,
+    1838
+   ],
+   "text": "war uppe hos ung, angående",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1814,
+    1304,
+    1926
+   ],
+   "text": "den omtalte penninge affairen,",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1905,
+    1322,
+    2032
+   ],
+   "text": "hvilken jag då afslutade, och",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    1980,
+    1356,
+    2112
+   ],
+   "text": "at jag möjeligen sedt och talat",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    332,
+    2064,
+    1280,
+    2165
+   ],
+   "text": "vid honom på Rådstufwan",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1879,
+    90,
+    2371,
+    190
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    159,
+    2642,
+    272
+   ],
+   "text": "alla Rättegångsdagar, äro saker,",
+   "conf": 0.972
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    239,
+    2640,
+    357
+   ],
+   "text": "som jag aldrig kan eller will",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    319,
+    2648,
+    437
+   ],
+   "text": "bestrida. Jag öfwerlämnar med",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    385,
+    2641,
+    508
+   ],
+   "text": "all förtröstan och säkerhet min",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    466,
+    2629,
+    589
+   ],
+   "text": "sak til Eders Excellences och den",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    541,
+    2627,
+    664
+   ],
+   "text": "Höglofl. Kongl. HofRättens högst",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    641,
+    2646,
+    760
+   ],
+   "text": "uplyste och rättwisa granskning",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    712,
+    2594,
+    849
+   ],
+   "text": "öfwertygad, at i händelse af",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    802,
+    2665,
+    945
+   ],
+   "text": "oskuld, få njuta den samma til",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    890,
+    2623,
+    1012
+   ],
+   "text": "godo, och i händelse af brotts¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    976,
+    2675,
+    1100
+   ],
+   "text": "lighet icke kunna undgå det straff,",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1061,
+    2663,
+    1192
+   ],
+   "text": "som blotta tankan än et sådant",
+   "conf": 0.905
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2279,
+    1070,
+    2363,
+    1114
+   ],
+   "text": "om",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2356,
+    1072,
+    2661,
+    1192
+   ],
+   "text": "et sådant",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1144,
+    2593,
+    1283
+   ],
+   "text": "brott, som det, hvarföre jag",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1227,
+    2658,
+    1369
+   ],
+   "text": "blifvit angifven, förtjenar. Jag",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1327,
+    2651,
+    1469
+   ],
+   "text": "är öfwertygad, at anskjönt jag,",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    1431,
+    2630,
+    1553
+   ],
+   "text": "fastän brottslig, kunde undvika",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1524,
+    2589,
+    1656
+   ],
+   "text": "wärdsligit straff, skulle lik¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1620,
+    2584,
+    1742
+   ],
+   "text": "wäl straffet på et annat",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1709,
+    2634,
+    1836
+   ],
+   "text": "ställe drabba mig med öfviga",
+   "conf": 0.95
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1790,
+    2571,
+    1931
+   ],
+   "text": "plägor, och vid min dödsstund",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1899,
+    2597,
+    2014
+   ],
+   "text": "den samwetes frid fly ifrån",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1996,
+    2589,
+    2105
+   ],
+   "text": "mig, som hittils mig styrkt",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    2078,
+    2578,
+    2172
+   ],
+   "text": "och uppehållit, och hwilken",
+   "conf": 0.986
+  }
+ ]
+}

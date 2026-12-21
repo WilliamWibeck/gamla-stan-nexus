@@ -1,0 +1,169 @@
+{
+ "version": 2,
+ "n_lines": 32,
+ "model_heads": [
+  2,
+  16,
+  25,
+  28
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 15,
+   "answer": {
+    "head_title": "Bn Kammereraren",
+    "head_name": "Carl J: Lindqvister",
+    "head_sex": null,
+    "head_age": 57,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Ns",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       8
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       42,
+       6
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "gulduhr",
+     "siltl uhr",
+     "silf. uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 24,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Brn",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "ostroll",
+      "name": null,
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       25,
+       26
+      ]
+     },
+     {
+      "role": "kryddkräm",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pet",
+      "name": "Hindr. Petersson",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1. silf. uhr.",
+     "bärne wara som",
+     "betjent hos Ko:",
+     "komm: Berger."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 27,
+   "answer": {
+    "head_title": "Slotts Inspectn",
+    "head_name": "Er. Ström",
+    "head_sex": null,
+    "head_age": 69,
+    "widow": false,
+    "people": [],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 32,
+   "answer": {
+    "head_title": "LifDrabanten",
+    "head_name": "J: B: Sverin",
+    "head_sex": null,
+    "head_age": 25,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  16,
+  25,
+  28
+ ]
+}

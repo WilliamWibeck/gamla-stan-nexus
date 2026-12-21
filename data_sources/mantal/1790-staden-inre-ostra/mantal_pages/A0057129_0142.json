@@ -1,0 +1,261 @@
+{
+ "version": 2,
+ "n_lines": 39,
+ "model_heads": [
+  2,
+  5,
+  6,
+  14,
+  23
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Skrädd. Ma",
+    "head_name": "Ol: Fagerholm",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 13,
+   "answer": {
+    "head_title": "Skrädd:",
+    "head_name": "St: Hoffman.",
+    "head_sex": null,
+    "head_age": 3,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "An: Sundberg",
+      "count": 1,
+      "ages": [
+       20,
+       25
+      ]
+     },
+     {
+      "role": "Lönedreng",
+      "name": "Lars",
+      "count": 1,
+      "ages": [
+       23,
+       2,
+       25
+      ]
+     },
+     {
+      "role": "Broberg",
+      "name": "Broberg",
+      "count": 1,
+      "ages": [
+       22,
+       3
+      ]
+     },
+     {
+      "role": "gosser",
+      "name": "Jan",
+      "count": 2,
+      "ages": [
+       4,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "Lundberg",
+      "name": "Lundberg",
+      "count": 1,
+      "ages": [
+       12,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "Jan",
+      "name": "Boberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 14,
+   "first": 14,
+   "last": 22,
+   "answer": {
+    "head_title": "Swärf.ne",
+    "head_name": "Inga Hyberth",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "son",
+      "name": "Chr",
+      "count": 2,
+      "ages": [
+       23,
+       23
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Apphus",
+      "count": 1,
+      "ages": [
+       23,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Jan",
+      "count": 1,
+      "ages": [
+       2,
+       26,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Goßen Pet: Olsson",
+      "count": 1,
+      "ages": [
+       1,
+       20,
+       23,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       15
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "Timardreng",
+      "count": 1,
+      "ages": [
+       26,
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 23,
+   "first": 23,
+   "last": 24,
+   "answer": {
+    "head_title": "Jac: Blom",
+    "head_name": "Jac: Blom",
+    "head_sex": null,
+    "head_age": 28,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lag et Blom",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 30,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Beneda Skånberg",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "innerdräng",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Korg N: 198"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 32,
+   "first": 32,
+   "last": 39,
+   "answer": {
+    "head_title": "Commissarien",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "12 dubl: fenstl",
+     "1: mtl do",
+     "1: mk."
+    ],
+    "rent": "R: 68:16"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  14,
+  23,
+  26,
+  32
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0186_t1.jpg",
+ "width": 870,
+ "height": 993,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    371,
+    373,
+    617,
+    460
+   ],
+   "text": "Transport",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    129,
+    450,
+    619,
+    576
+   ],
+   "text": "Afl. Groshandl.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    134,
+    518,
+    579,
+    631
+   ],
+   "text": "Ank. Habechts",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    589,
+    556,
+    695
+   ],
+   "text": "arfs hus.",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    130,
+    663,
+    582,
+    788
+   ],
+   "text": "årl: hyra Rg: 100",
+   "conf": 0.858
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    132,
+    737,
+    623,
+    846
+   ],
+   "text": "11: dubl: fenstl:",
+   "conf": 0.86
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    815,
+    560,
+    919
+   ],
+   "text": "4: enk. do",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    921,
+    561,
+    991
+   ],
+   "text": "N: 507.",
+   "conf": 0.946
+  }
+ ]
+}

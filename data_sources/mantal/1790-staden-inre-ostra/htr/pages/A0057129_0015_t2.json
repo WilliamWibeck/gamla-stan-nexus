@@ -1,0 +1,216 @@
+{
+ "image": "A0057129_0015_t2.jpg",
+ "width": 999,
+ "height": 1275,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    0,
+    663,
+    99
+   ],
+   "text": "Snickaren Carl",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    226,
+    59,
+    662,
+    160
+   ],
+   "text": "Forsbergs Hustru",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    409,
+    116,
+    659,
+    183
+   ],
+   "text": "1: doter",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    163,
+    697,
+    261
+   ],
+   "text": "man vid Ponton Comp.",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    219,
+    560,
+    301
+   ],
+   "text": "i sinlande",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    423,
+    252,
+    645,
+    333
+   ],
+   "text": "pigan",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    349,
+    300,
+    453
+   ],
+   "text": "vice",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    342,
+    683,
+    488
+   ],
+   "text": "Notarien i Kråg",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    445,
+    652,
+    544
+   ],
+   "text": "Collegio, fårt",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    510,
+    668,
+    607
+   ],
+   "text": "Envaldsson",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    664,
+    688,
+    796
+   ],
+   "text": "Lagman Joh:",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    765,
+    660,
+    865
+   ],
+   "text": "Palmgren",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    814,
+    688,
+    921
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.928
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    900,
+    682,
+    1018
+   ],
+   "text": "dreng: Magn:",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    374,
+    949,
+    659,
+    1063
+   ],
+   "text": "Gorssberg",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    1013,
+    680,
+    1157
+   ],
+   "text": "Jungfru Pella¬",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    320,
+    1082,
+    698,
+    1201
+   ],
+   "text": "Blomstedt",
+   "conf": 0.996
+  }
+ ]
+}

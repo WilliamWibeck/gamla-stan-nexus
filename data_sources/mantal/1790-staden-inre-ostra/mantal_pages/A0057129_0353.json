@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  12,
+  13,
+  18,
+  28,
+  31
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Skrädd",
+    "head_name": "Pet: Folander",
+    "head_sex": null,
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": "892"
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 11,
+   "answer": {
+    "head_title": "Brygg: C: J:",
+    "head_name": "Wiershus.",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Rdr 111: 5: v.",
+     "8. dubl. sanstl",
+     "6. enk. do"
+    ],
+    "rent": "årl Hyra"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "Peruque Mak",
+    "head_name": "Baillet",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Joh: P:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Nyberg",
+      "count": 1,
+      "ages": [
+       29,
+       4
+      ]
+     },
+     {
+      "role": "dräng",
+      "name": "1 sistl uhr",
+      "count": 1,
+      "ages": [
+       28,
+       25,
+       4,
+       25
+      ]
+     }
+    ],
+    "items": [
+     "hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 27,
+   "answer": {
+    "head_title": "Do",
+    "head_name": "Carl Fr. Söderberg",
+    "head_sex": "m",
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "goss",
+      "name": "Carl Joh:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "öman",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "kammarskrifn",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Isac Collin",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Coopvandie Skepp.",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1. silf. uhr."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 30,
+   "answer": {
+    "head_title": "Staden",
+    "head_name": "Lars Jerfström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 31,
+   "first": 31,
+   "last": 34,
+   "answer": {
+    "head_title": "Båtsmans",
+    "head_name": "Hedv: Burkarth",
+    "head_sex": "f",
+    "head_age": 5,
+    "widow": true,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Spisqv:"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  12,
+  18,
+  28,
+  31
+ ]
+}

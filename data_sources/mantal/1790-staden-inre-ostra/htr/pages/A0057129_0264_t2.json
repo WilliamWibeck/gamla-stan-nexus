@@ -1,0 +1,204 @@
+{
+ "image": "A0057129_0264_t2.jpg",
+ "width": 970,
+ "height": 1126,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    6,
+    657,
+    123
+   ],
+   "text": "3 pigor",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    74,
+    671,
+    226
+   ],
+   "text": "Gesäl: Samt",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    186,
+    691,
+    271
+   ],
+   "text": "Skumlin",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    243,
+    675,
+    378
+   ],
+   "text": "4: dragerskor Lan¬",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    393,
+    314,
+    659,
+    384
+   ],
+   "text": "Holm",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    370,
+    687,
+    455
+   ],
+   "text": "Lisa Hultman",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    431,
+    697,
+    514
+   ],
+   "text": "Cath: Lefstedt — v",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    269,
+    491,
+    700,
+    588
+   ],
+   "text": "Beata Ulström.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    546,
+    518,
+    655
+   ],
+   "text": "För boden.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    631,
+    661,
+    757
+   ],
+   "text": "Maden Alberta",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    712,
+    618,
+    795
+   ],
+   "text": "Zetterberg",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    767,
+    601,
+    861
+   ],
+   "text": "hållne Schola",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    802,
+    667,
+    905
+   ],
+   "text": "3 flickor",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    442,
+    892,
+    664,
+    967
+   ],
+   "text": "pigan",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    926,
+    617,
+    1033
+   ],
+   "text": "Madle M: J:",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    331,
+    1003,
+    681,
+    1101
+   ],
+   "text": "Laurier",
+   "conf": 0.995
+  }
+ ]
+}

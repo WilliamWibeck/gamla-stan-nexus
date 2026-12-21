@@ -1,0 +1,72 @@
+{
+ "image": "A0057130_0299_t3.jpg",
+ "width": 918,
+ "height": 1161,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    11,
+    674,
+    135
+   ],
+   "text": "Bru Torgstedts",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    100,
+    610,
+    213
+   ],
+   "text": "Nyoper Bod.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    245,
+    659,
+    366
+   ],
+   "text": "Cassimirborgs",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    329,
+    687,
+    454
+   ],
+   "text": "Askas. Bruks",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    284,
+    401,
+    538,
+    502
+   ],
+   "text": "Bod",
+   "conf": 0.646
+  }
+ ]
+}

@@ -1,0 +1,696 @@
+{
+ "image": "R0002232_0203.jpg",
+ "width": 3000,
+ "height": 2390,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    640,
+    103,
+    1080,
+    191
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    158,
+    1347,
+    266
+   ],
+   "text": "mig och honom emellan om deß",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    229,
+    1346,
+    337
+   ],
+   "text": "tiltänkta resor, har nu ändteligen",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    306,
+    979,
+    385
+   ],
+   "text": "erkänd det samma.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    359,
+    1398,
+    472
+   ],
+   "text": "4o Öfwerstel Lindenanten Liljehorn har",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    440,
+    1335,
+    553
+   ],
+   "text": "intet wågat å nyo uprepa sina",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    506,
+    1380,
+    614
+   ],
+   "text": "lögmacktiga historier; utan skyddat",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    582,
+    1327,
+    692
+   ],
+   "text": "sig under de af Police Mästaren",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    652,
+    1370,
+    769
+   ],
+   "text": "Liljesparre derom hållne Protocoller,",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    736,
+    1358,
+    847
+   ],
+   "text": "dock har han sluteligen sielfmant",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    801,
+    1365,
+    911
+   ],
+   "text": "berättat, huru han funnit mig",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    894,
+    1358,
+    994
+   ],
+   "text": "ganska glad och nögd öfwer Riks¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    966,
+    1322,
+    1077
+   ],
+   "text": "dagens så lyckliga slutt i Gefle",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1033,
+    1365,
+    1156
+   ],
+   "text": "De tre förra hafwa således rent",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    352,
+    1118,
+    1322,
+    1245
+   ],
+   "text": "af widgått osanningen af deras",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    1201,
+    1348,
+    1325
+   ],
+   "text": "första berättelser, och Öfwerstel",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1276,
+    1366,
+    1399
+   ],
+   "text": "Lieutenanten Liljehorn har med mig",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    1348,
+    1369,
+    1457
+   ],
+   "text": "instämd om berättelsen om berät¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1424,
+    1348,
+    1548
+   ],
+   "text": "tillsen jag ingifwit, om mitt nöje",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    1499,
+    1340,
+    1625
+   ],
+   "text": "nöijge öfwer den lyckliga Riksdag, som",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    1585,
+    1323,
+    1721
+   ],
+   "text": "att bewisar sanningen af hvad",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1663,
+    718,
+    1786
+   ],
+   "text": "jag anfördt.",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    342,
+    1768,
+    1372,
+    1879
+   ],
+   "text": "5o Ytterligare anhåller jag aldra¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    1838,
+    1379,
+    1954
+   ],
+   "text": "ödmjukast, at mina trenne i Kongl.",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1910,
+    1324,
+    2022
+   ],
+   "text": "Police Kamaren ingifne förkla¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    1988,
+    1306,
+    2112
+   ],
+   "text": "ringar måtte ord för ord uti",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    2063,
+    1367,
+    2188
+   ],
+   "text": "Höglofliga Kongl HofRättens Pro¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    2149,
+    1340,
+    2221
+   ],
+   "text": "tocoller blifwa införda, såsom de",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1907,
+    87,
+    2361,
+    186
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    146,
+    2685,
+    259
+   ],
+   "text": "hvilka innehålla min rena oskulds",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    233,
+    2585,
+    339
+   ],
+   "text": "enda förswar, och til at för",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    310,
+    2709,
+    425
+   ],
+   "text": "framtiden tjena mig och min famillie",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    383,
+    2559,
+    498
+   ],
+   "text": "at slippa widare mißtankar.",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    477,
+    2616,
+    577
+   ],
+   "text": "Stockholm den 25. April 1792. i min",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    552,
+    1792,
+    670
+   ],
+   "text": "arrest.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1917,
+    567,
+    2479,
+    674
+   ],
+   "text": "Carl Fried: Pechlin.",
+   "conf": 0.937
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1743,
+    662,
+    2606,
+    784
+   ],
+   "text": "Efter upläsande hwaraf, Actor,",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    740,
+    2586,
+    844
+   ],
+   "text": "Borgmästaren Fagerström anförde",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    808,
+    2617,
+    928
+   ],
+   "text": "at Herr Baron och General Ma¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    882,
+    2622,
+    998
+   ],
+   "text": "préns förenämde skrift ej innehöl¬",
+   "conf": 0.948
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    947,
+    2633,
+    1061
+   ],
+   "text": "lo andre ännen, än undersöknings",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1032,
+    2573,
+    1132
+   ],
+   "text": "Protocollerne förut omständeligen",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    1118,
+    2634,
+    1217
+   ],
+   "text": "uplyste, hvadan ock detta Herr Ba¬",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1201,
+    2663,
+    1307
+   ],
+   "text": "ronens och General Majorens anförande",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1270,
+    2522,
+    1387
+   ],
+   "text": "icke tarfwade något widare",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2104,
+    1339,
+    2270,
+    1404
+   ],
+   "text": "angickige",
+   "conf": 0.819
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2126,
+    1350,
+    2623,
+    1467
+   ],
+   "text": "Herr Baronens",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1601,
+    1353,
+    2108,
+    1463
+   ],
+   "text": "swar; Och hvad",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1600,
+    1419,
+    2667,
+    1556
+   ],
+   "text": "och General Majorens wid ÖfwerStåt¬",
+   "conf": 0.968
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    1516,
+    2581,
+    1647
+   ],
+   "text": "hållare Embetet afgifne förkla¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1610,
+    2596,
+    1726
+   ],
+   "text": "ringar beträffade, så woro de¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1697,
+    2557,
+    1807
+   ],
+   "text": "ras innehåll, i hwad det med",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1785,
+    2631,
+    1896
+   ],
+   "text": "sjelfva saken ägde något sam¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1599,
+    1859,
+    2578,
+    1999
+   ],
+   "text": "manhang, redan i Kong. Hof¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1602,
+    1953,
+    2611,
+    2080
+   ],
+   "text": "Rättens Protocoller tilräckeligen",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1596,
+    2042,
+    1845,
+    2149
+   ],
+   "text": "intagit.",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1765,
+    2094,
+    2612,
+    2198
+   ],
+   "text": "lifwen återstälte nu Råd¬",
+   "conf": 0.896
+  }
+ ]
+}

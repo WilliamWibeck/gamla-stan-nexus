@@ -1,0 +1,120 @@
+{
+ "image": "A0057129_0242_t3.jpg",
+ "width": 912,
+ "height": 771,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    56,
+    642,
+    151
+   ],
+   "text": "Trompetare",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    151,
+    102,
+    642,
+    217
+   ],
+   "text": "Hust: An: Mo",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    162,
+    602,
+    245
+   ],
+   "text": "Teuser",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    231,
+    619,
+    299
+   ],
+   "text": "man vid bosakerne",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    270,
+    519,
+    348
+   ],
+   "text": "i Linland.",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    468,
+    273,
+    633,
+    370
+   ],
+   "text": "son",
+   "conf": 0.793
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    480,
+    333,
+    614,
+    418
+   ],
+   "text": "1de",
+   "conf": 0.927
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    165,
+    406,
+    648,
+    515
+   ],
+   "text": "Sr man vid do i finl.",
+   "conf": 0.812
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    471,
+    636,
+    559
+   ],
+   "text": "Soph: Strobant",
+   "conf": 0.957
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0146_t1.jpg",
+ "width": 1145,
+ "height": 1306,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    347,
+    636,
+    462
+   ],
+   "text": "Transport",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    3,
+    436,
+    617,
+    568
+   ],
+   "text": "No 48. Tapet Fabrign",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    526,
+    638,
+    636
+   ],
+   "text": "And: Christophersson",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    593,
+    613,
+    682
+   ],
+   "text": "1: Sn uhr",
+   "conf": 0.922
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    655,
+    626,
+    755
+   ],
+   "text": "Hust.",
+   "conf": 0.853
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    727,
+    480,
+    835
+   ],
+   "text": "goßen",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    347,
+    787,
+    626,
+    871
+   ],
+   "text": "pigan",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    0,
+    905,
+    640,
+    1065
+   ],
+   "text": "Mr 83 Carl: Silfwer",
+   "conf": 0.877
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    164,
+    997,
+    627,
+    1104
+   ],
+   "text": "Kneckten Jon:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    283,
+    1059,
+    629,
+    1156
+   ],
+   "text": "Dalman",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    1123,
+    630,
+    1232
+   ],
+   "text": "2 pigor K",
+   "conf": 0.803
+  }
+ ]
+}

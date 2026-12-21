@@ -1,0 +1,197 @@
+{
+ "version": 2,
+ "n_lines": 35,
+ "model_heads": [
+  4,
+  12,
+  16,
+  20,
+  24,
+  30
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 3,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 11,
+   "answer": {
+    "head_title": "Boktr:",
+    "head_name": "Änkan Broden född Bro¬mander",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Sara Gr",
+      "count": 1,
+      "ages": [
+       19
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Stdr 211: 5:4.",
+     "20: dubl: fenste",
+     "11: ankläde"
+    ],
+    "rent": "årl. Hyra"
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 15,
+   "answer": {
+    "head_title": "Registratoren",
+    "head_name": "Carl Pet: Mörck",
+    "head_sex": null,
+    "head_age": 2,
+    "widow": false,
+    "people": [
+     {
+      "role": "gd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "i utreds Commissn"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 16,
+   "first": 16,
+   "last": 19,
+   "answer": {
+    "head_title": "Handl:",
+    "head_name": "Moses Larm Gott",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "sr",
+      "name": "nsa",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 20,
+   "first": 20,
+   "last": 23,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": "Ma Holm",
+      "count": 1,
+      "ages": [
+       15
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 29,
+   "answer": {
+    "head_title": "Advocat Fiscal",
+    "head_name": "Er: Edman",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: do uhr"
+    ],
+    "rent": "utan lön."
+   }
+  },
+  {
+   "head": 30,
+   "first": 30,
+   "last": 35,
+   "answer": {
+    "head_title": "Kamndrengen i BergsColl:",
+    "head_name": "Er: Gust. Ahrson Jan",
+    "head_sex": null,
+    "head_age": 34,
+    "widow": false,
+    "people": [
+     {
+      "role": "sr",
+      "name": "Bruse",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "år",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  12,
+  16,
+  20,
+  24,
+  30
+ ]
+}

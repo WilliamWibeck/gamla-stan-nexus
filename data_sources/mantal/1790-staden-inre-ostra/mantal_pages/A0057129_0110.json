@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  2,
+  5,
+  9,
+  11,
+  18
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Soldat",
+    "head_name": "Lena Löfberg",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 8,
+   "answer": {
+    "head_title": "LifDrahens",
+    "head_name": "Änkt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Ma St: Scheffer",
+      "count": 1,
+      "ages": [
+       4,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "soldat",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hjulphust",
+      "name": "Ank.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 10,
+   "answer": {
+    "head_title": "St:",
+    "head_name": "Berglund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 17,
+   "answer": {
+    "head_title": "JurisDocens",
+    "head_name": "Joh: C: Sjöbeck",
+    "head_sex": null,
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Cath: Stenström",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "Hust.",
+     "Kläddrängs",
+     "Jude Scholæ"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 27,
+   "answer": {
+    "head_title": "Mäst.",
+    "head_name": "Moses Aron Kahn",
+    "head_sex": null,
+    "head_age": 6,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Aron Kahn",
+      "count": 1,
+      "ages": [
+       6,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Ulr:",
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Pigan Ulr:",
+      "count": 1,
+      "ages": [
+       24,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Fransberg",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     }
+    ],
+    "items": [
+     "25:o Rßr lön",
+     "1: gulduhr",
+     "Hust.",
+     "2 Sr §"
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  9,
+  11,
+  18
+ ]
+}

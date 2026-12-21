@@ -1,0 +1,756 @@
+{
+ "image": "R0002232_0202.jpg",
+ "width": 3000,
+ "height": 2390,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    637,
+    134,
+    1106,
+    217
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    192,
+    1316,
+    303
+   ],
+   "text": "samt Riddaren af Kongl. Majts",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    271,
+    1376,
+    390
+   ],
+   "text": "hordstjerne orden af Lästbom war",
+   "conf": 0.917
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    351,
+    360,
+    676,
+    442
+   ],
+   "text": "ock tilstädes.",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    401,
+    1350,
+    532
+   ],
+   "text": "S: D: Anmältes, at, til följe af",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    484,
+    1351,
+    609
+   ],
+   "text": "Kong. HofRättens befalning, nu",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    565,
+    1374,
+    666
+   ],
+   "text": "dertecknad, nästledne ders afton, för",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    353,
+    622,
+    1349,
+    735
+   ],
+   "text": "Copisten Ingenund Liljestråle, som wår",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    704,
+    1353,
+    818
+   ],
+   "text": "af sjukdom hindrad, at hos Kong.",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1137,
+    767,
+    1225,
+    824
+   ],
+   "text": "hans",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    776,
+    1365,
+    904
+   ],
+   "text": "Hof Rätten inställas, uti deß hem¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    466,
+    855,
+    546,
+    908
+   ],
+   "text": "för",
+   "conf": 0.699
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    856,
+    1352,
+    960
+   ],
+   "text": "wist upläst protocollerne af den 16",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    930,
+    1349,
+    1055
+   ],
+   "text": "och 23. i denne månad, samt at",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1017,
+    1347,
+    1131
+   ],
+   "text": "Liljestråle berörde Protocoller til",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1093,
+    972,
+    1199
+   ],
+   "text": "alla delar erkänt.",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    507,
+    1165,
+    1378,
+    1279
+   ],
+   "text": "Til justering af Protocollerne",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    370,
+    1239,
+    1343,
+    1337
+   ],
+   "text": "för den 18, 19, 20, 21 och 23, i denne",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    1310,
+    1320,
+    1435
+   ],
+   "text": "månad, lät Kong. HofRätten",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    1379,
+    1324,
+    1519
+   ],
+   "text": "uti den ordning, hwartil sam¬",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    1464,
+    1369,
+    1588
+   ],
+   "text": "ma Protocoller föranledde, inställa",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    1546,
+    1305,
+    1666
+   ],
+   "text": "KamarJunkaren Grefwe Horn,",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1620,
+    1322,
+    1743
+   ],
+   "text": "Capitainen Grefwe Ribbing, Öf¬",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    1710,
+    1255,
+    1819
+   ],
+   "text": "werste Lieutenanten Liljehorn",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1782,
+    1371,
+    1896
+   ],
+   "text": "Herr General Majoren Baron Pech¬",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1861,
+    1358,
+    1972
+   ],
+   "text": "lin, Lieutenanten Baron Ehrensvärd,",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    356,
+    1936,
+    1340,
+    2057
+   ],
+   "text": "Majoren von Hartmansdorff, Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    2004,
+    1328,
+    2135
+   ],
+   "text": "Canellie Rådet von Engeström, Se¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    2097,
+    1351,
+    2176
+   ],
+   "text": "creteraren von Engeström, Härads¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1889,
+    118,
+    2356,
+    218
+   ],
+   "text": "Den 26. April.",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    154,
+    2645,
+    288
+   ],
+   "text": "höfdingen Nordell, Rådmannen Ale¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1955,
+    239,
+    2167,
+    291
+   ],
+   "text": "Cancellistén",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    241,
+    2608,
+    351
+   ],
+   "text": "gren och Kokasten Inhörning, hwilka",
+   "conf": 0.904
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    256,
+    2111,
+    354
+   ],
+   "text": "gren och Kotasten,",
+   "conf": 0.909
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    309,
+    2666,
+    433
+   ],
+   "text": "hwar för sig til alla delar erkände",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    381,
+    2638,
+    506
+   ],
+   "text": "ofwanberörde för dem upläste proto¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    448,
+    2634,
+    584
+   ],
+   "text": "coller, i hvad de hwar och en af dem",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    567,
+    1772,
+    631
+   ],
+   "text": "rörde.",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1743,
+    578,
+    2613,
+    687
+   ],
+   "text": "Herr General Majoren Baron",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1966,
+    654,
+    2479,
+    721
+   ],
+   "text": "eftter åter ärhållit företräde",
+   "conf": 0.925
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    658,
+    1995,
+    766
+   ],
+   "text": "Pahlin ingaf",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1623,
+    658,
+    2609,
+    766
+   ],
+   "text": "Pahlin ingaf härvid en ord ifrån",
+   "conf": 0.919
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    735,
+    2270,
+    847
+   ],
+   "text": "ord så lydande skrift:",
+   "conf": 0.959
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1874,
+    801,
+    2270,
+    870
+   ],
+   "text": "Aldra ödmjukaste",
+   "conf": 0.907
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    817,
+    2633,
+    933
+   ],
+   "text": "1o Cancellie Rådet Engström här wid con¬",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    890,
+    2599,
+    1005
+   ],
+   "text": "frontation med de brottsliga sjelf¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    960,
+    2593,
+    1061
+   ],
+   "text": "mant til En dehl utredt, huru o¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    1033,
+    2645,
+    1147
+   ],
+   "text": "skyldig min ankomst och warelse den",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    1112,
+    2617,
+    1218
+   ],
+   "text": "olyckliga dagen warit i min säng¬",
+   "conf": 0.992
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1177,
+    2661,
+    1290
+   ],
+   "text": "kammare, då han och Öfwerste Lind¬",
+   "conf": 0.952
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1263,
+    2607,
+    1378
+   ],
+   "text": "nanden Liljehorn hållit samtal sins",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1332,
+    2629,
+    1450
+   ],
+   "text": "emellan, med mera, som i hans för¬",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1406,
+    2601,
+    1515
+   ],
+   "text": "sta berättelse, angående mig orik¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1606,
+    1484,
+    2392,
+    1602
+   ],
+   "text": "tigt blifwit deruti införd.",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1604,
+    1560,
+    2647,
+    1669
+   ],
+   "text": "2o Major Hartsmansdorff har af egen",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1642,
+    2605,
+    1748
+   ],
+   "text": "drift berättat, at han intet vit",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    1705,
+    2621,
+    1816
+   ],
+   "text": "om de orden warit de rätta, som",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1788,
+    2637,
+    1907
+   ],
+   "text": "han sagt om mig uti sin första",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1873,
+    1935,
+    1967
+   ],
+   "text": "berättelse.",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1928,
+    2601,
+    2047
+   ],
+   "text": "3o Grefve Ribbing; sedan han nu",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1622,
+    2007,
+    2539,
+    2117
+   ],
+   "text": "snart i tre veckor stadigt",
+   "conf": 0.962
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    2071,
+    2564,
+    2166
+   ],
+   "text": "nekat, at intet tal warit",
+   "conf": 0.975
+  }
+ ]
+}

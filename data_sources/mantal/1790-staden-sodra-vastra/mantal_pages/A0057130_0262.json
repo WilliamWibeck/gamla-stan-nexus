@@ -1,0 +1,157 @@
+{
+ "version": 2,
+ "n_lines": 27,
+ "model_heads": [
+  4,
+  12,
+  18,
+  25
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 4,
+   "first": 4,
+   "last": 11,
+   "answer": {
+    "head_title": "Groshandl.",
+    "head_name": "Cath: Engström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       3
+      ]
+     }
+    ],
+    "items": [
+     "11: Julij fenstl",
+     "5: nekta do"
+    ],
+    "rent": "Rp: 148."
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 17,
+   "answer": {
+    "head_title": "Rådmannen",
+    "head_name": "Reimers",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "C: ankta d:o",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "11: dubl. fenst"
+    ],
+    "rent": "Rp: 272"
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 24,
+   "answer": {
+    "head_title": "HofConditors",
+    "head_name": "Joh: Gro\nScherbeck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": null,
+      "count": 2,
+      "ages": [
+       40
+      ]
+     },
+     {
+      "role": "daughter",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "Madsm G:L:",
+      "count": 1,
+      "ages": [
+       40
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 27,
+   "answer": {
+    "head_title": "Probstinnan",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Mårtensson",
+      "count": 1,
+      "ages": [
+       13,
+       4
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Mårtensson",
+      "count": 1,
+      "ages": [
+       1,
+       2,
+       73,
+       4
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Mårtensson",
+      "count": 1,
+      "ages": [
+       2,
+       1,
+       2,
+       40
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  4,
+  12,
+  18,
+  25
+ ]
+}

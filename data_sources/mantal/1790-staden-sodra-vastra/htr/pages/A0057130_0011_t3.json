@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0011_t3.jpg",
+ "width": 913,
+ "height": 940,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    44,
+    699,
+    150
+   ],
+   "text": "Kam: Musicus",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    102,
+    712,
+    210
+   ],
+   "text": "J. Stranenski¬",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    219,
+    167,
+    659,
+    282
+   ],
+   "text": "hos Hertig Carl",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    224,
+    676,
+    299
+   ],
+   "text": "1. Do uhr.",
+   "conf": 0.838
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    275,
+    683,
+    394
+   ],
+   "text": "Hust.",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    339,
+    702,
+    467
+   ],
+   "text": "2 Sr",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    104,
+    470,
+    718,
+    615
+   ],
+   "text": "31. Do för do Fr: Frånt",
+   "conf": 0.914
+  }
+ ]
+}

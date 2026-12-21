@@ -1,0 +1,756 @@
+{
+ "image": "R0002232_0394.jpg",
+ "width": 3000,
+ "height": 2407,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    691,
+    98,
+    1073,
+    216
+   ],
+   "text": "Den 7 Maji",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    185,
+    1357,
+    309
+   ],
+   "text": "de twänne förstnämnde inne¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    270,
+    1372,
+    378
+   ],
+   "text": "hållit; Men som Actor sederme¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    342,
+    1372,
+    450
+   ],
+   "text": "ra, efter hwad Kong. HofRätten",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    413,
+    1362,
+    524
+   ],
+   "text": "äfwen för godt funnit, i det",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    494,
+    1379,
+    596
+   ],
+   "text": "som von Engeström och Nordell rör¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    554,
+    1343,
+    658
+   ],
+   "text": "de, sluteligen sig yttrat, och, i",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    635,
+    1365,
+    740
+   ],
+   "text": "anseende til hwad desse och de",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    693,
+    1368,
+    811
+   ],
+   "text": "öfrige anklagade i sine förkla¬",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    764,
+    1379,
+    876
+   ],
+   "text": "ringar anfört, anledning icke",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    834,
+    1388,
+    950
+   ],
+   "text": "woro, at för det närwarande",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    911,
+    1379,
+    996
+   ],
+   "text": "emot Herr General Majoren Ba¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    979,
+    1374,
+    1082
+   ],
+   "text": "ron Dechtin flere uplysningar",
+   "conf": 0.95
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    369,
+    1052,
+    1374,
+    1155
+   ],
+   "text": "ärhålla, trodde Actor, til befor¬",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1131,
+    1397,
+    1229
+   ],
+   "text": "drande däraf, at målet an¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    367,
+    1202,
+    1391,
+    1312
+   ],
+   "text": "gående alla de i detta Högmål",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    1269,
+    611,
+    1322
+   ],
+   "text": "de tiltalte",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1277,
+    1370,
+    1388
+   ],
+   "text": "indragne Personer må på en",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1346,
+    1393,
+    1458
+   ],
+   "text": "gång kunna afgjöras, sig bö¬",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1424,
+    1397,
+    1524
+   ],
+   "text": "ra til Kong. HofRätten hemstäl¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    1488,
+    1386,
+    1594
+   ],
+   "text": "la, om icke i anseende härtil",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    360,
+    1566,
+    1358,
+    1667
+   ],
+   "text": "sluteligt påstående emot Herr",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1623,
+    1350,
+    1744
+   ],
+   "text": "General Majoren Baron Pechlin",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    364,
+    1706,
+    1389,
+    1804
+   ],
+   "text": "äfwen finge afgifwas. Och för¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1107,
+    1769,
+    1343,
+    1887
+   ],
+   "text": "Kong.",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    372,
+    1776,
+    1107,
+    1886
+   ],
+   "text": "ständigades Actor, det",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    1857,
+    1345,
+    1966
+   ],
+   "text": "HofRätten ej finner något",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    591,
+    1914,
+    984,
+    1963
+   ],
+   "text": "med måndet at ju",
+   "conf": 0.74
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    831,
+    1933,
+    1386,
+    2002
+   ],
+   "text": "Actor må emot",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    1935,
+    829,
+    2034
+   ],
+   "text": "hindra, at ju",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    368,
+    1997,
+    1366,
+    2097
+   ],
+   "text": "Herr General Majoren Baron",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    2055,
+    1374,
+    2159
+   ],
+   "text": "Pechten med sluteligit påstående",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1188,
+    2158,
+    1310,
+    2203
+   ],
+   "text": "in¬",
+   "conf": 0.879
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1988,
+    74,
+    2345,
+    194
+   ],
+   "text": "Den 7. Maji",
+   "conf": 0.93
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1672,
+    179,
+    2047,
+    282
+   ],
+   "text": "inkomma.",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1767,
+    252,
+    2725,
+    360
+   ],
+   "text": "Herr General Adjutanten, Öfwer¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1680,
+    316,
+    2738,
+    430
+   ],
+   "text": "sten och Riddaren af Kongl. Majts",
+   "conf": 0.971
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    396,
+    2708,
+    479
+   ],
+   "text": "Swärds Orden Wälborne Johan",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    472,
+    2742,
+    590
+   ],
+   "text": "Fredric Ammoff företrädde uppå",
+   "conf": 0.963
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    538,
+    2736,
+    657
+   ],
+   "text": "anmälan och anhöll, at af Kongl.",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1674,
+    616,
+    2693,
+    737
+   ],
+   "text": "HofRätten undfå noga under¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1676,
+    685,
+    2685,
+    801
+   ],
+   "text": "rättelse, på hwad sätt Secrete¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    761,
+    2724,
+    858
+   ],
+   "text": "raren von Engeström och Härads",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    827,
+    2705,
+    949
+   ],
+   "text": "Höfdingen Nordell, sedan de",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    899,
+    2698,
+    1009
+   ],
+   "text": "til sine rum blifwit flyttade",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1687,
+    974,
+    2726,
+    1091
+   ],
+   "text": "derstädes borde bewakas; Och",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1057,
+    2694,
+    1173
+   ],
+   "text": "blef Herr General Adjutanten",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    1134,
+    2691,
+    1247
+   ],
+   "text": "i anledning häraf förstän¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    1194,
+    2710,
+    1318
+   ],
+   "text": "digadt, at som Kong. HofRät¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    1274,
+    2678,
+    1392
+   ],
+   "text": "ten, genom Utslag den 3dje i",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    1352,
+    2722,
+    1452
+   ],
+   "text": "denna månad beslutit, det Secre¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1677,
+    1431,
+    2738,
+    1525
+   ],
+   "text": "teraren von Engeström och Härads¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1681,
+    1497,
+    2717,
+    1611
+   ],
+   "text": "Höfdingen Nordell måtte un¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    1578,
+    2737,
+    1692
+   ],
+   "text": "der tjenlig samt följakteligen",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    1642,
+    2704,
+    1756
+   ],
+   "text": "både anständig och säker be¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    1720,
+    2731,
+    1832
+   ],
+   "text": "wakning i sine rum få wistas;",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    1797,
+    2712,
+    1910
+   ],
+   "text": "så fann Kong. HofRätten sig",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1684,
+    1871,
+    2728,
+    1986
+   ],
+   "text": "ej tilhöra, at något närmare",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1683,
+    1946,
+    2738,
+    2062
+   ],
+   "text": "förordnande härutinnan med¬",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    2022,
+    2715,
+    2118
+   ],
+   "text": "dela; Man i händelse något",
+   "conf": 0.951
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2459,
+    2099,
+    2737,
+    2175
+   ],
+   "text": "twifwels",
+   "conf": 0.967
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1434,
+    257,
+    1646,
+    342
+   ],
+   "text": "",
+   "conf": 0.897
+  }
+ ]
+}

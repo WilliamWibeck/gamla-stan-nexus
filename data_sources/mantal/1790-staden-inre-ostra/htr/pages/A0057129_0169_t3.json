@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0169_t3.jpg",
+ "width": 959,
+ "height": 981,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    16,
+    671,
+    142
+   ],
+   "text": "Gjördelmak",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    181,
+    93,
+    678,
+    221
+   ],
+   "text": "Carl Lor: Mangeot",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    359,
+    168,
+    658,
+    308
+   ],
+   "text": "Hust.",
+   "conf": 0.759
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    344,
+    264,
+    680,
+    367
+   ],
+   "text": "1: silfver",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    343,
+    645,
+    469
+   ],
+   "text": "2 Dr 1 dr",
+   "conf": 0.802
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    66,
+    427,
+    737,
+    581
+   ],
+   "text": "Alle 661: Murdr. Lars Dalström",
+   "conf": 0.864
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    537,
+    662,
+    625
+   ],
+   "text": "sos Seren No 1000",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    28,
+    601,
+    701,
+    752
+   ],
+   "text": "Hr 662 Skr: gef: H: Boman",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    686,
+    627,
+    781
+   ],
+   "text": "finge No 1001",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    29,
+    713,
+    704,
+    858
+   ],
+   "text": "No 663 Do H: Zetterström",
+   "conf": 0.959
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    25,
+    809,
+    716,
+    952
+   ],
+   "text": "A:o 664. Do Jon. Hellerstedt",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    932,
+    577,
+    979
+   ],
+   "text": "fram No 1002",
+   "conf": 0.838
+  }
+ ]
+}

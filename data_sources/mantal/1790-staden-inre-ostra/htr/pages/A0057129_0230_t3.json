@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0230_t3.jpg",
+ "width": 917,
+ "height": 644,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    27,
+    648,
+    143
+   ],
+   "text": "Rocks Gesäl: R: S:",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    357,
+    82,
+    664,
+    179
+   ],
+   "text": "Bartz",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    148,
+    613,
+    230
+   ],
+   "text": "1: silf: uhr",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    176,
+    687,
+    271
+   ],
+   "text": "tjustl",
+   "conf": 0.89
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    321,
+    246,
+    631,
+    325
+   ],
+   "text": "1: gulduhr",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    289,
+    605,
+    374
+   ],
+   "text": "1 dr",
+   "conf": 0.958
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    352,
+    646,
+    473
+   ],
+   "text": "2: pegor",
+   "conf": 0.835
+  }
+ ]
+}

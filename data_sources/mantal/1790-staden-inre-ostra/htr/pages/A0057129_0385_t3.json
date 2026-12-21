@@ -1,0 +1,72 @@
+{
+ "image": "A0057129_0385_t3.jpg",
+ "width": 932,
+ "height": 926,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    28,
+    655,
+    140
+   ],
+   "text": "Jungfru Ste",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    350,
+    82,
+    642,
+    184
+   ],
+   "text": "Holm",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    154,
+    634,
+    250
+   ],
+   "text": "njuter årl. af",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    209,
+    200,
+    675,
+    305
+   ],
+   "text": "hyrorne för det",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    207,
+    258,
+    613,
+    347
+   ],
+   "text": "andel 50: Rs.",
+   "conf": 0.941
+  }
+ ]
+}

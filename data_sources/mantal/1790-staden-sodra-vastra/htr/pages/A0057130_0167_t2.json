@@ -1,0 +1,192 @@
+{
+ "image": "A0057130_0167_t2.jpg",
+ "width": 900,
+ "height": 1029,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    16,
+    647,
+    140
+   ],
+   "text": "Gesäl: Joh: Sund¬",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    401,
+    88,
+    606,
+    148
+   ],
+   "text": "man",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    129,
+    550,
+    219
+   ],
+   "text": "hos Beckem.",
+   "conf": 0.82
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    420,
+    154,
+    648,
+    264
+   ],
+   "text": "Häst.",
+   "conf": 0.729
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    435,
+    234,
+    624,
+    328
+   ],
+   "text": "son.",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    330,
+    550,
+    424
+   ],
+   "text": "N. 378 til 380.",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    390,
+    670,
+    545
+   ],
+   "text": "Hofslag: Anko",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    475,
+    684,
+    577
+   ],
+   "text": "Ulr: Ruselack",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    556,
+    649,
+    692
+   ],
+   "text": "årl: högra Rp: 125",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    632,
+    641,
+    738
+   ],
+   "text": "16: dubl. fenstl.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    202,
+    699,
+    583,
+    802
+   ],
+   "text": "8: enkla do",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    767,
+    668,
+    881
+   ],
+   "text": "den Hofslagaren",
+   "conf": 0.87
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    199,
+    837,
+    647,
+    939
+   ],
+   "text": "Joh: C: Ruslack",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    903,
+    647,
+    993
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    953,
+    653,
+    1024
+   ],
+   "text": "gust.",
+   "conf": 0.731
+  }
+ ]
+}

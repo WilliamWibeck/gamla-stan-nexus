@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0118_t1.jpg",
+ "width": 904,
+ "height": 985,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    384,
+    643,
+    475
+   ],
+   "text": "Transport",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    159,
+    415,
+    630,
+    538
+   ],
+   "text": "Lieutenant: Carl",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    504,
+    545,
+    590
+   ],
+   "text": "Fr: Cogeth",
+   "conf": 0.91
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    555,
+    606,
+    641
+   ],
+   "text": "1: guldige.",
+   "conf": 0.848
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    161,
+    612,
+    631,
+    700
+   ],
+   "text": "vid Stollan i sine",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    672,
+    400,
+    757
+   ],
+   "text": "land.",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    760,
+    636,
+    913
+   ],
+   "text": "K: Pagen Coyeth",
+   "conf": 0.899
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    287,
+    862,
+    617,
+    966
+   ],
+   "text": "1. siltl uhr",
+   "conf": 0.856
+  }
+ ]
+}

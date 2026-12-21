@@ -1,0 +1,150 @@
+{
+ "version": 2,
+ "n_lines": 30,
+ "heads": [
+  2,
+  5,
+  11,
+  18,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Mars Skrädd",
+    "head_name": "Arfvid Lundén",
+    "head_sex": "m",
+    "head_age": 52,
+    "widow": false,
+    "people": [
+     {
+      "role": "guldago",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "guldago"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 10,
+   "answer": {
+    "head_title": "Forten Dan",
+    "head_name": "Ges en Dan: Mag: Lindblom",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Ol: Stenberg",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 16,
+   "answer": {
+    "head_title": "Kungl Præsident",
+    "head_name": "von Asp",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": "Knut Grönberg",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gulduhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 28,
+   "answer": {
+    "head_title": "Guldsmeden",
+    "head_name": "Fredr. Wildt",
+    "head_sex": "m",
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "And: Sundström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gosen",
+      "name": "And: Wallin",
+      "count": 1,
+      "ages": [
+       18
+      ]
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": [
+       34
+      ]
+     }
+    ],
+    "items": [
+     "1: gulduhr",
+     "12 dubl. senstl:",
+     "årl: Hyra",
+     "Rßr 55: 26: 8."
+    ],
+    "rent": "Rßr 55: 26: 8."
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 30,
+   "answer": {
+    "head_title": "Frigan",
+    "head_name": "Ingrid Sjögren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  }
+ ]
+}

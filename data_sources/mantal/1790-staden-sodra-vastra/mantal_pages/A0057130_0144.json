@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  3,
+  11,
+  13,
+  21,
+  33
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 10,
+   "answer": {
+    "head_title": "Joh: Kock",
+    "head_name": "Joh: Kock",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr",
+     "1: g. åhr",
+     "1: gd uhr",
+     "1: rum med sidan"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 11,
+   "first": 11,
+   "last": 12,
+   "answer": {
+    "head_title": "Mackler",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 20,
+   "answer": {
+    "head_title": "J: Clason junior",
+    "head_name": "J: Clason junior",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "frun",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Sr",
+      "name": "Andr",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "uhr",
+      "name": "Porath",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "gd uhr",
+     "gd uhr",
+     "Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 31,
+   "answer": {
+    "head_title": "Laquaijen",
+    "head_name": "Er. Widlund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Pet: Tillstadius",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: rum med sida",
+     "menbler och",
+     "äkta förgyll.",
+     "å sängen.",
+     "1: do med sidan",
+     "Meubler.",
+     "3 pigor"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 33,
+   "first": 33,
+   "last": 38,
+   "answer": {
+    "head_title": "Skomakare",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "årl: Hyra",
+     "Rsr 212: 37:4.",
+     "17: dubl: fenst.",
+     "21: enkta do"
+    ],
+    "rent": "212: 37:4."
+   }
+  }
+ ],
+ "heads": [
+  3,
+  11,
+  13,
+  21,
+  33
+ ]
+}

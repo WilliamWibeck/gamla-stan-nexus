@@ -1,0 +1,84 @@
+{
+ "image": "A0057129_0414_t2.jpg",
+ "width": 965,
+ "height": 931,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    145,
+    14,
+    963,
+    134
+   ],
+   "text": "3. Krogen No 42. lamma",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    436,
+    78,
+    832,
+    212
+   ],
+   "text": "Åkerling",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    218,
+    957,
+    362
+   ],
+   "text": "4 dito No 118. Styrmans",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    420,
+    954,
+    565
+   ],
+   "text": "5 ditock 197. Ekt: Sill",
+   "conf": 0.862
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    146,
+    596,
+    956,
+    736
+   ],
+   "text": "6 Dito No 409. So W: hu",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    139,
+    786,
+    959,
+    919
+   ],
+   "text": "7 Octo No 484. Handtl.",
+   "conf": 0.868
+  }
+ ]
+}

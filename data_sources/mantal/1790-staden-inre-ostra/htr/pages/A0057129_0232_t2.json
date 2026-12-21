@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0232_t2.jpg",
+ "width": 916,
+ "height": 883,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    175,
+    47,
+    679,
+    141
+   ],
+   "text": "Vistnalie Handl",
+   "conf": 0.846
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    106,
+    657,
+    221
+   ],
+   "text": "Bodanders hus",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    183,
+    654,
+    272
+   ],
+   "text": "Uptages både till",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    236,
+    670,
+    343
+   ],
+   "text": "personer och hyra",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    291,
+    671,
+    381
+   ],
+   "text": "under No 6: detta",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    182,
+    345,
+    628,
+    443
+   ],
+   "text": "qvarter Östra del:",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    468,
+    671,
+    596
+   ],
+   "text": "Skomakare",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    557,
+    648,
+    659
+   ],
+   "text": "Ämbetets Hus",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    615,
+    653,
+    713
+   ],
+   "text": "uptagas både til",
+   "conf": 0.948
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    674,
+    663,
+    775
+   ],
+   "text": "personer och hyra",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    728,
+    660,
+    824
+   ],
+   "text": "under No 7: det till",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    778,
+    673,
+    865
+   ],
+   "text": "qvarter Östra deln",
+   "conf": 0.934
+  }
+ ]
+}

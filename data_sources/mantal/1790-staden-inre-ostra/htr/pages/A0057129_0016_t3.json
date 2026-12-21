@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0016_t3.jpg",
+ "width": 902,
+ "height": 1161,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    174,
+    162,
+    641,
+    305
+   ],
+   "text": "QvarterMust.",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    256,
+    616,
+    362
+   ],
+   "text": "wid husarerne.",
+   "conf": 0.891
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    325,
+    617,
+    459
+   ],
+   "text": "Grefwe Claes",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    257,
+    399,
+    584,
+    505
+   ],
+   "text": "Sparre",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    457,
+    614,
+    555
+   ],
+   "text": "1: gulduhr.",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    173,
+    522,
+    633,
+    645
+   ],
+   "text": "dreng: Lundgren",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    640,
+    504,
+    723
+   ],
+   "text": "No 992.",
+   "conf": 0.887
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    176,
+    680,
+    606,
+    809
+   ],
+   "text": "Lif Drabanten",
+   "conf": 0.982
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    760,
+    627,
+    866
+   ],
+   "text": "Lagercrantz",
+   "conf": 0.978
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    425,
+    820,
+    639,
+    908
+   ],
+   "text": "Frun",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    508,
+    889,
+    638,
+    970
+   ],
+   "text": "son",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    379,
+    947,
+    605,
+    1056
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  }
+ ]
+}

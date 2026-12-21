@@ -1,0 +1,168 @@
+{
+ "image": "A0057130_0109_t2.jpg",
+ "width": 906,
+ "height": 1149,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    52,
+    459,
+    119
+   ],
+   "text": "N: 233.",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    84,
+    650,
+    197
+   ],
+   "text": "Stads Fäldtschären",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    161,
+    614,
+    253
+   ],
+   "text": "Chr: Wm Stutzer",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    228,
+    606,
+    304
+   ],
+   "text": "1 gd uhr",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    373,
+    285,
+    637,
+    361
+   ],
+   "text": "dottren",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    335,
+    568,
+    430
+   ],
+   "text": "Son Carl Wm",
+   "conf": 0.955
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    252,
+    393,
+    576,
+    467
+   ],
+   "text": "i Finland;",
+   "conf": 0.968
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    432,
+    623,
+    487
+   ],
+   "text": "1: do uhr.",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    469,
+    641,
+    576
+   ],
+   "text": "årl Hyra RDr — 50",
+   "conf": 0.85
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    533,
+    652,
+    633
+   ],
+   "text": "12 dubl: fenstl.",
+   "conf": 0.935
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    610,
+    647,
+    725
+   ],
+   "text": "Hustjul: Rosma",
+   "conf": 0.755
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    668,
+    650,
+    769
+   ],
+   "text": "Cath: Lindman",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    402,
+    743,
+    629,
+    830
+   ],
+   "text": "pigan",
+   "conf": 0.973
+  }
+ ]
+}

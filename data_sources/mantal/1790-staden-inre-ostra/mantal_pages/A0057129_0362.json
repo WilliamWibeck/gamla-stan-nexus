@@ -1,0 +1,175 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  2,
+  12,
+  21,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 10,
+   "answer": {
+    "head_title": "Secreterare",
+    "head_name": "Johanna Hyllengren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Joh: Soph: Gebauer",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gjördelmak",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "änk.",
+      "name": "M. L:",
+      "count": 1,
+      "ages": [
+       65
+      ]
+     },
+     {
+      "role": "starck",
+      "name": "Johan Lisa",
+      "count": 1,
+      "ages": [
+       6,
+       1,
+       2,
+       1
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 20,
+   "answer": {
+    "head_title": "Groshandl.",
+    "head_name": "frun Schön",
+    "head_sex": "f",
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Schön",
+      "count": 1,
+      "ages": [
+       64
+      ]
+     }
+    ],
+    "items": [
+     "guldsche.",
+     "Bodhyra",
+     "RDr 100",
+     "35: dub. fenst.",
+     "17: enkl: do",
+     "2 rum med sedan",
+     "Meubler."
+    ],
+    "rent": "Bodhyra"
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 26,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "jungfru",
+      "name": "Beata Willberg",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "husdreng",
+      "name": "And Boman",
+      "count": 1,
+      "ages": [
+       21,
+       24
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1: silf. use"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 31,
+   "answer": {
+    "head_title": "Prot: Secreter:",
+    "head_name": "Carl Hind: Schön",
+    "head_sex": null,
+    "head_age": 1,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "guldsche",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     }
+    ],
+    "items": [
+     "1: guldsche"
+    ],
+    "rent": "1452"
+   }
+  }
+ ],
+ "heads": [
+  2,
+  12,
+  21,
+  27
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "image": "A0057130_0188_t2.jpg",
+ "width": 900,
+ "height": 1061,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    0,
+    476,
+    47
+   ],
+   "text": "i Kam: Coll:",
+   "conf": 0.921
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    86,
+    498,
+    152
+   ],
+   "text": "N: 452.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    136,
+    655,
+    239
+   ],
+   "text": "Denn Intaren",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    213,
+    679,
+    313
+   ],
+   "text": "Ands Wetterqvist v",
+   "conf": 0.874
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    400,
+    278,
+    651,
+    349
+   ],
+   "text": "1: Sn uhr",
+   "conf": 0.792
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    323,
+    646,
+    407
+   ],
+   "text": "weckohyran upgift",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    371,
+    638,
+    450
+   ],
+   "text": "i Kgl: Ol: Cancell:",
+   "conf": 0.944
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    423,
+    635,
+    522
+   ],
+   "text": "1: Inbert fenstl:",
+   "conf": 0.839
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    486,
+    598,
+    571
+   ],
+   "text": "8: akta do",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    551,
+    627,
+    671
+   ],
+   "text": "Cynsäl: Eric",
+   "conf": 0.925
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    608,
+    591,
+    699
+   ],
+   "text": "Broberg",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    365,
+    650,
+    649,
+    748
+   ],
+   "text": "1: 8o uhr.",
+   "conf": 0.873
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    718,
+    644,
+    840
+   ],
+   "text": "Jungfru Sta",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    305,
+    783,
+    628,
+    863
+   ],
+   "text": "Carlberg",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    844,
+    648,
+    963
+   ],
+   "text": "Gossen Carl M:",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    328,
+    900,
+    651,
+    968
+   ],
+   "text": "Lindberg",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    950,
+    648,
+    1041
+   ],
+   "text": "pigan",
+   "conf": 0.99
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "image": "A0057130_0227_t3.jpg",
+ "width": 900,
+ "height": 918,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    58,
+    615,
+    178
+   ],
+   "text": "Afsked: Hof¬",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    127,
+    633,
+    250
+   ],
+   "text": "Laquäyen. Er:",
+   "conf": 0.8
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    195,
+    607,
+    296
+   ],
+   "text": "stenius.",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    366,
+    255,
+    639,
+    346
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    385,
+    314,
+    591,
+    401
+   ],
+   "text": "Hust.",
+   "conf": 0.861
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    373,
+    638,
+    476
+   ],
+   "text": "dottr: Lov:",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    399,
+    435,
+    666,
+    516
+   ],
+   "text": "pigan",
+   "conf": 0.988
+  }
+ ]
+}

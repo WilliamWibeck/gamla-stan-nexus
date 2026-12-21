@@ -1,0 +1,228 @@
+{
+ "image": "A0057129_0346_t2.jpg",
+ "width": 968,
+ "height": 1319,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    12,
+    654,
+    128
+   ],
+   "text": "Soldat Hust.",
+   "conf": 0.933
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    83,
+    654,
+    190
+   ],
+   "text": "An: Boström",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    143,
+    599,
+    223
+   ],
+   "text": "son",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    196,
+    628,
+    301
+   ],
+   "text": "man vid Porrenhielms",
+   "conf": 0.766
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    253,
+    418,
+    331
+   ],
+   "text": "Bataill.",
+   "conf": 0.744
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    184,
+    375,
+    631,
+    500
+   ],
+   "text": "Winskjänken",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    479,
+    633,
+    596
+   ],
+   "text": "J: P: Werling",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    536,
+    584,
+    624
+   ],
+   "text": "1: siltl: up¬",
+   "conf": 0.799
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    408,
+    583,
+    640,
+    668
+   ],
+   "text": "Hust.",
+   "conf": 0.821
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    645,
+    644,
+    728
+   ],
+   "text": "1: Sn 2 dr",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    692,
+    639,
+    837
+   ],
+   "text": "2: Kr Gossar Andr",
+   "conf": 0.881
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    779,
+    615,
+    860
+   ],
+   "text": "Arosin",
+   "conf": 0.909
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    271,
+    833,
+    647,
+    919
+   ],
+   "text": "And. Örström",
+   "conf": 0.942
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    421,
+    887,
+    649,
+    991
+   ],
+   "text": "3 pigor",
+   "conf": 0.884
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    962,
+    653,
+    1071
+   ],
+   "text": "13 dubl: fenstl.",
+   "conf": 0.915
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    1042,
+    592,
+    1138
+   ],
+   "text": "8: mel: do",
+   "conf": 0.654
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    1109,
+    654,
+    1208
+   ],
+   "text": "wecko hyran upgif¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    1164,
+    654,
+    1254
+   ],
+   "text": "res i L: H: Cancell",
+   "conf": 0.89
+  }
+ ]
+}

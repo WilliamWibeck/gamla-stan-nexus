@@ -1,0 +1,168 @@
+{
+ "image": "A0057129_0044_t2.jpg",
+ "width": 931,
+ "height": 896,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    416,
+    25,
+    647,
+    94
+   ],
+   "text": "N: 90: 11195",
+   "conf": 0.776
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    35,
+    709,
+    166
+   ],
+   "text": "Kramhandl:",
+   "conf": 0.875
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    120,
+    186,
+    234
+   ],
+   "text": "47",
+   "conf": 0.737
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    201,
+    140,
+    662,
+    236
+   ],
+   "text": "Jon: Bosell",
+   "conf": 0.986
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    346,
+    208,
+    661,
+    305
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    281,
+    670,
+    365
+   ],
+   "text": "upsagt Burskamt",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    335,
+    663,
+    435
+   ],
+   "text": "24: dubl. fenstl:",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    403,
+    573,
+    495
+   ],
+   "text": "12 nekl. do",
+   "conf": 0.772
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    474,
+    631,
+    552
+   ],
+   "text": "årl. Hyra",
+   "conf": 0.923
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    522,
+    643,
+    613
+   ],
+   "text": "Rßr 224: 26: 8.",
+   "conf": 0.949
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    583,
+    675,
+    718
+   ],
+   "text": "Hushål: Mr Grahn",
+   "conf": 0.886
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    362,
+    685,
+    623,
+    772
+   ],
+   "text": "pigan",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    178,
+    796,
+    673,
+    894
+   ],
+   "text": "Siden och klädeshandlar",
+   "conf": 0.897
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "image": "A0057130_0244_t1.jpg",
+ "width": 905,
+ "height": 1079,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    261,
+    364,
+    668,
+    470
+   ],
+   "text": "N: 576. Transport",
+   "conf": 0.964
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    185,
+    438,
+    671,
+    558
+   ],
+   "text": "Handlande Jude¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    515,
+    681,
+    606
+   ],
+   "text": "Samt Salomon",
+   "conf": 0.913
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    574,
+    639,
+    653
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    386,
+    624,
+    660,
+    710
+   ],
+   "text": "Guste",
+   "conf": 0.67
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    673,
+    638,
+    756
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    422,
+    731,
+    623,
+    826
+   ],
+   "text": "1 dr",
+   "conf": 0.966
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    797,
+    685,
+    886
+   ],
+   "text": "den Salom: Gericka",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    355,
+    849,
+    627,
+    927
+   ],
+   "text": "1: gd uti",
+   "conf": 0.885
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    906,
+    682,
+    1017
+   ],
+   "text": "Jungfru Mariana",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    398,
+    971,
+    678,
+    1062
+   ],
+   "text": "pigan",
+   "conf": 0.813
+  }
+ ]
+}

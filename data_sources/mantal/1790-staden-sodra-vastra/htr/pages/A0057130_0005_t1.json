@@ -1,0 +1,60 @@
+{
+ "image": "A0057130_0005_t1.jpg",
+ "width": 798,
+ "height": 888,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    461,
+    673,
+    786,
+    788
+   ],
+   "text": "Majis",
+   "conf": 0.876
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    160,
+    682,
+    573,
+    837
+   ],
+   "text": "Södra delen.",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    645,
+    805,
+    761,
+    886
+   ],
+   "text": "Sid.",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    94,
+    813,
+    421,
+    886
+   ],
+   "text": "Qvarteren:",
+   "conf": 0.985
+  }
+ ]
+}

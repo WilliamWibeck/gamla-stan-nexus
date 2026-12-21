@@ -1,0 +1,132 @@
+{
+ "image": "A0057129_0019_t1.jpg",
+ "width": 862,
+ "height": 915,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    363,
+    302,
+    609,
+    391
+   ],
+   "text": "Transport",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    48,
+    357,
+    597,
+    491
+   ],
+   "text": "Anno Comministern och",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    120,
+    427,
+    613,
+    536
+   ],
+   "text": "Förstel: HofPredi¬",
+   "conf": 0.88
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    122,
+    491,
+    572,
+    596
+   ],
+   "text": "Lanten utan Lön,",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    147,
+    563,
+    591,
+    651
+   ],
+   "text": "N: E: Notzell",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    620,
+    585,
+    702
+   ],
+   "text": "1: sistl åhr",
+   "conf": 0.888
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    313,
+    678,
+    571,
+    750
+   ],
+   "text": "Frun",
+   "conf": 0.764
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    717,
+    608,
+    800
+   ],
+   "text": "1 guldust",
+   "conf": 0.841
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    767,
+    605,
+    854
+   ],
+   "text": "1: Son 1 Dr",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    131,
+    823,
+    611,
+    913
+   ],
+   "text": "lön af Kyrkan Rp: 38: 42: 8",
+   "conf": 0.866
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "version": 2,
+ "n_lines": 15,
+ "model_heads": [
+  2,
+  5,
+  7,
+  10
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 1,
+   "last": 1,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 2,
+   "first": 2,
+   "last": 4,
+   "answer": {
+    "head_title": "Gurshandl.",
+    "head_name": "Bn Horneij",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1: do uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 5,
+   "first": 5,
+   "last": 6,
+   "answer": {
+    "head_title": "Städerske",
+    "head_name": "Ma Persdr",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": true,
+    "people": [
+     {
+      "role": "änka",
+      "name": "Ma Persdr",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 7,
+   "first": 7,
+   "last": 9,
+   "answer": {
+    "head_title": "Hof RättsRä",
+    "head_name": "Linderstedt",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": "368."
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 15,
+   "answer": {
+    "head_title": "Frun",
+    "head_name": null,
+    "head_sex": "f",
+    "head_age": 48,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Sara",
+      "count": 1,
+      "ages": [
+       19,
+       15
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Joha Ma Lindforss",
+      "count": 1,
+      "ages": [
+       37,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       27
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  5,
+  7,
+  10
+ ]
+}

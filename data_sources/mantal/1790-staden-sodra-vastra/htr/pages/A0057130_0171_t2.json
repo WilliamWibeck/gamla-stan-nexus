@@ -1,0 +1,156 @@
+{
+ "image": "A0057130_0171_t2.jpg",
+ "width": 908,
+ "height": 1140,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    6,
+    652,
+    150
+   ],
+   "text": "Kammarskrifn",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    197,
+    111,
+    649,
+    220
+   ],
+   "text": "i Riksgs Cont.",
+   "conf": 0.893
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    185,
+    654,
+    283
+   ],
+   "text": "L: Fredrichsson",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    319,
+    254,
+    441,
+    340
+   ],
+   "text": "nu",
+   "conf": 0.305
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    323,
+    642,
+    441
+   ],
+   "text": "Cont:n betjenten",
+   "conf": 0.939
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    192,
+    421,
+    633,
+    529
+   ],
+   "text": "B: Fredricsson",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    211,
+    500,
+    555,
+    589
+   ],
+   "text": "för Morsing.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    191,
+    628,
+    629,
+    754
+   ],
+   "text": "Directeuren",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    720,
+    657,
+    830
+   ],
+   "text": "Elias von Langen¬",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    801,
+    585,
+    907
+   ],
+   "text": "bergs Hus.",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    189,
+    853,
+    651,
+    970
+   ],
+   "text": "nyttjas til nyit bischof.",
+   "conf": 0.902
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    1025,
+    641,
+    1138
+   ],
+   "text": "Evart: Asia.",
+   "conf": 0.924
+  }
+ ]
+}

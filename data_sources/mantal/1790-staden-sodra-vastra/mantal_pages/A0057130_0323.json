@@ -1,0 +1,214 @@
+{
+ "version": 2,
+ "n_lines": 29,
+ "model_heads": [
+  2,
+  6,
+  13,
+  17,
+  21,
+  27
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 5,
+   "answer": {
+    "head_title": "Auckmäst:",
+    "head_name": "Joh: Jon: Dalmarck",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dr",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 6,
+   "first": 6,
+   "last": 12,
+   "answer": {
+    "head_title": "M.r",
+    "head_name": "Carl: Mätaren And:n Widen",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "esa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "Swegerskan Lina",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "monij",
+      "name": "Monij",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "Com: Råds",
+    "head_name": "änke Frun H: af Forselles",
+    "head_sex": "f",
+    "head_age": 4,
+    "widow": true,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Frun H: af Forselles",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 20,
+   "answer": {
+    "head_title": "Jungfru",
+    "head_name": "Gr: Caisa",
+    "head_sex": "f",
+    "head_age": 30,
+    "widow": false,
+    "people": [
+     {
+      "role": "Förken",
+      "name": "Wattrang",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 26,
+   "answer": {
+    "head_title": "Madsen Gr:",
+    "head_name": "Sus:",
+    "head_sex": null,
+    "head_age": 29,
+    "widow": false,
+    "people": [
+     {
+      "role": "Stenfeldt",
+      "name": null,
+      "count": 1,
+      "ages": [
+       29
+      ]
+     },
+     {
+      "role": "Spigord",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "Dreng",
+      "name": "Abr:",
+      "count": 2,
+      "ages": [
+       29,
+       25
+      ]
+     },
+     {
+      "role": "Sundberg",
+      "name": null,
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "And:",
+      "name": "Söderström",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 27,
+   "first": 27,
+   "last": 29,
+   "answer": {
+    "head_title": "Lieut:",
+    "head_name": "Carpelan v Ahlgren",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dreng",
+      "name": "Ahlgren",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  6,
+  13,
+  17,
+  21,
+  27
+ ]
+}

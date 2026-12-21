@@ -1,0 +1,240 @@
+{
+ "version": 2,
+ "n_lines": 36,
+ "model_heads": [
+  3,
+  8,
+  10,
+  12,
+  24,
+  29
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": "Kortarbetaren",
+    "head_name": "Joh: Söderlund",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "dräng",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       1,
+       2
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": "297."
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 9,
+   "answer": {
+    "head_title": "Ext: Kalkmätn",
+    "head_name": "Joh: Kuhlman",
+    "head_sex": null,
+    "head_age": 36,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 10,
+   "first": 10,
+   "last": 11,
+   "answer": {
+    "head_title": "Skrädd: Gesäl",
+    "head_name": "Lars Hallbom",
+    "head_sex": "m",
+    "head_age": 26,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 12,
+   "first": 12,
+   "last": 23,
+   "answer": {
+    "head_title": "Kammar Jungkaren",
+    "head_name": "Er: Ryding",
+    "head_sex": null,
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": [
+       52
+      ]
+     },
+     {
+      "role": "guldige",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10,
+       10
+      ]
+     },
+     {
+      "role": "guldige",
+      "name": null,
+      "count": 1,
+      "ages": [
+       10,
+       16
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 3,
+      "ages": [
+       10,
+       16
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     }
+    ],
+    "items": [
+     "1: silk uhr",
+     "1: silf. uhr",
+     "1: rum med siden",
+     "Meubler."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 28,
+   "answer": {
+    "head_title": "Murdes Jon",
+    "head_name": "Murdes Jon",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Wennergren",
+      "count": 1,
+      "ages": [
+       28
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Hust.",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "dote",
+      "count": 1,
+      "ages": [
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 29,
+   "first": 29,
+   "last": 36,
+   "answer": {
+    "head_title": "Afsked: Soldat",
+    "head_name": "Chr. Neijmuller",
+    "head_sex": null,
+    "head_age": 73,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Handtlang",
+      "count": 1,
+      "ages": [
+       39
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Åberg",
+      "count": 1,
+      "ages": [
+       49
+      ]
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     }
+    ],
+    "items": [
+     "enkl."
+    ],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  2,
+  8,
+  10,
+  12,
+  24,
+  29
+ ]
+}

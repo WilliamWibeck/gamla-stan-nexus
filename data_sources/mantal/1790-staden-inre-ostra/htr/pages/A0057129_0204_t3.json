@@ -1,0 +1,96 @@
+{
+ "image": "A0057129_0204_t3.jpg",
+ "width": 943,
+ "height": 1069,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    85,
+    682,
+    198
+   ],
+   "text": "Uhrmak: Styc¬",
+   "conf": 0.908
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    148,
+    699,
+    268
+   ],
+   "text": "Lenästl: Carl",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    227,
+    650,
+    327
+   ],
+   "text": "Fr: Wiese",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    349,
+    294,
+    689,
+    393
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    361,
+    691,
+    468
+   ],
+   "text": "Städerskan Ma",
+   "conf": 0.892
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    434,
+    679,
+    542
+   ],
+   "text": "Mr Flodin",
+   "conf": 0.866
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    439,
+    490,
+    683,
+    573
+   ],
+   "text": "änka",
+   "conf": 0.868
+  }
+ ]
+}

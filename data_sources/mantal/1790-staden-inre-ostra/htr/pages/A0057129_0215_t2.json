@@ -1,0 +1,144 @@
+{
+ "image": "A0057129_0215_t2.jpg",
+ "width": 875,
+ "height": 849,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    377,
+    11,
+    624,
+    77
+   ],
+   "text": "son",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    413,
+    40,
+    572,
+    123
+   ],
+   "text": "de",
+   "conf": 0.924
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    163,
+    71,
+    634,
+    182
+   ],
+   "text": "Lunndreng:",
+   "conf": 0.761
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    200,
+    151,
+    580,
+    259
+   ],
+   "text": "Lars Ung¬",
+   "conf": 0.954
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    221,
+    207,
+    622,
+    330
+   ],
+   "text": "tjensten",
+   "conf": 0.768
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    183,
+    317,
+    644,
+    462
+   ],
+   "text": "Skrädd. Gehml.",
+   "conf": 0.855
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    188,
+    432,
+    643,
+    539
+   ],
+   "text": "Pet: Zetterling",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    172,
+    516,
+    627,
+    636
+   ],
+   "text": "hos Stolpengren",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    282,
+    583,
+    506,
+    656
+   ],
+   "text": "No 590.",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    177,
+    644,
+    647,
+    841
+   ],
+   "text": "Do Hans Lilje¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    336,
+    764,
+    578,
+    847
+   ],
+   "text": "blad",
+   "conf": 0.961
+  }
+ ]
+}

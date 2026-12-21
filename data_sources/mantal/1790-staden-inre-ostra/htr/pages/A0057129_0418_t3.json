@@ -1,0 +1,108 @@
+{
+ "image": "A0057129_0418_t3.jpg",
+ "width": 911,
+ "height": 1246,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    2,
+    663,
+    132
+   ],
+   "text": "d:o Olof Nyström",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    180,
+    170,
+    896,
+    315
+   ],
+   "text": "Winskänken Eric Lind",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    179,
+    323,
+    903,
+    457
+   ],
+   "text": "Brygg: Enkan C. H Ny¬",
+   "conf": 0.863
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    193,
+    406,
+    792,
+    561
+   ],
+   "text": "Capitaine Trantson",
+   "conf": 0.901
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    169,
+    586,
+    902,
+    733
+   ],
+   "text": "Waktmästaren Ljungström",
+   "conf": 0.931
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    168,
+    696,
+    661,
+    837
+   ],
+   "text": "Betjenten Sjösand",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    170,
+    805,
+    809,
+    949
+   ],
+   "text": "Wagtmästaren Dittman",
+   "conf": 0.919
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    911,
+    712,
+    1067
+   ],
+   "text": "Notarien Ekholm",
+   "conf": 0.995
+  }
+ ]
+}

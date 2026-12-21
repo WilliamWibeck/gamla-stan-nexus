@@ -1,0 +1,852 @@
+{
+ "image": "R0002232_0259.jpg",
+ "width": 3000,
+ "height": 2438,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    514,
+    62,
+    963,
+    168
+   ],
+   "text": "Den 30. April.",
+   "conf": 0.932
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    113,
+    1360,
+    235
+   ],
+   "text": "derwid Actor Borgmästaren Fager¬",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    224,
+    197,
+    1376,
+    313
+   ],
+   "text": "ström ej hade något at påminna,",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    222,
+    269,
+    1342,
+    378
+   ],
+   "text": "Kongl HofRätten ock lät bero, och",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    230,
+    331,
+    1346,
+    448
+   ],
+   "text": "hwarom förrbemälte til wittnen",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    229,
+    401,
+    1334,
+    496
+   ],
+   "text": "kallade personer, de där alla till",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    466,
+    1349,
+    569
+   ],
+   "text": "antalet åtta, nu fingo förekom¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    233,
+    535,
+    1356,
+    645
+   ],
+   "text": "ma, förständigades, och hwarpå",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    591,
+    892,
+    703
+   ],
+   "text": "de åter afträdde.",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    341,
+    656,
+    1361,
+    766
+   ],
+   "text": "Efter det Häradshöfdingen Nor¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    730,
+    1362,
+    840
+   ],
+   "text": "dell förnynt sin förut gjorde an¬",
+   "conf": 0.977
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    243,
+    792,
+    1364,
+    918
+   ],
+   "text": "hållan, at utur arresten blifwa",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    860,
+    1342,
+    958
+   ],
+   "text": "endtledigad, och at honom kunde",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    242,
+    925,
+    1365,
+    1024
+   ],
+   "text": "tillåtas hädanefter tils widare",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    991,
+    1281,
+    1118
+   ],
+   "text": "få sitta hemma uti sitt hus",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    1053,
+    1377,
+    1160
+   ],
+   "text": "under tjenlig bewakning, derige¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1119,
+    1347,
+    1234
+   ],
+   "text": "nom Nordell förmente, at all",
+   "conf": 0.98
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    1190,
+    1383,
+    1303
+   ],
+   "text": "nödig säkerhet ändock woro wun¬",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    1249,
+    1294,
+    1369
+   ],
+   "text": "nen, och hwarmedelst äfwen",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    248,
+    1319,
+    1323,
+    1447
+   ],
+   "text": "hans önskan kunde upfyllas",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    249,
+    1387,
+    1357,
+    1506
+   ],
+   "text": "at få se sin hustru och sine barn",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    254,
+    1448,
+    1366,
+    1575
+   ],
+   "text": "till godo; så blef Nordell i Förma¬",
+   "conf": 0.979
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    1536,
+    690,
+    1643
+   ],
+   "text": "ket utförd.",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    1580,
+    1389,
+    1723
+   ],
+   "text": "Imedlertid hade för Kong. HofRät¬",
+   "conf": 0.973
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    1676,
+    1383,
+    1794
+   ],
+   "text": "ten blifwit anmäldt, at på Kallel¬",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    1747,
+    1379,
+    1863
+   ],
+   "text": "se, nu woro tillstädes komne, den",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    1804,
+    1365,
+    1941
+   ],
+   "text": "hos Rådmannen Alegrens Fader",
+   "conf": 0.976
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    244,
+    1876,
+    1397,
+    1989
+   ],
+   "text": "gamla Rådmannen Alegren, i tjenst",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    239,
+    1933,
+    1371,
+    2046
+   ],
+   "text": "warande, och förut i målet såsom",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    246,
+    1999,
+    1369,
+    2116
+   ],
+   "text": "wittne hörde pigan Brita Stina",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    245,
+    2076,
+    1391,
+    2180
+   ],
+   "text": "Ersdotter, ej mindre än hjelphustrun",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    247,
+    2147,
+    1357,
+    2264
+   ],
+   "text": "Brita Jungberg, hwilka Cancellisten",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    2221,
+    1316,
+    2339
+   ],
+   "text": "Enhörning wid förhöret den 27de",
+   "conf": 0.975
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1162,
+    2285,
+    1342,
+    2339
+   ],
+   "text": "denne",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1885,
+    61,
+    2350,
+    159
+   ],
+   "text": "Den 30. April",
+   "conf": 0.965
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1610,
+    111,
+    2659,
+    214
+   ],
+   "text": "denne månad åberopat til witt¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    184,
+    2653,
+    282
+   ],
+   "text": "nen deröfwer, at han, efter sitt",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    251,
+    2700,
+    364
+   ],
+   "text": "föregifwande, hade om morgonen",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    289,
+    2845,
+    427
+   ],
+   "text": "fördagen den 17de nästl. Martii eller besökt",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    374,
+    2683,
+    483
+   ],
+   "text": "dagen efter, sedan olyckan med",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    448,
+    2652,
+    581
+   ],
+   "text": "Högtsalig Hans Kongl. Mayt",
+   "conf": 0.876
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    498,
+    2688,
+    639
+   ],
+   "text": "natten förut tienat, besökt Råd¬",
+   "conf": 0.934
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    586,
+    2635,
+    705
+   ],
+   "text": "Rådmannen Alegren den yngre.",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1598,
+    623,
+    1680,
+    698
+   ],
+   "text": "Råd",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1707,
+    643,
+    2697,
+    769
+   ],
+   "text": "I anseende härtill, och efter hwad",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1615,
+    721,
+    2708,
+    835
+   ],
+   "text": "Anter Borgmästaren Fagerström tillika",
+   "conf": 0.943
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    798,
+    2680,
+    894
+   ],
+   "text": "anhöll, lät Kongl: HofRätten genom",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    859,
+    2687,
+    975
+   ],
+   "text": "Befälhafwande Officeraren inställa",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    921,
+    2676,
+    1044
+   ],
+   "text": "Rådmannen Alegren, och Cancellisten",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    979,
+    2672,
+    1102
+   ],
+   "text": "Enhörning, för at wittnesförhöret",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1618,
+    1046,
+    2673,
+    1172
+   ],
+   "text": "öfverwara; Och blef derpå först",
+   "conf": 0.957
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1619,
+    1106,
+    2685,
+    1235
+   ],
+   "text": "pigan Brita Stina Ersdotter förekal¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1177,
+    2694,
+    1290
+   ],
+   "text": "lad, hwilken, efter erhållen under¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    1255,
+    2664,
+    1367
+   ],
+   "text": "rättelse om orsaken till hennes",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    1310,
+    2696,
+    1436
+   ],
+   "text": "kallelse, på sin förut aflagde witt¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    1382,
+    2666,
+    1497
+   ],
+   "text": "nes Ed och nu förestäld fråga, be¬",
+   "conf": 0.956
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1608,
+    1453,
+    2687,
+    1575
+   ],
+   "text": "rättade: at hon ej blifwit warse,",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1614,
+    1509,
+    2719,
+    1633
+   ],
+   "text": "det Cancellisten Enhörning besökt Råd¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1609,
+    1591,
+    2699,
+    1716
+   ],
+   "text": "mannen Alegren Lördagen den 17de",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1613,
+    1663,
+    2692,
+    1801
+   ],
+   "text": "nästledne Martii, eller der gena efter",
+   "conf": 0.894
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1616,
+    1732,
+    2680,
+    1853
+   ],
+   "text": "olyckshändelsen med Högstsälig",
+   "conf": 0.923
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1617,
+    1801,
+    2692,
+    1929
+   ],
+   "text": "hans Kong. Majt; och hade witt¬",
+   "conf": 0.939
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1612,
+    1869,
+    2699,
+    1977
+   ],
+   "text": "net icke eller hört någon i huset",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1621,
+    1945,
+    2709,
+    2071
+   ],
+   "text": "sådant omtala. I öfrigt förkla¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1611,
+    2015,
+    2694,
+    2124
+   ],
+   "text": "rade wittnet sig ej kunna min¬",
+   "conf": 0.993
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1607,
+    2082,
+    2700,
+    2180
+   ],
+   "text": "nas, hwad hon berörde dag haft",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1603,
+    2139,
+    2698,
+    2263
+   ],
+   "text": "at syßla, eller om hon warit gå",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1605,
+    2209,
+    2735,
+    2321
+   ],
+   "text": "sådant ställe, derifrån hon kunnat",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1424,
+    184,
+    1582,
+    271
+   ],
+   "text": "",
+   "conf": 0.755
+  },
+  {
+   "side": "right",
+   "region": 3,
+   "bbox": [
+    2704,
+    298,
+    2855,
+    400
+   ],
+   "text": "besökt",
+   "conf": 0.985
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "image": "A0057130_0177_t3.jpg",
+ "width": 909,
+ "height": 1172,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    154,
+    32,
+    688,
+    190
+   ],
+   "text": "24 Stenhugg: drengen",
+   "conf": 0.868
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    125,
+    655,
+    260
+   ],
+   "text": "And: Holmberg",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    566,
+    200,
+    790,
+    340
+   ],
+   "text": "hust: 42",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    434,
+    302,
+    664,
+    415
+   ],
+   "text": "1. S: W",
+   "conf": 0.745
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    264,
+    385,
+    790,
+    536
+   ],
+   "text": "pigan 30",
+   "conf": 0.867
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    502,
+    556,
+    627
+   ],
+   "text": "bör Husfritt.",
+   "conf": 0.939
+  }
+ ]
+}

@@ -1,0 +1,732 @@
+{
+ "image": "R0002231_0243.jpg",
+ "width": 3000,
+ "height": 2406,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    555,
+    84,
+    917,
+    198
+   ],
+   "text": "den 4. April.",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    156,
+    1316,
+    279
+   ],
+   "text": "för Konungens wäl. Stockholm",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    290,
+    235,
+    868,
+    333
+   ],
+   "text": "Den 29. Martii 1792.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    831,
+    270,
+    1314,
+    397
+   ],
+   "text": "Jac: von Engeström",
+   "conf": 0.961
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    278,
+    388,
+    1268,
+    524
+   ],
+   "text": "1o Om Herr Gen: Pechlin lofwat",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    494,
+    1325,
+    588
+   ],
+   "text": "avertera mig om anstalterne i Stock¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    285,
+    560,
+    1325,
+    663
+   ],
+   "text": "holm under Riksdagen i Gefle, så har",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    624,
+    1308,
+    731
+   ],
+   "text": "han förgätit det. Jag kände dem",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    286,
+    712,
+    1276,
+    790
+   ],
+   "text": "intet. Men de höra icke heller",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    293,
+    790,
+    1104,
+    881
+   ],
+   "text": "til förevarande ämne.",
+   "conf": 0.974
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    304,
+    830,
+    1345,
+    944
+   ],
+   "text": "2o Hr Öfwerste Lieut: Lilljehorn täckes",
+   "conf": 0.967
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    302,
+    912,
+    1288,
+    1035
+   ],
+   "text": "förlåta at jag icke kännes wid",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    990,
+    1308,
+    1093
+   ],
+   "text": "den den mig tillagde utlåtelse,",
+   "conf": 0.99
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    312,
+    1050,
+    1296,
+    1178
+   ],
+   "text": "så wida den skulle innebära",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    307,
+    1120,
+    1324,
+    1237
+   ],
+   "text": "någon min önskan om Konun¬",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1200,
+    1334,
+    1320
+   ],
+   "text": "gens ofärd i främmande länder.",
+   "conf": 0.972
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    330,
+    1276,
+    1328,
+    1380
+   ],
+   "text": "den rättwisa hoppas jag Herr",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    323,
+    1356,
+    1325,
+    1475
+   ],
+   "text": "Öfwerste Lieutenanten Lilljehorn",
+   "conf": 0.985
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    438,
+    1424,
+    1325,
+    1556
+   ],
+   "text": "som förut låter mig ve¬",
+   "conf": 0.997
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    433,
+    1430,
+    488,
+    1489
+   ],
+   "text": "så",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1472,
+    431,
+    1520
+   ],
+   "text": "nu",
+   "conf": 0.729
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    316,
+    1511,
+    1283,
+    1624
+   ],
+   "text": "derfaras, at jag haft afsky¬",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    325,
+    1594,
+    1319,
+    1707
+   ],
+   "text": "för den wederstyggeliga gjer¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1655,
+    1320,
+    1773
+   ],
+   "text": "ning, som war i fråga. Icke",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    1738,
+    1302,
+    1843
+   ],
+   "text": "heller wet jag mig hafwa",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1823,
+    1336,
+    1919
+   ],
+   "text": "kastat skugga på någon med¬",
+   "conf": 0.998
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    317,
+    1901,
+    665,
+    1985
+   ],
+   "text": "borgare.",
+   "conf": 0.988
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    314,
+    1968,
+    1312,
+    2069
+   ],
+   "text": "3o Uppå de gjorde swåra supositio¬",
+   "conf": 0.993
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    315,
+    2041,
+    1273,
+    2147
+   ],
+   "text": "ner swaras: Jag har icke med",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    306,
+    2124,
+    1296,
+    2219
+   ],
+   "text": "någon rådgjordt om någon plan",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    1124,
+    2207,
+    1279,
+    2283
+   ],
+   "text": "wet",
+   "conf": 0.784
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1893,
+    72,
+    2284,
+    197
+   ],
+   "text": "Den 4. April.",
+   "conf": 0.974
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    158,
+    2677,
+    269
+   ],
+   "text": "vet icke heller af någon plan, eller",
+   "conf": 0.986
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1642,
+    242,
+    2669,
+    348
+   ],
+   "text": "hwad anstalter, som kunna wara",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    306,
+    2645,
+    415
+   ],
+   "text": "tagne. Frivillige eller huru de",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    376,
+    2676,
+    484
+   ],
+   "text": "nämnas har jag intet kändt; arreste¬",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    468,
+    2666,
+    566
+   ],
+   "text": "ringar aldrig förestäldt mig. Men",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1639,
+    541,
+    2689,
+    627
+   ],
+   "text": "jag war öfvertygad at Herr Öfwer¬",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    594,
+    2665,
+    705
+   ],
+   "text": "ste Lilljehorn hade rena upsåt och",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1634,
+    668,
+    2646,
+    781
+   ],
+   "text": "blott lugnet til föremål, och så¬",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    745,
+    2689,
+    843
+   ],
+   "text": "dant, jämte min werkeliga hög¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1638,
+    826,
+    2646,
+    923
+   ],
+   "text": "aktning för honom, gjorde at",
+   "conf": 0.999
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1637,
+    880,
+    2632,
+    993
+   ],
+   "text": "jag i den delen swarade mot",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1644,
+    958,
+    2609,
+    1084
+   ],
+   "text": "hans förtroende, såsom förut är",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1024,
+    2603,
+    1143
+   ],
+   "text": "nämnt, ehuru han gifwer min",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1633,
+    1100,
+    2650,
+    1233
+   ],
+   "text": "visita et annat föremål. Under he¬",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    1189,
+    2629,
+    1300
+   ],
+   "text": "la åberopade discoursen hos General¬",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1640,
+    1282,
+    2650,
+    1365
+   ],
+   "text": "Pechlin var Herr Öfwerste Lieute¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1347,
+    2595,
+    1440
+   ],
+   "text": "nanten Lilljehorn närwarande,",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1425,
+    2607,
+    1511
+   ],
+   "text": "och kan med alt skjäl sägas at",
+   "conf": 0.99
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1629,
+    1510,
+    2604,
+    1607
+   ],
+   "text": "idéerne under discoursen woro o¬",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1626,
+    1567,
+    2622,
+    1675
+   ],
+   "text": "mogne och föga utvecklade. De",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1659,
+    2638,
+    1748
+   ],
+   "text": "kunde icke heller wara annor¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1721,
+    2649,
+    1807
+   ],
+   "text": "lunda när de icke hörde til nå¬",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1632,
+    1794,
+    2630,
+    1893
+   ],
+   "text": "got Systerne, icke stödde sig på nå¬",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1628,
+    1875,
+    2620,
+    1986
+   ],
+   "text": "gon plan. Min pro Memoria,",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1630,
+    1951,
+    2622,
+    2058
+   ],
+   "text": "som redan är nämnd, war wist",
+   "conf": 0.997
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1624,
+    2034,
+    2626,
+    2128
+   ],
+   "text": "ingen plan, jag wet icke hwar¬",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1631,
+    2104,
+    2607,
+    2187
+   ],
+   "text": "til, utan blott några ord mig til",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1661,
+    2184,
+    2590,
+    2187
+   ],
+   "text": "Den 2 Julij Bekom Mathias Claßon Herrenson bekom en tåmpt opå Södhermaln",
+   "conf": 0.489
+  }
+ ]
+}

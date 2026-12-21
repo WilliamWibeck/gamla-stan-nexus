@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "n_lines": 37,
+ "model_heads": [
+  9,
+  25,
+  28,
+  35
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 3,
+   "first": 3,
+   "last": 8,
+   "answer": {
+    "head_title": "Cgro Stjend:",
+    "head_name": "R: Groths",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "Magazins hus.",
+     "erl: hyra B: 369: 21: a",
+     "Afsted: Regemts"
+    ],
+    "rent": "369: 21: a"
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 24,
+   "answer": {
+    "head_title": "fäldtstjärte",
+    "head_name": "Chr: Liljevall",
+    "head_sex": "m",
+    "head_age": 62,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Huderar",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "fosterdotter",
+      "name": "Sara",
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "st: Billing",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     }
+    ],
+    "items": [
+     "guldige",
+     "guldithe",
+     "silf. utan",
+     "disiplar Thom:",
+     "Brevitz"
+    ],
+    "rent": "RDr 58: 42: 8."
+   }
+  },
+  {
+   "head": 25,
+   "first": 25,
+   "last": 27,
+   "answer": {
+    "head_title": "A: D:",
+    "head_name": "Langlois",
+    "head_sex": null,
+    "head_age": 19,
+    "widow": false,
+    "people": [
+     {
+      "role": "hustru",
+      "name": "Joh: Brobeck",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Joh: Wahlberg",
+      "count": 1,
+      "ages": [
+       36
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 28,
+   "first": 28,
+   "last": 34,
+   "answer": {
+    "head_title": "Grunfru",
+    "head_name": "Engla Prink",
+    "head_sex": "f",
+    "head_age": 38,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 1,
+      "ages": [
+       21
+      ]
+     },
+     {
+      "role": "Pedellen",
+      "name": "Andre",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     },
+     {
+      "role": "Rydbäck",
+      "name": "Rydbeck",
+      "count": 1,
+      "ages": [
+       1
+      ]
+     }
+    ],
+    "items": [
+     "5: R: Län",
+     "Hust."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 35,
+   "first": 35,
+   "last": 37,
+   "answer": {
+    "head_title": "Strumpwäf:",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": true,
+    "people": [
+     {
+      "role": "gesäll",
+      "name": "Ano Ek¬",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  9,
+  25,
+  28,
+  35
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0405_t3.jpg",
+ "width": 848,
+ "height": 1138,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    152,
+    1,
+    620,
+    133
+   ],
+   "text": "Munskänks Bri¬",
+   "conf": 0.943
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    148,
+    98,
+    634,
+    221
+   ],
+   "text": "tjenten P: Ahlqvist",
+   "conf": 0.991
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    160,
+    646,
+    262
+   ],
+   "text": "i Sr Uhr",
+   "conf": 0.872
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    560,
+    230,
+    631,
+    316
+   ],
+   "text": "9.",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    294,
+    262,
+    630,
+    427
+   ],
+   "text": "flickan Carolina",
+   "conf": 0.996
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    155,
+    406,
+    718,
+    548
+   ],
+   "text": "Hjelpkarlen i Silfwer",
+   "conf": 0.934
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    149,
+    521,
+    615,
+    678
+   ],
+   "text": "Kammaren Goltberg",
+   "conf": 0.953
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    424,
+    596,
+    631,
+    691
+   ],
+   "text": "1 Sk Uhr",
+   "conf": 0.722
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    29,
+    657,
+    643,
+    789
+   ],
+   "text": "Ibm 1605 Dito Dito Carl Moberg",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    419,
+    746,
+    637,
+    850
+   ],
+   "text": "10r Uhr",
+   "conf": 0.905
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    15,
+    822,
+    677,
+    967
+   ],
+   "text": "Ibm 160 Caffe Kokare Jossen",
+   "conf": 0.869
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    194,
+    898,
+    629,
+    1040
+   ],
+   "text": "And: Ekholm",
+   "conf": 0.987
+  }
+ ]
+}

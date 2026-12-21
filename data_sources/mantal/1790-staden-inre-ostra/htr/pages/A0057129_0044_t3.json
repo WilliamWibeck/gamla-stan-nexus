@@ -1,0 +1,192 @@
+{
+ "image": "A0057129_0044_t3.jpg",
+ "width": 931,
+ "height": 1204,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    255,
+    10,
+    427,
+    35
+   ],
+   "text": "Tren.",
+   "conf": 0.722
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    12,
+    652,
+    91
+   ],
+   "text": "Juli quinnan",
+   "conf": 0.73
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    56,
+    658,
+    151
+   ],
+   "text": "Ands Fredric",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    117,
+    652,
+    193
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    348,
+    168,
+    641,
+    254
+   ],
+   "text": "1: Son 2 Dr",
+   "conf": 0.956
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    204,
+    233,
+    644,
+    342
+   ],
+   "text": "Bodgossen And:",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    310,
+    292,
+    628,
+    413
+   ],
+   "text": "Fredin",
+   "conf": 0.971
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    411,
+    365,
+    644,
+    468
+   ],
+   "text": "pigan",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    531,
+    655,
+    649
+   ],
+   "text": "CancellieRådet",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    195,
+    617,
+    654,
+    708
+   ],
+   "text": "med Exped: Secret.",
+   "conf": 0.947
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    383,
+    675,
+    583,
+    743
+   ],
+   "text": "S: B:",
+   "conf": 0.878
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    198,
+    675,
+    579,
+    746
+   ],
+   "text": "lön, J: B:",
+   "conf": 0.937
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    196,
+    690,
+    339,
+    753
+   ],
+   "text": "lön.",
+   "conf": 0.889
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    311,
+    736,
+    653,
+    838
+   ],
+   "text": "Wessman",
+   "conf": 0.981
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    390,
+    775,
+    649,
+    876
+   ],
+   "text": "1: silf. uhr",
+   "conf": 0.859
+  }
+ ]
+}

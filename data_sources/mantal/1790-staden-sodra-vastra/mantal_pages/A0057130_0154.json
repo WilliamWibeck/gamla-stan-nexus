@@ -1,0 +1,172 @@
+{
+ "version": 2,
+ "n_lines": 38,
+ "model_heads": [
+  4,
+  15,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": 2,
+   "first": 2,
+   "last": 3,
+   "answer": {
+    "head_title": "Secreteraren vid",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 4,
+   "first": 4,
+   "last": 13,
+   "answer": {
+    "head_title": "Enander",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Pet:",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Sundberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: gd uhr",
+     "1: g. uhr",
+     "1: Sr 2 do",
+     "2: rum med sedan",
+     "Menblin."
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 15,
+   "first": 15,
+   "last": 23,
+   "answer": {
+    "head_title": "Advocat Fiscal",
+    "head_name": "Dan: Lilhander",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Laquagin And¬Norberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dotter",
+      "name": "Eisa.",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1 gd uhr",
+     "1: gr njr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 38,
+   "answer": {
+    "head_title": "Kutsken",
+    "head_name": "Dan Sundström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "piga",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "rum",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "menbler",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "garden",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "fönster",
+      "name": null,
+      "count": 3,
+      "ages": []
+     },
+     {
+      "role": "fönster",
+      "name": null,
+      "count": 4,
+      "ages": []
+     },
+     {
+      "role": "fönster",
+      "name": null,
+      "count": 4,
+      "ages": []
+     }
+    ],
+    "items": [
+     "uhr",
+     "meubler",
+     "gardiner",
+     "hyra",
+     "dubl: femstl",
+     "ankt: do",
+     "do",
+     "do do",
+     "do"
+    ],
+    "rent": "Rsdr 366: 32."
+   }
+  }
+ ],
+ "heads": [
+  2,
+  4,
+  15,
+  24
+ ]
+}

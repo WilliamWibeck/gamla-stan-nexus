@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  3,
+  14,
+  18,
+  24
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 2,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "skrädd",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 3,
+   "first": 3,
+   "last": 12,
+   "answer": {
+    "head_title": "Hagsten",
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Gäste",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "2 Sr",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "daughter",
+      "name": "5 g.",
+      "count": 5,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "3 dr Bo Cath",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "hustru",
+      "name": "An: Ma",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Ulr. No",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "2 Gobar And",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Sven, döf och dumb",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": "pigan",
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 13,
+   "first": 13,
+   "last": 16,
+   "answer": {
+    "head_title": "HofLaquaijen",
+    "head_name": "Pet: Forssberg",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 18,
+   "first": 18,
+   "last": 23,
+   "answer": {
+    "head_title": "Hofslagaren",
+    "head_name": "Joh: Wahlström",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [],
+    "items": [
+     "1 Sr uhr",
+     "1 gd uhr",
+     "delag 1 gd uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 24,
+   "first": 24,
+   "last": 31,
+   "answer": {
+    "head_title": "Förblif",
+    "head_name": "2 Skalla Do",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gosse",
+      "name": "Claes",
+      "count": 1,
+      "ages": [
+       22
+      ]
+     },
+     {
+      "role": "hustru",
+      "name": "Er: Broskan",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "son",
+      "name": "Jan Söderström",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  3,
+  13,
+  18,
+  24
+ ]
+}

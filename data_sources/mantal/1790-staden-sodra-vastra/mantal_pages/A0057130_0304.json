@@ -1,0 +1,176 @@
+{
+ "version": 2,
+ "n_lines": 33,
+ "model_heads": [
+  9,
+  17,
+  26
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 8,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "gossen",
+      "name": "Carl Hedberg",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": []
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 9,
+   "first": 9,
+   "last": 16,
+   "answer": {
+    "head_title": "Tracteuren",
+    "head_name": "Lars Hanberg",
+    "head_sex": "m",
+    "head_age": 4,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Lars Hanberg",
+      "count": 1,
+      "ages": [
+       20
+      ]
+     },
+     {
+      "role": "swågerskan",
+      "name": "An Gr: Dalstedt",
+      "count": 1,
+      "ages": [
+       29,
+       2
+      ]
+     }
+    ],
+    "items": [
+     "1: g. uhr",
+     "1: Sr uhr"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 17,
+   "first": 17,
+   "last": 25,
+   "answer": {
+    "head_title": "Marqueuren",
+    "head_name": "Erl Simson Tolander",
+    "head_sex": "m",
+    "head_age": 23,
+    "widow": false,
+    "people": [
+     {
+      "role": "tjenstgös",
+      "name": "Jan",
+      "count": 1,
+      "ages": [
+       9
+      ]
+     },
+     {
+      "role": "son",
+      "name": "Broman",
+      "count": 1,
+      "ages": [
+       20,
+       4
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 5,
+      "ages": []
+     }
+    ],
+    "items": [
+     "Caffehus",
+     "Billard",
+     "fenst"
+    ],
+    "rent": null
+   }
+  },
+  {
+   "head": 26,
+   "first": 26,
+   "last": 33,
+   "answer": {
+    "head_title": "Klingenbergs privil",
+    "head_name": "Hansboisten",
+    "head_sex": null,
+    "head_age": 22,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Carl Hjelm",
+      "count": 1,
+      "ages": [
+       3
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Idgardet",
+      "count": 1,
+      "ages": [
+       19,
+       4
+      ]
+     },
+     {
+      "role": "dotter",
+      "name": "Nju",
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "piga",
+      "name": null,
+      "count": 2,
+      "ages": [
+       6,
+       24,
+       22,
+       2
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  }
+ ],
+ "heads": [
+  9,
+  17,
+  26
+ ]
+}

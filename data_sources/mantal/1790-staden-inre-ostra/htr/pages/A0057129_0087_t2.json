@@ -1,0 +1,156 @@
+{
+ "image": "A0057129_0087_t2.jpg",
+ "width": 935,
+ "height": 1278,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    228,
+    32,
+    690,
+    148
+   ],
+   "text": "Victualie Handl",
+   "conf": 0.926
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    227,
+    115,
+    688,
+    256
+   ],
+   "text": "Magn: Åman",
+   "conf": 0.97
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    358,
+    175,
+    680,
+    269
+   ],
+   "text": "1: siltl uhr",
+   "conf": 0.883
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    280,
+    248,
+    649,
+    360
+   ],
+   "text": "fosterson",
+   "conf": 0.962
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    238,
+    303,
+    687,
+    453
+   ],
+   "text": "Bodges en Carl Fr.",
+   "conf": 0.835
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    327,
+    379,
+    687,
+    501
+   ],
+   "text": "Hagström",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    443,
+    456,
+    692,
+    611
+   ],
+   "text": "2 pigor",
+   "conf": 0.907
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    677,
+    703,
+    851
+   ],
+   "text": "Jungfruarna",
+   "conf": 0.895
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    236,
+    800,
+    524,
+    900
+   ],
+   "text": "Ma Lisa",
+   "conf": 0.798
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    485,
+    806,
+    686,
+    964
+   ],
+   "text": "Pihl¬",
+   "conf": 0.965
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    819,
+    681,
+    984
+   ],
+   "text": "Märta / Pihl",
+   "conf": 0.903
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    240,
+    875,
+    469,
+    985
+   ],
+   "text": "Märta",
+   "conf": 0.964
+  }
+ ]
+}

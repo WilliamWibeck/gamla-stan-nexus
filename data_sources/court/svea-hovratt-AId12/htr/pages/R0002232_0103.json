@@ -1,0 +1,432 @@
+{
+ "image": "R0002232_0103.jpg",
+ "width": 3000,
+ "height": 2391,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2694,
+    69,
+    2916,
+    160
+   ],
+   "text": "Genomsedt",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 0,
+   "bbox": [
+    2721,
+    144,
+    2849,
+    244
+   ],
+   "text": "C GL",
+   "conf": 0.803
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1973,
+    91,
+    2679,
+    260
+   ],
+   "text": "År 1792 den 20de April",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1701,
+    202,
+    2676,
+    360
+   ],
+   "text": "Närwarande: Hans Excel¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1693,
+    298,
+    2689,
+    412
+   ],
+   "text": "lence, Herr Niks Drotset Presiden¬",
+   "conf": 0.94
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1690,
+    370,
+    2667,
+    469
+   ],
+   "text": "ten, Academiæ Cancelleren, Rid¬",
+   "conf": 0.979
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1685,
+    415,
+    2643,
+    539
+   ],
+   "text": "daren och Commendeur af",
+   "conf": 0.998
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1682,
+    489,
+    2658,
+    571
+   ],
+   "text": "Kongl: Maijts Orden Hög¬",
+   "conf": 0.973
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    558,
+    2660,
+    656
+   ],
+   "text": "wälborne Grefwe Carl Axel",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    613,
+    2203,
+    701
+   ],
+   "text": "Wachtmeister",
+   "conf": 0.975
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1678,
+    658,
+    2672,
+    775
+   ],
+   "text": "Herr Vice Présidenten Adam Fredenstierna",
+   "conf": 0.987
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1686,
+    760,
+    2672,
+    887
+   ],
+   "text": "Herrar HofRättsRåder och Asses¬",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1679,
+    827,
+    1892,
+    928
+   ],
+   "text": "sorer:",
+   "conf": 0.982
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1861,
+    869,
+    2828,
+    980
+   ],
+   "text": "Baron Fredric Cronstedt Riddare af",
+   "conf": 0.929
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1864,
+    965,
+    2359,
+    1059
+   ],
+   "text": "Nils Zellén",
+   "conf": 0.98
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    2248,
+    970,
+    2915,
+    1044
+   ],
+   "text": "Kong. Majts Nordstjärne orden",
+   "conf": 0.935
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1885,
+    1026,
+    2505,
+    1102
+   ],
+   "text": "Carl Johan Norell",
+   "conf": 0.961
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1877,
+    1084,
+    2589,
+    1169
+   ],
+   "text": "Isaac Johan Hellmansson,",
+   "conf": 0.991
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1874,
+    1144,
+    2630,
+    1239
+   ],
+   "text": "Johan Ludvig von Ehrenheim",
+   "conf": 0.995
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1851,
+    1210,
+    2567,
+    1298
+   ],
+   "text": "Magnus Peter Rosbeck",
+   "conf": 0.989
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1895,
+    1268,
+    2462,
+    1370
+   ],
+   "text": "Carl Estenberg,",
+   "conf": 0.964
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1907,
+    1338,
+    2474,
+    1422
+   ],
+   "text": "Johan Carl Stillman,",
+   "conf": 0.977
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1895,
+    1404,
+    2422,
+    1477
+   ],
+   "text": "Carl Ziervogel,",
+   "conf": 0.97
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1648,
+    1464,
+    2563,
+    1608
+   ],
+   "text": "Herr Lagman Jöran Schröderheim",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1912,
+    1465,
+    2550,
+    1553
+   ],
+   "text": "Johan Wilhelm Herlin,",
+   "conf": 0.983
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1898,
+    1558,
+    2471,
+    1652
+   ],
+   "text": "Carl Peter Sebenius,",
+   "conf": 0.966
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1895,
+    1616,
+    2542,
+    1702
+   ],
+   "text": "Eric Magnus Lönnrot",
+   "conf": 0.984
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1893,
+    1678,
+    2539,
+    1769
+   ],
+   "text": "Carl Gustaf Gråstéen,",
+   "conf": 0.969
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1888,
+    1736,
+    2552,
+    1830
+   ],
+   "text": "Johan Adam Widman",
+   "conf": 0.996
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1851,
+    1798,
+    2521,
+    1883
+   ],
+   "text": "Carl Gustaf Lindbom,",
+   "conf": 0.981
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1920,
+    1858,
+    2346,
+    1950
+   ],
+   "text": "Eric Levin",
+   "conf": 0.988
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1658,
+    1927,
+    2621,
+    2046
+   ],
+   "text": "Herr Revisions Secreteraren",
+   "conf": 0.994
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1645,
+    2017,
+    2616,
+    2137
+   ],
+   "text": "General Auditeuren, Lagman¬",
+   "conf": 0.985
+  },
+  {
+   "side": "right",
+   "region": 1,
+   "bbox": [
+    1643,
+    2112,
+    2623,
+    2229
+   ],
+   "text": "nen, Ledamöten i Konungens",
+   "conf": 0.976
+  },
+  {
+   "side": "right",
+   "region": 2,
+   "bbox": [
+    1491,
+    2221,
+    1576,
+    2325
+   ],
+   "text": "Coll:",
+   "conf": 0.968
+  }
+ ]
+}

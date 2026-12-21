@@ -1,0 +1,204 @@
+{
+ "image": "A0057130_0137_t2.jpg",
+ "width": 901,
+ "height": 1170,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    3,
+    638,
+    137
+   ],
+   "text": "HofConditora",
+   "conf": 0.951
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    82,
+    647,
+    184
+   ],
+   "text": "J: L: Burman",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    392,
+    138,
+    630,
+    231
+   ],
+   "text": "1: gd uhr",
+   "conf": 0.914
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    391,
+    196,
+    645,
+    310
+   ],
+   "text": "ljust.",
+   "conf": 0.614
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    403,
+    260,
+    654,
+    346
+   ],
+   "text": "1: gr uhr",
+   "conf": 0.843
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    378,
+    312,
+    648,
+    412
+   ],
+   "text": "2 Sr 1 dr",
+   "conf": 0.912
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    354,
+    409,
+    638,
+    522
+   ],
+   "text": "2 pagor 2",
+   "conf": 0.728
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    187,
+    470,
+    559,
+    605
+   ],
+   "text": "1: Häst.",
+   "conf": 0.898
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    644,
+    649,
+    762
+   ],
+   "text": "Boktryckare",
+   "conf": 0.989
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    724,
+    611,
+    857
+   ],
+   "text": "Gesäl: Ol:",
+   "conf": 0.946
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    190,
+    740,
+    372,
+    862
+   ],
+   "text": "Gesä",
+   "conf": 0.828
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    787,
+    619,
+    889
+   ],
+   "text": "Mellberg",
+   "conf": 0.992
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    396,
+    840,
+    642,
+    926
+   ],
+   "text": "Hust.",
+   "conf": 0.871
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    215,
+    893,
+    623,
+    996
+   ],
+   "text": "hos Lange N: 321.",
+   "conf": 0.984
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    186,
+    964,
+    636,
+    1095
+   ],
+   "text": "Syster dotr An¬",
+   "conf": 0.957
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    289,
+    1030,
+    606,
+    1139
+   ],
+   "text": "Kullberg",
+   "conf": 0.953
+  }
+ ]
+}

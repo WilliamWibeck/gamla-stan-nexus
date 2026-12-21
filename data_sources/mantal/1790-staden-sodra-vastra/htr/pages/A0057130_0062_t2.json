@@ -1,0 +1,228 @@
+{
+ "image": "A0057130_0062_t2.jpg",
+ "width": 939,
+ "height": 1267,
+ "models": {
+  "regions": "Riksarkivet/yolo26s-handwritten-regions-2",
+  "lines": "Riksarkivet/yolo26s-handwritten-lines-within-regions-2",
+  "text": "Riksarkivet/swedish-lion-trocr-large-handwritten-char"
+ },
+ "lines": [
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    429,
+    13,
+    667,
+    65
+   ],
+   "text": "pigan",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    93,
+    632,
+    220
+   ],
+   "text": "Tracteuren J:",
+   "conf": 0.969
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    208,
+    190,
+    618,
+    284
+   ],
+   "text": "B: Le Ferre",
+   "conf": 0.918
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    375,
+    252,
+    652,
+    333
+   ],
+   "text": "1: Sr uhr",
+   "conf": 0.817
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    415,
+    305,
+    662,
+    397
+   ],
+   "text": "Hust.",
+   "conf": 0.897
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    345,
+    366,
+    659,
+    444
+   ],
+   "text": "dotter",
+   "conf": 0.851
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    234,
+    415,
+    551,
+    516
+   ],
+   "text": "Ryster dr",
+   "conf": 0.92
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    216,
+    476,
+    666,
+    575
+   ],
+   "text": "Marqueuren Claes",
+   "conf": 0.987
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    258,
+    547,
+    664,
+    630
+   ],
+   "text": "E: Malmstedt",
+   "conf": 0.994
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    458,
+    615,
+    663,
+    694
+   ],
+   "text": "2 pigor",
+   "conf": 0.983
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    206,
+    666,
+    656,
+    786
+   ],
+   "text": "håller Billard.",
+   "conf": 0.952
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    203,
+    869,
+    670,
+    1019
+   ],
+   "text": "Graveuren Carl",
+   "conf": 0.995
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    237,
+    967,
+    565,
+    1056
+   ],
+   "text": "H: Åman.",
+   "conf": 0.938
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    394,
+    1014,
+    652,
+    1099
+   ],
+   "text": "Hust.",
+   "conf": 0.849
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    1053,
+    649,
+    1161
+   ],
+   "text": "För detta frälse",
+   "conf": 0.936
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    205,
+    1131,
+    654,
+    1239
+   ],
+   "text": "Inspectoren Carl",
+   "conf": 0.999
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    217,
+    1192,
+    662,
+    1265
+   ],
+   "text": "Gust: Hunerus",
+   "conf": 0.93
+  },
+  {
+   "side": "left",
+   "region": 0,
+   "bbox": [
+    309,
+    1247,
+    653,
+    1265
+   ],
+   "text": "Stockholms",
+   "conf": 0.674
+  }
+ ]
+}

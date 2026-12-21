@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "n_lines": 31,
+ "model_heads": [
+  8,
+  21
+ ],
+ "split_by": "model",
+ "parts": [
+  {
+   "head": null,
+   "first": 2,
+   "last": 7,
+   "answer": {
+    "head_title": null,
+    "head_name": null,
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "son",
+      "name": "Hollstens",
+      "count": 1,
+      "ages": [
+       4
+      ]
+     }
+    ],
+    "items": [
+     "10: dub. fenstl",
+     "3. mk. do"
+    ],
+    "rent": "130"
+   }
+  },
+  {
+   "head": 8,
+   "first": 8,
+   "last": 20,
+   "answer": {
+    "head_title": "Skomakaren",
+    "head_name": "Åke Kruse",
+    "head_sex": null,
+    "head_age": 56,
+    "widow": false,
+    "people": [
+     {
+      "role": "dotter",
+      "name": "Sara Lisa",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "gesäll",
+      "name": "Joh: C: Bernström",
+      "count": 1,
+      "ages": [
+       23
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Ol: Norling",
+      "count": 1,
+      "ages": [
+       25
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "No Wennerling",
+      "count": 1,
+      "ages": [
+       34
+      ]
+     },
+     {
+      "role": "gesäll",
+      "name": "Joh: Fr: Dovs",
+      "count": 1,
+      "ages": [
+       22,
+       25,
+       25,
+       25
+      ]
+     },
+     {
+      "role": "gosare",
+      "name": "Gust.",
+      "count": 2,
+      "ages": []
+     },
+     {
+      "role": "gosare",
+      "name": "Blom",
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "sistl reso",
+      "name": null,
+      "count": 1,
+      "ages": []
+     },
+     {
+      "role": "dräng",
+      "name": "Lars Eklund",
+      "count": 1,
+      "ages": [
+       25,
+       16
+      ]
+     }
+    ],
+    "items": [],
+    "rent": null
+   }
+  },
+  {
+   "head": 21,
+   "first": 21,
+   "last": 31,
+   "answer": {
+    "head_title": "Skomak",
+    "head_name": "Lynsä",
+    "head_sex": null,
+    "head_age": null,
+    "widow": false,
+    "people": [
+     {
+      "role": "Ol",
+      "name": "Hansson",
+      "count": 1,
+      "ages": [
+       5,
+       4
+      ]
+     },
+     {
+      "role": "Metall uhr",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5
+      ]
+     },
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       5,
+       4,
+       4,
+       25
+      ]
+     },
+     {
+      "role": "Ol",
+      "name": "Hudell",
+      "count": 1,
+      "ages": [
+       25,
+       4
+      ]
+     },
+     {
+      "role": "silfl uti",
+      "name": null,
+      "count": 1,
+      "ages": [
+       32
+      ]
+     },
+     {
+      "role": "Hust.",
+      "name": null,
+      "count": 1,
+      "ages": [
+       34
+      ]
+     },
+     {
+      "role": "pigan",
+      "name": null,
+      "count": 1,
+      "ages": [
+       59
+      ]
+     }
+    ],
+    "items": [
+     "Kort arbete"
+    ],
+    "rent": "N: 607."
+   }
+  }
+ ],
+ "heads": [
+  8,
+  21
+ ]
+}
