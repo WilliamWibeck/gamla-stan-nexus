@@ -294,6 +294,8 @@ function App() {
         (noticeFilter.query.trim() || noticeFilter.area !== 'all' || noticeFilter.withStreet ? ' · filtered' : ''),
       total: noticesNow.length,
       placed,
+      notices: noticesNow,
+      year,
     }
   }, [noticesNow, noticePlaces, month, year, noticeFilter])
   // The ledger pages through long lists itself, so the whole year's notices can go in.

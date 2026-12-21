@@ -17,6 +17,9 @@ import {
   type NexusHistoricalGraphController,
 } from '../lib/nexusHistoricalGraph'
 import { installNoticeStreetLayer, type NoticeLayerController } from '../lib/noticeStreetLayer'
+import { installNoticeLotLayer, type NoticeLotController } from '../lib/noticeLotLayer'
+import type { Notice } from '../lib/notices'
+import { installMantalBlockLayer, type MantalLayerController } from '../lib/mantalBlockLayer'
 
 mapboxgl.workerClass = MapboxCspWorker as unknown as typeof mapboxgl.workerClass
 
@@ -73,6 +76,9 @@ export type NoticeLayerProps = {
   /** Notices in the current filter, and how many of them have a street. */
   total: number
   placed: number
+  /** The notices behind the tallies, for the 1729-lot layer. */
+  notices: Notice[]
+  year: number
 }
 
 const mapFingerprint = (g: NexusGraph) =>
@@ -112,6 +118,12 @@ export function NexusMap({
   const noticeControllerRef = useRef<NoticeLayerController | null>(null)
   const [noticesVisible, setNoticesVisible] = useState(true)
   const noticesVisibleRef = useRef(noticesVisible)
+  const mantalControllerRef = useRef<MantalLayerController | null>(null)
+  const lotControllerRef = useRef<NoticeLotController | null>(null)
+  const [lotsVisible, setLotsVisible] = useState(false)
+  const lotsVisibleRef = useRef(lotsVisible)
+  const [mantalVisible, setMantalVisible] = useState(false)
+  const mantalVisibleRef = useRef(mantalVisible)
   const onOpenNoticeRef = useRef(onOpenNotice)
   const onShowNoticePlaceRef = useRef(onShowNoticePlace)
   useLayoutEffect(() => {
@@ -128,6 +140,19 @@ export function NexusMap({
     c.setData(noticeLayer?.data ?? { type: 'FeatureCollection', features: [] })
     c.setVisible(noticesVisible)
   }, [noticeLayer, noticesVisible])
+
+  useLayoutEffect(() => {
+    lotsVisibleRef.current = lotsVisible
+    const c = lotControllerRef.current
+    if (!c) return
+    c.setNotices(noticeLayer?.year ?? 0, noticeLayer?.notices ?? [], noticeLayer?.periodLabel ?? '')
+    c.setVisible(lotsVisible)
+  }, [noticeLayer, lotsVisible])
+
+  useLayoutEffect(() => {
+    mantalVisibleRef.current = mantalVisible
+    mantalControllerRef.current?.setVisible(mantalVisible)
+  }, [mantalVisible])
 
   const token = (import.meta.env.VITE_MAPBOX_ACCESS_TOKEN ?? '').trim()
   const graphKey = mapFingerprint(mapGraph)
@@ -195,6 +220,8 @@ export function NexusMap({
     let map: mapboxgl.Map | undefined
     let teardownHistorical: (() => void) | undefined
     let teardownNotices: (() => void) | undefined
+    let teardownMantal: (() => void) | undefined
+    let teardownLots: (() => void) | undefined
 
     const resizeIfLive = () => {
       if (disposed || !map) return
@@ -323,6 +350,26 @@ export function NexusMap({
         }
 
         try {
+          const lots = installNoticeLotLayer(map, (id) => onOpenNoticeRef.current?.(id))
+          const nl = noticeLayerRef.current
+          lots.setNotices(nl?.year ?? 0, nl?.notices ?? [], nl?.periodLabel ?? '')
+          lots.setVisible(lotsVisibleRef.current)
+          lotControllerRef.current = lots
+          teardownLots = lots.dispose
+        } catch (lotErr) {
+          console.error('[NexusMap] failed to add notice lot layer', lotErr)
+        }
+
+        try {
+          const mantal = installMantalBlockLayer(map)
+          mantal.setVisible(mantalVisibleRef.current)
+          mantalControllerRef.current = mantal
+          teardownMantal = mantal.dispose
+        } catch (mantalErr) {
+          console.error('[NexusMap] failed to add mantalslängd block layer', mantalErr)
+        }
+
+        try {
           const controller = installNexusHistoricalGraph(map, mapGraph, () => disposed, {
             getMarkerHighlightId: () => highlightTargetRef.current,
             onMarkerHover: (nodeId) => onMarkerHoverRef.current?.(nodeId),
@@ -422,6 +469,12 @@ export function NexusMap({
       noticeControllerRef.current = null
       teardownNotices?.()
       teardownNotices = undefined
+      mantalControllerRef.current = null
+      teardownMantal?.()
+      teardownMantal = undefined
+      teardownLots?.()
+      teardownLots = undefined
+      lotControllerRef.current = null
       teardownHistorical?.()
       teardownHistorical = undefined
       try {
@@ -467,8 +520,9 @@ export function NexusMap({
         </div>
       )}
 
+      <div className="absolute left-3 top-3 z-10 flex max-w-[240px] flex-col gap-2">
       {noticeLayer && noticeLayer.total > 0 && (
-        <div className="absolute left-3 top-3 z-10 max-w-[240px] rounded border border-stone-800/60 bg-[#070608]/85 px-2.5 py-2 backdrop-blur-sm">
+        <div className="rounded border border-stone-800/60 bg-[#070608]/85 px-2.5 py-2 backdrop-blur-sm">
           <label className="flex cursor-pointer items-center gap-2 font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider text-stone-300">
             <input
               type="checkbox"
@@ -482,8 +536,27 @@ export function NexusMap({
             {noticeLayer.placed.toLocaleString('sv-SE')} of {noticeLayer.total.toLocaleString('sv-SE')} notices
             name a street or place. Thicker = more notices; colour = most common kind.
           </p>
+          <label className="mt-1.5 flex cursor-pointer items-center gap-2 font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider text-stone-300">
+            <input
+              type="checkbox"
+              checked={lotsVisible}
+              onChange={(e) => setLotsVisible(e.target.checked)}
+              className="accent-amber-500"
+            />
+            By house (1729 lot numbers)
+          </label>
         </div>
       )}
+        <label className="flex cursor-pointer items-center gap-2 rounded border border-stone-800/60 bg-[#070608]/85 px-2.5 py-2 font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider text-stone-300 backdrop-blur-sm">
+          <input
+            type="checkbox"
+            checked={mantalVisible}
+            onChange={(e) => setMantalVisible(e.target.checked)}
+            className="accent-sky-400"
+          />
+          1790 households by block
+        </label>
+      </div>
 
       {mapError && token && (
         <div className="pointer-events-none absolute bottom-6 left-1/2 z-20 max-w-lg -translate-x-1/2 px-4">
