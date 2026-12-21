@@ -237,6 +237,24 @@ def load_court(args) -> None:
           + ("" if recs else " (no entries.json yet: run stage2_court.py, then load again)"))
 
 
+def load_places(_args) -> None:
+    """Replace the place register and every record's place links (run after loading sources)."""
+    register = json.loads((ROOT / "tools" / "places_register.json").read_text(encoding="utf-8"))
+    links = json.loads((ROOT / "data_sources" / "places" / "record_places.json").read_text(encoding="utf-8"))
+    with connect() as conn, conn.cursor() as cur:
+        cur.execute("delete from places")  # cascades to record_places
+        n = copy_rows(cur, "places", ["id", "name", "type", "district", "lat", "lng", "aliases", "note"],
+                      ((p["id"], p["name"], p.get("type"), p.get("district"), p.get("lat"), p.get("lng"),
+                        p.get("aliases") or [], p.get("note")) for p in register))
+        cur.execute("select id from records")
+        known = {r[0] for r in cur.fetchall()}
+        rows = [(rid, m["place"], m["role"], m.get("house_no"), m.get("quote"))
+                for rid, ms in links.items() if rid in known for m in ms]
+        nl = copy_rows(cur, "record_places", ["record_id", "place_id", "role", "house_no", "quote"], rows)
+    print(f"places: {n} places, {nl} place links "
+          f"({sum(1 for r in links if r not in known)} linked records are not in the database)")
+
+
 def summary(_args) -> None:
     with connect() as conn, conn.cursor() as cur:
         cur.execute("""select s.key, s.kind,
@@ -255,6 +273,7 @@ def main() -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("schema", help="Create tables (safe to re-run)")
     sub.add_parser("summary", help="What is loaded")
+    sub.add_parser("places", help="Load the place register and record place links (after sources)")
     for name in ("newspaper", "court"):
         p = sub.add_parser(name)
         p.add_argument("--htr", required=True, help="Pipeline output folder (with pages/)")
@@ -273,6 +292,8 @@ def main() -> int:
         load_newspaper(args)
     elif args.cmd == "court":
         load_court(args)
+    elif args.cmd == "places":
+        load_places(args)
     else:
         summary(args)
     return 0

@@ -95,3 +95,28 @@ create table if not exists record_locations (
 );
 create index if not exists record_locations_name on record_locations using gin (name gin_trgm_ops);
 create index if not exists record_locations_record on record_locations (record_id);
+
+-- The place register (tools/places_register.json): one row per historical place.
+create table if not exists places (
+    id         text primary key,                 -- stable slug, e.g. 'stora-nygatan'
+    name       text not null,
+    type       text,                             -- street, square, bridge, church, building, institution, district, ...
+    district   text,
+    lat        double precision,
+    lng        double precision,
+    aliases    text[] not null default '{}',
+    note       text
+);
+
+-- Which places a record names, and how (tools/build_places.py).
+-- role: 'event' (where something happened), 'reply' (where to report/claim/ask),
+--       'mentioned' (anything else). Reload with `db_load.py places` after loading sources.
+create table if not exists record_places (
+    record_id  text not null references records (id) on delete cascade,
+    place_id   text not null references places (id) on delete cascade,
+    role       text not null,
+    house_no   int,
+    quote      text
+);
+create index if not exists record_places_place on record_places (place_id, role);
+create index if not exists record_places_record on record_places (record_id);
