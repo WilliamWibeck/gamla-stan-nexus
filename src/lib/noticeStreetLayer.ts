@@ -59,6 +59,14 @@ const countScale = (lo: number, hi: number): mapboxgl.Expression => [
   20, hi,
 ]
 
+/** Streets stay faint until hovered (or opened): then they light up. */
+const lit: mapboxgl.Expression = [
+  'any',
+  ['boolean', ['feature-state', 'hover'], false],
+  ['boolean', ['feature-state', 'open'], false],
+]
+const whenLit = (on: unknown, off: unknown): mapboxgl.Expression => ['case', lit, on, off] as mapboxgl.Expression
+
 function escapeHtml(text: string): string {
   return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
@@ -100,7 +108,7 @@ export function installNoticeStreetLayer(
   onOpenNotice?: (noticeId: string) => void,
   onShowPlace?: (place: string) => void,
 ): NoticeLayerController {
-  map.addSource(NOTICE_SOURCE, { type: 'geojson', data: initial })
+  map.addSource(NOTICE_SOURCE, { type: 'geojson', data: initial, promoteId: 'place' })
 
   map.addLayer({
     id: NOTICE_LAYERS.glow,
@@ -110,9 +118,10 @@ export function installNoticeStreetLayer(
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: {
       'line-color': ['get', 'color'],
-      'line-width': countScale(6, 26),
+      'line-width': countScale(10, 26),
       'line-blur': 10,
-      'line-opacity': countScale(0.12, 0.45),
+      // Nearly invisible, but still there to catch the mouse on a wide band around the street.
+      'line-opacity': whenLit(0.55, 0.01),
       'line-emissive-strength': 1,
     },
   })
@@ -124,8 +133,8 @@ export function installNoticeStreetLayer(
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: {
       'line-color': ['get', 'color'],
-      'line-width': countScale(1.5, 7),
-      'line-opacity': countScale(0.55, 0.95),
+      'line-width': whenLit(countScale(3, 8), countScale(1, 3)),
+      'line-opacity': whenLit(1, countScale(0.18, 0.45)),
       'line-emissive-strength': 1,
     },
   })
@@ -137,23 +146,38 @@ export function installNoticeStreetLayer(
     paint: {
       'circle-color': ['get', 'color'],
       'circle-radius': countScale(4, 18),
-      'circle-opacity': 0.35,
+      'circle-opacity': whenLit(0.45, 0.06),
       'circle-stroke-color': ['get', 'color'],
-      'circle-stroke-width': 1.5,
-      'circle-stroke-opacity': 0.9,
+      'circle-stroke-width': whenLit(2, 1),
+      'circle-stroke-opacity': whenLit(1, 0.35),
       'circle-emissive-strength': 1,
     },
   })
 
   let popup: mapboxgl.Popup | null = null
+  let hovered: string | number | null = null
+  let opened: string | number | null = null
+  const setState = (id: string | number | null, key: 'hover' | 'open', on: boolean) => {
+    if (id !== null && map.getSource(NOTICE_SOURCE)) map.setFeatureState({ source: NOTICE_SOURCE, id }, { [key]: on })
+  }
   const onClick = (e: mapboxgl.MapMouseEvent & { features?: mapboxgl.GeoJSONFeature[] }) => {
     const raw = e.features?.[0]?.properties?.tally
     if (typeof raw !== 'string') return
     popup?.remove()
+    setState(opened, 'open', false)
+    opened = e.features?.[0]?.id ?? null
+    setState(opened, 'open', true)
     popup = new mapboxgl.Popup({ closeButton: true, closeOnClick: true, className: 'nexus-popup', maxWidth: '300px', offset: 8 })
       .setLngLat(e.lngLat)
       .setHTML(popupHtml(JSON.parse(raw) as PlaceTally, getMonthLabel()))
       .addTo(map)
+    const thisPopup = popup
+    thisPopup.on('close', () => {
+      if (popup === thisPopup) {
+        setState(opened, 'open', false)
+        opened = null
+      }
+    })
     popup.getElement()?.addEventListener('click', (ev) => {
       const btn = (ev.target as HTMLElement).closest<HTMLElement>('[data-notice-id]')
       if (btn?.dataset.noticeId) onOpenNotice?.(btn.dataset.noticeId)
@@ -162,11 +186,23 @@ export function installNoticeStreetLayer(
     })
   }
   const enter = () => (map.getCanvas().style.cursor = 'pointer')
-  const leave = () => (map.getCanvas().style.cursor = '')
+  const move = (e: mapboxgl.MapMouseEvent & { features?: mapboxgl.GeoJSONFeature[] }) => {
+    const id = e.features?.[0]?.id ?? null
+    if (id === hovered) return
+    setState(hovered, 'hover', false)
+    hovered = id
+    setState(hovered, 'hover', true)
+  }
+  const leave = () => {
+    map.getCanvas().style.cursor = ''
+    setState(hovered, 'hover', false)
+    hovered = null
+  }
   const hitLayers = [NOTICE_LAYERS.glow, NOTICE_LAYERS.point]
   for (const id of hitLayers) {
     map.on('click', id, onClick)
     map.on('mouseenter', id, enter)
+    map.on('mousemove', id, move)
     map.on('mouseleave', id, leave)
   }
 
@@ -183,6 +219,7 @@ export function installNoticeStreetLayer(
       for (const id of hitLayers) {
         map.off('click', id, onClick)
         map.off('mouseenter', id, enter)
+        map.off('mousemove', id, move)
         map.off('mouseleave', id, leave)
       }
     },

@@ -130,8 +130,7 @@ export function buildLinks(data: NetworkData): Links {
 
 export type SharedPerson = { id: number; a: [number, number]; b: [number, number] }
 
-/** People linked to both a and b, strongest first (by the weaker of the two links, so someone
- * tied closely to both ranks above someone tied closely to one and loosely to the other). */
+/** People linked to both a and b. */
 export function sharedPeople(links: Links, a: number, b: number): SharedPerson[] {
   const out: SharedPerson[] = []
   const [small, large] = links[a].size <= links[b].size ? [a, b] : [b, a]
@@ -139,8 +138,13 @@ export function sharedPeople(links: Links, a: number, b: number): SharedPerson[]
     if (id === a || id === b || !links[large].has(id)) continue
     out.push({ id, a: links[a].get(id)!, b: links[b].get(id)! })
   }
+  // Most shared records first (the smaller of the two counts, so someone named often with both
+  // ranks above someone named often with one), then by link strength.
   return out.sort(
-    (x, y) => Math.min(y.a[0], y.b[0]) - Math.min(x.a[0], x.b[0]) || y.a[0] + y.b[0] - (x.a[0] + x.b[0]),
+    (x, y) =>
+      Math.min(y.a[1], y.b[1]) - Math.min(x.a[1], x.b[1]) ||
+      y.a[1] + y.b[1] - (x.a[1] + x.b[1]) ||
+      Math.min(y.a[0], y.b[0]) - Math.min(x.a[0], x.b[0]),
   )
 }
 
@@ -190,3 +194,105 @@ export function shortestPaths(links: Links, a: number, b: number, count = 3, max
     .slice(0, count)
     .map((p) => p.path)
 }
+
+/** Neighbours ordered for the lists: most shared records first, then the stronger link. */
+export function byShared<T extends { shared: number; strength: number }>(a: T, b: T): number {
+  return b.shared - a.shared || b.strength - a.strength
+}
+
+/** Folded words that end a label but are not surnames: church services ("Billdahl Ottes"),
+ * houses, churches, villagers, the king. The word before them is used instead. */
+const NOT_SURNAMES = new Set([
+  'otes', 'otesang', 'aftons', 'afton', 'aftonsang', 'hogmesa', 'hus', 'huset', 'gard', 'garden', 'kirka', 'kirkan',
+  'kirkor', 'biaman', 'konungen', 'konungens', 'konung', 'drotningen', 'drotning', 'anka', 'ankan', 'enka', 'enkan',
+  'arvingar', 'sterbhus', 'gatan', 'grand', 'granden', 'torget', 'bod', 'boden', 'krog', 'krogen', 'kompani',
+])
+
+/** The surname a person is filed under: their last capitalised word that is a name, folded. */
+export function surnameKey(label: string): string | null {
+  const parts = label.split(/\s+/).filter((w) => /^\p{Lu}/u.test(w) && !/^[IVXL]+$/.test(w))
+  for (let k = parts.length - 1; k >= 0; k--) {
+    const f = foldName(parts[k])
+    if (f.length < 3 || f.includes(' ')) return null
+    if (!NOT_SURNAMES.has(f)) return f
+  }
+  return null
+}
+
+/** A surname family: its folded key, the name to show, and everyone filed under it. */
+export type Family = { key: string; name: string; members: number[] }
+
+/**
+ * Surname → everyone filed under it (most mentioned first), for surnames shared by two or more
+ * people. A genitive form ("Liljehorns") joins its base name when that exists.
+ */
+export function buildSurnames(data: NetworkData): Map<string, Family> {
+  const raw = new Map<string, number[]>()
+  for (let i = 0; i < data.n; i++) {
+    const k = surnameKey(data.label[i])
+    if (!k) continue
+    const list = raw.get(k)
+    if (list) list.push(i)
+    else raw.set(k, [i])
+  }
+  for (const [k, ids] of [...raw]) {
+    const base = k.endsWith('s') ? raw.get(k.slice(0, -1)) : undefined
+    if (base) {
+      base.push(...ids)
+      raw.delete(k)
+    }
+  }
+  const out = new Map<string, Family>()
+  for (const [key, ids] of raw) {
+    if (ids.length < 2) continue
+    ids.sort((a, b) => data.mentions[b] - data.mentions[a])
+    // Show the surname as the most mentioned member prints it.
+    const shown = ids.flatMap((i) => data.label[i].split(/\s+/)).find((w) => foldName(w) === key)
+    const name = shown ?? key[0].toUpperCase() + key.slice(1)
+    out.set(key, { key, name, members: ids })
+  }
+  return out
+}
+
+/** Surname families whose surname starts with the query (folded), largest first. */
+export function searchSurnames(surnames: Map<string, Family>, query: string, limit = 4): Family[] {
+  const q = foldName(query)
+  if (q.length < 3 || q.includes(' ')) return []
+  const out: Family[] = []
+  for (const [k, f] of surnames) if (k.startsWith(q)) out.push(f)
+  return out.sort((a, b) => b.members.length - a.members.length).slice(0, limit)
+}
+
+export type GroupLink = { a: number; b: number; strength: number; shared: number }
+export type GroupCommon = { id: number; to: { m: number; strength: number; shared: number }[]; shared: number }
+
+/**
+ * Several people at once: the direct links among them (most shared records first), and the people
+ * linked to at least two of them (linked to the most members first, then by shared records).
+ */
+export function groupLinks(links: Links, members: number[]): { direct: GroupLink[]; common: GroupCommon[] } {
+  const set = new Set(members)
+  const direct: GroupLink[] = []
+  for (let i = 0; i < members.length; i++)
+    for (let j = i + 1; j < members.length; j++) {
+      const l = links[members[i]].get(members[j])
+      if (l) direct.push({ a: members[i], b: members[j], strength: l[0], shared: l[1] })
+    }
+  const seen = new Map<number, GroupCommon>()
+  for (const m of members)
+    for (const [id, [strength, shared]] of links[m]) {
+      if (set.has(id)) continue
+      let c = seen.get(id)
+      if (!c) seen.set(id, (c = { id, to: [], shared: 0 }))
+      c.to.push({ m, strength, shared })
+      c.shared += shared
+    }
+  const common = [...seen.values()]
+    .filter((c) => c.to.length > 1)
+    .sort((x, y) => y.to.length - x.to.length || y.shared - x.shared)
+  return { direct: direct.sort(byShared), common }
+}
+
+/** Colours for group members on the graph and in this panel. */
+export const GROUP_COLORS = ['#a78bfa', '#f59e0b', '#34d399', '#f472b6', '#60a5fa', '#fb7185', '#facc15', '#2dd4bf']
+export const groupColor = (k: number) => GROUP_COLORS[k % GROUP_COLORS.length]

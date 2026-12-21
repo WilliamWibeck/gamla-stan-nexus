@@ -210,7 +210,7 @@ export function NexusEventLedger({
               <div className="flex items-center gap-1.5 text-stone-500">
                 <Languages className="size-3" />
                 <span className="font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider">
-                  {showOriginal || !description ? 'Historical Record' : 'Modern Text'}
+                  {showOriginal || !description ? 'As printed' : 'Modern Swedish · machine-written'}
                 </span>
               </div>
               {originalSpelling && description && (

@@ -140,3 +140,15 @@ plus `scans/<scan>.json` with every line and its box in scan coordinates.
 
 Limits: ages are read from small digits beside the names at microfilm quality, so many are missing or
 off by a digit. House numbers often merge the two number columns ("180 1442" for 180 / 442).
+
+## Stage 3: modern Swedish (optional, on the card)
+
+`stage3_modernize.py` writes a plain modern-Swedish version of every notice, using the same model
+as stage 2, into `modern.json` beside `records.json`. The original text is never changed;
+`tools/build_notices.py` adds the modern version as `modern`, and the notice list shows it by default
+(marked machine-written) with the printed text one click away.
+
+    ./run_gpu_modernize.sh ../data_sources/da_1792/htr/records.json      # LIMIT=200 for a test
+
+Roughly 27,000 notices a year, about as many output tokens as stage 2: around 45–60 minutes on an
+RTX PRO 6000 (about $1.50 a year at $1.50/h). Copy `modern.json` back, then run `tools/build_notices.py`.

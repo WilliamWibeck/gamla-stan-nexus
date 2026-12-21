@@ -7,6 +7,7 @@
 
 export type CategoryId =
   | 'crime'
+  | 'lost'
   | 'fire'
   | 'court'
   | 'conspiracy'
@@ -26,6 +27,7 @@ export type NexusCategory = {
 
 export const NEXUS_CATEGORIES: NexusCategory[] = [
   { id: 'crime', label: 'Crime & Justice', color: '#ef4444', description: 'Thefts, assaults, trials, punishments' },
+  { id: 'lost', label: 'Lost & Found', color: '#c08457', description: 'Lost property, things found, rewards offered' },
   { id: 'fire', label: 'Fires & Accidents', color: '#f97316', description: 'Fires, drownings, misfortunes' },
   { id: 'court', label: 'Court & State', color: '#eab308', description: 'Royalty, government, official notices' },
   { id: 'conspiracy', label: 'Conspiracy', color: '#ec4899', description: 'Plots, treason, unrest' },

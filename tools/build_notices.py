@@ -117,6 +117,27 @@ def area_from_register(place: dict | None, model_guess: str) -> str:
     return area_for(place["name"] if place else None, model_guess)
 
 
+# Lost & found: the model files lost-property ads under crime. Dagligt Allehanda prints them under the
+# section heading "Bortstulne och förlorade saker", which names both, so the heading is ignored and a
+# notice stays crime only if its own text speaks of theft or a break-in.
+LOST_HEADING = re.compile(r"[bh]or[st]*tul[nm][ae]\s+och\s+förlorade\s+saker\s*:?", re.I)
+THEFT_WORDS = re.compile(r"(?<!\w)(?:bort|undan)?(?:stul|stal\b|stöld|tjuf|tjuv|inbrott|snapp|rån(?:ad|at|et)?\b|ertappad)", re.I)
+LOST_WORDS = re.compile(
+    r"förlor|bortkom|borttapp|tappa|uphitt|upphitt|hittad|hittat|igenfun|tilbaka|tillbaka|hittelön|qwarglöm|kvarglöm|bortflög|bortsprung|bortrymd hund|til ?wara tag|till ?vara tag|i förwar tag",
+    re.I,
+)
+
+
+def notice_category(model_category: str | None, label: str, text: str) -> str:
+    cat = model_category or "daily"
+    if cat != "crime":
+        return cat
+    body = LOST_HEADING.sub(" ", f"{label} {text}")
+    if THEFT_WORDS.search(body):
+        return "crime"
+    return "lost" if LOST_WORDS.search(body) else "crime"
+
+
 def is_imprint(text: str) -> bool:
     return len(text) < 300 and bool(IMPRINT.search(text))
 
@@ -209,6 +230,11 @@ def main() -> int:
     args = ap.parse_args()
 
     recs = load_records()
+    # Modern-Swedish versions written by stage 3, beside each records.json.
+    modern: dict[str, str] = {}
+    for f in sorted((ROOT / "data_sources").glob("**/htr/modern.json")):
+        if "pilot_" not in str(f):
+            modern.update(json.loads(f.read_text()))
     register, record_places = load_places()
     services = kb_services(recs, not args.no_net)
 
@@ -236,7 +262,7 @@ def main() -> int:
             "mentioned": md.get("date_mentioned") or None,  # a date the text itself refers to
             "paper": md.get("source_paper"),
             "page": ref[1] if ref else md.get("page"),
-            "category": md.get("category") or "daily",
+            "category": notice_category(md.get("category"), r.get("label") or "", md.get("original_spelling") or ""),
             "where": area_from_register(reg_place, md.get("where") or "unknown"),
             "place": place,
             "placeId": reg_place["id"] if reg_place else None,
@@ -245,6 +271,7 @@ def main() -> int:
             "lng": lng,
             "label": r.get("label") or "",
             "text": md.get("original_spelling") or "",
+            **({"modern": modern[r["id"]]} if r["id"] in modern else {}),  # stage3_modernize.py, if run
             "people": [p.get("name") for p in md.get("people") or [] if p.get("name")],
             "scan": scan_base(services, md.get("archive_ref", "")),
             "image": md.get("archive_ref"),

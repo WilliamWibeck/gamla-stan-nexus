@@ -534,7 +534,7 @@ export function NexusMap({
           </label>
           <p className="mt-1 font-[family-name:var(--font-nexus-mono)] text-[9px] leading-snug text-stone-500">
             {noticeLayer.placed.toLocaleString('sv-SE')} of {noticeLayer.total.toLocaleString('sv-SE')} notices
-            name a street or place. Thicker = more notices; colour = most common kind.
+            name a street or place. Hover a street to light it up; thicker = more notices, colour = most common kind.
           </p>
           <label className="mt-1.5 flex cursor-pointer items-center gap-2 font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider text-stone-300">
             <input

@@ -2,22 +2,29 @@ import Graph from 'graphology'
 import Sigma from 'sigma'
 import type { NodeHoverDrawingFunction } from 'sigma/rendering'
 import type { EdgeDisplayData, NodeDisplayData } from 'sigma/types'
-import { ArrowLeft, ChevronDown, ChevronRight, ExternalLink, GitCompareArrows, Search, X } from 'lucide-react'
+import { ArrowLeft, ChevronDown, ChevronRight, ExternalLink, GitCompareArrows, Plus, Search, Users, X } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
 import { ConnectionPanel, PERSON_A, PERSON_B } from './ConnectionPanel'
+import { FamilyPanel, GroupPanel } from './GroupPanel'
 import {
   CLUSTER_COLORS,
   DIM_NODE,
   OTHER_CLUSTER,
   buildLinks,
   buildSearchIndex,
+  buildSurnames,
+  byShared,
+  groupColor,
+  groupLinks,
   loadNetwork,
   loadRecords,
   searchPeople,
+  searchSurnames,
   sharedPeople,
   shortestPaths,
   sourceColor,
+  type Family,
   type Neighbour,
   type NetworkData,
   type PersonRecord,
@@ -40,8 +47,21 @@ const PAIR_SHARED_SHOWN = 30
 
 const edgeKey = (i: number, j: number) => (i < j ? `${i}-${j}` : `${j}-${i}`)
 
+/** Several people searched together: their colours, and who and which links are drawn. */
+type GroupView = { colors: Map<number, string>; nodes: Set<number>; edges: Set<string> }
+
+/** How many of the people linked to two or more group members are drawn. */
+const GROUP_COMMON_SHOWN = 40
+
+/** Surname families: parent nodes are keyed "s:<folded surname>". */
+const FAMILY_PREFIX = 's:'
+const FAMILY_COLOR = '#d9a441'
+
 type View = {
   pair: Pair | null
+  group: GroupView | null
+  family: { key: string; members: Set<number> } | null
+  showFamilies: boolean
   selected: number | null
   hovered: number | null
   neighbours: Set<number>
@@ -99,6 +119,9 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
   const graphRef = useRef<Graph | null>(null)
   const viewRef = useRef<View>({
     pair: null,
+    group: null,
+    family: null,
+    showFamilies: false,
     selected: null,
     hovered: null,
     neighbours: new Set(),
@@ -117,6 +140,9 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
   const [strengthStep, setStrengthStep] = useState(0)
   const [colorMode, setColorMode] = useState<ColorMode>('cluster')
   const [query, setQuery] = useState('')
+  const [group, setGroup] = useState<number[]>([])
+  const [family, setFamily] = useState<string | null>(null)
+  const [showFamilies, setShowFamilies] = useState(false)
 
   useEffect(() => {
     loadNetwork()
@@ -142,6 +168,25 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
     const e = data.edges
     for (let k = 0; k < e.length; k += 4) {
       graph.addEdge(String(e[k]), String(e[k + 1]), { strength: e[k + 2], shared: e[k + 3] })
+    }
+    // Surname parent nodes, one per surname shared by two or more people, at the middle of their
+    // members with a thin line to each. Always in the graph (sigma breaks if nodes are added later);
+    // the reducers hide them unless the "surnames" toggle is on or that surname is open.
+    for (const f of buildSurnames(data).values()) {
+      let x = 0
+      let y = 0
+      for (const m of f.members) {
+        x += data.x[m]
+        y -= data.y[m]
+      }
+      const id = FAMILY_PREFIX + f.key
+      graph.addNode(id, {
+        x: x / f.members.length,
+        y: y / f.members.length,
+        size: 2.5 + Math.sqrt(f.members.length) * 1.6,
+        label: `${f.name} (${f.members.length})`,
+      })
+      for (const m of f.members) graph.addEdge(id, String(m), { family: true, strength: 0, shared: 0 })
     }
     graphRef.current = graph
 
@@ -169,6 +214,15 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
       minCameraRatio: 0.02,
       maxCameraRatio: 3,
       nodeReducer: (node, attrs) => {
+        if (node.startsWith(FAMILY_PREFIX)) {
+          const fam = view.family
+          if (fam && view.selected === null && !view.pair)
+            return fam.key === node.slice(2)
+              ? { ...attrs, color: '#fbbf24', highlighted: true, forceLabel: true, zIndex: 3 }
+              : { ...attrs, hidden: true }
+          if (view.pair || view.selected !== null || view.group || !view.showFamilies) return { ...attrs, hidden: true }
+          return { ...attrs, color: FAMILY_COLOR }
+        }
         const i = Number(node)
         const res: Partial<NodeDisplayData> = { ...attrs, color: nodeColor(i) }
         const pair = view.pair
@@ -178,8 +232,20 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
           if (pair.nodes.has(i)) return { ...res, forceLabel: true, zIndex: 1 }
           return { ...res, color: DIM_NODE, label: '', zIndex: 0 }
         }
+        const fam = view.family
+        if (fam && view.selected === null) {
+          if (fam.members.has(i)) return { ...res, forceLabel: true, zIndex: 2 }
+          return { ...res, color: DIM_NODE, label: '', zIndex: 0 }
+        }
+        const group = view.group
+        const focus = view.selected ?? (group ? null : view.hovered)
+        if (focus === null && group) {
+          const c = group.colors.get(i)
+          if (c) return { ...res, color: c, highlighted: true, forceLabel: true, zIndex: 3 }
+          if (group.nodes.has(i)) return { ...res, forceLabel: true, zIndex: 1 }
+          return { ...res, color: DIM_NODE, label: '', zIndex: 0 }
+        }
         if (!visible(i)) return { ...res, hidden: true }
-        const focus = view.selected ?? view.hovered
         if (focus !== null) {
           if (i === focus) return { ...res, highlighted: true, forceLabel: true, zIndex: 2 }
           if (view.neighbours.has(i)) return { ...res, forceLabel: view.neighbours.size <= 60, zIndex: 1 }
@@ -190,6 +256,19 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
       edgeReducer: (edge, attrs) => {
         const res: Partial<EdgeDisplayData> = { ...attrs }
         const [a, b] = graph.extremities(edge)
+        if (attrs.family) {
+          const fam = view.family
+          if (fam && view.selected === null && !view.pair)
+            return a === FAMILY_PREFIX + fam.key ? { ...res, color: '#b8862e', size: 1.2, zIndex: 1 } : { ...res, hidden: true }
+          if (view.pair || view.selected !== null || view.group || !view.showFamilies) return { ...res, hidden: true }
+          return { ...res, color: '#4a3c22', size: 0.5 }
+        }
+        if (view.family && view.selected === null && !view.pair) {
+          const m = view.family.members
+          return m.has(Number(a)) && m.has(Number(b))
+            ? { ...res, color: '#fafaf9', size: 2, zIndex: 2 }
+            : { ...res, hidden: true }
+        }
         const ia = Number(a)
         const ib = Number(b)
         const pair = view.pair
@@ -202,8 +281,15 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
           const s = Math.min(1, (attrs.strength as number) / 1000)
           return { ...res, color: focusEdgeColor(s), size: onPath ? 2.5 : 0.6 + 2 * s, zIndex: 1 }
         }
+        const group = view.group
+        const focus = view.selected ?? (group ? null : view.hovered)
+        if (focus === null && group) {
+          if (!group.edges.has(edgeKey(ia, ib))) return { ...res, hidden: true }
+          const s = Math.min(1, (attrs.strength as number) / 1000)
+          const between = group.colors.has(ia) && group.colors.has(ib)
+          return { ...res, color: between ? '#fafaf9' : focusEdgeColor(s), size: between ? 3 : 0.5 + 1.5 * s, zIndex: between ? 2 : 1 }
+        }
         if ((attrs.strength as number) < view.minStrength || !visible(ia) || !visible(ib)) return { ...res, hidden: true }
-        const focus = view.selected ?? view.hovered
         if (focus !== null) {
           if (ia !== focus && ib !== focus) return { ...res, hidden: true }
           const s = Math.min(1, (attrs.strength as number) / 1000)
@@ -219,20 +305,33 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
       view.neighbours = id === null ? new Set() : new Set(graph.neighbors(String(id)).map(Number))
     }
     sigma.on('enterNode', ({ node }) => {
-      if (view.pair) return
+      if (node.startsWith(FAMILY_PREFIX)) {
+        containerRef.current?.style.setProperty('cursor', 'pointer')
+        return
+      }
+      if (view.pair || view.group || view.family) return
       view.hovered = Number(node)
       if (view.selected === null) setFocusNeighbours(view.hovered)
       containerRef.current?.style.setProperty('cursor', 'pointer')
       sigma.refresh({ schedule: true })
     })
     sigma.on('leaveNode', () => {
-      if (view.pair) return
+      if (view.pair || view.group || view.family) {
+        containerRef.current?.style.removeProperty('cursor')
+        return
+      }
       view.hovered = null
       if (view.selected === null) setFocusNeighbours(null)
       containerRef.current?.style.removeProperty('cursor')
       sigma.refresh({ schedule: true })
     })
     sigma.on('clickNode', ({ node, event }) => {
+      if (node.startsWith(FAMILY_PREFIX)) {
+        setPairWith(null)
+        setSelected(null)
+        setFamily(node.slice(FAMILY_PREFIX.length))
+        return
+      }
       const id = Number(node)
       // Shift-click a second person to see how the selected one is connected to them.
       if (event.original.shiftKey && view.selected !== null && id !== view.selected) {
@@ -245,6 +344,7 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
     sigma.on('clickStage', () => {
       setPairWith(null)
       setSelected(null)
+      setFamily(null)
     })
 
     return () => {
@@ -277,12 +377,38 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
     return { a: pairA, b: pairWith, nodes, pathEdges }
   }, [pairA, pairWith, pairShared, pairPaths])
 
+  const groupInfo = useMemo(
+    () => (group.length >= 2 ? groupLinks(links, group) : { direct: [], common: [] }),
+    [links, group],
+  )
+  const groupView = useMemo<GroupView | null>(() => {
+    if (group.length < 2) return null
+    const colors = new Map(group.map((m, k) => [m, groupColor(k)]))
+    const nodes = new Set(group)
+    const edges = new Set<string>(groupInfo.direct.map((l) => edgeKey(l.a, l.b)))
+    for (const c of groupInfo.common.slice(0, GROUP_COMMON_SHOWN)) {
+      nodes.add(c.id)
+      for (const t of c.to) edges.add(edgeKey(c.id, t.m))
+    }
+    return { colors, nodes, edges }
+  }, [group, groupInfo])
+
+  const surnames = useMemo(() => (data ? buildSurnames(data) : new Map<string, Family>()), [data])
+  const familyObj = family ? (surnames.get(family) ?? null) : null
+  const familyDirect = useMemo(
+    () => (familyObj ? groupLinks(links, familyObj.members).direct : []),
+    [links, familyObj],
+  )
+
   // Push React state into the reducers' view and redraw.
   useEffect(() => {
     const view = viewRef.current
     const graph = graphRef.current
     view.pair = pair
-    view.hovered = pair ? null : view.hovered
+    view.group = groupView
+    view.family = familyObj ? { key: familyObj.key, members: new Set(familyObj.members) } : null
+    view.showFamilies = showFamilies
+    view.hovered = pair || groupView ? null : view.hovered
     view.selected = selected
     view.neighbours = selected === null || !graph ? new Set() : new Set(graph.neighbors(String(selected)).map(Number))
     view.sources = sources
@@ -291,7 +417,7 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
     view.colorMode = colorMode
     // Synchronous, so the camera effect below reads positions sigma has already normalised.
     sigmaRef.current?.refresh()
-  }, [selected, pair, sources, multiOnly, strengthStep, colorMode, data])
+  }, [selected, pair, groupView, familyObj, showFamilies, sources, multiOnly, strengthStep, colorMode, data])
 
   // Frame both people of a connection.
   useEffect(() => {
@@ -306,6 +432,26 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
       { duration: 450 },
     )
   }, [pairA, pairWith])
+
+  // Frame the group's (or the open surname's) members when they change.
+  const framed = familyObj ? familyObj.members : group
+  useEffect(() => {
+    const sigma = sigmaRef.current
+    if (!sigma || framed.length < 2) return
+    const pts = framed.map((m) => sigma.getNodeDisplayData(String(m))).filter((d) => d !== undefined)
+    if (pts.length < 2) return
+    const xs = pts.map((d) => d.x)
+    const ys = pts.map((d) => d.y)
+    const spread = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys))
+    void sigma.getCamera().animate(
+      {
+        x: (Math.max(...xs) + Math.min(...xs)) / 2,
+        y: (Math.max(...ys) + Math.min(...ys)) / 2,
+        ratio: Math.min(1.2, Math.max(0.08, spread * 1.6)),
+      },
+      { duration: 450 },
+    )
+  }, [framed])
 
   // Move the camera to a newly selected person.
   useEffect(() => {
@@ -322,7 +468,8 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
       if (e.key !== 'Escape') return
       // First leave a connection, then the selection.
       if (viewRef.current.pair) setPairWith(null)
-      else setSelected(null)
+      else if (viewRef.current.selected !== null) setSelected(null)
+      else setFamily(null)
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -331,6 +478,13 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
   const searchIndex = useMemo(() => (data ? buildSearchIndex(data) : []), [data])
   const results = useMemo(() => (data ? searchPeople(data, searchIndex, query) : []), [query, data, searchIndex])
   const search = useCallback((q: string) => (data ? searchPeople(data, searchIndex, q, 8) : []), [data, searchIndex])
+  const surnameResults = useMemo(() => searchSurnames(surnames, query), [surnames, query])
+  const addToGroup = useCallback((ids: number[]) => {
+    setGroup((g) => [...g, ...ids.filter((i) => !g.includes(i))].slice(0, 12))
+    setPairWith(null)
+    setSelected(null)
+    setFamily(null)
+  }, [])
 
   // Links per person, from the flat edge list (index of each edge's first number).
   const adjacency = useMemo(() => {
@@ -348,12 +502,18 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
     const e = data.edges
     return adjacency[selected]
       .map((k) => ({ id: e[k] === selected ? e[k + 1] : e[k], strength: e[k + 2], shared: e[k + 3] }))
-      .sort((a, b) => b.strength - a.strength)
+      .sort(byShared)
   }, [data, adjacency, selected])
 
   const select = useCallback((id: number) => {
     setPairWith(null)
     setSelected(id)
+    setQuery('')
+  }, [])
+  const openFamily = useCallback((key: string) => {
+    setPairWith(null)
+    setSelected(null)
+    setFamily(key)
     setQuery('')
   }, [])
 
@@ -386,7 +546,11 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
           <div className={`pointer-events-none absolute bottom-3 left-3 text-[10px] text-stone-500 ${mono}`}>
             {pair
               ? 'connection · Esc to go back to the person'
-              : `${visibleCount.toLocaleString()} people · scroll to zoom · click a person · shift-click a second to connect · Esc to clear`}
+              : familyObj && selected === null
+                ? `surname ${familyObj.name} · ${familyObj.members.length} people · white lines: named together · Esc to close`
+                : groupView && selected === null
+                ? `group of ${group.length} · white lines link members directly · click a person for details`
+                : `${visibleCount.toLocaleString()} people · scroll to zoom · click a person · shift-click a second to connect · Esc to clear`}
           </div>
         )}
       </div>
@@ -429,17 +593,45 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
                 </button>
               )}
             </label>
-            {results.length > 0 && (
-              <ul className="-mt-1 max-h-60 overflow-y-auto rounded border border-stone-800 bg-stone-950/90 custom-scrollbar">
+            {(results.length > 0 || surnameResults.length > 0) && (
+              <ul className="-mt-1 max-h-72 overflow-y-auto rounded border border-stone-800 bg-stone-950/90 custom-scrollbar">
+                {surnameResults.map((f) => (
+                  <li key={`s-${f.key}`} className="flex items-center border-b border-stone-900">
+                    <button
+                      type="button"
+                      onClick={() => openFamily(f.key)}
+                      title={f.members.slice(0, 12).map((i) => data.label[i]).join('\n')}
+                      className="flex min-w-0 flex-1 items-center gap-2 px-2 py-1 text-left text-sm text-amber-200/90 hover:bg-stone-800/60"
+                    >
+                      <Users className="size-3.5 shrink-0" aria-hidden />
+                      <span className="truncate">Surname {f.name}</span>
+                      <span className={`${mono} ml-auto shrink-0 text-[10px] text-stone-500`}>
+                        {f.members.length} people
+                      </span>
+                    </button>
+                  </li>
+                ))}
                 {results.map((i) => (
-                  <li key={i}>
+                  <li key={i} className="flex items-center">
                     <button
                       type="button"
                       onClick={() => select(i)}
-                      className="flex w-full items-baseline justify-between gap-2 px-2 py-1 text-left text-sm hover:bg-stone-800/60"
+                      className="flex min-w-0 flex-1 items-baseline justify-between gap-2 px-2 py-1 text-left text-sm hover:bg-stone-800/60"
                     >
                       <span className="truncate">{data.label[i]}</span>
                       <span className={`${mono} shrink-0 text-[10px] text-stone-500`}>{data.mentions[i]}</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        addToGroup([i])
+                        setQuery('')
+                      }}
+                      title={group.includes(i) ? 'Already in the group' : 'Add to the group, to search several people together'}
+                      disabled={group.includes(i)}
+                      className="px-2 py-1 text-stone-500 hover:text-amber-300 disabled:opacity-30"
+                    >
+                      <Plus className="size-3.5" aria-hidden />
                     </button>
                   </li>
                 ))}
@@ -505,6 +697,17 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
                   {m === 'cluster' ? 'by cluster' : 'by source'}
                 </button>
               ))}
+              <button
+                type="button"
+                aria-pressed={showFamilies}
+                onClick={() => setShowFamilies((v) => !v)}
+                title="Draw a parent node per surname, linked to everyone filed under it"
+                className={`ml-auto rounded border px-2 py-0.5 ${
+                  showFamilies ? 'border-amber-600/60 bg-amber-900/30 text-amber-200' : 'border-stone-800 text-stone-500'
+                }`}
+              >
+                surnames
+              </button>
             </div>
           </div>
         )}
@@ -526,6 +729,34 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
               }}
               onClose={() => setPairWith(null)}
             />
+          ) : data && selected === null && familyObj ? (
+            <FamilyPanel
+              key={familyObj.key}
+              data={data}
+              family={familyObj}
+              direct={familyDirect}
+              onSelect={select}
+              onSearchAll={() => addToGroup(familyObj.members.slice(0, 12))}
+              onConnect={(a, b) => {
+                setSelected(a)
+                setPairWith(b)
+              }}
+              onClose={() => setFamily(null)}
+            />
+          ) : data && selected === null && group.length > 0 ? (
+            <GroupPanel
+              data={data}
+              members={group}
+              direct={groupInfo.direct}
+              common={groupInfo.common}
+              onSelect={select}
+              onRemove={(id) => setGroup((g) => g.filter((m) => m !== id))}
+              onClear={() => setGroup([])}
+              onConnect={(a, b) => {
+                setSelected(a)
+                setPairWith(b)
+              }}
+            />
           ) : data && selected !== null ? (
             <PersonPanel
               key={selected}
@@ -535,6 +766,10 @@ export function PeopleNetwork({ onClose }: { onClose: () => void }) {
               onSelect={select}
               onConnect={setPairWith}
               search={search}
+              inGroup={group.includes(selected)}
+              groupSize={group.length}
+              onAddToGroup={() => addToGroup([selected])}
+              onBackToGroup={() => setSelected(null)}
             />
           ) : (
             data && (
@@ -559,6 +794,10 @@ function PersonPanel({
   onSelect,
   onConnect,
   search,
+  inGroup,
+  groupSize,
+  onAddToGroup,
+  onBackToGroup,
 }: {
   data: NetworkData
   id: number
@@ -566,6 +805,10 @@ function PersonPanel({
   onSelect: (id: number) => void
   onConnect: (id: number) => void
   search: (q: string) => number[]
+  inGroup: boolean
+  groupSize: number
+  onAddToGroup: () => void
+  onBackToGroup: () => void
 }) {
   // Remounted per person (key), so the state below starts empty for each one.
   const [records, setRecords] = useState<PersonRecord[] | null>(null)
@@ -604,6 +847,21 @@ function PersonPanel({
   return (
     <div className="flex flex-col gap-4 px-3 py-3">
       <section>
+        <div className={`${mono} mb-1 flex gap-3 text-[10px]`}>
+          {groupSize > 0 && (
+            <button type="button" onClick={onBackToGroup} className="text-amber-300/80 hover:text-amber-200">
+              ← group ({groupSize})
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={onAddToGroup}
+            disabled={inGroup}
+            className="text-stone-400 hover:text-amber-200 disabled:text-stone-600"
+          >
+            {inGroup ? 'in the group' : '+ add to group'}
+          </button>
+        </div>
         <h2 className={`${serif} text-2xl font-semibold leading-tight text-stone-50`}>{data.label[id]}</h2>
         <p className={`${mono} mt-1 text-[10px] text-stone-400`}>
           {data.mentions[id]} records ·{' '}

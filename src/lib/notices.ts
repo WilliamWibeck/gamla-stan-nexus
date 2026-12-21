@@ -30,6 +30,8 @@ export type Notice = {
   label: string
   /** OCR text, 1700s spelling as printed. */
   text: string
+  /** The same notice in modern Swedish, written by an LLM (ocr_pipeline/stage3_modernize.py). */
+  modern?: string
   people: string[]
   /** KB IIIF image service for the page; append e.g. /full/800,/0/default.jpg */
   scan: string | null
@@ -146,7 +148,7 @@ export function noticeToPocNode(n: Notice): PocNode {
     metadata: {
       date: n.date,
       address: n.place ?? undefined,
-      description: '',
+      description: n.modern ?? '',
       metadata: {
         source_paper: n.paper,
         page: n.page,
