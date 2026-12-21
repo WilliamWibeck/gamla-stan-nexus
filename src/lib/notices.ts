@@ -21,6 +21,10 @@ export type Notice = {
   where: 'gamla_stan' | 'elsewhere' | 'unknown'
   /** Street or place the notice was matched to (street level, not the house). */
   place: string | null
+  /** Register id of the place, and why the notice is there: it happened there, the place is just
+   *  named, or it is only where to reply or claim (the paper's shop, a shop taking lost items). */
+  placeId?: string | null
+  placeRole?: 'event' | 'mentioned' | 'reply' | null
   lat: number | null
   lng: number | null
   label: string
@@ -164,12 +168,14 @@ export type NoticeFilter = {
   /** Only notices placed on this street or place (list only). */
   place: string | null
   withStreet: boolean
+  /** Leave notices off the map whose only place is a reply address. */
+  hideReplies: boolean
 }
 
-export const EMPTY_NOTICE_FILTER: NoticeFilter = { query: '', area: 'all', place: null, withStreet: false }
+export const EMPTY_NOTICE_FILTER: NoticeFilter = { query: '', area: 'all', place: null, withStreet: false, hideReplies: false }
 
 export function noticeFilterActive(f: NoticeFilter): boolean {
-  return f.query.trim() !== '' || f.area !== 'all' || f.place !== null || f.withStreet
+  return f.query.trim() !== '' || f.area !== 'all' || f.place !== null || f.withStreet || f.hideReplies
 }
 
 /**
@@ -205,7 +211,11 @@ export function applyNoticeFilter(
   { ignorePlace = false } = {},
 ): Notice[] {
   const match = makeNoticeMatcher(f.query)
-  return notices.filter(
+  // Hidden reply addresses: keep the notice in the list, but unplaced.
+  const shown = f.hideReplies
+    ? notices.map((n) => (n.placeRole === 'reply' ? { ...n, place: null, lat: null, lng: null } : n))
+    : notices
+  return shown.filter(
     (n) =>
       (f.area === 'all' || n.where === f.area) &&
       (!f.withStreet || n.place !== null) &&

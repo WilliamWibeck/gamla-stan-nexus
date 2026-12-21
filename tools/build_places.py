@@ -8,7 +8,7 @@ if the text names none, the structuring model's address and locations are tried,
 "mentioned".
 
 Writes data_sources/places/record_places.json:
-    {record id: [{"place", "role", "house_no", "cue", "quote", "from"}, …]}
+    {record id: [{"place", "role", "house_no", "cue", "landmark", "quote", "from"}, …]}
 and data_sources/places/unmatched.tsv: the most common addresses no place was found for, to grow
 the register from.
 
@@ -41,13 +41,14 @@ def link(reg: Register, rec: dict) -> list[dict]:
     text = md.get("original_spelling") or ""
     out = []
     for m in reg.find(text):
-        out.append({"place": m.place, "role": m.role, "house_no": m.house_no, "cue": m.cue,
+        out.append({"place": m.place, "role": m.role, "house_no": m.house_no, "cue": m.cue, "landmark": m.landmark,
                     "quote": text[max(0, m.start - 40):m.end + 20].replace("\n", " "), "from": "text"})
     if not out:
         for field, value in [("address", rec.get("address")), *(("locations", loc) for loc in md.get("locations") or [])]:
             for m in reg.find(value or ""):
                 if all(o["place"] != m.place for o in out):
-                    out.append({"place": m.place, "role": "mentioned", "house_no": m.house_no, "cue": None,
+                    out.append({"place": m.place, "role": reg.places[m.place].get("default_role") or "mentioned",
+                                "house_no": m.house_no, "cue": None, "landmark": m.landmark,
                                 "quote": value, "from": field})
     return out
 

@@ -79,6 +79,14 @@ export function NoticeFilters({ filter, onChange, places, matching }: Props) {
         >
           Has street
         </button>
+        <button
+          type="button"
+          title="Leave notices off the map when their only place is where to reply or claim (e.g. the paper's shop)"
+          onClick={() => onChange({ ...filter, hideReplies: !filter.hideReplies })}
+          className={chip(filter.hideReplies)}
+        >
+          No reply addresses
+        </button>
       </div>
 
       <div className="flex items-center gap-1.5">

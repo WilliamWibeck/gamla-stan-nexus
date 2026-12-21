@@ -35,7 +35,9 @@ from fetch_kb_newspapers import page_identifier, search_issues  # noqa: E402
 CACHE = ROOT / "data_sources" / "notices_cache"
 REGISTER = ROOT / "tools" / "places_register.json"
 RECORD_PLACES = ROOT / "data_sources" / "places" / "record_places.json"  # tools/build_places.py
-ROLE_RANK = {"event": 0, "mentioned": 1}  # "reply" (where to report or claim) never places a notice
+# "reply" (where to report or claim) places a notice only when it names nothing else; the app
+# can hide those (placeRole "reply").
+ROLE_RANK = {"event": 0, "mentioned": 1, "reply": 2}
 OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
 LINE_TYPES = {"street", "square", "bridge"}  # place types drawn with their OpenStreetMap shape
 OUT = ROOT / "public" / "notices"
@@ -93,16 +95,17 @@ def load_places() -> tuple[dict[str, dict], dict[str, list[dict]]]:
 
 
 def place_for(mentions: list[dict], register: dict[str, dict]) -> tuple[dict, str] | None:
-    """Where to put a notice on the map: the first place where something happened, else the first
-    place it names. Reply addresses (the paper's shop, the police chamber when something is to be
-    reported there) and places without coordinates are skipped; an area (Ladugårdslandet,
-    Riddarholmen) is used only when the notice names no street or building."""
+    """Where to put a notice on the map, in order of preference: the first place where something
+    happened, else the first place it names, else the first reply address (where to report or
+    claim). Within each, a landmark ("midt emot Bredgränd") ranks below the place it points from,
+    and an area (Ladugårdslandet, Riddarholmen) below streets and buildings. Places without
+    coordinates are skipped."""
     best = None
     for i, m in enumerate(mentions):
         p = register.get(m["place"])
         if m["role"] not in ROLE_RANK or not p or p.get("lat") is None:
             continue
-        key = (p.get("type") == "district", ROLE_RANK[m["role"]], i)
+        key = (ROLE_RANK[m["role"]], bool(m.get("landmark")), p.get("type") == "district", i)
         if best is None or key < best[0]:
             best = (key, p, m["role"])
     return (best[1], best[2]) if best else None
@@ -237,7 +240,7 @@ def main() -> int:
             "where": area_from_register(reg_place, md.get("where") or "unknown"),
             "place": place,
             "placeId": reg_place["id"] if reg_place else None,
-            "placeRole": role,              # event (happened there) or mentioned
+            "placeRole": role,              # event (happened there), mentioned, or reply (only a reply address)
             "lat": lat,
             "lng": lng,
             "label": r.get("label") or "",

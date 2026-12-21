@@ -12,7 +12,7 @@ letters, accents …) with spaces and hyphens ignored, so "Stora Ny-gatan", "Sto
 short inflection ending ("Stortorgets", "Norrbron"). Longer names win where names overlap
 ("Lilla Nygatan" over "Nygatan").
 
-Each mention gets a role from the words before it in its clause:
+Each mention gets a role from the nearest cue word on either side of it, in the same sentence:
   event      where something happened: stolen, lost, found, broken into, a fire ("bortstulen
              uti Köpmangatan", "tappat på Norrbro")
   reply      where to report, claim or ask: "närmare underrättelse uti Boden …", "anmäles hos
@@ -36,7 +36,10 @@ REGISTER = Path(__file__).resolve().parent / "places_register.json"
 EVENT_CUES = ["stulen", "stulit", "stulna", "bortstul", "borttag", "tapad", "tapat", "tapade", "bortapa",
               "forlor", "bortkom", "funen", "funit", "funet", "upfun", "uphit", "hitad", "hitat",
               "inbrot", "inbrut", "upbrut", "upbrit", "brand$", "bran$", "eldsvad", "afbran", "forkom", "bortsnap", "mord", "slagsmal",
-              "ofverfal", "ranad", "ranat"]
+              "ofverfal", "ranad", "ranat",
+              # past tense and common OCR misreadings: bortstals, bortsials, bortsulit, bortrappad
+              "bortstal", "bortsial", "bortsul", "bortskul", "bortilal", "bortslal", "bortrap", "stals$", "stal$",
+              "forlorde", "forlarad", "tapades", "upbitat", "uphitig"]
 # Word stems that show the place is where to report, claim, ask or reply.
 REPLY_CUES = ["underatel", "upgif", "uplisn", "besked", "anmal", "angif", "aterstal", "aterlem", "inlem",
               "lemnas", "lemnes", "aflem", "afhemt", "inlam", "aflam", "lamne", "lamna", "igenlos", "tilkan", "adres", "tilsand", "insand", "erhal", "vedergal",
@@ -48,8 +51,20 @@ def _cue(word: str, cues: list[str]) -> bool:
     return any(word == c[:-1] if c.endswith("$") else word.startswith(c) for c in cues)
 
 
-# Clause boundaries: the role cue must be in the same clause as the place.
-CLAUSE = re.compile(r"[.;:!?]|\b(?:och|samt|men)\b", re.I)
+# Sentence ends: the role cue must be in the same sentence as the place. A period after an
+# abbreviation or a number ("kl.", "d.", "Hr.", "N:o 5.") and a colon inside a word ("N:o",
+# "R:dal") are not sentence ends.
+SENTENCE_END = re.compile(r"[.;:!?]")
+ABBREVIATIONS = {"kl", "d", "hr", "st", "fr", "m", "fl", "n", "no", "sal", "dito", "ibm", "nb", "ca",
+                 "eftermidd", "förmidd", "efterm", "form", "s", "t", "p", "e", "o", "r", "dal", "rdr", "sk", "skil"}
+PREPOSITIONS = {spelling_key(w) for w in "wid vid på uti i til till ifrån från åt utur".split()}
+CUE_WINDOW = 25  # words on each side of a place that may decide its role
+# Words just before a place that make it a landmark: "midt emot Bredgränd", "i hörnet af
+# Bredgränd", "snedt emot Sockerbruket". The thing itself is elsewhere (on the street named next
+# to it), so a landmark ranks below the other places in the notice.
+LANDMARK_WORDS = {spelling_key(w) for w in """
+    emot emoth midtemot midtemoth mitemot midt mitt midtför midtöfwer snedt bredewid bredvid
+    bredwid nära näst nästom hörnet hörne hörn bakom jämte jemte invid ofvanför öfwer""".split()}
 HOUSE_NO = re.compile(r"\b(?:N:?o|N\.?o|Nummer|N:r|Nr)\.?\s*(\d{1,4})\b", re.I)
 MAX_ENDING = 3  # letters an inflected name may add ("ens", "ets")
 
@@ -62,6 +77,7 @@ class Mention:
     house_no: int | None
     role: str           # event | reply | mentioned
     cue: str | None     # the word that decided the role
+    landmark: bool = False  # named only to say where something else is ("midt emot X")
 
 
 def _fold_with_map(text: str) -> tuple[str, list[int]]:
@@ -134,44 +150,85 @@ class Register:
                             taken[k] = True
                         hits.append((i, j, pid))
                 i = folded.find(key, i + 1)
-        out = []
+        spans = []
         for i, j, pid in sorted(hits):
             start, end = pos[i], pos[j - 1] + 1
             # Stretch to the end of the original word.
             while end < len(text) and (text[end].isalpha()):
                 end += 1
-            out.append(self._mention(text, pid, start, end))
-        return out
+            spans.append((start, end, pid))
+        words = _words(text, spans)
+        return [self._mention(text, words, pid, start, end) for start, end, pid in spans]
 
-    def _mention(self, text: str, pid: str, start: int, end: int) -> Mention:
-        # The clause before the place: back to the last clause boundary.
-        before = text[max(0, start - 160):start]
-        cut = [m.end() for m in CLAUSE.finditer(before)]
-        clause = before[cut[-1]:] if cut else before
+    def _mention(self, text: str, words: list[tuple[int, int, str]], pid: str, start: int, end: int) -> Mention:
+        """Role from the nearest cue word on either side of the place, within its sentence.
+        words: (start, end, folded word) of every word in the text that is not part of a place
+        name (so "brända" in Brända Tomten is not read as a fire), with sentence ends as "."."""
+        before = [w for w in words if w[1] <= start]
+        after = [w for w in words if w[0] >= end]
+        before = _until_sentence_end(reversed(before))
+        after = _until_sentence_end(after)
         role, cue = "mentioned", None
-        words = [spelling_key(w) for w in re.findall(r"[^\W\d_]+", clause)]
-        # The cue nearest the place decides.
-        for w in reversed(words):
-            if _cue(w, REPLY_CUES):
-                role, cue = "reply", w
-                break
-            if _cue(w, EVENT_CUES):
-                role, cue = "event", w
-                break
-        if role == "mentioned":
-            # Reply words right after the place in the same clause ("… wid Lilla Nygatan emot
-            # wedergällning", "… Huset N:o 12, der närmare underrättelse gifwes").
-            after = text[end:end + 80]
-            cut = CLAUSE.search(after)
-            for w in re.findall(r"[^\W\d_]+", after[:cut.start()] if cut else after):
-                w = spelling_key(w)
-                if _cue(w, REPLY_CUES):
-                    role, cue = "reply", w
+        # Nearest cue wins; at the same distance a word before the place wins.
+        for d in range(CUE_WINDOW):
+            for side in (before, after):
+                if d < len(side):
+                    w = side[d]
+                    if _cue(w, REPLY_CUES):
+                        role, cue = "reply", w
+                    elif _cue(w, EVENT_CUES):
+                        role, cue = "event", w
+                if cue:
                     break
+            if cue:
+                break
+        # Places that are reply addresses by nature (the paper's shop, the police chamber) keep
+        # that role even next to an event word ("bortstulen … anmäles hos Police-Kammaren").
         default = self.places[pid].get("default_role")
-        if role == "mentioned" and default:
+        if default:
             role = default
+        landmark = False
+        for w in before[:3]:
+            if w in PREPOSITIONS:  # "midt emot Bredgränd wid Österlånggatan": the street is not one
+                break
+            if w in LANDMARK_WORDS or w.endswith(("emot", "emoth")):  # also misreads: "midremot"
+                landmark = True
+                break
         # A house number just before or after the name ("Huset N:o 134 wid Lilla Nygatan").
         near = text[max(0, start - 40):start] + " " + text[end:end + 25]
         m = HOUSE_NO.search(near)
-        return Mention(pid, start, end, int(m.group(1)) if m else None, role, cue)
+        return Mention(pid, start, end, int(m.group(1)) if m else None, role, cue, landmark)
+
+
+def _words(text: str, spans: list[tuple[int, int, str]]) -> list[tuple[int, int, str]]:
+    """Folded words outside place names, with "." marking a sentence end."""
+    out = []
+    tokens = re.finditer(r"[^\W\d_]+|\d+|[.;:!?]", text)
+    prev = None
+    for t in tokens:
+        tok = t.group()
+        if any(a <= t.start() < b for a, b, _ in spans):
+            prev = None
+            continue
+        if SENTENCE_END.fullmatch(tok):
+            nxt = text[t.end():t.end() + 1]
+            inside_word = tok == ":" and nxt.isalpha()  # N:o, R:dal
+            abbrev = prev is not None and (prev.isdigit() or spelling_key(prev) in ABBREVIATIONS
+                                           or (len(prev) <= 2 and prev[:1].isupper()))
+            if not inside_word and not abbrev:
+                out.append((t.start(), t.end(), "."))
+            prev = None
+            continue
+        prev = tok
+        if not tok.isdigit():
+            out.append((t.start(), t.end(), spelling_key(tok)))
+    return out
+
+
+def _until_sentence_end(words) -> list[str]:
+    out = []
+    for w in words:
+        if w[2] == ".":
+            break
+        out.append(w[2])
+    return out
