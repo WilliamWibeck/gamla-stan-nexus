@@ -44,6 +44,40 @@ BBOX = (59.300, 17.990, 59.350, 18.120)  # south, west, north, east
 IMPRINT = re.compile(r"(utgif\w*\s+n[äa]sta\s+blad|n[äa]sta\s+blad\w*\s+utgif|tryckeri\w*,?\s+(i\s+)?huset\s+n:?o)", re.I)
 
 
+# Area of each place named in the notices, checked by hand: the islands of the old town
+# (Stadsholmen, Riddarholmen, Helgeandsholmen) are "gamla_stan", everything else "elsewhere".
+# Norrbro counts as elsewhere: it is the bridge out to Norrmalm. Slussen and Söder Sluss sit on
+# the old town's south edge and count as Gamla Stan. A place not listed keeps the OCR model's guess.
+OLD_TOWN = {
+    "Baggensgatan", "Bollhuset", "Bollhusgränden", "Bredgränd", "Brunnsgränd", "Brända Tomten",
+    "Drakens Gränd", "Ferkens Gränd", "Gaffelgränd", "Gaffelgränden", "Gåsgränd", "Järntorget",
+    "Kindstugatan", "Kongl. Slottet", "Kornhamnstorg", "Kråkgränd", "Kråkgränden", "Kåkbrinken",
+    "Köpmangatan", "Lilla Gråmunkegränd", "Lilla Nygatan", "Munkbro-Torget", "Munkbrogatan",
+    "Munkbron", "Myntgatan", "Mynttorget", "Nygränd", "Nygränden", "Pelikans Gränd", "Pelikansgränd",
+    "Prästgatan", "Riddarholmen", "Riddarhus-Torget", "Riddarhuset", "Riddarhustorget", "Skeppsbron",
+    "Skomakargatan", "Slottet", "Slottsbacken", "Slussen", "Stockholms Slott", "Stora Gråmunkegränd",
+    "Stora Nygatan", "Storkyrkan", "Storkyrkobrinken", "Stortorget", "Svartmangatan",
+    "Svenska Prästgatan", "Söder Sluss", "Trångsund", "Tyska Brinken", "Tyska Kyrkan",
+    "Västerlånggatan", "Österlånggatan",
+}
+ELSEWHERE = {
+    "Adolf Fredriks Kyrka", "Arsenalsgatan", "Barnhuset", "Besvärsgatan", "Danviken", "Djurgården",
+    "Drottninggatan", "Fredsgatan", "Götgatan", "Hedvig Eleonora Kyrka", "Hornsgatan", "Hötorget",
+    "Kungsholmen", "Kungsholms Kyrka", "Kungsholmstorg", "Ladugårdslandet", "Malmskillnadsgatan",
+    "Malmtorgsgatan", "Maria Kyrka", "Mosebacke", "Norrbro", "Norrmalmstorg", "Observatorium",
+    "Operahuset", "Operan", "Packartorget", "Regeringsgatan", "Rosenbad", "Röda Bodarne",
+    "Skeppsholmen", "Stadsgården", "Stora Barnhuset",
+}
+
+
+def area_for(place: str | None, model_guess: str) -> str:
+    if place in OLD_TOWN:
+        return "gamla_stan"
+    if place in ELSEWHERE:
+        return "elsewhere"
+    return model_guess
+
+
 def is_imprint(text: str) -> bool:
     return len(text) < 300 and bool(IMPRINT.search(text))
 
@@ -152,7 +186,7 @@ def main() -> int:
             "paper": md.get("source_paper"),
             "page": ref[1] if ref else md.get("page"),
             "category": md.get("category") or "daily",
-            "where": md.get("where") or "unknown",
+            "where": area_for(place, md.get("where") or "unknown"),
             "place": place,
             "lat": lat,
             "lng": lng,
@@ -167,6 +201,9 @@ def main() -> int:
             "spansSeparator": md.get("spans_separator") or 0,
         })
 
+    unlisted = sorted(set(place_points) - OLD_TOWN - ELSEWHERE)
+    if unlisted:
+        print("Places with no area in OLD_TOWN/ELSEWHERE (the model's guess is used):", ", ".join(unlisted))
     shapes = street_shapes(set(place_points), not args.no_net)
     features = []
     for place, (lng, lat) in sorted(place_points.items()):

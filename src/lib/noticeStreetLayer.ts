@@ -73,15 +73,16 @@ function popupHtml(t: PlaceTally, monthLabel: string): string {
   const samples = t.samples
     .map(
       (s) =>
-        `<li class="leading-snug"><span class="text-stone-500">${s.date.slice(5)}</span> <span style="color:${categoryById(s.category).color}">●</span> ${escapeHtml(s.label)}</li>`,
+        `<li><button type="button" data-notice-id="${escapeHtml(s.id)}" class="w-full cursor-pointer rounded px-1 py-0.5 text-left leading-snug hover:bg-stone-800/80 hover:text-amber-100"><span class="text-stone-500">${s.date.slice(5)}</span> <span style="color:${categoryById(s.category).color}">●</span> ${escapeHtml(s.label)}</button></li>`,
     )
     .join('')
-  return `<div class="nexus-notice-popup px-3 py-2 font-[family-name:var(--font-nexus-mono)] text-[10px] text-stone-200">
+  return `<div class="nexus-notice-popup px-3 py-2 pr-9 font-[family-name:var(--font-nexus-mono)] text-[10px] text-stone-200" style="background:#0c0a09;border:1px solid #292524;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.6)">
     <div class="font-[family-name:var(--font-nexus-serif)] text-[13px] text-amber-100">${escapeHtml(t.place)}</div>
     <div class="mb-1.5 text-[9px] uppercase tracking-[0.18em] text-stone-500">${t.total} notice${t.total === 1 ? '' : 's'} · ${escapeHtml(monthLabel)}</div>
     <ul class="mb-1.5 flex flex-col gap-0.5">${rows}</ul>
-    <ul class="flex flex-col gap-1 border-t border-stone-800 pt-1.5">${samples}</ul>
-    <div class="mt-1.5 text-[8px] text-stone-500">Placed by street name only, not by house.</div>
+    <ul class="custom-scrollbar flex max-h-56 flex-col gap-0.5 overflow-y-auto border-t border-stone-800 pt-1.5">${samples}</ul>
+    <button type="button" data-show-place="${escapeHtml(t.place)}" class="mt-2 w-full cursor-pointer rounded border border-amber-700/60 bg-amber-950/40 px-2 py-1 text-[10px] text-amber-100 hover:bg-amber-900/50">Show all ${t.total} in the notice list →</button>
+    <div class="mt-1.5 text-[8px] text-stone-500">Click a notice to read it in full. Placed by street name only, not by house.</div>
   </div>`
 }
 
@@ -96,6 +97,8 @@ export function installNoticeStreetLayer(
   map: mapboxgl.Map,
   initial: GeoJSON.FeatureCollection,
   getMonthLabel: () => string,
+  onOpenNotice?: (noticeId: string) => void,
+  onShowPlace?: (place: string) => void,
 ): NoticeLayerController {
   map.addSource(NOTICE_SOURCE, { type: 'geojson', data: initial })
 
@@ -151,6 +154,12 @@ export function installNoticeStreetLayer(
       .setLngLat(e.lngLat)
       .setHTML(popupHtml(JSON.parse(raw) as PlaceTally, getMonthLabel()))
       .addTo(map)
+    popup.getElement()?.addEventListener('click', (ev) => {
+      const btn = (ev.target as HTMLElement).closest<HTMLElement>('[data-notice-id]')
+      if (btn?.dataset.noticeId) onOpenNotice?.(btn.dataset.noticeId)
+      const all = (ev.target as HTMLElement).closest<HTMLElement>('[data-show-place]')
+      if (all?.dataset.showPlace) onShowPlace?.(all.dataset.showPlace)
+    })
   }
   const enter = () => (map.getCanvas().style.cursor = 'pointer')
   const leave = () => (map.getCanvas().style.cursor = '')

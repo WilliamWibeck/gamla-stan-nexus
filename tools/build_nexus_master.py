@@ -552,10 +552,17 @@ def read_extra_json_files(paths: List[Path]) -> List[Dict[str, Any]]:
     return records
 
 
+# Records from the earlier newspaper extractions (Gemini over single pages, and the first local
+# OCR run). Many have wrong years and a default location; the OCR pipeline's notices
+# (public/notices/, built by tools/build_notices.py) replace them on the map.
+OLD_EXTRACTION_FILES = {"extracted_newspapers.json", "all_records.json"}
+
+
 def build_payload(
     local_data_dir: Path,
     extra_json: Optional[List[Path]] = None,
     include_ksamsok: bool = False,
+    include_old_extraction: bool = False,
 ) -> Dict[str, Any]:
     session = requests.Session() if requests else None
     if session:
@@ -581,6 +588,11 @@ def build_payload(
     # 2) Local CSV/JSON ingestion (data_sources/ plus extra record files)
     records = read_local_files(local_data_dir)
     records.extend(read_extra_json_files(extra_json or []))
+    if not include_old_extraction:
+        before = len(records)
+        records = [r for r in records if r.get("_source_file") not in OLD_EXTRACTION_FILES]
+        if before != len(records):
+            print(f"Skipped {before - len(records)} records from the old extraction (--include-old-extraction to keep).")
     local_nodes, local_links, local_person_names = parse_local_records(records)
     all_nodes.extend(local_nodes)
     all_links.extend(local_links)
@@ -624,9 +636,7 @@ def build_payload(
     }
 
     if not payload["nodes"]:
-        raise RuntimeError(
-            "No nodes produced. Add data under data_sources/ or check K-Samsok/Wikidata connectivity."
-        )
+        print("Note: no nodes produced; the app then shows only the newspaper notices (public/notices/).")
 
     ensure_valid_output(payload)
     return payload
@@ -660,6 +670,11 @@ def parse_args() -> argparse.Namespace:
         help=f"Extra JSON record files to ingest (default: {default_newscript})",
     )
     parser.add_argument(
+        "--include-old-extraction",
+        action="store_true",
+        help="Also ingest the old newspaper extractions (extracted_newspapers.json, Newscript all_records.json)",
+    )
+    parser.add_argument(
         "--include-ksamsok",
         action="store_true",
         help="Include K-Samsok heritage objects in the graph (off by default)",
@@ -676,6 +691,7 @@ def main() -> int:
         local_data_dir=local_data_dir,
         extra_json=[Path(p) for p in args.extra_json],
         include_ksamsok=args.include_ksamsok,
+        include_old_extraction=args.include_old_extraction,
     )
 
     output_path.parent.mkdir(parents=True, exist_ok=True)

@@ -92,7 +92,7 @@ export type PlaceTally = {
   samples: Pick<Notice, 'id' | 'date' | 'label' | 'category'>[]
 }
 
-export function tallyByPlace(notices: Notice[], samplesPerPlace = 6): Map<string, PlaceTally> {
+export function tallyByPlace(notices: Notice[], samplesPerPlace = 25): Map<string, PlaceTally> {
   const out = new Map<string, PlaceTally>()
   for (const n of notices) {
     if (!n.place) continue
@@ -155,4 +155,61 @@ export function noticeToPocNode(n: Notice): PocNode {
       },
     },
   }
+}
+
+/** Filters from the notices panel. Search, area and "has a street" also shape the map layer. */
+export type NoticeFilter = {
+  query: string
+  area: 'all' | Notice['where']
+  /** Only notices placed on this street or place (list only). */
+  place: string | null
+  withStreet: boolean
+}
+
+export const EMPTY_NOTICE_FILTER: NoticeFilter = { query: '', area: 'all', place: null, withStreet: false }
+
+export function noticeFilterActive(f: NoticeFilter): boolean {
+  return f.query.trim() !== '' || f.area !== 'all' || f.place !== null || f.withStreet
+}
+
+/**
+ * Lower-case and even out 1700s spelling so a modern search finds old forms:
+ * w→v ("wid" = "vid"), long s, ß, and the OCR's "sz".
+ */
+export function normalizeForSearch(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/ſ/g, 's')
+    .replace(/ß/g, 'ss')
+    .replace(/w/g, 'v')
+    .replace(/[-=]\s*\n\s*/g, '')
+    .replace(/\s+/g, ' ')
+}
+
+/** Every term must appear (in label or text). */
+export function makeNoticeMatcher(query: string): ((haystack: string) => boolean) | null {
+  const terms = normalizeForSearch(query).split(' ').filter(Boolean)
+  if (terms.length === 0) return null
+  return (haystack) => terms.every((t) => haystack.includes(t))
+}
+
+/** Normalised search text per notice, built once per year. */
+export function buildSearchIndex(notices: Notice[]): Map<string, string> {
+  return new Map(notices.map((n) => [n.id, normalizeForSearch(`${n.label} ${n.text} ${n.place ?? ''}`)]))
+}
+
+export function applyNoticeFilter(
+  notices: Notice[],
+  f: NoticeFilter,
+  index: Map<string, string>,
+  { ignorePlace = false } = {},
+): Notice[] {
+  const match = makeNoticeMatcher(f.query)
+  return notices.filter(
+    (n) =>
+      (f.area === 'all' || n.where === f.area) &&
+      (!f.withStreet || n.place !== null) &&
+      (ignorePlace || f.place === null || n.place === f.place) &&
+      (!match || match(index.get(n.id) ?? '')),
+  )
 }

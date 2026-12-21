@@ -60,6 +60,10 @@ export type NexusMapProps = {
   onMarkerHover?: (nodeId: string | null) => void
   /** Newspaper notices tallied per street (see lib/noticeStreetLayer); null hides the layer. */
   noticeLayer?: NoticeLayerProps | null
+  /** A notice was clicked in a street popup (id as in public/notices). */
+  onOpenNotice?: (noticeId: string) => void
+  /** "Show all on this street" was clicked in a street popup. */
+  onShowNoticePlace?: (place: string) => void
 }
 
 export type NoticeLayerProps = {
@@ -91,6 +95,8 @@ export function NexusMap({
   focusRequest,
   onMarkerHover,
   noticeLayer = null,
+  onOpenNotice,
+  onShowNoticePlace,
 }: NexusMapProps) {
   const containerRef = useRef<HTMLDivElement>(null)
   const mapRef = useRef<mapboxgl.Map | null>(null)
@@ -106,6 +112,12 @@ export function NexusMap({
   const noticeControllerRef = useRef<NoticeLayerController | null>(null)
   const [noticesVisible, setNoticesVisible] = useState(true)
   const noticesVisibleRef = useRef(noticesVisible)
+  const onOpenNoticeRef = useRef(onOpenNotice)
+  const onShowNoticePlaceRef = useRef(onShowNoticePlace)
+  useLayoutEffect(() => {
+    onOpenNoticeRef.current = onOpenNotice
+    onShowNoticePlaceRef.current = onShowNoticePlace
+  }, [onOpenNotice, onShowNoticePlace])
 
   // The map is rebuilt on graph changes; between rebuilds the street layer is updated in place.
   useLayoutEffect(() => {
@@ -300,6 +312,8 @@ export function NexusMap({
             map,
             noticeLayerRef.current?.data ?? { type: 'FeatureCollection', features: [] },
             () => noticeLayerRef.current?.periodLabel ?? '',
+            (id) => onOpenNoticeRef.current?.(id),
+            (place) => onShowNoticePlaceRef.current?.(place),
           )
           notices.setVisible(noticesVisibleRef.current)
           noticeControllerRef.current = notices
@@ -454,7 +468,7 @@ export function NexusMap({
       )}
 
       {noticeLayer && noticeLayer.total > 0 && (
-        <div className="absolute bottom-3 left-3 z-10 max-w-[240px] rounded border border-stone-800/60 bg-[#070608]/85 px-2.5 py-2 backdrop-blur-sm">
+        <div className="absolute left-3 top-3 z-10 max-w-[240px] rounded border border-stone-800/60 bg-[#070608]/85 px-2.5 py-2 backdrop-blur-sm">
           <label className="flex cursor-pointer items-center gap-2 font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider text-stone-300">
             <input
               type="checkbox"

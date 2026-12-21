@@ -15,10 +15,18 @@ import {
   noticeMonthCounts,
   noticeToPocNode,
   tallyByPlace,
+  applyNoticeFilter,
+  buildSearchIndex,
+  EMPTY_NOTICE_FILTER,
+  makeNoticeMatcher,
+  noticeFilterActive,
+  normalizeForSearch,
   type Notice,
+  type NoticeFilter,
   type NoticeIndex,
 } from './lib/notices'
 import { loadNoticePlaces, noticePlacesData } from './lib/noticeStreetLayer'
+import { NoticeFilters } from './components/NoticeFilters'
 import type { NoticeLayerProps } from './components/NexusMap'
 import {
   EMPTY_DATASET,
@@ -153,7 +161,33 @@ function App() {
   const [noticeIndex, setNoticeIndex] = useState<NoticeIndex>({ years: [] })
   const [noticePlaces, setNoticePlaces] = useState<Awaited<ReturnType<typeof loadNoticePlaces>>>(null)
   const [yearNotices, setYearNotices] = useState<{ year: number; notices: Notice[] } | null>(null)
+  const yearNoticesRef = useRef(yearNotices)
+  useEffect(() => {
+    yearNoticesRef.current = yearNotices
+  }, [yearNotices])
   const landedOnNoticesRef = useRef(false)
+  const [noticeOpen, setNoticeOpen] = useState<{ id: string; token: number } | null>(null)
+  /** Search and filters from the notices panel (the street can also be set from a map popup). */
+  const [noticeFilter, setNoticeFilter] = useState<NoticeFilter>(EMPTY_NOTICE_FILTER)
+  const showNoticePlace = useCallback((place: string) => {
+    setNoticeFilter((f) => ({ ...f, place }))
+    setNoticesOpen(true)
+  }, [])
+  const openNotice = useCallback((noticeId: string) => {
+    const id = `notice:${noticeId}`
+    // A notice from another street than the current street filter would not be in the list.
+    // Make sure the notice is not hidden by the panel's filters.
+    setNoticeFilter((f) => {
+      if (!noticeFilterActive(f)) return f
+      const all = yearNoticesRef.current?.notices ?? []
+      const target = all.find((n) => n.id === noticeId)
+      if (!target) return f
+      return applyNoticeFilter([target], f, buildSearchIndex([target])).length ? f : EMPTY_NOTICE_FILTER
+    })
+    setNoticesOpen(true)
+    setHighlightId(id)
+    setNoticeOpen((prev) => ({ id, token: (prev?.token ?? 0) + 1 }))
+  }, [])
 
   useEffect(() => {
     void loadNoticeIndex().then(setNoticeIndex)
@@ -194,7 +228,7 @@ function App() {
           throw new Error('nexus_master.json has an invalid shape')
         }
         const dataset = toPocDatasetFromMaster(data)
-        if (dataset.nodes.length === 0) throw new Error('nexus_master.json contains no nodes')
+        // An empty graph is fine: the newspaper notices (public/notices/) load separately.
         lastRawRef.current = raw
         setPoc(dataset)
         if (initial) {
@@ -225,10 +259,28 @@ function App() {
   )
   const mapGraph = useMemo(() => toMapNexusGraph(filtered), [filtered])
 
-  const noticesNow = useMemo(
+  const searchIndex = useMemo(() => (yearNotices ? buildSearchIndex(yearNotices.notices) : new Map<string, string>()), [yearNotices])
+  // Month and categories from the sidebar/timeline; then the panel's filters.
+  const noticesInPeriod = useMemo(
     () =>
       yearNotices && yearNotices.year === year ? filterNotices(yearNotices.notices, month, activeCategories) : [],
     [yearNotices, year, month, activeCategories],
+  )
+  // The map shows every street the filters leave, so the street choice itself does not narrow it.
+  const noticesNow = useMemo(
+    () => applyNoticeFilter(noticesInPeriod, noticeFilter, searchIndex, { ignorePlace: true }),
+    [noticesInPeriod, noticeFilter, searchIndex],
+  )
+  const noticesListed = useMemo(
+    () => (noticeFilter.place ? noticesNow.filter((n) => n.place === noticeFilter.place) : noticesNow),
+    [noticesNow, noticeFilter.place],
+  )
+  const noticePlaceOptions = useMemo(
+    () =>
+      [...tallyByPlace(noticesNow, 0).values()]
+        .map((t) => ({ place: t.place, count: t.total }))
+        .sort((a, b) => b.count - a.count || a.place.localeCompare(b.place, 'sv')),
+    [noticesNow],
   )
   const noticeLayer = useMemo<NoticeLayerProps | null>(() => {
     if (noticesNow.length === 0) return null
@@ -237,16 +289,49 @@ function App() {
     for (const t of tallies.values()) placed += t.total
     return {
       data: noticePlacesData(noticePlaces, tallies),
-      periodLabel: month == null ? String(year) : `${monthLabel(month)} ${year}`,
+      periodLabel:
+        (month == null ? String(year) : `${monthLabel(month)} ${year}`) +
+        (noticeFilter.query.trim() || noticeFilter.area !== 'all' || noticeFilter.withStreet ? ' · filtered' : ''),
       total: noticesNow.length,
       placed,
     }
-  }, [noticesNow, noticePlaces, month, year])
+  }, [noticesNow, noticePlaces, month, year, noticeFilter])
   // The ledger pages through long lists itself, so the whole year's notices can go in.
-  const ledgerNodes = useMemo(
-    () => (noticesNow.length === 0 ? filtered.nodes : [...filtered.nodes, ...noticesNow.map(noticeToPocNode)]),
-    [filtered.nodes, noticesNow],
-  )
+  // Older events (from the earlier extraction) have no area or street, so those filters leave
+  // them out; a search still looks at their title and text.
+  const ledgerNodes = useMemo(() => {
+    const f = noticeFilter
+    let older = filtered.nodes
+    if (f.area !== 'all' || f.place || f.withStreet) older = []
+    else {
+      const match = makeNoticeMatcher(f.query)
+      if (match) {
+        older = older.filter((n) => {
+          const inner = ((n.metadata?.metadata as Record<string, unknown>) ?? {}).original_spelling
+          return match(normalizeForSearch(`${n.name} ${typeof inner === 'string' ? inner : ''}`))
+        })
+      }
+    }
+    return [...older, ...noticesListed.map(noticeToPocNode)]
+  }, [filtered.nodes, noticesListed, noticeFilter])
+  const noticeToolbar =
+    yearNotices && yearNotices.year === year ? (
+      <NoticeFilters
+        filter={noticeFilter}
+        onChange={setNoticeFilter}
+        places={noticePlaceOptions}
+        matching={noticesListed.length}
+      />
+    ) : null
+  // Sidebar categories count the selected year's notices as well (before the category filter,
+  // so every category with notices stays pickable).
+  const sidebarCategoryCounts = useMemo(() => {
+    const counts: Partial<Record<CategoryId, number>> = { ...meta.categoryCounts }
+    if (yearNotices && yearNotices.year === year) {
+      for (const n of yearNotices.notices) counts[n.category] = (counts[n.category] ?? 0) + 1
+    }
+    return counts
+  }, [meta.categoryCounts, yearNotices, year])
   // Timeline bars count notices too.
   const timeMeta = useMemo(() => {
     const yearCounts = { ...meta.yearCounts }
@@ -353,7 +438,7 @@ function App() {
     <div className="flex h-dvh min-h-dvh w-full flex-col overflow-hidden bg-[#09080b] text-stone-200">
       <div className="flex min-h-0 min-w-0 flex-1">
         <NexusSidebar
-          categoryCounts={meta.categoryCounts}
+          categoryCounts={sidebarCategoryCounts}
           activeCategories={activeCategories}
           onToggleCategory={toggleCategory}
           onClearCategories={clearCategories}
@@ -371,6 +456,8 @@ function App() {
               focusRequest={focusRequest}
               onMarkerHover={onMarkerHover}
               noticeLayer={noticeLayer}
+              onOpenNotice={openNotice}
+              onShowNoticePlace={showNoticePlace}
             />
           </div>
 
@@ -415,6 +502,8 @@ function App() {
             <div className="relative min-h-0 min-w-0 border-stone-800/55 max-md:block">
               <NexusEventLedger
                 nodes={ledgerNodes}
+                openRequest={noticeOpen}
+                toolbar={noticeToolbar}
                 highlightId={highlightId}
                 onHighlightChange={setHighlightId}
                 onCollapse={() => setNoticesOpen(false)}
@@ -425,6 +514,8 @@ function App() {
               <div className="relative min-h-0 min-w-0 border-stone-800/55 max-md:block md:hidden">
                 <NexusEventLedger
                   nodes={ledgerNodes}
+                openRequest={noticeOpen}
+                toolbar={noticeToolbar}
                   highlightId={highlightId}
                   onHighlightChange={setHighlightId}
                 />

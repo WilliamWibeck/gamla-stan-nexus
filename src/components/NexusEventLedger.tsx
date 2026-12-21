@@ -11,13 +11,17 @@ import {
 import { categoryById } from '../lib/nexusCategories'
 import { formatEventDate, monthLabel } from '../lib/nexusDates'
 import type { PocNode } from '../lib/nexusPoc'
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
 
 type NexusEventLedgerProps = {
   nodes: PocNode[]
   highlightId: string | null
   onHighlightChange: (id: string | null) => void
   onCollapse?: () => void
+  /** Expand this item and scroll to it (a new token re-opens the same item). */
+  openRequest?: { id: string; token: number } | null
+  /** Filter controls shown under the header. */
+  toolbar?: ReactNode
 }
 
 function eventDateIso(n: PocNode): string | null {
@@ -44,7 +48,14 @@ function monthGroupLabel(key: string, yearStart: number): string {
 
 const LEDGER_PAGE = 200
 
-export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onCollapse }: NexusEventLedgerProps) {
+export function NexusEventLedger({
+  nodes,
+  highlightId,
+  onHighlightChange,
+  onCollapse,
+  openRequest = null,
+  toolbar = null,
+}: NexusEventLedgerProps) {
   const events = useMemo(
     () =>
       nodes
@@ -58,10 +69,13 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
   )
 
   // A year can hold tens of thousands of notices: render them a page at a time.
-  // The limit resets whenever the list itself changes (new filter, year or month).
-  const [limitFor, setLimitFor] = useState({ events, limit: LEDGER_PAGE })
-  const limit = limitFor.events === events ? limitFor.limit : LEDGER_PAGE
-  const shown = useMemo(() => events.slice(0, limit), [events, limit])
+  // Only a window [start, end) is rendered; it resets whenever the list itself changes
+  // (new filter, year or month). Opening an item far down moves the window rather than
+  // growing it, so the page never renders thousands of items at once.
+  const [windowFor, setWindowFor] = useState({ events, start: 0, end: LEDGER_PAGE })
+  const { start, end } = windowFor.events === events ? windowFor : { start: 0, end: LEDGER_PAGE }
+  const setWindow = (s: number, e: number) => setWindowFor({ events, start: Math.max(0, s), end: Math.min(events.length, e) })
+  const shown = useMemo(() => events.slice(start, end), [events, start, end])
   const totalByGroup = useMemo(() => {
     const counts = new Map<string, number>()
     for (const event of events) {
@@ -88,6 +102,30 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
   const [expandedId, setExpandedId] = useState<string | null>(null)
   const [showOriginal, setShowOriginal] = useState(false)
 
+  // Opened from outside (e.g. a notice clicked in a map popup): expand it, make sure it is
+  // within the rendered page, then scroll to it once it is in the DOM.
+  const [handledToken, setHandledToken] = useState<number | null>(null)
+  const [scrollTo, setScrollTo] = useState<string | null>(null)
+  if (openRequest && openRequest.token !== handledToken) {
+    setHandledToken(openRequest.token)
+    const index = events.findIndex((e) => e.id === openRequest.id)
+    if (index >= 0) {
+      setExpandedId(openRequest.id)
+      setShowOriginal(true)
+      if (index < start || index >= end) {
+        const s = Math.max(0, index - 20)
+        setWindowFor({ events, start: s, end: Math.min(events.length, s + LEDGER_PAGE) })
+      }
+      setScrollTo(openRequest.id)
+    }
+  }
+  useEffect(() => {
+    if (!scrollTo) return
+    document
+      .querySelector(`[data-ledger-id="${CSS.escape(scrollTo)}"]`)
+      ?.scrollIntoView({ block: 'start', behavior: 'smooth' })
+  }, [scrollTo, start, end])
+
   const handleToggleExpand = (id: string) => {
     if (expandedId === id) {
       setExpandedId(null)
@@ -110,7 +148,7 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
     const date = formatEventDate(eventDateIso(event), event.yearStart)
 
     return (
-      <li key={event.id} className="flex flex-col">
+      <li key={event.id} data-ledger-id={event.id} className="flex flex-col scroll-mt-10">
         <button
           type="button"
           onClick={() => handleToggleExpand(event.id)}
@@ -305,7 +343,20 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
         )}
       </header>
 
+      {toolbar}
+
       <div className="custom-scrollbar flex-1 overflow-x-hidden overflow-y-auto">
+        {start > 0 && (
+          <div className="flex justify-center border-b border-stone-800/30 px-4 py-3">
+            <button
+              type="button"
+              onClick={() => setWindow(start - LEDGER_PAGE, end)}
+              className="rounded border border-stone-700 bg-stone-900 px-3 py-1 font-[family-name:var(--font-nexus-mono)] text-[10px] text-stone-300 hover:bg-stone-800 hover:text-stone-100"
+            >
+              Show {Math.min(LEDGER_PAGE, start).toLocaleString('sv-SE')} earlier ({start.toLocaleString('sv-SE')} hidden)
+            </button>
+          </div>
+        )}
         {events.length === 0 ? (
           <div className="flex h-full items-center justify-center p-8 text-center">
             <p className="font-[family-name:var(--font-nexus-mono)] text-[11px] leading-relaxed text-stone-600">
@@ -329,17 +380,17 @@ export function NexusEventLedger({ nodes, highlightId, onHighlightChange, onColl
         ) : (
           <ul className="divide-y divide-stone-800/30">{shown.map(renderEvent)}</ul>
         )}
-        {events.length > shown.length && (
+        {end < events.length && (
           <div className="flex flex-col items-center gap-1.5 px-4 py-4">
             <button
               type="button"
-              onClick={() => setLimitFor({ events, limit: limit + LEDGER_PAGE })}
+              onClick={() => setWindow(start, end + LEDGER_PAGE)}
               className="rounded border border-stone-700 bg-stone-900 px-3 py-1 font-[family-name:var(--font-nexus-mono)] text-[10px] text-stone-300 hover:bg-stone-800 hover:text-stone-100"
             >
-              Show {Math.min(LEDGER_PAGE, events.length - shown.length).toLocaleString('sv-SE')} more
+              Show {Math.min(LEDGER_PAGE, events.length - end).toLocaleString('sv-SE')} more
             </button>
             <span className="font-[family-name:var(--font-nexus-mono)] text-[9px] text-stone-600">
-              {shown.length.toLocaleString('sv-SE')} of {events.length.toLocaleString('sv-SE')} shown · pick a month to narrow the list
+              {(start + 1).toLocaleString('sv-SE')}–{end.toLocaleString('sv-SE')} of {events.length.toLocaleString('sv-SE')} shown · pick a month to narrow the list
             </span>
           </div>
         )}
