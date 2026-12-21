@@ -1,7 +1,8 @@
 """Build the newspaper-notice layer for the Nexus map from the OCR pipeline's output.
 
 Reads every data_sources/**/htr/records.json (written by ocr_pipeline/; pilot_* test runs are
-skipped) and writes:
+skipped), places each notice with the place register (tools/places_register.json, linked by
+tools/build_places.py: run that first), and writes:
 
   public/notices/<year>.json     compact notices for the app, one file per year
   public/notices/index.json      which years exist, with counts
@@ -32,6 +33,11 @@ sys.path.insert(0, str(ROOT / "tools"))
 from fetch_kb_newspapers import page_identifier, search_issues  # noqa: E402
 
 CACHE = ROOT / "data_sources" / "notices_cache"
+REGISTER = ROOT / "tools" / "places_register.json"
+RECORD_PLACES = ROOT / "data_sources" / "places" / "record_places.json"  # tools/build_places.py
+ROLE_RANK = {"event": 0, "mentioned": 1}  # "reply" (where to report or claim) never places a notice
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+LINE_TYPES = {"street", "square", "bridge"}  # place types drawn with their OpenStreetMap shape
 OUT = ROOT / "public" / "notices"
 UA = {"User-Agent": "GamlaStanNexus/1.0 (historical research; local use)"}
 # Stockholm's inner city, wide enough for the papers' Norrmalm and Södermalm addresses.
@@ -76,6 +82,36 @@ def area_for(place: str | None, model_guess: str) -> str:
     if place in ELSEWHERE:
         return "elsewhere"
     return model_guess
+
+
+def load_places() -> tuple[dict[str, dict], dict[str, list[dict]]]:
+    """The place register and each record's place mentions (run tools/build_places.py first)."""
+    if not RECORD_PLACES.exists():
+        sys.exit(f"{RECORD_PLACES.relative_to(ROOT)} is missing: run python3 tools/build_places.py first")
+    register = {p["id"]: p for p in json.loads(REGISTER.read_text(encoding="utf-8"))}
+    return register, json.loads(RECORD_PLACES.read_text(encoding="utf-8"))
+
+
+def place_for(mentions: list[dict], register: dict[str, dict]) -> tuple[dict, str] | None:
+    """Where to put a notice on the map: the first place where something happened, else the first
+    place it names. Reply addresses (the paper's shop, the police chamber when something is to be
+    reported there) and places without coordinates are skipped; an area (Ladugårdslandet,
+    Riddarholmen) is used only when the notice names no street or building."""
+    best = None
+    for i, m in enumerate(mentions):
+        p = register.get(m["place"])
+        if m["role"] not in ROLE_RANK or not p or p.get("lat") is None:
+            continue
+        key = (p.get("type") == "district", ROLE_RANK[m["role"]], i)
+        if best is None or key < best[0]:
+            best = (key, p, m["role"])
+    return (best[1], best[2]) if best else None
+
+
+def area_from_register(place: dict | None, model_guess: str) -> str:
+    if place and place.get("district"):
+        return "gamla_stan" if place["district"] == "Gamla stan" else "elsewhere"
+    return area_for(place["name"] if place else None, model_guess)
 
 
 def is_imprint(text: str) -> bool:
@@ -138,13 +174,22 @@ def street_shapes(names: set[str], use_net: bool) -> dict[str, list[list[list[fl
     if missing and use_net:
         alt = "|".join(re.escape(n) for n in missing)
         s, w, n, e = BBOX
-        query = (f'[out:json][timeout:120];(way["highway"]["name"~"^({alt})$"]({s},{w},{n},{e});'
-                 f'way["place"="square"]["name"~"^({alt})$"]({s},{w},{n},{e}););out geom;')
+        query = (f'[out:json][timeout:120];(way["highway"]["name"~"^({alt})$",i]({s},{w},{n},{e});'
+                 f'way["place"="square"]["name"~"^({alt})$",i]({s},{w},{n},{e}););out geom;')
         print(f"OpenStreetMap: fetching shapes for {len(missing)} place names")
-        resp = requests.post("https://overpass-api.de/api/interpreter", data={"data": query},
-                             headers=UA, timeout=180)
-        resp.raise_for_status()
-        for el in resp.json().get("elements", []):
+        data = None
+        for attempt, url in enumerate(OVERPASS * 2):  # the servers often answer 502/504 under load
+            try:
+                resp = requests.post(url, data={"data": query}, headers=UA, timeout=180)
+                resp.raise_for_status()
+                data = resp.json()  # a busy server may answer 200 with an HTML error page
+                break
+            except (requests.RequestException, ValueError) as e:
+                print(f"  {url}: {str(e)[:80]}, retrying")
+            time.sleep(5 * (attempt + 1))
+        if data is None:
+            sys.exit("OpenStreetMap lookup failed; try again later, or run with --no-net")
+        for el in data.get("elements", []):
             name = el.get("tags", {}).get("name")
             geom = el.get("geometry")
             if name and geom:
@@ -161,6 +206,7 @@ def main() -> int:
     args = ap.parse_args()
 
     recs = load_records()
+    register, record_places = load_places()
     services = kb_services(recs, not args.no_net)
 
     by_year: dict[str, list[dict]] = collections.defaultdict(list)
@@ -174,8 +220,10 @@ def main() -> int:
         date = md.get("issue_date") or r.get("date") or ""
         if not re.match(r"^\d{4}-\d{2}-\d{2}$", date):
             continue
-        place = md.get("matched_place") if md.get("geocode_status") == "matched" else None
-        lat, lng = (r.get("lat"), r.get("lng")) if place else (None, None)
+        hit = place_for(record_places.get(r["id"], []), register)
+        reg_place, role = hit if hit else (None, None)
+        place = reg_place["name"] if reg_place else None
+        lat, lng = (reg_place["lat"], reg_place["lng"]) if reg_place else (None, None)
         if place and lat is not None:
             place_points.setdefault(place, (lng, lat))
         ref = split_ref(md.get("archive_ref", ""))
@@ -186,8 +234,10 @@ def main() -> int:
             "paper": md.get("source_paper"),
             "page": ref[1] if ref else md.get("page"),
             "category": md.get("category") or "daily",
-            "where": area_for(place, md.get("where") or "unknown"),
+            "where": area_from_register(reg_place, md.get("where") or "unknown"),
             "place": place,
+            "placeId": reg_place["id"] if reg_place else None,
+            "placeRole": role,              # event (happened there) or mentioned
             "lat": lat,
             "lng": lng,
             "label": r.get("label") or "",
@@ -201,13 +251,18 @@ def main() -> int:
             "spansSeparator": md.get("spans_separator") or 0,
         })
 
-    unlisted = sorted(set(place_points) - OLD_TOWN - ELSEWHERE)
-    if unlisted:
-        print("Places with no area in OLD_TOWN/ELSEWHERE (the model's guess is used):", ", ".join(unlisted))
-    shapes = street_shapes(set(place_points), not args.no_net)
+    # OpenStreetMap may spell a street differently from the register ("Kråkgränd" for
+    # Kråkgränden), so look up the old spellings too and take the first name it knows.
+    by_name = {p["name"]: p for p in register.values()}
+    candidates = {place: [place, *by_name[place].get("aliases", [])]
+                  for place in place_points if by_name.get(place, {}).get("type") in LINE_TYPES}
+    shapes = street_shapes({n for names in candidates.values() for n in names}, not args.no_net)
+    folded = {}  # OpenStreetMap's capitals differ ("Drakens Gränd"): match ignoring case
+    for name, lines in shapes.items():
+        folded.setdefault(name.lower(), []).extend(lines)
     features = []
     for place, (lng, lat) in sorted(place_points.items()):
-        lines = shapes.get(place)
+        lines = next((folded[n.lower()] for n in candidates.get(place, []) if folded.get(n.lower())), None)
         geom = ({"type": "MultiLineString", "coordinates": lines} if lines
                 else {"type": "Point", "coordinates": [lng, lat]})
         features.append({"type": "Feature", "properties": {"place": place, "shape": "street" if lines else "point"},
