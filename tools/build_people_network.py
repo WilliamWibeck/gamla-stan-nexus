@@ -32,7 +32,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_obsidian_vault import Registry, load_aliases, person_key, person_label, record_context, split_names, strip_titles  # noqa: E402
+from build_obsidian_vault import Registry, load_aliases, person_key, person_label, record_context, split_names, strip_titles, write_merge_log  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SHARDS = 64
@@ -82,6 +82,9 @@ def main() -> int:
     for rec, _ in loaded:
         for name, _ in named_people(rec):
             people.observe(name, *record_context(rec))
+
+    people.merge_people()
+    write_merge_log(people, ROOT / "tools/people_merges.txt")
 
     records = []  # (record, source index, [(key, role)])
     for rec, s in loaded:

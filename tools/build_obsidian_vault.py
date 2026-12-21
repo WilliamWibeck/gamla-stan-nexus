@@ -71,7 +71,7 @@ def spelling_key(name):
 # Titles, ranks and forms of address that may stand before a name (in spelling_key form).
 TITLES_F = {spelling_key(t) for t in """fru fr mamsell mams madame madme mad madm jungfru jungf jfr
     grefvinnan grefwinnan grefwinnan baronessan friherrinnan enkan änkan enkefru enkefrun enkiefru
-    pigan hustru hust""".split()}
+    pigan hustru hust jungfruerne jungfrurna mamsellerna""".split()}
 TITLES = TITLES_F | {spelling_key(t) for t in """herr hr h:r mr m:r monsieur mons mäster mäst
     grefve grefwe greve grefwen grefven baron baronen friherre friherren riddaren riddare
     general generalen generalmajoren majoren major öfverste öfwerste öfversten öfwersten
@@ -101,7 +101,7 @@ ROLES = {spelling_key(t) for t in """piga pigor pigan dräng drängen gosse goss
     sonen son dottern dotter fadren fadern modren modern brodren brodern systern barnet barnen
     flickan pojken ynglingen enkan änkan fruentimret fruntimret personen officer officeren
     huspiga barnpiga kammarpiga jungfrun mamsellen sal salig okänd okände ung unga gamla gamle
-    blinda blinde fattig fattiga
+    blinda blinde fattig fattiga officeraren officerare officerarne notarier notarierne notarie
     excellence excellens majestät maj""".split()}
 
 # Pronouns, articles and small words: a "name" containing one is a phrase ("min hustru",
@@ -121,6 +121,13 @@ def split_names(name):
         return [name]
     parts = [p.strip() for p in re.split(r"\s+(?:och|&)\s+", name) if p.strip()]
     return parts or [name]
+
+
+# Words after a possessive name that make it someone else: relatives, heirs, an estate.
+KIN_WORDS = {spelling_key(t) for t in """barn barnen hustru hustrun moder modern fader fadern son sonen
+    dotter dottern broder brodern syster systern enka enkan änka änkan borgenärer arfvingar
+    arvingar sterbhus sterbhuset stärbhus stärbhuset tjenare tjänare folk betjening notarier notarierne
+    ledamöter ledamöterne""".split()}
 
 
 # Given names that also appear alone ("Carl", "Anna"); alone they would merge different people.
@@ -174,7 +181,7 @@ INSTITUTION_ENDINGS = tuple(spelling_key(t) for t in """tryckeriet kontoret coll
     kammaren kansliet cancelliet hospitalet huset församlingen""".split())
 
 
-MAJESTY = {spelling_key(t) for t in "maj:t maj:ts majt majts majestät majestet".split()}
+MAJESTY = {spelling_key(t) for t in "maj:t maj:ts majt majts majestät majestäts majestet konung kung".split()}
 
 
 # More titles, honorifics and occupations written before names, including English ones the
@@ -187,13 +194,13 @@ MORE_TITLES = {spelling_key(t) for t in """count countess lord lady sir king que
     fändricken fänriken skepparen studenten copisten kopisten cancellisten kancellisten
     kammereraren handelsmannen handelsmännen sadelmakaren boktryckaren tracteuren fabriqueuren
     victualiehandlaren advocat advokat advocaten bruks patron patron patronen hof grefvarne
-    grefwarne broder brodren mästaren mäster revisions landshöfdingen landshöfding höfdingen
-    öfverståthållaren öfwerståthållaren ståthållaren""".split()}
+    gr grfw gref grefw grefwarne broder brodren mästaren mäster revisions landshöfdingen landshöfding höfdingen
+    öfverståthållaren öfwerståthållaren ståthållaren befälhafvande befälhafwande smeden smed pistolsmeden guldsmeden""".split()}
 ALL_TITLES = TITLES | MORE_TITLES
 
 # Typical endings of occupations in the definite form: Sadelmakaren, Tracteuren, Cancellisten,
 # Handelsmannen. Surnames rarely end this way, and a title is only stripped before another word.
-OCCUPATION_ENDINGS = tuple(spelling_key(t) for t in "aren euren ören isten mannen männen".split())
+OCCUPATION_ENDINGS = tuple(spelling_key(t) for t in "aren euren ören isten mannen männen anten".split())
 
 # Church service words written after a preacher's name ("Waldius Aftonsången", "Broström Högmäßan").
 SERVICE_WORDS = {spelling_key(t) for t in """aftonsången aftonsangen högmässan högmäßan ottesången
@@ -237,6 +244,8 @@ def is_title(word):
         return False
     if len(k) >= 7 and k.endswith(OCCUPATION_ENDINGS):
         return True
+    if len(k) > 6 and k.endswith("inan"):  # women's titles: Biskopinnan, Borgmästarinnan
+        return True
     if len(k) >= 6:
         limit = 2 if len(k) >= 8 else 1
         return any(edit_distance(k, t, limit) <= limit for t in _LONG_TITLES if abs(len(t) - len(k)) <= limit)
@@ -255,7 +264,12 @@ def strip_titles(name):
         k = spelling_key(tokens[i])
         nxt = tokens[i + 1]
         role_word = k in ROLES and k not in {"och", "af"} and k not in GIVEN_NAMES  # "Carl Axel ..."
-        if is_title(tokens[i]) or role_word or (k == "hans" and (is_title(nxt) or spelling_key(nxt) in ROLES)):
+        # Right after a title, a 5-letter word one letter from a title is a misread one too
+        # ("Cancellie Sådet" for Cancellie Rådet).
+        after_title = i > 0 and len(k) == 5 and any(
+            edit_distance(k, t, 1) <= 1 for t in ALL_TITLES if 4 <= len(t) <= 6 and " " not in t)
+        if is_title(tokens[i]) or role_word or after_title or \
+                (k == "hans" and (is_title(nxt) or spelling_key(nxt) in ROLES)):
             i += 1
         else:
             break
@@ -274,8 +288,16 @@ def person_key(name):
     if re.search(r"\d|\bN:o\b", name):  # counts, house numbers ("Huset N:o 12"), ordinals
         return None
     prefix, rest = strip_titles(name)
+    # A title further in means what precedes it is title or noise too ("Habsadjutanten
+    # Lieutenanten Baron Ehrensvärd", "Kammare Junkaren Grefve Klaes Horn").
+    toks = rest.split()
+    inner = [i for i, t in enumerate(toks[:-1]) if i > 0 and len(spelling_key(t)) >= 3 and is_title(t)]
+    if inner:
+        prefix, rest = f"{prefix} {' '.join(toks[:inner[-1] + 1])}".strip(), " ".join(toks[inner[-1] + 1:])
     female = any(spelling_key(t) in TITLES_F for t in prefix.split())
     # Roman numerals stay as written ("Gustav III"; spelling_key would fold "III" to "i").
+    # Women's titles ending in -innan: Biskopinnan, Borgmästarinnan, Grefvinnan.
+    female = female or any(spelling_key(t).endswith("inan") and len(spelling_key(t)) > 6 for t in prefix.split())
     words = [w for t in rest.split()
              for w in ([t.lower()] if re.fullmatch(r"[IVXL]+", t) else spelling_key(t).split())]
     if spelling_key(rest) in MAJESTY:  # "Kongl. Maj:t": the Crown, not a person
@@ -291,14 +313,16 @@ def person_key(name):
             return None
     if len(words) == 1 and words[0] in GIVEN_NAMES:
         return None
+    if len(words) > 1 and words[-1] in KIN_WORDS:  # "Ankarströms barn", "Liljehorns Borgenärer"
+        return None
     # A real name has a word with a capital that is not a title ("von Engeström" has "Engeström").
     if not any(t[:1].isupper() and spelling_key(t) not in TITLES and spelling_key(t) not in ROLES
                for t in rest.split()):
         return None
     if all(len(w) == 1 for w in words):  # initials only: "A. B." signing an advertisement
         return None
-    if words[-1].endswith(INSTITUTION_ENDINGS):
-        return None
+    if words[-1].endswith(INSTITUTION_ENDINGS) or (words[-1].endswith("s") and words[-1][:-1].endswith(INSTITUTION_ENDINGS)):
+        return None  # "Kongl. HofRätten", "Höglofl: Kongl: HofRättens"
     core = " ".join(words)
     return ("f:" + core) if (female and len(words) == 1) else core
 
@@ -322,6 +346,7 @@ def record_context(rec):
 def clean(name):
     if not isinstance(name, str):
         return None
+    name = re.sub(r"¬\s*", "", name)  # line-break hyphen inside a word ("Thu¬re")
     name = re.sub(r"\s+", " ", name).strip(" ,.;:-—=")
     return name or None
 
@@ -347,6 +372,118 @@ def load_aliases(path):
     return aliases
 
 
+def _given_ok(x, y):
+    """Two first-name words that can be the same name: equal, an initial ("k" for Karl), an
+    abbreviation ("fred" for Fredrik, at least 3 letters) or one letter apart ("klaes"/"klas")."""
+    if x == y:
+        return True
+    if len(x) == 1 or len(y) == 1:
+        return x[0] == y[0]
+    if min(len(x), len(y)) >= 3 and (x.startswith(y) or y.startswith(x)):
+        return True
+    return min(len(x), len(y)) >= 4 and edit_distance(x, y, 1) <= 1
+
+
+def _names_ok(a, b):
+    """First names of two people with the same surname can be one person: the shorter list agrees,
+    word by word and in order, with words of the longer ("Clas" / "Claes Fredrik", "Pontus" /
+    "C. P.", a person often going by a later first name)."""
+    short, long_ = sorted((a, b), key=len)
+    if not short:
+        return False
+    j = 0
+    for x in short:
+        while j < len(long_) and not _given_ok(x, long_[j]):
+            j += 1
+        if j == len(long_):
+            return False
+        j += 1
+    # The first names must agree at the start unless the shorter is one name ("Pontus").
+    return len(short) == 1 or _given_ok(short[0], long_[0])
+
+
+def _names_ok_loose(a, b):
+    """As _names_ok, but once the first names agree, later ones only need the same initial:
+    "Carl Fried: Pechlin" and "Carl Fredric Pechlin" (misread or abbreviated middle names)."""
+    if _names_ok(a, b):
+        return True
+    if len(a) != len(b) or len(a) < 2 or not _given_ok(a[0], b[0]):
+        return False
+    return all(x[0] == y[0] for x, y in zip(a[1:], b[1:]))
+
+
+COURT_SHARE = 0.6
+
+
+def merge_plan(counts, court_count, variants, chosen=()):
+    """Which person keys to merge (people keys come from person_key; female "f:" keys stay apart).
+
+    1. Full names with the same surname whose first names agree (_names_ok) become one person,
+       labelled with the fullest spelling. Names are taken fullest first, each joining the one
+       group whose first name agrees; a name agreeing with two groups ("C. Horn" with Carl Horn
+       and Clas Horn) stays apart.
+    2. In court records, a bare surname is the person with that surname who has at least
+       COURT_SHARE of the full-name mentions in court records (the trial names the accused by
+       surname; a stray misread full name should not block it). Elsewhere it stays apart.
+    """
+    merge, court_merge, preferred, log = {}, {}, {}, []
+    by_surname = defaultdict(list)
+    for k in counts:
+        if not k.startswith("f:"):
+            by_surname[k.split()[-1]].append(k)
+
+    def given(k):
+        # First names only: a particle is part of the surname ("von Engeström" has none).
+        return [w for w in k.split()[:-1] if w not in PARTICLES]
+
+    def rank(k):
+        # Most mentioned first: a misread name ("Thurerstens son Bjelke") is rare but looks "full".
+        return (counts[k], sum(len(w) > 1 for w in given(k)))
+
+    for surname, keys in by_surname.items():
+        full = sorted((k for k in keys if given(k)), key=rank, reverse=True)
+        bare = [k for k in keys if not given(k)]  # "Engeström", "von Engeström"
+        groups = []  # [head key, [member keys]]
+        for k in full:
+            # Must agree with every member, so "J. Pettersson" does not join Jonas and Jacob.
+            fits = [g for g in groups if all(_names_ok_loose(given(k), given(m)) for m in g[1])]
+            if len(fits) == 1:
+                fits[0][1].append(k)
+            elif not fits:
+                groups.append([k, [k]])
+            # agreeing with two groups: ambiguous, stays unmerged
+        for head, members in groups:
+            if len(members) > 1:
+                spellings = Counter()  # by the name without titles, so "Baron X" and "Herr X" add up
+                for m in members:
+                    for n, c in variants[m].items():
+                        spellings[strip_titles(n)[1] or n] += c
+                    if m != head:
+                        merge[m] = head
+                # Show the fullest spelling seen more than once (most whole first names, then most
+                # common); a one-off is often a misreading.
+                # A name the alias file or the king/queen mapping gave wins ("Gustav III").
+                preferred[head] = max(spellings, key=lambda n: (
+                    n in chosen,
+                    spellings[n] >= 2,
+                    sum(len(w) > 2 and not w.endswith((".", ":")) for w in strip_titles(n)[1].split()),
+                    spellings[n]))
+                log.append(("variants", sorted(m for m in members if m != head), head))
+        # 2. bare surname in court records
+        in_court = Counter()
+        for k in full:
+            in_court[merge.get(k, k)] += court_count[k]
+        in_court = +in_court
+        if in_court:
+            target, n = in_court.most_common(1)[0]
+            if n >= 2 and n / sum(in_court.values()) >= COURT_SHARE:
+                for b in bare:
+                    if court_count[b]:
+                        court_merge[b] = target
+                        log.append(("court surname", [b], target))
+    return merge, court_merge, preferred, log
+
+
 class Registry:
     """Canonical names for one kind of entity (people or places)."""
 
@@ -361,6 +498,11 @@ class Registry:
         self.variants = defaultdict(Counter)  # key -> spellings seen (observe), most common is shown
         self.sources = defaultdict(set)       # key -> source/... tags of linked records
         self.display = {}            # key -> spelling shown
+        self.court_count = Counter()  # key -> mentions in court records (observe)
+        self.merge = {}               # key -> key it is merged into (merge_people), in every source
+        self.court_merge = {}         # bare surname key -> full-name key, for court records only
+        self.preferred = {}           # merged key -> spelling to show (the fullest form)
+        self.merge_log = []           # (rule, merged spellings, into)
         self.files = {}              # key -> unique file name
         self.used = set()
         self.records = defaultdict(list)
@@ -390,7 +532,17 @@ class Registry:
         """First pass: count spellings, so the note is named after the most common one."""
         name = self.canonical(raw, date, court)
         if name and self.keyfn(name):
-            self.variants[self.keyfn(name)][name] += 1
+            k = self.keyfn(name)
+            self.variants[k][name] += 1
+            if court:
+                self.court_count[k] += 1
+
+    def merge_people(self):
+        """After observing, before resolving: merge spelling variants of full names, and in court
+        records a bare surname into the only full name with that surname there (see merge_plan)."""
+        chosen = {v for v in self.aliases.values() if v} | {who for _, who in KINGS + QUEENS} | set(OFFICES.values())
+        self.merge, self.court_merge, self.preferred, self.merge_log = merge_plan(
+            {k: sum(v.values()) for k, v in self.variants.items()}, self.court_count, self.variants, chosen)
 
     def resolve(self, raw, date=None, court=False):
         name = self.canonical(raw, date, court)
@@ -399,8 +551,13 @@ class Registry:
         k = self.keyfn(name)
         if not k:
             return None
+        k = self.merge.get(k, k)
+        if court:
+            k = self.court_merge.get(k, k)
         if k not in self.display:
-            if self.variants[k]:
+            if k in self.preferred:
+                name = self.preferred[k]
+            elif self.variants[k]:
                 name = self.variants[k].most_common(1)[0][0]
             name = self.labelfn(name, k)
             self.display[k] = name
@@ -439,6 +596,19 @@ def frontmatter(fields):
 def tag(prefix, value):
     slug = re.sub(r"[^\w/-]+", "-", value.strip().lower()).strip("-")
     return f"{prefix}/{slug}" if slug else None
+
+
+def write_merge_log(people, path):
+    """The merges merge_plan made, for review; undo one with a line in the alias file."""
+    lines = ["# People merged automatically (tools/build_obsidian_vault.py merge_plan), regenerated on",
+             "# every build. A wrong merge: give the person their own name in tools/obsidian_aliases.txt,",
+             "# e.g.  Clas Horn -> Clas Horn (Kammarjunkaren)", ""]
+    for rule, merged, into in sorted(people.merge_log, key=lambda t: (t[0], t[2])):
+        shown = people.preferred.get(into) or people.variants[into].most_common(1)[0][0]
+        lines.append(f"{rule:14} {shown}  <-  " + " | ".join(
+            people.variants[m].most_common(1)[0][0] if people.variants[m] else m for m in merged))
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"  {len(people.merge_log)} automatic people merges -> {path}")
 
 
 def write_graph_settings(vault, search=""):
@@ -486,6 +656,9 @@ def main():
             for name in split_names(p.get("name") if isinstance(p, dict) else p):
                 people.observe(name, *ctx)
         people.observe(rec.get("resident"), *ctx)
+
+    people.merge_people()
+    write_merge_log(people, here / "people_merges.txt")
 
     for folder in GENERATED:
         shutil.rmtree(vault / folder, ignore_errors=True)
