@@ -41,6 +41,19 @@ import {
 
 /** Loaded only when opened: keeps sigma and graphology out of the dashboard's bundle. */
 const PeopleNetwork = lazy(() => import('./components/PeopleNetwork'))
+/** Its own bundle too: three.js is only needed for the 3D town. */
+const NexusMap3D = lazy(() => import('./components/NexusMap3D').then((m) => ({ default: m.NexusMap3D })))
+
+const MAP_MODE_KEY = 'nexus-map-mode'
+type MapMode = 'town' | 'modern'
+
+function savedMapMode(): MapMode {
+  try {
+    return window.localStorage.getItem(MAP_MODE_KEY) === 'modern' ? 'modern' : 'town'
+  } catch {
+    return 'town'
+  }
+}
 
 const isNetworkHash = () => window.location.hash.startsWith('#network')
 
@@ -149,6 +162,15 @@ function App() {
   const [noticesOpen, setNoticesOpen] = useState(true)
   const focusTokenRef = useRef(0)
   const [networkOpen, setNetworkOpen] = useState(isNetworkHash)
+  const [mapMode, setMapMode] = useState<MapMode>(savedMapMode)
+  const switchMap = useCallback((mode: MapMode) => {
+    setMapMode(mode)
+    try {
+      window.localStorage.setItem(MAP_MODE_KEY, mode)
+    } catch {
+      /* private browsing: the choice lasts until reload */
+    }
+  }, [])
 
   useEffect(() => {
     const onHash = () => setNetworkOpen(isNetworkHash())
@@ -392,6 +414,16 @@ function App() {
     [nodesById, poc.meta.yearMin, poc.meta.yearMax],
   )
 
+  const mapProps = {
+    mapGraph,
+    highlightTargetId: highlightMapTargetId,
+    focusRequest,
+    onMarkerHover,
+    noticeLayer,
+    onOpenNotice: openNotice,
+    onShowNoticePlace: showNoticePlace,
+  }
+
   const mainGridStyle = useMemo(() => {
     const cols: string[] = ['minmax(0,1.2fr)']
     if (mindmapOpen) cols.push('minmax(0,1fr)')
@@ -452,15 +484,30 @@ function App() {
           style={mainGridStyle}
         >
           <div className="relative min-h-0 min-w-0 border-b border-stone-800/55 md:border-b-0 md:border-r">
-            <NexusMap
-              mapGraph={mapGraph}
-              highlightTargetId={highlightMapTargetId}
-              focusRequest={focusRequest}
-              onMarkerHover={onMarkerHover}
-              noticeLayer={noticeLayer}
-              onOpenNotice={openNotice}
-              onShowNoticePlace={showNoticePlace}
-            />
+            {mapMode === 'town' ? (
+              <Suspense fallback={<div className="absolute inset-0 bg-[#22383d]" />}>
+                <NexusMap3D {...mapProps} />
+              </Suspense>
+            ) : (
+              <NexusMap {...mapProps} />
+            )}
+            <div
+              role="group"
+              aria-label="Map"
+              className="absolute right-3 top-3 z-20 flex overflow-hidden rounded border border-stone-700 bg-[#070608]/90 font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider max-md:bottom-24 max-md:top-auto"
+            >
+              {(['town', 'modern'] as const).map((mode) => (
+                <button
+                  key={mode}
+                  type="button"
+                  aria-pressed={mapMode === mode}
+                  onClick={() => switchMap(mode)}
+                  className={`cursor-pointer px-2.5 py-1.5 ${mapMode === mode ? 'bg-amber-900/70 text-amber-100' : 'text-stone-400 hover:text-stone-200'}`}
+                >
+                  {mode === 'town' ? '3D 1780' : 'Modern map'}
+                </button>
+              ))}
+            </div>
           </div>
 
           {mindmapOpen ? (

@@ -419,3 +419,39 @@ body {
   font-family: var(--font-nexus-mono), ui-monospace, monospace !important;
   font-size: 10px !important;
 }
+
+/* Labels over the 3D town (src/lib/town/townScene.ts moves them). */
+.nexus-town-labels {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.nexus-town-labels span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  visibility: hidden;
+  color: #f3e7cb;
+  font-family: var(--font-nexus-serif);
+  text-shadow: 0 0 4px #0b181c, 0 0 3px #0b181c, 0 0 2px #0b181c;
+}
+
+.nexus-town-labels .street {
+  font-size: 14px;
+  font-style: italic;
+}
+
+.nexus-town-labels .landmark {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.nexus-town-labels.engraving span {
+  padding: 0 5px;
+  color: #2a1c12;
+  background: #efe3c8e6;
+  text-shadow: none;
+}

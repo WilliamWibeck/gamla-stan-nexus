@@ -50,8 +50,8 @@ DISTRICT_FALLBACK = (59.3254, 18.0703)
 # Keys may be written with diacritics; matching is done on a diacritic-folded form.
 GAMLA_STAN_GAZETTEER = {
     "stortorget": (59.3254, 18.0703),
-    "järntorget": (59.3236, 18.0679),
-    "jern-torget": (59.3236, 18.0679),
+    "järntorget": (59.322741, 18.073115),
+    "jern-torget": (59.322741, 18.073115),
     "österlånggatan": (59.3256, 18.0722),
     "västerlånggatan": (59.3253, 18.0681),
     "stora nygatan": (59.3250, 18.0672),
