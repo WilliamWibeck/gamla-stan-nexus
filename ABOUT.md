@@ -1,21 +1,22 @@
 # Nexus · Gamla Stan
 
-**Nexus** is an interactive historical exploration tool for [Gamla Stan](https://en.wikipedia.org/wiki/Gamla_stan) — Stockholm’s Old Town. It connects people, places, and events on a map and in a relationship graph, so you can move through time and follow thematic threads rather than reading a linear narrative.
+**Nexus** is an interactive historical exploration tool for [Gamla Stan](https://en.wikipedia.org/wiki/Gamla_stan) — Stockholm’s Old Town. It connects people, places, and events on a map and in a people network, so you can move through time and follow thematic threads rather than reading a linear narrative.
 
 The current proof of concept centers on the late Gustavian era, especially the court, daily life in the district, security concerns, and the conspiracy surrounding Gustav III’s assassination in 1792.
 
 ## What it does
 
-Nexus presents history as a **split-view dashboard**:
+Nexus shows the map beside the notices, with connections on a screen of their own:
 
 | View | Role |
 |------|------|
-| **Map** | Geographic context — locations, routes, and spatial links across Gamla Stan |
-| **Graph** | Relational context — who knew whom, who was present where, and how events connect |
+| **Map** | Gamla Stan around 1780 in 3D with streets lit by their notices, or a modern Mapbox map with all layers |
+| **Notices** | The newspaper notices for the chosen period, with search and filters |
+| **People network** | Its own screen: who is named together in newspapers and court records, and how they connect |
 | **Time axis** | A global year slider that shows only entities active in the selected year |
 | **Threads** | Optional theme filters (e.g. court life, security, conspiracy) to narrow the dossier |
 
-Hovering or selecting an entity in one view highlights the corresponding node in the other, so the map and graph stay in sync as you explore.
+Clicking a lit street lists its notices, and clicking one opens it in the notice list.
 
 The map also layers in **K-Samsok** heritage records (Swedish cultural heritage API) as reference points alongside the curated historical graph.
 
@@ -95,7 +96,8 @@ python tools/run_pipeline.py --watch
 
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS
 - **Map:** Mapbox GL JS (requires `VITE_MAPBOX_ACCESS_TOKEN` in `.env`)
-- **Graph:** `react-force-graph-2d` for the mind-map panel
+- **3D town:** three.js (see `tools/town/README.md`)
+- **People network:** sigma and graphology
 - **Data pipeline:** Python (`pandas`, `requests`) for ingestion and graph assembly
 
 ## Project layout
@@ -105,7 +107,8 @@ src/
   App.tsx                 # Main layout and state (year, themes, highlight sync)
   components/
     NexusMap.tsx          # Mapbox map + historical markers and links
-    NexusMindmap.tsx      # Force-directed relationship graph
+    NexusMap3D.tsx        # Gamla Stan c. 1780 in 3D
+    PeopleNetwork.tsx     # People network screen
     NexusSidebar.tsx      # Theme filters and chrome
     NexusTimeBar.tsx      # Global year slider
   lib/
@@ -131,6 +134,8 @@ data_sources/
 ```bash
 npm install
 cp .env.example .env   # add your Mapbox token
+npm run network        # builds public/network/ for the people network (about a minute)
+python3 tools/build_notices.py --no-net   # builds public/notices/ (needs `pip install requests`)
 npm run dev
 ```
 

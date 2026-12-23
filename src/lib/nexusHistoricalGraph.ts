@@ -326,7 +326,6 @@ function flowGradientExpression(phase: number): unknown {
 export type NexusHistoricalGraphController = {
   dispose: () => void
   /** Ease to a node's marker and open its detail popup. Returns false if the node isn't on the map. */
-  openPopup: (nodeId: string) => boolean
   closePopup: () => void
 }
 
@@ -477,7 +476,6 @@ export function installNexusHistoricalGraph(
 
   raf = requestAnimationFrame(tick)
 
-  const openPopup = (nodeId: string): boolean => popups.openNode(nodeId)
 
   const closePopup = () => popups.close()
 
@@ -494,5 +492,5 @@ export function installNexusHistoricalGraph(
     if (map.getSource(SOURCE_ID)) map.removeSource(SOURCE_ID)
   }
 
-  return { dispose, openPopup, closePopup }
+  return { dispose, closePopup }
 }

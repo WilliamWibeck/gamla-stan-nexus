@@ -1,13 +1,12 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { ChevronLeft, Network, Newspaper } from 'lucide-react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
+import { ChevronLeft, Newspaper } from 'lucide-react'
 
-import { NexusMindmap } from './components/NexusMindmap'
 import { NexusSidebar } from './components/NexusSidebar'
-import { NexusMap, type FocusRequest } from './components/NexusMap'
+import { NexusMap } from './components/NexusMap'
 import { NexusTimeBar } from './components/NexusTimeBar'
 import { NexusEventLedger } from './components/NexusEventLedger'
 import { categorizeNode, type CategoryId } from './lib/nexusCategories'
-import { monthFromIso, monthLabel, parseRecordDate, YEAR_CEIL, YEAR_FLOOR } from './lib/nexusDates'
+import { monthLabel, parseRecordDate, YEAR_CEIL, YEAR_FLOOR } from './lib/nexusDates'
 import {
   filterNotices,
   loadNoticeIndex,
@@ -35,7 +34,6 @@ import {
   type PocLink,
   type PocDataset,
   type PocNode,
-  toForceGraphData,
   toMapNexusGraph,
 } from './lib/nexusPoc'
 
@@ -157,10 +155,7 @@ function App() {
   const [month, setMonth] = useState<number | null>(null)
   const [activeCategories, setActiveCategories] = useState<Set<CategoryId>>(() => new Set())
   const [highlightId, setHighlightId] = useState<string | null>(null)
-  const [focusRequest, setFocusRequest] = useState<FocusRequest | null>(null)
-  const [mindmapOpen, setMindmapOpen] = useState(true)
   const [noticesOpen, setNoticesOpen] = useState(true)
-  const focusTokenRef = useRef(0)
   const [networkOpen, setNetworkOpen] = useState(isNetworkHash)
   const [mapMode, setMapMode] = useState<MapMode>(savedMapMode)
   const switchMap = useCallback((mode: MapMode) => {
@@ -179,7 +174,7 @@ function App() {
   }, [])
   const lastRawRef = useRef<string | null>(null)
 
-  // Newspaper notices (public/notices/): loaded per year, kept out of the mindmap.
+  // Newspaper notices (public/notices/): loaded per year.
   const [noticeIndex, setNoticeIndex] = useState<NoticeIndex>({ years: [] })
   const [noticePlaces, setNoticePlaces] = useState<Awaited<ReturnType<typeof loadNoticePlaces>>>(null)
   const [yearNotices, setYearNotices] = useState<{ year: number; notices: Notice[] } | null>(null)
@@ -369,7 +364,6 @@ function App() {
     }
     return { yearCounts, monthCountsByYear }
   }, [meta.yearCounts, meta.monthCountsByYear, noticeIndex, yearNotices])
-  const mindGraph = useMemo(() => toForceGraphData(filtered), [filtered])
   const highlightMapTargetId = mapHighlightTargetId(highlightId, filtered)
 
   const toggleCategory = useCallback((category: CategoryId) => {
@@ -385,51 +379,24 @@ function App() {
 
   const onMarkerHover = useCallback((id: string | null) => setHighlightId(id), [])
 
-  const nodesById = useMemo(() => new Map(poc.nodes.map((n) => [n.id, n])), [poc])
-
-  /**
-   * Clicking a graph node opens it: ghosts first jump the timeline to their
-   * year, then the map eases to the marker and opens its popup (the focus
-   * request stays pending until the rebuilt map contains the node).
-   */
   const onYearChange = useCallback((y: number) => {
     setYear(y)
     setMonth(null)
   }, [])
 
-  const onNodeOpen = useCallback(
-    (clicked: { id: string; ghost: boolean; yearStart: number }) => {
-      const node = nodesById.get(clicked.id)
-      if (!node) return
-      if (clicked.ghost && node.yearStart >= poc.meta.yearMin && node.yearStart <= poc.meta.yearMax) {
-        setYear(node.yearStart)
-        setMonth(monthFromIso(node.dateStart))
-      }
-      setHighlightId(clicked.id)
-      if (node.lat != null && node.lng != null) {
-        focusTokenRef.current += 1
-        setFocusRequest({ nodeId: clicked.id, token: focusTokenRef.current })
-      }
-    },
-    [nodesById, poc.meta.yearMin, poc.meta.yearMax],
-  )
-
   const mapProps = {
     mapGraph,
     highlightTargetId: highlightMapTargetId,
-    focusRequest,
     onMarkerHover,
     noticeLayer,
     onOpenNotice: openNotice,
     onShowNoticePlace: showNoticePlace,
   }
 
-  const mainGridStyle = useMemo(() => {
-    const cols: string[] = ['minmax(0,1.2fr)']
-    if (mindmapOpen) cols.push('minmax(0,1fr)')
-    if (noticesOpen) cols.push('minmax(0,0.85fr)')
-    return { gridTemplateColumns: cols.join(' ') }
-  }, [mindmapOpen, noticesOpen])
+  // From tablet width up the notices keep a readable width and the map takes the rest.
+  const mainGridStyle = {
+    '--main-cols': noticesOpen ? 'minmax(0,1fr) clamp(300px,30%,460px)' : 'minmax(0,1fr) auto',
+  } as CSSProperties
 
   if (networkOpen) {
     return (
@@ -480,7 +447,7 @@ function App() {
         />
 
         <div
-          className="grid min-h-0 min-w-0 flex-1 grid-cols-1 grid-rows-[1.2fr_1fr_0.85fr] md:grid-rows-1"
+          className="grid min-h-0 min-w-0 flex-1 grid-cols-1 grid-rows-[1.2fr_1fr] md:grid-cols-(--main-cols) md:grid-rows-1"
           style={mainGridStyle}
         >
           <div className="relative min-h-0 min-w-0 border-b border-stone-800/55 md:border-b-0 md:border-r">
@@ -509,43 +476,6 @@ function App() {
               ))}
             </div>
           </div>
-
-          {mindmapOpen ? (
-            <div className="relative min-h-0 min-w-0 border-b border-stone-800/55 max-md:block md:border-b-0 md:border-r">
-              <NexusMindmap
-                data={mindGraph}
-                highlightId={highlightId}
-                onHighlightChange={setHighlightId}
-                onNodeOpen={onNodeOpen}
-                onCollapse={() => setMindmapOpen(false)}
-              />
-            </div>
-          ) : (
-            <>
-              <div className="relative min-h-0 min-w-0 border-b border-stone-800/55 max-md:block md:hidden md:border-b-0 md:border-r">
-                <NexusMindmap
-                  data={mindGraph}
-                  highlightId={highlightId}
-                  onHighlightChange={setHighlightId}
-                  onNodeOpen={onNodeOpen}
-                />
-              </div>
-              <div className="hidden min-h-0 w-9 shrink-0 flex-col items-center border-stone-800/55 md:flex md:border-r">
-              <button
-                type="button"
-                onClick={() => setMindmapOpen(true)}
-                title="Show mindmap"
-                className="flex h-full w-full flex-col items-center justify-center gap-2 border-0 bg-stone-950/40 text-stone-500 transition-colors hover:bg-stone-900/60 hover:text-violet-300"
-              >
-                <Network className="size-4" aria-hidden />
-                <span className="font-[family-name:var(--font-nexus-mono)] text-[8px] uppercase tracking-[0.18em] [writing-mode:vertical-rl]">
-                  Mindmap
-                </span>
-                <ChevronLeft className="size-3" aria-hidden />
-              </button>
-            </div>
-            </>
-          )}
 
           {noticesOpen ? (
             <div className="relative min-h-0 min-w-0 border-stone-800/55 max-md:block">

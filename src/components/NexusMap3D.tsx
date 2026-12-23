@@ -32,7 +32,7 @@ const toggleClass = (on: boolean) =>
  * Gamla Stan around 1780 in 3D. Takes the same props as NexusMap, so App can swap the two. Shows the
  * notices as lit streets; people, events, houses and households are still only on the modern map.
  */
-export function NexusMap3D({ mapGraph, focusRequest, noticeLayer = null, onOpenNotice, onShowNoticePlace }: NexusMapProps) {
+export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowNoticePlace }: NexusMapProps) {
   const containerRef = useRef<HTMLDivElement>(null)
   const popupRef = useRef<HTMLDivElement>(null)
   const [town, setTown] = useState<TownController | null>(null)
@@ -112,13 +112,6 @@ export function NexusMap3D({ mapGraph, focusRequest, noticeLayer = null, onOpenN
     town.pin(openTally ? popupRef.current : null, openTally && open ? open.point : null)
     return () => town.pin(null, null)
   }, [town, open, openTally])
-
-  useEffect(() => {
-    const node = focusRequest && mapGraph.nodes.find((n) => n.id === focusRequest.nodeId)
-    if (!town || !node) return
-    const point = lngLatToTown(node.lng, node.lat, 8)
-    if (insideTown(point)) town.flyTo(point)
-  }, [town, focusRequest, mapGraph])
 
   const onPopupClick = (e: React.MouseEvent) => {
     const target = (e.target as HTMLElement).closest<HTMLElement>('[data-notice-id],[data-show-place]')

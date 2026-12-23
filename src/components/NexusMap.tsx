@@ -48,18 +48,10 @@ function errorLikelyAccessTokenIssue(message: string): boolean {
 const GAMLA_STAN_CENTER: mapboxgl.LngLatLike = [18.071, 59.325]
 const DEFAULT_ZOOM = 15.2
 
-export type FocusRequest = {
-  nodeId: string
-  /** Monotonic token so re-clicking the same node re-opens its popup. */
-  token: number
-}
-
 export type NexusMapProps = {
   mapGraph: NexusGraph
   /** Map-marked peer to pulse when the focused graph entity has no coords (e.g. a person → linked place). */
   highlightTargetId: string | null
-  /** Ease to this node and open its popup (kept pending across map rebuilds, e.g. after a year jump). */
-  focusRequest?: FocusRequest | null
   onMarkerHover?: (nodeId: string | null) => void
   /** Newspaper notices tallied per street (see lib/noticeStreetLayer); null hides the layer. */
   noticeLayer?: NoticeLayerProps | null
@@ -98,7 +90,6 @@ function escapeHtml(text: string): string {
 export function NexusMap({
   mapGraph,
   highlightTargetId,
-  focusRequest,
   onMarkerHover,
   noticeLayer = null,
   onOpenNotice,
@@ -112,8 +103,6 @@ export function NexusMap({
   const highlightTargetRef = useRef<string | null>(null)
   const onMarkerHoverRef = useRef(onMarkerHover)
   const graphControllerRef = useRef<NexusHistoricalGraphController | null>(null)
-  /** Focus not yet satisfied (its node may only exist after the next graph rebuild). */
-  const pendingFocusRef = useRef<FocusRequest | null>(null)
   const noticeLayerRef = useRef<NoticeLayerProps | null>(noticeLayer)
   const noticeControllerRef = useRef<NoticeLayerController | null>(null)
   const [noticesVisible, setNoticesVisible] = useState(true)
@@ -161,16 +150,6 @@ export function NexusMap({
     highlightTargetRef.current = highlightTargetId
     onMarkerHoverRef.current = onMarkerHover
   }, [highlightTargetId, onMarkerHover])
-
-  useLayoutEffect(() => {
-    if (!focusRequest) return
-    pendingFocusRef.current = focusRequest
-    // Try immediately; if the node isn't on the map yet (year jump in flight),
-    // the request stays pending and is retried after the graph reinstalls.
-    if (graphControllerRef.current?.openPopup(focusRequest.nodeId)) {
-      pendingFocusRef.current = null
-    }
-  }, [focusRequest])
 
   useLayoutEffect(() => {
     const el = containerRef.current
@@ -376,11 +355,6 @@ export function NexusMap({
           })
           graphControllerRef.current = controller
           teardownHistorical = controller.dispose
-          // Satisfy a focus request that arrived before this rebuild (e.g. a ghost-click year jump).
-          const pending = pendingFocusRef.current
-          if (pending && controller.openPopup(pending.nodeId)) {
-            pendingFocusRef.current = null
-          }
         } catch (histErr) {
           console.error('[NexusMap] failed to add historical graph layers', histErr)
         }

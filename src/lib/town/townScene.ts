@@ -114,7 +114,6 @@ export type TownController = {
   setTallies: (tallies: StreetTally[], points: Map<string, [lng: number, lat: number]>) => void
   setStreetsVisible: (visible: boolean) => void
   setOpenStreet: (place: string | null) => void
-  flyTo: (target: THREE.Vector3, distance?: number) => void
   resetView: () => void
   /** Keeps an element at a point in the town, every frame. Pass null to let go. */
   pin: (element: HTMLElement | null, point: THREE.Vector3 | null) => void
@@ -156,7 +155,7 @@ export async function createTown(container: HTMLElement, options: TownOptions = 
   /** From the harbour side, far enough back for the whole island to fit the panel's shape. */
   const home = () => {
     const across = Math.tan((camera.fov * Math.PI) / 360) * camera.aspect
-    const distance = THREE.MathUtils.clamp(320 / across, 560, 900)
+    const distance = THREE.MathUtils.clamp(320 / across, 700, 900)
     const target = new THREE.Vector3(-50, 5, 5)
     const position = new THREE.Vector3(0.75, 0.42, 0.42).normalize().multiplyScalar(distance).add(target)
     return { position, target }
@@ -606,12 +605,6 @@ export async function createTown(container: HTMLElement, options: TownOptions = 
     setOpenStreet: (place) => {
       opened = place
       streets.setState(hovered, opened)
-    },
-    flyTo: (target, distance = 190) => {
-      const direction = camera.position.clone().sub(controls.target).setY(0).normalize()
-      const to = target.clone().addScaledVector(direction, distance * 0.8)
-      to.y = target.y + distance * 0.62
-      fly(to, target.clone().setY(Math.min(target.y, 30)))
     },
     resetView: () => {
       const { position, target } = home()
