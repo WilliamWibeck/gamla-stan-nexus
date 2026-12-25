@@ -91,23 +91,41 @@ NOT_A_REWRITE = re.compile(
     r"|(?:skicka|klistra in|dela|meddela|ange) (?:gärna )?(?:hela )?(?:original)?text|som (?:en )?(?:AI|språkmodell)\b"
     r"|jag kan (?:tyvärr )?inte (?:skriva om|omarbeta|modernisera)|här är (?:den |en )?(?:modern|omskriv)"
     r"|den moderna texten|(?:din|dina|dessa) instruktion|texten är (?:så |för |alltför )?(?:allvarligt |mycket )?(?:skadad|trasig|korrupt|ofullständig)"
-    r"|\bOCR\b",
+    r"|\bOCR\b|originaltext|1700-tal|bästa tolkn?ing|modern(?:iserad)? (?:lättläst )?svenska:|denna text\b"
+    r"|jag kan (?:tyvärr )?inte (?:be)?(?:svara på|svara din|svara den|tyda|återge|med säkerhet)"
+    r"|[\[(][^\])]*\btexten\b[^\])]*[\])]|[\u4e00-\u9fff]",
     re.I,
 )
 
 
-def plain(original: str, modern: str) -> str:
-    """The answer without Markdown: the model likes to set headings in bold ("**Till salu finns:**")."""
+def letter_groups(text: str) -> set[str]:
+    """Three-letter groups, with old and new spelling and common OCR slips evened out."""
+    text = text.lower()
+    for old, new in (("hw", "v"), ("w", "v"), ("fv", "v"), ("ß", "ss"), ("q", "k"), ("c", "k"), ("f", "s"), ("dt", "t")):
+        text = text.replace(old, new)
+    text = re.sub(r"[^a-zåäö0-9]", "", text)
+    return {text[i : i + 3] for i in range(len(text) - 2)}
+
+
+def clean_answer(original: str, modern: str) -> str | None:
+    """The rewrite without Markdown, "" if the model calls the notice unreadable, or None if the answer
+    is something else: a comment on the task, or a text the model made up."""
     if "*" not in original:
-        modern = modern.replace("*", "")
-    return re.sub(r"^#+ ", "", modern, flags=re.M).strip()
-
-
-def is_rewrite(original: str, modern: str) -> bool:
-    """False if the answer talks about the task instead of rewriting the notice."""
+        modern = modern.replace("*", "")  # it likes to set headings in bold
+    modern = re.sub(r"^#+ ", "", modern, flags=re.M).strip()
+    if not modern or re.fullmatch(r"\W*oläsligt\W*", modern, re.I):
+        return ""
     if len(modern) > 200 + 2 * len(original):
-        return False
-    return not NOT_A_REWRITE.search(modern) or bool(NOT_A_REWRITE.search(original))
+        return None
+    if NOT_A_REWRITE.search(modern) and not NOT_A_REWRITE.search(original):
+        return None
+    # In the full Qwen run, made-up notices shared under a third of the letter groups; the median is 0.7.
+    if len(original) >= 60:
+        before, after = letter_groups(original), letter_groups(modern)
+        if len(before & after) < min(len(before), len(after)) / 3:
+            return None
+    return modern
+
 
 # vLLM's context is 8192 tokens (run_gpu_modernize.sh); the longest notice and the prompt need up to
 # about 3800 of them.
@@ -293,10 +311,9 @@ def main() -> int:
 
     # Earlier runs could save a comment about the task as if it were the notice: do those again.
     texts = {r["id"]: notice_text(r) for r in records}
-    done = {rid: plain(texts.get(rid, ""), modern) for rid, modern in done.items()}
-    bad = [rid for rid, modern in done.items() if not is_rewrite(texts.get(rid, ""), modern)]
-    for rid in bad:
-        del done[rid]
+    checked = {rid: clean_answer(texts.get(rid, ""), modern) for rid, modern in done.items()}
+    bad = [rid for rid, modern in checked.items() if modern is None]
+    done = {rid: modern for rid, modern in checked.items() if modern is not None}
     if bad:
         print(f"{len(bad)} saved answers are not rewrites, doing them again", flush=True)
 
@@ -320,11 +337,9 @@ def main() -> int:
         tmp.replace(out)
 
     def save_result(rid: str, modern: str | None, problem: str) -> None:
-        modern = plain(texts[rid], modern) if modern else modern
-        if modern and re.fullmatch(r"\W*oläsligt\W*", modern, re.I):
-            done[rid] = ""
-        elif modern and is_rewrite(texts[rid], modern):
-            done[rid] = modern
+        cleaned = clean_answer(texts[rid], modern) if modern else None
+        if cleaned is not None:
+            done[rid] = cleaned
         else:
             problem = f"not a rewrite: {modern}" if modern else problem
             failed.append(f"{rid}: {problem}"[:300])
