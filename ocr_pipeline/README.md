@@ -190,5 +190,18 @@ python3 ocr_pipeline/vision_read_test.py read --model qwen/qwen4-max    # option
 python3 ocr_pipeline/vision_read_test.py score --show 20
 ```
 
-Today's models, letters only (case and punctuation ignored): 6.0% wrong in the newspapers (3.2%
-without one tilted page, where lines were mixed together) and 0.7% in the court protocols.
+Result, 25 December 2026 (letters only; case and punctuation ignored):
+
+| | Newspapers: wrong letters | lines with no error | Court protocols: wrong letters | lines with no error |
+|---|---|---|---|---|
+| Today's models | 6.0% | 21% | 0.7% | 87% |
+| `qwen/qwen4-35b-a3b` | 3.4% | 26% | 39.4% | 3% |
+
+- Court protocols: keep today's models. Qwen invents text, and on 2 of the 20 pages it ran to the token limit
+  (those two are left out for both).
+- Newspapers: the gain comes from one tilted page, where today's models mix lines together (47% wrong,
+  confidence 0.59). On the other 19 pages today's models have 3.2% wrong and Qwen between 2.6% and 3.7%,
+  worked out from its total and its worst lines, so there is no clear difference.
+- `mean_conf` in `pages/*.json` points out such pages: 9 of the 1,892 are at 0.59 or lower, 102 below 0.75.
+  Only one page in that range was tested, so try more before replacing any text.
+- The 40 pages cost about $0.02.
