@@ -192,3 +192,35 @@ Roughly 27,000 notices a year, estimated at $2–3 with either model (December 2
 
 On a rented GPU instead: `./run_gpu_modernize.sh ../data_sources/da_1792/htr/records.json` (`LIMIT=200` for a
 test), then copy `modern.json` back.
+
+## Could a hosted Qwen model do the reading? (`vision_read_test.py`)
+
+A test of 40 pages (20 from Dagligt Allehanda, March 1792, and 20 from the Svea hovrätt protocols) against
+200 lines transcribed from the scans, five random lines per page (`data_sources/reading_test/truth.json`).
+Claude did the transcribing, without seeing any model's reading; a person has not checked it.
+
+Put `OPENROUTER_API_KEY=...` in `.env`, then from the repository root:
+
+```bash
+python3 -m pip install requests
+python3 ocr_pipeline/vision_read_test.py read --limit 1                 # one page per source first
+python3 ocr_pipeline/vision_read_test.py read                           # qwen/qwen4-35b-a3b
+python3 ocr_pipeline/vision_read_test.py read --model qwen/qwen4-max    # optional, about ten times the price
+python3 ocr_pipeline/vision_read_test.py score --show 20
+```
+
+Result, 25 December 2026 (letters only; case and punctuation ignored):
+
+| | Newspapers: wrong letters | lines with no error | Court protocols: wrong letters | lines with no error |
+|---|---|---|---|---|
+| Today's models | 6.0% | 21% | 0.7% | 87% |
+| `qwen/qwen4-35b-a3b` | 3.4% | 26% | 39.4% | 3% |
+
+- Court protocols: keep today's models. Qwen invents text, and on 2 of the 20 pages it ran to the token limit
+  (those two are left out for both).
+- Newspapers: the gain comes from one tilted page, where today's models mix lines together (47% wrong,
+  confidence 0.59). On the other 19 pages today's models have 3.2% wrong and Qwen between 2.5% and 3.7%,
+  worked out from its total and its worst lines, so there is no clear difference.
+- `mean_conf` in `pages/*.json` points out such pages: 9 of the 1,892 are at 0.59 or lower, 102 below 0.75.
+  Only one page in that range was tested, so try more before replacing any text.
+- The 40 pages cost about $0.02.
