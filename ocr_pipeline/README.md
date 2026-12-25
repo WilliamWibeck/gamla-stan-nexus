@@ -200,7 +200,7 @@ Result, 25 December 2026 (letters only; case and punctuation ignored):
 - Court protocols: keep today's models. Qwen invents text, and on 2 of the 20 pages it ran to the token limit
   (those two are left out for both).
 - Newspapers: the gain comes from one tilted page, where today's models mix lines together (47% wrong,
-  confidence 0.59). On the other 19 pages today's models have 3.2% wrong and Qwen between 2.6% and 3.7%,
+  confidence 0.59). On the other 19 pages today's models have 3.2% wrong and Qwen between 2.5% and 3.7%,
   worked out from its total and its worst lines, so there is no clear difference.
 - `mean_conf` in `pages/*.json` points out such pages: 9 of the 1,892 are at 0.59 or lower, 102 below 0.75.
   Only one page in that range was tested, so try more before replacing any text.
