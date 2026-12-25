@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import hashlib
 import html
 import json
 import random
@@ -29,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "ocr_pipeline"))
 sys.path.insert(0, str(ROOT / "tools"))
 from build_notices import kb_services, scan_base  # noqa: E402
-from stage3_modernize import notice_text, pick_sample  # noqa: E402
+from stage3_modernize import is_rewrite, notice_text, pick_sample  # noqa: E402
 
 
 def figures(text: str) -> collections.Counter:
@@ -42,8 +43,12 @@ def join_lines(text: str) -> str:
 
 
 def flags(record: dict, modern: str) -> list[str]:
+    if not modern:
+        return []  # called unreadable by the model: the map shows the printed text
     original = join_lines(notice_text(record))
     out = []
+    if not is_rewrite(original, modern):
+        out.append("svaret är ingen omskrivning")
     before, after = figures(original), figures(modern)
     if lost := before - after:
         out.append("siffror saknas: " + ", ".join(lost.elements()))
@@ -128,7 +133,8 @@ def main() -> int:
     flagged = {m: {rid: flags(by_id[rid], t) for rid, t in texts.items() if rid in by_id} for m, texts in samples.items()}
     for m, by_notice in flagged.items():
         kinds = collections.Counter(f.split(":")[0] if ":" in f else "längd eller oläsligt" for fs in by_notice.values() for f in fs)
-        print(f"{m}: {len(by_notice)} texts, {sum(map(bool, by_notice.values()))} flagged {dict(kinds)}")
+        print(f"{m}: {len(by_notice)} texts, {sum(map(bool, by_notice.values()))} flagged {dict(kinds)}, "
+              f"{sum(not t for t in samples[m].values())} unreadable")
 
     # Only notices that every model has answered can be compared.
     common = [rid for rid in pick_sample(records, args.size) if all(rid in t for t in samples.values())]
@@ -149,11 +155,12 @@ def main() -> int:
         random.Random(rid).shuffle(order)
         for letter, m in zip("ABCDEF", order):
             flag = f'<p class="flag">Flaggat: {html.escape("; ".join(flagged[m][rid]))}</p>' if flagged[m][rid] else ""
-            name = html.escape(f"{m}|{rid}")
+            # A judgement belongs to this exact text, so a new test run starts unjudged.
+            name = html.escape(f"{m}|{rid}|{hashlib.sha1(samples[m][rid].encode()).hexdigest()[:8]}")
             radios = "".join(
                 f'<label><input type="radio" name="{name}" value="{v}" data-model="{m}" data-random="{int(rid in is_random)}"> {t}</label>'
                 for v, t in (("ok", "Rätt"), ("style", "Språkligt skavande"), ("fact", "Sakfel")))
-            columns.append(f"<div><b>Modern {letter}</b><p>{html.escape(samples[m][rid])}</p>{flag}{radios}</div>")
+            columns.append(f"<div><b>Modern {letter}</b><p>{html.escape(samples[m][rid] or "(Oläsligt enligt modellen. Kartan visar originalet.)")}</p>{flag}{radios}</div>")
         kind = "slumpvald" if rid in is_random else "flaggad"
         items.append(f'<article><div class="meta">{i}. {html.escape(md.get("issue_date") or "")}, {kind}{link}</div>'
                      f'<div class="texts">{"".join(columns)}</div></article>')
