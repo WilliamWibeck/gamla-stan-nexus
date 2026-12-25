@@ -4,7 +4,7 @@
 Reads stage 2's records.json and sends each notice's original text (as the OCR read it) to a language
 model, asking for the same notice in plain modern Swedish. Three providers:
 
-  openrouter  Qwen3 30B through OpenRouter's API. Needs OPENROUTER_API_KEY.
+  openrouter  Qwen4 35B through OpenRouter's API. Needs OPENROUTER_API_KEY.
   claude      Claude Haiku through Anthropic's batch API (half price, usually done within an hour,
               at most a day). Needs ANTHROPIC_API_KEY and `pip install anthropic`.
   vllm        Qwen3 30B on a rented GPU, see run_gpu_modernize.sh. No key.
@@ -52,7 +52,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MODEL = {
     "vllm": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
-    "openrouter": "qwen/qwen3-30b-a3b-instruct-2507",
+    "openrouter": "qwen/qwen4-35b-a3b",
     "claude": "claude-haiku-5-5",
 }
 DEFAULT_URL = {"vllm": "http://localhost:8000/v1", "openrouter": "https://openrouter.ai/api/v1"}
@@ -81,7 +81,7 @@ Original:
 MAX_ANSWER = 4096
 
 _lock = threading.Lock()
-_usage = {"prompt_tokens": 0, "completion_tokens": 0}
+_usage = {"prompt_tokens": 0, "completion_tokens": 0, "reasoning_tokens": 0}
 
 
 class Truncated(Exception):
@@ -112,6 +112,10 @@ def call_llm(url: str, model: str, prompt: str, max_tokens: int, key: str | None
     headers = {}
     if key:
         headers["Authorization"] = f"Bearer {key}"
+        # The model reasons by default, which is billed as output. Use only providers that honour
+        # these settings; others would silently ignore them.
+        body["reasoning"] = {"effort": "none"}
+        body["provider"] = {"require_parameters": True}
     else:
         body["chat_template_kwargs"] = {"enable_thinking": False}  # vLLM only
     last = None
@@ -126,6 +130,7 @@ def call_llm(url: str, model: str, prompt: str, max_tokens: int, key: str | None
             with _lock:
                 _usage["prompt_tokens"] += u.get("prompt_tokens", 0)
                 _usage["completion_tokens"] += u.get("completion_tokens", 0)
+                _usage["reasoning_tokens"] += (u.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0
             choice = data["choices"][0]
             if choice.get("finish_reason") == "length":
                 raise Truncated(f"answer cut off at {max_tokens} tokens")
