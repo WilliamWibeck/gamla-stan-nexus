@@ -64,6 +64,8 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
   const [weather, setWeather] = useState<Weather>('clear')
   const [engraving, setEngraving] = useState(false)
   const [streetNames, setStreetNames] = useState(true)
+  /** Phones only: the explanations or the view controls, one at a time. Wider screens show both. */
+  const [panel, setPanel] = useState<'about' | 'view' | null>(null)
 
   useEffect(() => {
     const container = containerRef.current
@@ -74,8 +76,14 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
       container,
       {
         onStreetHover: setHovered,
-        onStreetClick: (place, point) => setOpen(place && point ? { kind: 'street', id: place, point } : null),
-        onMarkerClick: (id, point) => setOpen({ kind: 'marker', id, point }),
+        onStreetClick: (place, point) => {
+          setOpen(place && point ? { kind: 'street', id: place, point } : null)
+          setPanel(null)
+        },
+        onMarkerClick: (id, point) => {
+          setOpen({ kind: 'marker', id, point })
+          setPanel(null)
+        },
       },
       abort.signal,
     )
@@ -209,6 +217,12 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
     if (target?.dataset.showPlace) onShowNoticePlace?.(target.dataset.showPlace)
   }
 
+  const togglePanel = (which: 'about' | 'view') => {
+    setOpen(null)
+    setPanel((p) => (p === which ? null : which))
+  }
+  const aboutText = panel === 'about' ? '' : 'max-md:hidden'
+
   const hoveredTally = hovered && hovered !== openTally?.place ? tallies.byPlace.get(hovered) : undefined
   const elsewhere = noticeLayer ? noticeLayer.placed - tallies.shown : 0
 
@@ -239,10 +253,20 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
         </div>
       )}
 
-      <div className="absolute left-3 top-3 z-10 flex max-w-[240px] flex-col gap-2">
+      <div className="absolute left-3 top-3 z-10 flex max-w-[240px] flex-col gap-2 max-md:right-3 max-md:max-w-none max-md:pointer-events-none max-md:max-h-[calc(100%-5.75rem)] max-md:items-start max-md:gap-1.5 max-md:overflow-y-auto max-md:*:pointer-events-auto max-md:*:shrink-0">
         <div className={`${PANEL} px-2.5 py-2`}>
-          <p className="font-[family-name:var(--font-nexus-serif)] text-[15px] leading-tight text-amber-100">Gamla Stan, c. 1780</p>
-          <p className={`${MONO} mt-1 text-[9px] leading-snug text-stone-500`}>
+          <div className="flex items-center gap-3">
+            <p className="font-[family-name:var(--font-nexus-serif)] text-[15px] leading-tight text-amber-100">Gamla Stan, c. 1780</p>
+            <button
+              type="button"
+              aria-expanded={panel === 'about'}
+              className={`${toggleClass(panel === 'about')} md:hidden`}
+              onClick={() => togglePanel('about')}
+            >
+              About
+            </button>
+          </div>
+          <p className={`${MONO} ${aboutText} mt-1 text-[9px] leading-snug text-stone-500`}>
             The town stays in 1780 whichever year you pick. Drag to move, scroll to zoom, right-drag to turn.
           </p>
         </div>
@@ -257,12 +281,12 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
               />
               Notices by street · {noticeLayer.periodLabel}
             </label>
-            <p className={`${MONO} mt-1 text-[9px] leading-snug text-stone-500`}>
+            <p className={`${MONO} ${aboutText} mt-1 text-[9px] leading-snug text-stone-500`}>
               {tallies.shown.toLocaleString('sv-SE')} of {noticeLayer.total.toLocaleString('sv-SE')} notices name a place in the
               town. Wider and brighter = more notices, colour = most common kind.
               {elsewhere > 0 && ` ${elsewhere.toLocaleString('sv-SE')} more name places outside it: see the modern map.`}
             </p>
-            <label className={`${MONO} mt-1.5 flex cursor-pointer items-center gap-2 text-[9px] uppercase tracking-wider text-stone-300`}>
+            <label className={`${MONO} ${aboutText} mt-1.5 flex cursor-pointer items-center gap-2 text-[9px] uppercase tracking-wider text-stone-300`}>
               <input
                 type="checkbox"
                 checked={lotsVisible}
@@ -273,7 +297,7 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
               By house (1729 lot numbers)
             </label>
             {lotsVisible && noticesVisible && lots?.year === noticeLayer.year && (
-              <p className={`${MONO} mt-1 text-[9px] leading-snug text-stone-500`}>
+              <p className={`${MONO} ${aboutText} mt-1 text-[9px] leading-snug text-stone-500`}>
                 {noticeLots
                   ? `${noticeLots.size.toLocaleString('sv-SE')} houses named by number in these notices, as orange squares.`
                   : `No notices from ${noticeLayer.year} are placed on houses yet.`}
@@ -281,7 +305,7 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
             )}
           </div>
         )}
-        <div className={`${PANEL} px-2.5 py-2`}>
+        <div className={`${PANEL} ${aboutText} px-2.5 py-2`}>
           <label className={`${MONO} flex cursor-pointer items-center gap-2 text-[9px] uppercase tracking-wider text-stone-300`}>
             <input
               type="checkbox"
@@ -299,22 +323,28 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
           </p>
         </div>
         {mapGraph.nodes.length > 0 && (
-          <p className={`${PANEL} ${MONO} px-2.5 py-2 text-[9px] leading-snug text-stone-400`}>
+          <p className={`${PANEL} ${MONO} ${aboutText} px-2.5 py-2 text-[9px] leading-snug text-stone-400`}>
             {mapGraph.nodes.length.toLocaleString('sv-SE')} people, places and events are on the modern map.
           </p>
         )}
       </div>
 
       {hoveredTally && (
-        <div className={`${PANEL} ${MONO} pointer-events-none absolute right-3 top-12 z-10 px-2.5 py-1.5 text-[10px] text-stone-200`}>
+        <div className={`${PANEL} ${MONO} pointer-events-none absolute right-3 top-12 z-10 px-2.5 py-1.5 text-[10px] text-stone-200 max-md:hidden`}>
           {hoveredTally.place} · {hoveredTally.total.toLocaleString('sv-SE')} notice{hoveredTally.total === 1 ? '' : 's'}
         </div>
       )}
 
-      <div ref={popupRef} className="absolute left-0 top-0 z-20 w-[276px]" hidden={!isOpen} onClick={onPopupClick}>
+      {/* On phones the popup is docked at the top instead of following its place, and scrolls inside. */}
+      <div
+        ref={popupRef}
+        className="absolute left-0 top-0 z-20 w-[276px] max-md:left-3 max-md:right-3 max-md:top-3 max-md:flex max-md:max-h-[min(65%,calc(100%-5.75rem))] max-md:w-auto max-md:transform-none!"
+        hidden={!isOpen}
+        onClick={onPopupClick}
+      >
         {openCards && (
           <>
-            <div className="custom-scrollbar flex max-h-[min(70vh,440px)] flex-col gap-1 overflow-y-auto">
+            <div className="custom-scrollbar flex max-h-[min(70vh,440px)] flex-col gap-1 overflow-y-auto max-md:max-h-none max-md:min-w-0 max-md:flex-1">
               {openCards.map((html, i) => (
                 <div key={i} dangerouslySetInnerHTML={{ __html: html }} />
               ))}
@@ -334,7 +364,18 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
         )}
       </div>
 
-      <div className={`${PANEL} absolute bottom-7 left-3 z-10 flex max-w-[calc(100%-1.5rem)] flex-wrap items-center gap-1.5 px-2.5 py-2`}>
+      <button
+        type="button"
+        aria-expanded={panel === 'view'}
+        className={`${toggleClass(panel === 'view')} absolute bottom-8 right-3 z-10 bg-[#070608]/90 py-2.5 md:hidden`}
+        onClick={() => togglePanel('view')}
+      >
+        Light &amp; view
+      </button>
+
+      <div
+        className={`${PANEL} absolute bottom-7 left-3 z-10 flex max-w-[calc(100%-1.5rem)] flex-wrap items-center gap-1.5 px-2.5 py-2 max-md:bottom-[4.75rem] ${panel === 'view' ? '' : 'max-md:hidden'}`}
+      >
         <label className={`${MONO} flex items-center gap-2 text-[10px] text-stone-300`}>
           <span className="w-9 tabular-nums">{clock(hour)}</span>
           <input
@@ -364,7 +405,7 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
         </button>
       </div>
 
-      <p className={`${MONO} absolute bottom-1 left-3 z-10 rounded bg-[#070608]/75 px-1.5 text-[9px] text-stone-200`}>
+      <p className={`${MONO} absolute bottom-1 left-3 z-10 rounded bg-[#070608]/75 px-1.5 text-[9px] text-stone-200 max-md:right-3 max-md:w-fit max-md:text-[8px] max-md:leading-tight`}>
         ©{' '}
         <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer" className="underline">
           OpenStreetMap contributors

@@ -393,8 +393,10 @@ function App() {
     onShowNoticePlace: showNoticePlace,
   }
 
-  // From tablet width up the notices keep a readable width and the map takes the rest.
+  // On phones the notices sit under the map, or fold to a bar.
+  // From tablet width up they keep a readable width and the map takes the rest.
   const mainGridStyle = {
+    '--main-rows': noticesOpen ? '1.2fr 1fr' : 'minmax(0,1fr) auto',
     '--main-cols': noticesOpen ? 'minmax(0,1fr) clamp(300px,30%,460px)' : 'minmax(0,1fr) auto',
   } as CSSProperties
 
@@ -437,7 +439,7 @@ function App() {
 
   return (
     <div className="flex h-dvh min-h-dvh w-full flex-col overflow-hidden bg-[#09080b] text-stone-200">
-      <div className="flex min-h-0 min-w-0 flex-1">
+      <div className="flex min-h-0 min-w-0 flex-1 max-md:flex-col">
         <NexusSidebar
           categoryCounts={sidebarCategoryCounts}
           activeCategories={activeCategories}
@@ -447,7 +449,7 @@ function App() {
         />
 
         <div
-          className="grid min-h-0 min-w-0 flex-1 grid-cols-1 grid-rows-[1.2fr_1fr] md:grid-cols-(--main-cols) md:grid-rows-1"
+          className="grid min-h-0 min-w-0 flex-1 grid-cols-1 grid-rows-(--main-rows) md:grid-cols-(--main-cols) md:grid-rows-1"
           style={mainGridStyle}
         >
           <div className="relative min-h-0 min-w-0 border-b border-stone-800/55 md:border-b-0 md:border-r">
@@ -461,7 +463,7 @@ function App() {
             <div
               role="group"
               aria-label="Map"
-              className="absolute right-3 top-3 z-20 flex overflow-hidden rounded border border-stone-700 bg-[#070608]/90 font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider max-md:bottom-24 max-md:top-auto"
+              className="absolute right-3 top-3 z-20 flex overflow-hidden rounded border border-stone-700 bg-[#070608]/90 font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider max-md:bottom-8 max-md:left-3 max-md:right-auto max-md:top-auto"
             >
               {(['town', 'modern'] as const).map((mode) => (
                 <button
@@ -469,7 +471,7 @@ function App() {
                   type="button"
                   aria-pressed={mapMode === mode}
                   onClick={() => switchMap(mode)}
-                  className={`cursor-pointer px-2.5 py-1.5 ${mapMode === mode ? 'bg-amber-900/70 text-amber-100' : 'text-stone-400 hover:text-stone-200'}`}
+                  className={`cursor-pointer px-2.5 py-1.5 max-md:py-2.5 ${mapMode === mode ? 'bg-amber-900/70 text-amber-100' : 'text-stone-400 hover:text-stone-200'}`}
                 >
                   {mode === 'town' ? '3D 1780' : 'Modern map'}
                 </button>
@@ -490,15 +492,17 @@ function App() {
             </div>
           ) : (
             <>
-              <div className="relative min-h-0 min-w-0 border-stone-800/55 max-md:block md:hidden">
-                <NexusEventLedger
-                  nodes={ledgerNodes}
-                openRequest={noticeOpen}
-                toolbar={noticeToolbar}
-                  highlightId={highlightId}
-                  onHighlightChange={setHighlightId}
-                />
-              </div>
+              <button
+                type="button"
+                onClick={() => setNoticesOpen(true)}
+                className="flex items-center gap-2 px-4 py-3 text-stone-400 md:hidden"
+              >
+                <Newspaper className="size-4 text-violet-400" aria-hidden />
+                <span className="font-[family-name:var(--font-nexus-serif)] text-sm font-semibold tracking-wide text-stone-200">
+                  Show notices
+                </span>
+                <ChevronLeft className="ml-auto size-3.5 rotate-90" aria-hidden />
+              </button>
               <div className="hidden min-h-0 w-9 shrink-0 flex-col items-center md:flex">
               <button
                 type="button"

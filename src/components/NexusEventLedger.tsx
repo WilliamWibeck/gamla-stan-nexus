@@ -338,7 +338,7 @@ export function NexusEventLedger({
             title="Collapse notices"
             className="rounded border border-stone-700/70 bg-stone-950/80 p-1.5 text-stone-400 transition-colors hover:border-stone-600 hover:text-stone-100"
           >
-            <ChevronRight className="size-3.5" aria-hidden />
+            <ChevronRight className="size-3.5 max-md:rotate-90" aria-hidden />
           </button>
         )}
       </header>
