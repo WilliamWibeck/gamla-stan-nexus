@@ -163,8 +163,14 @@ Today's reading: 19 of 38 names found, 28 extra households, 3 of 23 head ages an
 ## Stage 3: modern Swedish (optional, on the card)
 
 `stage3_modernize.py` writes a plain modern-Swedish version of every notice into `modern.json` beside
-`records.json`. The original text is never changed; `tools/build_notices.py` adds the modern version as
-`modern`, and the notice list shows it by default (marked machine-written) with the printed text one click away.
+`records.json`. The original text is never changed. The map leaves the modern version out unless you run
+`tools/build_notices.py --with-modern`; the notice list then still shows the printed text first, with the modern
+one a click away and marked as machine-written.
+
+It is left out because the model guesses. In the full 1792 run with Qwen4 35B (Claude's own reading against the
+OCR text, not the scans): of the 3,938 texts that passed checks on OCR confidence, names, figures, length and
+unknown words, 60 were read and about 13 had a factual error. Much stricter checks left 218 texts, with about
+2 errors in 50.
 
 It runs on any computer through an API, no GPU needed. Put the keys in `.env` in the repository root (git
 ignores it):

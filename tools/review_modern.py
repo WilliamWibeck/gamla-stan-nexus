@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "ocr_pipeline"))
 sys.path.insert(0, str(ROOT / "tools"))
 from build_notices import kb_services, scan_base  # noqa: E402
-from stage3_modernize import is_rewrite, notice_text, pick_sample  # noqa: E402
+from stage3_modernize import clean_answer, notice_text, pick_sample  # noqa: E402
 
 
 def figures(text: str) -> collections.Counter:
@@ -47,7 +47,7 @@ def flags(record: dict, modern: str) -> list[str]:
         return []  # called unreadable by the model: the map shows the printed text
     original = join_lines(notice_text(record))
     out = []
-    if not is_rewrite(original, modern):
+    if clean_answer(original, modern) is None:
         out.append("svaret är ingen omskrivning")
     before, after = figures(original), figures(modern)
     if lost := before - after:
