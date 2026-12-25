@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
 """Stage 3: a modern-Swedish version of every notice, for reading.
 
-Reads stage 2's records.json and sends each notice's original text (as the OCR read it) to an open
-model on vLLM's OpenAI-compatible API, asking for the same notice in plain modern Swedish. Many
-notices go in parallel so vLLM can batch them.
+Reads stage 2's records.json and sends each notice's original text (as the OCR read it) to a language
+model, asking for the same notice in plain modern Swedish. Three providers:
+
+  openrouter  Qwen4 35B through OpenRouter's API. Needs OPENROUTER_API_KEY.
+  claude      Claude Haiku through Anthropic's batch API (half price, usually done within an hour,
+              at most a day). Needs ANTHROPIC_API_KEY and `pip install anthropic`.
+  vllm        Qwen3 30B on a rented GPU, see run_gpu_modernize.sh. No key.
+
+Keys are read from the environment or from .env in the repository root, which git ignores.
 
 The original text is never changed: the modern version is stored beside it, keyed by notice id, in
 <out>/modern.json, and tools/build_notices.py adds it to the map data as "modern". The app shows it
@@ -16,14 +22,25 @@ What the model is told:
 - add nothing: no explanations, no guesses about who or why.
 
 Resumable: notices already in modern.json are skipped, and the file is written every 500 notices.
+An answer cut off at the token limit is asked for again with more room, and counts as failed (not
+saved) if it is still cut off, so a re-run tries it again.
 
-Usage (with a vLLM server running, see run_gpu_modernize.sh):
-  python stage3_modernize.py --records ../data_sources/da_1792/htr/records.json
+--sample N does a quality test instead: a fixed choice of N notices, half random and half difficult,
+written to modern_sample.<provider>.json, which the map does not read. Review it with
+tools/review_modern.py.
+
+Usage:
+  python stage3_modernize.py --records ../data_sources/da_1792/htr/records.json --provider openrouter --sample 200
+  python stage3_modernize.py --records ../data_sources/da_1792/htr/records.json --provider claude --sample 200
+  python stage3_modernize.py --records ../data_sources/da_1792/htr/records.json --provider claude
 """
 from __future__ import annotations
 
 import argparse
 import json
+import os
+import random
+import re
 import sys
 import threading
 import time
@@ -32,7 +49,15 @@ from pathlib import Path
 
 import requests
 
-DEFAULT_MODEL = "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8"
+ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_MODEL = {
+    "vllm": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+    "openrouter": "qwen/qwen4-35b-a3b",
+    "claude": "claude-haiku-5-5",
+}
+DEFAULT_URL = {"vllm": "http://localhost:8000/v1", "openrouter": "https://openrouter.ai/api/v1"}
+DEFAULT_WORKERS = {"vllm": 128, "openrouter": 16}
+KEY_NAME = {"openrouter": "OPENROUTER_API_KEY", "claude": "ANTHROPIC_API_KEY"}
 
 PROMPT = """Här är en annons ur en svensk dagstidning ({paper}, {date}). Texten är OCR-läst från
 1700-talstryck: gammal stavning (w för v, hw, qw, fv, dt), långt s läst som f, och ibland trasiga ord.
@@ -51,58 +76,185 @@ Svara bara med den moderna texten.
 Original:
 {text}"""
 
+# vLLM's context is 8192 tokens (run_gpu_modernize.sh); the longest notice and the prompt need up to
+# about 3800 of them.
+MAX_ANSWER = 4096
+
 _lock = threading.Lock()
-_usage = {"prompt_tokens": 0, "completion_tokens": 0}
+_usage = {"prompt_tokens": 0, "completion_tokens": 0, "reasoning_tokens": 0}
 
 
-def call_llm(url: str, model: str, prompt: str, max_tokens: int, retries: int = 3) -> str:
+class Truncated(Exception):
+    """The answer hit the token limit, so its end is missing."""
+
+
+class Rejected(Exception):
+    """The service refuses every request like this one (bad key, no credit, unknown model)."""
+
+
+def load_env_file() -> None:
+    path = ROOT / ".env"
+    if not path.exists():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if "=" in line and not line.lstrip().startswith("#"):
+            k, v = line.split("=", 1)
+            os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
+def call_llm(url: str, model: str, prompt: str, max_tokens: int, key: str | None = None, retries: int = 3) -> str:
     body = {
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
         "temperature": 0,
         "max_tokens": max_tokens,
-        "chat_template_kwargs": {"enable_thinking": False},
     }
+    headers = {}
+    if key:
+        headers["Authorization"] = f"Bearer {key}"
+        # The model reasons by default, which is billed as output. Use only providers that honour
+        # these settings; others would silently ignore them.
+        body["reasoning"] = {"effort": "none"}
+        body["provider"] = {"require_parameters": True}
+    else:
+        body["chat_template_kwargs"] = {"enable_thinking": False}  # vLLM only
     last = None
     for attempt in range(retries + 1):
         try:
-            r = requests.post(f"{url}/chat/completions", json=body, timeout=600)
+            r = requests.post(f"{url}/chat/completions", json=body, headers=headers, timeout=600)
+            if r.status_code in (400, 401, 402, 403, 404):
+                raise Rejected(f"{r.status_code}: {r.text[:300]}")
             r.raise_for_status()
             data = r.json()
             u = data.get("usage") or {}
             with _lock:
                 _usage["prompt_tokens"] += u.get("prompt_tokens", 0)
                 _usage["completion_tokens"] += u.get("completion_tokens", 0)
-            text = (data["choices"][0]["message"]["content"] or "").strip()
+                _usage["reasoning_tokens"] += (u.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0
+            choice = data["choices"][0]
+            if choice.get("finish_reason") == "length":
+                raise Truncated(f"answer cut off at {max_tokens} tokens")
+            text = (choice["message"]["content"] or "").strip()
             if text.startswith("Modern text:"):
                 text = text[len("Modern text:"):].strip()
             return text
+        except (Truncated, Rejected):
+            raise  # the same request would end the same way
         except Exception as exc:  # noqa: BLE001 - server busy, timeouts
             last = exc
             time.sleep(2 * (attempt + 1))
     raise RuntimeError(f"LLM call failed after {retries + 1} attempts: {last}")
 
 
+def run_claude_batch(todo: list[tuple], model: str, state: Path, save_result) -> None:
+    """Send all notices as one batch and wait for it. The batch id is kept in `state`, so a run
+    stopped while waiting picks up the same batch instead of paying for a new one."""
+    import anthropic
+
+    client = anthropic.Anthropic()
+    if state.exists():
+        job = json.loads(state.read_text(encoding="utf-8"))
+        print(f"Picking up batch {job['batch']}", flush=True)
+    else:
+        batch = client.messages.batches.create(requests=[
+            {
+                "custom_id": f"n{i}",
+                "params": {
+                    "model": model,
+                    # The answer is about as long as the input, and a token is at least a character.
+                    "max_tokens": 512 + len(text),
+                    "thinking": {"type": "disabled"},
+                    "messages": [{"role": "user", "content": PROMPT.format(paper=paper, date=date, text=text)}],
+                },
+            }
+            for i, (_, paper, date, text) in enumerate(todo)
+        ])
+        job = {"batch": batch.id, "ids": [rid for rid, *_ in todo]}
+        state.write_text(json.dumps(job), encoding="utf-8")
+        print(f"Sent batch {batch.id}. You can stop and run the same command later to fetch it.", flush=True)
+
+    while (batch := client.messages.batches.retrieve(job["batch"])).processing_status != "ended":
+        print(f"  waiting, {batch.request_counts.processing} notices left", flush=True)
+        time.sleep(30)
+
+    for entry in client.messages.batches.results(job["batch"]):
+        rid = job["ids"][int(entry.custom_id[1:])]
+        if entry.result.type != "succeeded":
+            detail = entry.result.error.error.message if entry.result.type == "errored" else ""
+            save_result(rid, None, f"{entry.result.type} {detail}".strip())
+            continue
+        msg = entry.result.message
+        _usage["prompt_tokens"] += msg.usage.input_tokens
+        _usage["completion_tokens"] += msg.usage.output_tokens
+        text = "".join(b.text for b in msg.content if b.type == "text").strip()
+        ok = msg.stop_reason == "end_turn" and text
+        save_result(rid, text if ok else None, f"stopped with {msg.stop_reason}")
+
+
+def notice_text(record: dict) -> str:
+    return ((record.get("metadata") or {}).get("original_spelling") or "").strip()
+
+
+def pick_sample(records: list[dict], n: int, random_only: bool = False) -> list[str]:
+    """The same n notices every time: half random (they show the error rate), half difficult (they
+    show where the model breaks): poor OCR, long texts, many figures, Gamla stan addresses. The random
+    ones come first."""
+    rng = random.Random(1792)
+    pool = sorted((r for r in records if len(notice_text(r)) >= 8), key=lambda r: r["id"])
+    rng.shuffle(pool)
+    n = min(n, len(pool))
+    picked = {r["id"]: r for r in pool[: n - n // 2]}
+    if random_only:
+        return list(picked)
+    hard = [
+        lambda r: ((r.get("metadata") or {}).get("ocr_conf") or 1) < 0.75,
+        lambda r: len(notice_text(r)) > 1200,
+        lambda r: len(re.findall(r"\d+", notice_text(r))) >= 8,
+        lambda r: (r.get("metadata") or {}).get("where") == "gamla_stan",
+    ]
+    for i, is_hard in enumerate(hard):
+        want = len(picked) + (n - len(picked)) // (len(hard) - i)
+        for r in pool:
+            if len(picked) >= want:
+                break
+            if r["id"] not in picked and is_hard(r):
+                picked[r["id"]] = r
+    for r in pool:  # too few difficult ones in a small file
+        if len(picked) >= n:
+            break
+        picked.setdefault(r["id"], r)
+    return list(picked)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--records", required=True, help="stage 2 records.json")
-    ap.add_argument("--out", help="Output file (default: modern.json beside records.json)")
-    ap.add_argument("--url", default="http://localhost:8000/v1", help="vLLM OpenAI-compatible base URL")
-    ap.add_argument("--model", default=DEFAULT_MODEL, help="Model name as served by vLLM")
-    ap.add_argument("--workers", type=int, default=128, help="Notices sent in parallel")
+    ap.add_argument("--out", help="Output file (default: modern.json beside records.json, or modern_sample.<provider>.json with --sample)")
+    ap.add_argument("--provider", choices=sorted(DEFAULT_MODEL), default="vllm")
+    ap.add_argument("--url", help="OpenAI-compatible base URL (vllm and openrouter)")
+    ap.add_argument("--model", help="Model name at the provider")
+    ap.add_argument("--workers", type=int, help="Notices sent in parallel (not for claude)")
     ap.add_argument("--limit", type=int, default=0, help="Only the first N notices still to do")
+    ap.add_argument("--sample", type=int, default=0, help="Quality test: a fixed choice of N notices, half random, half difficult")
     args = ap.parse_args()
+    args.model = args.model or DEFAULT_MODEL[args.provider]
+    load_env_file()
+    key = os.environ.get(KEY_NAME[args.provider]) if args.provider in KEY_NAME else None
+    if args.provider in KEY_NAME and not key:
+        sys.exit(f"{KEY_NAME[args.provider]} is missing: put it in {ROOT / '.env'} or the environment")
 
     records_path = Path(args.records)
-    out = Path(args.out) if args.out else records_path.with_name("modern.json")
-    records = json.loads(records_path.read_text())
-    done: dict[str, str] = json.loads(out.read_text()) if out.exists() else {}
+    out = Path(args.out) if args.out else records_path.with_name(f"modern_sample.{args.provider}.json" if args.sample else "modern.json")
+    records = json.loads(records_path.read_text(encoding="utf-8"))
+    done: dict[str, str] = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
+
+    sample = set(pick_sample(records, args.sample)) if args.sample else None
 
     todo = []
     for r in records:
         md = r.get("metadata") or {}
-        text = (md.get("original_spelling") or "").strip()
-        if r["id"] in done or len(text) < 8:
+        text = notice_text(r)
+        if r["id"] in done or len(text) < 8 or (sample is not None and r["id"] not in sample):
             continue
         todo.append((r["id"], md.get("source_paper") or "", md.get("issue_date") or r.get("date") or "", text))
     if args.limit:
@@ -114,39 +266,62 @@ def main() -> int:
 
     def save() -> None:
         tmp = out.with_suffix(".tmp")
-        tmp.write_text(json.dumps(done, ensure_ascii=False))
+        tmp.write_text(json.dumps(done, ensure_ascii=False), encoding="utf-8")
         tmp.replace(out)
+
+    def save_result(rid: str, modern: str | None, problem: str) -> None:
+        if modern:
+            done[rid] = modern
+        else:
+            failed.append(f"{rid}: {problem}"[:300])
 
     def work(item):
         rid, paper, date, text = item
         # Output is about as long as the input; leave room, but stop runaway answers.
-        max_tokens = min(2048, 64 + len(text) // 2)
-        return rid, call_llm(args.url, args.model, PROMPT.format(paper=paper, date=date, text=text), max_tokens)
+        prompt = PROMPT.format(paper=paper, date=date, text=text)
+        max_tokens = min(MAX_ANSWER, 256 + len(text))
+        url = args.url or DEFAULT_URL[args.provider]
+        try:
+            return call_llm(url, args.model, prompt, max_tokens, key)
+        except Truncated:
+            if max_tokens == MAX_ANSWER:
+                raise
+            return call_llm(url, args.model, prompt, MAX_ANSWER, key)
 
-    with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        futures = [pool.submit(work, it) for it in todo]
-        for k, f in enumerate(as_completed(futures), 1):
-            try:
-                rid, modern = f.result()
-                if modern:
-                    done[rid] = modern
-            except Exception as exc:  # noqa: BLE001
-                failed.append(str(exc)[:200])
-            if k % 500 == 0 or k == len(todo):
-                save()
-                mins = (time.time() - t0) / 60
-                print(f"[{k}/{len(todo)}] {mins:.1f} min, {k / max(mins, 1e-9) * 60:.0f} notices/hour, tokens {_usage}", flush=True)
+    if args.provider == "claude":
+        if todo:
+            state = out.with_name(f"{out.stem}_batch.json")
+            run_claude_batch(todo, args.model, state, save_result)
+            save()
+            state.unlink()  # only once the answers are on disk
+    else:
+        with ThreadPoolExecutor(max_workers=args.workers or DEFAULT_WORKERS[args.provider]) as pool:
+            futures = {pool.submit(work, it): it[0] for it in todo}
+            for k, f in enumerate(as_completed(futures), 1):
+                try:
+                    save_result(futures[f], f.result(), "empty answer")
+                except Rejected as exc:
+                    pool.shutdown(wait=False, cancel_futures=True)
+                    save()
+                    sys.exit(f"Stopped, the service refused the request. {exc}")
+                except Exception as exc:  # noqa: BLE001
+                    save_result(futures[f], None, str(exc))
+                if k % 500 == 0 or k == len(todo):
+                    save()
+                    mins = (time.time() - t0) / 60
+                    print(f"[{k}/{len(todo)}] {mins:.1f} min, {k / max(mins, 1e-9) * 60:.0f} notices/hour, tokens {_usage}", flush=True)
 
     save()
     stats = {
         "notices_done_now": len(todo) - len(failed),
         "failed": len(failed),
+        "errors": failed[:20],
         "modern_total": len(done),
         "seconds": round(time.time() - t0),
         "model": args.model,
         **_usage,
     }
-    out.with_name("modern_stats.json").write_text(json.dumps(stats, indent=1))
+    out.with_name(f"{out.stem}_stats.json").write_text(json.dumps(stats, indent=1), encoding="utf-8")
     print(json.dumps(stats, indent=1))
     return 0 if not failed else 1
 

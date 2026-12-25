@@ -2,7 +2,7 @@
  * Category system for nexus records: every node gets one specific category,
  * derived from structured extraction fields (crime, fire_cause, parish_event,
  * themes) with keyword fallbacks on the Swedish label/description text.
- * Categories drive color coding across the map, mindmap, ledger and filters.
+ * Categories drive color coding across the map, ledger and filters.
  */
 
 export type CategoryId =

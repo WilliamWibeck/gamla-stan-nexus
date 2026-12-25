@@ -66,23 +66,43 @@ function escapeHtml(text: string): string {
   return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
 
-function blocksData(households: MantalHousehold[]): GeoJSON.FeatureCollection {
+export type MantalBlock = {
+  block: string
+  lng: number
+  lat: number
+  households: MantalHousehold[]
+  /** The block's position is a guess, or most of its households may belong to a neighbour. */
+  estimated: boolean
+}
+
+/** Households per block. Also used by the 3D town (NexusMap3D). */
+export function mantalBlocks(households: MantalHousehold[]): MantalBlock[] {
   const byBlock = new Map<string, MantalHousehold[]>()
   for (const h of households) {
     const list = byBlock.get(h.block)
     if (list) list.push(h)
     else byBlock.set(h.block, [h])
   }
+  return [...byBlock.entries()].map(([block, list]) => ({
+    block,
+    lng: list[0].lng,
+    lat: list[0].lat,
+    households: list,
+    estimated: list[0].placed === 'estimated' || list.filter((h) => h.block_uncertain).length > list.length / 2,
+  }))
+}
+
+function blocksData(households: MantalHousehold[]): GeoJSON.FeatureCollection {
   return {
     type: 'FeatureCollection',
-    features: [...byBlock.entries()].map(([block, list]) => ({
+    features: mantalBlocks(households).map(({ block, lng, lat, households: list, estimated }) => ({
       type: 'Feature',
-      geometry: { type: 'Point', coordinates: [list[0].lng, list[0].lat] },
+      geometry: { type: 'Point', coordinates: [lng, lat] },
       properties: {
         block,
         count: list.length,
         people: list.reduce((n, h) => n + (h.size ?? 1), 0),
-        estimated: list[0].placed === 'estimated' || list.filter((h) => h.block_uncertain).length > list.length / 2,
+        estimated,
       },
     })),
   }
@@ -98,7 +118,8 @@ function householdLine(h: MantalHousehold): string {
   return `<li class="leading-snug" title="${escapeHtml(h.text)}">${escapeHtml(who)}${size}${lot}${scan}</li>`
 }
 
-function popupHtml(block: string, list: MantalHousehold[]): string {
+/** Also used by the 3D town (NexusMap3D). */
+export function mantalBlockPopupHtml(block: string, list: MantalHousehold[]): string {
   const estimated = list[0]?.placed === 'estimated'
   const people = list.reduce((n, h) => n + (h.size ?? 1), 0)
   const unsure = list.filter((h) => h.block_uncertain).length
@@ -116,12 +137,25 @@ function popupHtml(block: string, list: MantalHousehold[]): string {
           : ''
       }
     </div>
-    <div class="mt-1.5 text-[8px] text-stone-500">Mantalslängd 1790, read by machine; abbreviations expanded and the roll's own numbers and notes left out (hover a line for the text as written). Check names against the scan.${
+    <div class="mt-1.5 text-[8px] text-stone-500">Placed by block: the roll does not say which house, and only households with a house number here have been matched to one. Mantalslängd 1790, read by machine; abbreviations expanded and the roll's own numbers and notes left out (hover a line for the text as written). Check names against the scan.${
       estimated ? ' This block no longer exists; its position is estimated from its neighbours.' : ''
     }${
       unsure
         ? ` <span class="text-amber-300/90">${unsure} of these households follow a block heading the OCR missed; many probably belong to neighbouring blocks.</span>`
         : ''
+    }</div>
+  </div>`
+}
+
+/** A household matched by hand to a house. Also used by the 3D town (NexusMap3D). */
+export function mantalHousePopupHtml(h: MantalHousehold): string {
+  if (!h.lot) return ''
+  return `<div class="px-3 py-2 pr-9 font-[family-name:var(--font-nexus-mono)] text-[10px] text-stone-200" style="background:#0c0a09;border:1px solid #292524;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.6)">
+    <div class="font-[family-name:var(--font-nexus-serif)] text-[13px] text-amber-100">${escapeHtml(h.display ?? '')}</div>
+    <div class="mb-1.5 text-[9px] uppercase tracking-[0.18em] text-stone-500">Kvarteret ${escapeHtml(h.block)} · ${escapeHtml(lotNote(h))}</div>
+    <div class="border-t border-stone-800 pt-1.5 italic text-stone-300">“${escapeHtml(h.lot.quote)}”</div>
+    <div class="mt-1.5 text-[8px] text-stone-500">Mantalslängd 1790 household, matched by hand to a 1792 notice that names the same person and trade at this 1729 lot number.${
+      h.image ? ` <a href="${escapeHtml(h.image)}" target="_blank" rel="noreferrer" class="text-amber-300/80 hover:text-amber-200">Roll scan</a>` : ''
     }</div>
   </div>`
 }
@@ -204,7 +238,7 @@ export function installMantalBlockLayer(map: mapboxgl.Map): MantalLayerControlle
     popup?.remove()
     popup = new mapboxgl.Popup({ closeButton: true, closeOnClick: true, className: 'nexus-popup', maxWidth: '320px', offset: 8 })
       .setLngLat(e.lngLat)
-      .setHTML(popupHtml(block, households.filter((h) => h.block === block)))
+      .setHTML(mantalBlockPopupHtml(block, households.filter((h) => h.block === block)))
       .addTo(map)
   }
   const enter = () => (map.getCanvas().style.cursor = 'pointer')
@@ -215,14 +249,7 @@ export function installMantalBlockLayer(map: mapboxgl.Map): MantalLayerControlle
     popup?.remove()
     popup = new mapboxgl.Popup({ closeButton: true, closeOnClick: true, className: 'nexus-popup', maxWidth: '320px', offset: 8 })
       .setLngLat([h.lot.lng, h.lot.lat])
-      .setHTML(`<div class="px-3 py-2 pr-9 font-[family-name:var(--font-nexus-mono)] text-[10px] text-stone-200" style="background:#0c0a09;border:1px solid #292524;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.6)">
-        <div class="font-[family-name:var(--font-nexus-serif)] text-[13px] text-amber-100">${escapeHtml(h.display ?? '')}</div>
-        <div class="mb-1.5 text-[9px] uppercase tracking-[0.18em] text-stone-500">Kvarteret ${escapeHtml(h.block)} · ${escapeHtml(lotNote(h))}</div>
-        <div class="border-t border-stone-800 pt-1.5 italic text-stone-300">“${escapeHtml(h.lot.quote)}”</div>
-        <div class="mt-1.5 text-[8px] text-stone-500">Mantalslängd 1790 household, matched by hand to a 1792 notice that names the same person and trade at this 1729 lot number.${
-          h.image ? ` <a href="${escapeHtml(h.image)}" target="_blank" rel="noreferrer" class="text-amber-300/80 hover:text-amber-200">Roll scan</a>` : ''
-        }</div>
-      </div>`)
+      .setHTML(mantalHousePopupHtml(h))
       .addTo(map)
   }
   map.on('click', LAYER, onClick)
