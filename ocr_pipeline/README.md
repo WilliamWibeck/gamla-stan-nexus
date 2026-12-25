@@ -143,12 +143,33 @@ off by a digit. House numbers often merge the two number columns ("180 1442" for
 
 ## Stage 3: modern Swedish (optional, on the card)
 
-`stage3_modernize.py` writes a plain modern-Swedish version of every notice, using the same model
-as stage 2, into `modern.json` beside `records.json`. The original text is never changed;
-`tools/build_notices.py` adds the modern version as `modern`, and the notice list shows it by default
-(marked machine-written) with the printed text one click away.
+`stage3_modernize.py` writes a plain modern-Swedish version of every notice into `modern.json` beside
+`records.json`. The original text is never changed; `tools/build_notices.py` adds the modern version as
+`modern`, and the notice list shows it by default (marked machine-written) with the printed text one click away.
 
-    ./run_gpu_modernize.sh ../data_sources/da_1792/htr/records.json      # LIMIT=200 for a test
+It runs on any computer through an API, no GPU needed. Put the keys in `.env` in the repository root (git
+ignores it):
 
-Roughly 27,000 notices a year, about as many output tokens as stage 2: around 45–60 minutes on an
-RTX PRO 6000 (about $1.50 a year at $1.50/h). Copy `modern.json` back, then run `tools/build_notices.py`.
+    OPENROUTER_API_KEY=...
+    ANTHROPIC_API_KEY=...
+
+Test the quality first, on the same 200 notices for each model (100 random, 100 difficult):
+
+    pip install requests anthropic
+    cd ocr_pipeline
+    python3 stage3_modernize.py --records ../data_sources/da_1792/htr/records.json --provider openrouter --sample 200
+    python3 stage3_modernize.py --records ../data_sources/da_1792/htr/records.json --provider claude --sample 200
+    python3 ../tools/review_modern.py
+
+The test files (`modern_sample.*`) are not read by the map. `review_modern.py` flags figures and names that
+were lost or added and odd lengths, and writes `modern_review.html`, where the original and each model's
+text stand side by side, without model names, for judging. Then run everything with the better model:
+
+    python3 stage3_modernize.py --records ../data_sources/da_1792/htr/records.json --provider claude
+    cd .. && python3 tools/build_notices.py
+
+Answers cut off at the token limit are never saved. Running the same command again does only what is missing.
+Roughly 27,000 notices a year, estimated at $2–3 with either model (December 2026).
+
+On a rented GPU instead: `./run_gpu_modernize.sh ../data_sources/da_1792/htr/records.json` (`LIMIT=200` for a
+test), then copy `modern.json` back.
