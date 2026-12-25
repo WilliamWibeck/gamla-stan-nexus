@@ -6,6 +6,7 @@ The tax rolls name each household's block with the 1700s spelling as read by the
 
   1. fetches the old-town blocks from Wikidata (cached in data_sources/notices_cache/wd_blocks.json);
   2. maps each spelling in the rolls to today's block through ALIAS, a hand-checked list;
+     The households themselves are put together from two readings of the pages, see mantal_combine.py;
   3. re-reads the block headings ("Qvart: Cygnus.") from the OCR lines, also when "Qvart" was misread,
      and gives each household the last heading above it. Headings the OCR missed or garbled are listed in
      HEADINGS_CHECKED, read by hand from the scans and checked against the register of blocks at the front
@@ -34,9 +35,11 @@ import sys
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from mantal_combine import combine  # noqa: E402
 from mantal_normalize import normalize  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -268,6 +271,14 @@ def metres(a: tuple, b: tuple) -> float:
     return math.hypot((a[0] - b[0]) * 111320, (a[1] - b[1]) * 111320 * math.cos(math.radians(59.32)))
 
 
+def read_households(vol: str) -> list[dict]:
+    """The households of a volume from both readings (see mantal_combine.py), without blocks."""
+    old = json.loads((MANTAL / vol / "households.json").read_text(encoding="utf-8"))
+    repair_scan_splits(vol, old)
+    matched = {m["household"] for m in json.loads(LOT_MATCHES.read_text(encoding="utf-8"))["matches"]}
+    return combine(vol, old, matched)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--no-net", action="store_true")
@@ -278,19 +289,12 @@ def main() -> None:
     spelling_to_key: dict[tuple[str, str], str] = {}
     households: dict[str, list] = {}
     unknown = Counter()
-    for vol in VOLUMES:
-        hh = json.loads((MANTAL / vol / "households.json").read_text(encoding="utf-8"))
-        households[vol] = hh
-        repaired = repair_scan_splits(vol, hh)
-        print(f"{vol}: {repaired} households got back lines spilled onto the previous household at a scan break")
-        changed = reread_headings(vol, hh, today)
-        if changed:
-            print(f"{vol}: {sum(changed.values())} households moved to the block heading above them:")
-            for (old, new), n in changed.most_common():
-                print(f"    {n:4}  {old} -> {new}")
-        kept = [h for h in hh if scan_of(h) not in SKIP_SCANS[vol]]
-        print(f"{vol}: {len(hh) - len(kept)} entries left out (pages photographed twice, lists after the last block)")
-        households[vol] = hh = kept
+    with ProcessPoolExecutor() as pool:   # about half a minute a volume
+        combined = dict(zip(VOLUMES, pool.map(read_households, VOLUMES)))
+    for vol, hh in combined.items():
+        reread_headings(vol, hh, today)
+        # The second reading already left these pages out; this holds if it is ever run again without that.
+        households[vol] = hh = [h for h in hh if scan_of(h) not in SKIP_SCANS[vol]]
         nums = defaultdict(list)
         for h in hh:
             if h["block"]:
@@ -391,8 +395,8 @@ def main() -> None:
                 "lat": entry["lat"], "lng": entry["lng"], "district": h["district"],
                 "head_name": h["head_name"], "head_title": h["head_title"], "widow": h["widow"],
                 "display": norm["display"], "kind": norm["kind"], "title_norm": norm["title"], "name_norm": norm["name"],
-                "size": h["household_size"], "people": [
-                    {k: p.get(k) for k in ("role", "name", "title", "count")} for p in h["people"]],
+                # A household matched by hand to a house had its name checked then.
+                "name_sure": norm["kind"] == "person" and (h["name_sure"] or h["id"] in lot_of), "age": h["head_age"], "size": h["household_size"],
                 "items": h["items"], "text": h["text"], "property": h["property"] or h["property_raw"],
                 "image": h["image_url"], "conf": h.get("ocr_conf"), "block_uncertain": h["id"] in uncertain,
                 "lot": lot_of.get(h["id"]),
@@ -406,6 +410,9 @@ def main() -> None:
         print("Hand-matched households no longer on the map:", missing)
     est = sum(1 for e in register.values() if e["placed"] == "estimated")
     print(f"{len(register)} blocks ({est} estimated), {len(out)} of {total} households placed -> {OUT}")
+    print(f"Names: {sum(o['name_sure'] for o in out)} sure, "
+          f"{sum(o['kind'] == 'person' and not o['name_sure'] for o in out)} unsure; "
+          f"{sum(o['age'] is not None for o in out)} with an age, {sum(o['size'] is not None for o in out)} with a size")
     print(f"{sum(1 for o in out if o['block_uncertain'])} placed households follow a missed block heading: block uncertain")
     for e in sorted(register.values(), key=lambda e: -e["households"]):
         where = f'{e["lat"]:.5f},{e["lng"]:.5f}' if "lat" in e else "not placed"

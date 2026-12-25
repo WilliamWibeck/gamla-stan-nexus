@@ -166,7 +166,24 @@ Result (households are paired by their place on the page, names and ages; ten pa
 | qwen/qwen4-max | 35 of 38 | 8 | 20 of 38 | 16 of 23 | 63 of 101 |
 
 `mantal_read_volumes.py` reads both volumes the same way (about 780 pages, $5) into
-`data_sources/mantal/<key>/reread/`. Run it with `--test` first.
+`data_sources/mantal/<key>/reread/`. Run it with `--test` first. The run of 2026-12-25 (779 pages, $5.12) is
+kept as one file per volume, `data_sources/mantal/<key>/reread.json`.
+
+### The two readings together (`tools/mantal_combine.py`)
+
+The vision model cuts out households and reads ages better, but makes up names it cannot read: of 76 sample
+households it had 22 names wrong, today's reading 8. So the map takes the households from the vision model and
+shows only what the line reader supports. `tools/build_mantal_blocks.py` does this when it builds the map file.
+
+| Shown on the map | on the map | right, 100-household sample | right, ten test pages |
+|---|---|---|---|
+| name, both readings agree | 1,868 | 35 of 35 | 16 of 16 |
+| name, line reader only, marked (?) | 1,345 | 22 of 30 | 7 of 12 |
+| head's age, both agree | 371 | 9 of 10 | 6 of 6 |
+| household size, both agree | 685 | 7 of 9 | not measured |
+
+"Right" for a name means the surname. The sample counts the 76 entries that really are households. The rule for names was chosen with the
+sample at hand; the ten pages are the independent check. 616 more households have no readable name.
 
 ## Stage 3: modern Swedish (optional, on the card)
 
