@@ -141,6 +141,25 @@ plus `scans/<scan>.json` with every line and its box in scan coordinates.
 Limits: ages are read from small digits beside the names at microfilm quality, so many are missing or
 off by a digit. House numbers often merge the two number columns ("180 1442" for 180 / 442).
 
+Measured on 100 random households against the scans (read by Claude, not checked by a person): the head's
+name was right in 50, the household was cut out right in 52, and 21 of 85 ages were right.
+
+Block headings the OCR missed are listed by hand in `tools/build_mantal_blocks.py`, checked against the
+register of blocks bound into the front of each volume. `households.json` keeps the raw reading.
+
+### Can a vision model read the page better? (`mantal_read_test.py`)
+
+Ten pages with 38 households, read by hand in `data_sources/reading_test/mantal_truth.json`. The script
+fetches the pages from Riksarkivet, asks a model on OpenRouter, and scores its answer and today's reading by
+the same rules. The key goes in `.env` (`OPENROUTER_API_KEY=...`):
+
+```bash
+python3 ocr_pipeline/mantal_read_test.py                            # today's reading only, free
+python3 ocr_pipeline/mantal_read_test.py --model qwen/qwen4-max
+```
+
+Today's reading: 19 of 38 names found, 28 extra households, 3 of 23 head ages and 16 of 101 ages in all.
+
 ## Stage 3: modern Swedish (optional, on the card)
 
 `stage3_modernize.py` writes a plain modern-Swedish version of every notice into `modern.json` beside
