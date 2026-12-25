@@ -77,7 +77,7 @@ export function NexusTimeBar({
     month != null ? `${monthLabel(month)} ${year}` : String(year)
 
   return (
-    <div className="z-30 flex shrink-0 flex-col gap-2 border-t border-violet-950/35 bg-[#070608]/96 px-4 py-3 backdrop-blur-md">
+    <div className="z-30 flex shrink-0 flex-col gap-2 border-t border-violet-950/35 bg-[#070608]/96 px-4 py-3 backdrop-blur-md max-md:px-3 max-md:py-2">
       <div className="flex items-center gap-4">
         <button
           type="button"
@@ -148,7 +148,7 @@ export function NexusTimeBar({
       </div>
 
       {showMonthPicker && monthButtons.length > 0 && (
-        <div className="flex flex-wrap items-center gap-1.5 border-t border-stone-800/40 pt-2 pl-12 sm:pl-[4.5rem]">
+        <div className="flex flex-wrap items-center gap-1.5 border-t border-stone-800/40 pt-2 pl-12 sm:pl-[4.5rem] max-md:flex-nowrap max-md:overflow-x-auto max-md:pl-0! max-md:[scrollbar-width:none] max-md:*:shrink-0">
           <span className="mr-1 font-[family-name:var(--font-nexus-mono)] text-[8px] uppercase tracking-[0.14em] text-stone-600">
             Month
           </span>
