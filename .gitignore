@@ -58,6 +58,10 @@ data_sources/**/*.jpeg
 data_sources/**/*.pdf
 data_sources/**/*.log
 
+# Modern-Swedish quality test (ocr_pipeline/stage3_modernize.py --sample, tools/review_modern.py)
+modern_sample*.json
+modern_review.html
+
 # Generated app data: rebuild with `npm run network` and `python3 tools/build_notices.py`
 public/network/
 public/notices/
