@@ -23,6 +23,10 @@ export type MantalHousehold = {
   /** person: a readable name; role: only a title or role ("Hustru"); none: a thing or unreadable. */
   kind?: 'person' | 'role' | 'none'
   widow: boolean
+  /** Two separate readings of the page agree on the surname. False: only one reading has it. */
+  name_sure: boolean
+  /** The head's age and the number of people, only when both readings agree. */
+  age: number | null
   size: number | null
   items: string[]
   text: string
@@ -101,35 +105,38 @@ function blocksData(households: MantalHousehold[]): GeoJSON.FeatureCollection {
       properties: {
         block,
         count: list.length,
-        people: list.reduce((n, h) => n + (h.size ?? 1), 0),
         estimated,
       },
     })),
   }
 }
 
+const isNamed = (h: MantalHousehold) => (h.kind ?? 'person') === 'person'
+
 function householdLine(h: MantalHousehold): string {
   const who = h.display || '(no readable name)'
-  const size = h.size && h.size > 1 ? ` <span class="text-stone-500">· ${h.size}</span>` : ''
+  const unsure = isNamed(h) && !h.name_sure
+  const mark = unsure ? ' <span class="text-amber-300/90">(?)</span>' : ''
+  const age = h.age ? `, ${h.age}` : ''
+  const size = h.size && h.size > 1 ? ` <span class="text-stone-500">· ${h.size} people</span>` : ''
   const scan = h.image
     ? ` <a href="${escapeHtml(h.image)}" target="_blank" rel="noreferrer" class="text-amber-300/80 hover:text-amber-200">scan</a>`
     : ''
   const lot = h.lot ? ` <span class="text-amber-300/90">· ${escapeHtml(lotNote(h))}</span>` : ''
-  return `<li class="leading-snug" title="${escapeHtml(h.text)}">${escapeHtml(who)}${size}${lot}${scan}</li>`
+  return `<li class="leading-snug" title="${escapeHtml(h.text)}"><span${unsure ? ' class="text-stone-400"' : ''}>${escapeHtml(who)}${age}</span>${mark}${size}${lot}${scan}</li>`
 }
 
 /** Also used by the 3D town (NexusMap3D). */
 export function mantalBlockPopupHtml(block: string, list: MantalHousehold[]): string {
   const estimated = list[0]?.placed === 'estimated'
-  const people = list.reduce((n, h) => n + (h.size ?? 1), 0)
   const unsure = list.filter((h) => h.block_uncertain).length
   // Older data files have no kind: treat every entry as named.
-  const named = list.filter((h) => (h.kind ?? 'person') === 'person')
-  const unnamed = list.filter((h) => (h.kind ?? 'person') !== 'person')
+  const named = list.filter(isNamed)
+  const unnamed = list.filter((h) => !isNamed(h))
   const roleOnly = unnamed.filter((h) => h.kind === 'role').length
   return `<div class="px-3 py-2 pr-9 font-[family-name:var(--font-nexus-mono)] text-[10px] text-stone-200" style="background:#0c0a09;border:1px solid #292524;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.6)">
     <div class="font-[family-name:var(--font-nexus-serif)] text-[13px] text-sky-100">Kvarteret ${escapeHtml(block)}</div>
-    <div class="mb-1.5 text-[9px] uppercase tracking-[0.18em] text-stone-500">${list.length} households · ${people} people · 1790</div>
+    <div class="mb-1.5 text-[9px] uppercase tracking-[0.18em] text-stone-500">${list.length} households · 1790</div>
     <div class="custom-scrollbar max-h-64 overflow-y-auto border-t border-stone-800 pt-1.5">
       <ul class="flex flex-col gap-0.5">${named.map(householdLine).join('')}</ul>${
         unnamed.length
@@ -137,7 +144,7 @@ export function mantalBlockPopupHtml(block: string, list: MantalHousehold[]): st
           : ''
       }
     </div>
-    <div class="mt-1.5 text-[8px] text-stone-500">Placed by block: the roll does not say which house, and only households with a house number here have been matched to one. Mantalslängd 1790, read by machine; abbreviations expanded and the roll's own numbers and notes left out (hover a line for the text as written). Check names against the scan.${
+    <div class="mt-1.5 text-[8px] text-stone-500">Placed by block: the roll does not say which house, and only households with a house number here have been matched to one. Mantalslängd 1790, read by machine; abbreviations expanded and the roll's own numbers and notes left out (hover a line for the text as written). Two readings of each page were compared: names marked <span class="text-amber-300/90">(?)</span> are in only one of them and are often wrong, and ages and household sizes are shown only where both agree. Check names against the scan.${
       estimated ? ' This block no longer exists; its position is estimated from its neighbours.' : ''
     }${
       unsure
