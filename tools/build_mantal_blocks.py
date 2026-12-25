@@ -7,7 +7,9 @@ The tax rolls name each household's block with the 1700s spelling as read by the
   1. fetches the old-town blocks from Wikidata (cached in data_sources/notices_cache/wd_blocks.json);
   2. maps each spelling in the rolls to today's block through ALIAS, a hand-checked list;
   3. re-reads the block headings ("Qvart: Cygnus.") from the OCR lines, also when "Qvart" was misread,
-     and gives each household the last heading above it;
+     and gives each household the last heading above it. Headings the OCR missed or garbled are listed in
+     HEADINGS_CHECKED, read by hand from the scans and checked against the register of blocks at the front
+     of each volume. Pages photographed twice and the clerks' lists after the last block are left out;
   4. places the few blocks that no longer exist (merged or renamed since 1790) between the blocks that come
      just before and after them in the roll. The clerks walked from block to block, so blocks that follow
      each other in the roll are neighbours: matched pairs lie a median 50-55 m apart;
@@ -61,11 +63,50 @@ ALIAS = {
     "Cadinus": "Cadmus", "Auroia": "Aurora", "Euredice": "Eurydice", "Pantora": "Pandora",
     "Pallamedes": "Palamedes", "Garinnades": "Ganymedes", "Ganimedes": "Ganymedes", "Pan:": "Pan",
     "Pallas": None, "Polyphenius": None, "Wulcanus": None, "Kornhamn": None, "Qvarnhuset": None,
+    "Rådstufvan": "Rådstugan", "Dedalus": "Daedalus", "Riddareholmen": "Gråmunkeholmen",
+    "Kongl. Slottet": "Tre Kronor", "Wågen": None, "Mars": None,
 }
 # Blocks gone since 1790: the name to show.
 GONE = {
     "Pallas": {"name": "Pallas"}, "Wulcanus": {"name": "Vulcanus"}, "Polyphenius": {"name": "Polyphemus"},
     "Kornhamn": {"name": "Kornhamn"}, "Qvarnhuset": {"name": "Qvarnhuset"},
+    "Wågen": {"name": "Vågen"}, "Mars": {"name": "Mars"},
+}
+
+# Shown under a name people know rather than the block's own.
+SHOWN_AS = {"Gråmunkeholmen": "Riddarholmen", "Tre Kronor": "Kungliga slottet"}
+
+# Block headings the OCR missed or misread, read by hand from the scans in December 2026:
+# volume -> {(scan, OCR line the block starts at): spelling, or None where the OCR saw a heading that is not one}.
+# With these, every block in the registers bound into the volumes (A0057129_0005, A0057130_0005) that has
+# households is found, in the register's order.
+HEADINGS_CHECKED: dict[str, dict[tuple[int, int], str | None]] = {
+    "1790-staden-inre-ostra": {
+        (6, 6): "Rådstufvan",
+        (50, 13): "Atlas",            # read "Åttas"
+        (286, 2): "Æolus",            # read "Acolus"
+        (326, 31): "Wågen",
+        (400, 2): "Kongl. Slottet",
+    },
+    "1790-staden-sodra-vastra": {
+        (19, 7): "Latona",
+        (157, 1): "Dedalus",          # heading and first lines of the page missed by the OCR
+        (212, 31): None,              # a note in the margin about property in Ganymedes; still Pomona
+        (237, 3): "Pyreneus",
+        (280, 12): "Lychaon",
+        (301, 9): "Atomena",          # heading missed by the OCR, between lines 8 and 9
+        (352, 4): "Riddareholmen",    # Pallas above it is only an empty city lot
+        (377, 30): "Mars",
+    },
+}
+# Long runs under one heading that the registers confirm: Perseus fills pages 158-194 of the first volume.
+LONG_RUN_CHECKED = {"Perseus"}
+# Scans that hold no households of their own: pages photographed twice (the other photo is kept), one page
+# struck out and written again (A0057130_0179), and the lists after the last block: people already entered
+# above, with a reference to their folio, and property in other parts of Stockholm.
+SKIP_SCANS: dict[str, set[int]] = {
+    "1790-staden-inre-ostra": {37, 38, 218, 302, 335, 367, 391, *range(413, 442)},
+    "1790-staden-sodra-vastra": {79, 80, 92, 112, 113, 179, 309, 310, 311, 312, 313, 314, *range(395, 399)},
 }
 
 SPARQL = """SELECT ?item ?itemLabel ?coord WHERE {
@@ -183,9 +224,14 @@ def repair_scan_splits(vol: str, hh: list[dict]) -> int:
     return fixed
 
 
+def scan_of(h: dict) -> int:
+    return int(h["bildid"][-5:])
+
+
 def reread_headings(vol: str, hh: list[dict], today: dict) -> Counter:
     """Re-read the block headings ("Qvart: Cygnus.") from the OCR lines, which the household step only
-    caught when "Qvart" was read exactly; here "Evart:", "vart:", "Svart:", "Zvart:" count too. Each
+    caught when "Qvart" was read exactly; here "Evart:", "vart:", "Svart:", "Zvart:" count too.
+    HEADINGS_CHECKED overrides the OCR. Each
     household then takes the last heading before its first line. Returns how many households changed."""
     known = {fold(k): k for k in list(ALIAS) + list(today) + list(GONE)}
     headings = []  # (scan number, line n, spelling that ALIAS/today/GONE resolves)
@@ -198,6 +244,9 @@ def reread_headings(vol: str, hh: list[dict], today: dict) -> Counter:
             hit = difflib.get_close_matches(fold(m.group(1)), known, 1, 0.75)
             if hit:
                 headings.append((scan, line["n"], known[hit[0]]))
+    checked = HEADINGS_CHECKED[vol]
+    headings = [x for x in headings if (x[0], x[1]) not in checked]
+    headings += [(scan, n, name) for (scan, n), name in checked.items() if name]
     headings.sort()
     changed = Counter()
     for h in hh:
@@ -239,6 +288,9 @@ def main() -> None:
             print(f"{vol}: {sum(changed.values())} households moved to the block heading above them:")
             for (old, new), n in changed.most_common():
                 print(f"    {n:4}  {old} -> {new}")
+        kept = [h for h in hh if scan_of(h) not in SKIP_SCANS[vol]]
+        print(f"{vol}: {len(hh) - len(kept)} entries left out (pages photographed twice, lists after the last block)")
+        households[vol] = hh = kept
         nums = defaultdict(list)
         for h in hh:
             if h["block"]:
@@ -253,7 +305,7 @@ def main() -> None:
                 unknown[spelling] += sum(1 for h in hh if h["block"] == spelling)
                 continue
             entry = register.setdefault(key, {
-                "name": key, "spellings_1790": [], "volumes": [], "households": 0, "house_numbers": None,
+                "name": SHOWN_AS.get(key, key), "spellings_1790": [], "volumes": [], "households": 0, "house_numbers": None,
                 **({"wikidata": today[key]["qid"], "lat": today[key]["lat"], "lng": today[key]["lng"],
                     "placed": "wikidata"} if key in today else {"placed": "estimated"})})
             entry["spellings_1790"] = sorted(set(entry["spellings_1790"]) | {spelling})
@@ -299,10 +351,10 @@ def main() -> None:
         run: list[dict] = []
         for h in hh + [None]:
             if run and (h is None or h["block"] != run[0]["block"]):
-                span = int(run[-1]["bildid"][-5:]) - int(run[0]["bildid"][-5:]) + 1
+                span = scan_of(run[-1]) - scan_of(run[0]) + 1
                 distinct = len({n for x in run for n in numbers(x["property"])})
                 # A real large block still shows its own house numbers as the run goes on.
-                if span > LONG_RUN and distinct < span / 3:
+                if span > LONG_RUN and distinct < span / 3 and run[0]["block"] not in LONG_RUN_CHECKED:
                     uncertain.update(x["id"] for x in run)
                     key = spelling_to_key.get((vol, run[0]["block"]))
                     if key:
@@ -349,6 +401,9 @@ def main() -> None:
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     total = sum(len(h) for h in households.values())
+    missing = [h for h in lot_of if h not in {o["id"] for o in out}]
+    if missing:
+        print("Hand-matched households no longer on the map:", missing)
     est = sum(1 for e in register.values() if e["placed"] == "estimated")
     print(f"{len(register)} blocks ({est} estimated), {len(out)} of {total} households placed -> {OUT}")
     print(f"{sum(1 for o in out if o['block_uncertain'])} placed households follow a missed block heading: block uncertain")
