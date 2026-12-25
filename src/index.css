@@ -455,3 +455,86 @@ body {
   background: #efe3c8e6;
   text-shadow: none;
 }
+
+/* Blocks and houses over the 3D town (src/lib/town/townMarkers.ts moves them). The canvas takes the pointer. */
+.nexus-town-markers {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  isolation: isolate;
+}
+
+.nexus-town-markers button {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+/* A soft ring for a whole block, never a pin: the households are somewhere in it. */
+.nexus-town-markers .block {
+  border: 1.5px solid #7dd3fc;
+  border-radius: 9999px;
+  background: rgba(8, 47, 73, 0.62);
+  color: #e0f2fe;
+}
+
+.nexus-town-markers .block.uncertain {
+  border-style: dashed;
+  background: rgba(8, 47, 73, 0.38);
+}
+
+.nexus-town-markers .house {
+  border: 1px solid #0c0a09;
+  border-radius: 2px;
+  background: #d97706;
+}
+
+.nexus-town-markers .house.uncertain {
+  opacity: 0.6;
+}
+
+.nexus-town-markers .house.matched {
+  border-color: #fff7ed;
+  background: #fbbf24;
+}
+
+.nexus-town-markers .hover,
+.nexus-town-markers .open,
+.nexus-town-markers button:focus-visible {
+  outline: 2px solid #fef3c7;
+  outline-offset: 1px;
+}
+
+.nexus-town-markers .block.hover,
+.nexus-town-markers .block.open {
+  background: rgba(3, 105, 161, 0.88);
+}
+
+.nexus-town-markers .count {
+  font-family: var(--font-nexus-mono);
+  font-size: 10px;
+  line-height: 1;
+}
+
+.nexus-town-markers .name {
+  position: absolute;
+  top: 100%;
+  margin-top: 2px;
+  display: none;
+  white-space: nowrap;
+  color: #e0f2fe;
+  font-family: var(--font-nexus-mono);
+  font-size: 10px;
+  text-shadow: 0 0 4px #0b181c, 0 0 3px #0b181c, 0 0 2px #0b181c;
+}
+
+.nexus-town-markers .named .name {
+  display: block;
+}

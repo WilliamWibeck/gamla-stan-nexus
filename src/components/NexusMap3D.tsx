@@ -1,9 +1,18 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Vector3 } from 'three'
 
+import {
+  loadMantal1790,
+  mantalBlockPopupHtml,
+  mantalBlocks,
+  mantalHousePopupHtml,
+  type MantalHousehold,
+} from '../lib/mantalBlockLayer'
+import { groupByLot, loadNoticeLots, noticeLotPopupHtml } from '../lib/noticeLotLayer'
 import type { PlaceTally } from '../lib/notices'
 import { noticeStreetPopupHtml } from '../lib/noticeStreetLayer'
 import { insideTown, lngLatToTown } from '../lib/town/townGeo'
+import type { TownMarker } from '../lib/town/townMarkers'
 import { createTown, type TownController, type Weather } from '../lib/town/townScene'
 import type { StreetTally } from '../lib/town/townStreets'
 import type { NexusMapProps } from './NexusMap'
@@ -28,9 +37,15 @@ const TOGGLE = `${MONO} cursor-pointer rounded border px-2 py-1 text-[9px] upper
 const toggleClass = (on: boolean) =>
   `${TOGGLE} ${on ? 'border-amber-600/70 bg-amber-950/60 text-amber-100' : 'border-stone-800 text-stone-400 hover:text-stone-200'}`
 
+/** What is open: a street by name, or a marker by id ("block:Iris", "house:inre 25"). */
+type Open = { kind: 'street' | 'marker'; id: string; point: Vector3 }
+
+const NO_HOUSEHOLDS: MantalHousehold[] = []
+
 /**
  * Gamla Stan around 1780 in 3D. Takes the same props as NexusMap, so App can swap the two. Shows the
- * notices as lit streets; people, events, houses and households are still only on the modern map.
+ * notices as lit streets or on their 1729 house lots, and the 1790 households by block; people and
+ * events are still only on the modern map.
  */
 export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowNoticePlace }: NexusMapProps) {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -38,9 +53,13 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
   const [town, setTown] = useState<TownController | null>(null)
   const [failed, setFailed] = useState(false)
   const [attempt, setAttempt] = useState(0)
-  const [open, setOpen] = useState<{ place: string; point: Vector3 } | null>(null)
+  const [open, setOpen] = useState<Open | null>(null)
   const [hovered, setHovered] = useState<string | null>(null)
   const [noticesVisible, setNoticesVisible] = useState(true)
+  const [lotsVisible, setLotsVisible] = useState(false)
+  const [householdsVisible, setHouseholdsVisible] = useState(true)
+  const [households, setHouseholds] = useState<MantalHousehold[] | null | undefined>(undefined)
+  const [lots, setLots] = useState<{ year: number; placements: Awaited<ReturnType<typeof loadNoticeLots>> } | null>(null)
   const [hour, setHour] = useState(17.5)
   const [weather, setWeather] = useState<Weather>('clear')
   const [engraving, setEngraving] = useState(false)
@@ -58,7 +77,11 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
       {
         onStreetHover: setHovered,
         onStreetClick: (place, point) => {
-          setOpen(place && point ? { place, point } : null)
+          setOpen(place && point ? { kind: 'street', id: place, point } : null)
+          setPanel(null)
+        },
+        onMarkerClick: (id, point) => {
+          setOpen({ kind: 'marker', id, point })
           setPanel(null)
         },
       },
@@ -103,24 +126,94 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
 
   useEffect(() => town?.setTallies(tallies.list, tallies.points), [town, tallies])
 
+  useEffect(() => {
+    let cancelled = false
+    void loadMantal1790().then((list) => {
+      if (!cancelled) setHouseholds(list)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [])
+
+  const noticeYear = noticeLayer?.year
+  useEffect(() => {
+    if (!lotsVisible || noticeYear === undefined) return
+    let cancelled = false
+    void loadNoticeLots(noticeYear).then((placements) => {
+      if (!cancelled) setLots({ year: noticeYear, placements })
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [lotsVisible, noticeYear])
+
+  const blocks = useMemo(() => mantalBlocks(households ?? NO_HOUSEHOLDS), [households])
+  const matched = useMemo(() => (households ?? NO_HOUSEHOLDS).filter((h) => h.lot), [households])
+  const noticeLots = useMemo(
+    () => (lots?.placements && lots.year === noticeLayer?.year ? groupByLot(noticeLayer.notices, lots.placements) : null),
+    [lots, noticeLayer],
+  )
+
+  /** Markers with their popup. A house holds both its matched households and its notices. */
+  const { markers, popups } = useMemo(() => {
+    const markers: TownMarker[] = []
+    const popups = new Map<string, string[]>()
+    if (householdsVisible) {
+      for (const { block, lng, lat, households: list, estimated } of blocks) {
+        const id = `block:${block}`
+        markers.push({ id, kind: 'block', lng, lat, name: block, count: list.length, uncertain: estimated })
+        popups.set(id, [mantalBlockPopupHtml(block, list)])
+      }
+    }
+    const houses = new Map<string, TownMarker>()
+    const addHouse = (district: string, number: string, at: { lng: number; lat: number }, more: Partial<TownMarker>, html: string) => {
+      const id = `house:${district} ${number}`
+      const house = houses.get(id) ?? { id, kind: 'house', lng: at.lng, lat: at.lat, name: `N:o ${number}`, count: 0 }
+      houses.set(id, { ...house, ...more })
+      popups.set(id, [...(popups.get(id) ?? []), html])
+    }
+    if (householdsVisible) {
+      for (const h of matched) if (h.lot) addHouse(h.lot.district, h.lot.number, h.lot, { matched: true }, mantalHousePopupHtml(h))
+    }
+    if (noticesVisible && lotsVisible) {
+      for (const lot of noticeLots?.values() ?? []) {
+        const p = lot.placement
+        addHouse(p.district, p.number, p, { uncertain: p.uncertain }, noticeLotPopupHtml(lot, noticeLayer?.periodLabel ?? ''))
+      }
+    }
+    markers.push(...houses.values())
+    return { markers, popups }
+  }, [blocks, matched, householdsVisible, noticesVisible, lotsVisible, noticeLots, noticeLayer?.periodLabel])
+
+  useEffect(() => town?.setMarkers(markers), [town, markers])
+
   useEffect(() => town?.setHour(hour), [town, hour])
   useEffect(() => town?.setWeather(weather), [town, weather])
   useEffect(() => town?.setEngraving(engraving), [town, engraving])
   useEffect(() => town?.setStreetNames(streetNames), [town, streetNames])
   useEffect(() => town?.setStreetsVisible(noticesVisible), [town, noticesVisible])
 
-  // The popup follows its street as the camera moves, and closes when the filters empty the street.
-  const openTally = open && noticesVisible ? tallies.byPlace.get(open.place) : undefined
+  // The popup follows its street or marker as the camera moves, and closes when the filters empty it.
+  const openTally = open?.kind === 'street' && noticesVisible ? tallies.byPlace.get(open.id) : undefined
+  const openCards = openTally
+    ? [noticeStreetPopupHtml(openTally, noticeLayer?.periodLabel ?? '')]
+    : open?.kind === 'marker'
+      ? popups.get(open.id)
+      : undefined
+  const isOpen = openCards !== undefined
   useEffect(() => {
     if (!town) return
-    town.setOpenStreet(openTally ? openTally.place : null)
-    town.pin(openTally ? popupRef.current : null, openTally && open ? open.point : null)
+    town.setOpenStreet(isOpen && open?.kind === 'street' ? open.id : null)
+    town.setOpenMarker(isOpen && open?.kind === 'marker' ? open.id : null)
+    town.pin(isOpen ? popupRef.current : null, isOpen && open ? open.point : null)
     return () => town.pin(null, null)
-  }, [town, open, openTally])
+  }, [town, open, isOpen])
 
   const onPopupClick = (e: React.MouseEvent) => {
-    const target = (e.target as HTMLElement).closest<HTMLElement>('[data-notice-id],[data-show-place]')
-    if (target?.dataset.noticeId) onOpenNotice?.(target.dataset.noticeId)
+    const target = (e.target as HTMLElement).closest<HTMLElement>('[data-notice-id],[data-notice],[data-show-place]')
+    const noticeId = target?.dataset.noticeId ?? target?.dataset.notice
+    if (noticeId) onOpenNotice?.(noticeId)
     if (target?.dataset.showPlace) onShowNoticePlace?.(target.dataset.showPlace)
   }
 
@@ -160,7 +253,7 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
         </div>
       )}
 
-      <div className="absolute left-3 top-3 z-10 flex max-w-[240px] flex-col gap-2 max-md:right-3 max-md:max-w-none max-md:items-start max-md:gap-1.5">
+      <div className="absolute left-3 top-3 z-10 flex max-w-[240px] flex-col gap-2 max-md:right-3 max-md:max-w-none max-md:pointer-events-none max-md:max-h-[calc(100%-5.75rem)] max-md:items-start max-md:gap-1.5 max-md:overflow-y-auto max-md:*:pointer-events-auto max-md:*:shrink-0">
         <div className={`${PANEL} px-2.5 py-2`}>
           <div className="flex items-center gap-3">
             <p className="font-[family-name:var(--font-nexus-serif)] text-[15px] leading-tight text-amber-100">Gamla Stan, c. 1780</p>
@@ -193,8 +286,42 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
               town. Wider and brighter = more notices, colour = most common kind.
               {elsewhere > 0 && ` ${elsewhere.toLocaleString('sv-SE')} more name places outside it: see the modern map.`}
             </p>
+            <label className={`${MONO} ${aboutText} mt-1.5 flex cursor-pointer items-center gap-2 text-[9px] uppercase tracking-wider text-stone-300`}>
+              <input
+                type="checkbox"
+                checked={lotsVisible}
+                disabled={!noticesVisible}
+                onChange={(e) => setLotsVisible(e.target.checked)}
+                className="accent-amber-500"
+              />
+              By house (1729 lot numbers)
+            </label>
+            {lotsVisible && noticesVisible && lots?.year === noticeLayer.year && (
+              <p className={`${MONO} ${aboutText} mt-1 text-[9px] leading-snug text-stone-500`}>
+                {noticeLots
+                  ? `${noticeLots.size.toLocaleString('sv-SE')} houses named by number in these notices, as orange squares.`
+                  : `No notices from ${noticeLayer.year} are placed on houses yet.`}
+              </p>
+            )}
           </div>
         )}
+        <div className={`${PANEL} ${aboutText} px-2.5 py-2`}>
+          <label className={`${MONO} flex cursor-pointer items-center gap-2 text-[9px] uppercase tracking-wider text-stone-300`}>
+            <input
+              type="checkbox"
+              checked={householdsVisible}
+              onChange={(e) => setHouseholdsVisible(e.target.checked)}
+              className="accent-sky-400"
+            />
+            1790 households by block
+          </label>
+          <p className={`${MONO} mt-1 text-[9px] leading-snug text-stone-500`}>
+            {households === null
+              ? 'The households could not be loaded.'
+              : households &&
+                `${households.length.toLocaleString('sv-SE')} households in ${blocks.length} blocks. A blue circle is a whole block, not a house; dashed = uncertain. Only ${matched.length} households are matched to a house: yellow squares.`}
+          </p>
+        </div>
         {mapGraph.nodes.length > 0 && (
           <p className={`${PANEL} ${MONO} ${aboutText} px-2.5 py-2 text-[9px] leading-snug text-stone-400`}>
             {mapGraph.nodes.length.toLocaleString('sv-SE')} people, places and events are on the modern map.
@@ -208,19 +335,20 @@ export function NexusMap3D({ mapGraph, noticeLayer = null, onOpenNotice, onShowN
         </div>
       )}
 
-      {/* On phones the popup is docked at the top instead of following its street, and scrolls inside. */}
+      {/* On phones the popup is docked at the top instead of following its place, and scrolls inside. */}
       <div
         ref={popupRef}
         className="absolute left-0 top-0 z-20 w-[276px] max-md:left-3 max-md:right-3 max-md:top-3 max-md:flex max-md:max-h-[min(65%,calc(100%-5.75rem))] max-md:w-auto max-md:transform-none!"
-        hidden={!openTally}
+        hidden={!isOpen}
         onClick={onPopupClick}
       >
-        {openTally && (
+        {openCards && (
           <>
-            <div
-              className="max-md:min-w-0 max-md:flex-1 max-md:overflow-y-auto"
-              dangerouslySetInnerHTML={{ __html: noticeStreetPopupHtml(openTally, noticeLayer?.periodLabel ?? '') }}
-            />
+            <div className="custom-scrollbar flex max-h-[min(70vh,440px)] flex-col gap-1 overflow-y-auto max-md:max-h-none max-md:min-w-0 max-md:flex-1">
+              {openCards.map((html, i) => (
+                <div key={i} dangerouslySetInnerHTML={{ __html: html }} />
+              ))}
+            </div>
             <button
               type="button"
               aria-label="Close"

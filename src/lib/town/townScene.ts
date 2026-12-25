@@ -3,6 +3,7 @@ import { MapControls } from 'three/addons/controls/MapControls.js'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 
 import { createCrowd, type TownCrowd, type TownScene } from './townCrowd'
+import { createMarkers, type TownMarker } from './townMarkers'
 import {
   AO_FRAGMENT,
   CAMERA_FAR,
@@ -104,6 +105,8 @@ function loadAssets(): Promise<Assets> {
 export type TownOptions = {
   onStreetHover?: (place: string | null) => void
   onStreetClick?: (place: string | null, point: THREE.Vector3 | null) => void
+  /** A block or house marker. Markers win over the street under them. */
+  onMarkerClick?: (id: string, point: THREE.Vector3) => void
 }
 
 export type TownController = {
@@ -114,6 +117,8 @@ export type TownController = {
   setTallies: (tallies: StreetTally[], points: Map<string, [lng: number, lat: number]>) => void
   setStreetsVisible: (visible: boolean) => void
   setOpenStreet: (place: string | null) => void
+  setMarkers: (markers: TownMarker[]) => void
+  setOpenMarker: (id: string | null) => void
   resetView: () => void
   /** Keeps an element at a point in the town, every frame. Pass null to let go. */
   pin: (element: HTMLElement | null, point: THREE.Vector3 | null) => void
@@ -140,7 +145,8 @@ export async function createTown(container: HTMLElement, options: TownOptions = 
   canvas.setAttribute('aria-label', '3D map of Gamla Stan around 1780. Drag to move, scroll to zoom, right-drag to turn.')
   const labelLayer = document.createElement('div')
   labelLayer.className = 'nexus-town-labels'
-  container.append(canvas, labelLayer)
+  const markers = createMarkers(assets.streets, (id, point) => options.onMarkerClick?.(id, point))
+  container.append(canvas, markers.element, labelLayer)
 
   const scene = new THREE.Scene()
   const fog = new THREE.FogExp2(0xffffff, 0.0006)
@@ -365,7 +371,7 @@ export async function createTown(container: HTMLElement, options: TownOptions = 
     return projected.z < 1 ? [((projected.x + 1) * width) / 2, ((1 - projected.y) * height) / 2] : null
   }
   const placeLabels = () => {
-    const taken: [number, number, number, number][] = []
+    const taken: [number, number, number, number][] = markers.nameBoxes()
     const distance = camera.position.distanceTo(controls.target)
     for (const l of labels) {
       const near = !l.street || (streetNames && distance < l.range && camera.position.distanceTo(l.point) < l.range * 1.45)
@@ -471,28 +477,42 @@ export async function createTown(container: HTMLElement, options: TownOptions = 
     ray.setFromCamera(pointer, camera)
     return streets.pick(ray)
   }
+  const inPanel = (e: PointerEvent): [x: number, y: number] => {
+    const rect = canvas.getBoundingClientRect()
+    return [e.clientX - rect.left, e.clientY - rect.top]
+  }
   let hovered: string | null = null
   let opened: string | null = null
   let pressed: [x: number, y: number] | null = null
   const setHovered = (place: string | null) => {
     if (place === hovered) return
     hovered = place
-    canvas.style.cursor = place ? 'pointer' : ''
     streets.setState(hovered, opened)
     options.onStreetHover?.(place)
   }
   const onPointerMove = (e: PointerEvent) => {
-    if (e.buttons === 0) setHovered(pickAt(e)?.place ?? null)
+    if (e.buttons !== 0) return
+    const marker = markers.pick(...inPanel(e))
+    markers.setHovered(marker?.id ?? null)
+    setHovered(marker ? null : (pickAt(e)?.place ?? null))
+    canvas.style.cursor = marker || hovered ? 'pointer' : ''
   }
-  const onPointerLeave = () => setHovered(null)
+  const onPointerLeave = () => {
+    markers.setHovered(null)
+    setHovered(null)
+  }
   const onPointerDown = (e: PointerEvent) => {
     pressed = e.button === 0 ? [e.clientX, e.clientY] : null
   }
   const onPointerUp = (e: PointerEvent) => {
     // A drag moves the map; only a still click opens a street.
     if (pressed && Math.hypot(e.clientX - pressed[0], e.clientY - pressed[1]) < 5) {
-      const hit = pickAt(e)
-      options.onStreetClick?.(hit?.place ?? null, hit?.point ?? null)
+      const marker = markers.pick(...inPanel(e))
+      if (marker) options.onMarkerClick?.(marker.id, marker.point)
+      else {
+        const hit = pickAt(e)
+        options.onStreetClick?.(hit?.place ?? null, hit?.point ?? null)
+      }
     }
     pressed = null
   }
@@ -553,6 +573,7 @@ export async function createTown(container: HTMLElement, options: TownOptions = 
     renderer.render(postScene, flatCamera)
     renderer.render(streets.scene, camera)
 
+    markers.update(camera, width, height)
     placeLabels()
     if (pinned) {
       const at = toScreen(pinned.point)
@@ -606,6 +627,8 @@ export async function createTown(container: HTMLElement, options: TownOptions = 
       opened = place
       streets.setState(hovered, opened)
     },
+    setMarkers: markers.set,
+    setOpenMarker: markers.setOpen,
     resetView: () => {
       const { position, target } = home()
       fly(position, target)
@@ -638,6 +661,7 @@ export async function createTown(container: HTMLElement, options: TownOptions = 
       renderer.forceContextLoss()
       canvas.remove()
       labelLayer.remove()
+      markers.element.remove()
     },
   }
 }

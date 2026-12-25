@@ -10,13 +10,13 @@ Nexus shows the map beside the notices, with connections on a screen of their ow
 
 | View | Role |
 |------|------|
-| **Map** | Gamla Stan around 1780 in 3D with streets lit by their notices, or a modern Mapbox map with all layers |
+| **Map** | Gamla Stan around 1780 in 3D with streets lit by their notices and the 1790 households by block, or a modern Mapbox map with all layers |
 | **Notices** | The newspaper notices for the chosen period, with search and filters |
 | **People network** | Its own screen: who is named together in newspapers and court records, and how they connect |
 | **Time axis** | A global year slider that shows only entities active in the selected year |
 | **Threads** | Optional theme filters (e.g. court life, security, conspiracy) to narrow the dossier |
 
-Clicking a lit street lists its notices, and clicking one opens it in the notice list.
+Clicking a lit street lists its notices, and clicking one opens it in the notice list. A blue circle in the 3D town is a whole block (kvarter): it lists the households of the 1790 mantalslängd there, without saying which house. Only the few matched by hand to a house get a marker of their own.
 
 The map also layers in **K-Samsok** heritage records (Swedish cultural heritage API) as reference points alongside the curated historical graph.
 
@@ -136,6 +136,7 @@ npm install
 cp .env.example .env   # add your Mapbox token
 npm run network        # builds public/network/ for the people network (about a minute)
 python3 tools/build_notices.py --no-net   # builds public/notices/ (needs `pip install requests`)
+python3 tools/place_notices_on_lots.py    # places those notices on 1729 house lots
 npm run dev
 ```
 
