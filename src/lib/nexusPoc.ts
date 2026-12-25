@@ -184,39 +184,3 @@ export function resolveMapPeerId(
   }
   return null
 }
-
-export type ForceNode = {
-  id: string
-  name: string
-  kind: PocKind
-  category: CategoryId
-  ghost: boolean
-  yearStart: number
-}
-
-export type ForceLink = {
-  source: string
-  target: string
-  label: string
-}
-
-export function toForceGraphData(filtered: PocDataset): {
-  nodes: ForceNode[]
-  links: ForceLink[]
-} {
-  return {
-    nodes: filtered.nodes.map((n) => ({
-      id: n.id,
-      name: n.name,
-      kind: n.kind,
-      category: n.category,
-      ghost: n.ghost ?? false,
-      yearStart: n.yearStart,
-    })),
-    links: filtered.links.map((l) => ({
-      source: l.source,
-      target: l.target,
-      label: l.label,
-    })),
-  }
-}

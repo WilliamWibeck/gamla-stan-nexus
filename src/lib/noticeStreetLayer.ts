@@ -71,7 +71,8 @@ function escapeHtml(text: string): string {
   return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
 
-function popupHtml(t: PlaceTally, monthLabel: string): string {
+/** Also used by the 3D town (NexusMap3D). */
+export function noticeStreetPopupHtml(t: PlaceTally, monthLabel: string): string {
   const rows = NEXUS_CATEGORIES.filter((c) => t.byCategory[c.id as CategoryId])
     .map(
       (c) =>
@@ -169,7 +170,7 @@ export function installNoticeStreetLayer(
     setState(opened, 'open', true)
     popup = new mapboxgl.Popup({ closeButton: true, closeOnClick: true, className: 'nexus-popup', maxWidth: '300px', offset: 8 })
       .setLngLat(e.lngLat)
-      .setHTML(popupHtml(JSON.parse(raw) as PlaceTally, getMonthLabel()))
+      .setHTML(noticeStreetPopupHtml(JSON.parse(raw) as PlaceTally, getMonthLabel()))
       .addTo(map)
     const thisPopup = popup
     thisPopup.on('close', () => {

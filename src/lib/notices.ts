@@ -2,7 +2,7 @@
  * Newspaper notices from the OCR pipeline (built by tools/build_notices.py into public/notices/).
  *
  * Notices are kept apart from nexus_master.json on purpose: a year holds tens of thousands of them,
- * too many for the mindmap. They feed the street layer on the map and, for one month at a time,
+ * too many for the master graph. They feed the street layer on the map and, for one month at a time,
  * the notice ledger.
  */
 import type { CategoryId } from './nexusCategories'
