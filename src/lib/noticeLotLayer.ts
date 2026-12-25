@@ -36,10 +36,11 @@ function escapeHtml(text: string): string {
   return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
 
-type Lot = { key: string; placement: LotPlacement; notices: Notice[] }
+export type NoticeLot = { key: string; placement: LotPlacement; notices: Notice[] }
 
-function group(notices: Notice[], lots: Record<string, LotPlacement>): Map<string, Lot> {
-  const out = new Map<string, Lot>()
+/** Notices per house lot, keyed "<district> <number>". Also used by the 3D town (NexusMap3D). */
+export function groupByLot(notices: Notice[], lots: Record<string, LotPlacement>): Map<string, NoticeLot> {
+  const out = new Map<string, NoticeLot>()
   for (const n of notices) {
     const p = lots[n.id]
     if (!p) continue
@@ -51,7 +52,8 @@ function group(notices: Notice[], lots: Record<string, LotPlacement>): Map<strin
   return out
 }
 
-function popupHtml(lot: Lot, period: string): string {
+/** Also used by the 3D town (NexusMap3D). */
+export function noticeLotPopupHtml(lot: NoticeLot, period: string): string {
   const { district, number, uncertain } = lot.placement
   const streets = [...new Set(lot.notices.map((n) => n.place).filter(Boolean))].join(', ')
   const items = [...lot.notices]
@@ -80,7 +82,7 @@ export type NoticeLotController = {
 }
 
 export function installNoticeLotLayer(map: mapboxgl.Map, onOpenNotice: (id: string) => void): NoticeLotController {
-  let lots = new Map<string, Lot>()
+  let lots = new Map<string, NoticeLot>()
   let period = ''
   let visible = false
   let token = 0
@@ -115,7 +117,7 @@ export function installNoticeLotLayer(map: mapboxgl.Map, onOpenNotice: (id: stri
     period = label
     void loadNoticeLots(year).then((placements) => {
       if (mine !== token || disposed) return
-      lots = placements ? group(notices, placements) : new Map()
+      lots = placements ? groupByLot(notices, placements) : new Map()
       ;(map.getSource(SOURCE) as mapboxgl.GeoJSONSource | undefined)?.setData({
         type: 'FeatureCollection',
         features: [...lots.values()].map((l) => ({
@@ -134,7 +136,7 @@ export function installNoticeLotLayer(map: mapboxgl.Map, onOpenNotice: (id: stri
     popup?.remove()
     popup = new mapboxgl.Popup({ closeButton: true, closeOnClick: true, className: 'nexus-popup', maxWidth: '340px', offset: 8 })
       .setLngLat([lot.placement.lng, lot.placement.lat])
-      .setHTML(popupHtml(lot, period))
+      .setHTML(noticeLotPopupHtml(lot, period))
       .addTo(map)
     popup.getElement()?.addEventListener('click', (ev) => {
       const id = (ev.target as HTMLElement | null)?.closest('[data-notice]')?.getAttribute('data-notice')
