@@ -10,6 +10,8 @@ type Props = {
   places: { place: string; count: number }[]
   /** Notices matching right now, before paging. */
   matching: number
+  /** Notices in this period too poorly read to show by default. */
+  damaged: number
 }
 
 const AREAS: { id: NoticeFilter['area']; label: string; title: string }[] = [
@@ -27,7 +29,7 @@ const chip = (active: boolean) =>
   }`
 
 /** Search and filters at the top of the notices panel. */
-export function NoticeFilters({ filter, onChange, places, matching }: Props) {
+export function NoticeFilters({ filter, onChange, places, matching, damaged }: Props) {
   // Typing updates the box at once and the filter after a short pause.
   const [draft, setDraft] = useState(filter.query)
   const [draftFor, setDraftFor] = useState(filter.query)
@@ -87,6 +89,16 @@ export function NoticeFilters({ filter, onChange, places, matching }: Props) {
         >
           No reply addresses
         </button>
+        {damaged > 0 && (
+          <button
+            type="button"
+            title="Also show notices the computer could barely read. Open one to see the scanned page."
+            onClick={() => onChange({ ...filter, showDamaged: !filter.showDamaged })}
+            className={chip(filter.showDamaged)}
+          >
+            Show unreadable ({damaged.toLocaleString('sv-SE')})
+          </button>
+        )}
       </div>
 
       <div className="flex items-center gap-1.5">

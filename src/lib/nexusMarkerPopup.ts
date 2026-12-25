@@ -202,7 +202,7 @@ export function markerPopupHtml(node: MapMarkerNode): string {
 
   const descriptionBlock = description
     ? `<section class="nexus-node-popup-section">
-         <h4 class="nexus-node-popup-section-title">${originalSpelling && originalSpelling !== description ? 'Modern text' : 'Summary'}</h4>
+         <h4 class="nexus-node-popup-section-title">${originalSpelling && originalSpelling !== description ? 'Modern text · may contain errors' : 'Summary'}</h4>
          <p class="nexus-node-popup-description">${escapeHtml(description)}</p>
        </section>`
     : ''
@@ -218,8 +218,8 @@ export function markerPopupHtml(node: MapMarkerNode): string {
       ${themeTagsHtml(themes)}
       ${residentBlock}
     </header>
-    ${descriptionBlock}
     ${originalBlock}
+    ${descriptionBlock}
     ${detailRowsHtml(details)}
   </div>`
 }

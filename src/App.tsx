@@ -18,7 +18,7 @@ import {
   buildSearchIndex,
   EMPTY_NOTICE_FILTER,
   makeNoticeMatcher,
-  noticeFilterActive,
+  isDamaged,
   normalizeForSearch,
   type Notice,
   type NoticeFilter,
@@ -195,11 +195,11 @@ function App() {
     // A notice from another street than the current street filter would not be in the list.
     // Make sure the notice is not hidden by the panel's filters.
     setNoticeFilter((f) => {
-      if (!noticeFilterActive(f)) return f
       const all = yearNoticesRef.current?.notices ?? []
       const target = all.find((n) => n.id === noticeId)
       if (!target) return f
-      return applyNoticeFilter([target], f, buildSearchIndex([target])).length ? f : EMPTY_NOTICE_FILTER
+      if (applyNoticeFilter([target], f, buildSearchIndex([target])).length) return f
+      return { ...EMPTY_NOTICE_FILTER, showDamaged: isDamaged(target) }
     })
     setNoticesOpen(true)
     setHighlightId(id)
@@ -340,6 +340,7 @@ function App() {
         onChange={setNoticeFilter}
         places={noticePlaceOptions}
         matching={noticesListed.length}
+        damaged={noticesInPeriod.filter(isDamaged).length}
       />
     ) : null
   // Sidebar categories count the selected year's notices as well (before the category filter,
