@@ -5,6 +5,7 @@ Reads stage 2's records.json and sends each notice's original text (as the OCR r
 model, asking for the same notice in plain modern Swedish. Three providers:
 
   openrouter  Qwen4 35B through OpenRouter's API. Needs OPENROUTER_API_KEY.
+              --model takes any other model there, such as anthropic/claude-haiku-5.5.
   claude      Claude Haiku through Anthropic's batch API (half price, usually done within an hour,
               at most a day). Needs ANTHROPIC_API_KEY and `pip install anthropic`.
   vllm        Qwen3 30B on a rented GPU, see run_gpu_modernize.sh. No key.
@@ -28,8 +29,8 @@ task instead of rewriting the notice, also those saved by an earlier run. A noti
 unreadable is saved as an empty text, and the map then shows it as printed.
 
 --sample N does a quality test instead: a fixed choice of N notices, half random and half difficult,
-written to modern_sample.<provider>.json, which the map does not read. Review it with
-tools/review_modern.py.
+written to modern_sample.<provider>.json (or .<model>.json with --model), which the map does not
+read. Review it with tools/review_modern.py.
 
 Usage:
   python stage3_modernize.py --records ../data_sources/da_1792/htr/records.json --provider openrouter --sample 200
@@ -84,15 +85,22 @@ som finns.
 
 # The model talking about the task instead of doing it. Seen in the first test: "Jag har inte kunnat få
 # fram någon text att arbeta med. Meddela gärna texten du vill ha omarbetad." and "Jag kan inte svara
-# med bara den moderna texten. Texten är så allvarligt skadad ... **Dubbelt och söndertrasat:** ..."
+# med bara den moderna texten. Texten är så allvarligt skadad ..."
 NOT_A_REWRITE = re.compile(
     r"text(?:en)? (?:som )?du (?:vill|skickade|angav|gav)|text(?:en)? (?:att|som ska) (?:arbeta med|skrivas? om|omarbeta)"
     r"|(?:skicka|klistra in|dela|meddela|ange) (?:gärna )?(?:hela )?(?:original)?text|som (?:en )?(?:AI|språkmodell)\b"
     r"|jag kan (?:tyvärr )?inte (?:skriva om|omarbeta|modernisera)|här är (?:den |en )?(?:modern|omskriv)"
     r"|den moderna texten|(?:din|dina|dessa) instruktion|texten är (?:så |för |alltför )?(?:allvarligt |mycket )?(?:skadad|trasig|korrupt|ofullständig)"
-    r"|\bOCR\b|\*\*",
+    r"|\bOCR\b",
     re.I,
 )
+
+
+def plain(original: str, modern: str) -> str:
+    """The answer without Markdown: the model likes to set headings in bold ("**Till salu finns:**")."""
+    if "*" not in original:
+        modern = modern.replace("*", "")
+    return re.sub(r"^#+ ", "", modern, flags=re.M).strip()
 
 
 def is_rewrite(original: str, modern: str) -> bool:
@@ -131,9 +139,10 @@ def call_llm(url: str, model: str, prompt: str, max_tokens: int, key: str | None
     body = {
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
-        "temperature": 0,
         "max_tokens": max_tokens,
     }
+    if not model.startswith("anthropic/"):  # Claude 5 models refuse a set temperature
+        body["temperature"] = 0
     headers = {}
     if key:
         headers["Authorization"] = f"Bearer {key}"
@@ -159,6 +168,8 @@ def call_llm(url: str, model: str, prompt: str, max_tokens: int, key: str | None
             choice = data["choices"][0]
             if choice.get("finish_reason") == "length":
                 raise Truncated(f"answer cut off at {max_tokens} tokens")
+            if choice.get("finish_reason") == "content_filter":
+                raise RuntimeError("the model declined to answer")
             text = (choice["message"]["content"] or "").strip()
             if text.startswith("Modern text:"):
                 text = text[len("Modern text:"):].strip()
@@ -268,8 +279,13 @@ def main() -> int:
     if args.provider in KEY_NAME and not key:
         sys.exit(f"{KEY_NAME[args.provider]} is missing: put it in {ROOT / '.env'} or the environment")
 
+    # Several models can be tested through the same provider: name their files apart.
+    label = args.provider
+    if args.model != DEFAULT_MODEL[args.provider]:
+        label = re.sub(r"[^\w-]+", "-", args.model.split("/")[-1])
+
     records_path = Path(args.records)
-    out = Path(args.out) if args.out else records_path.with_name(f"modern_sample.{args.provider}.json" if args.sample else "modern.json")
+    out = Path(args.out) if args.out else records_path.with_name(f"modern_sample.{label}.json" if args.sample else "modern.json")
     records = json.loads(records_path.read_text(encoding="utf-8"))
     done: dict[str, str] = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
 
@@ -277,6 +293,7 @@ def main() -> int:
 
     # Earlier runs could save a comment about the task as if it were the notice: do those again.
     texts = {r["id"]: notice_text(r) for r in records}
+    done = {rid: plain(texts.get(rid, ""), modern) for rid, modern in done.items()}
     bad = [rid for rid, modern in done.items() if not is_rewrite(texts.get(rid, ""), modern)]
     for rid in bad:
         del done[rid]
@@ -303,6 +320,7 @@ def main() -> int:
         tmp.replace(out)
 
     def save_result(rid: str, modern: str | None, problem: str) -> None:
+        modern = plain(texts[rid], modern) if modern else modern
         if modern and re.fullmatch(r"\W*oläsligt\W*", modern, re.I):
             done[rid] = ""
         elif modern and is_rewrite(texts[rid], modern):
