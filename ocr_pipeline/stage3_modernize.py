@@ -23,7 +23,9 @@ What the model is told:
 
 Resumable: notices already in modern.json are skipped, and the file is written every 500 notices.
 An answer cut off at the token limit is asked for again with more room, and counts as failed (not
-saved) if it is still cut off, so a re-run tries it again.
+saved) if it is still cut off, so a re-run tries it again. The same goes for answers that talk about the
+task instead of rewriting the notice, also those saved by an earlier run. A notice the model calls
+unreadable is saved as an empty text, and the map then shows it as printed.
 
 --sample N does a quality test instead: a fixed choice of N notices, half random and half difficult,
 written to modern_sample.<provider>.json, which the map does not read. Review it with
@@ -69,12 +71,35 @@ Skriv om annonsen till lättläst modern svenska.
   "Huset N:o 34" -> "huset nr 34", "förleden Söndag" -> "i söndags".
 - Läs igenom uppenbara OCR-fel. Ett ord du inte kan tyda skriver du som [oläsligt].
 - Lägg inte till något: inga förklaringar, inga gissningar om vem, varför eller vad som hände sedan.
-- Är texten bara en rubrik eller några lösa ord, skriv om just det, kort.
+- Texten är ofta ett avklippt stycke utan början eller slut, ibland bara en rubrik eller några lösa ord.
+  Skriv om precis det som står, i samma ordning, även om det är ofullständigt. Fyll inte i det som saknas.
+- Är nästan hela texten för trasig för att förstå, svara bara [oläsligt].
 
-Svara bara med den moderna texten.
+Svara bara med den moderna texten. Kommentera aldrig uppgiften och ställ inga frågor: texten nedan är allt
+som finns.
 
-Original:
-{text}"""
+<original>
+{text}
+</original>"""
+
+# The model talking about the task instead of doing it. Seen in the first test: "Jag har inte kunnat få
+# fram någon text att arbeta med. Meddela gärna texten du vill ha omarbetad." and "Jag kan inte svara
+# med bara den moderna texten. Texten är så allvarligt skadad ... **Dubbelt och söndertrasat:** ..."
+NOT_A_REWRITE = re.compile(
+    r"text(?:en)? (?:som )?du (?:vill|skickade|angav|gav)|text(?:en)? (?:att|som ska) (?:arbeta med|skrivas? om|omarbeta)"
+    r"|(?:skicka|klistra in|dela|meddela|ange) (?:gärna )?(?:hela )?(?:original)?text|som (?:en )?(?:AI|språkmodell)\b"
+    r"|jag kan (?:tyvärr )?inte (?:skriva om|omarbeta|modernisera)|här är (?:den |en )?(?:modern|omskriv)"
+    r"|den moderna texten|(?:din|dina|dessa) instruktion|texten är (?:så |för |alltför )?(?:allvarligt |mycket )?(?:skadad|trasig|korrupt|ofullständig)"
+    r"|\bOCR\b|\*\*",
+    re.I,
+)
+
+
+def is_rewrite(original: str, modern: str) -> bool:
+    """False if the answer talks about the task instead of rewriting the notice."""
+    if len(modern) > 200 + 2 * len(original):
+        return False
+    return not NOT_A_REWRITE.search(modern) or bool(NOT_A_REWRITE.search(original))
 
 # vLLM's context is 8192 tokens (run_gpu_modernize.sh); the longest notice and the prompt need up to
 # about 3800 of them.
@@ -250,6 +275,14 @@ def main() -> int:
 
     sample = set(pick_sample(records, args.sample)) if args.sample else None
 
+    # Earlier runs could save a comment about the task as if it were the notice: do those again.
+    texts = {r["id"]: notice_text(r) for r in records}
+    bad = [rid for rid, modern in done.items() if not is_rewrite(texts.get(rid, ""), modern)]
+    for rid in bad:
+        del done[rid]
+    if bad:
+        print(f"{len(bad)} saved answers are not rewrites, doing them again", flush=True)
+
     todo = []
     for r in records:
         md = r.get("metadata") or {}
@@ -270,9 +303,12 @@ def main() -> int:
         tmp.replace(out)
 
     def save_result(rid: str, modern: str | None, problem: str) -> None:
-        if modern:
+        if modern and re.fullmatch(r"\W*oläsligt\W*", modern, re.I):
+            done[rid] = ""
+        elif modern and is_rewrite(texts[rid], modern):
             done[rid] = modern
         else:
+            problem = f"not a rewrite: {modern}" if modern else problem
             failed.append(f"{rid}: {problem}"[:300])
 
     def work(item):
@@ -317,6 +353,7 @@ def main() -> int:
         "failed": len(failed),
         "errors": failed[:20],
         "modern_total": len(done),
+        "unreadable": sum(not t for t in done.values()),
         "seconds": round(time.time() - t0),
         "model": args.model,
         **_usage,
