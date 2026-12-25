@@ -284,7 +284,9 @@ def palace():
     ang=math.atan2(117,190); z=sbprofile(0)-1.1; K_=.3497
     def wing(u0,u1,v0,v1,h,order=0):
         X,Y=PT((u0+u1)/2,(v0+v1)/2); w,d=(u1-u0)*K_,(v1-v0)*K_
-        bx(X,Y,z-7,w,d,h+7,ang,"wall",PAL,win=(6.2,3.9,8.5)); bx(X,Y,z+6.1,w+.5,d+.5,.5,ang,"quay",STONE); bx(X,Y,z+h,w+1.6,d+1.6,.9,ang,"quay",STONE)
+        # the wings stand on a stone basement that reaches the ground on the low sides, towards Lejonbacken and Skeppsbron
+        bx(X,Y,-1,w+.7,d+.7,z-3,ang,"wall",STONE,win=(6.2,3.9,6.5)); bx(X,Y,z-4,w+1.1,d+1.1,.5,ang,"quay",STONE)
+        bx(X,Y,z-4.5,w,d,h+4.5,ang,"wall",PAL,win=(6.2,3.9,6)); bx(X,Y,z+6.1,w+.5,d+.5,.5,ang,"quay",STONE); bx(X,Y,z+h,w+1.6,d+1.6,.9,ang,"quay",STONE)
         bx(X,Y,z+h+.9,w-3,d-3,1.6,ang,"roof",hexc("5d6b62"),top=.86)
         for a,c in(((u0,v1),(u1,v1)),((u1,v1),(u1,v0)),((u1,v0),(u0,v0)),((u0,v0),(u0,v1))):   # balustrade
             a_,c_=PT(*a),PT(*c); L=math.dist(a_,c_); n=int(L/2.2); an=math.atan2(c_[1]-a_[1],c_[0]-a_[0])
@@ -321,7 +323,7 @@ def tree(x,y,z,k=1):
     lathe(x,y,[(.25,z),(.2,z+3*k)],5,"wood",WOOD); lathe(x,y,[(0,z+2.2*k),(2.4*k,z+4*k),(2.2*k,z+6*k),(0,z+8.4*k)],7,"leaf",jit(hexc("5f7a3a"),.15),random.random())
 def buttress(p,q,z,h,step,col):
     L=math.dist(p,q); n=max(1,round(L/step)); an=math.atan2(q[1]-p[1],q[0]-p[0])
-    for i in range(n+1): bx(p[0]+(q[0]-p[0])*i/n,p[1]+(q[1]-p[1])*i/n,z-1,1.1,2.2,h,an,"wall",col,top=.8)
+    for i in range(n+1): bx(p[0]+(q[0]-p[0])*i/n,p[1]+(q[1]-p[1])*i/n,z-4,1.1,2.2,h+3,an,"wall",col,top=.8)
 def eastfront(T,ang,z):   # the baroque front towards Slottsbacken
     Y=hexc("e2b877"); LT=hexc("efe0bb"); cx,cy=T(36,0)
     bx(cx,cy,z-2,2.6,33,18,ang,"wall",Y); bx(cx,cy,z+15.4,3.4,34,1,ang,"quay",LT)
@@ -378,14 +380,14 @@ def tyska():
     lathe(x,y,[(0,z+72.6),(.7,z+73.3),(0,z+74)],8,"quay",GOLD); lathe(x,y,[(.1,z+74),(0,z+76.5)],4,"quay",GOLD)
     for p in((385,700),(400,725),(425,745),(455,735),(485,705),(505,680),(440,785),(465,815),(490,845)): tree(*M2(p),hill(*M2(p)),.85)
 def riddarholm():
-    ang=deg(14); T=fr(W1((842,473)),ang); z=hill(cx,cy)+.3; ST=hexc("b9a98a")
+    ang=deg(14); T=fr(W1((842,473)),ang); z=hill(*T(-6,0))+.3; ST=hexc("b9a98a")
     r=Polygon([T(x,y) for x,y in((-24,-10.5),(24,-10.5),(30,-4),(30,4),(24,10.5),(-24,10.5))]); house(r,15,None,wall=BRICK,roof=hexc("47403c"),base=z,rise=9.5,win=False,chim=False)
     o=ori(r)
     for p,q in zip(o,o[1:]+o[:1]): tall(p,q,z+3,10,6); buttress(p,q,z,13,7,jit(BRICK,.03))
     for sx,sy,w in((-8,-15.5,10),(9,-16,12),(12,15.5,12),(-6,14.5,9)):   # royal burial chapels
-        X,Y=T(sx,sy); bx(X,Y,z-1,w,w,12,ang,"wall",hexc("c9a583")); bx(X,Y,z+11,w+1,w+1,.7,ang,"quay",ST); lathe(X,Y,[(w*.66,z+11.7),(w*.6,z+14.4),(w*.32,z+17.4),(1,z+18.4),(.9,z+20),(.2,z+21),(0,z+23)],8,"roof",COP,ang+math.pi/8)
+        X,Y=T(sx,sy); bx(X,Y,z-4,w,w,15,ang,"wall",hexc("c9a583")); bx(X,Y,z+11,w+1,w+1,.7,ang,"quay",ST); lathe(X,Y,[(w*.66,z+11.7),(w*.6,z+14.4),(w*.32,z+17.4),(1,z+18.4),(.9,z+20),(.2,z+21),(0,z+23)],8,"roof",COP,ang+math.pi/8)
         for k in range(4): a=ang+k*math.pi/2; n_=(-math.sin(a),math.cos(a)); f=(X+math.cos(a)*w/2,Y+math.sin(a)*w/2); tall((f[0]-n_[0]*2,f[1]-n_[1]*2),(f[0]+n_[0]*2,f[1]+n_[1]*2),z+3,6,9)
-    x,y=T(-29,0); bx(x,y,z-1,11,11,37,ang,"wall",BRICK); bx(x,y,z+35.4,12,12,.8,ang,"quay",ST); lathe(x,y,[(7.4,z+36),(5,z+42),(3.2,z+52),(1.4,z+66),(.15,z+80),(0,z+80)],8,"roof",hexc("5b7467"),ang+math.pi/8)
+    x,y=T(-29,0); bx(x,y,z-4,11,11,40,ang,"wall",BRICK); bx(x,y,z+35.4,12,12,.8,ang,"quay",ST); lathe(x,y,[(7.4,z+36),(5,z+42),(3.2,z+52),(1.4,z+66),(.15,z+80),(0,z+80)],8,"roof",hexc("5b7467"),ang+math.pi/8)
     lathe(x,y,[(0,z+79.6),(.7,z+80.4),(0,z+81.2)],8,"quay",GOLD)
     for k in range(4):
         a=ang+k*math.pi/2; n_=(-math.sin(a),math.cos(a)); f=(x+math.cos(a)*5.5,y+math.sin(a)*5.5); p,q=(f[0]-n_[0]*5,f[1]-n_[1]*5),(f[0]+n_[0]*5,f[1]+n_[1]*5)

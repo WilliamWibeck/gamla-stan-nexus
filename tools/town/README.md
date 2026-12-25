@@ -5,6 +5,7 @@ Builds the model behind the 3D map (`src/lib/town`, `src/components/NexusMap3D.t
 ```
 pip install bpy shapely scipy numpy
 mkdir -p site && python3 build_gamla_stan.py     # writes site/city.glb and meta.json
+python3 float_check.py                           # lists walls that do not reach the ground
 gzip -9nc site/city.glb > ../../public/town/city.glb.bin
 cp meta.json ../../public/town/scene.json
 ```

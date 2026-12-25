@@ -39,7 +39,7 @@ const LANDMARKS: [name: string, x: number, y: number, z: number][] = [
   ['Kungliga slottet', 48, 52, -204],
   ['Storkyrkan', -52, 88, -76],
   ['Tyska kyrkan', 39, 97, 107],
-  ['Riddarholmskyrkan', -382, 97, 42],
+  ['Riddarholmskyrkan', -382, 87, 42],
   ['Riddarhuset', -289, 36, -104],
   ['Börshuset', -5, 54, -36],
   ['Stora Bollhuset', 83, 38, -100],
