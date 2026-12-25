@@ -152,3 +152,22 @@ as stage 2, into `modern.json` beside `records.json`. The original text is never
 
 Roughly 27,000 notices a year, about as many output tokens as stage 2: around 45–60 minutes on an
 RTX PRO 6000 (about $1.50 a year at $1.50/h). Copy `modern.json` back, then run `tools/build_notices.py`.
+
+## Could a hosted Qwen model do the reading? (`vision_read_test.py`)
+
+A test of 40 pages (20 from Dagligt Allehanda, March 1792, and 20 from the Svea hovrätt protocols) against
+200 lines transcribed from the scans, five random lines per page (`data_sources/reading_test/truth.json`).
+Claude did the transcribing, without seeing any model's reading; a person has not checked it.
+
+Put `OPENROUTER_API_KEY=...` in `.env`, then from the repository root:
+
+```bash
+python3 -m pip install requests
+python3 ocr_pipeline/vision_read_test.py read --limit 1                 # one page per source first
+python3 ocr_pipeline/vision_read_test.py read                           # qwen/qwen4-35b-a3b
+python3 ocr_pipeline/vision_read_test.py read --model qwen/qwen4-max    # optional, about ten times the price
+python3 ocr_pipeline/vision_read_test.py score --show 20
+```
+
+Today's models, letters only (case and punctuation ignored): 6.0% wrong in the newspapers (3.2%
+without one tilted page, where lines were mixed together) and 0.7% in the court protocols.
