@@ -158,7 +158,15 @@ python3 ocr_pipeline/mantal_read_test.py                            # today's re
 python3 ocr_pipeline/mantal_read_test.py --model qwen/qwen4-max
 ```
 
-Today's reading: 19 of 38 names found, 28 extra households, 3 of 23 head ages and 16 of 101 ages in all.
+Result (households are paired by their place on the page, names and ages; ten pages, so read it as a rough guide):
+
+| | households found | not on the page | names | head ages | all ages |
+|---|---|---|---|---|---|
+| today's reading | 29 of 38 | 18 | 19 of 38 | 4 of 23 | 24 of 101 |
+| qwen/qwen4-max | 35 of 38 | 8 | 20 of 38 | 16 of 23 | 63 of 101 |
+
+`mantal_read_volumes.py` reads both volumes the same way (about 780 pages, $5) into
+`data_sources/mantal/<key>/reread/`. Run it with `--test` first.
 
 ## Stage 3: modern Swedish (optional, on the card)
 

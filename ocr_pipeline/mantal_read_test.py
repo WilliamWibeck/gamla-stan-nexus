@@ -6,10 +6,11 @@ Ten pages were read by hand against the scans: data_sources/reading_test/mantal_
 downloads those pages from Riksarkivet, cuts out the name column with the numbers and ages beside it,
 sends each page to the model, and scores the answer and today's households.json by the same rules:
 
-  names       a household counts as found when the head's surname is read right (small spelling
-              differences are allowed), each household in the answer being used once
-  extra       households in the answer that match no household on the page, usually a journeyman or a
-              maid made the head of a household
+  households  households on the page that the answer has too. They are paired in page order by name and ages,
+              so a household whose name was misread still counts
+  extra       households in the answer that are not on the page, usually a journeyman or a maid made the
+              head of a household
+  names       households whose head's surname was read right (small spelling differences are allowed)
   head age    the head's age, exactly right
   all ages    ages of everyone in a found household that are somewhere in that household in the answer
 
@@ -90,7 +91,7 @@ def fetch(url: str) -> requests.Response:
     raise AssertionError("unreachable")
 
 
-def page_image(page: str) -> bytes:
+def page_image(page: str, keep: bool = True) -> bytes:
     """The name column with the numbers and ages beside it, at the size the pipeline reads (5000 px scans)."""
     path = TEST / "images" / f"{page}.jpg"
     if path.exists():
@@ -103,8 +104,9 @@ def page_image(page: str) -> bytes:
     x0, x1 = max(0, x0 - 20), crop["columns"]["name"][1] + AGE_RIGHT
     region = ",".join(str(round(v * scale)) for v in (x0, y0, x1 - x0, y1 - y0))
     r = fetch(f"{base}/{region}/{x1 - x0},/0/default.jpg")
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(r.content)
+    if keep:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(r.content)
     return r.content
 
 
@@ -132,15 +134,32 @@ def likeness(key: str, household: dict) -> float:
     return max((difflib.SequenceMatcher(None, k, c).ratio() for c in w + [a + b for a, b in zip(w, w[1:])]), default=0)
 
 
+def ages_of(household: dict) -> Counter:
+    return Counter(n for n in [household["age"], *(n for p in household["people"] for n in p["ages"])] if n)
+
+
+def same_place(t: dict, a: dict) -> float:
+    """How much speaks for answer a being household t: the name, the head's age and the other ages."""
+    known = Counter(x["age"] for x in [t["age"], *t["others"]] if x)
+    shared = sum((known & ages_of(a)).values()) / max(1, sum(known.values()))
+    head = bool(t["age"]) and t["age"]["age"] == a["age"]
+    name = likeness(t["key"], a)
+    return (name if name >= 0.5 else 0) + head + shared
+
+
 def match(truth: list[dict], answer: list[dict]) -> dict[int, int]:
-    """Best pairs first; ties go to the pair nearest in page order."""
-    pairs = sorted(((-likeness(t["key"], a), abs(i / len(truth) - j / len(answer)), i, j)
-                    for i, t in enumerate(truth) for j, a in enumerate(answer)))
-    found: dict[int, int] = {}
-    for score, _, i, j in pairs:
-        if -score >= SAME_WORD and i not in found and j not in found.values():
-            found[i] = j
-    return found
+    """Pair households in page order, so that one whose name was misread still counts as the same household.
+    Pairs with nothing in common score a little, less than any real likeness, for being in the same place."""
+    best: dict[tuple[int, int], tuple[float, dict[int, int]]] = {}
+    for i in range(len(truth) + 1):
+        for j in range(len(answer) + 1):
+            if not i or not j:
+                best[i, j] = (0.0, {})
+                continue
+            total, pairs = best[i - 1, j - 1]
+            paired = (total + 0.05 + same_place(truth[i - 1], answer[j - 1]), {**pairs, i - 1: j - 1})
+            best[i, j] = max(best[i - 1, j], best[i, j - 1], paired, key=lambda x: x[0])
+    return best[len(truth), len(answer)][1]
 
 
 def score(truth: dict[str, list[dict]], answers: dict[str, list[dict]]) -> Counter:
@@ -153,13 +172,14 @@ def score(truth: dict[str, list[dict]], answers: dict[str, list[dict]]) -> Count
         c["households"] += len(households)
         c["found"] += len(found)
         c["extra"] += len(answer) - len(found)
+        c["names"] += sum(likeness(households[i]["key"], answer[j]) >= SAME_WORD for i, j in found.items())
         for i, t in enumerate(households):
             a = answer[found[i]] if i in found else None
             if t["age"] and not t["age"].get("unsure"):
                 c["head_ages"] += 1
                 c["head_ages_right"] += bool(a) and a["age"] == t["age"]["age"]
             real = Counter(x["age"] for x in [t["age"], *t["others"]] if x and not x.get("unsure"))
-            read = Counter(x for x in [a["age"], *(n for p in a["people"] for n in p["ages"])] if x) if a else Counter()
+            read = ages_of(a) if a else Counter()
             c["ages"] += sum(real.values())
             c["ages_right"] += sum((real & read).values())
     return c
@@ -168,7 +188,7 @@ def score(truth: dict[str, list[dict]], answers: dict[str, list[dict]]) -> Count
 def row(name: str, c: Counter) -> str:
     def part(a: str, b: str) -> str:
         return f"{c[a]}/{c[b]} ({100 * c[a] / max(1, c[b]):.0f}%)"
-    return (f"{name:28} {part('found', 'households'):>14} {c['extra']:>6} "
+    return (f"{name:28} {part('found', 'households'):>14} {c['extra']:>6} {part('names', 'households'):>14} "
             f"{part('head_ages_right', 'head_ages'):>14} {part('ages_right', 'ages'):>15}")
 
 
@@ -200,7 +220,7 @@ def main() -> int:
             out.write_text(json.dumps(saved, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"{page}: {len(a['data']['households'])} households, ${a['cost']:.4f}")
 
-    print(f"\n{'':28} {'names':>14} {'extra':>6} {'head age':>14} {'all ages':>15}")
+    print(f"\n{'':28} {'households':>14} {'extra':>6} {'names':>14} {'head age':>14} {'all ages':>15}")
     print(row("today", score(truth, {p: todays_reading(p) for p in truth})))
     for f in sorted(TEST.glob("mantal_*.json")):
         if f.name == "mantal_truth.json":
