@@ -11,6 +11,7 @@ import {
 import { categoryById } from '../lib/nexusCategories'
 import { formatEventDate, monthLabel } from '../lib/nexusDates'
 import type { PocNode } from '../lib/nexusPoc'
+import { modernSpelling } from '../lib/oldSpelling'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 
 type NexusEventLedgerProps = {
@@ -47,6 +48,9 @@ function monthGroupLabel(key: string, yearStart: number): string {
 }
 
 const LEDGER_PAGE = 200
+
+const versionButton =
+  'rounded border border-stone-700 bg-stone-900 px-2 py-0.5 font-[family-name:var(--font-nexus-mono)] text-[9px] text-stone-400 hover:bg-stone-800 hover:text-stone-200'
 
 export function NexusEventLedger({
   nodes,
@@ -100,8 +104,8 @@ export function NexusEventLedger({
   const useMonthGroups = totalByGroup.size > 1
 
   const [expandedId, setExpandedId] = useState<string | null>(null)
-  // The printed text always comes first; the modern version is opened per item.
-  const [modernId, setModernId] = useState<string | null>(null)
+  // The printed text always comes first; another version is opened per item.
+  const [version, setVersion] = useState<{ id: string; kind: 'spelling' | 'modern' } | null>(null)
 
   // Opened from outside (e.g. a notice clicked in a map popup): expand it, make sure it is
   // within the rendered page, then scroll to it once it is in the DOM.
@@ -112,7 +116,7 @@ export function NexusEventLedger({
     const index = events.findIndex((e) => e.id === openRequest.id)
     if (index >= 0) {
       setExpandedId(openRequest.id)
-      setModernId(null)
+      setVersion(null)
       if (index < start || index >= end) {
         const s = Math.max(0, index - 20)
         setWindowFor({ events, start: s, end: Math.min(events.length, s + LEDGER_PAGE) })
@@ -128,7 +132,7 @@ export function NexusEventLedger({
   }, [scrollTo, start, end])
 
   const handleToggleExpand = (id: string) => {
-    setModernId(null)
+    setVersion(null)
     if (expandedId === id) {
       setExpandedId(null)
     } else {
@@ -148,7 +152,12 @@ export function NexusEventLedger({
     const innerMeta = (meta.metadata as Record<string, unknown>) || {}
     const originalSpelling = innerMeta.original_spelling as string
     const date = formatEventDate(eventDateIso(event), event.yearStart)
-    const showModern = Boolean(description) && (!originalSpelling || modernId === event.id)
+    const showModern = Boolean(description) && (!originalSpelling || (version?.id === event.id && version.kind === 'modern'))
+    const respelled =
+      isExpanded && originalSpelling
+        ? modernSpelling(originalSpelling, Array.isArray(innerMeta.people) ? (innerMeta.people as string[]) : [])
+        : null
+    const showSpelling = respelled !== null && version?.id === event.id && version.kind === 'spelling'
 
     return (
       <li key={event.id} data-ledger-id={event.id} className="flex flex-col scroll-mt-10">
@@ -213,28 +222,45 @@ export function NexusEventLedger({
               <div className="flex items-center gap-1.5 text-stone-500">
                 <Languages className="size-3" />
                 <span className="font-[family-name:var(--font-nexus-mono)] text-[9px] uppercase tracking-wider">
-                  {showModern && originalSpelling ? 'Modern Swedish · machine-written' : 'As printed'}
+                  {showSpelling
+                    ? 'Modern spelling'
+                    : showModern && originalSpelling
+                      ? 'Modern Swedish · machine-written'
+                      : 'As printed'}
                 </span>
               </div>
-              {originalSpelling && description && (
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.stopPropagation()
-                    setModernId(showModern ? null : event.id)
-                  }}
-                  className="rounded border border-stone-700 bg-stone-900 px-2 py-0.5 font-[family-name:var(--font-nexus-mono)] text-[9px] text-stone-400 hover:bg-stone-800 hover:text-stone-200"
-                >
-                  {showModern ? 'Show printed text' : 'Show modern Swedish'}
-                </button>
-              )}
+              <div className="flex gap-1.5">
+                {respelled !== null && (
+                  <button
+                    type="button"
+                    onClick={() => setVersion(showSpelling ? null : { id: event.id, kind: 'spelling' })}
+                    className={versionButton}
+                  >
+                    {showSpelling ? 'Show printed text' : 'Modern spelling'}
+                  </button>
+                )}
+                {originalSpelling && description && (
+                  <button
+                    type="button"
+                    onClick={() => setVersion(showModern ? null : { id: event.id, kind: 'modern' })}
+                    className={versionButton}
+                  >
+                    {showModern ? 'Show printed text' : 'Modern Swedish'}
+                  </button>
+                )}
+              </div>
             </div>
 
             <p
-              className={`font-[family-name:var(--font-nexus-serif)] text-[12px] leading-relaxed text-stone-300 ${showModern ? '' : 'italic'}`}
+              className={`font-[family-name:var(--font-nexus-serif)] text-[12px] leading-relaxed text-stone-300 ${showModern || showSpelling ? '' : 'italic'}`}
             >
-              {showModern ? description : originalSpelling || 'No description available.'}
+              {showSpelling ? respelled : showModern ? description : originalSpelling || 'No description available.'}
             </p>
+            {showSpelling && (
+              <p className="mt-2 font-[family-name:var(--font-nexus-mono)] text-[10px] leading-relaxed text-stone-500">
+                Only the spelling is changed, by fixed rules. Reading errors from the scan are still there.
+              </p>
+            )}
             {showModern && originalSpelling && (
               <p className="mt-2 font-[family-name:var(--font-nexus-mono)] text-[10px] leading-relaxed text-amber-200/80">
                 Written by a language model, which may have guessed. Check names, places and meaning against the printed text.
