@@ -163,6 +163,7 @@ export function noticeToPocNode(n: Notice): PocNode {
         source_paper: n.paper,
         page: n.page,
         original_spelling: n.text,
+        people: n.people,
         archive_ref: n.image,
         scan_crop_url: noticeCropUrl(n),
         scan_page_url: noticePageUrl(n),

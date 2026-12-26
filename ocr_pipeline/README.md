@@ -197,6 +197,9 @@ OCR text, not the scans): of the 3,938 texts that passed checks on OCR confidenc
 unknown words, 60 were read and about 13 had a factual error. Much stricter checks left 218 texts, with about
 2 errors in 50.
 
+For easier reading without a model, the notice list has a "Modern spelling" button. It changes the spelling by
+fixed rules (`src/lib/oldSpelling.ts`) and leaves unknown words as printed.
+
 It runs on any computer through an API, no GPU needed. Put the keys in `.env` in the repository root (git
 ignores it):
 
