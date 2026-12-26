@@ -175,15 +175,20 @@ The vision model cuts out households and reads ages better, but makes up names i
 households it had 22 names wrong, today's reading 8. So the map takes the households from the vision model and
 shows only what the line reader supports. `tools/build_mantal_blocks.py` does this when it builds the map file.
 
+`tools/mantal_readable.py` then writes the line for the map from words it recognises: a surname, known first
+names and titles from a hand-made list, with small reading errors corrected. Other words are left out of the
+line and stay in the household's `text`.
+
 | Shown on the map | on the map | right, 100-household sample | right, ten test pages |
 |---|---|---|---|
-| name, both readings agree | 1,868 | 35 of 35 | 16 of 16 |
-| name, line reader only, marked (?) | 1,345 | 22 of 30 | 7 of 12 |
-| head's age, both agree | 371 | 9 of 10 | 6 of 6 |
-| household size, both agree | 685 | 7 of 9 | not measured |
+| name, both readings agree | 1,844 | 37 of 37 | 18 of 18 |
+| name, line reader only, marked (?) | 627 | 16 of 16 | 2 of 3 |
+| head's age, both agree | 298 | 6 of 7 | 4 of 4 |
+| household size, both agree | 684 | 7 of 9 | not measured |
 
-"Right" for a name means the surname. The sample counts the 76 entries that really are households. The rule for names was chosen with the
-sample at hand; the ten pages are the independent check. 616 more households have no readable name.
+"Right" for a name means the surname; first names were not scored. The sample counts the 76 entries that really
+are households. The rules were adjusted with both sets at hand, so expect somewhat more errors on other pages.
+On the ten pages 14 of 16 titles were right. 1,358 households have no readable name: 23 of 76 in the sample.
 
 ## Stage 3: modern Swedish (optional, on the card)
 

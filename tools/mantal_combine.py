@@ -13,7 +13,8 @@ So the households come from reading 2, laid over the lines of reading 1 (align).
   age     the head's age, only when both readings have the same number there
   size    only when both readings count the same number of people
 
-A wrong name is worse than a missing one, so nothing rests on reading 2 alone except the cut and the size.
+A wrong name is worse than a missing one, so nothing rests on reading 2 alone except the cut. mantal_readable.py
+then decides which words are written out on the map.
 """
 from __future__ import annotations
 
