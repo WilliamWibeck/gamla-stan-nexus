@@ -15,6 +15,7 @@ Two lookups are cached under data_sources/notices_cache/, so later runs work off
 
     python3 tools/build_notices.py            # all years found
     python3 tools/build_notices.py --no-net   # use the caches only
+    python3 tools/build_notices.py --with-modern   # add the machine-written modern Swedish
 """
 from __future__ import annotations
 
@@ -227,12 +228,15 @@ def street_shapes(names: set[str], use_net: bool) -> dict[str, list[list[list[fl
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--no-net", action="store_true", help="Use cached lookups only")
+    ap.add_argument("--with-modern", action="store_true",
+                    help="Include the machine-written modern Swedish (modern.json); it contains guesses")
     args = ap.parse_args()
 
     recs = load_records()
-    # Modern-Swedish versions written by stage 3, beside each records.json.
+    # Modern-Swedish versions written by stage 3, beside each records.json. Left out unless asked for:
+    # the model guesses when the text is damaged, and a wrong text is worse than none.
     modern: dict[str, str] = {}
-    for f in sorted((ROOT / "data_sources").glob("**/htr/modern.json")):
+    for f in sorted((ROOT / "data_sources").glob("**/htr/modern.json")) if args.with_modern else []:
         if "pilot_" not in str(f):
             modern.update(json.loads(f.read_text()))
     register, record_places = load_places()

@@ -67,6 +67,16 @@ export function loadNoticeYear(year: number): Promise<Notice[]> {
   return p
 }
 
+/**
+ * Below this OCR confidence most notices are word salad, so they are hidden unless asked for.
+ * Set by reading the 1792 notices on both sides of it: it hides 577 of 26,861.
+ */
+const READABLE_CONF = 0.6
+
+export function isDamaged(n: Notice): boolean {
+  return n.ocrConf !== null && n.ocrConf < READABLE_CONF
+}
+
 export function filterNotices(
   notices: Notice[],
   month: number | null,
@@ -172,12 +182,14 @@ export type NoticeFilter = {
   withStreet: boolean
   /** Leave notices off the map whose only place is a reply address. */
   hideReplies: boolean
+  /** Also show notices whose scan was read too poorly to understand (see isDamaged). */
+  showDamaged: boolean
 }
 
-export const EMPTY_NOTICE_FILTER: NoticeFilter = { query: '', area: 'all', place: null, withStreet: false, hideReplies: false }
+export const EMPTY_NOTICE_FILTER: NoticeFilter = { query: '', area: 'all', place: null, withStreet: false, hideReplies: false, showDamaged: false }
 
 export function noticeFilterActive(f: NoticeFilter): boolean {
-  return f.query.trim() !== '' || f.area !== 'all' || f.place !== null || f.withStreet || f.hideReplies
+  return f.query.trim() !== '' || f.area !== 'all' || f.place !== null || f.withStreet || f.hideReplies || f.showDamaged
 }
 
 /**
@@ -219,6 +231,7 @@ export function applyNoticeFilter(
     : notices
   return shown.filter(
     (n) =>
+      (f.showDamaged || !isDamaged(n)) &&
       (f.area === 'all' || n.where === f.area) &&
       (!f.withStreet || n.place !== null) &&
       (ignorePlace || f.place === null || n.place === f.place) &&
